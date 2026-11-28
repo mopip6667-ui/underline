@@ -1449,5 +1449,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Self-Reliance"
+ },
+ {
+  "id": "order-without-design-2026112817",
+  "author": "Alain Bertaud",
+  "cards": [
+   {
+    "apply": "When sizing up a metro for an investment, ask how many jobs a typical resident can reach in under an hour, not just how many people live there.",
+    "meaning": "Bertaud argues a city's core economic purpose is matching workers with jobs. Large, well-connected labor markets raise productivity; a city that fragments its labor market wastes its main advantage.",
+    "text": "Cities exist to be big, working labor markets.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull rent and land-price trends for one submarket you follow and note where regulation, not demand, explains the gap.",
+    "meaning": "After decades as an urban planner, including at the World Bank, Bertaud says the profession largely ignored economics. Rents and land prices signal where people want to be; plans that ignore those signals cause shortages and sprawl.",
+    "text": "Planners must understand markets instead of overruling them.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map price per square foot against distance to the main job center for one city and look for outliers worth explaining.",
+    "meaning": "Households trade space for proximity: land costs more near job centers, so buildings rise and lots shrink there. These density gradients emerge from markets, and rules that fight them create distortions elsewhere.",
+    "text": "Land prices and density track access to jobs.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a property you own or analyze, check transit and drive times to the top three employment hubs at rush hour.",
+    "meaning": "Bertaud judges a city by how many jobs are reachable within a commute of about an hour. When travel is slow, the effective labor market shrinks even if population keeps growing.",
+    "text": "Long, slow commutes quietly shrink a city's labor market.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one zoning rule in a market you follow and estimate how many units or square feet it removes from a typical site.",
+    "meaning": "Floor-area limits, minimum lot sizes and parking rules all consume land or floor space and raise housing costs. Bertaud insists planners quantify those costs instead of assuming rules are free.",
+    "text": "Every land-use regulation has a cost; measure it.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next development pro forma, rerun the numbers at a higher allowed FAR to see how much value the cap is holding back.",
+    "meaning": "Bertaud's long work on Mumbai shows how very low floor-area-ratio limits restricted building upward, pushing development outward and leaving residents with less space per person.",
+    "text": "Floor-area caps can push a city outward and crowd it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compute the median price-to-income ratio for two metros you compare and add it to your market notes.",
+    "meaning": "Bertaud frames affordability with hard numbers such as house price to household income and floor space per person. Without measurement, housing debates drift into wishful thinking.",
+    "text": "Affordability is a measurable ratio, not a slogan.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the smallest legal unit size in a city you follow and what it would cost to build; compare that to local incomes.",
+    "meaning": "Minimum unit and lot sizes aim for decent housing, but if the cheapest legal home costs more than poorer households can pay, they end up in informal or overcrowded housing instead.",
+    "text": "Well-meant housing standards can price the poor out.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before betting on a transit-oriented project, check whether jobs are concentrated enough near the line to feed it.",
+    "meaning": "Dense cities with a strong center suit radial transit; dispersed, many-centered cities need flexible options. Bertaud warns that imposing a transit model that ignores where jobs actually are rarely works.",
+    "text": "Transport must fit the city's shape, not the reverse.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up a simple quarterly dashboard of rents, vacancy and commute data for the market you cover most.",
+    "meaning": "Bertaud wants planners to monitor rents, land prices, densities and commute times, then change regulations when the numbers show trouble, much like a feedback loop.",
+    "text": "Planners should track indicators and adjust rules.",
+    "type": "idea"
+   },
+   {
+    "apply": "When screening fringe land, check whether major roads and utilities are planned or funded before the land is priced in.",
+    "meaning": "Bertaud argues that a planner's most valuable job is providing primary infrastructure, such as arterial roads and rights of way, before the city expands into an area, rather than dictating every land use.",
+    "text": "Secure roads and infrastructure ahead of growth.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, frame one urban investment thesis around what households and firms will choose, not what a plan says should happen.",
+    "meaning": "The title captures the thesis: cities develop coherent structure from the choices of households and firms responding to prices. Planners do best by fixing real market failures, not by designing everything.",
+    "text": "Order emerges from millions of decisions, without a master plan.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3b57",
+  "createdAt": 1795906388101,
+  "library": "finance",
+  "order": 189,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "Order Without Design"
  }
 ]
