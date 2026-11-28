@@ -1188,5 +1188,90 @@
     "apply": "Draw the counterparty web for one investment: who owes it money, whom does it owe, and which link breaks first?"
    }
   ]
+ },
+ {
+  "id": "mastery-2026112814",
+  "title": "Mastery",
+  "author": "Robert Greene",
+  "color": "#2a4a1e",
+  "library": "work",
+  "shelf": "focus",
+  "order": 186,
+  "source": "hourly",
+  "createdAt": 1795895558928,
+  "cards": [
+   {
+    "apply": "Pick one skill central to your career and write down what 'mastery' of it would look like in five years.",
+    "meaning": "Greene argues that figures like Darwin, Leonardo and Faraday were not born with special brains. They followed a recognisable path of long apprenticeship, intense focus and creative experimentation that is open to almost anyone willing to put in the years.",
+    "text": "Mastery is a learnable process, not a gift of genius.",
+    "type": "idea"
+   },
+   {
+    "apply": "List three things you were drawn to as a child or that absorb you now without effort. Look for the common thread.",
+    "meaning": "Greene says each of us has a primal inclination, a pull toward certain subjects or activities often visible in childhood. Careers built on that pull sustain the motivation that mastery demands; careers chosen for money or status tend to stall.",
+    "text": "Find your Life's Task by tracing your earliest inclinations.",
+    "type": "idea"
+   },
+   {
+    "apply": "When weighing your next role or project, rank options by what skills you'll gain, not just pay or prestige.",
+    "meaning": "Early in a career, the job that teaches the most is worth more than the one that pays the most. Greene warns that chasing salary or a fancy title too soon traps people in roles where they stop growing.",
+    "text": "Value learning over money in your apprenticeship.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, note three unwritten rules of your team, like who really makes decisions and what gets rewarded.",
+    "meaning": "The first phase of an ideal apprenticeship is passive: watch how your environment really works, its unwritten rules and power dynamics, before trying to impress anyone. Rushing to stand out early often backfires.",
+    "text": "Begin with deep, humble observation.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one sub-skill, like building a model or writing a summary, and practise it daily for 30 minutes this week.",
+    "meaning": "Greene describes a cycle of practice in which a skill moves from conscious effort to automatic ease, freeing the mind for higher-level thinking. Boredom and frustration are part of the process, not signs you're on the wrong path.",
+    "text": "Skills are built through tedious, repeated practice.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a demanding colleague to critique your work honestly, and work on the weakest point they name.",
+    "meaning": "People naturally practise what they're already good at. Greene urges the opposite: deliberately target your weaknesses and seek tough feedback, because that's where the fastest improvement happens.",
+    "text": "Move toward resistance and pain, not away from it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one person two steps ahead of you and ask them one specific question about how they built their skill.",
+    "meaning": "A mentor compresses years of learning by passing on hard-won knowledge. Greene cites Michael Faraday, who learned under chemist Humphry Davy, as an example. The aim is to absorb what the mentor knows, not to depend on them forever.",
+    "text": "Choose the right mentor, then absorb their power.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a method you learned from someone senior and ask how you'd adapt or improve it for today's problems.",
+    "meaning": "Greene argues the apprentice must transform the master's ideas into something of their own, and sometimes break away. Staying in a mentor's shadow too long stunts your own creative development.",
+    "text": "Eventually, outgrow your mentor.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big meeting, think through each attendee's incentives and what they might be worried about.",
+    "meaning": "Greene calls the idealised view of others the 'naive perspective'. Masters develop social intelligence: they read people's motives and avoid pitfalls such as envy, conformism and passive aggression that can derail a talented career.",
+    "text": "See people as they are, not as you wish.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one measurable result you delivered this quarter and make sure the right people can see it.",
+    "meaning": "Rather than complaining about office politics, Greene advises displaying your skill through results and adopting a persona that fits the culture. Excellent work is the best defence against envy and sabotage.",
+    "text": "Let your work speak; don't fight the politics head-on.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour this week exploring a problem in your field with no expected answer, just questions and notes.",
+    "meaning": "After acquiring skills, the master moves to the creative-active phase. Greene stresses tolerating uncertainty, keeping a beginner's curiosity and avoiding the rigid thinking that sets in when people grow comfortable with their expertise.",
+    "text": "Creativity needs a 'dimensional mind' that stays open.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a gut feeling hits on a familiar problem, write it down, then test it against data to sharpen your judgement.",
+    "meaning": "After years of immersion, masters gain a feel for their field. They see patterns and solutions in a flash that others can't explain. Greene argues this intuition isn't mystical but the product of thousands of hours of focused study.",
+    "text": "Mastery fuses deep knowledge with intuition.",
+    "type": "idea"
+   }
+  ]
  }
 ]
