@@ -933,5 +933,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "The Black Swan"
+ },
+ {
+  "id": "manias-panics-and-crashes-2026112811",
+  "author": "Charles P. Kindleberger",
+  "cards": [
+   {
+    "apply": "Pick one crisis from history this week and list three ways it rhymes with something in today's markets.",
+    "meaning": "Kindleberger surveys centuries of booms and busts, from tulips and the South Sea Bubble to Latin American debt and Japan's 1980s bubble. His point: crises recur with striking regularity, so treating each one as unprecedented is itself a mistake.",
+    "text": "Financial manias are a hardy perennial, not a freak accident.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the current 'displacement' driving the hottest sector you cover, and ask what profits it can realistically support.",
+    "meaning": "Building on Hyman Minsky, Kindleberger says a boom begins with a shock to the system: a new technology, the end of a war, deregulation or a sudden policy shift. It opens real profit opportunities in one sector, and capital rushes in.",
+    "text": "Every mania starts with a displacement that changes the outlook.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you model a hot asset, check how much of its buying is financed with borrowed money or margin.",
+    "meaning": "Booms are fed by bank lending and new forms of credit that let investors buy more than their own cash allows. Kindleberger argues that money and credit are elastic, so supply expands right when speculation needs it most.",
+    "text": "Credit is the fuel; without expanding credit, manias fizzle.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of any investment you hold: would I still want this if I could never sell it to someone else?",
+    "meaning": "In the euphoria stage, people stop buying for income or use and start buying because prices are rising. Kindleberger calls this overtrading: purchases made only for resale, with ever more outsiders drawn in.",
+    "text": "Speculation drifts from real goods to pure price gains.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next buy, write down your thesis without mentioning anyone else's returns.",
+    "meaning": "Kindleberger stresses the social pull of a boom. As neighbours and colleagues post gains, cautious people feel foolish for sitting out and join late, often near the top. Envy, not analysis, recruits the final wave of buyers.",
+    "text": "Watching a friend get rich wrecks good judgment.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your strategy only works if few others follow it, and size the position with that in mind.",
+    "meaning": "Each participant may act sensibly given what others are doing, yet the sum is a bubble. Kindleberger calls this a fallacy of composition: what is safe for one investor to do is not safe when everyone does it.",
+    "text": "Rational individuals can add up to an irrational market.",
+    "type": "idea"
+   },
+   {
+    "apply": "Re-read the cash-flow statement of your most exciting holding and confirm the profits turn into cash.",
+    "meaning": "Easy money and loose scrutiny invite swindles, and rising prices hide them. Kindleberger notes that frauds are often revealed when markets turn, and their exposure can itself deepen the panic.",
+    "text": "Fraud grows with the boom and surfaces in the bust.",
+    "type": "idea"
+   },
+   {
+    "apply": "Track insider selling and stalling prices in a sector you follow; treat them as a cue to reassess, not a reason to buy more.",
+    "meaning": "Before the crash comes a stage of hesitation. Knowledgeable players take profits, prices plateau or wobble, and doubt spreads. Kindleberger shows this pause can last weeks or years before a trigger tips it over.",
+    "text": "Distress: insiders quietly sell while prices stall.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your portfolio or deal: if you had to raise cash in a week of panic, what would you sell, and at what price?",
+    "meaning": "Once confidence breaks, everyone wants liquidity at the same moment. Assets are dumped, lending dries up and prices overshoot downward. The scramble to get out mirrors the scramble to get in.",
+    "text": "Revulsion turns into a stampede for cash.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the foreign exposure of one company you cover: where could a crisis abroad hit its sales or funding?",
+    "meaning": "Kindleberger traces contagion through capital flows, exchange rates, commodity prices and linked banks. A panic in one financial centre can quickly hit others, which is why crises often arrive in international waves.",
+    "text": "Crises spread across borders through money and trade.",
+    "type": "idea"
+   },
+   {
+    "apply": "Note which institutions in your field are 'too big to fail', and price in that their rescue may not extend to you.",
+    "meaning": "Drawing on Walter Bagehot, Kindleberger argues a central bank should lend freely in a panic to halt the rush for cash. The dilemma is moral hazard: guaranteed rescues encourage the very risk-taking that causes crises.",
+    "text": "A lender of last resort can stop a panic.",
+    "type": "idea"
+   },
+   {
+    "apply": "Build your downside case assuming no bailout, and treat any official support as upside, not a plan.",
+    "meaning": "Kindleberger favours leaving it uncertain who will be bailed out and on what terms. If markets knew rescue was certain, discipline would vanish; if it were ruled out, panics would run wild. Judgement, not rules, decides.",
+    "text": "Keep rescuers guessing: ambiguity limits moral hazard.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e3d14",
+  "createdAt": 1795884779605,
+  "library": "finance",
+  "order": 183,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Manias, Panics, and Crashes"
  }
 ]
