@@ -1534,5 +1534,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "Order Without Design"
+ },
+ {
+  "id": "the-everything-store-2026112818",
+  "author": "Brad Stone",
+  "cards": [
+   {
+    "apply": "Facing a career or deal decision this week, write down which choice you'd regret not making in ten years, then weigh it against the downside.",
+    "meaning": "In 1994 Bezos left a lucrative job at hedge fund D.E. Shaw to start an online bookstore. He framed it as \"regret minimization\": at 80 he wouldn't regret trying and failing, but he would regret never trying the internet.",
+    "text": "Pick the path you won't regret at eighty.",
+    "type": "idea"
+   },
+   {
+    "apply": "When screening a business, ask what it offers that incumbents structurally can't copy, not just what it does slightly better.",
+    "meaning": "Books were the first step toward an \"everything store\" because millions of titles exist and no physical shop can stock them all. Online, unlimited selection was an advantage bricks-and-mortar rivals simply couldn't match.",
+    "text": "Start with the one product where selection itself wins.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next strategy meeting, list three things your customers will still want in ten years and check your plan against them.",
+    "meaning": "Stone shows Bezos steering Amazon by what customers wanted — low prices, vast selection, fast delivery — rather than reacting to rivals. Competitors shift constantly; those customer wants stay stable, so they make a better compass.",
+    "text": "Obsess over customers, not competitors.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company reports losses, separate spending that builds lasting scale from spending that just buys revenue. Value them differently.",
+    "meaning": "In the late 1990s Amazon chose growth over earnings, spending heavily on warehouses, new categories and acquisitions. Critics mocked the losses, but Bezos believed scale would become the moat once the land grab was over.",
+    "text": "Get big fast, even if profits must wait.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the liquidity runway of one company you follow: how many months could it survive if capital markets closed tomorrow?",
+    "meaning": "Amazon sold billions in convertible bonds in 1999–2000, just before the dot-com bust. That cash cushion let it survive the crash, when its stock collapsed and many rivals ran out of funding.",
+    "text": "Raise money before you need it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch your own business or a stock you own as a loop. Identify which link is weakest and where one improvement compounds.",
+    "meaning": "After the crash, Amazon adopted the flywheel idea from Jim Collins: lower prices draw customers, which attract third-party sellers, which spreads fixed costs and enables still lower prices. Each turn makes the next easier.",
+    "text": "Build a flywheel: low prices feed more growth.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one stalled project and ask whether fewer people with clearer ownership would move it faster.",
+    "meaning": "Bezos pushed for small, autonomous \"two-pizza\" teams that could move fast without constant coordination. He saw heavy communication between groups as a sign of dysfunction rather than collaboration.",
+    "text": "Keep teams small enough to feed with two pizzas.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your next proposal or investment pitch as a two-page memo instead of a deck and see which gaps it exposes.",
+    "meaning": "Amazon banned PowerPoint in senior meetings in favour of narrative memos read silently at the start. Writing full sentences forces clear thinking that bullet points let you hide.",
+    "text": "Replace slides with six pages of clear prose.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask where a one-time fee or subscription could remove a recurring friction for your clients and lock in loyalty.",
+    "meaning": "Launched in 2005, Prime offered unlimited two-day shipping for $79 a year. Many inside worried about the cost, but the flat fee changed behaviour: members started shopping at Amazon first for almost everything.",
+    "text": "Prime turned shipping cost into a habit.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one internal process, model or dataset your team built that others would pay for or adopt.",
+    "meaning": "Amazon Web Services grew from infrastructure Amazon had built for its own operations. Launching storage and computing services in 2006, it turned an internal cost centre into what became its most profitable business.",
+    "text": "Sell the tools you built for yourself.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the product that could make your firm's best-selling offering obsolete, and ask who's working on it.",
+    "meaning": "With the Kindle, Bezos told his team to build a device that could hurt Amazon's own physical book sales. He judged it better to cannibalise his own business than let Apple or Google do it.",
+    "text": "Disrupt yourself before someone else does.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a dominant company, weigh how it treats suppliers and employees — that pressure can be both moat and risk.",
+    "meaning": "Stone doesn't hide the hard edges: punishing negotiations with publishers, a price war against Diapers.com before acquiring its parent, and a demanding culture. The same drive that delighted customers often bruised partners and staff.",
+    "text": "Relentless also meant ruthless.",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a3a0a",
+  "createdAt": 1795909959732,
+  "library": "finance",
+  "order": 190,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "The Everything Store"
  }
 ]
