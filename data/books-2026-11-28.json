@@ -1103,5 +1103,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "too-big-to-fail-2026112813",
+  "title": "Too Big to Fail",
+  "author": "Andrew Ross Sorkin",
+  "color": "#4a2338",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 185,
+  "source": "hourly",
+  "createdAt": 1795891969342,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Bear Stearns' rescue set the template, and the trap.",
+    "meaning": "In March 2008 the Fed backed JPMorgan's takeover of Bear Stearns by financing about $29 billion of Bear's assets. Markets concluded Washington would not let a big firm collapse, and that belief shaped every negotiation that followed.",
+    "apply": "When you price risk this week, ask which of your assumptions rest on someone else stepping in to save the day."
+   },
+   {
+    "type": "idea",
+    "text": "A bank funded overnight lives or dies on confidence.",
+    "meaning": "Lehman Brothers was highly leveraged and leaned on short-term repo borrowing secured by assets like commercial real estate. Once lenders doubted that collateral, the funding could vanish in days, whatever the accounting said.",
+    "apply": "Check one holding's debt maturity schedule: how much must be refinanced within 12 months, and from whom?"
+   },
+   {
+    "type": "idea",
+    "text": "Holding out for a better price can cost you everything.",
+    "meaning": "Through 2008 Dick Fuld explored deals and capital raises, including talks with Korea Development Bank, but insisted on terms that reflected his view of Lehman's worth. The talks fizzled, and the window for a sale on any terms closed.",
+    "apply": "Write down the walk-away price on a live deal now, and the conditions under which you'd take less."
+   },
+   {
+    "type": "idea",
+    "text": "Fannie and Freddie fell first, under government control.",
+    "meaning": "On September 7, 2008, the Treasury put Fannie Mae and Freddie Mac into conservatorship. The two mortgage giants guaranteed trillions in home loans, so their failure was judged unthinkable; their rescue raised the question of who would be next.",
+    "apply": "Map which counterparties in your sector are implicitly backed by the state, and what happens if that backing is withdrawn."
+   },
+   {
+    "type": "idea",
+    "text": "The Lehman weekend: officials asked Wall Street to save itself.",
+    "meaning": "Over September 12–14, Paulson and Geithner gathered bank CEOs at the New York Fed to fund a private rescue. Barclays was the likely buyer, but British regulators would not approve the deal in time, and Lehman filed for bankruptcy on Monday.",
+    "apply": "Before a high-stakes negotiation, list every party with veto power, including the ones not in the room."
+   },
+   {
+    "type": "idea",
+    "text": "Merrill Lynch sold itself in a weekend to avoid Lehman's fate.",
+    "meaning": "While Lehman's talks collapsed, John Thain agreed to sell Merrill Lynch to Ken Lewis's Bank of America for about $50 billion. Seeing a peer fail convinced Merrill that an imperfect deal now beat waiting for a perfect one.",
+    "apply": "Name one decision you're delaying for better information, and set a date when you'll decide regardless."
+   },
+   {
+    "type": "idea",
+    "text": "AIG was an insurer quietly running a giant derivatives book.",
+    "meaning": "AIG's financial products unit had sold credit default swaps protecting banks against mortgage-security losses. Downgrades triggered collateral calls it could not meet, and on September 16 the Fed lent $85 billion for roughly 80% of the company.",
+    "apply": "Look for hidden leverage: find one company you follow whose obligations rise sharply if its credit rating falls."
+   },
+   {
+    "type": "idea",
+    "text": "When a money fund 'broke the buck,' the panic went retail.",
+    "meaning": "The Reserve Primary Fund held Lehman debt, and after the bankruptcy its shares fell below $1. Investors pulled cash from money funds, short-term lending to companies froze, and the Treasury moved to guarantee money-market funds.",
+    "apply": "Find where your own cash sits and what it's invested in; 'cash-like' is not the same as cash."
+   },
+   {
+    "type": "idea",
+    "text": "Goldman and Morgan Stanley became banks to survive.",
+    "meaning": "With investors fleeing, the last two big independent investment banks converted to bank holding companies on September 21, gaining Fed access in exchange for tighter oversight. Buffett invested $5 billion in Goldman; Mitsubishi UFJ committed $9 billion to Morgan Stanley.",
+    "apply": "Ask what access to emergency liquidity a business you analyze actually has, and what it would trade to get more."
+   },
+   {
+    "type": "idea",
+    "text": "Congress said no to the bailout, then the market spoke.",
+    "meaning": "Paulson's rescue plan began as a short proposal seeking broad authority. The House rejected it on September 29 and the Dow fell about 778 points; a revised $700 billion program, TARP, passed on October 3.",
+    "apply": "When pitching a big ask this week, explain the cost of doing nothing as clearly as the cost of acting."
+   },
+   {
+    "type": "idea",
+    "text": "Nine CEOs were told to take government capital, all together.",
+    "meaning": "On October 13, Paulson handed the heads of nine major banks term sheets for $125 billion in preferred-stock investments. Making everyone accept at once meant no single bank was branded as weak for taking the money.",
+    "apply": "If you must deliver hard news to a group, consider applying it uniformly so no one is singled out."
+   },
+   {
+    "type": "idea",
+    "text": "'Too big to fail' really means too interconnected to fail.",
+    "meaning": "Sorkin's account shows that failure was dangerous less because of size than because of linkages: repo, derivatives and money funds tied everyone together. Each rescue calmed the moment but deepened the expectation of future rescues.",
+    "apply": "Draw the counterparty web for one investment: who owes it money, whom does it owe, and which link breaks first?"
+   }
+  ]
  }
 ]
