@@ -848,5 +848,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "Plutarch's Lives"
+ },
+ {
+  "id": "the-black-swan-2026112810",
+  "author": "Nassim Nicholas Taleb",
+  "cards": [
+   {
+    "apply": "List the three events that most reshaped your industry in the last 20 years. Note how many anyone actually forecast.",
+    "meaning": "Taleb defines a Black Swan by three traits: it is an outlier, it has extreme impact, and afterwards we invent explanations that make it look predictable. He argues these events, not the ordinary run of things, shape markets, careers and history.",
+    "text": "Rare, extreme, unforeseen events drive most of history.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your strongest thesis, write down the one observation that would disprove it, then go look for it.",
+    "meaning": "Europeans were sure all swans were white until black swans were found in Australia. Confirming evidence can pile up for centuries, yet one counterexample overturns it. Absence of evidence is not evidence of absence.",
+    "text": "A thousand white swans prove nothing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Label each key variable in your model as mild or wild, and stress-test the wild ones with extreme values.",
+    "meaning": "In Mediocristan (height, calories) no single case moves the total much. In Extremistan (wealth, book sales, market returns) one observation can dominate everything. Bell-curve tools built for the first fail badly in the second.",
+    "text": "Know whether you live in Mediocristan or Extremistan.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a 'safe' holding with a long calm record and ask what hidden exposure could undo it in one day.",
+    "meaning": "A turkey fed every day for 1,000 days grows ever surer the farmer loves it, until the day it is slaughtered. A long, smooth track record can hide the largest risk, and confidence peaks just when danger is greatest.",
+    "text": "The turkey is most confident the day before Thanksgiving.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next post-mortem, split what was knowable beforehand from what only looks obvious in hindsight.",
+    "meaning": "Taleb calls this the narrative fallacy: our minds compress facts into tidy cause-and-effect stories. That helps memory, but it makes us think we understood events far better than we did, and so overrate our ability to foresee the next one.",
+    "text": "We invent stories that make the past look inevitable.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before copying a winner's strategy, find firms that tried the same thing and failed. What separated them?",
+    "meaning": "We study winners and credit their traits, without seeing the many who had the same traits and failed. Taleb retells Cicero's story of the drowned worshippers who prayed too, but were never there to be counted.",
+    "text": "Silent evidence: the graveyard hides the losers.",
+    "type": "idea"
+   },
+   {
+    "apply": "List risks to your project that sit outside your model entirely: key people, legal, operations, suppliers.",
+    "meaning": "The ludic fallacy is treating the world like a game with known rules and odds. Taleb notes a casino's worst losses came not from gamblers, whom it modelled carefully, but from events outside the model, such as a tiger mauling a star performer.",
+    "text": "Real life is not a casino game.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down this quarter's forecasts with dates and probabilities, then score yourself when they resolve.",
+    "meaning": "In fields ruled by Extremistan, such as economics, finance and politics, Taleb argues expert predictions are barely better than chance, while confidence rises with more information. He leans on Philip Tetlock's studies of expert judgement.",
+    "text": "Experts forecast worse than they believe.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one position: is the upside capped while the downside is open? If so, cut its size or hedge it.",
+    "meaning": "Some activities expose you to rare disasters, like lending or selling insurance: steady small gains, then a blow-up. Others expose you to rare windfalls, like venture investing, research or publishing. Taleb says tilt toward the second.",
+    "text": "Seek positive Black Swans; cap the negative ones.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch a barbell for your portfolio or your time: what is the ultra-safe base, and what is the small big-upside bet?",
+    "meaning": "Taleb suggests keeping most of your money (he says 85 to 90 percent) in extremely safe assets like Treasury bills and putting the rest into highly speculative, asymmetric bets. Your worst case is capped while big upside stays open.",
+    "text": "Barbell: be very safe and a little reckless, nothing in between.",
+    "type": "idea"
+   },
+   {
+    "apply": "Book one low-cost experiment or unusual meeting this week whose upside has no ceiling.",
+    "meaning": "Many breakthroughs, Taleb notes, came by accident rather than plan; penicillin is a classic example. Instead of predicting, raise your exposure to good surprises: tinker, meet new people, run many cheap experiments.",
+    "text": "Put yourself in the path of lucky accidents.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your biggest exposure, ask 'what if I'm wrong?' and set a loss limit you could live with.",
+    "meaning": "Taleb's core advice is to stop relying on forecasts of rare events and arrange your affairs to withstand being wrong. You can rarely know the probability of a Black Swan, but you can know its consequences for you.",
+    "text": "Don't predict the storm. Build to survive it.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1c1c2e",
+  "createdAt": 1795881201690,
+  "library": "psych",
+  "order": 182,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "The Black Swan"
  }
 ]
