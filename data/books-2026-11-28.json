@@ -1273,5 +1273,96 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-toyota-way-2026112815",
+  "title": "The Toyota Way",
+  "author": "Jeffrey K. Liker",
+  "color": "#5a1f24",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 187,
+  "source": "hourly",
+  "createdAt": 1795899177964,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Make decisions on long-term philosophy, even at short-term cost.",
+    "meaning": "Liker's first principle: Toyota's purpose is to add value for customers, society and its people, not to hit this quarter's numbers. Choices that hurt near-term profit are acceptable if they build lasting capability.",
+    "apply": "This week, name one decision you are weighing on short-term optics and ask what you'd choose with a ten-year view."
+   },
+   {
+    "type": "idea",
+    "text": "Create continuous flow so problems come to the surface.",
+    "meaning": "Big batches and buffers hide defects and delays. Moving work one piece at a time exposes every hiccup immediately, which feels painful but forces real fixes instead of workarounds.",
+    "apply": "Shrink one batch in your workflow, like weekly reviews to daily ones, and note which problems suddenly become visible."
+   },
+   {
+    "type": "idea",
+    "text": "Pull, don't push: produce only what's needed, when it's needed.",
+    "meaning": "Toyota replenishes based on actual consumption, the way a supermarket restocks shelves, rather than forecasting and pushing inventory downstream. Overproduction is the worst of the wastes because it creates all the others.",
+    "apply": "List work you produce 'just in case' that nobody pulls, such as unread reports, and stop one of them."
+   },
+   {
+    "type": "idea",
+    "text": "Level the workload: heijunka beats feast and famine.",
+    "meaning": "Uneven schedules overburden people and machines at peaks and waste them in troughs. Liker argues smoothing volume and mix matters as much as eliminating waste, because muda, muri (overburden) and mura (unevenness) feed each other.",
+    "apply": "Look at your calendar's heaviest day and move one recurring task to your lightest day."
+   },
+   {
+    "type": "idea",
+    "text": "Stop the line to fix problems and build quality in.",
+    "meaning": "Jidoka means machines and people halt when something goes wrong, rather than passing defects along. The andon cord lets any worker stop production, making quality everyone's job at the moment the problem occurs.",
+    "apply": "When you spot an error in a model or deck this week, stop and fix its root cause before sending anything further."
+   },
+   {
+    "type": "idea",
+    "text": "Standardized work is the foundation for improvement.",
+    "meaning": "Toyota's standards aren't rigid rules imposed from above; they capture the current best method so that improvements have a baseline. Without a standard, you can't tell whether a change helped.",
+    "apply": "Write a one-page checklist for a task you repeat, like updating a comp table, then improve it next time."
+   },
+   {
+    "type": "idea",
+    "text": "Use visual controls so no problem stays hidden.",
+    "meaning": "Simple visual signals, such as boards, markings and kanban cards, let anyone see at a glance whether work is normal or abnormal. Information buried in systems doesn't get acted on.",
+    "apply": "Put your team's three key work-in-progress items on one visible board and review it daily."
+   },
+   {
+    "type": "idea",
+    "text": "Adopt only reliable, thoroughly tested technology.",
+    "meaning": "Toyota is often slower to adopt new tools, insisting technology support people and processes rather than replace thinking. New tech is tested carefully and must fit the flow before it is rolled out.",
+    "apply": "Before adopting a new tool, pilot it on one real workflow and check it removes a step rather than adding one."
+   },
+   {
+    "type": "idea",
+    "text": "Grow leaders who know the work and teach the philosophy.",
+    "meaning": "Toyota prefers to promote from within people who understand the work in detail and embody its culture. Leaders are teachers first, developing others rather than just directing them.",
+    "apply": "Spend 30 minutes this week teaching a junior colleague how you approach one core task, step by step."
+   },
+   {
+    "type": "idea",
+    "text": "Respect partners by challenging them to improve.",
+    "meaning": "Toyota builds long-term relationships with suppliers, but respect means demanding excellence and helping them get there, not squeezing price. Partners are treated as an extension of the enterprise.",
+    "apply": "With one key vendor or counterparty, propose a joint improvement goal instead of only negotiating terms."
+   },
+   {
+    "type": "idea",
+    "text": "Genchi genbutsu: go and see for yourself.",
+    "meaning": "Toyota managers are expected to understand a situation by observing it firsthand at the gemba, the place where work happens, rather than relying on reports. Data matters, but only alongside direct observation.",
+    "apply": "Visit a site, store or customer you're analyzing, or sit with the team doing the work, before your next recommendation."
+   },
+   {
+    "type": "idea",
+    "text": "Decide slowly by consensus, then implement rapidly.",
+    "meaning": "Through nemawashi, Toyota considers options thoroughly and gathers input before deciding, which makes execution fast and aligned. The aim is to surface objections early rather than discover them during rollout.",
+    "apply": "Before your next proposal, preview it one-on-one with each key stakeholder and fold in their concerns."
+   },
+   {
+    "type": "idea",
+    "text": "Become a learning organization through hansei and kaizen.",
+    "meaning": "Hansei is honest reflection on what went wrong, even after a success; kaizen is relentless incremental improvement. Liker sees this pairing as what keeps Toyota's system alive rather than a set of copied tools.",
+    "apply": "After your next project, hold a 15-minute review: what went wrong, why, and one change you'll make next time."
+   }
+  ]
  }
 ]
