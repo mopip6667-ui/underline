@@ -763,5 +763,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "Reminiscences of a Stock Operator"
+ },
+ {
+  "id": "plutarchs-lives-2026112809",
+  "author": "Plutarch",
+  "cards": [
+   {
+    "apply": "In your next interview or reference call, ask about one small, specific decision the person made under pressure, not their headline achievements.",
+    "meaning": "Opening the Life of Alexander, Plutarch says a casual word or a jest often shows more of a man than battles with thousands dead. He is after character, not a complete chronicle of events.",
+    "text": "He wrote lives, not histories: small acts reveal character",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick two companies in the same sector that took opposite paths in a downturn. Write one paragraph on what each choice reveals.",
+    "meaning": "Plutarch set lives side by side: Demosthenes with Cicero, Alexander with Caesar, and many essays close with a formal comparison. Seeing two people in similar situations makes the lesson sharper than either story alone.",
+    "text": "Pair a Greek with a Roman, then compare",
+    "type": "idea"
+   },
+   {
+    "apply": "When a competitor or the market pushes you to act fast, list what you gain by waiting a week. Delay can be a strategy, not weakness.",
+    "meaning": "After crushing Roman defeats, Fabius Maximus shadowed Hannibal and avoided pitched battle, and was mocked as a coward for it. Plutarch shows patience being vindicated when rash generals led Rome to disaster at Cannae.",
+    "text": "Fabius won by refusing the battle Hannibal wanted",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose the one point your team must not forget this quarter and end every update with it until it sticks.",
+    "meaning": "Plutarch's Cato farmed, ate plainly and attacked luxury as censor. He reports that Cato closed his speeches in the Senate by declaring that Carthage should be destroyed, whatever the subject.",
+    "text": "Cato the Elder: frugality as public argument",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice the last time pride stopped you from compromising on something small. This week, concede one minor point to win a larger one.",
+    "meaning": "Brave and gifted, Coriolanus could not bend to the people and was exiled. He led an enemy army to Rome's gates and turned back only when his mother pleaded with him. Plutarch blames a fine nature left untrained.",
+    "text": "Coriolanus: great talent wrecked by a temper",
+    "type": "idea"
+   },
+   {
+    "apply": "Before forcing through a change you believe in, ask what precedent the method sets if your opponents use it later.",
+    "meaning": "Tiberius Gracchus pushed land reform for poor citizens but had a fellow tribune voted out of office to pass it. Opponents killed him in 133 BC, and political violence became part of Roman politics.",
+    "text": "The Gracchi: right cause, norm-breaking means",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep one promise this week that people assumed you didn't mean. Follow-through on small statements builds credibility.",
+    "meaning": "Captured by pirates, Caesar mocked their ransom as too low, offered more, and joked that he would crucify them. Once freed he raised ships, caught them and did exactly that. Plutarch uses it to show his early confidence.",
+    "text": "Young Caesar laughed at pirates, then crucified them",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down where you want to be in five years and the one step you've been postponing. Take it before Friday.",
+    "meaning": "In Spain, Plutarch says, Caesar read of Alexander and wept: at his age Alexander ruled many nations, while he had done nothing memorable. Ambition, for Plutarch, is both Caesar's engine and his undoing.",
+    "text": "Caesar wept reading about Alexander",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at who in your network is rising, not just who holds power now. Make one introduction or call this week.",
+    "meaning": "Plutarch reports Pompey told Sulla that more people worship the rising than the setting sun, as he demanded a triumph. He rose on early glory, but in later life Plutarch shows him hesitant and outmanoeuvred by Caesar.",
+    "text": "Pompey: more people worship the rising sun",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, credit a colleague for a win instead of retelling your own part. Let results speak for you.",
+    "meaning": "Plutarch admires Cicero's eloquence and his consulship, but says his constant boasting about saving Rome made him disliked. He died in the proscriptions of 43 BC after attacking Mark Antony.",
+    "text": "Cicero's genius was spoiled by self-praise",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one habit that drains your best hours and set a firm rule for it this week, like no email before your first deep task.",
+    "meaning": "Plutarch's Antony is generous, brave and loved by soldiers, yet ruled by pleasure and by Cleopatra. At Actium he left the fight to follow her ships, a choice that cost him the Roman world.",
+    "text": "Antony: fine gifts undone by indulgence",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one Life this week, such as Caesar or Cato the Younger, and note one trait you want to copy and one to avoid.",
+    "meaning": "Thomas North's 1579 English translation was Shakespeare's main source for Julius Caesar, Antony and Cleopatra and Coriolanus. Plutarch's aim was moral: lives as mirrors to improve the reader.",
+    "text": "These lives shaped Shakespeare and Western ideas of greatness",
+    "type": "idea"
+   }
+  ],
+  "color": "#5b2a0e",
+  "createdAt": 1795877586000,
+  "library": "history",
+  "order": 181,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Plutarch's Lives"
  }
 ]
