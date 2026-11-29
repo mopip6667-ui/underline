@@ -1619,5 +1619,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "The Everything Store"
+ },
+ {
+  "id": "napoleon-a-life-2026112819",
+  "author": "Andrew Roberts",
+  "cards": [
+   {
+    "apply": "Pick one area where you are the outsider this quarter and schedule 30 minutes a day of deliberate reading on it.",
+    "meaning": "Roberts opens with a minor Corsican noble sent to French military schools, mocked for his accent and poverty. He devoured history and mathematics, and that self-education later gave him an edge over officers who had birth but not preparation.",
+    "text": "An outsider from Corsica who out-read and out-worked everyone",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next problem review, look for the single point of leverage that makes the rest of the position untenable, and argue for it.",
+    "meaning": "At the 1793 siege of Toulon, Captain Bonaparte saw that guns placed on the heights could make the harbour untenable for the British fleet. The plan worked, and he was promoted to brigadier general at 24.",
+    "text": "Toulon: one sharp idea made a 24-year-old's name",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop spreading effort across five projects. Concentrate your team on the one that decides the quarter until it is won.",
+    "meaning": "Given a ragged, unpaid army, he moved faster than his Austrian and Piedmontese opponents, split them apart and beat each in turn. Roberts shows how marching tempo and local superiority, not total numbers, won Lodi, Arcole and Rivoli.",
+    "text": "Italy 1796: speed and concentration beat bigger armies",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short, honest weekly update on your team's wins and lessons. If you don't tell the story, someone else will.",
+    "meaning": "From Italy onward he founded army newspapers, wrote bulletins and commissioned paintings that turned victories into legend. Roberts treats this propaganda as a core skill, and a reason his reputation outran his defeats.",
+    "text": "He managed his image as carefully as his battles",
+    "type": "idea"
+   },
+   {
+    "apply": "When you review a past project, separate its lasting by-products from its headline result. Both belong in the post-mortem.",
+    "meaning": "The 1798 expedition brought scholars who helped found modern Egyptology and led to the Rosetta Stone's discovery. But Nelson destroyed the fleet at the Nile, and Napoleon slipped back to France in 1799, leaving his army behind.",
+    "text": "Egypt: brilliant ambition, then a quiet exit",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what you are building that will still run after you leave the role: a process, a playbook, a trained successor. Start it this week.",
+    "meaning": "As First Consul he drove the Civil Code of 1804, centralised administration, founded the lycées and reached a deal with the Church. Roberts argues these civil reforms were his most durable achievement, still shaping law in many countries.",
+    "text": "The Code outlived the empire",
+    "type": "idea"
+   },
+   {
+    "apply": "In a negotiation, think about what you want the other side to believe about your position, and what move that belief will lead them to.",
+    "meaning": "In December 1805 he deliberately weakened his right and gave up the Pratzen Heights, tempting the Austro-Russian army to attack. When they did, he struck the thinned centre and won his most celebrated victory.",
+    "text": "Austerlitz: invite the enemy's mistake, then punish it",
+    "type": "idea"
+   },
+   {
+    "apply": "Learn one specific thing about the work of each person on your team and mention it the next time you thank them.",
+    "meaning": "Roberts stresses his personal bond with the ranks: remembering faces, pinning on medals himself, creating the Legion of Honour. Soldiers called him 'le petit caporal', and that loyalty carried his army through brutal marches.",
+    "text": "A leader who knew his soldiers by name",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching a policy against a competitor, map what you will have to do to enforce it. The enforcement cost is often the real price.",
+    "meaning": "To strangle Britain's trade he barred it from European ports. Enforcing the blockade pulled him into Portugal and Spain, whose long, bloody war he called his 'Spanish ulcer', and fed the rupture with Russia.",
+    "text": "The Continental System backfired on its maker",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a clear stop-loss before your next big bet: the signal that would make you pull back, written down while you're still calm.",
+    "meaning": "He invaded with more than 600,000 men, took Moscow and waited for a peace offer that never came. The retreat through winter, hunger and Cossack raids destroyed the Grande Armée; only a fraction came home.",
+    "text": "Russia 1812: success had dulled his sense of limits",
+    "type": "idea"
+   },
+   {
+    "apply": "When you give a key task to a deputy, state the objective and the deadline explicitly, not just the direction. Ambiguity is costly under pressure.",
+    "meaning": "He escaped Elba in 1815, retook France without a shot and gambled on beating the allies separately. Delays, divided command and Blücher's Prussians arriving on Wellington's flank ended it at Waterloo.",
+    "text": "The Hundred Days and Waterloo",
+    "type": "idea"
+   },
+   {
+    "apply": "When you read any strong biography, write down the author's thesis and the best counter-argument side by side.",
+    "meaning": "Roberts argues many of his wars were declared on him by coalitions, and that his reforms matter as much as his battles. Critics fault the book for underplaying the human cost and his restoration of slavery in the colonies. Read it as a case, not a verdict.",
+    "text": "Roberts' verdict: a flawed genius, not a mere tyrant",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1e3a",
+  "createdAt": 1795913573280,
+  "library": "history",
+  "order": 191,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Napoleon: A Life"
  }
 ]
