@@ -253,5 +253,90 @@
     "shelf": "risk",
     "source": "hourly",
     "title": "Thinking in Bets"
+  },
+  {
+    "id": "working-backwards-2026112903",
+    "title": "Working Backwards",
+    "author": "Colin Bryar & Bill Carr",
+    "color": "#2d4a12",
+    "library": "business",
+    "shelf": "operators",
+    "order": 199,
+    "source": "hourly",
+    "createdAt": 1795942372003,
+    "cards": [
+      {
+        "type": "idea",
+        "text": "Amazon runs on principles, not personality",
+        "meaning": "Bryar and Carr, both longtime Amazon executives, argue the company's results come from written Leadership Principles and repeatable processes rather than Bezos's genius alone. The principles are used daily: in hiring, reviews and debates.",
+        "apply": "Pick one value your team claims to hold and write down which recurring meeting or decision actually enforces it."
+      },
+      {
+        "type": "quote",
+        "text": "Good intentions don't work. Mechanisms do.",
+        "meaning": "A line of Jeff Bezos's the authors use to frame the book. Asking people to try harder fades; a mechanism is a tool plus adoption plus regular inspection, so the right behaviour happens without relying on willpower.",
+        "apply": "Find one recurring mistake on your team this week and replace the 'be more careful' reminder with a checklist or automated check."
+      },
+      {
+        "type": "idea",
+        "text": "Every hire gets a Bar Raiser with veto power",
+        "meaning": "Amazon's Bar Raiser is a trained interviewer from outside the hiring team who can block a candidate. It counters the urgency bias of managers desperate to fill seats, so each hire should be better than half the people already in the role.",
+        "apply": "On your next hire, add one interviewer with no stake in filling the role and ask them to judge against your strongest current performer."
+      },
+      {
+        "type": "idea",
+        "text": "Dependencies slow you down more than headcount speeds you up",
+        "meaning": "Amazon found that coordination between teams, not lack of people, was killing speed. Its answer was small 'two-pizza' teams with clear APIs between systems, so teams could ship without waiting on each other.",
+        "apply": "List the three hand-offs that most often delay your work and propose removing or owning one of them outright."
+      },
+      {
+        "type": "idea",
+        "text": "One leader, one job: single-threaded leadership",
+        "meaning": "Two-pizza teams helped, but Amazon learned the bigger lever was a single-threaded leader: one person fully dedicated to one initiative, with the team they need reporting to them. Part-time ownership leaves big bets drifting.",
+        "apply": "For your most important project, name the one person whose only job it is. If no one, raise it with your manager."
+      },
+      {
+        "type": "idea",
+        "text": "Narratives beat slide decks",
+        "meaning": "In 2004 Amazon's senior team stopped using PowerPoint in its meetings and switched to six-page narrative memos. Full sentences expose fuzzy logic that bullet points hide, and they carry far more information per minute.",
+        "apply": "Turn your next proposal into a two-page memo in full prose before making any slides, and see which gaps it reveals."
+      },
+      {
+        "type": "idea",
+        "text": "Start the meeting with silent reading",
+        "meaning": "Meetings at Amazon begin with everyone reading the memo in silence for about 20 minutes. That guarantees everyone has actually read it, puts busy executives on equal footing, and lets the discussion start at depth.",
+        "apply": "Send no pre-read for your next decision meeting; spend the first 10 minutes reading it together, then discuss."
+      },
+      {
+        "type": "idea",
+        "text": "Write the press release before you build",
+        "meaning": "Working Backwards means drafting a launch press release and FAQ (the PR/FAQ) before any code. If the release can't describe a clear customer benefit in plain words, the product idea isn't ready.",
+        "apply": "Before your next project kicks off, write a one-page mock announcement from the customer's point of view and test it on a colleague."
+      },
+      {
+        "type": "idea",
+        "text": "The FAQ is where weak ideas go to die",
+        "meaning": "The FAQ half of the PR/FAQ answers the hard questions: cost, feasibility, risks, why customers would switch. Most PR/FAQs never get approved, and the authors see that as cheap filtering, not failure.",
+        "apply": "List the five toughest questions an investment committee or boss would ask about your current idea and answer each in writing."
+      },
+      {
+        "type": "idea",
+        "text": "Manage the inputs you control, not the outputs you don't",
+        "meaning": "Revenue and profit are output metrics: you can't move them directly. Amazon's Weekly Business Review focuses on controllable input metrics like selection, price and in-stock rates, which drive outputs over time.",
+        "apply": "For one goal you own, write down two input metrics you can move this week and track them instead of the headline number."
+      },
+      {
+        "type": "idea",
+        "text": "Choosing the wrong input metric backfires",
+        "meaning": "Amazon first tracked the number of new product pages, so teams added items few people wanted. It switched to the share of page views where the item was in stock and ready to ship, which tracked what customers actually experienced.",
+        "apply": "Check one KPI you report: could someone hit it while making things worse for customers? If so, redefine it."
+      },
+      {
+        "type": "idea",
+        "text": "Separate new bets from the old business",
+        "meaning": "For Kindle and digital media, Bezos moved a senior leader, Steve Kessel, off the profitable physical media business to own digital full time. The new business would be starved if it had to compete for attention with the old one.",
+        "apply": "If you are incubating something new, give it its own owner, budget and metrics rather than a slot in an existing team's plan."
+      }
+    ]
   }
 ]
