@@ -933,5 +933,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "The Most Important Thing"
+ },
+ {
+  "id": "rubicon-2026112911",
+  "author": "Tom Holland",
+  "cards": [
+   {
+    "apply": "Name the ambition that drives your best people, and check that your incentives point it at the organisation's goals.",
+    "meaning": "Holland shows a Republic powered by competition: nobles fought for offices, honours and fame, and the state harnessed that ambition. The same drive that built Rome would later tear it apart once it escaped its limits.",
+    "text": "Rome's Republic ran on aristocratic hunger for glory.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one decision only you can make at work. Would a second sign-off or a term limit make it safer?",
+    "meaning": "Two consuls, one-year terms, and a ladder of offices kept any single man from ruling. Romans hated the idea of a king, and the whole system was designed to share and rotate power.",
+    "text": "Power was split and short-lived so no one became king.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a windfall arrives in your team or portfolio, ask who benefits and what tensions it might create.",
+    "meaning": "Plunder, provinces and slaves poured wealth into a few hands while ordinary citizens fell behind. Holland traces how this inequality fed resentment, populist politics and bitter feuds among the elite.",
+    "text": "Conquest made Rome rich, and riches strained the Republic.",
+    "type": "idea"
+   },
+   {
+    "apply": "Watch for the first time a norm is broken without consequence; that's usually when it starts breaking often.",
+    "meaning": "In 88 BC Sulla led his legions against the city, then later ruled as dictator and killed his enemies through proscriptions. Once one general had done it, the unthinkable became a precedent others could follow.",
+    "text": "Sulla broke the taboo by marching on Rome itself.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask who your people depend on for their rewards. Loyalty follows whoever pays it.",
+    "meaning": "As armies came to rely on their commanders for pay, loot and land on retirement, their loyalty shifted to the man rather than the Republic. Ambitious generals now had private armies.",
+    "text": "Soldiers grew loyal to their generals, not to the state.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review the 'special cases' in your processes. Which ones have quietly become the real rule?",
+    "meaning": "Pompey won command after command outside the normal limits, against pirates and then Mithridates, because he was useful. Each exception made sense at the time, yet together they wore away the constitution.",
+    "text": "Exceptions for talent slowly hollowed out the rules.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who in your industry holds influence through capital rather than title, and factor it into your analysis.",
+    "meaning": "Rome's richest man used loans, property deals and patronage to put powerful people in his debt. Holland shows how private wealth became a route to public influence in a Republic that had no defence against it.",
+    "text": "Crassus turned money into political power.",
+    "type": "idea"
+   },
+   {
+    "apply": "Strengthen your argument this week, but also ask what real leverage backs it up.",
+    "meaning": "A 'new man' from outside the old nobility, Cicero rose through oratory and law. As consul in 63 BC he crushed Catiline's conspiracy, but persuasion proved weak against men with armies.",
+    "text": "Cicero fought for the Republic with words, not legions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where decisions in your organisation are really made, in meetings or in side agreements.",
+    "meaning": "Around 60 BC Caesar, Pompey and Crassus joined in an informal alliance to get what each wanted. Real power had moved from the Senate's institutions to a deal among individuals.",
+    "text": "Three men carved up power in a private pact.",
+    "type": "idea"
+   },
+   {
+    "apply": "Track a rival's growing resources, not just their current position. Momentum changes the game.",
+    "meaning": "Caesar's conquest of Gaul made him rich and popular and bound his legions tightly to him. His enemies in Rome feared him more with every victory and sought to strip him of command.",
+    "text": "Gaul gave Caesar wealth, fame and a devoted army.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you corner a competitor or colleague, ask what you're leaving them except to fight.",
+    "meaning": "In 49 BC, ordered to give up his army, Caesar faced prosecution if he returned as a private citizen. He crossed the river with his troops, choosing civil war over political destruction.",
+    "text": "Crossing the Rubicon was a gamble to avoid ruin.",
+    "type": "idea"
+   },
+   {
+    "apply": "Fix the system, not just the person. Ask what conditions would let the same problem return.",
+    "meaning": "The assassins of 44 BC believed removing one man would restore liberty. Instead more civil wars followed and Caesar's heir, Octavian, became Augustus. Institutions only survive while the powerful accept their limits.",
+    "text": "Killing Caesar couldn't bring the Republic back.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1430",
+  "createdAt": 1795971196053,
+  "library": "history",
+  "order": 207,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Rubicon"
  }
 ]
