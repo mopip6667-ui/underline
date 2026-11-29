@@ -1704,5 +1704,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Napoleon: A Life"
+ },
+ {
+  "id": "the-quest-2026112820",
+  "title": "The Quest",
+  "author": "Daniel Yergin",
+  "color": "#3d2a14",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 192,
+  "source": "hourly",
+  "createdAt": 1795917179267,
+  "cards": [
+   {
+    "apply": "Pick one company you follow and map where its energy and key inputs come from. Note which single disruption would hurt margins most.",
+    "meaning": "Yergin argues that modern growth rests on reliable, affordable energy, and that disruptions to it reshape politics and markets. Wars, embargoes and blackouts show how quickly prosperity depends on supply nobody thinks about until it fails.",
+    "text": "Energy security is the hidden foundation of the global economy",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a resource producer, check the export route, not just the reserves. Ask who controls the pipeline, port or rail line.",
+    "meaning": "When the USSR fell, the Caspian and Russian fields opened to foreign capital, setting off a scramble over pipelines and politics. Yergin shows how geology, diplomacy and pipeline routes became one contest.",
+    "text": "The Soviet collapse reopened the world's oil map",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your largest dependency this week, whether a supplier, client or holding, and identify one alternative you could lean on if it failed.",
+    "meaning": "Winston Churchill said this in 1913 when switching the Royal Navy from coal to oil, and Yergin makes it the core principle of energy security. Relying on one supplier or route invites a crisis; diversification is resilience.",
+    "text": "Safety and certainty in oil lie in variety and variety alone.",
+    "type": "quote"
+   },
+   {
+    "apply": "When you see a 'peak' or 'shortage' forecast, ask what price and technology it assumes. Model a scenario where higher prices bring new supply.",
+    "meaning": "Peak-oil warnings have recurred since the 1880s, and each time new technology, higher prices and new regions expanded supply. Yergin argues resources are not a fixed stock but depend on price, technology and access.",
+    "text": "The world has 'run out of oil' many times before",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for an industry where two existing technologies are being combined. Ask what happens to incumbents' cost curves if it works at scale.",
+    "meaning": "George Mitchell spent years combining hydraulic fracturing with horizontal drilling in Texas's Barnett Shale before it paid off. The result turned the US from a looming gas importer into a giant producer.",
+    "text": "Shale gas came from stubborn tinkering, not a eureka moment",
+    "type": "idea"
+   },
+   {
+    "apply": "In any commodity model you build, split demand by region. Check whether your growth assumption rests on developed or emerging markets.",
+    "meaning": "For decades energy demand was driven by rich countries; Yergin shows China, India and other emerging economies taking over that role. Rising middle classes buying cars, appliances and air conditioning reshape every market.",
+    "text": "Demand has globalised: the growth now comes from emerging markets",
+    "type": "idea"
+   },
+   {
+    "apply": "If you cover utilities or real estate, check grid capacity and power prices in your key markets. Data centres and electrification are raising demand.",
+    "meaning": "From Edison and Samuel Insull's utility model to today's grids, Yergin traces how electricity became indispensable. Its reliability is assumed until it fails, as California's 2000–01 crisis showed when market design went wrong.",
+    "text": "Electricity is the silent backbone of modern life",
+    "type": "idea"
+   },
+   {
+    "apply": "When a sector is being deregulated or re-regulated, read the actual rules. Identify who carries price risk and whether they can pass it on.",
+    "meaning": "California's partial deregulation capped retail prices while leaving utilities exposed to volatile wholesale markets, inviting manipulation and blackouts. Yergin uses it to show that rules matter as much as resources.",
+    "text": "Badly designed markets can cause energy crises",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how one company you follow reports emissions and transition plans. Note which policy changes would most affect its valuation.",
+    "meaning": "Yergin traces the idea from Tyndall's 19th-century work on heat-trapping gases to Keeling's CO2 measurements and the Kyoto talks. Climate moved from scientific curiosity to a central force in energy investment.",
+    "text": "Climate science took over a century to reach the policy agenda",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare the unsubsidised cost of a renewable project with its subsidised economics. Ask how the investment case holds if support is withdrawn.",
+    "meaning": "Wind and solar struggled for decades before subsidies like Germany's feed-in tariffs and falling manufacturing costs scaled them. Yergin shows new energy sources take long, uneven paths to become mainstream.",
+    "text": "Renewables were reborn through policy, cost curves and persistence",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one recurring cost in your work or a portfolio company that efficiency could cut. Estimate the saving as if it were new revenue.",
+    "meaning": "Yergin calls conservation and efficiency a fuel in its own right alongside oil, gas, coal and nuclear. Using less energy per unit of output is often the cheapest, fastest new 'supply' available.",
+    "text": "Efficiency is the 'fifth fuel'",
+    "type": "idea"
+   },
+   {
+    "apply": "Trace one EV supply chain link, such as lithium, copper or charging, and ask which listed companies are most exposed to its growth.",
+    "meaning": "Early cars were often electric before gasoline won; Yergin shows batteries, biofuels and policy reopening that contest. The future vehicle mix will shape oil demand, metals markets and power grids at once.",
+    "text": "The car is going electric again, a century later",
+    "type": "idea"
+   }
+  ]
  }
 ]
