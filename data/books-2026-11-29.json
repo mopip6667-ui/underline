@@ -1273,5 +1273,90 @@
     "apply": "Pick one of these challenges and commit to it daily for 30 days, logging each day you do it."
    }
   ]
+ },
+ {
+  "id": "the-house-of-morgan-2026112915",
+  "title": "The House of Morgan",
+  "author": "Ron Chernow",
+  "color": "#4f1d1d",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 211,
+  "source": "hourly",
+  "createdAt": 1795985552042,
+  "cards": [
+   {
+    "apply": "Map where the capital sits and where the demand is in your sector. Note who earns the spread between them and why.",
+    "meaning": "The house began with George Peabody, an American banker in London who channelled British savings into American bonds. Junius Morgan joined him in 1854 and took over the firm, setting the pattern: capital-rich Europe financing a capital-hungry America.",
+    "text": "A London outpost built to sell America to Britain",
+    "type": "idea"
+   },
+   {
+    "apply": "Before recommending anything this week, ask: would I put my name on this if it went wrong? Drop one marginal call that fails that test.",
+    "meaning": "Chernow shows the early Morgans selling their judgment as much as money. Investors bought what Morgan underwrote because the name stood behind it, so guarding the firm's reputation mattered more than winning any single deal.",
+    "text": "Trust was the product; the capital followed it",
+    "type": "idea"
+   },
+   {
+    "apply": "On a distressed name you follow, ask who will control the restructuring and what they want. The answer often decides the recovery.",
+    "meaning": "Overbuilt, rate-cutting railroads kept going bust in the late 1800s. Pierpont Morgan reorganised them, cutting debt and installing voting trusts that gave his bank control of the board. Stability came at the price of enormous banker power.",
+    "text": "Morganization: bankers took the wheel of broken railroads",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one critical dependency your firm or portfolio has on a single counterparty. Write down your plan B.",
+    "meaning": "With Treasury gold reserves draining, President Cleveland turned to a Morgan-led syndicate that supplied gold and stemmed the outflow. It worked, but it showed how dependent the government had become on a private financier.",
+    "text": "In 1895 a private bank rescued the US gold standard",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a roll-up, separate value from real synergies versus value from reduced competition. Price each one separately.",
+    "meaning": "In 1901 Morgan bought out Andrew Carnegie and merged rival steelmakers into US Steel, the first billion-dollar corporation. Bankers were no longer just financing industry; they were designing its structure to end what Morgan saw as ruinous competition.",
+    "text": "US Steel: one deal remade a whole industry",
+    "type": "idea"
+   },
+   {
+    "apply": "In any crisis, the first job is triage: sort the solvent from the insolvent. Practise that sort on your watchlist today.",
+    "meaning": "As trust companies failed, the aging Morgan gathered bankers, judged which institutions were sound and organised the money to save them. The fact that one man had to do this pushed Congress toward creating the Federal Reserve in 1913.",
+    "text": "In the Panic of 1907, Morgan acted as the central bank",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next diligence, write one paragraph purely on management's track record and integrity before touching the numbers.",
+    "meaning": "In 1912 Congress probed the 'money trust' and its interlocking directorates. Morgan testified that he lent on a person's character before money or property. Critics heard naivety or cover for concentrated power; Chernow shows it was both creed and myth.",
+    "text": "Pujo hearings: Morgan said credit rests on character",
+    "type": "idea"
+   },
+   {
+    "apply": "Check where your biggest client or position is effectively a bet on one outcome. Size the downside if that outcome flips.",
+    "meaning": "Under Jack Morgan, the bank bought billions in American supplies for Britain and France and arranged huge war loans. It tied the firm's fortunes to an Allied victory and drew lasting suspicion that bankers had pulled America into the war.",
+    "text": "World War I made Morgan the Allies' purchasing agent",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one relationship that matters for your work in two years, not two weeks. Reach out this week with something useful, not a request.",
+    "meaning": "After the war, partners like Thomas Lamont worked hand in hand with governments, arranging loans such as those behind the Dawes Plan for Germany. The bank's power came from relationships with central banks and finance ministries, not just balance sheets.",
+    "text": "Partners became diplomats: the age of Thomas Lamont",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't assume a big buyer will defend your position. Check your exposures assuming no one steps in.",
+    "meaning": "On Black Thursday, bankers met at Morgan's offices and sent Richard Whitney to bid conspicuously for US Steel. The rally lasted days. Unlike 1907, a market of millions of small investors was too big for one bank to steady.",
+    "text": "The 1929 crash proved even Morgan couldn't hold a market",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one conflict of interest in your own workflow, like a personal holding or a related client. Disclose or fix it now.",
+    "meaning": "The Pecora hearings exposed 'preferred lists' of insiders offered shares below market and partners who paid no income tax. The 1933 Glass-Steagall Act then forced a choice: J.P. Morgan kept deposit banking, and partners left to form Morgan Stanley in 1935.",
+    "text": "Glass-Steagall split the house in two",
+    "type": "idea"
+   },
+   {
+    "apply": "List your top five relationships. For each, note whether it rests on trust or just the last transaction, and strengthen one.",
+    "meaning": "Chernow's last era shows gentlemanly, exclusive client ties giving way to competitive, transaction-driven banking. When Morgan Stanley advised Inco's 1974 hostile bid for ESB, it signalled that even elite banks would now fight for fees.",
+    "text": "The Casino Age: deals replaced relationships",
+    "type": "idea"
+   }
+  ]
  }
 ]
