@@ -1528,5 +1528,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "Peak"
+ },
+ {
+  "id": "the-innovators-2026112918",
+  "author": "Walter Isaacson",
+  "cards": [
+   {
+    "apply": "List the people your next big project depends on. Pair yourself with someone whose strengths are the opposite of yours.",
+    "meaning": "Isaacson's central argument: the digital revolution came from collaborations. Visionaries paired with engineers, and groups that mixed skills, beat solitary inventors who worked alone.",
+    "text": "Innovation is a team sport, not a lone-genius act",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your core tool or dataset could do beyond its obvious use. Write down one unconventional application.",
+    "meaning": "In her 1843 notes on Babbage's Analytical Engine, Lovelace imagined machines handling any symbols, even music. She called her blend of art and math 'poetical science'.",
+    "text": "Ada Lovelace saw a computer as more than a calculator",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one idea you've sat on and define the smallest version you could actually finish and show someone this week.",
+    "meaning": "John Atanasoff built an early electronic computer in Iowa, but it never fully worked. Mauchly and Eckert's ENIAC team shipped a working machine and shaped the field.",
+    "text": "Vision without execution fades into footnotes",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice the unglamorous work that makes your team's output usable. Credit it publicly and learn how it's done.",
+    "meaning": "The first programmers of ENIAC were six women, and Grace Hopper pioneered compilers. Their work turning machines into usable tools was long overlooked but essential.",
+    "text": "Software mattered as much as hardware from the start",
+    "type": "idea"
+   },
+   {
+    "apply": "Sit in on a meeting outside your function. Bring back one practical constraint or insight to your own work.",
+    "meaning": "Bell Labs produced the transistor in 1947 by mixing physicists, materials experts and engineers. Constant contact between theory and practice turned ideas into devices.",
+    "text": "Put theorists and engineers under one roof",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a trusted colleague one honest question: what do I do that makes good people less willing to work with me?",
+    "meaning": "William Shockley co-invented the transistor, but his paranoid management drove eight of his best people out. They founded Fairchild Semiconductor, seeding Silicon Valley.",
+    "text": "A brilliant leader can still wreck a team",
+    "type": "idea"
+   },
+   {
+    "apply": "Before treating an idea as unique, search for who else is working on it. Decide where you can move faster or differently.",
+    "meaning": "Jack Kilby at Texas Instruments and Robert Noyce at Fairchild each developed the integrated circuit around 1958–59. When the time is ripe, ideas arise in several places at once.",
+    "text": "Big ideas are often invented twice",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your team against these three roles. If one is missing, name who could fill it or how you'll cover it.",
+    "meaning": "Intel combined Noyce's charisma, Gordon Moore's technical foresight and Andy Grove's operational rigour. The trio, plus a flat culture, made the firm durable.",
+    "text": "Great companies blend visionary, technologist and executor",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a sector, trace who funded the early research. Public money often explains where private profits later appear.",
+    "meaning": "ARPA funded the ARPANET, universities built it, and firms like BBN engineered it. Licklider's vision, packet switching and Cerf and Kahn's TCP/IP made it work.",
+    "text": "The internet grew from a triangle of government, academia and industry",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at what enthusiasts in your field are tinkering with on weekends. It may be tomorrow's mainstream product.",
+    "meaning": "The Altair kit, the Homebrew Computer Club and Gates and Allen's BASIC for the Altair turned computers from institutional machines into tools for individuals.",
+    "text": "Hobbyists and hackers made computing personal",
+    "type": "idea"
+   },
+   {
+    "apply": "For one business you follow, ask whether its moat is ownership or community. Note how each could be disrupted.",
+    "meaning": "Gates built a fortune licensing proprietary software, while Linux and Wikipedia showed crowds sharing freely could build world-class products. The models compete and coexist.",
+    "text": "Open and closed models can both win",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one repetitive task and hand the grunt work to software, keeping the judgement calls for yourself.",
+    "meaning": "Isaacson closes with Licklider's idea of human-computer symbiosis over machines replacing people. The best results come where human creativity and machine power combine.",
+    "text": "Humans plus machines beat either one alone",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b3a0e",
+  "createdAt": 1795996415878,
+  "library": "finance",
+  "order": 214,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "The Innovators"
  }
 ]
