@@ -763,5 +763,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "The Great Arab Conquests"
+ },
+ {
+  "id": "seeking-wisdom-2026112909",
+  "author": "Peter Bevelin",
+  "cards": [
+   {
+    "apply": "Before your next big decision this week, write down the three mistakes you are most likely to make on it.",
+    "meaning": "Bevelin's aim is to avoid stupidity rather than chase brilliance. Drawing on Darwin, Munger, Feynman and Buffett, he argues that studying common errors is the quickest path to better judgment.",
+    "text": "Better thinking starts with knowing how minds fail",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one snap judgment you make this week and ask whether it fits today's situation or an instinct.",
+    "meaning": "Evolution shaped the mind for a small-group world where fast, rough answers kept us alive. Those same shortcuts misfire in markets, organisations and modern risks.",
+    "text": "Our brains were built for survival, not truth",
+    "type": "idea"
+   },
+   {
+    "apply": "Map how the other side is paid in a deal you are working on, and adjust how much you trust their advice.",
+    "meaning": "Following Munger, Bevelin puts reward and punishment at the top of the list of what drives action. People respond to what they are paid for, often without seeing their own bias.",
+    "text": "Incentives explain more behaviour than people admit",
+    "type": "idea"
+   },
+   {
+    "apply": "When a consensus forms quickly in a meeting, ask who has actually checked the facts independently.",
+    "meaning": "Social proof makes us follow what others do, most strongly under uncertainty or stress. Bevelin shows how it fuels bubbles, groupthink and bystanders who do nothing.",
+    "text": "We copy the crowd, especially when unsure",
+    "type": "idea"
+   },
+   {
+    "apply": "Before reacting to a dramatic headline about a holding or market, look up the long-run base rate first.",
+    "meaning": "We judge things relative to what sits beside them, and we overweight what is recent, vivid or emotional. Base rates and dull statistics get ignored.",
+    "text": "Contrast and vivid stories distort what we judge",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a past mistake and list every bias that pushed in the same direction, not just the main one.",
+    "meaning": "Bevelin stresses Munger's point that the worst errors come from several tendencies reinforcing one another, like incentives plus social proof plus commitment. The combination is far stronger than any one.",
+    "text": "Misjudgments compound when several biases act together",
+    "type": "idea"
+   },
+   {
+    "apply": "For a policy or process change you plan, write down what happens next, and then what happens after that.",
+    "meaning": "The book's physics section asks us to trace second- and third-order effects. Changing one part of a system shifts others, often in ways that defeat the original goal.",
+    "text": "Think in systems: every action has further consequences",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a growth plan by asking which costs or risks grow faster than revenue as volume rises.",
+    "meaning": "Size alters behaviour in nature and business alike. Advantages and problems that are trivial at one scale can dominate at another, so linear extrapolation misleads.",
+    "text": "Scale changes everything; what works small may break big",
+    "type": "idea"
+   },
+   {
+    "apply": "Estimate how often a rare failure would hit you over ten years of repeating the same bet or process.",
+    "meaning": "Bevelin explains how a risk that looks tiny per event becomes near-certain over enough repetitions. Many disasters come from ignoring the combined odds of long chains.",
+    "text": "Small probabilities add up over many tries",
+    "type": "idea"
+   },
+   {
+    "apply": "When pitched a success story, ask for the full sample, including the deals or firms that did not work.",
+    "meaning": "Anecdotes, small samples and survivors give a skewed picture. Bevelin urges asking what the full set of cases, including the failures we never hear about, would show.",
+    "text": "Evidence from a few vivid cases is unreliable",
+    "type": "idea"
+   },
+   {
+    "apply": "For your top goal this quarter, list five ways to ruin it, and remove one of them this week.",
+    "meaning": "Borrowing Jacobi via Munger, Bevelin recommends working backwards from the outcome you fear. It is often easier to see how to fail than how to succeed.",
+    "text": "Invert: ask what would guarantee failure, then avoid it",
+    "type": "idea"
+   },
+   {
+    "apply": "Write three yes/no screening questions for new opportunities and apply them before spending time on any.",
+    "meaning": "Bevelin closes with practical rules: know your circle of competence, focus on what is knowable and important, and say no to the rest. Good filters save time and prevent errors.",
+    "text": "Use simple filters to decide what to ignore",
+    "type": "idea"
+   }
+  ],
+  "color": "#2c2a4a",
+  "createdAt": 1795964004461,
+  "library": "psych",
+  "order": 205,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Seeking Wisdom"
  }
 ]
