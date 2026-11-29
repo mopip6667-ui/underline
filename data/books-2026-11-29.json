@@ -423,5 +423,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "The Willpower Instinct"
+ },
+ {
+  "id": "being-mortal-2026112905",
+  "author": "Atul Gawande",
+  "cards": [
+   {
+    "apply": "Find one project you are keeping alive only because stopping feels like failure. Write down what 'success' would honestly look like now.",
+    "meaning": "Gawande admits medical school taught him almost nothing about aging or dying. Doctors are trained to treat problems, so when a problem can't be fixed they keep treating anyway, often at the cost of what the patient actually wants.",
+    "text": "Medicine trained doctors to fix, not to face mortality",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask an older relative about their medications and any recent falls. Small fixes such as removing a loose rug can protect years of independence.",
+    "meaning": "Bodies decline through slow accumulation: teeth, bones, balance, memory. Gawande shows how geriatricians catch small things like feet, medications and falls that keep people independent, yet the specialty is shrinking and poorly paid.",
+    "text": "Aging is gradual wear across many systems, not one disease",
+    "type": "idea"
+   },
+   {
+    "apply": "In your own work, look for a cheap preventive task nobody gets credit for. Price what failure would cost and make the case for funding it.",
+    "meaning": "He describes a Minnesota study in which elderly patients seen by a geriatric team became disabled and depressed less often than those in usual care, at no extra cost. The system still underpays this unglamorous, preventive work.",
+    "text": "Specialist geriatric care cut disability without costing more",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit a process you own for rules that protect the institution rather than the user. Remove or relax one this week.",
+    "meaning": "Modern nursing homes grew out of hospitals and poorhouses, so they optimise for schedules, safety and liability. Residents lose privacy and control over when they eat, sleep or go out, and many feel imprisoned rather than cared for.",
+    "text": "Nursing homes were built for safety, not for living",
+    "type": "idea"
+   },
+   {
+    "apply": "Give someone you manage real ownership of one decision, including the right to get it wrong, instead of approving every step.",
+    "meaning": "Keren Brown Wilson built assisted living around her mother's wish for a door that locks, her own kitchen and her own choices. Gawande argues that people want to remain authors of their lives even when that carries some risk.",
+    "text": "Autonomy matters more than risk to most people",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one thing to your routine you are responsible for beyond yourself: mentoring a junior, a volunteer role, even a garden.",
+    "meaning": "Bill Thomas filled a New York nursing home with dogs, cats, birds, plants and visiting children. Residents who had given up began caring for something, and Gawande reports that medication use and deaths both fell.",
+    "text": "Life needs reasons to live, even late in life",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence naming the cause your work serves beyond your paycheck. Share it with your team and see if it lands.",
+    "meaning": "Drawing on philosopher Josiah Royce, Gawande argues that loyalty to something larger than the self, such as family, community or an ideal, gives life meaning. That need does not fade as the body weakens.",
+    "text": "People need a cause beyond themselves",
+    "type": "idea"
+   },
+   {
+    "apply": "Imagine this were your last year in your current role. List what you would stop doing and do that one thing first.",
+    "meaning": "Psychologist Laura Carstensen found that when people sense limited time, at any age, they focus on everyday pleasures and closest relationships rather than achievement. Priorities follow perceived time, not age itself.",
+    "text": "Shrinking time horizons change what we value",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding another fix to a failing plan, ask what you are giving up to try it. Make that trade-off explicit to the decision-maker.",
+    "meaning": "Through patients like Sara Monopoli, a young mother with terminal lung cancer, Gawande shows doctors and families reaching for one more therapy. The hope feels kind, but it can cost the comfort and presence the person most wanted.",
+    "text": "Endless treatment can steal the time that remains",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next client meeting, ask about goals before presenting options. Then recommend one option and say why it fits them.",
+    "meaning": "Gawande contrasts the paternalistic doctor who decides and the informative one who recites options. Better is the interpretive role: learn what matters to the person, then help them choose the path that serves it.",
+    "text": "Be an interpretive doctor: help people decide, don't dictate",
+    "type": "idea"
+   },
+   {
+    "apply": "Use these questions before a big decision with a partner or client. Write down the trade-offs they will and won't accept.",
+    "meaning": "Palliative experts taught him key questions: what do you understand about your situation, what are your fears, what are your goals, what would you sacrifice and what not. Studies he cites found such talks reduced suffering without shortening life.",
+    "text": "Ask: what are your fears, goals and trade-offs?",
+    "type": "idea"
+   },
+   {
+    "apply": "Have the 'what matters most to you' conversation with a parent or loved one this month, before a crisis forces it.",
+    "meaning": "Watching his father decline, Gawande concludes that our job is not to guarantee health and survival but to enable well-being. Since endings shape how a whole life is remembered, the last chapter deserves as much care as any other.",
+    "text": "The aim is a good life all the way to the end",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3f4f",
+  "createdAt": 1795949547827,
+  "library": "finance",
+  "order": 201,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Being Mortal"
  }
 ]
