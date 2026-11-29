@@ -508,5 +508,90 @@
   "shelf": "healthcare",
   "source": "hourly",
   "title": "Being Mortal"
+ },
+ {
+  "author": "Herodotus",
+  "cards": [
+   {
+    "apply": "Before your next project post-mortem, write one line on why it happened, not just what happened. Causes are what the team can reuse.",
+    "meaning": "Herodotus opens by saying why he wrote: to keep great deeds from being forgotten and to explain why Greeks and Persians went to war. It is one of the first works to ask for causes, not just to list events.",
+    "text": "to the end that neither the deeds of men may be forgotten by lapse of time",
+    "type": "quote"
+   },
+   {
+    "apply": "Look at your best-performing position or project. Ask what would have to go wrong for it to end badly, and size your bet as if that could happen.",
+    "meaning": "Solon tells the rich king Croesus that wealth today proves nothing; only a whole life can be judged. Croesus dismisses him, then loses his kingdom to Cyrus. A good run says little until the full story is in.",
+    "text": "before he comes to his end it is well to hold back and not to call him yet happy but only fortunate",
+    "type": "quote"
+   },
+   {
+    "apply": "When a forecast supports what you already want to do, write down the reading that would hurt you most before acting on it.",
+    "meaning": "Delphi told Croesus that if he attacked Persia he would destroy a great empire. He did: his own. Herodotus shows how a vague forecast becomes a disaster once hope fills in the details.",
+    "text": "Croesus heard what he wanted from the oracle",
+    "type": "idea"
+   },
+   {
+    "apply": "Before escalating a dispute with a client or colleague, list what each side loses if it drags on. Often the cheapest win is the fight you skip.",
+    "meaning": "Croesus, now a captive, explains to Cyrus why no sane person chooses war. Herodotus gives the line to a man who learned it by losing everything, which is why it lands so hard.",
+    "text": "in peace the sons bury their fathers, but in war the fathers bury their sons",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one 'obvious' practice in your team or market and ask how a firm in another country does it. Treat your default as a choice, not a law.",
+    "meaning": "Darius asks Greeks who burn their dead and Indians who eat theirs what it would take to swap customs; both are horrified. Herodotus agrees with Pindar that custom is king over every people.",
+    "text": "thus all think that their own customs are by far the best",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next memo, label each key claim: confirmed, reported, or your estimate. Readers trust you more when they can see the difference.",
+    "meaning": "Herodotus often gives two or three versions of a story and says which he finds unlikely. Later he states that he must report what is said but need not believe it all. He separates the source from the claim.",
+    "text": "Report what you heard, and say when you doubt it",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time your team picks how to decide something, name the options out loud: consensus, a small group, or one owner. Then choose on purpose.",
+    "meaning": "After the Magian usurper is killed, Persian nobles debate rule by the many, the few, or one man. Darius wins with the case for monarchy. It is one of the earliest recorded arguments about forms of government.",
+    "text": "Three ways to rule, argued before a king was chosen",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one recent decision that turned out badly. Was the reasoning wrong, or just the luck? Change your process only if it was the reasoning.",
+    "meaning": "Artabanus warns Xerxes against invading Greece: a sound plan stays sound even if luck goes against it, and a bad plan that gets lucky was still bad. Judge decisions by their reasoning, not only their results.",
+    "text": "the counsel which has been taken is no less good, though it has been defeated by fortune",
+    "type": "quote"
+   },
+   {
+    "apply": "Write down the two or three rules your team actually lives by. If they only hold when the boss is watching, they are not rules yet.",
+    "meaning": "The exiled Spartan king Demaratus tells Xerxes why a few free Greeks will stand and fight. Men ruled by a law they accept hold firmer than men driven by a king's whip.",
+    "text": "over them is set Law as a master, whom they fear much more even than thy people fear thee",
+    "type": "quote"
+   },
+   {
+    "apply": "Find the 'mountain path' around your strongest advantage, the one way a rival could skip your moat, and decide this week how you would guard it.",
+    "meaning": "At Thermopylae the Greeks chose a pass so narrow that Persian numbers counted for little. A local man named Ephialtes then led the Persians by a mountain path to their rear, and Leonidas stayed to fight to the end.",
+    "text": "A narrow pass held, until someone showed the path around",
+    "type": "idea"
+   },
+   {
+    "apply": "When guidance is ambiguous, list two or three readings and pick the one that gives you the most options, not the most comfortable one.",
+    "meaning": "Delphi told Athens a wooden wall would save it. Some thought it meant the old palisade on the Acropolis; Themistocles argued it meant the ships. Athens left the city, fought at Salamis, and won.",
+    "text": "Themistocles read the 'wooden wall' as the fleet",
+    "type": "idea"
+   },
+   {
+    "apply": "If you see a problem coming at work, tell the person who can act on it this week, in writing, with one proposed fix.",
+    "meaning": "A Persian at a feast before Plataea says he foresees defeat but must march anyway. Herodotus closes his story with many such moments: insight is worth little without the power or nerve to act on it.",
+    "text": "the most hateful grief of all human griefs is this, to have knowledge of the truth but no power over the event",
+    "type": "quote"
+   }
+  ],
+  "color": "#5a3416",
+  "createdAt": 1795953231584,
+  "library": "mind",
+  "order": 202,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "The Histories",
+  "id": "the-histories-2026112906"
  }
 ]
