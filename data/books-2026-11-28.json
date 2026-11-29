@@ -1789,5 +1789,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "extreme-ownership-2026112821",
+  "author": "Jocko Willink & Leif Babin",
+  "cards": [
+   {
+    "apply": "Next time something on your team slips, open the review by naming what you could have done differently before anyone else speaks.",
+    "meaning": "After a friendly-fire incident in Ramadi, Willink told his commanders the fault was his alone, not his men's. Taking full ownership, rather than spreading blame, is what earned him trust and let the team fix what went wrong.",
+    "text": "Leaders own everything in their world, no exceptions",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your weakest-performing project and ask what you, not the team, have allowed to slide.",
+    "meaning": "In a SEAL training race, the last-place boat crew swapped leaders with the winning crew and nearly won the next round. The same people performed differently because the standard set at the top changed.",
+    "text": "There are no bad teams, only bad leaders.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one recurring sloppy habit on your team (late models, unchecked numbers) and stop accepting it this week.",
+    "meaning": "A leader who accepts substandard work has just made that the new standard, whatever the memo says. Performance drifts toward whatever passes without comment.",
+    "text": "Standards are set by what you tolerate, not what you say",
+    "type": "idea"
+   },
+   {
+    "apply": "If a directive from above makes no sense to you, ask your manager for the reasoning before passing it down.",
+    "meaning": "When Willink doubted an order to fight alongside Iraqi troops, he asked why until he understood it. A leader who can't explain the why to himself will never get buy-in from the team.",
+    "text": "You must believe in the mission before you can sell it",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, invite someone to poke holes in your plan and respond only with questions.",
+    "meaning": "Ego makes leaders defend bad plans, resent feedback and dismiss others' ideas. The authors argue confidence is fine, but needing to be right is what wrecks teams and careers.",
+    "text": "Ego blinds you to problems and to better plans",
+    "type": "idea"
+   },
+   {
+    "apply": "Call the colleague in the team you clash with most and ask what you could do to make their job easier.",
+    "meaning": "In combat, one unit covers while the other moves; neither can advance alone. Inside a company, departments that compete with each other forget the real enemy is outside.",
+    "text": "Cover and Move: teams win together or lose together",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite your current project plan so its goal and next steps fit in three sentences, and share it.",
+    "meaning": "Complex plans fail under stress because people can't remember or adapt them. If the most junior member can't explain the plan, it's too complicated.",
+    "text": "Keep plans simple enough for everyone to repeat",
+    "type": "idea"
+   },
+   {
+    "apply": "When your inbox overwhelms you, write down the single most important problem and clear it before touching anything else.",
+    "meaning": "When many crises hit at once, Willink's rule was to relax, look around, pick the highest priority, and attack it. Trying to fix everything at once means fixing nothing.",
+    "text": "Under pressure, prioritise and execute one problem at a time",
+    "type": "idea"
+   },
+   {
+    "apply": "Tell one direct report the goal and boundaries of a task, then let them decide how to do it without checking in.",
+    "meaning": "No leader can manage more than a handful of people directly. Junior leaders need to know the commander's intent well enough to make calls without asking permission.",
+    "text": "Decentralised command: teams act on intent, not orders",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next deal or launch, list the top three things that could go wrong and who handles each.",
+    "meaning": "Good mission planning names the likely risks, the ones you can control, and how you'll respond. The brief should leave everyone clear on the mission and their part in it.",
+    "text": "Plan for what can go wrong, then brief it clearly",
+    "type": "idea"
+   },
+   {
+    "apply": "Send your manager a short update on a risk they may not see, with your recommended response.",
+    "meaning": "When senior leaders make decisions you dislike, it usually means they lack context you could have given them. Leading up the chain means pushing information and solutions, not complaints.",
+    "text": "Lead up: if your boss lacks information, that's on you",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one routine (a set start time, a checklist for reviews) and stick to it every day this week.",
+    "meaning": "Willink's closing point: early mornings, rigorous standards and tight procedures don't restrict a team, they give it room to act fast and flexibly. Decisiveness under uncertainty depends on that discipline.",
+    "text": "Discipline equals freedom.",
+    "type": "quote"
+   }
+  ],
+  "color": "#1f3d2b",
+  "createdAt": 1795920789871,
+  "library": "history",
+  "order": 193,
+  "shelf": "warrior",
+  "source": "hourly",
+  "title": "Extreme Ownership"
  }
 ]
