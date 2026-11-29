@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-29",
-  "files": [
-    "books-core.json",
-    "books-2026-11-23.json",
-    "books-parrish.json",
-    "books-persuasion.json",
-    "books-2026-11-25.json",
-    "books-2026-11-26.json",
-    "books-2026-11-27.json",
-    "books-2026-11-28.json",
-    "books-2026-11-29.json"
-  ]
+ "updated": "2026-11-29",
+ "files": [
+  "books-core.json",
+  "books-2026-11-23.json",
+  "books-parrish.json",
+  "books-persuasion.json",
+  "books-2026-11-25.json",
+  "books-2026-11-26.json",
+  "books-2026-11-27.json",
+  "books-2026-11-28.json",
+  "books-2026-11-29.json"
+ ]
 }

@@ -593,5 +593,90 @@
   "source": "hourly",
   "title": "The Histories",
   "id": "the-histories-2026112906"
+ },
+ {
+  "id": "on-the-origin-of-species-2026112907",
+  "title": "On the Origin of Species",
+  "author": "Charles Darwin",
+  "color": "#3b3a10",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 203,
+  "source": "hourly",
+  "createdAt": 1795956822007,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Breeders already prove that species can be reshaped.",
+    "meaning": "Darwin opens not with exotic islands but with pigeons, cattle and crops. Breeders, by keeping slight useful differences generation after generation, had transformed domestic forms, showing that variation is real, inheritable and can pile up.",
+    "apply": "Pick one process you run. List the small tweaks that stuck over the past year and see how far they have carried it."
+   },
+   {
+    "type": "quote",
+    "text": "“Nature gives successive variations; man adds them up in certain directions useful to him.”",
+    "meaning": "This is Darwin's description of artificial selection. Variation supplies raw material; selection supplies direction. The insight he builds on is that nothing about this needs foresight in the variations themselves.",
+    "apply": "Separate ideas from filters on your team: are you short of new options, or short of a disciplined way to keep the good ones?"
+   },
+   {
+    "type": "idea",
+    "text": "Wild species vary too, and varieties blur into species.",
+    "meaning": "Naturalists couldn't agree where a variety ended and a species began. Darwin treats that confusion as evidence: well-marked varieties are species in the making, and the boundary is a matter of degree.",
+    "apply": "When categories in your work keep getting argued over, ask whether the thing is really a spectrum and model it that way."
+   },
+   {
+    "type": "quote",
+    "text": "“More individuals are born than can possibly survive.”",
+    "meaning": "Borrowing from Malthus, Darwin notes that every species reproduces faster than resources allow. So most offspring die, and which ones survive is not random noise but the engine of change.",
+    "apply": "In any crowded market, assume most entrants fail. Ask what specific trait would make your product one of the survivors."
+   },
+   {
+    "type": "idea",
+    "text": "The struggle is mostly hidden webs of dependence, not open combat.",
+    "meaning": "Darwin's ‘struggle for existence’ includes a plant against drought and seeds competing for ground. His examples show long chains: cats affect mice, mice affect bumble-bee nests, bees affect clover. Small links decide outcomes.",
+    "apply": "Map the second-order dependencies of one investment or client: whose problem upstream could quietly become yours?"
+   },
+   {
+    "type": "idea",
+    "text": "Natural selection keeps useful variations and discards harmful ones.",
+    "meaning": "Any slight variation that helps an organism survive and reproduce tends to be passed on; harmful ones are weeded out. Over vast time this unconscious filter does what breeders do, but more thoroughly. Later editions also use Spencer's phrase ‘survival of the fittest’.",
+    "apply": "Build a cheap feedback loop: test small variations of a pitch or process, measure, and keep only what demonstrably works."
+   },
+   {
+    "type": "quote",
+    "text": "“A grain in the balance may determine which individuals shall live and which shall die.”",
+    "meaning": "Darwin stresses how tiny the edges can be. A marginal advantage, compounded across many generations and individuals, is enough to reshape a population.",
+    "apply": "Find one 1% improvement in a recurring task—turnaround time, model accuracy—and commit to it for the next quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Divergence pays: varied descendants fill more niches.",
+    "meaning": "Darwin argues that the more descendants differ in structure and habits, the more places in nature they can occupy, so selection favours divergence. Intermediate forms get squeezed out, which is why distinct species emerge.",
+    "apply": "Look at where your firm competes head-to-head with lookalikes. Is there an adjacent niche where being different beats being better?"
+   },
+   {
+    "type": "quote",
+    "text": "“…so by generation I believe it has been with the great Tree of Life…”",
+    "meaning": "Darwin pictures all life as one branching tree: living species are the green buds, extinct ones the dead branches buried in the crust of the earth. Classification reflects real descent, not an abstract plan.",
+    "apply": "Sketch the ‘family tree’ of your industry's business models. Which branches died, and why did the survivors branch off?"
+   },
+   {
+    "type": "idea",
+    "text": "He confronts his theory's hardest objections head-on.",
+    "meaning": "Darwin devotes whole chapters to difficulties: organs as complex as the eye, instincts, sterile hybrids. His answer to the eye is a series of gradations, each useful to its owner. Facing objections openly made the book far more persuasive.",
+    "apply": "Before your next recommendation, write the three strongest objections yourself and answer them in the memo."
+   },
+   {
+    "type": "idea",
+    "text": "The fossil record is a few torn pages, not the full book.",
+    "meaning": "Critics asked where the intermediate forms were. Darwin replies that fossilisation is rare and the record ‘extremely imperfect and intermittent’, so gaps are expected. Geography, embryos and rudimentary organs supply the missing evidence instead.",
+    "apply": "When data is sparse, say so and look for independent lines of evidence that point the same way, rather than over-reading the gaps."
+   },
+   {
+    "type": "quote",
+    "text": "“There is grandeur in this view of life…”",
+    "meaning": "The famous closing passage: from simple beginnings, ‘endless forms most beautiful and most wonderful’ have evolved. Darwin ends not with bleakness but with wonder at what a simple law, given time, can produce.",
+    "apply": "Take one simple rule you follow consistently—saving, reading, reviewing—and project what it compounds into over ten years."
+   }
+  ]
  }
 ]
