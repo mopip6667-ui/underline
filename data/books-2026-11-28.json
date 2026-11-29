@@ -1874,5 +1874,90 @@
   "shelf": "warrior",
   "source": "hourly",
   "title": "Extreme Ownership"
+ },
+ {
+  "id": "setting-the-table-2026112822",
+  "author": "Danny Meyer",
+  "cards": [
+   {
+    "apply": "Pick one client interaction this week and ask afterwards how they felt, not just whether the deliverable was correct.",
+    "meaning": "Meyer separates the technical delivery of a product (service) from how the recipient feels about it (hospitality). Plenty of businesses get the food right; the ones people love make guests feel someone is on their side.",
+    "text": "Service is what you deliver; hospitality is how it feels",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one teammate what single obstacle makes their job harder, and remove it before Friday.",
+    "meaning": "His 'enlightened hospitality' ranks stakeholders: employees, then guests, the community, suppliers and finally investors. Happy, engaged staff create the guest experience, and that in turn is what produces returns for investors.",
+    "text": "Put employees first, guests second",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a consumer company, check employee turnover and reviews alongside margins; they often lead the numbers.",
+    "meaning": "Meyer argues putting investors fifth is not anti-shareholder. Profits follow when the first four groups are well served, so the order is a strategy for durable returns, not charity.",
+    "text": "Investors win last, but they still win",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next interview, add one question that tests curiosity or empathy, not just competence.",
+    "meaning": "He says a great hire is 49% technical skill and 51% emotional skill: kindness and optimism, curiosity, work ethic, empathy, self-awareness and integrity. Technique can be taught; warmth and judgment mostly can't.",
+    "text": "Hire for the 51 percent: emotional skills",
+    "type": "idea"
+   },
+   {
+    "apply": "The next time you're about to say 'that's not possible', offer the closest thing you can do instead.",
+    "meaning": "Staff can act as gatekeepers who enforce rules and say no, or as agents who look for a way to get the guest what they want. Meyer trains for the second, so policies serve people rather than block them.",
+    "text": "Be an agent, not a gatekeeper",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one standard your team has let drift and give quick, calm feedback each time you see it this week.",
+    "meaning": "Meyer compares standards to salt and pepper shakers that guests keep nudging off centre; a leader's job is to keep re-centring them. Excellence slips by inches, so it needs steady correction rather than occasional crackdowns.",
+    "text": "Constant, gentle pressure keeps standards high",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit one recent mistake with a client and close the loop with a follow-up or a small extra gesture.",
+    "meaning": "A guest's story is shaped most by how it ends. When something goes wrong, a generous recovery can leave people more loyal than if nothing had gone wrong at all.",
+    "text": "Mistakes are a chance to write a great last chapter",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you own a mistake, say it plainly, fix it, and add one thing the person didn't expect.",
+    "meaning": "Meyer's recovery method is a series of A's: be aware of the problem, acknowledge it, apologise sincerely, take action to fix it, then add some additional generosity. Skipping straight to excuses wastes the chance to recover.",
+    "text": "Fix errors with awareness, apology and generosity",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short note on each key client or colleague and use one detail in your next conversation.",
+    "meaning": "His teams gather small details about guests, such as an anniversary, a favourite table or a past complaint, and connect them to personalise the next visit. Remembering people is a competitive edge you can't copy easily.",
+    "text": "Always be collecting dots about people",
+    "type": "idea"
+   },
+   {
+    "apply": "Before expanding a product or team, write down what makes the original work and what must stay the same.",
+    "meaning": "Meyer opened Union Square Cafe in 1985, then Gramercy Tavern, Eleven Madison Park and others, each with a distinct feel. He grew by building separate identities rather than copying one format.",
+    "text": "Context matters: each business needs its own soul",
+    "type": "idea"
+   },
+   {
+    "apply": "Test your next idea with the cheapest version that real customers can use, then decide whether to scale.",
+    "meaning": "Shake Shack grew out of a hot dog cart for an art project in Madison Square Park, opening as a permanent kiosk in 2004. Small, low-cost experiments let him test demand before committing serious capital.",
+    "text": "A hot dog cart became Shake Shack",
+    "type": "idea"
+   },
+   {
+    "apply": "Before taking on a new project, name who will protect quality on your existing ones while you're away.",
+    "meaning": "Meyer admits some expansions stretched his attention and hurt quality. His lesson is that culture is carried by people, so growth must wait until trusted leaders can carry it to the new place.",
+    "text": "Grow only as fast as your culture can travel",
+    "type": "idea"
+   }
+  ],
+  "color": "#5c1a24",
+  "createdAt": 1795924399506,
+  "library": "finance",
+  "order": 194,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "Setting the Table"
  }
 ]
