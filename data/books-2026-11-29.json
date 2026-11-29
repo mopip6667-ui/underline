@@ -1443,5 +1443,90 @@
   "shelf": "stoicism",
   "source": "hourly",
   "title": "Discourses"
+ },
+ {
+  "id": "peak-2026112917",
+  "author": "Anders Ericsson & Robert Pool",
+  "cards": [
+   {
+    "apply": "This week, stop logging hours on a skill you want to build. Log one specific thing you tried to improve in each session instead.",
+    "meaning": "Ericsson's 1993 study found the best violin students had averaged about 10,000 hours of solo practice by age 20. It was an average, not a threshold, and what mattered was the type of practice, not the hour count.",
+    "text": "The 10,000-hour rule misreads the research it came from.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one 'I'm just not a numbers/words person' belief you hold. Name the training you never got instead of the talent you lack.",
+    "meaning": "Perfect pitch is famously rare, yet a Tokyo study taught young children aged two to six to develop it through months of training. Ericsson's point: abilities we call innate often come from early, specific practice.",
+    "text": "Perfect pitch looks like a gift but can be trained.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one task you've done for years on autopilot. Set a measurable target to beat your usual quality or speed on it.",
+    "meaning": "Once a skill becomes automatic, more years of doing it bring little improvement. The book cites research suggesting some doctors' skills slowly decline with experience because routine work offers no push.",
+    "text": "Naive practice — repeating what you already do — stalls fast.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next model, memo or pitch, write one narrow goal for it and ask a colleague for feedback on that point only.",
+    "meaning": "Improvement comes from sessions with a specific target, total concentration, quick feedback on what went wrong, and work just beyond current ability. Without any one of these, practice drifts back into repetition.",
+    "text": "Purposeful practice: clear goals, full focus, feedback, discomfort.",
+    "type": "idea"
+   },
+   {
+    "apply": "When something feels like a hard limit, look for a new method rather than more effort. Try chunking the data you must remember this week.",
+    "meaning": "In Ericsson's lab, Steve Faloon began with a typical memory span of about seven digits. After roughly two years of purposeful practice he could recall 82, by inventing ways to chunk numbers into running times and patterns.",
+    "text": "A student went from 7 remembered digits to 82.",
+    "type": "idea"
+   },
+   {
+    "apply": "Study ten past deals, cases or reports in your field this week and note the recurring patterns. That is how representations grow.",
+    "meaning": "Chess masters recall real game positions at a glance but do no better than novices with randomly placed pieces. Their edge is rich stored patterns of their domain, built by years of focused study.",
+    "text": "Experts win through mental representations, not raw brainpower.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat a hard skill as something your brain will physically adapt to. Commit to a steady daily dose instead of occasional cramming.",
+    "meaning": "Brain scans by Eleanor Maguire found trainee cabbies who passed 'the Knowledge' grew a larger posterior hippocampus, a region tied to spatial memory. The brain adapts to demanding training, adults included.",
+    "text": "London cab drivers' brains physically change to learn the city.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the best performer you can access in your role. Ask what drills or habits they used early on, and copy one.",
+    "meaning": "Ericsson reserves 'deliberate practice' for fields like music, chess and sport, where training methods are well developed and a coach designs exercises. Elsewhere, you approximate it by copying how top performers work.",
+    "text": "Deliberate practice needs a mature field and a skilled teacher.",
+    "type": "idea"
+   },
+   {
+    "apply": "Raise the difficulty of one recurring task by a single notch this week, such as a tighter deadline or a harder audience.",
+    "meaning": "Too easy and nothing changes; too hard and you fail without learning. Growth happens at the edge, where the task strains you but feedback still tells you what to fix.",
+    "text": "Push just outside your comfort zone, not far beyond it.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the one sub-skill holding back your work most. Spend twenty minutes a day drilling only that part.",
+    "meaning": "Plateaus usually mean the current method has run out. Ericsson suggests isolating the exact weakness, then designing a new exercise that targets it directly.",
+    "text": "When you plateau, change the practice rather than trying harder.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next meeting or deal, run a short debrief: what happened, what you'd change, and what you'll try next time.",
+    "meaning": "After poor dogfighting results over Vietnam, the US Navy built a school where pilots fought expert instructors and then dissected every move. The book reports Navy pilots' kill ratio improved sharply afterward.",
+    "text": "Top Gun turned real combat lessons into designed practice.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one skill you want to master in the next year and a simple weekly practice plan for it.",
+    "meaning": "Ericsson argues that, apart from physical traits like height, there is little evidence innate talent caps achievement. Motivation and well-designed practice explain most of what we call genius.",
+    "text": "The real gift we all share is the brain's adaptability.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f2f5a",
+  "createdAt": 1795992777078,
+  "library": "science",
+  "order": 213,
+  "shelf": "life",
+  "source": "hourly",
+  "title": "Peak"
  }
 ]
