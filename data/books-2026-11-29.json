@@ -1103,5 +1103,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Ascent of Money"
+ },
+ {
+  "id": "competition-demystified-2026112913",
+  "author": "Bruce Greenwald & Judd Kahn",
+  "cards": [
+   {
+    "apply": "Ask of your company, or one you cover: what stops a well-funded newcomer from copying this next year? Write the answer in one line.",
+    "meaning": "Greenwald and Kahn argue that most strategic frameworks drown managers in factors. The first question is simpler: are there barriers that stop rivals from entering? If not, competition will push returns down to the cost of capital, whatever you do.",
+    "text": "Barriers to entry are the only strategy question that matters.",
+    "type": "idea"
+   },
+   {
+    "apply": "If your market has no real barrier, drop one 'strategic' project this week and put the time into cutting a cost or a delay.",
+    "meaning": "In markets anyone can enter, profits get competed away. The book says the sensible goal there is operational excellence: run lean, control costs and avoid grand plans that assume an advantage you don't have.",
+    "text": "Without barriers, the only strategy is to be efficient.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the advantages your firm claims, then label each as supply, demand, scale or none. Challenge every 'none'.",
+    "meaning": "The authors name supply advantages (proprietary technology or cheaper inputs), demand advantages (customer captivity through habit, switching costs or search costs) and economies of scale. Most claimed advantages, like brand or talent, fall into one of these or aren't advantages at all.",
+    "text": "Real competitive advantages come in only three kinds.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a business you're analysing, check retention or switching costs before crediting its scale as a durable edge.",
+    "meaning": "Economies of scale protect a firm only when rivals can't win enough customers to match its size. Customer captivity keeps share sticky, so a newcomer stays small and stuck with higher unit costs. Together the two make the strongest barrier.",
+    "text": "Scale alone is not a moat; it needs captive customers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull ten years of market share and return on invested capital for one industry you follow and see which story the data tells.",
+    "meaning": "The book offers a test. In protected markets, the leaders' market shares stay steady over years and returns on capital stay well above the cost of capital. Shifting shares and ordinary returns suggest the barrier is imagined.",
+    "text": "Check the numbers: stable shares and high returns signal barriers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Define your market more narrowly, by geography or product, and ask where you could be the clear leader.",
+    "meaning": "Greenwald and Kahn stress that scale matters relative to a market's size, so dominance is easier in a region or niche. Wal-Mart's early edge came from dense regional clusters of stores and distribution, not from being big nationally.",
+    "text": "Think local: advantages are strongest in narrow markets.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing an expansion plan, ask whether the firm's advantage travels to the new market or stays at home.",
+    "meaning": "Expanding beyond a protected local market often means competing where you have no edge. The authors cite Coors, which pushed from its western base toward national distribution and saw its cost and profit position weaken.",
+    "text": "Growth can destroy the advantage that made you profitable.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map how your main rival responded to your last price or product move, and what that implies for your next one.",
+    "meaning": "When a few protected firms share a market, profits depend on how they treat each other. Price wars and capacity races can hand gains to customers. The book uses game theory, like the prisoner's dilemma, to show why restraint pays.",
+    "text": "Incumbents with barriers must manage each other, not just customers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a segment where you and a competitor keep overlapping wastefully; consider focusing where your position is strongest.",
+    "meaning": "The authors explain that stable, legal cooperation among incumbents is likeliest with few players, transparent prices and repeated interactions. Firms can signal and divide markets by niche rather than fight head-on.",
+    "text": "Cooperation beats war when rivals can see each other clearly.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before entering a market, write down how the incumbent would likely react and what it would cost them to do so.",
+    "meaning": "For an entrant, success depends on whether the incumbent will fight back hard. Incumbents can deter entry by committing early to capacity or responses. Both sides should judge what the other can credibly do, not what it says.",
+    "text": "Entry and preemption are a game of commitment.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a fast-moving sector you cover, identify who controls the standard customers are locked into; that is usually where the profit sits.",
+    "meaning": "The book looks at personal computers, where technology spread quickly and few firms kept an edge. The durable profits went to firms with captive customers and scale on standards, such as Intel and Microsoft, rather than most hardware makers.",
+    "text": "Apple's PC story shows how hard advantages are to keep in tech.",
+    "type": "idea"
+   },
+   {
+    "apply": "Use the sequence on your next investment memo or strategy review: barriers first, then the advantages, then the plays.",
+    "meaning": "The book's simple sequence: map the industry, ask whether barriers exist, identify which firms enjoy them, then either manage efficiency or manage rivals. Keeping these steps clear prevents costly, wishful plans.",
+    "text": "Strategy starts by knowing which game you're in.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1a40",
+  "createdAt": 1795978414012,
+  "library": "business",
+  "order": 209,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Competition Demystified"
  }
 ]
