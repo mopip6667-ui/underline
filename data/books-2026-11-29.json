@@ -848,5 +848,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "Seeking Wisdom"
+ },
+ {
+  "id": "the-most-important-thing-2026112910",
+  "author": "Howard Marks",
+  "cards": [
+   {
+    "apply": "Take one stock you like and write down what the consensus expects. If your view matches it, you have no edge yet.",
+    "meaning": "Marks calls it second-level thinking. First-level thinkers say 'good company, buy'; second-level thinkers ask what's already priced in, what the consensus expects and how they differ. Only a view that's both different and right earns above-average returns.",
+    "text": "Beat the market by thinking one level deeper than the crowd",
+    "type": "idea"
+   },
+   {
+    "apply": "List three areas in your coverage that few analysts follow. Pick one to dig into this week.",
+    "meaning": "Marks accepts that widely followed assets are usually priced fairly, so easy bargains are rare. But emotion and neglect create mispricings, especially in unloved, complex or obscure corners. The job is to look where others aren't.",
+    "text": "Markets are often efficient, but not always or everywhere",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next idea, estimate intrinsic value before looking at the price, then compare the two.",
+    "meaning": "For Marks the key relationship is price versus intrinsic value. Quality alone does not make a good buy; overpaying for a great company can lose money for years. Success comes from 'buying things well', not buying good things.",
+    "text": "Buying a good asset at too high a price is a bad investment",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of each holding: what would have to happen for this to be a permanent loss? Write the answer down.",
+    "meaning": "Marks rejects equating risk with price swings. What investors fear is losing money for good, and that risk can't be measured precisely, even after the fact. It has to be judged by experienced, thoughtful people.",
+    "text": "Risk means the chance of permanent loss, not volatility",
+    "type": "idea"
+   },
+   {
+    "apply": "Note one asset everyone you know calls 'safe'. Check whether its price already assumes nothing goes wrong.",
+    "meaning": "Marks calls this the perversity of risk. When people feel safe, they pay up and accept loose terms, which builds danger into prices. When fear is high, prices fall and the real risk often shrinks.",
+    "text": "The riskiest moment is when everyone believes risk is low",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge a manager or your own record by how it held up in the last bad stretch, not the best year.",
+    "meaning": "Marks argues that skilled risk control is invisible in bull markets, because losses don't happen. Its value appears only in downturns. Superior investors earn returns similar to others in good years with far less risk taken.",
+    "text": "Great investors control risk, and it rarely shows in good times",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next model, add a downside case where margins revert to their cycle average.",
+    "meaning": "Marks sees economies, profits and investor mood moving in cycles because people overreact. Success breeds excess and failure breeds caution, which sets up the reversal. Forgetting this is how investors get hurt at extremes.",
+    "text": "Cycles always turn, so never assume a trend will last",
+    "type": "idea"
+   },
+   {
+    "apply": "Rate today's market mood from 1 (panic) to 10 (euphoria) and note what evidence drives your score.",
+    "meaning": "Marks notes markets spend little time at the 'happy medium'. Sentiment swings from euphoria to depression, from credulity to scepticism. Knowing roughly where the pendulum sits helps you lean against it instead of joining it.",
+    "text": "Investor psychology swings like a pendulum between greed and fear",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one heavily sold-off stock and write the case for it in three sentences grounded in value, not price.",
+    "meaning": "The best bargains come from buying what others hate and selling what they love. But Marks warns that simply doing the opposite isn't enough; you need a reasoned view of value and the nerve to hold it while you look wrong.",
+    "text": "Be contrarian, but only for reasons, not reflex",
+    "type": "idea"
+   },
+   {
+    "apply": "Size your highest-conviction idea so that being early for a year wouldn't force you out of it.",
+    "meaning": "Marks's point is that even correct contrarian calls can look like mistakes for a long time, and clients and careers may not wait. Investors need patience, staying power and position sizes that survive being early.",
+    "text": "Being too far ahead of your time is indistinguishable from being wrong.",
+    "type": "quote"
+   },
+   {
+    "apply": "Skip one forecast this week and instead check how easy credit and deal terms are in your sector.",
+    "meaning": "Marks is sceptical of macro forecasts; few people get them right consistently. Instead he looks at the present: are credit terms loose, deals rushed, valuations stretched? Those signs tell you whether to be aggressive or defensive.",
+    "text": "You can't predict the future, but you can know where you stand",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding any position, write the margin of safety in plain words. No margin, no trade.",
+    "meaning": "Marks favours defensive investing: limiting mistakes and big losses rather than chasing the biggest gains. Consistent, above-average results with few disasters compound well over time. Margin of safety is what lets you survive being wrong.",
+    "text": "Avoid the losers and the winners will take care of themselves",
+    "type": "idea"
+   }
+  ],
+  "color": "#16324a",
+  "createdAt": 1795967586262,
+  "library": "finance",
+  "order": 206,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "The Most Important Thing"
  }
 ]
