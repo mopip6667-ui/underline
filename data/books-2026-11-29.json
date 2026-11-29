@@ -1358,5 +1358,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "discourses-2026112916",
+  "author": "Epictetus",
+  "cards": [
+   {
+    "apply": "Before your next stressful meeting, write two columns: what you control and what you don't. Spend your prep time only on the first column.",
+    "meaning": "The Discourses open with Epictetus's master distinction: your judgments, choices and intentions are in your power; your body, property, reputation and other people are not. Nearly every later lesson is this idea applied to a new situation.",
+    "text": "Split everything into what's yours to control and what isn't",
+    "type": "idea"
+   },
+   {
+    "apply": "When a decision is forced on you at work, name the one thing still yours: how you respond. Choose that response deliberately instead of reacting.",
+    "meaning": "Epictetus, a former slave, imagines a tyrant threatening chains, prison and death. Each threat touches only the body; the inner choice of how to respond stays his. Freedom, for him, is located in the will, not in circumstances.",
+    "text": "You may fetter my leg, but my will not even Zeus himself can overpower.",
+    "type": "quote"
+   },
+   {
+    "apply": "List the market or org conditions you've been checking compulsively this week. Pick one to stop monitoring and redirect that time to your own work.",
+    "meaning": "He mocks people who sit in port fretting about which way the wind blows. The weather is someone else's department. Make the best use of what is in your power and take the rest as it comes.",
+    "text": "You're not the manager of the winds",
+    "type": "idea"
+   },
+   {
+    "apply": "In a strained work relationship, stop trying to change the other person's mood. Decide what conduct you'd be proud of and do that regardless.",
+    "meaning": "A man asks how to stop his brother being angry with him. Epictetus answers that philosophy promises nothing external: its material is your own life. You can't guarantee reconciliation, only that you act well whatever the brother does.",
+    "text": "Philosophy won't fix your brother; it will fix you",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one skill you're building and set a review date three months out rather than judging your progress this week.",
+    "meaning": "A fig needs to flower, fruit and ripen; character needs at least as long. Epictetus warns students who expect to become wise in an afternoon. Progress in judgment is slow, seasonal growth, not a single insight.",
+    "text": "Nothing great, said Epictetus, is produced suddenly, since not even the grape or the fig is.",
+    "type": "quote"
+   },
+   {
+    "apply": "Treat your hardest current assignment as the sparring partner you needed. Write down which capability it is forcing you to grow.",
+    "meaning": "Hardship isn't an interruption to training; it is the training. He compares God to a coach who pairs you with a rough young wrestler so that you become an Olympic victor. Difficulty reveals and builds character at once.",
+    "text": "It is circumstances (difficulties) which show what men are.",
+    "type": "quote"
+   },
+   {
+    "apply": "On your next big call, write the opposing view's strongest case and the test that would settle it before you commit.",
+    "meaning": "The beginning of philosophy, he says, is noticing that people disagree about good and bad, then distrusting mere 'it seems so to me.' You need a rule, like a scale for weights, to test impressions rather than trusting your gut.",
+    "text": "Wisdom starts by admitting you might be wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one habit you want and do the smallest version daily this week. Pick one you don't want and plan its replacement.",
+    "meaning": "Walking builds walking; reading builds reading. The same logic runs in the soul: each angry outburst strengthens the habit of anger. Every act is a vote for the person you are becoming, so a single lapse is never just one lapse.",
+    "text": "Every habit and faculty is maintained and increased by the corresponding actions.",
+    "type": "quote"
+   },
+   {
+    "apply": "When an email makes you angry, wait ten minutes and ask: is this impression accurate, and is it in my control? Then reply.",
+    "meaning": "Epictetus urges students to wrestle with appearances: when a tempting or frightening impression arrives, pause and examine it instead of being swept along. The one who trains against such impressions, he says, is the true athlete: “Great is the combat, divine is the work.”",
+    "text": "Test each impression before you accept it",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a trusted colleague for one specific criticism of your recent work. Thank them, then act on it before Friday.",
+    "meaning": "He attacks lecturers who perform for applause and students who come to be entertained. Real teaching, like surgery, should hurt because it corrects you. If feedback only flatters, it isn't working.",
+    "text": "The philosopher's school, ye men, is a surgery: you ought not to go out of it with pleasure, but with pain.",
+    "type": "quote"
+   },
+   {
+    "apply": "Spend five minutes imagining a project you care about being cancelled. Note what you'd still have and what you'd do next.",
+    "meaning": "Epictetus tells students to keep ready the thought of what is theirs and what isn't: death, chains or exile may come, but none forces you to lament. Practising this daily makes misfortune familiar rather than shattering.",
+    "text": "Rehearse loss so it can't ambush you",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one goal that depends entirely on someone else's approval. Reframe it around the effort and quality you control.",
+    "meaning": "In Book IV he argues that whoever can be hindered or compelled by others is a slave, however rich or powerful. The free person desires only what depends on themself, so no master, consul or emperor can take it away.",
+    "text": "Freedom means wanting only what's in your power",
+    "type": "idea"
+   }
+  ],
+  "color": "#24414a",
+  "createdAt": 1795989218324,
+  "library": "mind",
+  "order": 212,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "Discourses"
  }
 ]
