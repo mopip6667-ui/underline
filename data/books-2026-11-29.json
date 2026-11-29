@@ -1018,5 +1018,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "Rubicon"
+ },
+ {
+  "id": "the-ascent-of-money-2026112912",
+  "author": "Niall Ferguson",
+  "cards": [
+   {
+    "apply": "When you value a currency, token or asset this week, ask what keeps people trusting it, not what it is made of.",
+    "meaning": "Ferguson opens with Spain's conquistadors, who hauled so much silver from Potosí that it lost value and fed inflation at home. Money only works as a shared belief that others will accept it; its form is secondary.",
+    "text": "Money is trust, not metal",
+    "type": "idea"
+   },
+   {
+    "apply": "List the trust assumptions behind one holding in your portfolio, and what would break them.",
+    "meaning": "Ferguson's point is that money can be written on silver, clay, paper or a screen. What matters is the credit relationship behind it, which is why monetary crises are really crises of confidence.",
+    "text": "Money is not metal. It is trust inscribed.",
+    "type": "quote"
+   },
+   {
+    "apply": "Map who owes what to whom in a company you follow; the debt chain often explains more than the cash pile.",
+    "meaning": "Clay tablets from ancient Mesopotamia record loans and repayments in grain and silver. Lending and borrowing came first; coins were a later convenience for settling what was owed.",
+    "text": "Credit is older than coins",
+    "type": "idea"
+   },
+   {
+    "apply": "For a bank you cover, separate the earnings from spread lending and from fees on moving or settling money.",
+    "meaning": "The Medici grew rich not by usury but by bill-of-exchange networks, settling trade across cities and currencies. Banks earn by knowing who is good for the money and moving claims efficiently.",
+    "text": "Banking began as a business of information",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a country's 10-year yield against its inflation rate; a wide gap tells you what creditors fear.",
+    "meaning": "From Renaissance Italian city-states to the Rothschilds' wartime fortunes, government borrowing shaped who won wars. Bond yields act as a running vote on whether a state will pay its debts honestly.",
+    "text": "Bond markets quietly judge governments",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one fixed-income position for a year of inflation two points higher than expected.",
+    "meaning": "Ferguson traces how Weimar Germany's hyperinflation wiped out savers and bondholders while debtors were freed. Printing money transfers wealth from creditors to borrowers, often with brutal political consequences.",
+    "text": "Inflation is a hidden default on lenders",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one company's share-count history to see how much growth came from issuing new stock.",
+    "meaning": "The Dutch East India Company let ordinary investors own tradable shares in long, risky voyages. Limited liability and liquid shares turned the stock market into an engine for funding big ventures.",
+    "text": "The joint-stock company unlocked mass capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Flag any sector you hold where credit is easy and new buyers cite rising prices as the main reason to buy.",
+    "meaning": "John Law's Mississippi scheme in France shows the pattern: a real innovation, easy credit, euphoric buying, insider selling, then collapse. Ferguson draws a line from it to the dot-com boom and Enron.",
+    "text": "Bubbles follow a recognisable script",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one insurer's float: how much premium it holds and what it earns investing that money.",
+    "meaning": "In the 18th century, two Church of Scotland ministers built a fund for clergy widows using actuarial maths, investing premiums rather than just pooling them. Modern insurance and pensions grew from that model.",
+    "text": "Insurance began with two Scottish ministers",
+    "type": "idea"
+   },
+   {
+    "apply": "Note the pension and entitlement liabilities for one government whose bonds or currency you hold.",
+    "meaning": "Ferguson argues governments took over much of the risk-pooling families and private insurers once did. That shift reduces individual risk but builds large unfunded promises onto public balance sheets.",
+    "text": "The welfare state is a giant insurance scheme",
+    "type": "idea"
+   },
+   {
+    "apply": "Before any property deal this week, underwrite it assuming prices stay flat for five years.",
+    "meaning": "Policies promoting a property-owning democracy, from the US savings-and-loan system to subprime lending, pushed credit into housing. Ferguson shows how this repeatedly ended in crises when prices fell.",
+    "text": "Home ownership is a political project, not a sure bet",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one holding that depends on stable US–China trade and estimate the hit if it broke.",
+    "meaning": "Ferguson coined Chimerica for the pairing of thrifty China lending to borrowing America. He warns the first age of globalisation ended abruptly in 1914, so today's integration is not guaranteed to last.",
+    "text": "'Chimerica' bound savers and spenders together",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a2e",
+  "createdAt": 1795974749016,
+  "library": "finance",
+  "order": 208,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Ascent of Money"
  }
 ]
