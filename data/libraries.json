@@ -25,11 +25,6 @@
             {
               "a": "John C. Bogle",
               "t": "The Little Book of Common Sense Investing"
-            },
-            {
-              "a": "Edwin Lefèvre",
-              "free": true,
-              "t": "Reminiscences of a Stock Operator"
             }
           ]
         },
@@ -38,16 +33,16 @@
           "name": "Tech",
           "suggest": [
             {
-              "a": "Brad Stone",
-              "t": "The Everything Store"
-            },
-            {
               "a": "Walter Isaacson",
               "t": "The Innovators"
             },
             {
-              "t": "The Thinking Machine",
-              "a": "Stephen Witt"
+              "a": "Stephen Witt",
+              "t": "The Thinking Machine"
+            },
+            {
+              "t": "The Nvidia Way",
+              "a": "Tae Kim"
             }
           ]
         },
@@ -56,16 +51,16 @@
           "name": "Industrials",
           "suggest": [
             {
-              "a": "Jeffrey Liker",
-              "t": "The Toyota Way"
-            },
-            {
               "a": "Womack & Jones",
               "t": "Lean Thinking"
             },
             {
-              "t": "Toyota Production System",
-              "a": "Taiichi Ohno"
+              "a": "Taiichi Ohno",
+              "t": "Toyota Production System"
+            },
+            {
+              "t": "Factory Man",
+              "a": "Beth Macy"
             }
           ]
         },
@@ -82,8 +77,8 @@
               "t": "Boeing Versus Airbus"
             },
             {
-              "t": "Wide-Body",
-              "a": "Clive Irving"
+              "a": "Clive Irving",
+              "t": "Wide-Body"
             }
           ]
         },
@@ -92,16 +87,16 @@
           "name": "Materials & Energy",
           "suggest": [
             {
-              "a": "Daniel Yergin",
-              "t": "The Quest"
-            },
-            {
               "a": "David S. Abraham",
               "t": "The Elements of Power"
             },
             {
-              "t": "Cobalt Red",
-              "a": "Siddharth Kara"
+              "a": "Siddharth Kara",
+              "t": "Cobalt Red"
+            },
+            {
+              "t": "The War Below",
+              "a": "Ernest Scheyder"
             }
           ]
         },
@@ -114,12 +109,12 @@
               "t": "Confessions of a Real Estate Entrepreneur"
             },
             {
-              "a": "Alain Bertaud",
-              "t": "Order Without Design"
+              "a": "William J. Poorvu",
+              "t": "The Real Estate Game"
             },
             {
-              "t": "The Real Estate Game",
-              "a": "William J. Poorvu"
+              "t": "Golden Gates",
+              "a": "Conor Dougherty"
             }
           ]
         },
@@ -128,16 +123,16 @@
           "name": "Banks & Financials",
           "suggest": [
             {
-              "a": "Andrew Ross Sorkin",
-              "t": "Too Big to Fail"
-            },
-            {
               "a": "Ron Chernow",
               "t": "The House of Morgan"
             },
             {
               "a": "David Carey & John Morris",
               "t": "King of Capital"
+            },
+            {
+              "t": "The Partnership",
+              "a": "Charles D. Ellis"
             }
           ]
         },
@@ -154,8 +149,8 @@
               "t": "Built from Scratch"
             },
             {
-              "t": "Setting the Table",
-              "a": "Danny Meyer"
+              "t": "Let My People Go Surfing",
+              "a": "Yvon Chouinard"
             }
           ]
         },
@@ -164,16 +159,16 @@
           "name": "Healthcare",
           "suggest": [
             {
-              "a": "Siddhartha Mukherjee",
-              "t": "The Gene"
-            },
-            {
               "a": "Marty Makary",
               "t": "The Price We Pay"
             },
             {
               "a": "Michael E. Porter & Elizabeth Olmsted Teisberg",
               "t": "Redefining Health Care"
+            },
+            {
+              "t": "Being Mortal",
+              "a": "Atul Gawande"
             }
           ]
         },
@@ -182,16 +177,16 @@
           "name": "Macro & Markets",
           "suggest": [
             {
-              "a": "Charles Kindleberger",
-              "t": "Manias, Panics, and Crashes"
-            },
-            {
               "a": "George Soros",
               "t": "The Alchemy of Finance"
             },
             {
-              "t": "The Price of Time",
-              "a": "Edward Chancellor"
+              "a": "Edward Chancellor",
+              "t": "The Price of Time"
+            },
+            {
+              "t": "The Ascent of Money",
+              "a": "Niall Ferguson"
             }
           ]
         }
@@ -218,10 +213,6 @@
               "t": "Dialogues Concerning Two New Sciences"
             },
             {
-              "a": "Richard Feynman",
-              "t": "Surely You're Joking, Mr. Feynman!"
-            },
-            {
               "a": "Thomas Kuhn",
               "t": "The Structure of Scientific Revolutions"
             }
@@ -232,16 +223,16 @@
           "name": "Islamic Golden Age",
           "suggest": [
             {
-              "a": "George Saliba",
-              "t": "Islamic Science and the Making of the European Renaissance"
-            },
-            {
               "a": "Ehsan Masood",
               "t": "Science and Islam: A History"
             },
             {
-              "t": "Science and Civilization in Islam",
-              "a": "Seyyed Hossein Nasr"
+              "a": "Seyyed Hossein Nasr",
+              "t": "Science and Civilization in Islam"
+            },
+            {
+              "t": "Greek Thought, Arabic Culture",
+              "a": "Dimitri Gutas"
             }
           ]
         },
@@ -255,11 +246,11 @@
             },
             {
               "a": "Nick Lane",
-              "t": "The Vital Question"
+              "t": "Life Ascending"
             },
             {
-              "t": "Life Ascending",
-              "a": "Nick Lane"
+              "t": "I Contain Multitudes",
+              "a": "Ed Yong"
             }
           ]
         }
@@ -276,17 +267,16 @@
           "name": "Rome & the Ancient World",
           "suggest": [
             {
-              "a": "Plutarch",
-              "free": true,
-              "t": "Plutarch's Lives"
-            },
-            {
               "a": "Tom Holland",
               "t": "Rubicon"
             },
             {
-              "t": "Dynasty",
-              "a": "Tom Holland"
+              "a": "Tom Holland",
+              "t": "Dynasty"
+            },
+            {
+              "t": "The Storm Before the Storm",
+              "a": "Mike Duncan"
             }
           ]
         },
@@ -313,16 +303,16 @@
           "name": "Great Commanders",
           "suggest": [
             {
-              "a": "Andrew Roberts",
-              "t": "Napoleon: A Life"
-            },
-            {
               "a": "Ron Chernow",
               "t": "Grant"
             },
             {
-              "t": "Alexander the Great",
-              "a": "Robin Lane Fox"
+              "a": "Robin Lane Fox",
+              "t": "Alexander the Great"
+            },
+            {
+              "t": "Scipio Africanus: Greater Than Napoleon",
+              "a": "B. H. Liddell Hart"
             }
           ]
         },
@@ -331,16 +321,16 @@
           "name": "The Warrior's Way",
           "suggest": [
             {
-              "a": "Jocko Willink & Leif Babin",
-              "t": "Extreme Ownership"
-            },
-            {
               "a": "Steven Pressfield",
               "t": "Gates of Fire"
             },
             {
-              "t": "The Spartans",
-              "a": "Paul Cartledge"
+              "a": "Paul Cartledge",
+              "t": "The Spartans"
+            },
+            {
+              "t": "Code of the Samurai",
+              "a": "Daidoji Yuzan"
             }
           ]
         }
@@ -362,13 +352,13 @@
               "t": "The Histories"
             },
             {
-              "a": "Thucydides",
+              "a": "Plato",
               "free": true,
-              "t": "History of the Peloponnesian War"
+              "t": "Symposium"
             },
             {
-              "t": "Symposium",
-              "a": "Plato",
+              "t": "The Odyssey",
+              "a": "Homer",
               "free": true
             }
           ]
@@ -383,13 +373,12 @@
               "t": "Discourses"
             },
             {
-              "a": "Seneca",
-              "free": true,
-              "t": "Moral Letters to Lucilius"
+              "a": "Donald Robertson",
+              "t": "How to Think Like a Roman Emperor"
             },
             {
-              "t": "How to Think Like a Roman Emperor",
-              "a": "Donald Robertson"
+              "t": "The Inner Citadel",
+              "a": "Pierre Hadot"
             }
           ]
         },
@@ -403,13 +392,13 @@
               "t": "The Analects"
             },
             {
-              "a": "Ralph Waldo Emerson",
+              "a": "Michel de Montaigne",
               "free": true,
-              "t": "Self-Reliance"
+              "t": "Essays"
             },
             {
-              "t": "Essays",
-              "a": "Michel de Montaigne",
+              "t": "Beyond Good and Evil",
+              "a": "Friedrich Nietzsche",
               "free": true
             }
           ]
@@ -435,8 +424,8 @@
               "t": "The Righteous Mind"
             },
             {
-              "t": "Scarcity",
-              "a": "Sendhil Mullainathan & Eldar Shafir"
+              "a": "Sendhil Mullainathan & Eldar Shafir",
+              "t": "Scarcity"
             }
           ]
         },
@@ -445,16 +434,16 @@
           "name": "Risk & Uncertainty",
           "suggest": [
             {
-              "a": "Nassim Nicholas Taleb",
-              "t": "The Black Swan"
-            },
-            {
               "a": "Annie Duke",
               "t": "Thinking in Bets"
             },
             {
-              "t": "The Signal and the Noise",
-              "a": "Nate Silver"
+              "a": "Nate Silver",
+              "t": "The Signal and the Noise"
+            },
+            {
+              "t": "Risk Savvy",
+              "a": "Gerd Gigerenzer"
             }
           ]
         },
@@ -489,16 +478,16 @@
           "name": "Strategy",
           "suggest": [
             {
-              "a": "A.G. Lafley & Roger Martin",
-              "t": "Playing to Win"
-            },
-            {
               "a": "Bruce Greenwald and Judd Kahn",
               "t": "Competition Demystified"
             },
             {
-              "t": "Blue Ocean Strategy",
-              "a": "W. Chan Kim & Renée Mauborgne"
+              "t": "Competitive Advantage",
+              "a": "Michael E. Porter"
+            },
+            {
+              "t": "Understanding Michael Porter",
+              "a": "Joan Magretta"
             }
           ]
         },
@@ -507,16 +496,16 @@
           "name": "Founders & Operators",
           "suggest": [
             {
-              "a": "Ben Horowitz",
-              "t": "The Hard Thing About Hard Things"
-            },
-            {
               "a": "Colin Bryar & Bill Carr",
               "t": "Working Backwards"
             },
             {
-              "t": "Amp It Up",
-              "a": "Frank Slootman"
+              "a": "Frank Slootman",
+              "t": "Amp It Up"
+            },
+            {
+              "t": "The Score Takes Care of Itself",
+              "a": "Bill Walsh"
             }
           ]
         }
@@ -541,8 +530,8 @@
               "t": "Discipline Is Destiny"
             },
             {
-              "a": "Gretchen Rubin",
-              "t": "Better Than Before"
+              "t": "The Willpower Instinct",
+              "a": "Kelly McGonigal"
             }
           ]
         },
@@ -551,16 +540,16 @@
           "name": "Focus & Mastery",
           "suggest": [
             {
-              "a": "Robert Greene",
-              "t": "Mastery"
+              "a": "Cal Newport",
+              "t": "Slow Productivity"
             },
             {
-              "t": "Slow Productivity",
-              "a": "Cal Newport"
+              "a": "Chris Bailey",
+              "t": "Hyperfocus"
             },
             {
-              "t": "Hyperfocus",
-              "a": "Chris Bailey"
+              "t": "Four Thousand Weeks",
+              "a": "Oliver Burkeman"
             }
           ]
         }

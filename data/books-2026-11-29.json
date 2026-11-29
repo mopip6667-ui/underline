@@ -1,0 +1,87 @@
+[
+  {
+    "id": "islamic-science-and-the-making-of-the-european-renaissance-2026112900",
+    "title": "Islamic Science and the Making of the European Renaissance",
+    "author": "George Saliba",
+    "color": "#1d2f5a",
+    "library": "science",
+    "shelf": "islamic-science",
+    "order": 196,
+    "source": "hourly",
+    "createdAt": 1795931597495,
+    "cards": [
+      {
+        "type": "idea",
+        "text": "The standard story of Islamic science is mostly wrong",
+        "meaning": "Saliba challenges the 'classical narrative': that Muslims merely preserved Greek learning, added little, and declined after the 12th century. He argues each part of that story collapses when you read the actual scientific texts.",
+        "apply": "Pick one 'everyone knows' story about your industry or company and check it against primary data before you repeat it this week."
+      },
+      {
+        "type": "idea",
+        "text": "Translation began as office politics, not pure curiosity",
+        "meaning": "Around 700, Caliph Abd al-Malik switched the government registers into Arabic. Saliba argues the Persian- and Greek-speaking secretaries who lost their edge turned to advanced sciences to stay indispensable, fuelling demand for translations.",
+        "apply": "When your role's core skill gets automated, invest in the harder adjacent skill nobody else in the team can yet offer."
+      },
+      {
+        "type": "idea",
+        "text": "Translators corrected the Greeks as they went",
+        "meaning": "Texts like Ptolemy's Almagest were translated repeatedly, and astronomers checked the numbers against new observations. Saliba stresses that translation was already critical science, not passive copying.",
+        "apply": "Don't just summarise the analyst report or model you inherit; re-run one key input against fresh data and note where it's off."
+      },
+      {
+        "type": "idea",
+        "text": "Practical needs pushed astronomy forward",
+        "meaning": "Prayer times, the direction of Mecca and the lunar calendar required precise mathematics and observation. Saliba shows how these religious demands helped make astronomy a respected professional discipline.",
+        "apply": "Tie your next learning project to a concrete, recurring problem at work; real use cases sharpen skills faster than abstract study."
+      },
+      {
+        "type": "idea",
+        "text": "Ptolemy's model broke its own physics",
+        "meaning": "Ptolemy's 'equant' let planets move uniformly around a point that wasn't their circle's centre, contradicting the uniform circular motion his physics required. Islamic astronomers treated this inconsistency as a problem to fix, not a detail to ignore.",
+        "apply": "Find one assumption in your valuation or plan that quietly contradicts another, and resolve it rather than living with the mismatch."
+      },
+      {
+        "type": "idea",
+        "text": "The Maragha school rebuilt the heavens",
+        "meaning": "At the 13th-century observatory of Maragha and beyond, astronomers like Nasir al-Din al-Tusi and Mu'ayyad al-Din al-'Urdi devised new geometric tools to replace the equant with combinations of uniform circular motions.",
+        "apply": "Gather two or three sharp colleagues for a focused session on one stubborn problem; small, serious groups often crack what individuals can't."
+      },
+      {
+        "type": "idea",
+        "text": "The Tusi couple turned circles into straight lines",
+        "meaning": "Al-Tusi showed that a circle rolling inside another twice its size makes a point move back and forth in a straight line. This let astronomers produce needed motions using only uniform circular movement.",
+        "apply": "When a constraint seems to block a solution, look for a clever combination of allowed tools rather than breaking the rule."
+      },
+      {
+        "type": "idea",
+        "text": "Ibn al-Shatir's models anticipate Copernicus",
+        "meaning": "The 14th-century Damascus astronomer Ibn al-Shatir built non-Ptolemaic models for the moon and planets. Saliba and others note Copernicus's lunar and planetary models use essentially the same geometry, including the Tusi couple.",
+        "apply": "Before launching a 'new' idea, spend an hour searching for who solved a similar problem before; build on them and credit them."
+      },
+      {
+        "type": "idea",
+        "text": "Ideas reached Europe through manuscripts and travellers",
+        "meaning": "Saliba traces plausible routes: Byzantine Greek translations of Persian astronomical works, and Renaissance scholars who collected and annotated Arabic manuscripts. The precise route to Copernicus remains debated, and he says so.",
+        "apply": "When you present a conclusion, be clear about which links are proven and which are inferred; credibility grows when you mark the gaps."
+      },
+      {
+        "type": "idea",
+        "text": "No sudden decline after al-Ghazali",
+        "meaning": "A popular claim says al-Ghazali's critique of philosophers killed Islamic science. Saliba counters that much of the most original astronomy came after him, from the 13th to 16th centuries.",
+        "apply": "Test a decline story with dates: list your sector's real output by year before accepting that a single event 'ended' a trend."
+      },
+      {
+        "type": "idea",
+        "text": "Astronomy was cut loose from Aristotle's physics",
+        "meaning": "Saliba highlights 15th-century astronomer Ali Qushji, who argued astronomy needn't depend on Aristotelian natural philosophy. That separation of mathematical models from inherited doctrine was a significant conceptual step.",
+        "apply": "Separate what the data shows from the framework you inherited; write down which conclusions would survive if the framework were wrong."
+      },
+      {
+        "type": "idea",
+        "text": "Europe's rise had economic, not just intellectual, roots",
+        "meaning": "Saliba suggests the shift in scientific leadership owed much to the 16th-century reshaping of global wealth, as Atlantic trade and New World resources enriched Europe. Ideas follow resources and institutions.",
+        "apply": "When judging a firm's lead in research, also look at funding and market access; follow the capital behind the capability."
+      }
+    ]
+  }
+]
