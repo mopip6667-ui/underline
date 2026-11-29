@@ -1188,5 +1188,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Competition Demystified"
+ },
+ {
+  "id": "cant-hurt-me-2026112914",
+  "title": "Can't Hurt Me",
+  "author": "David Goggins",
+  "color": "#3a2a12",
+  "library": "work",
+  "shelf": "habits",
+  "order": 210,
+  "source": "hourly",
+  "createdAt": 1795982002538,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Your past is raw material, not an excuse.",
+    "meaning": "Goggins grew up with a violent father, poverty, racism and learning struggles. He argues the hard hand you were dealt can become fuel once you stop hiding from it and own it fully.",
+    "apply": "List one setback you still use as an excuse. Write how it could become an edge in your current role."
+   },
+   {
+    "type": "idea",
+    "text": "Face the Accountability Mirror every morning.",
+    "meaning": "At his lowest, overweight and stuck, he taped sticky notes of blunt truths and goals to his bathroom mirror. Naming exactly what was wrong, without softening it, was the start of changing it.",
+    "apply": "Write three honest notes about where your work is slipping and put them where you'll see them daily this week."
+   },
+   {
+    "type": "idea",
+    "text": "Comfort is the trap that keeps you average.",
+    "meaning": "He lost over 100 pounds in under three months to qualify for Navy SEAL training. His point: growth happens only when you deliberately choose discomfort instead of waiting to feel ready.",
+    "apply": "Pick one task you've been avoiding because it's uncomfortable and schedule it first thing tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "Callous your mind through repeated hard things.",
+    "meaning": "Like hands toughened by rope, the mind hardens by doing difficult things on purpose, again and again. Each one makes the next feel less threatening.",
+    "apply": "Add one small daily discomfort this week, such as a cold shower or a hard call made before email."
+   },
+   {
+    "type": "idea",
+    "text": "Taking souls: win by refusing to break.",
+    "meaning": "In SEAL training he aimed to outlast instructors and rivals so completely that they'd be shaken. Goggins frames it as gaining a psychological edge, mainly over your own doubt, when others expect you to quit.",
+    "apply": "In your next tough negotiation or review, prepare so thoroughly that you can stay calm when others fold."
+   },
+   {
+    "type": "idea",
+    "text": "Fill a Cookie Jar of past victories.",
+    "meaning": "When pain or doubt hit, he recalled earlier hardships he'd survived, from school to Hell Week. Remembering proof that you've done hard things before gives you energy to keep going now.",
+    "apply": "Write down five times you came through something hard. Reread the list before your next big deadline."
+   },
+   {
+    "type": "idea",
+    "text": "The 40% Rule: you're not done when you think.",
+    "meaning": "Goggins claims that when your mind says you're finished, you've used only about 40% of what you have. It's his rule of thumb, not a measured figure, meant to push past the first urge to stop.",
+    "apply": "When you feel like quitting a hard task this week, commit to 15 more focused minutes before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Your schedule shows what you really value.",
+    "meaning": "He audits his day in detail and finds time by cutting waste, training before dawn and working in blocks. Most people, he argues, have more hours than they admit.",
+    "apply": "Track how you spend every hour for two workdays, then cut one low-value block and use it for a priority."
+   },
+   {
+    "type": "idea",
+    "text": "Seek to be uncommon among the uncommon.",
+    "meaning": "Even after becoming a SEAL he kept setting harder goals, like Army Ranger School. Reaching a goal shouldn't end the effort; the people who stand out keep raising their own bar.",
+    "apply": "Name one area where you're already good at work and set a stretch target that would put you at the top."
+   },
+   {
+    "type": "idea",
+    "text": "Ultras taught him to run with no plan B.",
+    "meaning": "He entered a 24-hour, 100-mile race with little ultra training to raise money for fallen soldiers' families and finished badly hurt. Commitment carried him, but he admits poor preparation cost him.",
+    "apply": "Before your next big commitment, write both your reason for doing it and the preparation it truly needs."
+   },
+   {
+    "type": "idea",
+    "text": "Write an after-action report on every failure.",
+    "meaning": "He failed some attempts, like his first tries at the pull-up record, before succeeding. He reviewed what worked, what didn't and what to change, then tried again rather than walking away.",
+    "apply": "After your next miss, write a one-page review: what went right, what went wrong, and the one change you'll make."
+   },
+   {
+    "type": "idea",
+    "text": "Self-discipline is a lifelong practice, not a finish line.",
+    "meaning": "Goggins insists the work never ends: the moment you stop, comfort pulls you back. Each chapter ends with a challenge because the ideas mean nothing unless acted on.",
+    "apply": "Pick one of these challenges and commit to it daily for 30 days, logging each day you do it."
+   }
+  ]
  }
 ]
