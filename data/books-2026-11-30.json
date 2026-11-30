@@ -1018,5 +1018,90 @@
     "apply": "Keep a one-page note of past manias you've lived through. Re-read it whenever a crowded trade starts to feel obvious."
    }
   ]
+ },
+ {
+  "id": "competitive-advantage-2026113012",
+  "author": "Michael E. Porter",
+  "cards": [
+   {
+    "apply": "List the 8–10 core activities of one business you cover or run. Mark which ones customers would actually notice if you did them worse.",
+    "meaning": "Porter's 1985 sequel to Competitive Strategy argues you can't see advantage by looking at a firm as one block. It lives in the many discrete things a company does, such as designing, producing, selling and servicing, and in how they fit together.",
+    "text": "Advantage comes from the activities, not the company as a whole",
+    "type": "idea"
+   },
+   {
+    "apply": "For a company you follow, write one sentence stating which advantage it has. If you can't, treat its margins as at risk.",
+    "meaning": "A firm earns above-average returns either by doing comparable things more cheaply than rivals or by doing something unique that buyers pay a premium for. Everything else is a route to one of these two.",
+    "text": "There are only two kinds of advantage: lower cost or differentiation",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch a value chain for a company you're analysing and assign rough cost shares. Ask which activity drives the gross-margin gap versus its peers.",
+    "meaning": "The value chain splits a firm into primary activities (inbound logistics, operations, outbound logistics, marketing and sales, service) and support activities (infrastructure, HR, technology, procurement). Margin is what buyers pay minus the cost of all of them.",
+    "text": "Map the value chain to find where margin is made",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick your largest cost line and name its top two drivers. Check whether you or a competitor sits in the better position on each.",
+    "meaning": "Porter names cost drivers such as scale, learning, capacity use, linkages, timing, location and policy choices. A low-cost position lasts only if you control the drivers better than rivals; one-off savings get copied.",
+    "text": "Know what drives each cost, not just what it is",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company claims cost leadership, compare its unit costs with the next-cheapest rival. A thin gap suggests fragile pricing power.",
+    "meaning": "Being one of several low-cost players invites price wars that destroy profit. A cost leader must still be close enough to rivals on quality that its cost edge turns into margin, not just lower prices.",
+    "text": "Cost leadership means being the lowest-cost producer",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask two customers what your product saves them or lets them do better. Drop or price down a feature neither of them mentions.",
+    "meaning": "Being unique matters only if it creates value in the buyer's own value chain, by saving them money or improving what they do. Firms often differentiate on features buyers don't value and then wonder why the premium fails.",
+    "text": "Differentiation must lower the buyer's cost or raise their performance",
+    "type": "idea"
+   },
+   {
+    "apply": "Review how a prospect first judges your work: proposal, deck, references. Fix the weakest signal before your next pitch.",
+    "meaning": "Porter separates real value from 'signals of value' such as reputation, packaging, track record and appearance. Buyers who can't easily judge quality rely on signals, so neglecting them can leave real value unpaid for.",
+    "text": "Buyers pay for value they can perceive",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your team's or company's positioning in one line. If it reads like 'good quality at a fair price', sharpen it this week.",
+    "meaning": "A firm that tries to be everything, neither cheapest nor clearly different, usually earns poor returns. Porter allows that cost and differentiation can coexist, but only in special cases such as a big innovation or rivals who are also stuck.",
+    "text": "Stuck in the middle is a strategy failure",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a customer segment your broad competitors serve badly. Estimate its size and whether a tailored offer could earn a premium.",
+    "meaning": "A focuser targets a narrow segment and builds a value chain tuned to it, achieving cost or differentiation advantage there. It works when broad competitors underserve or overserve that segment's particular needs.",
+    "text": "Focus wins by serving a segment better than broad rivals",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick two departments that rarely talk, such as product and support. Find one decision in one that creates cost in the other.",
+    "meaning": "How one activity affects another's cost or quality matters, as when better design cuts service costs. Linkages with suppliers and channels count too. They're hard to see from outside, which makes them hard to copy.",
+    "text": "Linkages between activities are a hidden source of advantage",
+    "type": "idea"
+   },
+   {
+    "apply": "For a new tool your industry is adopting, ask whether it moves your cost or uniqueness relative to rivals, or just raises everyone's baseline.",
+    "meaning": "Porter treats technology as present in every activity, not just R&D. A technology change is strategically significant only if it shifts relative cost or differentiation, or changes industry structure.",
+    "text": "Technology matters when it changes cost drivers or uniqueness",
+    "type": "idea"
+   },
+   {
+    "apply": "When a merger cites synergies, list the specific activities to be shared and their cost. Discount any synergy without that detail.",
+    "meaning": "For diversified firms, Porter argues business units create value together only through concrete interrelationships, such as a shared sales force or plant, or transferred know-how. Vague 'synergy' rarely justifies the cost of coordination.",
+    "text": "Real synergy means shared activities, not portfolio slogans",
+    "type": "idea"
+   }
+  ],
+  "color": "#1e2f4a",
+  "createdAt": 1796061223849,
+  "library": "business",
+  "order": 232,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Competitive Advantage"
  }
 ]
