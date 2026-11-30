@@ -15,6 +15,20 @@ const CAP = window.Capacitor;
 const NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
 const P = NATIVE ? CAP.Plugins : {};
 const REMOTE = 'https://mopip6667-ui.github.io/underline/';
+// Anonymous usage counts for the owner's private GoatCounter dashboard (eerah.goatcounter.com).
+// No cookies, no ids, nothing personal; GoatCounter only reports totals. Skipped on local test servers.
+const GC = 'https://eerah.goatcounter.com/count';
+const PLATFORM = NATIVE ? ((CAP.getPlatform && CAP.getPlatform()) || 'app') : 'web';
+function track(path, title, event) {
+  try {
+    if (!NATIVE && /^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(location.hostname)) return;
+    const q = new URLSearchParams({ p: path, t: title || path, rnd: Math.random().toString(36).slice(2) });
+    if (event) q.set('e', 'true'); else q.set('r', PLATFORM);
+    const u = GC + '?' + q.toString();
+    if (navigator.sendBeacon && navigator.sendBeacon(u)) return;
+    fetch(u, { mode: 'no-cors', keepalive: true }).catch(() => {});
+  } catch {}
+}
 // localStorage for speed; on the native apps every write is mirrored to device storage (Preferences), which the OS won't purge.
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
@@ -114,6 +128,7 @@ function syncSaveButtons() {
 let tt;
 function toast(t) { const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(tt); tt = setTimeout(() => el.hidden = true, 2400); }
 function toggleSave(id, onlyOn) {
+  if (!saved.includes(id)) track('save/' + id, 'Saved card: ' + id, true);
   const has = saved.includes(id);
   if (onlyOn && has) return true;
   saved = has ? saved.filter(x => x !== id) : [id, ...saved];
@@ -178,6 +193,7 @@ document.querySelectorAll('.scrim').forEach(s => s.addEventListener('click', e =
 const countCards = bs => bs.reduce((n, b) => n + cardsOf(b).length, 0);
 const freeLink = t => `https://www.gutenberg.org/ebooks/search/?query=${encodeURIComponent(t)}`;
 function openLib() {
+  track('library', 'Opened Library', true);
   if (scope.kind === 'shelf') nav = [scope.lib, scope.shelf];
   else if (scope.kind === 'library') nav = [scope.lib];
   else if (nav.length && !libs().find(l => l.id === nav[0])) nav = [];
@@ -269,6 +285,7 @@ const findLinks = t => [
   ['Open Library', 'Free digital borrowing', `https://openlibrary.org/search?q=${encodeURIComponent(t)}&mode=ebooks`]
 ];
 function openBook(id) {
+  track('book/' + id, 'Book: ' + id, true);
   const b = books.find(x => x.id === id); if (!b) return;
   const L = libs(), p = placeOf(b, L), n = cardsOf(b).length, f = textFor(b), pr = f && progressOf(f);
   $('#bookPanel').innerHTML = `<div class="hd"><div class="bookhd"><span class="cover" style="background:${okColor(b.color)}"></span><div><h3>${esc(b.title)}</h3><p class="sub">${esc(b.author || '')}${p.s && p.l.id !== 'unsorted' ? `<br>${esc(p.l.name)} · ${esc(p.s.name)}` : ''}</p></div></div><button type="button" class="x" data-close aria-label="Close">✕</button></div>
@@ -293,6 +310,7 @@ function applyReaderPrefs() {
   return pref;
 }
 async function openReader(f) {
+  track('read/' + String(f).replace(/\.json$/, ''), 'Read full book: ' + f, true);
   $('#reader').hidden = false; applyReaderPrefs();
   $('#rBook').textContent = 'Loading…'; $('#rChap').textContent = ''; $('#rBody').innerHTML = '';
   try {
@@ -447,6 +465,7 @@ function dress(i) {
 }
 function undress(i) { const el = rfeed.children[i]; if (!el || !el.dataset.d) return; el.querySelectorAll('.blob,.ghost,.stage').forEach(n => n.remove()); delete el.dataset.d; el._scenes = null; el.classList.remove('act'); }
 function openReels() {
+  track('reels', 'Opened Reels', true);
   if (phase !== 'ready') { toast('Still loading'); return; }
   const l = list(); if (!l.length) { toast(scope.kind === 'saved' ? 'Save a card first' : 'Nothing to play here'); return; }
   const start = currentId();
@@ -641,12 +660,13 @@ async function load() {
     config = cfg && Array.isArray(cfg.libraries) ? cfg : { libraries: [] };
     books = [...byId.values()];
     phase = 'ready';
+    if (!window.__eerahCounted) { window.__eerahCounted = 1; track('/', 'App opened (' + PLATFORM + ')'); }
   } catch (e) { phase = 'error'; }
   render(store.get('underline.pos', null));
   if (NATIVE) { renderDaily(); scheduleDaily(); if (P.SplashScreen) P.SplashScreen.hide().catch(() => {}); }
 }
 load();
-const APP_VERSION = '10';
+const APP_VERSION = '11';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;

@@ -25,7 +25,7 @@ Everything needed to put Eerah on the App Store and Google Play. Screenshots and
    - `APPLE_TEAM_ID`: your Team ID
 6. **Build and upload.** Repo → **Actions** → iOS build → Run workflow → leave "Upload to TestFlight" ticked → Run. It takes about 15–20 minutes. The build then appears in App Store Connect → TestFlight about 10–30 minutes later.
 7. **Test on your iPhone.** Install the **TestFlight** app. In App Store Connect → TestFlight, add yourself under Internal Testing, then open the invite on your phone.
-8. **Fill in the listing and submit.** Use the text below and upload the `iphone-6.9-*.png` screenshots. Set App Privacy to **Data Not Collected**. Pick the build and tap **Add for Review**, then **Submit**. Review usually takes 1–3 days.
+8. **Fill in the listing and submit.** Use the text below and upload the `iphone-6.9-*.png` screenshots. Set App Privacy as described under Privacy answers below (anonymous usage data only). Pick the build and tap **Add for Review**, then **Submit**. Review usually takes 1–3 days.
 
 ### Google Play ($25 one-time)
 
@@ -38,7 +38,7 @@ Everything needed to put Eerah on the App Store and Google Play. Screenshots and
    - Ads: no ads
    - Content rating: fill in the questionnaire (Reference/Education, no violence, no user content). Expect "Everyone" or "Teen".
    - Target audience: 13+ (choosing an age range that includes children triggers extra Families requirements)
-   - Data safety: no data collected, no data shared
+   - Data safety: App activity (app interactions) collected for analytics, not shared, not linked to the user
    - Store listing: the text below, `play-icon-512.png`, `play-feature-graphic-1024x500.png`, and the `android-*.png` screenshots
 5. **Test.** Testing → Closed testing → Create track → upload the `.aab`. Add at least **12 testers** (friends' Gmail addresses) and keep the test running for **14 days**. New personal accounts must do this before going public.
 6. **Go to production.** After 14 days, Dashboard → Apply for production. Once approved, create a production release with the same `.aab`.
@@ -89,8 +89,8 @@ No login is required. The app bundles a library of original book-summary cards p
 
 ## App privacy answers
 
-- **Apple App Privacy:** Data Not Collected.
-- **Google Data safety:** no data collected or shared. Data is not encrypted in transit because none is sent; book files are fetched over HTTPS. There is no account, so no deletion mechanism is needed.
+- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.**
+- **Google Data safety:** App activity → App interactions, collected (not shared), processed ephemerally for analytics, not linked to the user. Data is not encrypted in transit because none is sent; book files are fetched over HTTPS. There is no account, so no deletion mechanism is needed.
 
 ## Releasing updates
 
