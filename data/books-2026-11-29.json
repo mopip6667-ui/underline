@@ -1613,5 +1613,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "The Innovators"
+ },
+ {
+  "id": "the-analects-2026112919",
+  "author": "Confucius",
+  "cards": [
+   {
+    "apply": "Pick one skill your role will need next year and put two 30-minute practice blocks for it on this week's calendar.",
+    "meaning": "The collection opens with learning, not rules. For Confucius, steady study and practice are a source of joy, and self-cultivation is the foundation everything else rests on.",
+    "text": "Is it not pleasant to learn with a constant perseverance and application?",
+    "type": "quote"
+   },
+   {
+    "apply": "End each workday this week with three questions: did I keep my word, was I straight with people, did I apply what I learned?",
+    "meaning": "His disciple Zengzi asks each day: was I faithful in work for others, sincere with friends, and did I practise what I was taught? Character is built by small, regular audits.",
+    "text": "I daily examine myself on three points.",
+    "type": "quote"
+   },
+   {
+    "apply": "After the next report or article you read, write three lines: what it claims, whether you agree, and what you'll do differently.",
+    "meaning": "Reading without reflection leaves you with facts you can't use; reflection without study leads to confident error. Confucius wants both, working together.",
+    "text": "Learning without thought is labour lost; thought without learning is perilous.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next meeting, say 'I don't know yet, I'll check' once instead of guessing, then follow up within a day.",
+    "meaning": "Real knowledge includes an honest map of its own edges. Pretending to know is worse than ignorance because it stops you from finding out.",
+    "text": "When you do not know a thing, to allow that you do not know it;—this is knowledge.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before your next negotiation or decision, write down what the fair outcome looks like before you calculate your own upside.",
+    "meaning": "Confucius contrasts the junzi, the exemplary person, with the 'mean' or small person. The difference is the question each asks first: is it right, or what's in it for me?",
+    "text": "Ask what is right before asking what you gain",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one colleague whose work you admire and one habit of theirs to copy this week.",
+    "meaning": "The full line adds: when we see the opposite, turn inward and examine ourselves. Other people are mirrors, and both good and bad examples are lessons about you.",
+    "text": "When we see men of worth, we should think of equalling them.",
+    "type": "quote"
+   },
+   {
+    "apply": "Introduce a junior colleague to someone useful for their career, or give them credit by name in a meeting this week.",
+    "meaning": "Confucius says the person of true virtue, wishing to be established, seeks to establish others too. Ren, humaneness, is not private purity but lifting people around you.",
+    "text": "Help others rise as you want to rise yourself",
+    "type": "idea"
+   },
+   {
+    "apply": "Before sending a tough email, reread it as the recipient. Cut anything you'd resent receiving.",
+    "meaning": "Asked for one word to guide a whole life, Confucius offers 'reciprocity' (shu). It is a negative form of the Golden Rule and runs through his whole ethics.",
+    "text": "What you do not want done to yourself, do not do to others.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick a strength you overuse, like detail or speed, and deliberately dial it back on one task this week.",
+    "meaning": "Confucius praises the Constant Mean: excess and deficiency are both failures. Good judgment means fitting the action to the situation, not maximising one trait.",
+    "text": "To go beyond is as wrong as to fall short.",
+    "type": "quote"
+   },
+   {
+    "apply": "Find one fuzzy term in your team's work, like 'done' or 'priority', and agree a precise definition.",
+    "meaning": "Asked what he'd do first in government, Confucius says rectify the names: words must match reality. Vague or false labels breed confusion, then failed affairs.",
+    "text": "If names are not correct, nothing gets done",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, under-promise one deadline and deliver early, rather than announcing big plans.",
+    "meaning": "Confucius distrusts glib talk. He repeatedly prefers people whose deeds run ahead of their words, and warns that fine speech often masks little virtue.",
+    "text": "The superior man is modest in his speech, but exceeds in his actions.",
+    "type": "quote"
+   },
+   {
+    "apply": "Model the behaviour you want, such as punctuality or clear notes, for a week before asking your team for it.",
+    "meaning": "Confucius argues rulers should govern by virtue and propriety rather than punishments. When those at the top act well, conduct below improves; force only teaches people to dodge.",
+    "text": "Lead by example, and people follow without orders",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2a0c",
+  "createdAt": 1796000024088,
+  "library": "mind",
+  "order": 215,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "The Analects"
  }
 ]
