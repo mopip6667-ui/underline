@@ -1953,5 +1953,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Predictably Irrational"
+ },
+ {
+  "id": "cobalt-red-2026112923",
+  "author": "Siddharth Kara",
+  "cards": [
+   {
+    "apply": "Pick one product you rely on daily and trace where its key raw material comes from. Note how much of that path you can actually verify.",
+    "meaning": "Kara opens with the paradox at the heart of the book: lithium-ion batteries need cobalt, and most of the world's supply comes from Katanga in the Democratic Republic of the Congo. The clean tech in our pockets starts in some of the poorest, most dangerous mines on earth.",
+    "text": "Phones and EVs run on cobalt hand-dug in Congo.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a resource-rich region, read its history of who has captured the value. Past patterns often predict today's governance risks.",
+    "meaning": "Kara links today's cobalt rush to a long line of extraction: ivory and rubber under King Leopold II's Congo Free State, then Belgian colonial mining, then decades of Mobutu-era plunder. The commodity changes; the pattern of wealth flowing out while locals suffer does not.",
+    "text": "Congo's riches have drawn outside exploiters for a century.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a company cites 'responsible sourcing', ask what share of its supply is audited on the ground, not just on paper.",
+    "meaning": "Alongside big industrial mines, huge numbers of informal diggers, known locally as creuseurs, work pits and tunnels by hand. Kara describes adults and children hauling sacks of ore for a few dollars a day, with no safety gear or support.",
+    "text": "Artisanal miners dig with shovels, rebar and bare hands.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat missing data as a risk signal. When a supply chain can't report incidents, assume the problem is larger, not smaller.",
+    "meaning": "Hand-dug tunnels have no proper supports, and Kara records collapses that bury diggers alive. Because the work is informal, injuries and deaths are rarely documented, so the true human cost stays invisible in official figures.",
+    "text": "Tunnel collapses kill miners, and many deaths go uncounted.",
+    "type": "idea"
+   },
+   {
+    "apply": "In any industrial investment you study this week, look for environmental liabilities that sit off the balance sheet but could land on it later.",
+    "meaning": "Kara reports toxic exposure from handling and washing ore, contaminated water and polluted farmland around mining towns. The harm spreads beyond the pits to households and children who never dig at all.",
+    "text": "Cobalt dust poisons workers, families and nearby communities.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where inputs get pooled or commingled in a supply chain you know. That mixing point is where traceability claims usually break.",
+    "meaning": "Artisanal ore is sold at trading depots, often run by foreign buyers, then mixed with industrial output before export and refining. Kara argues that once blended, it becomes nearly impossible to prove any battery is free of child or forced labour.",
+    "text": "Hand-dug cobalt gets laundered into the 'clean' supply chain.",
+    "type": "idea"
+   },
+   {
+    "apply": "Question tidy categories in disclosures. Ask how a firm actually polices the line it claims between 'good' and 'bad' supply.",
+    "meaning": "Companies like to say their big mechanised mines are clean and the informal sector is someone else's problem. Kara finds diggers working on or beside industrial concessions, and ore flowing between the two, so the neat divide is largely a story.",
+    "text": "Industrial and artisanal mining are not separate worlds.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any critical mineral you track, list who mines it, who refines it and where. Concentration at any one step is a strategic risk.",
+    "meaning": "Kara describes how Chinese companies came to own or finance many major Katanga mines and dominate cobalt refining. That gives them heavy influence over the battery supply chain and over terms with the Congolese state.",
+    "text": "Chinese firms control much of Congo's mining and refining.",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a resource project, discount for jurisdiction risk: contract stability, corruption and the chance of renegotiation or seizure.",
+    "meaning": "Kara points to corruption, opaque contracts and armed security around concessions. Huge mineral wealth has done little for most people in mining towns, a classic case of the resource curse where riches enrich elites and foreigners.",
+    "text": "Weak governance lets value leak away from ordinary Congolese.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting an ESG claim, ask who did the audit, how often, and whether it was announced in advance. Unannounced site checks carry more weight.",
+    "meaning": "Tech and car makers publish codes of conduct and supplier audits. Kara argues these rarely see what happens at artisanal sites and depots, so assurances of clean supply rest more on paperwork than on verified conditions.",
+    "text": "Corporate audits and pledges often fail to reach the pits.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break down the value chain of one product you cover: who earns what at each step. It often reveals both ethical risk and where pricing power sits.",
+    "meaning": "Kara describes a ladder of value: traders, exporters, refiners, battery makers and brands each take a margin, while the person who dug the ore earns a sliver. The book asks readers to see that whole ladder, not just the shiny product at the top.",
+    "text": "Everyone up the chain profits except the digger.",
+    "type": "idea"
+   },
+   {
+    "apply": "Raise supply-chain due diligence in one meeting this week, whether in a buying decision, an investment memo or a vendor review.",
+    "meaning": "The book closes by arguing that the companies and consumers who benefit most must accept responsibility: pay fairer prices, fund safe conditions and stop relying on deniability. The green transition, he insists, can't be built on hidden suffering.",
+    "text": "Brands must own what happens in their supply chains.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a2a5a",
+  "createdAt": 1796014422775,
+  "library": "finance",
+  "order": 219,
+  "shelf": "materials",
+  "source": "hourly",
+  "title": "Cobalt Red"
  }
 ]
