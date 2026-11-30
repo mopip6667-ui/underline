@@ -1103,5 +1103,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Competitive Advantage"
+ },
+ {
+  "id": "dialogues-concerning-two-new-sciences-2026113013",
+  "title": "Dialogues Concerning Two New Sciences",
+  "author": "Galileo Galilei",
+  "color": "#1f3b45",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 233,
+  "source": "hourly",
+  "createdAt": 1796064800012,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Written under house arrest, aimed at the next generation",
+    "meaning": "Galileo finished this book after his 1633 condemnation, banned from publishing in Italy; it appeared in Leiden in 1638. He considered it his most important work, founding two sciences: the strength of materials and the mathematics of motion.",
+    "apply": "When a door closes on your main project, ask which durable skill or body of work you can still build. Write it down this week."
+   },
+   {
+    "type": "idea",
+    "text": "Three voices argue so the reader can judge",
+    "meaning": "Salviati speaks for Galileo, Sagredo is the curious, sharp layman, and Simplicio defends Aristotle. The dialogue form lets objections be raised and answered openly instead of simply asserting conclusions.",
+    "apply": "Before your next big recommendation, write the strongest objection a skeptic would raise and answer it in the memo itself."
+   },
+   {
+    "type": "idea",
+    "text": "Size changes everything: you cannot just scale things up",
+    "meaning": "Volume, and so weight, grows with the cube of size while strength grows with cross-section, the square. A ship, building or animal enlarged in proportion becomes weaker relative to its own weight and eventually collapses.",
+    "apply": "When a plan works small, list what breaks at ten times the size: people, systems, costs. Fix the first constraint before scaling."
+   },
+   {
+    "type": "idea",
+    "text": "Giants would need monstrous bones",
+    "meaning": "Galileo shows a bone enlarged three times in length would have to be far thicker to carry its animal, which is why large creatures look stockier than small ones. Nature's designs are tuned to their size.",
+    "apply": "Compare unit economics of your smallest and largest customers or deals. Note where the larger ones need disproportionately more support."
+   },
+   {
+    "type": "idea",
+    "text": "Tie a heavy and light stone together to break Aristotle",
+    "meaning": "If heavier things fell faster, tying a slow stone to a fast one should both slow it and, being heavier, speed it up. The contradiction shows that in the absence of resistance, weight does not set the speed of fall.",
+    "apply": "Test a belief you rely on by asking what it implies in an edge case. If it contradicts itself there, rethink it."
+   },
+   {
+    "type": "idea",
+    "text": "In a vacuum, everything falls at the same speed",
+    "meaning": "Galileo argues that differences in falling speed come from the medium, like air or water, resisting light objects more. Remove the resistance and lead and feathers would fall together.",
+    "apply": "When outcomes differ, separate the core driver from friction. Ask what the result would be if fees, delays or noise were removed."
+   },
+   {
+    "type": "idea",
+    "text": "A pendulum's swing time depends on its length",
+    "meaning": "Salviati notes swings take nearly the same time whether wide or narrow, and that length must quadruple to double the period. This regularity later made pendulum clocks possible.",
+    "apply": "Find one steady rhythm in your work, like a weekly review, and keep its timing fixed even when the workload swings."
+   },
+   {
+    "type": "idea",
+    "text": "Infinity does not obey the rules of more and less",
+    "meaning": "Every number has a square, so there are as many squares as numbers, though squares grow rare. Galileo concludes that 'greater', 'less' and 'equal' do not apply to infinite quantities.",
+    "apply": "When a model's numbers run to extremes, like infinite growth or zero risk, treat its comparisons as broken and recheck assumptions."
+   },
+   {
+    "type": "idea",
+    "text": "Hollow beams beat solid ones for the same weight",
+    "meaning": "Galileo shows a hollow tube resists bending far better than a solid rod of equal material, which is why nature uses hollow bones and reeds. Structure matters as much as the amount of material.",
+    "apply": "Before adding headcount or budget, see whether reorganising what you already have gives more strength for the same input."
+   },
+   {
+    "type": "idea",
+    "text": "Falling distance grows with the square of time",
+    "meaning": "In uniformly accelerated motion, distances covered from rest grow as the square of time elapsed. Distances in successive equal intervals follow the odd numbers: 1, 3, 5, 7.",
+    "apply": "Spot compounding in your own numbers, like revenue or debt, and chart it against time; steady acceleration looks slow, then sudden."
+   },
+   {
+    "type": "idea",
+    "text": "Slow the fall down to measure it",
+    "meaning": "Unable to time free fall, Galileo rolled a bronze ball down a smooth inclined groove and timed it by weighing water from a vessel. Diluting the effect made the law measurable and repeatable.",
+    "apply": "If a process is too fast or messy to study, find a slower version of it, like a pilot or a sample, and measure that first."
+   },
+   {
+    "type": "idea",
+    "text": "Projectiles trace a parabola",
+    "meaning": "Day Four combines steady horizontal motion with accelerating vertical fall, producing a parabolic path. Galileo shows a range is greatest when launched at 45 degrees, uniting motion into one mathematical picture.",
+    "apply": "Break one complex problem this week into independent parts, solve each, then combine the answers instead of tackling it whole."
+   }
+  ]
  }
 ]
