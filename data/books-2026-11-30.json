@@ -1364,5 +1364,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "King of Capital"
+ },
+ {
+  "id": "the-signal-and-the-noise-2026113016",
+  "author": "Nate Silver",
+  "cards": [
+   {
+    "apply": "Before adding another metric to your dashboard this week, write down which decision it would change. If none, leave it out.",
+    "meaning": "Silver's opening argument: the information age floods us with data, but most of it is noise. The number of possible patterns grows faster than the real signals, so it gets easier to find false ones and harder to see what matters.",
+    "text": "More data brings more noise, not automatically more truth",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one model you rely on and ask: which assumption, if it failed for everyone at once, would break it?",
+    "meaning": "Rating agencies gave mortgage securities top ratings by assuming home-loan defaults were largely independent. When house prices fell nationwide, defaults moved together, and models that looked precise proved badly wrong outside the conditions they were built on.",
+    "text": "The 2008 crisis was a failure of prediction",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next big call, write the strongest case from a framework you usually ignore before deciding.",
+    "meaning": "Drawing on Philip Tetlock's research, Silver contrasts hedgehogs, who view the world through one big idea, with foxes, who use many approaches and admit uncertainty. Foxes forecast better, even though hedgehogs make better TV.",
+    "text": "Be a fox, not a hedgehog",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a short log of the predictions you make at work, with a date, and check them in three months.",
+    "meaning": "Silver graded predictions made on a political talk show and found they came true roughly half the time. Confidence and airtime say little about accuracy, because pundits are rarely held to account for what they forecast.",
+    "text": "TV pundits are right about as often as a coin flip",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair your next spreadsheet analysis with a conversation with someone close to the ground, like a customer or site manager.",
+    "meaning": "In baseball, Silver built a statistical system for projecting players, yet he found good scouts still added value. Numbers capture what is measurable; skilled observers notice what isn't. The winners combine the two rather than choosing sides.",
+    "text": "The best forecasts blend statistics with judgment",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one forecast you make repeatedly, like monthly sales, and compare it to actuals every time so you can improve it.",
+    "meaning": "Weather forecasts have become far more accurate over recent decades, thanks to better data, more computing power and forecasters who adjust models using experience. Silver holds it up as proof that hard prediction problems can improve with honest feedback.",
+    "text": "Weather forecasting is a quiet success story",
+    "type": "idea"
+   },
+   {
+    "apply": "If a model has many inputs and fits the past perfectly, test it on data it hasn't seen before trusting it.",
+    "meaning": "A model tuned too tightly to past data explains history beautifully but predicts the future badly. Silver uses earthquake forecasting to show how researchers fooled themselves by fitting patterns that were really chance.",
+    "text": "Overfitting mistakes noise for signal",
+    "type": "idea"
+   },
+   {
+    "apply": "When you quote a forecast, give a range and your confidence, not a single number.",
+    "meaning": "Silver shows that economists' forecasts of growth often miss outside the ranges they claim, and few predicted recent recessions in advance. The economy is complex, data gets revised, and forecasters are rewarded more for sounding sure than for being right.",
+    "text": "Economic forecasts are far less certain than they look",
+    "type": "idea"
+   },
+   {
+    "apply": "Put a rough percentage on one belief about your business today, and note what evidence would move it up or down.",
+    "meaning": "Bayes' theorem is the heart of the book: start with a prior belief, then adjust it in proportion to how strongly new evidence supports it. Good forecasters neither ignore new information nor overreact to it.",
+    "text": "Think in probabilities, and update with Bayes",
+    "type": "idea"
+   },
+   {
+    "apply": "Before reacting to an alarming result, ask how often this kind of thing happens in general.",
+    "meaning": "Silver's medical-test example: even an accurate test can produce mostly false alarms when the condition is rare. Ignoring how common something is to begin with, the base rate, leads people to misread striking evidence.",
+    "text": "Your prior matters as much as the evidence",
+    "type": "idea"
+   },
+   {
+    "apply": "Before making a trade or bet, name who is on the other side and why you think you know more than they do.",
+    "meaning": "Silver played poker professionally and found winnings came largely from weaker players. Markets work similarly but are harder: so many skilled players compete that beating them consistently is rare, and herding can still inflate bubbles.",
+    "text": "In poker and markets, most profit comes from others' mistakes",
+    "type": "idea"
+   },
+   {
+    "apply": "List one risk your team has never seen happen, and spend ten minutes on what the early warning signs would look like.",
+    "meaning": "Silver argues that surprises like Pearl Harbor and 9/11 were not unthinkable; the warning signs existed but didn't fit what people expected. Rare, large events follow patterns too, and dismissing them because they feel strange is a forecasting error.",
+    "text": "Unfamiliar is not the same as improbable",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2347",
+  "createdAt": 1796075578099,
+  "library": "psych",
+  "order": 236,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "The Signal and the Noise"
  }
 ]
