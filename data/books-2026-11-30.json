@@ -848,5 +848,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "Symposium"
+ },
+ {
+  "author": "Daniel Kahneman, Olivier Sibony & Cass R. Sunstein",
+  "cards": [
+   {
+    "apply": "Pick one recurring judgment on your team (a rating, a valuation, a hire) and ask two people to make it on the same case independently.",
+    "meaning": "The book's core claim. Professionals judging the same case reach very different answers, and they rarely notice, because each one sees only their own verdict.",
+    "text": "Wherever there is judgment, there is noise, and more of it than you think.",
+    "type": "quote"
+   },
+   {
+    "apply": "When reviewing a past forecast miss, ask whether your team was off in the same direction (bias) or all over the place (noise).",
+    "meaning": "Bias is judgments consistently off in one direction; noise is judgments scattered where they should agree. Picture shots at a target: a tight cluster off-centre is bias, shots sprayed everywhere is noise.",
+    "text": "Error has two parts: bias and noise.",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a 'how much did we disagree?' line to your next model review, not just 'were we too high or too low?'",
+    "meaning": "Measured by squared error, noise and bias add to total error in the same way. Organisations obsess over bias stories but rarely measure scatter, so a large source of error goes unmanaged.",
+    "text": "Noise costs as much as bias, yet gets ignored.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run a mini noise audit: give the same deal or file to three colleagues and compare their numbers before discussing.",
+    "meaning": "In a noise audit the authors ran, executives guessed underwriters' quotes on the same case would differ by around 10%. The median gap was roughly five times that, meaning the price a client got was largely a lottery.",
+    "text": "An insurer expected 10% disagreement and found about 55%.",
+    "type": "idea"
+   },
+   {
+    "apply": "Re-score one item you rated last month without looking at the old score; any gap is your own occasion noise.",
+    "meaning": "Level noise is some judges being harsher overall. Pattern noise is judges reacting differently to particular cases. Occasion noise is the same person judging differently depending on mood, time or what came just before.",
+    "text": "Level, pattern and occasion: the three faces of noise.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a five-factor checklist with equal weights for a decision you make often, and compare it to your gut on the next few cases.",
+    "meaning": "Decades of research show mechanical formulas, even crude equally weighted ones, usually predict better than professionals. People are inconsistent; a rule applies the same weights every time.",
+    "text": "Simple rules beat expert judgment surprisingly often.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three or four factors you actually weigh when screening ideas, then apply them strictly for a week.",
+    "meaning": "When researchers built a formula copying how each expert weighs cues, the formula usually beat the expert it was modelled on. Stripping out the person's random inconsistency improves accuracy.",
+    "text": "A model of the judge outperforms the judge.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next estimate meeting, have everyone write their number down before anyone speaks, then average.",
+    "meaning": "Averaging several estimates cancels out scatter, but only if people judge before hearing each other. Discussion first lets early or loud voices anchor everyone, so the errors stop cancelling.",
+    "text": "Average independent judgments to cut noise.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a key forecast this week, make a second estimate tomorrow assuming the first was off, then use the average.",
+    "meaning": "Studies found that averaging your own two estimates, made at different times or by assuming your first was wrong, beats either one alone. It is a cheap way to tame your own occasion noise.",
+    "text": "Ask yourself twice: the crowd within.",
+    "type": "idea"
+   },
+   {
+    "apply": "Withhold the summary or recommendation from reviewers until they've formed a view on the raw facts.",
+    "meaning": "Like handwashing, noise reduction works without identifying each specific error. Tactics include sequencing information so first impressions don't take over, breaking judgments into parts, and using relative scales.",
+    "text": "Practise decision hygiene, even without knowing the germ.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next candidate or investment, score four defined criteria separately before forming an overall view.",
+    "meaning": "The authors' 'mediating assessments protocol' splits a big decision into independent assessments, each scored separately, with intuition allowed only at the end. Structured interviews use the same idea and predict better than free-form ones.",
+    "text": "Structure judgments: score parts first, decide last.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you feel certain about a forecast, write down the range of outcomes you'd honestly not be shocked by.",
+    "meaning": "Many outcomes are simply hard to forecast, and correlations between predictions and results are often modest. Confident experts underrate this, which is part of why they trust their noisy intuitions.",
+    "text": "Accept objective ignorance; the future is less predictable than it feels.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f2a",
+  "createdAt": 1796053938000,
+  "library": "psych",
+  "order": 230,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Noise",
+  "id": "noise-2026113010"
  }
 ]
