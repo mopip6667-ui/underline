@@ -1783,5 +1783,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Lean Thinking"
+ },
+ {
+  "id": "grant-2026112921",
+  "title": "Grant",
+  "author": "Ron Chernow",
+  "color": "#3a1a2a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 217,
+  "source": "hourly",
+  "createdAt": 1796007234261,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "At 39, Grant was a failure selling leather goods in Galena",
+    "meaning": "After leaving the army in 1854, Grant failed at farming and business, even selling firewood in St. Louis. Chernow shows the Civil War found him humbled, not finished. Years of setbacks built a quiet stubbornness that later won battles.",
+    "apply": "List one past setback you rarely mention. Write down a skill it forced you to build that you still use today."
+   },
+   {
+    "type": "idea",
+    "text": "Grant's drinking was real, and so was his fight against it",
+    "meaning": "Chernow argues Grant was a binge drinker who struggled with alcohol for life, not a constant drunk. His aide John Rawlins acted as a guardrail. Grant's record shows he stayed sober when the stakes were highest.",
+    "apply": "Name one habit that hurts your judgment under stress. Ask a trusted colleague to call it out when they see it."
+   },
+   {
+    "type": "idea",
+    "text": "Your enemy fears you as much as you fear him",
+    "meaning": "In his memoirs Grant recalls marching on a Confederate camp in Missouri, terrified, only to find it abandoned. He realized the other side feared him just as much. He said he never forgot the lesson.",
+    "apply": "Before your next tough negotiation, write down what the other side is worried about. Lead with that, not your own fear."
+   },
+   {
+    "type": "quote",
+    "text": "No terms except an unconditional and immediate surrender can be accepted.",
+    "meaning": "Grant's 1862 reply to the Confederate commander at Fort Donelson. The capture of some 12,000 troops gave the Union its first major victory and earned him the nickname 'Unconditional Surrender' Grant.",
+    "apply": "In your next deal, state your one non-negotiable term clearly and early, so it isn't lost in the back-and-forth."
+   },
+   {
+    "type": "idea",
+    "text": "Surprised at Shiloh, Grant refused to retreat and struck back",
+    "meaning": "Caught off guard on the first day, Grant held on and counterattacked the next. Critics called for his removal. Lincoln reportedly said 'I can't spare this man; he fights,' though the line comes secondhand from a journalist.",
+    "apply": "After your next bad day at work, decide on one concrete step forward before you end the day. Don't let the setback set the pace."
+   },
+   {
+    "type": "idea",
+    "text": "At Vicksburg, Grant cut loose from his supply lines",
+    "meaning": "After failed attempts, Grant marched his army down the river's west bank, crossed below Vicksburg and lived off the land. He won five battles in about three weeks, then besieged the city until it surrendered on July 4, 1863.",
+    "apply": "When a project keeps stalling, list the assumptions you've never questioned. Test whether dropping one opens a faster path."
+   },
+   {
+    "type": "idea",
+    "text": "Grant kept moving south when others would have pulled back",
+    "meaning": "After the bloody Wilderness battle in 1864, earlier Union generals had retreated. Grant turned his army south toward Richmond instead. His steady pressure on Lee was costly, but it kept the initiative with the Union.",
+    "apply": "Pick one long-running goal that has stalled. Schedule the next action this week, even if it's small, so momentum doesn't die."
+   },
+   {
+    "type": "idea",
+    "text": "Grant openly regretted his final assault at Cold Harbor",
+    "meaning": "In his memoirs Grant wrote that he always regretted the final assault at Cold Harbor, where thousands fell for no gain. Chernow presents him as a commander who could own his errors plainly.",
+    "apply": "In your next team review, name one decision of yours that didn't work and what you'd do differently. It invites others to be honest."
+   },
+   {
+    "type": "idea",
+    "text": "At Appomattox, Grant won the peace with generous terms",
+    "meaning": "Grant let Lee's men go home on parole, keep their horses for spring planting and let officers keep their sidearms. He also sent rations to the starving army. He wanted reunion, not humiliation.",
+    "apply": "When you win an argument or deal, offer the other side one gesture that saves face. It makes the next deal easier."
+   },
+   {
+    "type": "idea",
+    "text": "President Grant fought the first Ku Klux Klan and won",
+    "meaning": "Chernow reframes Grant's presidency. He backed the new Justice Department and the Enforcement Acts, and used the 1871 Ku Klux Klan Act to prosecute Klansmen in the South. It was a serious defense of Black citizens' rights.",
+    "apply": "Find one rule at work that exists on paper but isn't enforced. Raise it with whoever owns it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Grant's great weakness was trusting the wrong people",
+    "meaning": "His administration was hit by scandals like the Whiskey Ring, which reached his secretary Orville Babcock. Later, Wall Street swindler Ferdinand Ward bankrupted him in 1884. Grant's loyalty often blinded him to bad actors.",
+    "apply": "Review one person or partner you rely on heavily. Check their recent work against facts, not your goodwill toward them."
+   },
+   {
+    "type": "idea",
+    "text": "Dying and broke, Grant wrote a masterpiece to save his family",
+    "meaning": "Ill with throat cancer, Grant raced to finish his memoirs and completed them days before he died in July 1885. Published by Mark Twain, they earned his widow a fortune and remain among the finest military memoirs.",
+    "apply": "Write down the one piece of work you'd most want to finish if time were short. Block an hour for it this week."
+   }
+  ]
  }
 ]
