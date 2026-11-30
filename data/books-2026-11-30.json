@@ -338,5 +338,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Four Thousand Weeks"
+ },
+ {
+  "id": "skunk-works-2026113004",
+  "author": "Ben R. Rich & Leo Janos",
+  "cards": [
+   {
+    "apply": "Pick one stalled project and ask what a team of five, given full authority, could ship in a month.",
+    "meaning": "In 1943 Kelly Johnson's handpicked Lockheed crew delivered the XP-80 prototype in 143 days, working in a rented circus tent beside a smelly plastics plant. Engineers nicknamed it the 'Skonk Works' after a comic strip, and the name stuck.",
+    "text": "A small team built America's first jet fighter in 143 days",
+    "type": "idea"
+   },
+   {
+    "apply": "List the approvals your current project needs and cut one this week that adds no real information.",
+    "meaning": "Johnson wrote down how the shop ran: one manager with real control, a small fraction of the usual headcount, simple drawings, minimal reports and close trust with the customer. Rich treats the rules as the true secret behind the planes.",
+    "text": "Kelly Johnson's 14 rules: authority, few people, little paperwork",
+    "type": "idea"
+   },
+   {
+    "apply": "Commit to one deadline publicly this week, say little until it ships, and hit the date.",
+    "meaning": "This was the Skunk Works motto under Kelly Johnson. Speed, secrecy and keeping promises were treated as one discipline: a team that talks less and delivers on schedule earns the freedom to keep working that way.",
+    "text": "Be quick, be quiet, and be on time.",
+    "type": "quote"
+   },
+   {
+    "apply": "Spend an hour this week with whoever uses your work, a trader, a client or a site team, and watch where it breaks.",
+    "meaning": "Johnson insisted engineers sit a short walk from where the parts were built. Problems got fixed in minutes by the person who drew the part, instead of travelling through weeks of memos.",
+    "text": "Put designers within shouting distance of the shop floor",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the single person who can say yes on your biggest open deal and get time with them directly.",
+    "meaning": "In the mid-1950s the CIA needed a spy plane to overfly the Soviet Union. Johnson's team built the U-2 fast and, by Rich's account, under budget, because the customer gave a direct line to a decision-maker instead of committees.",
+    "text": "The U-2 went from handshake to flight in about eight months",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask which of your firm's or holdings' advantages is most likely to erode in three years, and note what replaces it.",
+    "meaning": "Johnson knew Soviet missiles would eventually reach the U-2, so work on a faster, higher successor began before Francis Gary Powers was downed. Rich's lesson is to build the replacement while the current advantage still works.",
+    "text": "Every edge expires: the U-2 was shot down in 1960",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one critical input in a company you follow back to its true source and ask who could cut it off.",
+    "meaning": "The A-12 and SR-71 got so hot at Mach 3 that they had to be built mostly from titanium, a metal few knew how to work. Rich recounts that much of the ore was bought from the Soviet Union through intermediaries, its use kept secret.",
+    "text": "The Blackbird flew at Mach 3 on Soviet titanium",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one paper or report from outside your field this week and write down one idea you could borrow.",
+    "meaning": "Lockheed mathematician Denys Overholser found Pyotr Ufimtsev's published work on how flat edges scatter radar. It let the team calculate radar returns for flat panels, so they designed a faceted shape nicknamed the 'Hopeless Diamond'.",
+    "text": "Stealth came from an obscure Soviet physics paper",
+    "type": "idea"
+   },
+   {
+    "apply": "Test one assumption your team treats as settled by asking for the data, not the senior opinion.",
+    "meaning": "The retired founder was skeptical that the angular shape would beat his rounder designs. Radar tests proved the young team right. Rich uses it to show that past genius doesn't guarantee being right about the next leap.",
+    "text": "Even Kelly Johnson doubted the faceted design",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big commitment, design the cheapest test that could prove you wrong.",
+    "meaning": "Before building a fleet, Lockheed flew two small test aircraft, Have Blue, in the late 1970s. Cheap prototypes answered the big question, can a faceted plane fly and hide from radar, before billions were committed.",
+    "text": "Have Blue proved stealth with two small prototypes",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the 20% of your work that drives most results, and guard more of your week for it.",
+    "meaning": "In the 1991 Gulf War a small stealth fleet flew a tiny share of sorties yet struck many of the most heavily defended targets around Baghdad. Rich presents it as the payoff from a decade of quiet, risky work.",
+    "text": "A few F-117s struck targets far beyond their numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "Time how long one routine request takes to clear in your organisation, then propose one step to remove.",
+    "meaning": "Rich ends warning that audits, security rules and procurement paperwork had multiplied, raising costs and stretching timelines. He argued small empowered teams and prototypes, not bigger bureaucracies, keep a country and a company ahead.",
+    "text": "Red tape, not engineering, is what slows great teams",
+    "type": "idea"
+   }
+  ],
+  "color": "#26303a",
+  "createdAt": 1796032400727,
+  "library": "finance",
+  "order": 224,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Skunk Works"
  }
 ]
