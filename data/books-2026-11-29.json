@@ -1868,5 +1868,90 @@
     "apply": "Write down the one piece of work you'd most want to finish if time were short. Block an hour for it this week."
    }
   ]
+ },
+ {
+  "id": "predictably-irrational-2026112922",
+  "author": "Dan Ariely",
+  "cards": [
+   {
+    "apply": "When you present options to a client or boss, notice which one you've made look best by comparison, and check that it really is the best one.",
+    "meaning": "Ariely's opening argument is that people rarely know what something is worth in absolute terms. We compare options to nearby alternatives, so adding a clearly worse 'decoy' can make one choice look like the obvious winner.",
+    "text": "We judge almost everything relative to what sits beside it",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit a pricing page or fee schedule you rely on this week: which option exists mainly to make another one look like a bargain?",
+    "meaning": "His Economist example offered web-only, print-only, and print-plus-web subscriptions, with print-only priced the same as the bundle. Almost no one picks the decoy, but its presence pushed far more students toward the pricier bundle.",
+    "text": "Decoys steer choices: the useless option sells the expensive one",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a negotiation or valuation, write down your own number from fundamentals first, so the other side's opening figure doesn't become your anchor.",
+    "meaning": "In one experiment, students wrote down the last two digits of their social security number before bidding on items. Those with higher digits bid noticeably more. Ariely calls this 'arbitrary coherence': the first price is arbitrary, but later choices stay consistent with it.",
+    "text": "A random first number anchors what we'll pay",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a 'free' add-on tips a purchase or contract decision, price the deal without it and see if you'd still choose it.",
+    "meaning": "When a cheap chocolate became free and a premium one dropped by the same amount, most people switched to the free one. Zero removes the sense of possible loss, so we overvalue anything free and often pick worse deals to get it.",
+    "text": "Free isn't just a low price; it hijacks judgment",
+    "type": "idea"
+   },
+   {
+    "apply": "Before attaching a reward or penalty to something your team does out of goodwill, ask whether it will turn a favour into a transaction.",
+    "meaning": "Ariely separates social norms (favours, reciprocity) from market norms (prices, wages). Mixing them backfires: in an Israeli day-care study, a fine for late pickup increased lateness, because parents now saw it as a fee they could pay.",
+    "text": "Money talk can kill goodwill that social norms built",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a rule now, while calm, for one heated situation you face, such as never sending an angry email or making a trade within an hour of bad news.",
+    "meaning": "People predicting their behaviour while calm badly underestimate what they'll do when aroused, angry or hungry. The 'cold' self can't simulate the 'hot' self, so promises made in calm moments break under pressure.",
+    "text": "In a hot emotional state, we're different decision-makers",
+    "type": "idea"
+   },
+   {
+    "apply": "Break your biggest open project into dated checkpoints and give them to someone who'll actually ask you about them.",
+    "meaning": "In Ariely's classes, students allowed to pick their own paper deadlines did better than those with one end-of-term deadline, but worse than those given evenly spaced fixed dates. We know we procrastinate, yet still don't bind ourselves tightly enough.",
+    "text": "Deadlines we set ourselves help, but imposed ones help more",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a position or asset you own, ask: if I didn't hold this, would I buy it today at this price?",
+    "meaning": "Duke students who won basketball tickets in a lottery wanted far more to sell them than non-winners would pay to buy them. Ownership makes us focus on what we'd lose and assume others see the object as we do.",
+    "text": "Owning something makes us overprice it",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one lingering option this week, like a stale project or a deal you'll never pursue, and formally close it.",
+    "meaning": "In a computer game, players wasted clicks keeping options from vanishing, even when it lowered their total payoff. We hate losing options, so we spread effort thin across projects, leads and commitments we should close.",
+    "text": "Keeping every door open quietly costs us the main goal",
+    "type": "idea"
+   },
+   {
+    "apply": "Before judging a pitch, product or candidate, note what you already expect, and look for one fact that would surprise you.",
+    "meaning": "Students who were told beforehand that a beer contained vinegar rated it worse than those told afterward. What we expect shapes taste, enjoyment and judgment, which is why presentation and framing matter so much.",
+    "text": "Expectations change the experience itself, not just our opinion",
+    "type": "idea"
+   },
+   {
+    "apply": "When comparing a cheaper option with a premium one, judge them on evidence of results, not price, and ask what you're really paying for.",
+    "meaning": "Volunteers given a sham painkiller reported more relief when told it cost $2.50 a pill than when told it cost 10 cents. Price signals quality, and that belief can change outcomes, which matters for medicine and for any brand.",
+    "text": "Higher prices can make the same placebo work better",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for places at work where value is abstract, like expense codes or internal credits, and add a simple honesty check or reminder there.",
+    "meaning": "Ariely reports that people would take cans of Coke from a shared fridge but leave cash alone, and cheated more for tokens than for money. Moral reminders cut cheating in his tests, though some of his later honesty research has faced serious questions.",
+    "text": "We cheat more when money is one step removed",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a1e3c",
+  "createdAt": 1796010782690,
+  "library": "psych",
+  "order": 218,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Predictably Irrational"
  }
 ]
