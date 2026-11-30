@@ -83,5 +83,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "Unreasonable Hospitality"
+ },
+ {
+  "id": "the-ride-of-a-lifetime-2026113001",
+  "author": "Robert Iger",
+  "cards": [
+   {
+    "apply": "Before your next team update, frame the hardest problem as a solvable plan, not a complaint.",
+    "meaning": "Iger distils his career into principles: optimism, courage, focus, decisiveness, curiosity, fairness, thoughtfulness, authenticity, relentless pursuit of perfection and integrity. Optimism leads because people won't follow someone who expects to lose.",
+    "text": "Ten traits define a leader; optimism comes first.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one deliverable going out this week and spend an extra hour improving the part you know is weakest.",
+    "meaning": "At ABC Sports, Roone Arledge sent work back again and again until it was right. Iger learned that perfectionism isn't about rigid control; it's refusing to settle for mediocrity and pushing for the extra effort that makes the product great.",
+    "text": "Never accept 'good enough' when better is possible.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the three results your current role is judged on and make sure each is on track before chasing a promotion.",
+    "meaning": "Iger watched colleagues fixate on the next job and neglect the one they had. His advice is to do your current role superbly, be patient, and raise your hand for more when the moment comes, so you're ready when the bigger opportunity arrives.",
+    "text": "Don't let ambition get ahead of opportunity.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next unfamiliar meeting, ask the one basic question you'd normally stay quiet about.",
+    "meaning": "Moving from sports into ABC's prime-time entertainment, Iger knew little about the business. He found that faking expertise was the real risk; asking the questions he needed, and learning quickly, earned more respect than bluffing.",
+    "text": "Admit what you don't know, then learn it fast.",
+    "type": "idea"
+   },
+   {
+    "apply": "If something slipped this week, tell your manager or client first, with what happened and what you'll change.",
+    "meaning": "When things went wrong, Iger found that taking responsibility, without blame or excuses, built trust with staff and partners. People forgive errors far more readily than they forgive evasion.",
+    "text": "Own your mistakes openly and quickly.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your team's top three priorities on one line and open your next meeting by restating them.",
+    "meaning": "As incoming CEO, Iger named three: make high-quality branded content, embrace technology, and become truly global. Saying them over and over gave thousands of employees a simple test for where to put their time and money.",
+    "text": "Set a few clear priorities and repeat them constantly.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one strained work relationship and send a short, honest note acknowledging your side of the friction.",
+    "meaning": "Disney's ties with Steve Jobs and Pixar had collapsed under Michael Eisner. Iger reached out early, admitted Disney's animation had faltered, and rebuilt trust personally, which made the 2006 Pixar deal possible.",
+    "text": "Repair broken relationships with respect and candour.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing an acquisition or a new hire, list what must not change about them before deciding what to integrate.",
+    "meaning": "In buying Pixar, Iger agreed to preserve what made it special, from its people to its name and creative autonomy. He applied the same approach to Marvel and Lucasfilm: you acquire a culture, and crushing it destroys the value.",
+    "text": "When you buy talent, protect the culture you paid for.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next investment call, write your gut view before running the model, then see where the numbers disagree.",
+    "meaning": "The Marvel, Lucasfilm and 21st Century Fox deals all carried real risk. Iger did the analysis, but he says you can never be fully certain; at some point a leader must trust their instinct and commit.",
+    "text": "Big bets come from the gut, backed by homework.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one product or service in your coverage most exposed to disruption and note what management is doing about it.",
+    "meaning": "Iger chose to pull content from Netflix and launch Disney+, accepting short-term losses to own a direct relationship with viewers. Clinging to a profitable old model, he argues, is how incumbents get overtaken.",
+    "text": "Disrupt yourself before someone else does.",
+    "type": "idea"
+   },
+   {
+    "apply": "When giving feedback this week, start with what works and frame the fix around the overall goal.",
+    "meaning": "Iger learned to give creative teams honest notes while respecting how much they've invested. Leading with the big picture, avoiding pettiness and remembering how personal the work is keeps talent motivated.",
+    "text": "Managing creative people is an art, not a science.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, keep one small promise you'd be tempted to let slide, and make sure the other person sees you keep it.",
+    "meaning": "Iger closes on integrity: knowing who you are and acting on your sense of right and wrong. It is the base of trust, and the way you treat people when no one is watching sets the culture far more than any memo.",
+    "text": "Integrity is a leader's quiet advantage.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2410",
+  "createdAt": 1796021498550,
+  "library": "business",
+  "order": 221,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "The Ride of a Lifetime"
  }
 ]
