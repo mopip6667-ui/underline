@@ -423,5 +423,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Skunk Works"
+ },
+ {
+  "author": "William J. Poorvu",
+  "cards": [
+   {
+    "apply": "Take one deal or stock you're watching and score it on property, people, capital and environment. Note which pillar is weakest.",
+    "meaning": "Poorvu, who taught real estate at Harvard Business School, frames every project through four lenses: the property, the people, the capital markets and the external environment. A deal works only when all four line up at the same time.",
+    "text": "Every deal rests on four pillars, not one",
+    "type": "idea"
+   },
+   {
+    "apply": "When you value an asset this week, write down who the realistic buyer or tenant is before you write down a number.",
+    "meaning": "Location, physical condition and use matter, but a building has no fixed value on its own. What it's worth depends on who wants to occupy it, who will fund it and what the market around it is doing.",
+    "text": "The property is the start, not the whole story",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next negotiation, list each party's main goal and timeline. Look for terms that give them what they want cheaply.",
+    "meaning": "Developers, investors, lenders, brokers, tenants and city officials each want different things. Poorvu stresses learning each player's goals, time horizon and appetite for risk, because a deal is really a set of agreements between people.",
+    "text": "Real estate is a people business first",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one line on what edge you bring to deals: capital, local knowledge, execution or relationships. Lean into it.",
+    "meaning": "Some people thrive as hands-on developers, others as passive investors, lenders or operators. The book urges you to be honest about your skills, capital, temperament and stage of life, and to pick a role that fits.",
+    "text": "Know which role in the game suits you",
+    "type": "idea"
+   },
+   {
+    "apply": "Rerun one model at interest rates two points higher. If the deal only works in today's credit market, flag it.",
+    "meaning": "How easy money is to get, and what it costs, often swings returns more than anything about the property itself. Poorvu shows how the same project can look brilliant or doomed depending on interest rates and lender appetite.",
+    "text": "Capital markets can make or break a good building",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one market you follow for pending zoning, tax or employment changes. Ask how each would hit rents or values.",
+    "meaning": "Zoning, taxes, regulation, demographics and the local economy all shift over the long life of a property. Poorvu treats this external environment as a full partner in every deal, one you can't control but must anticipate.",
+    "text": "The outside world keeps moving the goalposts",
+    "type": "idea"
+   },
+   {
+    "apply": "Label the stage of each asset you're tracking. Make sure the capital behind it matches that stage's risk.",
+    "meaning": "Projects pass through stages: finding a site, approvals, construction, leasing, operating and eventually selling or refinancing. Each stage carries different risks and rewards and suits different investors and kinds of money.",
+    "text": "Every property moves through a life cycle",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare the return you expect on a deal with its stage. Be wary of early-stage risk priced at stabilised returns.",
+    "meaning": "Early stages such as land and approvals offer the highest potential returns because so much can go wrong. As a building gets leased and stabilised, risk falls and so does the upside, attracting more conservative capital.",
+    "text": "Risk and reward shift as a project matures",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one investment for a two-year slump in rents or occupancy. Decide now what you'd do if it happened.",
+    "meaning": "Real estate runs in cycles, and buying or building at the wrong point can sink even a sound project. Poorvu warns against assuming you can call the cycle, and favours deals that can survive a downturn.",
+    "text": "Timing matters, but you can't count on it",
+    "type": "idea"
+   },
+   {
+    "apply": "For each holding, write the likely exit and the conditions it needs. Revisit any position that has none.",
+    "meaning": "How and when you'll get your money back, whether through a sale, a refinancing or long-term income, should shape the deal from day one. An investment with no clear exit can trap capital for years.",
+    "text": "Plan the exit before you go in",
+    "type": "idea"
+   },
+   {
+    "apply": "Reread one partnership or fee agreement you're part of. Check what happens to each side if returns disappoint.",
+    "meaning": "Who puts in money, who does the work, and how profits and losses are split decide whether partners stay aligned. Poorvu urges clear agreements on control, fees and what happens when things go wrong.",
+    "text": "Structure the partnership to match the deal",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule a quarterly review of each investment against the four pillars, and note what has changed since you bought.",
+    "meaning": "Plans rarely survive contact with the market, so the best players keep options open and adjust uses, financing or timing as conditions shift. Poorvu's framework is meant to be revisited throughout a deal, not used once.",
+    "text": "Stay flexible as the facts change",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1a4a",
+  "createdAt": 1796036016414,
+  "library": "finance",
+  "order": 225,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Real Estate Game",
+  "id": "the-real-estate-game-2026113005"
  }
 ]
