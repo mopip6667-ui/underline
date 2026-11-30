@@ -1534,5 +1534,90 @@
   "shelf": "stoicism",
   "source": "hourly",
   "title": "How to Think Like a Roman Emperor"
+ },
+ {
+  "id": "indistractable-2026113018",
+  "author": "Nir Eyal",
+  "cards": [
+   {
+    "apply": "Pick one recurring 'distraction' this week and decide in advance when it counts as planned traction instead.",
+    "meaning": "Eyal defines traction as any action that moves you toward what you planned, and distraction as anything that pulls you away. The same activity, like checking email, can be either, depending on whether you intended to do it.",
+    "text": "Distraction's opposite isn't focus. It's traction.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you reach for your phone mid-task, name the feeling you're escaping before you unlock it.",
+    "meaning": "Eyal argues that the root cause of distraction is a desire to escape discomfort: boredom, anxiety, fatigue or uncertainty. Gadgets are only the proximate cause, so blaming technology misses the real trigger.",
+    "text": "Most distraction starts inside you, not on your phone.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the hardest task you're avoiding and the specific discomfort it brings; that's the real problem to solve.",
+    "meaning": "If we reach for distractions to soothe unpleasant feelings, then managing our time means learning to handle those feelings. Better calendars alone won't fix a habit driven by discomfort.",
+    "text": "Time management is pain management.",
+    "type": "quote"
+   },
+   {
+    "apply": "Adopt a ten-minute rule this week: when tempted to switch tasks, set a timer and only switch if you still want to.",
+    "meaning": "Eyal suggests treating cravings with curiosity rather than shame. Observing the urge, and delaying for a short set time, often lets it pass, which weakens the habit loop that drives compulsive checking.",
+    "text": "Surf the urge: notice it, wait ten minutes, then decide.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn a tedious report or model update into a challenge: beat yesterday's time or find one improvement in the process.",
+    "meaning": "Drawing on play and challenge, Eyal says boring work becomes bearable when you look for novelty in it, such as finding a better method or setting a personal constraint. Fun can be an act of focus, not an escape from it.",
+    "text": "Reimagine the dull task by making it a game.",
+    "type": "idea"
+   },
+   {
+    "apply": "Timebox tomorrow from start to finish, including breaks and email blocks, then compare what you did with what you planned.",
+    "meaning": "A to-do list doesn't define what you meant to do with your time; a schedule does. Eyal recommends timeboxing your calendar based on your values, so every hour has an intention you can measure against.",
+    "text": "It's only distraction if you know what you planned.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block two non-negotiable personal slots in next week's calendar before accepting any new meetings.",
+    "meaning": "Eyal frames life in three domains: you, your relationships and your work. If time for sleep, exercise and loved ones isn't on the calendar, work and other people's demands quietly absorb it.",
+    "text": "Schedule yourself first, then relationships, then work.",
+    "type": "idea"
+   },
+   {
+    "apply": "Share this week's timeboxed calendar with your manager and ask which block they'd cut if something new came up.",
+    "meaning": "Sharing your timeboxed calendar with stakeholders turns vague expectations into explicit trade-offs. Eyal suggests regular check-ins so managers can see where your time goes and help reprioritise it.",
+    "text": "Sync your schedule with your boss and your partner.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend fifteen minutes turning off every notification that doesn't lead to action you'd choose anyway.",
+    "meaning": "External triggers like notifications, meetings and drop-ins are only worth keeping if they lead to traction. Eyal walks through hacking back email, group chat, meetings and phone settings to remove the ones that don't.",
+    "text": "Every ping must serve you, not the other way round.",
+    "type": "idea"
+   },
+   {
+    "apply": "Make one effort pact this week, like leaving your phone in another room during your first deep-work block.",
+    "meaning": "Eyal's final tactic is precommitment: decisions made in advance that protect you when willpower is weak. He describes effort pacts, price pacts and identity pacts as ways to make distraction harder or costlier.",
+    "text": "The antidote to impulsiveness is forethought.",
+    "type": "quote"
+   },
+   {
+    "apply": "When someone interrupts your focus block, say 'I'm doing focused work until 11' instead of apologising.",
+    "meaning": "Identity pacts work because people tend to act consistently with how they see themselves. Eyal argues that adopting a label, much as vegetarians do with food, makes choices automatic rather than a daily debate.",
+    "text": "Call yourself 'indistractable' and act like it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Raise one norm with your team, such as no-reply-needed hours or meeting-free mornings, and agree to try it for a week.",
+    "meaning": "Eyal points to research suggesting always-on workplaces stem from low psychological safety, where people fear speaking up. Fixing the culture, so teams can openly discuss overload, matters more than any personal hack.",
+    "text": "Constant distraction at work is often a culture problem.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1d3d36",
+  "createdAt": 1796082738000,
+  "library": "work",
+  "order": 238,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "Indistractable"
  }
 ]
