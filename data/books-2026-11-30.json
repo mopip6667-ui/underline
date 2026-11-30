@@ -253,5 +253,90 @@
     "apply": "Write a ten-item pre-investment checklist covering leverage, management, cash flow and valuation, and use it on your next idea."
    }
   ]
+ },
+ {
+  "id": "four-thousand-weeks-2026113003",
+  "author": "Oliver Burkeman",
+  "cards": [
+   {
+    "apply": "Count the weeks left before your next big career milestone and write that number at the top of this week's plan.",
+    "meaning": "Burkeman opens with the arithmetic: live to 80 and you get about four thousand weeks. Every time-management system that pretends otherwise is selling you a fantasy of eventually getting on top of everything.",
+    "text": "The average human lifespan is absurdly, terrifyingly, insultingly short.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one task you handle fast that keeps multiplying, and deliberately slow your response to it this week.",
+    "meaning": "This is the efficiency trap. Answer emails faster and you get more emails; become the reliable person and you get more work. Productivity raises the volume of demands rather than clearing them.",
+    "text": "Getting more done just brings more to do",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down three good things you are consciously choosing not to do this month, and stop feeling guilty about them.",
+    "meaning": "There will always be more worthy things to do than time to do them. Accepting this is a relief: the question stops being how to fit everything in and becomes what to choose.",
+    "text": "You will never clear the decks, so stop trying",
+    "type": "idea"
+   },
+   {
+    "apply": "Close one open option you've been keeping 'just in case', such as a side project or a pending decision.",
+    "meaning": "Committing to one path means closing off others, and that is what makes a choice meaningful. People who keep every option open end up never fully committing to anything.",
+    "text": "Every choice of how to spend time is a loss",
+    "type": "idea"
+   },
+   {
+    "apply": "Block the first hour of tomorrow for your most important project before email or meetings get it.",
+    "meaning": "Since you will always be putting something off, the skill is procrastinating on the right things. Burkeman suggests paying yourself first with time and limiting work in progress to a few projects.",
+    "text": "Become a better procrastinator: choose what to neglect",
+    "type": "idea"
+   },
+   {
+    "apply": "List your current goals, circle the top three, and drop or park the next tier deliberately.",
+    "meaning": "Burkeman retells a story, usually attributed to Warren Buffett and probably apocryphal, of listing 25 goals, picking the top five, and avoiding the rest at all costs. Moderately appealing goals steal time from the ones that matter most.",
+    "text": "Beware the middling priorities",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you reach for your phone mid-task, name the discomfort you're avoiding before you decide.",
+    "meaning": "We don't reach for the phone because it's irresistible but because the task in front of us is hard, boring or scary. Facing that limit, not fighting the device, is the real fix.",
+    "text": "Distraction is a flight from discomfort",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one enjoyable thing this week with no purpose beyond itself: a walk, a meal, a conversation.",
+    "meaning": "We live 'instrumentally', always using now to get somewhere later. Life is lived in the present, not the moment the inbox finally hits zero.",
+    "text": "Stop treating the present as a means to the future",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour on a hobby you're not good at and don't track or improve it.",
+    "meaning": "Leisure has become another productivity project. Burkeman argues for atelic activities, done for their own sake, including hobbies you are mediocre at.",
+    "text": "Rest is not just recovery for more work",
+    "type": "idea"
+   },
+   {
+    "apply": "Recommit to one long project you've been tempted to abandon and set a modest daily dose for it.",
+    "meaning": "Drawing on photographer Arno Minkkinen's Helsinki bus station parable, he warns that early work looks derivative; quitting to start fresh restarts that phase forever. Originality comes from staying the course.",
+    "text": "Stay on the bus: patience compounds",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a recurring slot with friends or family this month and protect it like a client meeting.",
+    "meaning": "Time is a network good: free time matters most when it overlaps with others'. Flexible schedules can leave people lonely if no one is free at the same time.",
+    "text": "Time is worth more when it's shared",
+    "type": "idea"
+   },
+   {
+    "apply": "Lower the bar on one task you've been inflating, and ship a good-enough version this week.",
+    "meaning": "In the scale of the universe your life barely registers, so the pressure to do something extraordinary is misplaced. Doing ordinary things well, for people you love, is enough.",
+    "text": "Cosmic insignificance is a kind of therapy",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3d1c",
+  "createdAt": 1796028786504,
+  "library": "work",
+  "order": 223,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Four Thousand Weeks"
  }
 ]
