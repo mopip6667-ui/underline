@@ -17,7 +17,8 @@
   "the-histories-2026112906": "histories.json",
   "on-the-origin-of-species-2026112907": "origin-of-species.json",
   "discourses-2026112916": "discourses.json",
-  "the-analects-2026112919": "the-analects.json"
+  "the-analects-2026112919": "the-analects.json",
+  "symposium-2026113009": "symposium.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -41,7 +42,8 @@
   "wealthofnations": "wealth-of-nations.json",
   "twelvecaesars": "the-twelve-caesars.json",
   "livesofthecaesars": "the-twelve-caesars.json",
-  "historyofthepeloponnesianwar": "peloponnesian-war.json"
+  "historyofthepeloponnesianwar": "peloponnesian-war.json",
+  "symposium": "symposium.json"
  },
  "meta": {
   "apology.json": {
@@ -153,6 +155,11 @@
    "title": "History of the Peloponnesian War",
    "author": "Thucydides",
    "chapters": 26
+  },
+  "symposium.json": {
+   "title": "Symposium",
+   "author": "Plato",
+   "chapters": 12
   }
  }
 }

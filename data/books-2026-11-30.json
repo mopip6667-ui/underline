@@ -763,5 +763,90 @@
     "apply": "Replace one macro prediction in your notes with a company-specific fact you can track, like unit sales or margins."
    }
   ]
+ },
+ {
+  "id": "symposium-2026113009",
+  "author": "Plato",
+  "cards": [
+   {
+    "apply": "At your next team discussion, have each person make their case in turn before anyone debates. You'll hear more ideas before the loudest one wins.",
+    "meaning": "At Agathon's party celebrating his first tragedy win, the guests agree to skip hard drinking and instead each give a speech in praise of Eros. Plato uses the banquet to set competing views side by side and let them test one another.",
+    "text": "A drinking party where every guest must praise Love",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair a new hire with someone whose respect they genuinely want. Being seen by someone who matters to us raises our standards more than rules do.",
+    "meaning": "Phaedrus opens by arguing that love inspires courage. People are more ashamed to act badly in front of someone they love than before anyone else, so an army of lovers would fight with unmatched honour. He cites Alcestis, who was willing to die for her husband.",
+    "text": "Love makes people braver than any law can",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one key relationship at work this week and ask whether it makes both of you better. Invest more in the ones that do.",
+    "meaning": "Pausanias says there are two Aphrodites. Common love chases the body and fades; heavenly love is devoted to character and lasts. No act is noble or shameful in itself, he argues; what matters is the way and the reason it is done.",
+    "text": "Two kinds of love: the common and the heavenly",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one area where your week is out of balance, such as deep work versus meetings, and make one deliberate change to restore it.",
+    "meaning": "Eryximachus, a physician, widens love into a force running through all nature. Medicine and music are both the art of making opposites, hot and cold, high and low, agree. Health is good love between the body's elements; disease is the wanton kind taking over.",
+    "text": "Love as harmony, from the body to music",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice what you feel is missing in your work right now. Naming the gap honestly is the first step to deciding what to pursue.",
+    "meaning": "Aristophanes tells a comic myth: humans were once round, doubled beings until Zeus cut them in two. Ever since, each half searches for its other. It is the dialogue's most famous image of why love feels like a longing to be complete.",
+    "text": "the desire and pursuit of the whole is called love.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before you approve the next slick pitch, list the three claims that must be true for it to work. Then ask for evidence of each.",
+    "meaning": "Agathon, the host and a celebrated poet, gives the most polished speech of the night: Love is young, beautiful, delicate and the source of every virtue. The room cheers. Socrates then shows it rests on assumptions nobody checked.",
+    "text": "A dazzling speech can still be empty",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague finds a hole in your argument this week, say so plainly. Conceding fast keeps the discussion about the problem, not your ego.",
+    "meaning": "Socrates gets Agathon to agree that love desires what it lacks. If love desires beauty, it cannot itself be beautiful. Agathon admits his speech fell apart, with good grace. Socrates replies that it is the truth, not Socrates, that cannot be refuted.",
+    "text": "I fear that I did not understand what I was saying.",
+    "type": "quote"
+   },
+   {
+    "apply": "Treat what you don't yet know as fuel. Pick one skill gap and schedule an hour this week to work on it.",
+    "meaning": "Socrates recounts the teaching of Diotima, a wise woman of Mantinea. Love is neither god nor mortal but a spirit in between, son of Poros (Plenty) and Penia (Poverty): always needy, always resourceful. That makes Love a philosopher, between wisdom and ignorance.",
+    "text": "Love is a go-between, born of Poverty and Plenty",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what you are building that will outlast your role: a process, a document, a person you mentor. Spend an hour on it this week.",
+    "meaning": "Diotima argues we don't just want good things; we want them for ever. Since we are mortal, we reach for immortality by creating: children, fame, laws, poems and ideas. Those 'pregnant in soul' leave works and students behind.",
+    "text": "the love of the everlasting possession of the good",
+    "type": "quote"
+   },
+   {
+    "apply": "Look at a goal you're chasing and ask what deeper thing it serves. Let the bigger aim guide your next decision, not the step itself.",
+    "meaning": "The ladder of love: from one beautiful body, to all bodies, to beautiful souls, to fair practices and laws, to knowledge, and at last to Beauty itself, unchanging and eternal. Each stage is a step, not a stopping place.",
+    "text": "begin from the beauties of earth and mount upwards for the sake of that other beauty, using these as steps only",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next hiring or investment review, look past presentation. Ask what the person or company has actually done under pressure.",
+    "meaning": "A drunk Alcibiades crashes the party and praises Socrates instead of Love. Socrates is like the Silenus figures sold in shops: rough outside, but open them and there are images of gods within. He tells of Socrates' self-control and his endurance on campaign at Potidaea.",
+    "text": "Socrates is a plain statue with gods inside",
+    "type": "idea"
+   },
+   {
+    "apply": "Whatever the late night or the big event, protect tomorrow's routine. Consistency after the high point is what builds a reputation.",
+    "meaning": "By daybreak most guests have left or fallen asleep. Socrates is pressing Agathon and Aristophanes to agree that the same person could write both comedy and tragedy. Then he leaves, bathes, and spends the day as usual, unaffected by the night.",
+    "text": "At dawn, Socrates is still talking, then goes to work",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d1f4f",
+  "createdAt": 1796050505464,
+  "library": "mind",
+  "order": 229,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Symposium"
  }
 ]
