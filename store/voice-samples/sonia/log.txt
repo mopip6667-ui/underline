@@ -1,0 +1,7 @@
+azure key present: False
+wrote card1-current
+wrote card1-paced
+wrote card2-current
+wrote card2-paced
+wrote card3-current
+wrote card3-paced
