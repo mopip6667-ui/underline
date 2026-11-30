@@ -508,5 +508,90 @@
   "source": "hourly",
   "title": "The Real Estate Game",
   "id": "the-real-estate-game-2026113005"
+ },
+ {
+  "id": "ibn-al-haytham-2026113006",
+  "title": "Ibn al-Haytham",
+  "author": "Life and work",
+  "color": "#0b3b52",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 226,
+  "source": "hourly",
+  "createdAt": 1796039624388,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A scholar from Basra who changed how we see",
+    "meaning": "Ibn al-Haytham (c. 965–c. 1040), known in Latin Europe as Alhazen, was born in Basra and worked mostly in Cairo. He wrote on optics, astronomy and mathematics, and is often called a founder of experimental physics.",
+    "apply": "Pick one belief your team treats as settled and ask: what evidence actually supports it? Write the answer down."
+   },
+   {
+    "type": "idea",
+    "text": "The Nile scheme that nearly ruined him",
+    "meaning": "Later biographers say he claimed he could regulate the Nile's floods, and the Fatimid caliph al-Hakim summoned him to do it. Surveying near Aswan, he saw the plan was impossible. The story may be partly legend, but it is a famous lesson in overpromising.",
+    "apply": "Before committing to a target this week, check it against real constraints. Say 'let me verify' instead of promising on the spot."
+   },
+   {
+    "type": "idea",
+    "text": "He feigned madness, then kept working",
+    "meaning": "By the same accounts, he pretended to be mad to escape the caliph's anger and lived confined until al-Hakim died in 1021. Tradition holds that much of his great Book of Optics was written in this period.",
+    "apply": "When a setback freezes your main project, find the deep work it leaves room for. Block two hours for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Sight is light entering the eye",
+    "meaning": "Many Greek thinkers held that the eye sends out rays to touch objects. In his seven-volume Book of Optics, Ibn al-Haytham argued the reverse: light from objects enters the eye, and he combined geometry with eye anatomy to explain how.",
+    "apply": "Reverse the direction of one problem: instead of asking how to push a product out, ask what pulls customers in."
+   },
+   {
+    "type": "idea",
+    "text": "Every point sends rays to the eye",
+    "meaning": "He reasoned that each point of a lit object sends light in straight lines in all directions, and the eye builds an image from the rays that strike it straight on. This point-by-point model became the basis of later optics.",
+    "apply": "Break a messy problem into its smallest parts, such as one customer or one line item, and analyse those before the whole."
+   },
+   {
+    "type": "idea",
+    "text": "A dark room proved light travels straight",
+    "meaning": "He studied light passing through a small hole into a darkened chamber, the camera obscura. Using several lamps, he showed that each light makes its own spot and that rays cross without mixing, evidence that light moves in straight lines.",
+    "apply": "Design one tiny, cheap test for an assumption you hold, such as a two-week pilot, rather than debating it in meetings."
+   },
+   {
+    "type": "idea",
+    "text": "Test claims with controlled, repeatable trials",
+    "meaning": "He used the word i'tibar, testing or verification, for checking ideas by arranged experiments rather than by authority. He built instruments, varied one condition at a time and recorded results, a practice close to the modern scientific method.",
+    "apply": "When reviewing a forecast or model, change one input at a time and note what moves. Keep a written log of the results."
+   },
+   {
+    "type": "idea",
+    "text": "Seeing is also judging",
+    "meaning": "He argued that perception is not only light hitting the eye: the mind compares what it sees with what it already knows and draws inferences. This made him an early thinker on the psychology of perception.",
+    "apply": "When a chart or pitch 'looks obviously right,' ask what prior belief is making it look that way before you sign off."
+   },
+   {
+    "type": "idea",
+    "text": "The moon illusion lives in the mind",
+    "meaning": "The moon looks larger near the horizon, though its image on the eye is about the same size. He explained it through perceived distance: the horizon moon seems farther away against the landscape, so the mind judges it bigger.",
+    "apply": "Check whether context is distorting a comparison, like a small number next to a huge one. Restate both on the same scale."
+   },
+   {
+    "type": "idea",
+    "text": "Read experts as an adversary, yourself included",
+    "meaning": "In his Doubts Concerning Ptolemy, he wrote that a seeker of truth should attack what he reads from every side, and also suspect his own judgment so he is not swayed by bias. Great names do not make claims true.",
+    "apply": "Read one respected report this week hunting only for weak points. Then list two places where your own view could be wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Elegant maths must match physical reality",
+    "meaning": "He admired Ptolemy but argued that some of his planetary models, such as the equant, could not exist as real physical motions. A model that predicts well but breaks its own physical rules, he said, is not the full truth.",
+    "apply": "Ask of any model you use: does each assumption describe something real? Flag the ones that only make the numbers fit."
+   },
+   {
+    "type": "idea",
+    "text": "His method reached Europe through Latin",
+    "meaning": "Around 1200 the Book of Optics was translated into Latin. It shaped thinkers such as Roger Bacon and Witelo and was printed in 1572, feeding the optics later developed by Kepler. Ideas travel when someone translates them.",
+    "apply": "Translate one piece of your expertise for a new audience this week: a one-page explainer for a colleague outside your field."
+   }
+  ]
  }
 ]
