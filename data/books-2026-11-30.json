@@ -1279,5 +1279,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "The History of the Decline and Fall of the Roman Empire"
+ },
+ {
+  "id": "king-of-capital-2026113015",
+  "author": "David Carey & John E. Morris",
+  "cards": [
+   {
+    "apply": "Write down the one edge your team has that a giant rival lacks. Pitch it in a single sentence this week.",
+    "meaning": "In 1985 Peter Peterson and Stephen Schwarzman left Lehman Brothers and founded Blackstone with about $400,000 of their own money. The name blends theirs: 'schwarz' is German for black, and 'petros' is Greek for stone.",
+    "text": "Two Lehman veterans started Blackstone with $400,000",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair any long-shot project with a reliable cash-generating activity, so you can afford to keep going.",
+    "meaning": "Blackstone began with merger advice. Those steady fees paid the bills during a long, humbling fundraising slog, and the first buyout fund closed in 1987 at roughly $800 million, just before the October crash.",
+    "text": "Advisory fees kept the lights on while the fund was raised",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next model, show the equity return at three debt levels and the cash-flow drop each one survives.",
+    "meaning": "In a leveraged buyout the purchase is funded mostly with borrowed money, repaid from the company's own cash. If the business grows and pays down debt, equity returns are magnified; if it stumbles, the equity can be wiped out.",
+    "text": "A buyout bets that cash flow can carry the debt",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next negotiation, list what the other side needs to win. Shape your offer around one of those.",
+    "meaning": "While rivals were remembered for hostile takeovers in the 1980s, Blackstone preferred to partner with corporations and management teams. Friendly deals won repeat business and access to assets others couldn't reach.",
+    "text": "Blackstone built its name on friendly deals",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a colleague to argue the bear case on your current idea. Write down what would have to be true for it to fail.",
+    "meaning": "Edgcomb, a steel distributor bought in one of Blackstone's first deals, went badly wrong. Schwarzman took it as a lesson: no single person's conviction should carry a deal, and every investment must be torn apart in committee first.",
+    "text": "An early loss rewired the investment process",
+    "type": "idea"
+   },
+   {
+    "apply": "When a star team asks for more ownership, model what their business could be worth in ten years before you say no.",
+    "meaning": "Larry Fink's bond team started inside Blackstone in 1988. After a dispute over how much equity Fink's people should own, Blackstone sold the business in 1994 for about $240 million. BlackRock became the world's largest asset manager.",
+    "text": "Letting BlackRock go was a costly mistake",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which of your skills could be sold into an adjacent area. Pick one and test it with a small project.",
+    "meaning": "Blackstone expanded from buyouts into real estate, hedge-fund investing, restructuring advice and credit. Each new arm reused its core skills of sourcing, judging and financing assets, and gave investors more reasons to stay.",
+    "text": "Grow into neighbours that share the same skills",
+    "type": "idea"
+   },
+   {
+    "apply": "When buying a portfolio, value each piece separately. Identify which parts others would pay the most for.",
+    "meaning": "Under Jon Gray, real estate grew into one of the firm's biggest businesses. In 2007 Blackstone bought Equity Office Properties for about $39 billion and quickly resold many buildings, recovering a large share of the price.",
+    "text": "Real estate became a giant engine of profits",
+    "type": "idea"
+   },
+   {
+    "apply": "Before any public milestone, ask how it will look if markets fall 40% next year. Adjust the message now.",
+    "meaning": "Blackstone listed its shares in June 2007, and China's state investment fund bought a $3 billion stake. Soon the shares sank in the crisis, while Schwarzman's lavish 60th birthday party fed a political fight over how private equity is taxed.",
+    "text": "Going public at the peak brought cash and scrutiny",
+    "type": "idea"
+   },
+   {
+    "apply": "For a position that's underwater, separate a broken thesis from bad timing. Hold only if the thesis still stands.",
+    "meaning": "Blackstone agreed to buy Hilton for about $26 billion in 2007, right at the top. As travel collapsed, the firm restructured the debt and put in more equity rather than walk away. Hilton later became one of the most profitable buyouts ever.",
+    "text": "Hilton shows patience can rescue an overpriced deal",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the maturities and covenants on your firm's or portfolio's debt. Flag anything due within two years.",
+    "meaning": "Many buyouts of 2006–07 were funded with loans carrying few covenants and distant maturities. That breathing room meant fewer portfolio companies defaulted in 2008–09 than critics expected, giving owners time to recover.",
+    "text": "In a crash, debt terms matter more than price",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging a buyout, look past headlines. Compare jobs, investment and debt at the start and end of ownership.",
+    "meaning": "The authors weigh the charges of job cuts, heavy fees and low tax on carried interest against cases where owners fixed weak companies. Their picture is neither villain nor hero, but a powerful tool whose results depend on how it is used.",
+    "text": "Private equity's critics and defenders both have a point",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b3a1f",
+  "createdAt": 1796072014623,
+  "library": "finance",
+  "order": 235,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "King of Capital"
  }
 ]
