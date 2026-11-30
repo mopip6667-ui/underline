@@ -1698,5 +1698,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "The Analects"
+ },
+ {
+  "id": "lean-thinking-2026112920",
+  "author": "James P. Womack & Daniel T. Jones",
+  "cards": [
+   {
+    "apply": "This week, walk through one process you own and tag each step as value-adding or muda. Count how many survive.",
+    "meaning": "Womack and Jones build on Taiichi Ohno's idea of muda: any activity that uses resources but creates no value. Ohno listed seven kinds, including overproduction, waiting, needless transport, excess inventory and defects.",
+    "text": "Waste hides everywhere, and Japanese has a word for it: muda",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one client what they would actually pay more for in your work product, and drop one feature they never mention.",
+    "meaning": "Lean starts with what a specific customer will pay for, at a specific price and time. Firms often define value by their own assets, skills or engineering pride instead, then wonder why customers don't care.",
+    "text": "Value is defined only by the end customer",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch the full path of one deliverable, from first data request to final sign-off, including handoffs to other teams.",
+    "meaning": "The value stream is every step needed to bring a product to a customer, across every company involved. Mapping it usually reveals steps that add value, steps that are unavoidable for now, and steps that can go at once.",
+    "text": "Map the whole value stream, from raw material to customer",
+    "type": "idea"
+   },
+   {
+    "apply": "Time one task end to end and compare elapsed time with hands-on time. Attack the biggest wait, not the work itself.",
+    "meaning": "The authors trace a cola can's journey from mine to shelf: it takes about a year, yet real processing takes only hours. The rest is storage, shipping and queues between departments and firms.",
+    "text": "Products spend most of their life waiting, not being worked",
+    "type": "idea"
+   },
+   {
+    "apply": "Instead of batching ten model updates for Friday, finish and ship each one as it's done for a week. Note what changes.",
+    "meaning": "Most organisations group work by department and process it in batches, so items sit in queues between steps. Lean rearranges work so each item moves continuously through the steps that add value, ideally one piece at a time.",
+    "text": "Make value flow; kill batch-and-queue",
+    "type": "idea"
+   },
+   {
+    "apply": "Before producing a report or analysis, confirm someone downstream has asked for it and will use it this week.",
+    "meaning": "Rather than making goods to a forecast and pushing them into inventory, lean firms make only what downstream customers signal they need, when they need it. Pull exposes problems that big stockpiles quietly hide.",
+    "text": "Let the customer pull; don't push forecasts",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring process and schedule a 30-minute review every month to remove one more step from it.",
+    "meaning": "Once value is specified, mapped, flowing and pulled, each pass reveals more waste. The authors argue perfection is a real direction, not a slogan, because every round of improvement makes the next waste visible.",
+    "text": "Pursue perfection: the improvement never ends",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one process that needs a full redesign, not tweaks, and block a day to rebuild it from scratch.",
+    "meaning": "Lean uses kaikaku, a sudden radical overhaul such as rebuilding a line in days, alongside kaizen, small continuous improvements. Big leaps set the new baseline; daily kaizen keeps it from sliding back.",
+    "text": "Radical leaps and steady steps both matter",
+    "type": "idea"
+   },
+   {
+    "apply": "When evaluating an industrial company, ask management for lead time and inventory turns trends, not just margins.",
+    "meaning": "The book's American cases include Lantech, a stretch-wrap machine maker, and Wiremold, a maker of wire management products. Both shifted from batch production to flow and sharply cut lead times and inventory while freeing up capacity.",
+    "text": "Lantech and Wiremold proved lean works outside Japan",
+    "type": "idea"
+   },
+   {
+    "apply": "If your team is under pressure right now, use it: propose one structural fix rather than another heroic push.",
+    "meaning": "The authors note that lean transformations often start when a company faces a crisis, giving a change agent the leverage to overturn old habits. Without urgency, organisations tend to defend existing departments and routines.",
+    "text": "A crisis is the best lever for change",
+    "type": "idea"
+   },
+   {
+    "apply": "When automation frees hours on your team, propose the new higher-value work those hours will go to before anyone asks.",
+    "meaning": "Lean frees up large numbers of people. The authors warn that firing them destroys the trust that improvement depends on; they urge firms to redeploy staff, cut only at the start if at all, and grow into the extra capacity.",
+    "text": "Don't let lean become a layoff programme",
+    "type": "idea"
+   },
+   {
+    "apply": "Meet one key vendor or upstream team this week and agree on one handoff you can simplify together.",
+    "meaning": "A single firm can only go so far if suppliers and distributors still work in batches. The authors call for every firm along a value stream to cooperate, share information and optimise the whole stream rather than their own slice.",
+    "text": "Think in lean enterprises, not lean companies",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a0a",
+  "createdAt": 1796003627879,
+  "library": "finance",
+  "order": 216,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Lean Thinking"
  }
 ]
