@@ -18,7 +18,8 @@
   "on-the-origin-of-species-2026112907": "origin-of-species.json",
   "discourses-2026112916": "discourses.json",
   "the-analects-2026112919": "the-analects.json",
-  "symposium-2026113009": "symposium.json"
+  "symposium-2026113009": "symposium.json",
+  "the-history-of-the-decline-and-fall-of-the-roman-empire-2026113014": "decline-and-fall.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -43,7 +44,8 @@
   "twelvecaesars": "the-twelve-caesars.json",
   "livesofthecaesars": "the-twelve-caesars.json",
   "historyofthepeloponnesianwar": "peloponnesian-war.json",
-  "symposium": "symposium.json"
+  "symposium": "symposium.json",
+  "historyofthedeclineandfalloftheromanempire": "decline-and-fall.json"
  },
  "meta": {
   "apology.json": {
@@ -160,6 +162,11 @@
    "title": "Symposium",
    "author": "Plato",
    "chapters": 12
+  },
+  "decline-and-fall.json": {
+   "title": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon",
+   "chapters": 76
   }
  }
 }
