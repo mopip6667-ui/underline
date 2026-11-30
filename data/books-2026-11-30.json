@@ -1449,5 +1449,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "The Signal and the Noise"
+ },
+ {
+  "id": "how-to-think-like-a-roman-emperor-2026113017",
+  "author": "Donald Robertson",
+  "cards": [
+   {
+    "apply": "Pick one recurring stressor at work and treat it as a skill to train, not a mood to wait out.",
+    "meaning": "Donald Robertson, a cognitive-behavioural therapist, argues Stoicism was a working toolkit, not abstract theory. Modern CBT openly drew on Epictetus, so the ancient techniques map closely onto evidence-based therapy.",
+    "text": "A therapist reads Marcus Aurelius as a practical psychology manual",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one trait you admire in three colleagues, and practise one of them in your next meeting.",
+    "meaning": "Book 1 of the Meditations lists what Marcus took from each mentor: his adoptive father Antoninus Pius, his tutor Junius Rusticus and others. Robertson shows Stoics deliberately studied role models to shape their own character.",
+    "text": "Marcus learned philosophy by copying the people around him",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or email rattles you, write the bare facts in one line, then your interpretation in another.",
+    "meaning": "Following Epictetus, Robertson explains that distress comes from the opinions we add to events. Spotting the gap between what happened and the story we tell about it is the core move of both Stoicism and CBT.",
+    "text": "It is our judgments, not events, that upset us",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite the scariest item on your plate in dry, neutral words before deciding how to act on it.",
+    "meaning": "Marcus practised 'objective representation': describing fine wine as fermented grape juice, or a purple robe as wool dyed with shellfish blood. Plain description weakens the inflated value we give things.",
+    "text": "Describe things plainly to strip away their emotional spin",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a tough call, ask which option you'd be proud of if the outcome went badly anyway.",
+    "meaning": "Stoics held that wisdom, justice, courage and moderation are the only things truly good. Wealth, status and health are 'preferred indifferents': worth pursuing, but not worth losing your integrity over.",
+    "text": "Character is the only true good; everything else is indifferent",
+    "type": "idea"
+   },
+   {
+    "apply": "Reframe this week's target as 'I will do X well, if nothing beyond my control intervenes'.",
+    "meaning": "Stoics pursued goals wholeheartedly while adding a mental caveat that the outcome isn't fully in their control. This keeps effort high and protects against bitterness when results fall short.",
+    "text": "Act with a reserve clause: 'fate permitting'",
+    "type": "idea"
+   },
+   {
+    "apply": "When an urge hits (snacking, scrolling, checking prices), delay it ten minutes and watch it fade.",
+    "meaning": "Robertson shows how Stoics tempered cravings by picturing the whole sequence, including the aftermath, and by asking whether a wise person would choose it. Urges pass if you wait instead of obeying instantly.",
+    "text": "Desire weakens when you notice how pleasure actually unfolds",
+    "type": "idea"
+   },
+   {
+    "apply": "Facing a grinding week, handle only the next hour; don't carry the full five days at once.",
+    "meaning": "Marcus, who lived with chronic illness, reminded himself that unbearable pain soon ends and lasting pain can be borne. Breaking pain into moments and separating sensation from judgment shrinks its hold.",
+    "text": "Split pain into parts; it is either bearable or it ends",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three ways your current project could fail and write one response for each.",
+    "meaning": "Stoics pictured possible misfortunes calmly ahead of time. Robertson links this to exposure therapy: repeated, rational rehearsal reduces anxiety and helps you plan instead of catastrophising.",
+    "text": "Rehearse setbacks in advance so they lose their sting",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time someone irritates you, wait a full day before replying and reread your draft first.",
+    "meaning": "In Book 11 Marcus lists reminders for handling people who offend him: they act from ignorance, you have faults too, and anger hurts you more than them. Robertson pairs these with delaying any reaction.",
+    "text": "Anger is a choice you can slow down and question",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a heated meeting, spend one minute imagining how it will look from ten years away.",
+    "meaning": "Marcus often imagined viewing Earth from high above, seeing cities and lives as tiny and brief. This 'view from above' puts status games and daily frustrations into a calmer, wider perspective.",
+    "text": "Picture life from above to shrink petty worries",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask: if this were my last month in this job, what one task would I make sure got done?",
+    "meaning": "Robertson frames the book around Marcus meeting death calmly. Stoics used mortality not to despair but to focus on what matters, act justly today and stop wasting time on trivial concerns.",
+    "text": "Contemplating death makes you live better now",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a1a1a",
+  "createdAt": 1796079138333,
+  "library": "mind",
+  "order": 237,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "How to Think Like a Roman Emperor"
  }
 ]
