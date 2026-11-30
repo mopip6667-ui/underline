@@ -678,5 +678,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "one-up-on-wall-street-2026113008",
+  "title": "One Up On Wall Street",
+  "author": "Peter Lynch",
+  "color": "#173a2e",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 228,
+  "source": "hourly",
+  "createdAt": 1796046805601,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Ordinary investors have an edge over Wall Street professionals",
+    "meaning": "Lynch, who ran Fidelity's Magellan Fund from 1977 to 1990, argues amateurs aren't doomed to lose to pros. Fund managers face rules, committees and career risk that make them late to good ideas, while individuals can act freely and early.",
+    "apply": "List three companies whose products or services you see winning in your daily work. Pick one to research properly this week."
+   },
+   {
+    "type": "idea",
+    "text": "Your best stock ideas come from the mall and the office",
+    "meaning": "Lynch found winners like Dunkin' Donuts and L'eggs by noticing products people loved before analysts did. Your job or local knowledge can reveal a company's success months before it shows up in the numbers.",
+    "apply": "Note one supplier, customer or competitor in your industry that's clearly gaining share. Pull its latest annual report."
+   },
+   {
+    "type": "idea",
+    "text": "A good product is a lead, not a reason to buy",
+    "meaning": "Spotting a popular product only starts the work. Lynch insists you then study the company: how much the product matters to total sales, the earnings trend, the debt and the price you're paying.",
+    "apply": "Before buying any stock you've 'discovered', check what share of revenue the product you like actually drives."
+   },
+   {
+    "type": "idea",
+    "text": "Sort every stock into one of six categories",
+    "meaning": "Lynch groups companies as slow growers, stalwarts, fast growers, cyclicals, turnarounds and asset plays. Each category has different expectations, risks and selling points, so knowing which you own tells you what to watch.",
+    "apply": "Label each holding or company you cover with one of the six categories and write the one thing that would change your view."
+   },
+   {
+    "type": "idea",
+    "text": "Be able to tell the stock's story in two minutes",
+    "meaning": "Lynch's 'two-minute drill' asks you to explain why you own a stock, what has to happen for it to succeed and what could go wrong, in terms a child could follow. If you can't, you don't really know why you own it.",
+    "apply": "Write a two-minute pitch for your largest position or current model. Share it with a colleague and ask what's missing."
+   },
+   {
+    "type": "idea",
+    "text": "Boring, unloved businesses often make the best stocks",
+    "meaning": "Lynch's ideal company has a dull name, does something unpleasant or mundane, and is ignored by analysts. Lack of attention keeps the price low until earnings force the market to notice.",
+    "apply": "Screen your sector for small companies with little analyst coverage. Read the filings of one that looks dull but profitable."
+   },
+   {
+    "type": "idea",
+    "text": "Avoid the hottest stock in the hottest industry",
+    "meaning": "Hot industries attract competitors and investor hype, so prices run far ahead of what the business can deliver. Lynch prefers no-growth industries where a strong company can quietly take share.",
+    "apply": "When a trade or deal feels exciting because 'everyone' is talking about it, write down the valuation you'd need to justify it."
+   },
+   {
+    "type": "idea",
+    "text": "Beware of 'diworseification'",
+    "meaning": "Lynch's term for profitable companies that waste cash buying businesses they don't understand. He favours firms that reinvest in their core, buy back shares or raise dividends instead.",
+    "apply": "Check the last three acquisitions of a company you follow. Did returns on capital rise or fall afterwards?"
+   },
+   {
+    "type": "idea",
+    "text": "Over time, stock prices follow earnings",
+    "meaning": "Lynch argues that in the long run a stock's price tracks the company's earnings. He compares the price-to-earnings ratio with the growth rate, treating a P/E well above growth as a warning sign.",
+    "apply": "For one stock you like, compare its P/E with its expected earnings growth. Flag it if the P/E is far higher."
+   },
+   {
+    "type": "idea",
+    "text": "Check the balance sheet before you trust the story",
+    "meaning": "Lynch looks at cash, debt and inventories. A company with more cash than debt can survive bad years, while inventories growing faster than sales can signal trouble ahead.",
+    "apply": "Pull the last two balance sheets of a company you own. Compare inventory growth with sales growth and note net cash or debt."
+   },
+   {
+    "type": "idea",
+    "text": "Don't pull the flowers and water the weeds",
+    "meaning": "Lynch warns against selling your winners to lock in gains while holding losers in hope. Big gains, the 'tenbaggers', come from letting good companies keep compounding as long as the story holds.",
+    "apply": "Review your portfolio's biggest winner. Ask whether the original story still holds, not whether the gain feels 'too big'."
+   },
+   {
+    "type": "idea",
+    "text": "Stop trying to predict the market or the economy",
+    "meaning": "Lynch says nobody can reliably forecast interest rates, recessions or market moves, and trying leads to costly mistakes. Focus on what companies are doing and stay invested through corrections.",
+    "apply": "Replace one macro prediction in your notes with a company-specific fact you can track, like unit sales or margins."
+   }
+  ]
  }
 ]
