@@ -168,5 +168,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "The Ride of a Lifetime"
+ },
+ {
+  "id": "the-checklist-manifesto-2026113002",
+  "title": "The Checklist Manifesto",
+  "author": "Atul Gawande",
+  "color": "#0f3d3a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 222,
+  "source": "hourly",
+  "createdAt": 1796025199343,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most failures today come from ineptitude, not ignorance",
+    "meaning": "Gawande borrows a distinction from philosophers Gorovitz and MacIntyre: we fail either because we lack knowledge or because we don't apply what we know. In modern medicine, aviation and building, the second kind now dominates.",
+    "apply": "Review your last three work mistakes. Mark each as 'didn't know' or 'knew but missed it', and note the pattern."
+   },
+   {
+    "type": "idea",
+    "text": "Expertise alone can't carry the volume of modern know-how",
+    "meaning": "Even highly trained specialists face more steps, drugs and data than memory can reliably hold. Under stress and fatigue, skilled people skip the obvious, and the obvious is often what kills.",
+    "apply": "List the steps in your most complex recurring task. Count how many you rely on memory alone to get right."
+   },
+   {
+    "type": "idea",
+    "text": "A plane crash in 1935 gave birth to the pilot's checklist",
+    "meaning": "Boeing's Model 299 bomber crashed on a test flight after a top pilot forgot to release a control lock. The plane was called 'too much airplane for one man', so pilots wrote a short checklist instead of adding training.",
+    "apply": "Pick one process at work that is 'too much' for one person's memory and draft a one-page checklist for it."
+   },
+   {
+    "type": "idea",
+    "text": "Five simple steps nearly eliminated deadly line infections",
+    "meaning": "At Johns Hopkins, Peter Pronovost listed five basics for inserting central lines, like hand washing and sterile drapes. Nurses were empowered to stop doctors who skipped one, and infections in his ICU nearly vanished.",
+    "apply": "Find the 'boring basics' in your work that people skip under pressure, and give someone permission to call them out."
+   },
+   {
+    "type": "idea",
+    "text": "Checklists scaled across a state and saved lives and money",
+    "meaning": "Michigan's Keystone ICU project spread Pronovost's checklist statewide. Within about 18 months, line infections fell by roughly two-thirds, with an estimated 1,500 lives and well over $100 million saved.",
+    "apply": "When pitching a process fix, estimate both lives or errors avoided and dollars saved; the money gets budgets approved."
+   },
+   {
+    "type": "idea",
+    "text": "Simple, complicated and complex problems need different tools",
+    "meaning": "Baking from a recipe is simple; sending a rocket to the moon is complicated; raising a child is complex. Checklists handle the routine parts so experts can focus their judgment on the unpredictable ones.",
+    "apply": "Sort your current project's tasks into these three types. Checklist the simple ones and save your energy for the complex."
+   },
+   {
+    "type": "idea",
+    "text": "Builders manage complexity by forcing people to talk",
+    "meaning": "Big construction projects pair a task schedule with a 'submittal schedule' of required check-ins between trades. When problems arise, the rule is to get the right people in a room, not to defer to one master builder.",
+    "apply": "Add a scheduled check-in between the two teams on your project most likely to make conflicting assumptions."
+   },
+   {
+    "type": "idea",
+    "text": "Good checklists push power out to the front line",
+    "meaning": "In construction and crises, central planners can't foresee everything. Effective systems give people on the ground clear communication duties and the freedom to adapt, rather than scripting every move.",
+    "apply": "Tell your team which decisions they can make without you, and which conversations they must have before acting."
+   },
+   {
+    "type": "idea",
+    "text": "A 19-item surgical checklist cut deaths in eight hospitals",
+    "meaning": "Gawande led a WHO effort that tested a short safe-surgery checklist in eight hospitals worldwide. Major complications fell about 36% and deaths about 47%, in rich and poor hospitals alike.",
+    "apply": "Run a short pilot before rolling out any new process, and measure a hard outcome before and after."
+   },
+   {
+    "type": "idea",
+    "text": "Team introductions before surgery are a hidden safety tool",
+    "meaning": "The WHO checklist has everyone in the room say their name and role. It sounds trivial, but people who have spoken once are far more likely to speak up later when they spot a problem.",
+    "apply": "Open your next project kickoff by having each person state their role and one risk they're watching for."
+   },
+   {
+    "type": "idea",
+    "text": "Keep checklists short, precise and tested in real use",
+    "meaning": "Boeing's Daniel Boorman taught Gawande that good checklists cover only the 'killer items', run about five to nine steps, and fit a natural pause point. Each is either read-do or do-confirm, and is revised after testing.",
+    "apply": "Cut an existing checklist down to its killer items, pick read-do or do-confirm, and test it once this week."
+   },
+   {
+    "type": "idea",
+    "text": "Investors who use checklists avoid costly blind spots",
+    "meaning": "Gawande profiles investors who adopted checklists for due diligence, forcing them to check basics they once skipped when excited about a deal. The goal is discipline, not replacing judgment.",
+    "apply": "Write a ten-item pre-investment checklist covering leverage, management, cash flow and valuation, and use it on your next idea."
+   }
+  ]
  }
 ]
