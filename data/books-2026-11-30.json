@@ -933,5 +933,90 @@
   "source": "hourly",
   "title": "Noise",
   "id": "noise-2026113010"
+ },
+ {
+  "id": "the-great-crash-1929-2026113011",
+  "title": "The Great Crash 1929",
+  "author": "John Kenneth Galbraith",
+  "color": "#3a2c0e",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 231,
+  "source": "hourly",
+  "createdAt": 1796057615330,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Speculation starts with a mood, not the numbers",
+    "meaning": "Galbraith argues the 1929 boom was driven by a collective belief that everyone was meant to get rich, not by earnings. Once that mood takes hold, prices rise because people expect them to, and reasons get invented afterwards.",
+    "apply": "When a stock you cover runs up, write down whether fundamentals or the narrative moved this quarter. Be honest about which one did."
+   },
+   {
+    "type": "idea",
+    "text": "The Florida land boom was a dress rehearsal",
+    "meaning": "In 1925–26 Florida lots were bought on small deposits and flipped before anyone saw the land. The bust that followed should have been a warning, but the same psychology moved to Wall Street within two years.",
+    "apply": "Look for a small, recent bubble in your own market and list what it shares with today's hottest asset. Use it as your early-warning checklist."
+   },
+   {
+    "type": "idea",
+    "text": "Margin loans turned a market into a casino",
+    "meaning": "Brokers' loans ballooned as investors bought stock with a little cash and a lot of borrowed money. That leverage pushed prices up fast, and when prices fell it forced selling that fed on itself.",
+    "apply": "Check the leverage in one position or deal you hold. Work out the price drop that would force a sale and decide if you could live through it."
+   },
+   {
+    "type": "idea",
+    "text": "Investment trusts were leverage stacked on leverage",
+    "meaning": "Trusts like the Goldman Sachs Trading Corporation issued their own securities to buy other trusts' shares, often at prices well above the value of what they held. Gains were magnified on the way up and wiped out on the way down.",
+    "apply": "Before buying a holding company or fund, compare its price with the value of what it actually owns. Ask why the premium deserves to exist."
+   },
+   {
+    "type": "idea",
+    "text": "Authorities talked tough but did almost nothing",
+    "meaning": "The Federal Reserve tried 'moral suasion' in 1929, warning banks off speculative lending, but avoided firm action. When it tightened, National City Bank's Charles Mitchell publicly promised to keep lending, and the market rallied.",
+    "apply": "When a regulator signals concern about your sector, model what happens if it backs the words with real action. Don't assume it won't."
+   },
+   {
+    "type": "idea",
+    "text": "Reassurance from experts is not evidence",
+    "meaning": "Economists and bankers kept insisting the market was sound right up to the crash. Irving Fisher's claim that stocks had reached a 'permanently high plateau' became the era's most famous misjudgment.",
+    "apply": "Find the most confident bullish call on an asset you follow. Write the one fact that would prove it wrong and keep watching for it."
+   },
+   {
+    "type": "idea",
+    "text": "Black Thursday: the bankers' pool held only for a day",
+    "meaning": "On 24 October 1929 leading bankers met at J.P. Morgan and pooled money to buy stock. Richard Whitney's big bid for U.S. Steel calmed the market briefly, but heavier selling returned the next week.",
+    "apply": "Don't treat a single rescue or rebound as the all-clear. After a sharp drop, wait for selling pressure to actually fade before adding risk."
+   },
+   {
+    "type": "idea",
+    "text": "Black Tuesday showed a crowd heading for one exit",
+    "meaning": "On 29 October huge volume swamped the exchange and prices collapsed as margin calls forced holders to sell at any price. Liquidity disappears exactly when everyone needs it.",
+    "apply": "Check how long it would take to exit your least liquid position in a falling market. Size it so you're never forced to be the seller."
+   },
+   {
+    "type": "idea",
+    "text": "The fall kept going for almost three years",
+    "meaning": "The crash was not one bad week. The Dow peaked in September 1929 and, after false rallies, kept falling until mid-1932, having lost close to nine-tenths of its value. Buying the first dip was ruinous.",
+    "apply": "Stress-test your portfolio for a slow, multi-year decline, not just a sudden drop. Note which holdings you'd still trust after year two."
+   },
+   {
+    "type": "idea",
+    "text": "The 'bezzle' grows in booms and shrinks in busts",
+    "meaning": "Galbraith coined 'bezzle' for embezzlement not yet discovered. In good times trust is loose and the bezzle grows; in a downturn audits tighten and frauds surface, which is why scandals cluster after crashes.",
+    "apply": "Pick one company you own that grew fast in a hot market. Re-read its cash flow statement and check that reported profits are turning into cash."
+   },
+   {
+    "type": "idea",
+    "text": "A fragile economy turned a crash into a depression",
+    "meaning": "He lists weak spots: highly unequal income, top-heavy holding-company structures, a fragile banking system, a shaky foreign balance and poor economic understanding. The crash hit a system with no shock absorbers.",
+    "apply": "Map the weak links in a sector you cover: debt, concentration, funding. Ask which one a market shock would hit first."
+   },
+   {
+    "type": "idea",
+    "text": "Memory of a crash fades; the next boom feels new",
+    "meaning": "Galbraith closes by noting that safeguards and painful memories wear off with time. Each generation believes its boom is different, which is how the same story keeps repeating.",
+    "apply": "Keep a one-page note of past manias you've lived through. Re-read it whenever a crowded trade starts to feel obvious."
+   }
+  ]
  }
 ]
