@@ -593,5 +593,90 @@
     "apply": "Translate one piece of your expertise for a new audience this week: a one-page explainer for a colleague outside your field."
    }
   ]
+ },
+ {
+  "id": "the-spartans-2026113007",
+  "title": "The Spartans",
+  "author": "Paul Cartledge",
+  "color": "#47331a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 227,
+  "source": "hourly",
+  "createdAt": 1796043222931,
+  "cards": [
+   {
+    "apply": "Write down the one outcome your team exists to produce. Cut or delegate one recurring task this week that doesn't serve it.",
+    "meaning": "Cartledge shows Sparta as a state organised for war: citizens were full-time hoplites, freed from farming and trade. That single-minded design made it Greece's leading land power for centuries.",
+    "text": "Sparta built its whole society around producing soldiers",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who quietly does the work your success depends on. Ask one of them this week what would make their job less fragile.",
+    "meaning": "A large, enslaved helot population farmed Laconia and Messenia so citizens could train. Fear of helot revolt shaped Spartan policy, made it reluctant to fight far from home, and haunted its security.",
+    "text": "The helots made Spartan greatness possible and kept it fragile",
+    "type": "idea"
+   },
+   {
+    "apply": "Design a shared onboarding ritual for new joiners, like a first-week project with a peer, so standards spread by habit, not memos.",
+    "meaning": "From about age seven, Spartan boys went through a harsh state-run upbringing: group living, hunger, endurance and obedience. It produced cohesion and toughness, but also conformity.",
+    "text": "The agoge turned boys into a disciplined, shared identity",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next big decision, name who proposes, who can veto, and who reviews afterwards. Separate those roles if one person holds all three.",
+    "meaning": "Sparta had two hereditary kings who led armies, a council of elders, and five annually elected ephors who could check the kings. Ancient writers admired this mixed constitution for its stability.",
+    "text": "Two kings, five ephors: power was deliberately split",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up one recurring team lunch or call where everyone brings an update. Shared rituals make expectations visible.",
+    "meaning": "Every citizen had to contribute food to a syssition, a dining group of around fifteen men. Failing to pay your share could cost you full citizenship, so the messes were both brotherhood and enforcement.",
+    "text": "Common messes bound citizens together and policed belonging",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit who holds real influence on your team beyond titles. Invite one overlooked voice into your next planning meeting.",
+    "meaning": "Compared with Athens, Spartan women exercised, inherited and controlled property; by Aristotle's day they held a large share of the land. Cartledge treats them as central to Sparta, not a footnote.",
+    "text": "Spartan women had unusual freedom and economic power",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite your next status email to fit in five lines. Lead with the decision you need.",
+    "meaning": "Spartans prized blunt brevity, and the word laconic comes from Laconia. Ancient anecdotes, many preserved by Plutarch and of uncertain accuracy, celebrate their one-line replies to threats.",
+    "text": "Laconic speech: say it in as few words as possible",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project fails, write the story of what it bought you: time, lessons, credibility. Share it so the effort isn't wasted.",
+    "meaning": "In 480 BC Leonidas and his Spartans, with other Greek allies, held the pass against Persia before being overwhelmed. The stand bought time and became the template for heroic sacrifice.",
+    "text": "Thermopylae turned a defeat into Sparta's lasting legend",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one commitment this week you will finish no matter what, and tell a colleague so you're accountable.",
+    "meaning": "Plutarch attributes this line to a Spartan mother sending her son to war; it may be legend. It captures the ideal that dropping your shield to flee was the ultimate disgrace.",
+    "text": "With your shield or on it: a code of no retreat",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one belief about your company's invincibility, like a moat or a key client, and stress-test it this week.",
+    "meaning": "In 425 BC, during the Peloponnesian War, about 120 Spartan citizens surrendered to Athens on Sphacteria. The myth of invincibility cracked, and Sparta sued for peace to get them back.",
+    "text": "Sphacteria shocked Greece: Spartans could surrender",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your talent pipeline: who could step into each key role tomorrow? Start developing one successor this month.",
+    "meaning": "Citizenship was hard to gain and easy to lose, so the number of full Spartiates shrank steadily. Aristotle blamed this shortage of men, and it left Sparta brittle when losses came.",
+    "text": "Too few citizens: Sparta's closed system starved itself",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what a smarter rival would do to beat your playbook. Fix the weakest assumption before someone tests it for you.",
+    "meaning": "In 371 BC Epaminondas of Thebes broke the Spartan army at Leuctra with a deep, weighted left wing. Messenia was soon freed, and Sparta never regained its dominance.",
+    "text": "Leuctra ended Spartan supremacy in a single afternoon",
+    "type": "idea"
+   }
+  ]
  }
 ]
