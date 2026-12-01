@@ -1121,5 +1121,90 @@
     "apply": "Audit one approval process you own and cut a step that adds delay without adding real protection."
    }
   ]
+ },
+ {
+  "id": "the-undoing-project-2026120113",
+  "title": "The Undoing Project",
+  "author": "Michael Lewis",
+  "color": "#3a2a12",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 257,
+  "source": "hourly",
+  "createdAt": 1796151181820,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Even veteran experts misjudge what they see with their own eyes",
+    "meaning": "Lewis opens with Daryl Morey of the Houston Rockets, who built statistical models because scouts kept falling for players who looked the part. The book then asks why expert intuition fails so predictably.",
+    "apply": "Pick one judgement you make by gut feel, such as hiring or stock picks, and write down the evidence behind it before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Structured scores beat a skilled interviewer's overall impression",
+    "meaning": "As a young Israeli army psychologist, Kahneman replaced free-form recruit interviews with ratings of specific traits scored one at a time. The structured scores predicted later performance better than interviewers' holistic hunches.",
+    "apply": "Before your next interview or pitch review, list 4–6 criteria and score each separately before forming an overall view."
+   },
+   {
+    "type": "idea",
+    "text": "Two opposite minds became one of science's great partnerships",
+    "meaning": "Kahneman was anxious and self-doubting; Tversky was confident, quick and combative. After a 1969 seminar clash at Hebrew University, they began working together, often talking ideas through for hours until neither could say whose they were.",
+    "apply": "Seek out a colleague who thinks differently from you and test your biggest current assumption on them this week."
+   },
+   {
+    "type": "idea",
+    "text": "Researchers trust small samples far more than they should",
+    "meaning": "Their first joint paper showed that even trained statisticians expect small samples to mirror the population. People see patterns and draw firm conclusions from data too thin to support them.",
+    "apply": "Check the sample size behind the next statistic you rely on, like a fund's track record or a customer survey, before acting on it."
+   },
+   {
+    "type": "idea",
+    "text": "We judge odds by resemblance, not by base rates",
+    "meaning": "Under the representativeness heuristic, people rate how likely something is by how much it fits a stereotype. They neglect how common each outcome actually is, so a vivid description overrides the underlying numbers.",
+    "apply": "When evaluating a deal or candidate that 'looks like a winner,' first ask how often similar cases succeed overall."
+   },
+   {
+    "type": "idea",
+    "text": "What comes easily to mind feels more common than it is",
+    "meaning": "The availability heuristic means we estimate frequency by how easily examples spring to mind. Recent, dramatic or personal events seem more likely than the data says, skewing judgements of risk.",
+    "apply": "Before reacting to a headline risk, look up the actual frequency of that event in your industry or portfolio."
+   },
+   {
+    "type": "idea",
+    "text": "Arbitrary numbers quietly anchor our estimates",
+    "meaning": "In one experiment, a rigged wheel of fortune landing on 10 or 65 shifted people's guesses of how many African countries were in the UN. Their 1974 Science paper set out these heuristics and the biases they produce.",
+    "apply": "In your next negotiation or valuation, form your own estimate before you see the other side's number."
+   },
+   {
+    "type": "idea",
+    "text": "Losses hurt more than equal gains feel good",
+    "meaning": "Prospect theory, published in 1979, showed people judge outcomes as gains or losses from a reference point, and losses weigh roughly twice as heavily. This explains why people cling to losing positions and avoid sensible risks.",
+    "apply": "Review one losing investment or project and ask: would I start it today at this price? If not, consider cutting it."
+   },
+   {
+    "type": "idea",
+    "text": "The same choice framed differently gets a different answer",
+    "meaning": "In their 'Asian disease' problem, a programme described as lives saved won approval, while the identical one described as deaths was rejected. Wording alone can flip decisions that should be identical.",
+    "apply": "Restate your next important proposal in both gain and loss terms and see whether your own view of it changes."
+   },
+   {
+    "type": "idea",
+    "text": "Bias kills in hospitals, not just markets",
+    "meaning": "Lewis follows Toronto physician Don Redelmeier, who worked with Tversky and applied their ideas to medicine. Doctors, too, anchor on first diagnoses and misread probabilities, with real consequences for patients.",
+    "apply": "Add a 'what else could this be?' step to one recurring decision process your team runs."
+   },
+   {
+    "type": "idea",
+    "text": "The mind rewrites reality by imagining how it might have gone",
+    "meaning": "Late in the partnership, they studied how people mentally 'undo' events, imagining alternatives that shape regret and blame. The book's title comes from this work on counterfactual thinking.",
+    "apply": "After your next setback, write the one change you'd undo, then turn it into a rule for next time instead of dwelling on luck."
+   },
+   {
+    "type": "idea",
+    "text": "Unequal credit strained the friendship behind the ideas",
+    "meaning": "Tversky drew more of the public acclaim, and Kahneman felt overshadowed as their partnership frayed. Tversky died in 1996; Kahneman received the 2002 Nobel in economics, crediting work they did together.",
+    "apply": "Name a collaborator whose contribution to a recent win went unmentioned and credit them publicly this week."
+   }
+  ]
  }
 ]
