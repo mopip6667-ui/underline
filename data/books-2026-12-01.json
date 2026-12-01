@@ -265,5 +265,90 @@
     "apply": "Propose one team norm this week, like no messages after 7 pm or a meeting-free morning, and agree it together."
    }
   ]
+ },
+ {
+  "id": "the-strategy-of-conflict-2026120103",
+  "title": "The Strategy of Conflict",
+  "author": "Thomas C. Schelling",
+  "color": "#3f2a1e",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 247,
+  "source": "hourly",
+  "createdAt": 1796115181813,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most conflict is bargaining, not pure war",
+    "meaning": "Schelling argues that few conflicts are zero-sum. Rivals usually share an interest in avoiding mutual disaster even while they fight over the split, so strategy is about influencing the other side's choices, not destroying them.",
+    "apply": "In your next tough negotiation, list the outcomes both sides want to avoid. Open by naming one of them."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy means your best move depends on theirs",
+    "meaning": "He defines strategy as interdependent decision: each side's best choice depends on what it expects the other to do. The real work is shaping those expectations, not just weighing your own options.",
+    "apply": "Before a pitch or bid, write down what the other side expects you to do, and how you could change that belief."
+   },
+   {
+    "type": "idea",
+    "text": "A threat is only as good as its credibility",
+    "meaning": "A threat the other side thinks you won't carry out has no effect. Since carrying out a threat is often costly, the key question is how to make it believable when acting on it would hurt you too.",
+    "apply": "Review a deadline or ultimatum you've set. If you wouldn't actually enforce it, drop it or make it real."
+   },
+   {
+    "type": "idea",
+    "text": "Tying your own hands can make you stronger",
+    "meaning": "Commitment is Schelling's central idea: by visibly giving up options, like burning bridges, you push the burden of avoiding a clash onto the other side. In bargaining, the power to bind yourself can beat flexibility.",
+    "apply": "Before a negotiation, decide a walk-away point and back it publicly with a policy or sign-off, so it can't be bargained down."
+   },
+   {
+    "type": "idea",
+    "text": "Being unreachable can be a bargaining advantage",
+    "meaning": "A threat only works if the target receives and understands it. A party that can't be contacted, or visibly can't change course, can't be coerced. Some weakness in communication becomes strength.",
+    "apply": "When pressured to concede on the spot, say the decision rests with a committee or policy. Buy time instead of folding."
+   },
+   {
+    "type": "idea",
+    "text": "Promises need enforcing just like threats",
+    "meaning": "Deals fail when one side can't trust the other to follow through. Schelling shows that the ability to make binding promises, through contracts, deposits, hostages or reputation, is itself a source of power.",
+    "apply": "Make your next commitment concrete: put a date, a deliverable and a penalty or guarantee in writing."
+   },
+   {
+    "type": "idea",
+    "text": "Break big deals into small trusted steps",
+    "meaning": "When trust is thin, splitting an agreement into installments lets each side test the other at low stakes. Each kept step makes the next more credible, which is how adversaries build cooperation.",
+    "apply": "With a new partner or vendor, structure the first deal as a small pilot with a clear checkpoint before scaling."
+   },
+   {
+    "type": "idea",
+    "text": "People coordinate on focal points without talking",
+    "meaning": "Schelling's famous experiments asked people to meet a stranger in New York with no way to communicate. Many chose Grand Central Station at noon. Some answers stand out, and people converge on them.",
+    "apply": "When setting terms or splitting work, offer the obvious, salient option first: round numbers, even splits, existing precedent."
+   },
+   {
+    "type": "idea",
+    "text": "Limits hold because they are clear and distinct",
+    "meaning": "In tacit bargaining, lines like a river, a border or 'no gas' hold because they are simple and qualitatively different. A vague or arbitrary line invites the next small step past it.",
+    "apply": "Set boundaries at work as bright lines, such as 'no meetings before 10', not fuzzy preferences that erode."
+   },
+   {
+    "type": "idea",
+    "text": "Brinkmanship is a threat that leaves something to chance",
+    "meaning": "Instead of threatening deliberate disaster, you create a shared risk that things spin out of control. Neither side fully decides the outcome, which makes the threat more credible than a cold choice to self-destruct.",
+    "apply": "Spot where a rival or counterparty is escalating risk on purpose. Decide in advance how much shared risk you'll tolerate."
+   },
+   {
+    "type": "idea",
+    "text": "Fear of a surprise attack can cause one",
+    "meaning": "Schelling describes the reciprocal fear of surprise attack: if each side fears the other will strike first, both feel pressure to strike. Stability comes from making sure neither can win by moving first.",
+    "apply": "In a tense team or market standoff, reduce the payoff to striking first: share plans, add notice periods, slow decisions."
+   },
+   {
+    "type": "idea",
+    "text": "Rational players may gain by seeming irrational",
+    "meaning": "A party that appears unable to back down or weigh consequences can win concessions. Schelling's point is uncomfortable: perfect, visible rationality can be a weakness when the other side counts on it.",
+    "apply": "Notice when someone wins just by appearing immovable. Test their position with a small offer before you give ground."
+   }
+  ]
  }
 ]
