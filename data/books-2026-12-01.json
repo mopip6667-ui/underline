@@ -696,5 +696,90 @@
     "apply": "Check your own learning setup: who backs it, what tools you lack and which outside voices you ignore. Fix the weakest one."
    }
   ]
+ },
+ {
+  "id": "the-elements-of-power-2026120108",
+  "title": "The Elements of Power",
+  "author": "David S. Abraham",
+  "color": "#2e3b2a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 252,
+  "source": "hourly",
+  "createdAt": 1796133158452,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Modern technology runs on dozens of obscure 'rare metals'",
+    "meaning": "Abraham argues that phones, wind turbines, jet engines and missiles depend on small amounts of elements like indium, dysprosium and tantalum. Each is used in tiny quantities but is hard to replace, which makes it far more strategic than its tonnage suggests.",
+    "apply": "Pick one product a company you follow sells and list the specialty metals inside it. Note which ones have no easy substitute."
+   },
+   {
+    "type": "idea",
+    "text": "Tiny volumes, huge leverage",
+    "meaning": "Many rare metal markets are minuscule next to copper or iron, sometimes a few thousand tonnes a year. Small markets mean a single buyer, mine or government decision can swing prices wildly and squeeze downstream manufacturers.",
+    "apply": "When you model a manufacturer, flag any input bought from a thin market. Ask management how many qualified suppliers they actually have."
+   },
+   {
+    "type": "idea",
+    "text": "Most rare metals are byproducts of bigger mines",
+    "meaning": "Elements like indium, gallium and germanium are often recovered while refining zinc, aluminium or copper. Their supply depends on demand for the host metal, so higher prices do not quickly bring more output.",
+    "apply": "For any byproduct metal, track the host metal's production outlook. That, not the minor metal's own price, often sets future supply."
+   },
+   {
+    "type": "idea",
+    "text": "China built dominance by moving down the whole chain",
+    "meaning": "The book describes how China came to control not just mining but processing and refining of many rare metals, especially rare earths. Controlling the midstream gives leverage that owning ore in the ground does not.",
+    "apply": "In supply-chain analysis, map who processes and refines, not just who mines. The chokepoint is often in the middle."
+   },
+   {
+    "type": "idea",
+    "text": "Export restrictions turned metals into a policy weapon",
+    "meaning": "Abraham points to episodes such as China's rare earth export quotas around 2010, when prices spiked and buyers scrambled. Governments can use supply as leverage, so geology alone does not determine risk.",
+    "apply": "Add a 'policy risk' line to your supplier review: which inputs come mostly from one country, and what happens if exports pause?"
+   },
+   {
+    "type": "idea",
+    "text": "The trade runs through a small, opaque network",
+    "meaning": "Rare metals are not traded on deep public exchanges. Prices are set in private deals among a handful of traders, miners and processors, so information is scarce and price data often comes from surveys rather than open markets.",
+    "apply": "Treat quoted minor-metal prices with caution. Ask what source a price comes from before you put it in a model."
+   },
+   {
+    "type": "idea",
+    "text": "Green technology increases our dependence",
+    "meaning": "Electric motors, wind turbines, efficient lighting and batteries all lean on specialty metals. Abraham argues the shift away from fossil fuels swaps one resource dependence for another rather than escaping it.",
+    "apply": "When you assess an energy-transition company, list the critical minerals it needs and how its cost base changes if they double in price."
+   },
+   {
+    "type": "idea",
+    "text": "Mining is slow; demand moves fast",
+    "meaning": "New mines and processing plants take many years to permit, finance and build, while a new gadget can create demand almost overnight. That mismatch drives boom-and-bust cycles in rare metal prices.",
+    "apply": "Before cheering a price spike, ask how long new supply takes to arrive. Long lead times favour incumbents now and hurt them later."
+   },
+   {
+    "type": "idea",
+    "text": "Mining carries real environmental and human costs",
+    "meaning": "The book covers the pollution from rare earth processing and the harsh conditions in some mining regions. These costs are often pushed onto poorer places so that consumers elsewhere get cheaper technology.",
+    "apply": "Read one supplier's sustainability report critically this week. Check whether it covers processing sites, not just its headquarters."
+   },
+   {
+    "type": "idea",
+    "text": "Substitution and engineering can loosen the grip",
+    "meaning": "Price spikes push engineers to use less of a scarce metal or design around it, as manufacturers did with some rare earth magnets. Innovation is one of the main ways buyers reduce their exposure.",
+    "apply": "Ask your team which costly input could be engineered down or swapped. Price the saving if usage fell by a quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Recycling is promising but hard",
+    "meaning": "Rare metals are spread thinly through devices, so recovering them from discarded electronics is costly and collection rates are low. Abraham sees recycling as useful but not a quick fix for supply risk.",
+    "apply": "Look at how much of a material your company or portfolio firm recovers today. Even a small take-back programme can hedge supply."
+   },
+   {
+    "type": "idea",
+    "text": "Nations need a deliberate rare metals strategy",
+    "meaning": "Abraham calls for better data, stockpiles, diversified suppliers and support for processing outside a single country. Treating these metals as strategic, before a crisis, is cheaper than reacting after one.",
+    "apply": "Write a one-page contingency plan for your most concentrated input: alternate supplier, buffer stock and the trigger for using them."
+   }
+  ]
  }
 ]
