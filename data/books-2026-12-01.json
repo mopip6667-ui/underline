@@ -951,5 +951,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "The Odyssey"
+ },
+ {
+  "id": "wide-body-2026120111",
+  "author": "Clive Irving",
+  "cards": [
+   {
+    "apply": "List the one project at your firm that could sink it if it failed. Write down what has to be true for it to work.",
+    "meaning": "In the mid-1960s Boeing committed to a jet more than twice the size of its 707, with no certainty airlines could fill it. Irving shows how the program's cost put the company's survival on the line.",
+    "text": "The 747 was a bet-the-company wager on sheer scale",
+    "type": "idea"
+   },
+   {
+    "apply": "For a company you cover, find its biggest customer. Ask how much that customer shapes product decisions and margins.",
+    "meaning": "Pan Am's Juan Trippe pushed hard for a giant airliner and ordered 25 in 1966, giving Boeing the anchor order it needed. His demands on size and schedule shaped the plane and squeezed its timeline.",
+    "text": "A demanding launch customer can define the product",
+    "type": "idea"
+   },
+   {
+    "apply": "Look back at a deal or pitch you lost. Note one skill or asset from it you can reuse in your next attempt.",
+    "meaning": "Boeing lost the US Air Force heavy-transport competition to Lockheed's C-5. But the work on huge airframes and high-bypass engines carried over, and the team was free to build a civilian giant.",
+    "text": "Losing the military contract seeded the commercial winner",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a plan you're making. Add one feature that keeps it useful if your main assumption turns out wrong.",
+    "meaning": "Many expected supersonic jets to take over passenger flying. So the 747 was designed to work as a freighter too, with the cockpit raised into a hump so the nose could swing open for cargo.",
+    "text": "Design for the future you fear, not only the hoped-for one",
+    "type": "idea"
+   },
+   {
+    "apply": "When a team defaults to the obvious design, ask for one radically simpler alternative before committing.",
+    "meaning": "Early concepts stacked two narrow decks. Chief engineer Joe Sutter's team pushed for one very wide cabin with twin aisles, which was easier to evacuate and load with cargo containers. The wide-body was born.",
+    "text": "Joe Sutter chose a wide single deck over a double-decker",
+    "type": "idea"
+   },
+   {
+    "apply": "In any model with a big build-out, check whether capex and product launch overlap. Stress-test what a delay does to cash.",
+    "meaning": "No existing plant could hold the 747, so Boeing raced to build a vast assembly hall at Everett, Washington, at the same time as engineering the aircraft. Doing both at once added huge risk and cost.",
+    "text": "Boeing built the factory while it designed the plane",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the single-source suppliers behind a company you follow. Ask management what happens if one slips six months.",
+    "meaning": "Pratt & Whitney's new JT9D engines had early problems, and finished 747s sat at Everett waiting, some with concrete weights hung in place of engines. A single critical supplier held the whole schedule hostage.",
+    "text": "One supplier's engine trouble can ground the whole program",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate product success from financial survival in your analysis. Check the balance sheet can carry a launch through a downturn.",
+    "meaning": "The 747 flew in 1969, but cost overruns met a collapse in orders as the economy slowed. Boeing cut its workforce by more than half, and Seattle sank into a slump remembered as the 'Boeing Bust'.",
+    "text": "Success at launch nearly bankrupted Boeing anyway",
+    "type": "idea"
+   },
+   {
+    "apply": "When an industry orders big new capacity, model the case where demand dips just as it arrives.",
+    "meaning": "Airlines took delivery of 747s around the 1970 recession and struggled to fill them. Pan Am, the plane's champion, was left with too many expensive seats, a strain that hurt it for years.",
+    "text": "New capacity arriving in a downturn hurts buyers too",
+    "type": "idea"
+   },
+   {
+    "apply": "For a business you study, find its unit cost. Ask what new customers would appear if it fell by a third.",
+    "meaning": "By carrying far more people per flight, the 747 cut the cost of each seat-mile. Cheaper fares followed, and international travel shifted from a luxury toward something ordinary families could afford.",
+    "text": "Lower cost per seat opened long-haul travel to the masses",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify a company that has just survived a costly bet. Ask whether it now holds a position rivals can't easily copy.",
+    "meaning": "Once airlines adopted it, the 747 had no direct rival in its size class for decades. That near-monopoly turned a program that almost broke Boeing into a long-running source of profit and prestige.",
+    "text": "Survive the gamble and you may own the category",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one decision you've been delaying for perfect information. Set a date this week to commit or drop it.",
+    "meaning": "Irving credits Boeing chief Bill Allen and his team with the nerve to commit before every answer was known. Engineers, executives and a customer all had to keep faith through years of doubt.",
+    "text": "Great projects need leaders willing to stake everything",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2440",
+  "createdAt": 1796144030729,
+  "library": "finance",
+  "order": 255,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Wide-Body"
  }
 ]
