@@ -441,5 +441,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Toyota Production System"
+ },
+ {
+  "id": "the-nvidia-way-2026120105",
+  "author": "Tae Kim",
+  "cards": [
+   {
+    "apply": "Write down one shift you believe is coming in your sector that most peers still dismiss. Note what evidence would prove you right.",
+    "meaning": "Jensen Huang, Chris Malachowsky and Curtis Priem sketched a graphics-chip company over diner coffee. Kim uses the humble start to show the founders bet early that PCs would need dedicated chips for 3D graphics, long before that was obvious.",
+    "text": "Nvidia was born in a Denny's booth in 1993.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the assumptions behind your biggest current project. Ask which one, if wrong, would sink it, and test it first.",
+    "meaning": "The NV1 used an unusual rendering approach that didn't match where the industry, led by Microsoft's DirectX, was heading. Nvidia had to abandon it and cut staff. Kim shows Huang learned to align with standards rather than fight them.",
+    "text": "The first chip nearly killed the company.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one step in your workflow that exists from habit, not need. Try a cheaper way to validate the work before committing.",
+    "meaning": "With money for one last shot, Nvidia used software emulation to test the RIVA 128 before making physical chips, skipping usual steps to save time. The chip sold well and saved the company, setting a pattern of speed under existential pressure.",
+    "text": "Ship the RIVA 128 or die trying.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pretend a competitor launches a better version of your product next month. Write the three moves you'd make, then start one now.",
+    "meaning": "Huang long reminded staff that Nvidia was 30 days from going out of business. He meant it as a cure for complacency: assume rivals are gaining and every quarter matters, even when the company is winning.",
+    "text": "Act like you are 30 days from going under.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring task and estimate the fastest it could possibly be done. Cut one step that keeps you far from that limit.",
+    "meaning": "Huang pushes teams to ask what the theoretical limit is for a task, given physics and resources, rather than benchmarking against past schedules or competitors. Anything slower must be justified, which exposes padding and waste.",
+    "text": "Measure against the speed of light, not last year.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you'd explain a decision privately to one person, share the reasoning with the whole team instead.",
+    "meaning": "Huang keeps dozens of direct reports and avoids routine one-on-ones, preferring to share information openly in group settings so everyone learns together. Kim argues this keeps information flowing fast and stops bureaucracy forming layers.",
+    "text": "Flat structure, huge spans of control.",
+    "type": "idea"
+   },
+   {
+    "apply": "Send your manager a five-bullet note this Friday on the biggest things you saw this week, good and bad.",
+    "meaning": "Employees regularly send Huang short notes on the five most important things they're seeing: customer issues, market signals, project risks. It lets him spot problems early without layers of managers filtering the news.",
+    "text": "Top-five emails keep the CEO close to the ground.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short, blame-free post-mortem of a recent miss. Share what you'd do differently with your team.",
+    "meaning": "Huang is known for publicly dissecting mistakes so the whole company learns, and he expects people to admit errors fast. Kim presents this demanding, sometimes harsh culture as a key reason Nvidia corrects course quickly.",
+    "text": "Intellectual honesty over looking good.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company, separate spending that depresses margins today from spending that builds a future moat. Value them differently.",
+    "meaning": "From 2006 Nvidia spent heavily to make its GPUs programmable for general computing through CUDA, putting it in every chip even when few customers used it. Investors questioned the cost for years before it paid off.",
+    "text": "CUDA: a decade-long bet Wall Street hated.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a niche customer using your product in an unintended way. Talk to them this week; they may be your next market.",
+    "meaning": "In 2012 researchers trained the AlexNet image model on Nvidia gaming GPUs and crushed a major benchmark. Huang moved quickly to reposition Nvidia around deep learning, showing how prepared platforms catch unexpected waves.",
+    "text": "AlexNet turned gamers' chips into AI engines.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the switching costs that keep customers with a company you follow: software, training, ecosystem. Rate how durable each one is.",
+    "meaning": "Nvidia sells hardware, software libraries, networking and full systems, so customers get a working solution. Kim argues this integration, plus developer loyalty to CUDA, makes it much harder for rival chipmakers to displace it.",
+    "text": "Build the whole stack, not just the chip.",
+    "type": "idea"
+   },
+   {
+    "apply": "Reframe a current setback in writing: what skill is it forcing you to build? Act on that skill once this week.",
+    "meaning": "Huang often says resilience comes from suffering through hard times, and Kim ties Nvidia's success to its near-death experiences. The lesson is that adversity, survived and learned from, builds the character that sustains a company.",
+    "text": "Greatness is forged through pain and setbacks.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2f4a",
+  "createdAt": 1796122407394,
+  "library": "finance",
+  "order": 249,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "The Nvidia Way"
  }
 ]
