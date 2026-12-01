@@ -1036,5 +1036,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Wide-Body"
+ },
+ {
+  "id": "golden-gates-2026120112",
+  "title": "Golden Gates",
+  "author": "Conor Dougherty",
+  "color": "#1f3d3a",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 256,
+  "source": "hourly",
+  "createdAt": 1796147572815,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The housing shortage is a choice cities keep making",
+    "meaning": "Dougherty argues California's crisis isn't a mystery of markets but the result of decades of rules that make building homes slow, costly or illegal. Jobs boomed while housing permits lagged far behind.",
+    "apply": "When you size up a metro market this week, compare job growth with housing permits issued over the same period."
+   },
+   {
+    "type": "idea",
+    "text": "One frustrated renter can start a movement",
+    "meaning": "Sonja Trauss, a former teacher, began showing up at planning meetings to speak for new housing. Her group, the Bay Area Renters' Federation, helped launch the YIMBY (Yes In My Back Yard) movement.",
+    "apply": "Pick one local planning or zoning hearing on the calendar and read its agenda, so you know who actually shapes supply."
+   },
+   {
+    "type": "idea",
+    "text": "Old laws can be sharpened into new weapons",
+    "meaning": "Trauss's group sued suburbs such as Lafayette under California's Housing Accountability Act, a 1982 law meant to stop cities rejecting housing that meets their own rules. Rarely enforced, it became a tool to force approvals.",
+    "apply": "List the rules in your field that exist on paper but are rarely enforced; one may hand you leverage."
+   },
+   {
+    "type": "idea",
+    "text": "Prop 13 rewards staying put and fighting change",
+    "meaning": "The 1978 measure capped property tax increases until a home sells. Long-time owners pay far less than newcomers, so they move less, and cities lean on sales-tax-generating commerce over new homes.",
+    "apply": "When underwriting a property, model how reassessment on sale changes the tax bill versus the seller's current one."
+   },
+   {
+    "type": "idea",
+    "text": "Zoning quietly decides who gets to live where",
+    "meaning": "Single-family-only zoning spread across America in the twentieth century and locked most residential land into one house per lot. Dougherty traces how it entrenched exclusion and scarcity in high-opportunity areas.",
+    "apply": "Look up the zoning map for one neighbourhood you know and note how much land allows only detached houses."
+   },
+   {
+    "type": "idea",
+    "text": "Expensive cities push workers into brutal commutes",
+    "meaning": "As Bay Area rents soared, many workers moved to distant towns and drove hours each way. The cost of scarcity shows up as lost time, traffic and emissions, not just in rent.",
+    "apply": "Next time you value a location, add commute time to the price; it is a real cost buyers and tenants pay."
+   },
+   {
+    "type": "idea",
+    "text": "Upzoning near transit is logical but politically brutal",
+    "meaning": "State Senator Scott Wiener's SB 827 would have allowed taller apartments near transit across California. It died in committee in 2018, opposed by suburbs and by some tenant groups fearing displacement.",
+    "apply": "For any big change you propose this week, map who loses something and talk to them before the vote."
+   },
+   {
+    "type": "idea",
+    "text": "Tenants fear new buildings will bring gentrification",
+    "meaning": "Many long-time residents see luxury towers as the start of displacement, not relief. Dougherty takes those fears seriously, showing why supply advocates and tenant activists often clash despite shared goals.",
+    "apply": "In your next disagreement, state the other side's strongest fear back to them before arguing your case."
+   },
+   {
+    "type": "idea",
+    "text": "Supply alone won't save today's struggling renters",
+    "meaning": "Building more homes eases prices over years, but people facing eviction need help now. The book argues for both: more construction and real protections for tenants in the meantime.",
+    "apply": "When solving a problem at work, separate the long-term fix from the short-term relief people need now."
+   },
+   {
+    "type": "idea",
+    "text": "Housing can't easily be a great investment and cheap",
+    "meaning": "Most American families hold their wealth in their homes, so rising prices feel like success. That makes homeowners a powerful bloc against anything that might slow appreciation, including new supply.",
+    "apply": "Check how much of your own net worth depends on one local housing market, and consider whether that concentration fits your plan."
+   },
+   {
+    "type": "idea",
+    "text": "Homelessness rises when rents outrun incomes",
+    "meaning": "Dougherty links the growth of homelessness in coastal cities to housing costs more than to unique personal failings. Where rents climb fastest, more people at the margins lose their footing.",
+    "apply": "Read one local study on rent burden in your city to ground your views on homelessness in data."
+   },
+   {
+    "type": "idea",
+    "text": "Process, not villains, is what blocks most homes",
+    "meaning": "Endless reviews, hearings and lawsuits let small groups delay projects for years. Each step looks reasonable alone, but together they make building so slow and risky that much housing never gets proposed.",
+    "apply": "Audit one approval process you own and cut a step that adds delay without adding real protection."
+   }
+  ]
  }
 ]
