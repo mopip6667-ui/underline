@@ -866,5 +866,90 @@
     "apply": "Think about one small, costly effort now, such as mentoring or fixing a broken process, that will pay off for others later. Start it this week."
    }
   ]
+ },
+ {
+  "id": "the-odyssey-2026120110",
+  "author": "Homer",
+  "cards": [
+   {
+    "apply": "Write down the one quality you want colleagues to name first when they describe you. Pick one task this week that shows it.",
+    "meaning": "The opening line, in Samuel Butler's translation. Homer defines his hero not by strength but by his many-sided cleverness. The whole epic is about surviving by wits, patience and judgement rather than force.",
+    "text": "Tell me, O muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one decision you have been waiting for someone senior to make. Draft your own recommendation and bring it to them.",
+    "meaning": "The first four books follow Telemachus, who finally confronts the suitors and sails off to seek news of his father. He starts passive and ends ready to act. Homer shows that maturity comes from taking a risky step, not from waiting.",
+    "text": "Before the father comes home, the son must grow up.",
+    "type": "idea"
+   },
+   {
+    "apply": "List one comfortable arrangement that no longer fits your goals. Set a date to renegotiate or leave it.",
+    "meaning": "Calypso keeps Odysseus on her island for seven years and offers to make him ageless. He still weeps for Ithaca and a mortal wife. A comfortable life that isn't yours is still a trap.",
+    "text": "He turned down immortality to go home.",
+    "type": "idea"
+   },
+   {
+    "apply": "Facing a stronger rival or counterparty? Look for the angle where size doesn't matter, such as speed, niche or terms.",
+    "meaning": "Trapped in the Cyclops's cave, Odysseus gives his name as 'Nobody', blinds the giant and escapes under the sheep. When Polyphemus cries out that Nobody is hurting him, no help comes. A clever reframing beats a fight you can't win.",
+    "text": "Brains beat brawn: call yourself Nobody.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next win, skip the victory lap. Let results speak and keep the details of how you did it to yourself.",
+    "meaning": "Safe at sea, Odysseus shouts his real name back at the Cyclops. Polyphemus prays to his father Poseidon, whose curse costs Odysseus years and all his crew. Ego after a win is often more dangerous than the fight itself.",
+    "text": "One boast undid the cleverest escape.",
+    "type": "idea"
+   },
+   {
+    "apply": "Share the 'why' behind one decision your team doesn't fully understand. Silence breeds stories you won't like.",
+    "meaning": "Aeolus gives Odysseus the storm winds tied in a bag. Near Ithaca, while he sleeps, his crew suspect hidden treasure and open it, blowing them all back out to sea. Teams that aren't told the plan fill the gap with suspicion.",
+    "text": "Within sight of home, distrust opened the bag of winds.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set one rule now for a moment of temptation, such as no trades after 3pm or no email before deep work, and tell someone.",
+    "meaning": "Warned by Circe, Odysseus plugs his crew's ears with wax and has himself bound so he can hear the Sirens without steering onto the rocks. It is the classic image of precommitment: limit your future self while your head is clear.",
+    "text": "Tie yourself to the mast before the Sirens sing.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your riskiest position or project, ask: what is the worst case? If it's ruin, cut exposure even at a known cost.",
+    "meaning": "Odysseus steers toward Scylla, knowing she will snatch six men, rather than risk the whirlpool that could sink the whole ship. Leadership sometimes means choosing a painful, bounded loss over a gamble with ruin.",
+    "text": "Between Scylla and Charybdis, take the smaller certain loss.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one 'never do this' rule in your work. Check it isn't being quietly broken while you are not watching.",
+    "meaning": "Stranded and hungry on Helios's island, the men kill the sacred cattle while Odysseus sleeps, despite repeated warnings. Zeus destroys their ship. Short-term hunger, ignored rules and an absent leader combine into disaster.",
+    "text": "The crew ate the Sun god's cattle and never came home.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before changing anything in a new role, spend a week just watching. Note who is loyal, who coasts and where the real problems are.",
+    "meaning": "Athena disguises Odysseus as an old beggar. He tests the loyal swineherd Eumaeus, the servants and the suitors before revealing himself. Only his old dog Argos knows him at once, then dies. Observation first, action second.",
+    "text": "Come home in disguise and watch before you act.",
+    "type": "idea"
+   },
+   {
+    "apply": "Design one interview question or test that only real competence can pass, instead of rewarding the best talker.",
+    "meaning": "Penelope sets a contest with Odysseus's great bow. None of the suitors can even string it; the disguised beggar does it with ease and shoots through the line of axes. Real skill is easy to recognise when the test is well designed.",
+    "text": "Only the true master can string the bow.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before acting on a big claim from a partner or vendor, ask for the one detail only the real thing would know.",
+    "meaning": "Even after the slaughter, Penelope asks for their bed to be moved. Odysseus explodes: he built it around a living olive tree, so it cannot move. Only then does she embrace him. Trust is confirmed by shared knowledge, not claims.",
+    "text": "Penelope tests him too: the secret of the bed.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2c1a4a",
+  "createdAt": 1796140392523,
+  "library": "mind",
+  "order": 254,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "The Odyssey"
  }
 ]
