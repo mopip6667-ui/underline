@@ -1619,5 +1619,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "Indistractable"
+ },
+ {
+  "id": "the-score-takes-care-of-itself-2026113019",
+  "title": "The Score Takes Care of Itself",
+  "author": "Bill Walsh with Steve Jamison and Craig Walsh",
+  "color": "#3d2e0f",
+  "library": "business",
+  "shelf": "operators",
+  "order": 239,
+  "source": "hourly",
+  "createdAt": 1796086387301,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Install a standard of performance before chasing wins.",
+    "meaning": "Bill Walsh argues that the scoreboard is an output, not a goal. When he took over a 2–14 San Francisco 49ers team in 1979, he started by defining how everyone in the organisation should work, trusting that wins would follow from the standard.",
+    "apply": "Write down five behaviours that define excellent work on your team, then judge this week by those, not by the result."
+   },
+   {
+    "type": "idea",
+    "text": "Excellence is defined for every role, not just the stars.",
+    "meaning": "Walsh's Standard of Performance reached well beyond the players, setting expectations for coaches, staff and even how the front office conducted itself. His point: culture is set by the whole organisation, and sloppiness anywhere signals that sloppiness is acceptable.",
+    "apply": "Pick one 'unglamorous' task your team does, like status emails or file naming, and set a clear standard for it."
+   },
+   {
+    "type": "idea",
+    "text": "Focus on the process you control; the score follows.",
+    "meaning": "The book's title is its thesis. Obsessing over outcomes breeds anxiety and short-term thinking, while relentless attention to execution produces results over time. Walsh believed a team that does the work right will win more than its share.",
+    "apply": "For your biggest project, list the three inputs you fully control and track those daily instead of the end metric."
+   },
+   {
+    "type": "idea",
+    "text": "Change the culture before you expect the record to change.",
+    "meaning": "Walsh's first 49ers season was another 2–14 year, yet he kept building habits and expectations. Two seasons later the team won the Super Bowl. Turnarounds look sudden from outside, but the groundwork is laid while the results still look bad.",
+    "apply": "If a turnaround you lead isn't showing results yet, identify the leading signs of progress and share them with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Script your opening moves so pressure doesn't decide for you.",
+    "meaning": "Walsh became known for scripting the opening plays of a game in advance. Decisions made calmly during the week are better than ones made in the heat of the moment, and the script also reveals how the opponent reacts.",
+    "apply": "Before your next big meeting or pitch, script your first few moves and the questions you'll ask, then adjust from there."
+   },
+   {
+    "type": "idea",
+    "text": "Plan for the worst situations before they arrive.",
+    "meaning": "Walsh prepared responses for bad scenarios, such as falling behind late, so that his staff wasn't improvising under stress. Contingency planning turns panic into procedure and keeps a team functioning when things go wrong.",
+    "apply": "Write a one-page 'if this goes wrong' plan for your riskiest deliverable: the trigger, the first step and who acts."
+   },
+   {
+    "type": "idea",
+    "text": "Small details compound into a decisive edge.",
+    "meaning": "Walsh paid close attention to the precision of routes, timing and practice habits. In a competitive field, the margins between winning and losing are thin, and the team that gets the small things right repeatedly gains an edge that rivals can't easily see.",
+    "apply": "Choose one recurring piece of work and tighten a single detail in it, like checking every number in a model twice."
+   },
+   {
+    "type": "idea",
+    "text": "Great leaders are teachers first.",
+    "meaning": "Walsh saw coaching as teaching: explaining the why behind the system so people could execute it and adapt. A leader who only issues orders creates dependence, while one who teaches builds people who can think for themselves.",
+    "apply": "This week, explain the reasoning behind one decision to a junior colleague instead of just handing them the task."
+   },
+   {
+    "type": "idea",
+    "text": "Expect to be knocked down; how you respond is the job.",
+    "meaning": "The book is candid about losses and low points. Walsh argues that setbacks are inevitable at the top, and a leader's response, whether calm analysis or visible panic, sets the tone for everyone watching.",
+    "apply": "After your next setback, hold a short no-drama review: what happened, what you control and the next step."
+   },
+   {
+    "type": "idea",
+    "text": "Choose people who fit the standard, not just the skills.",
+    "meaning": "Walsh looked for players and staff whose attitude matched his demanding culture. Talent that rejects the standard can undermine it for everyone, while committed people raise the level of those around them.",
+    "apply": "In your next hire or team assignment, add one question that tests how the person handles feedback and high standards."
+   },
+   {
+    "type": "idea",
+    "text": "Make personnel decisions about the future, not sentiment.",
+    "meaning": "Walsh writes about the painful duty of moving on from people who had served the team well. Loyalty matters, but a leader who avoids hard calls out of affection risks the whole organisation's future.",
+    "apply": "Review one role or vendor you've kept out of habit, and ask honestly whether it's still the right fit for next year."
+   },
+   {
+    "type": "idea",
+    "text": "Guard against burnout; the job can consume the leader.",
+    "meaning": "Walsh stepped away from coaching after his third Super Bowl win, worn down by the pressure, and later reflected on its toll. His caution: intensity without recovery eventually costs you your judgement and your joy in the work.",
+    "apply": "Block one evening this week as fully offline, and notice whether your decisions are sharper afterwards."
+   }
+  ]
  }
 ]
