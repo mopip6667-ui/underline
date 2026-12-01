@@ -1,0 +1,99 @@
+[
+ {
+  "id": "the-scout-mindset-2026120100",
+  "title": "The Scout Mindset",
+  "author": "Julia Galef",
+  "color": "#16384a",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 244,
+  "source": "hourly",
+  "createdAt": 1796104377093,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Soldiers defend beliefs; scouts map reality.",
+    "meaning": "Galef splits reasoning into two modes. Soldier mindset treats ideas like a battle: defend yours and attack threats. Scout mindset wants an accurate map, even when the truth is unwelcome. Most of us switch between the two without noticing.",
+    "apply": "In your next debate at work, ask yourself: am I trying to win, or trying to find out what's true?"
+   },
+   {
+    "type": "idea",
+    "text": "Motivated reasoning feels exactly like ordinary reasoning.",
+    "meaning": "With an idea we like, we ask \"Can I believe this?\" and look for any support. With one we dislike, we ask \"Must I believe this?\" and look for any flaw. From the inside both feel like careful thinking, which is why the bias is so hard to catch.",
+    "apply": "Pick one belief you hold firmly about a deal or a project and list the strongest evidence against it."
+   },
+   {
+    "type": "idea",
+    "text": "Self-deception buys comfort, morale and belonging.",
+    "meaning": "Galef doesn't call soldier mindset stupid. It soothes anxiety, protects self-esteem, keeps us motivated, makes us more persuasive and helps us fit in with our group. These are real benefits, which explains why it's so common.",
+    "apply": "Notice one moment this week when a belief made you feel better rather than more accurate."
+   },
+   {
+    "type": "idea",
+    "text": "We overrate self-deception's payoff and underrate its cost.",
+    "meaning": "The benefits of soldier mindset show up right away; the costs of bad decisions show up later and are easy to miss. Galef argues we can usually get the comfort or the motivation another way, without paying for it in worse judgment.",
+    "apply": "For one decision you're avoiding, write down what it costs you each month to keep believing the comfortable version."
+   },
+   {
+    "type": "idea",
+    "text": "Real scouts admit others are right and seek critics.",
+    "meaning": "Feeling smart doesn't make you a scout. Galef's signs: you tell people when they've made a good point, take criticism well, try to prove yourself wrong, avoid shielding yourself from awkward information, and look for thoughtful critics.",
+    "apply": "Ask a colleague who often disagrees with you to pick apart your current analysis, and just listen."
+   },
+   {
+    "type": "idea",
+    "text": "Run thought experiments to catch your double standards.",
+    "meaning": "Galef offers quick tests. Double standard: would I judge this the same if the other side did it? Outsider: what would a newcomer do here? Conformity: would I hold this view if my peers didn't? Selective skeptic: would I accept this evidence if it cut against me?",
+    "apply": "Run the outsider test on a stalled project: if you'd just taken it over, what would you do on day one?"
+   },
+   {
+    "type": "idea",
+    "text": "Put a number on your certainty, then test it.",
+    "meaning": "Scouts work in degrees of confidence, not all-or-nothing. To check a feeling of certainty, Galef suggests the equivalent bet test: would you rather bet on your claim, or on drawing a winning ball from a bag with known odds? Your answer shows how sure you really are.",
+    "apply": "Before your next forecast or valuation call, write a probability next to it and check it later."
+   },
+   {
+    "type": "idea",
+    "text": "Cope with hard truths without lying to yourself.",
+    "meaning": "Instead of denial, Galef suggests honest coping tools: make a plan for the worst case, look for silver linings that are actually true, focus on what you can control, and remind yourself you'll adapt. These calm you down without bending the facts.",
+    "apply": "When bad news lands this week, write a short plan for the worst outcome before deciding how worried to be."
+   },
+   {
+    "type": "idea",
+    "text": "Take good bets, not guaranteed wins.",
+    "meaning": "Galef points to founders who openly gave their ventures low odds and went ahead anyway because the upside was worth it. You don't need to believe you'll succeed to be motivated; you need to believe the bet has good expected value.",
+    "apply": "For a risky opportunity, estimate odds and payoff honestly, then decide whether it's worth taking even if it fails."
+   },
+   {
+    "type": "idea",
+    "text": "Be socially confident while honest about uncertainty.",
+    "meaning": "People respond to how you carry yourself more than to false certainty. Galef separates social confidence (being calm and assured) from epistemic confidence (how sure you are). You can say \"I'd estimate 70%\" with poise and stay credible.",
+    "apply": "In your next pitch, give a clear range or probability instead of a guarantee, and explain your reasoning."
+   },
+   {
+    "type": "idea",
+    "text": "Confusion is a clue, not something to explain away.",
+    "meaning": "When facts don't fit your model, the scout gets curious instead of dismissing them. Galef notes that anomalies can pile up until they force a whole new picture. Changing your mind usually happens in small steps of updating, not one dramatic reversal.",
+    "apply": "Keep a note of surprises at work this week; review them on Friday for a pattern your model is missing."
+   },
+   {
+    "type": "idea",
+    "text": "Being wrong is updating, not failing.",
+    "meaning": "Scouts treat a changed mind as a sign the system is working. Galef argues that saying \"I was wrong\" gets easier once you see it as revising a map rather than admitting defeat, and people often respect you more for it.",
+    "apply": "Tell your team about one call you got wrong recently and what new information changed your view."
+   },
+   {
+    "type": "idea",
+    "text": "Hold your identity lightly.",
+    "meaning": "When a belief becomes part of who you are, criticism of it feels like an attack on you. Galef builds on Paul Graham's advice to keep your identity small, and suggests holding labels lightly, as descriptions rather than flags to defend.",
+    "apply": "Notice a label you use for yourself, like 'value investor', and ask what evidence would change your approach."
+   },
+   {
+    "type": "idea",
+    "text": "Choose people who make you a better scout.",
+    "meaning": "Your surroundings shape how you think. Galef recommends finding communities and sources that reward intellectual honesty, and seeking out critics who disagree with you reasonably, not the loudest voices on the other side.",
+    "apply": "Follow one thoughtful writer this week who disagrees with you on a topic that matters to your work."
+   }
+  ]
+ }
+]

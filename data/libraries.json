@@ -1,555 +1,553 @@
 {
-  "libraries": [
+ "libraries": [
+  {
+   "blurb": "Investing principles, then sector by sector: how each industry makes money and where it breaks.",
+   "color": "#1f4d3a",
+   "id": "finance",
+   "name": "Finance & Investing",
+   "shelves": [
     {
-      "blurb": "Investing principles, then sector by sector: how each industry makes money and where it breaks.",
-      "color": "#1f4d3a",
-      "id": "finance",
-      "name": "Finance & Investing",
-      "shelves": [
-        {
-          "id": "foundations",
-          "name": "Investing Foundations",
-          "suggest": [
-            {
-              "a": "Peter Lynch",
-              "t": "One Up On Wall Street"
-            },
-            {
-              "a": "Philip Fisher",
-              "t": "Common Stocks and Uncommon Profits"
-            },
-            {
-              "a": "John C. Bogle",
-              "t": "The Little Book of Common Sense Investing"
-            }
-          ]
-        },
-        {
-          "id": "tech",
-          "name": "Tech",
-          "suggest": [
-            {
-              "a": "Stephen Witt",
-              "t": "The Thinking Machine"
-            },
-            {
-              "a": "Tae Kim",
-              "t": "The Nvidia Way"
-            },
-            {
-              "a": "Dana Mattioli",
-              "t": "The Everything War"
-            }
-          ]
-        },
-        {
-          "id": "industrials",
-          "name": "Industrials",
-          "suggest": [
-            {
-              "a": "Taiichi Ohno",
-              "t": "Toyota Production System"
-            },
-            {
-              "a": "Beth Macy",
-              "t": "Factory Man"
-            },
-            {
-              "a": "David Gelles",
-              "t": "The Man Who Broke Capitalism"
-            }
-          ]
-        },
-        {
-          "id": "aviation",
-          "name": "Aviation",
-          "suggest": [
-            {
-              "a": "Robert Gandt",
-              "t": "Skygods"
-            },
-            {
-              "a": "Clive Irving",
-              "t": "Wide-Body"
-            },
-            {
-              "a": "Ben R. Rich and Leo Janos",
-              "t": "Skunk Works"
-            }
-          ]
-        },
-        {
-          "id": "materials",
-          "name": "Materials & Energy",
-          "suggest": [
-            {
-              "a": "David S. Abraham",
-              "t": "The Elements of Power"
-            },
-            {
-              "a": "Ernest Scheyder",
-              "t": "The War Below"
-            },
-            {
-              "a": "Morgan Downey",
-              "t": "Oil 101"
-            }
-          ]
-        },
-        {
-          "id": "realestate",
-          "name": "Real Estate",
-          "suggest": [
-            {
-              "a": "James Randel",
-              "t": "Confessions of a Real Estate Entrepreneur"
-            },
-            {
-              "a": "William J. Poorvu",
-              "t": "The Real Estate Game"
-            },
-            {
-              "a": "Conor Dougherty",
-              "t": "Golden Gates"
-            }
-          ]
-        },
-        {
-          "id": "banking",
-          "name": "Banks & Financials",
-          "suggest": [
-            {
-              "a": "David Carey & John Morris",
-              "t": "King of Capital"
-            },
-            {
-              "a": "Charles D. Ellis",
-              "t": "The Partnership"
-            },
-            {
-              "a": "Christopher Leonard",
-              "t": "The Lords of Easy Money"
-            }
-          ]
-        },
-        {
-          "id": "consumer",
-          "name": "Consumer & Retail",
-          "suggest": [
-            {
-              "a": "Bernie Marcus and Arthur Blank",
-              "t": "Built from Scratch"
-            },
-            {
-              "a": "Yvon Chouinard",
-              "t": "Let My People Go Surfing"
-            },
-            {
-              "a": "J.C. Louis and Harvey Yazijian",
-              "t": "The Cola Wars"
-            }
-          ]
-        },
-        {
-          "id": "healthcare",
-          "name": "Healthcare",
-          "suggest": [
-            {
-              "a": "Marty Makary",
-              "t": "The Price We Pay"
-            },
-            {
-              "a": "Michael E. Porter & Elizabeth Olmsted Teisberg",
-              "t": "Redefining Health Care"
-            },
-            {
-              "a": "Atul Gawande",
-              "t": "The Checklist Manifesto"
-            }
-          ]
-        },
-        {
-          "id": "macro",
-          "name": "Macro & Markets",
-          "suggest": [
-            {
-              "a": "George Soros",
-              "t": "The Alchemy of Finance"
-            },
-            {
-              "a": "Edward Chancellor",
-              "t": "The Price of Time"
-            },
-            {
-              "a": "John Kenneth Galbraith",
-              "t": "The Great Crash 1929"
-            }
-          ]
-        }
-      ]
+     "id": "foundations",
+     "name": "Investing Foundations",
+     "suggest": [
+      {
+       "a": "Philip Fisher",
+       "t": "Common Stocks and Uncommon Profits"
+      },
+      {
+       "a": "John C. Bogle",
+       "t": "The Little Book of Common Sense Investing"
+      },
+      {
+       "t": "The Essays of Warren Buffett",
+       "a": "Warren Buffett & Lawrence Cunningham"
+      }
+     ]
     },
     {
-      "blurb": "The people who worked out how the world works, and the ideas from science you can use in your own life.",
-      "color": "#0b4f6c",
-      "id": "science",
-      "name": "Science & Discovery",
-      "shelves": [
-        {
-          "id": "pioneers",
-          "name": "Great Scientists",
-          "suggest": [
-            {
-              "a": "Galileo Galilei",
-              "free": true,
-              "t": "Dialogues Concerning Two New Sciences"
-            },
-            {
-              "a": "Thomas Kuhn",
-              "t": "The Structure of Scientific Revolutions"
-            },
-            {
-              "a": "James D. Watson",
-              "t": "The Double Helix"
-            }
-          ]
-        },
-        {
-          "id": "islamic-science",
-          "name": "Islamic Golden Age",
-          "suggest": [
-            {
-              "a": "Ehsan Masood",
-              "t": "Science and Islam: A History"
-            },
-            {
-              "a": "Seyyed Hossein Nasr",
-              "t": "Science and Civilization in Islam"
-            },
-            {
-              "a": "Dimitri Gutas",
-              "t": "Greek Thought, Arabic Culture"
-            }
-          ]
-        },
-        {
-          "id": "life",
-          "name": "Science for Everyday Life",
-          "suggest": [
-            {
-              "a": "Nick Lane",
-              "t": "Life Ascending"
-            },
-            {
-              "a": "Ed Yong",
-              "t": "I Contain Multitudes"
-            },
-            {
-              "a": "Siddhartha Mukherjee",
-              "t": "The Song of the Cell"
-            }
-          ]
-        }
-      ]
+     "id": "tech",
+     "name": "Tech",
+     "suggest": [
+      {
+       "a": "Stephen Witt",
+       "t": "The Thinking Machine"
+      },
+      {
+       "a": "Tae Kim",
+       "t": "The Nvidia Way"
+      },
+      {
+       "a": "Dana Mattioli",
+       "t": "The Everything War"
+      }
+     ]
     },
     {
-      "blurb": "Emperors, generals and warrior traditions: what made them win, and what you can borrow.",
-      "color": "#7a2e14",
-      "id": "history",
-      "name": "History & Warriors",
-      "shelves": [
-        {
-          "id": "rome",
-          "name": "Rome & the Ancient World",
-          "suggest": [
-            {
-              "a": "Tom Holland",
-              "t": "Dynasty"
-            },
-            {
-              "a": "Mike Duncan",
-              "t": "The Storm Before the Storm"
-            },
-            {
-              "a": "Edward Gibbon",
-              "free": true,
-              "t": "The History of the Decline and Fall of the Roman Empire"
-            }
-          ]
-        },
-        {
-          "id": "islamic-empire",
-          "name": "The Islamic Empire",
-          "suggest": [
-            {
-              "a": "A. I. Akram",
-              "t": "The Sword of Allah"
-            },
-            {
-              "a": "Jason Goodwin",
-              "t": "Lords of the Horizons"
-            },
-            {
-              "a": "Marshall G. S. Hodgson",
-              "t": "The Venture of Islam"
-            }
-          ]
-        },
-        {
-          "id": "commanders",
-          "name": "Great Commanders",
-          "suggest": [
-            {
-              "a": "Robin Lane Fox",
-              "t": "Alexander the Great"
-            },
-            {
-              "a": "B. H. Liddell Hart",
-              "t": "Scipio Africanus: Greater Than Napoleon"
-            },
-            {
-              "a": "Theodore Ayrault Dodge",
-              "free": true,
-              "t": "Hannibal"
-            }
-          ]
-        },
-        {
-          "id": "warrior",
-          "name": "The Warrior's Way",
-          "suggest": [
-            {
-              "a": "Steven Pressfield",
-              "t": "Gates of Fire"
-            },
-            {
-              "a": "Paul Cartledge",
-              "t": "The Spartans"
-            },
-            {
-              "a": "Daidoji Yuzan",
-              "t": "Code of the Samurai"
-            }
-          ]
-        }
-      ]
+     "id": "industrials",
+     "name": "Industrials",
+     "suggest": [
+      {
+       "a": "Taiichi Ohno",
+       "t": "Toyota Production System"
+      },
+      {
+       "a": "Beth Macy",
+       "t": "Factory Man"
+      },
+      {
+       "a": "David Gelles",
+       "t": "The Man Who Broke Capitalism"
+      }
+     ]
     },
     {
-      "blurb": "From Athens and the Stoics to the East: how to think, act and live well.",
-      "color": "#1d2a6b",
-      "id": "mind",
-      "name": "Philosophy & Wisdom",
-      "shelves": [
-        {
-          "id": "greeks",
-          "name": "Ancient Greeks",
-          "suggest": [
-            {
-              "a": "Plato",
-              "free": true,
-              "t": "Symposium"
-            },
-            {
-              "a": "Homer",
-              "free": true,
-              "t": "The Odyssey"
-            },
-            {
-              "a": "Homer",
-              "free": true,
-              "t": "The Iliad"
-            }
-          ]
-        },
-        {
-          "id": "stoicism",
-          "name": "Stoicism",
-          "suggest": [
-            {
-              "a": "Donald Robertson",
-              "t": "How to Think Like a Roman Emperor"
-            },
-            {
-              "a": "Pierre Hadot",
-              "t": "The Inner Citadel"
-            },
-            {
-              "a": "Ryan Holiday and Stephen Hanselman",
-              "t": "Lives of the Stoics"
-            }
-          ]
-        },
-        {
-          "id": "classics",
-          "name": "Classics & Strategy",
-          "suggest": [
-            {
-              "a": "Michel de Montaigne",
-              "free": true,
-              "t": "Essays"
-            },
-            {
-              "a": "Friedrich Nietzsche",
-              "free": true,
-              "t": "Beyond Good and Evil"
-            },
-            {
-              "a": "Friedrich Nietzsche",
-              "free": true,
-              "t": "Thus Spoke Zarathustra"
-            }
-          ]
-        }
-      ]
+     "id": "aviation",
+     "name": "Aviation",
+     "suggest": [
+      {
+       "a": "Robert Gandt",
+       "t": "Skygods"
+      },
+      {
+       "a": "Clive Irving",
+       "t": "Wide-Body"
+      },
+      {
+       "t": "Empires of the Sky",
+       "a": "Alastair Gordon"
+      }
+     ]
     },
     {
-      "blurb": "How minds go wrong, and how to decide better under uncertainty.",
-      "color": "#5c2340",
-      "id": "psych",
-      "name": "Psychology & Decisions",
-      "shelves": [
-        {
-          "id": "behavioral",
-          "name": "Behavioral Science",
-          "suggest": [
-            {
-              "a": "Jonathan Haidt",
-              "t": "The Righteous Mind"
-            },
-            {
-              "a": "Sendhil Mullainathan & Eldar Shafir",
-              "t": "Scarcity"
-            },
-            {
-              "a": "Daniel Kahneman, Olivier Sibony and Cass R. Sunstein",
-              "t": "Noise"
-            }
-          ]
-        },
-        {
-          "id": "risk",
-          "name": "Risk & Uncertainty",
-          "suggest": [
-            {
-              "a": "Nate Silver",
-              "t": "The Signal and the Noise"
-            },
-            {
-              "a": "Gerd Gigerenzer",
-              "t": "Risk Savvy"
-            },
-            {
-              "a": "Douglas W. Hubbard",
-              "t": "The Failure of Risk Management"
-            }
-          ]
-        },
-        {
-          "id": "thinking",
-          "name": "Mental Models & Clear Thinking",
-          "suggest": [
-            {
-              "a": "Shane Parrish (out Feb 23, 2027)",
-              "t": "Unfair Advantage"
-            },
-            {
-              "a": "Julia Galef",
-              "t": "The Scout Mindset"
-            },
-            {
-              "a": "Adam Grant",
-              "t": "Think Again"
-            }
-          ]
-        }
-      ]
+     "id": "materials",
+     "name": "Materials & Energy",
+     "suggest": [
+      {
+       "a": "David S. Abraham",
+       "t": "The Elements of Power"
+      },
+      {
+       "a": "Ernest Scheyder",
+       "t": "The War Below"
+      },
+      {
+       "a": "Morgan Downey",
+       "t": "Oil 101"
+      }
+     ]
     },
     {
-      "blurb": "Competitive advantage, and how great operators build and run companies.",
-      "color": "#6b4a0c",
-      "id": "business",
-      "name": "Business & Strategy",
-      "shelves": [
-        {
-          "id": "strategy",
-          "name": "Strategy",
-          "suggest": [
-            {
-              "a": "Michael E. Porter",
-              "t": "Competitive Advantage"
-            },
-            {
-              "a": "Joan Magretta",
-              "t": "Understanding Michael Porter"
-            },
-            {
-              "a": "Avinash Dixit and Barry Nalebuff",
-              "t": "The Art of Strategy"
-            }
-          ]
-        },
-        {
-          "id": "operators",
-          "name": "Founders & Operators",
-          "suggest": [
-            {
-              "a": "Frank Slootman",
-              "t": "Amp It Up"
-            },
-            {
-              "a": "Bill Walsh",
-              "t": "The Score Takes Care of Itself"
-            },
-            {
-              "a": "Robert Iger",
-              "t": "The Ride of a Lifetime"
-            }
-          ]
-        }
-      ]
+     "id": "realestate",
+     "name": "Real Estate",
+     "suggest": [
+      {
+       "a": "James Randel",
+       "t": "Confessions of a Real Estate Entrepreneur"
+      },
+      {
+       "a": "Conor Dougherty",
+       "t": "Golden Gates"
+      },
+      {
+       "t": "The Big Score",
+       "a": "Michael Gross"
+      }
+     ]
     },
     {
-      "blurb": "Systems for focus, discipline and getting better every day.",
-      "color": "#0b5d63",
-      "id": "work",
-      "name": "Habits & Performance",
-      "shelves": [
-        {
-          "id": "habits",
-          "name": "Habits & Discipline",
-          "suggest": [
-            {
-              "a": "Ryan Holiday",
-              "t": "Discipline Is Destiny"
-            },
-            {
-              "a": "Jake Knapp and John Zeratsky",
-              "t": "Make Time"
-            },
-            {
-              "a": "Nir Eyal",
-              "t": "Indistractable"
-            }
-          ]
-        },
-        {
-          "id": "focus",
-          "name": "Focus & Mastery",
-          "suggest": [
-            {
-              "a": "Cal Newport",
-              "t": "Slow Productivity"
-            },
-            {
-              "a": "Chris Bailey",
-              "t": "Hyperfocus"
-            },
-            {
-              "a": "Oliver Burkeman",
-              "t": "Four Thousand Weeks"
-            }
-          ]
-        }
-      ]
+     "id": "banking",
+     "name": "Banks & Financials",
+     "suggest": [
+      {
+       "a": "Charles D. Ellis",
+       "t": "The Partnership"
+      },
+      {
+       "a": "Christopher Leonard",
+       "t": "The Lords of Easy Money"
+      },
+      {
+       "t": "Den of Thieves",
+       "a": "James B. Stewart"
+      }
+     ]
+    },
+    {
+     "id": "consumer",
+     "name": "Consumer & Retail",
+     "suggest": [
+      {
+       "a": "Bernie Marcus and Arthur Blank",
+       "t": "Built from Scratch"
+      },
+      {
+       "a": "J.C. Louis and Harvey Yazijian",
+       "t": "The Cola Wars"
+      },
+      {
+       "t": "The Snowball",
+       "a": "Alice Schroeder"
+      }
+     ]
+    },
+    {
+     "id": "healthcare",
+     "name": "Healthcare",
+     "suggest": [
+      {
+       "a": "Marty Makary",
+       "t": "The Price We Pay"
+      },
+      {
+       "a": "Michael E. Porter & Elizabeth Olmsted Teisberg",
+       "t": "Redefining Health Care"
+      },
+      {
+       "t": "Bad Blood",
+       "a": "John Carreyrou"
+      }
+     ]
+    },
+    {
+     "id": "macro",
+     "name": "Macro & Markets",
+     "suggest": [
+      {
+       "a": "George Soros",
+       "t": "The Alchemy of Finance"
+      },
+      {
+       "a": "Edward Chancellor",
+       "t": "The Price of Time"
+      },
+      {
+       "t": "The Changing World Order",
+       "a": "Ray Dalio"
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "blurb": "The people who worked out how the world works, and the ideas from science you can use in your own life.",
+   "color": "#0b4f6c",
+   "id": "science",
+   "name": "Science & Discovery",
+   "shelves": [
+    {
+     "id": "pioneers",
+     "name": "Great Scientists",
+     "suggest": [
+      {
+       "a": "Thomas Kuhn",
+       "t": "The Structure of Scientific Revolutions"
+      },
+      {
+       "a": "James D. Watson",
+       "t": "The Double Helix"
+      },
+      {
+       "t": "The Making of the Atomic Bomb",
+       "a": "Richard Rhodes"
+      }
+     ]
+    },
+    {
+     "id": "islamic-science",
+     "name": "Islamic Golden Age",
+     "suggest": [
+      {
+       "a": "Ehsan Masood",
+       "t": "Science and Islam: A History"
+      },
+      {
+       "a": "Seyyed Hossein Nasr",
+       "t": "Science and Civilization in Islam"
+      },
+      {
+       "a": "Dimitri Gutas",
+       "t": "Greek Thought, Arabic Culture"
+      }
+     ]
+    },
+    {
+     "id": "life",
+     "name": "Science for Everyday Life",
+     "suggest": [
+      {
+       "a": "Nick Lane",
+       "t": "Life Ascending"
+      },
+      {
+       "a": "Siddhartha Mukherjee",
+       "t": "The Song of the Cell"
+      },
+      {
+       "t": "Your Inner Fish",
+       "a": "Neil Shubin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blurb": "Emperors, generals and warrior traditions: what made them win, and what you can borrow.",
+   "color": "#7a2e14",
+   "id": "history",
+   "name": "History & Warriors",
+   "shelves": [
+    {
+     "id": "rome",
+     "name": "Rome & the Ancient World",
+     "suggest": [
+      {
+       "a": "Tom Holland",
+       "t": "Dynasty"
+      },
+      {
+       "a": "Mike Duncan",
+       "t": "The Storm Before the Storm"
+      },
+      {
+       "t": "Rome's Last Citizen",
+       "a": "Rob Goodman & Jimmy Soni"
+      }
+     ]
+    },
+    {
+     "id": "islamic-empire",
+     "name": "The Islamic Empire",
+     "suggest": [
+      {
+       "a": "A. I. Akram",
+       "t": "The Sword of Allah"
+      },
+      {
+       "a": "Jason Goodwin",
+       "t": "Lords of the Horizons"
+      },
+      {
+       "a": "Marshall G. S. Hodgson",
+       "t": "The Venture of Islam"
+      }
+     ]
+    },
+    {
+     "id": "commanders",
+     "name": "Great Commanders",
+     "suggest": [
+      {
+       "a": "Robin Lane Fox",
+       "t": "Alexander the Great"
+      },
+      {
+       "a": "B. H. Liddell Hart",
+       "t": "Scipio Africanus: Greater Than Napoleon"
+      },
+      {
+       "t": "Napoleon's Wars",
+       "a": "Charles Esdaile"
+      }
+     ]
+    },
+    {
+     "id": "warrior",
+     "name": "The Warrior's Way",
+     "suggest": [
+      {
+       "a": "Steven Pressfield",
+       "t": "Gates of Fire"
+      },
+      {
+       "a": "Daidoji Yuzan",
+       "t": "Code of the Samurai"
+      },
+      {
+       "t": "Musashi",
+       "a": "Eiji Yoshikawa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blurb": "From Athens and the Stoics to the East: how to think, act and live well.",
+   "color": "#1d2a6b",
+   "id": "mind",
+   "name": "Philosophy & Wisdom",
+   "shelves": [
+    {
+     "id": "greeks",
+     "name": "Ancient Greeks",
+     "suggest": [
+      {
+       "a": "Homer",
+       "free": true,
+       "t": "The Odyssey"
+      },
+      {
+       "a": "Homer",
+       "free": true,
+       "t": "The Iliad"
+      },
+      {
+       "t": "The Last Days of Socrates",
+       "a": "Plato",
+       "free": true
+      }
+     ]
+    },
+    {
+     "id": "stoicism",
+     "name": "Stoicism",
+     "suggest": [
+      {
+       "a": "Pierre Hadot",
+       "t": "The Inner Citadel"
+      },
+      {
+       "a": "Ryan Holiday and Stephen Hanselman",
+       "t": "Lives of the Stoics"
+      },
+      {
+       "t": "On Anger",
+       "a": "Seneca",
+       "free": true
+      }
+     ]
+    },
+    {
+     "id": "classics",
+     "name": "Classics & Strategy",
+     "suggest": [
+      {
+       "a": "Michel de Montaigne",
+       "free": true,
+       "t": "Essays"
+      },
+      {
+       "a": "Friedrich Nietzsche",
+       "free": true,
+       "t": "Thus Spoke Zarathustra"
+      },
+      {
+       "t": "Leviathan",
+       "a": "Thomas Hobbes",
+       "free": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blurb": "How minds go wrong, and how to decide better under uncertainty.",
+   "color": "#5c2340",
+   "id": "psych",
+   "name": "Psychology & Decisions",
+   "shelves": [
+    {
+     "id": "behavioral",
+     "name": "Behavioral Science",
+     "suggest": [
+      {
+       "a": "Jonathan Haidt",
+       "t": "The Righteous Mind"
+      },
+      {
+       "a": "Sendhil Mullainathan & Eldar Shafir",
+       "t": "Scarcity"
+      },
+      {
+       "t": "The Undoing Project",
+       "a": "Michael Lewis"
+      }
+     ]
+    },
+    {
+     "id": "risk",
+     "name": "Risk & Uncertainty",
+     "suggest": [
+      {
+       "a": "Gerd Gigerenzer",
+       "t": "Risk Savvy"
+      },
+      {
+       "a": "Douglas W. Hubbard",
+       "t": "The Failure of Risk Management"
+      },
+      {
+       "t": "Skin in the Game",
+       "a": "Nassim Nicholas Taleb"
+      }
+     ]
+    },
+    {
+     "id": "thinking",
+     "name": "Mental Models & Clear Thinking",
+     "suggest": [
+      {
+       "a": "Shane Parrish (out Feb 23, 2027)",
+       "t": "Unfair Advantage"
+      },
+      {
+       "a": "Adam Grant",
+       "t": "Think Again"
+      },
+      {
+       "t": "How Minds Change",
+       "a": "David McRaney"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blurb": "Competitive advantage, and how great operators build and run companies.",
+   "color": "#6b4a0c",
+   "id": "business",
+   "name": "Business & Strategy",
+   "shelves": [
+    {
+     "id": "strategy",
+     "name": "Strategy",
+     "suggest": [
+      {
+       "a": "Joan Magretta",
+       "t": "Understanding Michael Porter"
+      },
+      {
+       "a": "Avinash Dixit and Barry Nalebuff",
+       "t": "The Art of Strategy"
+      },
+      {
+       "t": "The Strategy of Conflict",
+       "a": "Thomas Schelling"
+      }
+     ]
+    },
+    {
+     "id": "operators",
+     "name": "Founders & Operators",
+     "suggest": [
+      {
+       "a": "Frank Slootman",
+       "t": "Amp It Up"
+      },
+      {
+       "t": "The Founders",
+       "a": "Jimmy Soni"
+      },
+      {
+       "t": "Hatching Twitter",
+       "a": "Nick Bilton"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blurb": "Systems for focus, discipline and getting better every day.",
+   "color": "#0b5d63",
+   "id": "work",
+   "name": "Habits & Performance",
+   "shelves": [
+    {
+     "id": "habits",
+     "name": "Habits & Discipline",
+     "suggest": [
+      {
+       "a": "Ryan Holiday",
+       "t": "Discipline Is Destiny"
+      },
+      {
+       "a": "Jake Knapp and John Zeratsky",
+       "t": "Make Time"
+      },
+      {
+       "t": "The 7 Habits of Highly Effective People",
+       "a": "Stephen R. Covey"
+      }
+     ]
+    },
+    {
+     "id": "focus",
+     "name": "Focus & Mastery",
+     "suggest": [
+      {
+       "a": "Cal Newport",
+       "t": "Slow Productivity"
+      },
+      {
+       "a": "Chris Bailey",
+       "t": "Hyperfocus"
+      },
+      {
+       "t": "Stolen Focus",
+       "a": "Johann Hari"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
