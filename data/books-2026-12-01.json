@@ -95,5 +95,90 @@
     "apply": "Follow one thoughtful writer this week who disagrees with you on a topic that matters to your work."
    }
   ]
+ },
+ {
+  "id": "bad-blood-2026120101",
+  "title": "Bad Blood",
+  "author": "John Carreyrou",
+  "color": "#4a1a22",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 245,
+  "source": "hourly",
+  "createdAt": 1796107987326,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A drop of blood and a dazzling promise",
+    "meaning": "Elizabeth Holmes left Stanford at 19 to found Theranos, pitching hundreds of lab tests from a single finger-prick. The vision was so appealing that few people asked whether the chemistry and physics could actually deliver it.",
+    "apply": "When a pitch excites you this week, write down the one technical claim it depends on and ask what evidence proves it."
+   },
+   {
+    "type": "idea",
+    "text": "Founder mythology is not a product",
+    "meaning": "Holmes modelled herself on Steve Jobs, down to the black turtlenecks and the obsessive secrecy. Carreyrou shows how the image of a visionary founder substituted for proof that the device worked.",
+    "apply": "In your next company review, separate the founder narrative from the operating facts and score them on separate lines."
+   },
+   {
+    "type": "idea",
+    "text": "Secrecy that hides failure, not trade secrets",
+    "meaning": "Teams were walled off from each other and discouraged from comparing notes, enforced by Holmes's deputy Sunny Balwani. Siloing meant almost nobody saw the whole picture of how badly the technology was performing.",
+    "apply": "Ask one question this week that crosses a team boundary, such as how sales numbers reconcile with operations data."
+   },
+   {
+    "type": "idea",
+    "text": "The machine did not work, so they faked it",
+    "meaning": "The in-house Edison analyser was unreliable, so many patient tests were quietly run on modified commercial Siemens machines using diluted finger-prick samples. Results reached real patients making real medical decisions.",
+    "apply": "When a company says its proprietary system drives results, ask what share of output actually runs through it."
+   },
+   {
+    "type": "idea",
+    "text": "A famous board is not an expert board",
+    "meaning": "Theranos's board featured statesmen like George Shultz, Henry Kissinger and James Mattis, but almost no one with laboratory medicine expertise. Prestige gave investors comfort without giving the company real oversight.",
+    "apply": "Check one portfolio company's board: does anyone there have deep expertise in its core technology or regulation?"
+   },
+   {
+    "type": "idea",
+    "text": "Partners feared missing out more than being wrong",
+    "meaning": "Walgreens rushed a retail rollout in Arizona, worried a rival would grab Theranos first. Its own lab consultant was kept out of the lab and his doubts were sidelined, while Safeway spent heavily building clinics that never opened.",
+    "apply": "Before your next deal deadline, list what you would need to see if there were no competing bidder."
+   },
+   {
+    "type": "idea",
+    "text": "No peer review, no independent validation",
+    "meaning": "Theranos published almost no peer-reviewed data and resisted outside testing, citing trade secrets. In medicine, that silence should itself have been a red flag, yet it attracted billions in valuation.",
+    "apply": "When a firm refuses independent validation, treat that refusal as data and lower your confidence accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Money from people who skipped the diligence",
+    "meaning": "Big checks came largely from wealthy individuals and family offices rather than specialist healthcare investors. At its peak in 2014 the company was valued around $9 billion on projections that bore little relation to reality.",
+    "apply": "Compare a company's past forecasts with what actually happened before trusting its newest model."
+   },
+   {
+    "type": "idea",
+    "text": "Intimidation as a business strategy",
+    "meaning": "Employees who raised concerns faced lawyers, tight NDAs and threats of litigation. Aggressive legal tactics also targeted former staff and, eventually, the journalist investigating the company.",
+    "apply": "Notice how leaders respond to the next bad news you raise; punishing messengers is a warning sign worth logging."
+   },
+   {
+    "type": "idea",
+    "text": "Young whistleblowers carried the truth",
+    "meaning": "Tyler Shultz, grandson of board member George Shultz, and Erika Cheung saw failing quality checks and reported them to regulators. Tyler's stand strained his family, showing how hard telling the truth can be inside a powerful network.",
+    "apply": "If you spot a serious problem, document what you saw, when, and who you told, then escalate through a proper channel."
+   },
+   {
+    "type": "idea",
+    "text": "Journalism and regulators finally caught up",
+    "meaning": "Carreyrou's October 2015 Wall Street Journal exposé was followed by a federal lab inspection that found serious deficiencies. Theranos voided years of Edison test results and later collapsed.",
+    "apply": "Pick one holding and read its most critical independent coverage, not just management's materials, this week."
+   },
+   {
+    "type": "idea",
+    "text": "Fraud ends in court, not just in losses",
+    "meaning": "The SEC charged Holmes and Balwani with fraud in 2018, the year the book came out. Holmes was later convicted of defrauding investors and sentenced to more than 11 years in prison, and Balwani was also convicted.",
+    "apply": "Revisit one investment thesis and ask: if the key claim were false, how quickly would I find out?"
+   }
+  ]
  }
 ]
