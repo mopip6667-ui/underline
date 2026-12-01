@@ -350,5 +350,96 @@
     "apply": "Notice when someone wins just by appearing immovable. Test their position with a small offer before you give ground."
    }
   ]
+ },
+ {
+  "id": "toyota-production-system-2026120104",
+  "author": "Taiichi Ohno",
+  "cards": [
+   {
+    "apply": "Pick one process your team runs and estimate how much of its time adds no value. Write the number down before you fix anything.",
+    "meaning": "After the war, Kiichiro Toyoda set the goal of matching American carmakers within three years. US output per worker was many times Japan's, and Ohno decided Japanese workers weren't weaker: they were wasting effort. Closing that gap became the whole system's purpose.",
+    "text": "Catch up with America in three years or perish",
+    "type": "idea"
+   },
+   {
+    "apply": "Watch one workflow end to end this week, such as building a model or closing a deal, and mark each step as value or waste.",
+    "meaning": "Ohno saw that a worker's motion is either work that adds value or waste. Toyota's system is built on finding and removing the waste so the same people produce more without working harder.",
+    "text": "The foundation is the absolute elimination of waste",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your biggest bottleneck is a flow problem (work waiting) or a quality problem (work redone), and tackle that pillar first.",
+    "meaning": "Toyota's system rests on two ideas. Just-in-time means the right parts arrive at the line exactly when needed, in the amount needed. Autonomation means quality is built in by stopping at the first sign of trouble. You need both.",
+    "text": "Two pillars: just-in-time and autonomation",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop one report, deck or analysis that people produce 'just in case' and check whether anyone notices.",
+    "meaning": "Ohno listed seven wastes: overproduction, waiting, transport, over-processing, inventory, motion and defects. Overproduction is the worst because it hides all the others under piles of stock and uses up labour and material on things nobody ordered.",
+    "text": "Overproduction is the worst of the seven wastes",
+    "type": "idea"
+   },
+   {
+    "apply": "Let the person who uses your output set the timing and quantity of what you send them, rather than pushing work at them.",
+    "meaning": "Ohno took the idea from American supermarkets, where shelves are refilled only after customers take goods. At Toyota, each later process collects what it needs from the earlier one, and the earlier one makes only what was taken.",
+    "text": "Borrow the supermarket: let the next step pull",
+    "type": "idea"
+   },
+   {
+    "apply": "Make your team's work visible on one board with a cap on items in progress, and don't start new work until a slot opens.",
+    "meaning": "A kanban is a card that travels with parts and says what was used and what to make next. Ohno's rule is that nothing is made or moved without one, so production follows actual use and overproduction becomes visible.",
+    "text": "Kanban carries the information with the parts",
+    "type": "idea"
+   },
+   {
+    "apply": "On the next mistake or missed deadline, write the five whys in a short note before agreeing on any fix.",
+    "meaning": "When a machine stopped, Ohno pushed people to ask why again and again until the real cause appeared, such as a worn part or a missing strainer. Fixing the symptom only guarantees the problem returns.",
+    "text": "Ask 'why' five times to reach the root cause",
+    "type": "idea"
+   },
+   {
+    "apply": "Add an automatic check that stops a process when inputs look wrong, such as a model that flags broken links or out-of-range values.",
+    "meaning": "The idea comes from Sakichi Toyoda's loom, which stopped itself when a thread broke. Toyota machines halt automatically when something goes wrong, so one person can watch many machines and defects don't flow downstream.",
+    "text": "Autonomation: machines with a human touch",
+    "type": "idea"
+   },
+   {
+    "apply": "Tell your team explicitly that flagging a problem early is expected, and thank the next person who does it.",
+    "meaning": "Ohno let workers stop the line when they saw a problem. Stopping is costly at first, but it forces problems into the open where they get fixed, until the line rarely needs to stop at all.",
+    "text": "Anyone may stop the line when something is wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "Spread recurring heavy tasks, such as month-end reporting, into smaller daily pieces instead of one crunch.",
+    "meaning": "Ohno argued that uneven demand on earlier processes forces them to keep extra people, machines and stock for peak days. Smoothing both the volume and the mix of what is built lets everyone upstream run steadily.",
+    "text": "Level production to avoid peaks and troughs",
+    "type": "idea"
+   },
+   {
+    "apply": "Time how long it takes you to switch between tasks or tools, and remove one setup step that wastes time each switch.",
+    "meaning": "Making small batches is only practical if switching a press from one part to another is quick. Toyota worked for years to cut die changes from hours to minutes, which made frequent small runs economical.",
+    "text": "Small lots need fast changeovers",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge your team by output that customers or clients used this month, not by hours logged or activity.",
+    "meaning": "Ohno warned that producing more than the market needs only looks efficient. True efficiency means making only what sells with fewer resources. He also stressed whole-team efficiency over making each person or machine busy.",
+    "text": "Real efficiency beats apparent efficiency",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing an industrial company, check how margins held up in the last downturn as a test of operating discipline.",
+    "meaning": "Ohno noted that the 1973 oil crisis turned attention to Toyota, which stayed profitable as growth slowed. Mass production works in booms; a waste-free system protects profits when volumes stall.",
+    "text": "A system built for slow growth",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a10",
+  "createdAt": 1796118797669,
+  "library": "finance",
+  "order": 248,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Toyota Production System"
  }
 ]
