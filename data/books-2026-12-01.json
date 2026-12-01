@@ -1546,5 +1546,90 @@
    }
   ],
   "id": "the-storm-before-the-storm-2026120117"
+ },
+ {
+  "id": "common-stocks-and-uncommon-profits-2026120118",
+  "title": "Common Stocks and Uncommon Profits",
+  "author": "Philip A. Fisher",
+  "color": "#3b1f2e",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 262,
+  "source": "hourly",
+  "createdAt": 1796169219124,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Buy a few outstanding growth companies and hold them for years",
+    "meaning": "Fisher argues the biggest fortunes come not from trading cheap stocks but from finding rare companies that can grow sales and profits far above average for decades. Owning them early and patiently does the heavy lifting.",
+    "apply": "List the three holdings or companies you cover with the longest growth runway, and write down what could keep them compounding for ten years."
+   },
+   {
+    "type": "idea",
+    "text": "Scuttlebutt: learn a company from the people around it",
+    "meaning": "Fisher's 'scuttlebutt' method means talking to customers, suppliers, competitors, ex-employees and industry experts. Pieced together, their views reveal a company's real strengths and weaknesses better than financial statements alone.",
+    "apply": "Before your next investment memo, call one customer and one competitor of the company and note what surprised you."
+   },
+   {
+    "type": "idea",
+    "text": "Fifteen points separate a great company from an ordinary one",
+    "meaning": "Fisher gives fifteen questions to test a business: market potential, R&D, sales strength, margins, labour and executive relations, management depth, cost controls, accounting and management integrity. Few firms pass all, but the best pass most.",
+    "apply": "Score one company you follow against five of Fisher's points you can actually check, and flag where you lack evidence."
+   },
+   {
+    "type": "idea",
+    "text": "Growth needs a pipeline of new products, not one hit",
+    "meaning": "Fisher asks whether management is determined to develop new products after current lines stop growing. A company riding one product eventually stalls; the great ones keep funding research that turns into sales.",
+    "apply": "Look at a company's revenue by product line over five years and check how much comes from products launched recently."
+   },
+   {
+    "type": "idea",
+    "text": "Research only counts when it turns into sales",
+    "meaning": "Fisher warns that R&D spending figures mean little alone. What matters is how effectively research is coordinated with production and selling, so that money spent on labs actually produces profitable products.",
+    "apply": "For a tech or healthcare name, compare R&D spend with new product revenue rather than judging R&D as a share of sales alone."
+   },
+   {
+    "type": "idea",
+    "text": "A strong sales organisation is a hidden moat",
+    "meaning": "Fisher stresses that even excellent products need an above-average sales effort to reach customers. Selling skill is less visible than technology or margins, yet it often decides which company wins a market.",
+    "apply": "Ask management or channel partners how the sales team is trained and paid, and how that compares with the main competitor."
+   },
+   {
+    "type": "idea",
+    "text": "Margins tell you who is really winning",
+    "meaning": "Fisher favours companies with worthwhile and improving profit margins. Thin margins leave little cushion in hard times, and the strongest firms in an industry usually earn the best margins through scale, skill or pricing power.",
+    "apply": "Chart gross and operating margins for a company and its two closest rivals over a full cycle, not just the latest year."
+   },
+   {
+    "type": "idea",
+    "text": "Never compromise on management integrity",
+    "meaning": "Fisher calls management's integrity the one point where a failing alone should rule out an investment. Managers who are not trustworthy can always find ways to benefit themselves at shareholders' expense, whatever the other strengths.",
+    "apply": "Reread the last two years of one company's communications and check whether management discussed bad news as openly as good."
+   },
+   {
+    "type": "idea",
+    "text": "Use your own judgment, not the crowd's opinion",
+    "meaning": "Fisher urges investors to rely on their own research rather than the prevailing view on Wall Street. Popular opinion often prices in good news already and misses quiet strengths that only careful study reveals.",
+    "apply": "Write your thesis on one stock before reading any analyst notes, then compare where you differ from consensus."
+   },
+   {
+    "type": "idea",
+    "text": "If you bought right, the time to sell is almost never",
+    "meaning": "Fisher's best-known rule on selling. He accepts three reasons to sell: the original purchase was a mistake, the company no longer meets his standards, or a clearly better opportunity appears. Selling a great company just to lock in gains is usually costly.",
+    "apply": "For each position, write which of Fisher's three sell reasons, if any, applies today."
+   },
+   {
+    "type": "idea",
+    "text": "Over-diversifying dilutes your best ideas",
+    "meaning": "Fisher warns against spreading money across too many stocks you cannot know well. He prefers concentrating in a smaller number of companies you understand deeply over owning many you barely follow.",
+    "apply": "Count how many positions you can explain in two minutes each; consider trimming the rest."
+   },
+   {
+    "type": "idea",
+    "text": "Don't let cheap prices or short-term worries decide",
+    "meaning": "Among Fisher's 'don'ts' are refusing a great stock over a small price difference and selling out over market or war scares. Missing a long winner to save a few cents, or fleeing a panic, costs far more than it saves.",
+    "apply": "If you are waiting for a stock you like to fall a little further, decide this week whether the long-term case justifies buying now."
+   }
+  ]
  }
 ]
