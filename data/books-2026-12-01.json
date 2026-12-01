@@ -1206,5 +1206,90 @@
     "apply": "Name a collaborator whose contribution to a recent win went unmentioned and credit them publicly this week."
    }
   ]
+ },
+ {
+  "id": "the-7-habits-of-highly-effective-people-2026120114",
+  "title": "The 7 Habits of Highly Effective People",
+  "author": "Stephen R. Covey",
+  "color": "#1e3550",
+  "library": "work",
+  "shelf": "habits",
+  "order": 258,
+  "source": "hourly",
+  "createdAt": 1796154781208,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Fix the lens before you fix the behaviour",
+    "meaning": "Covey argues most advice treats symptoms with quick techniques, a 'personality ethic'. Lasting change comes from the 'character ethic': shifting the paradigms through which you see yourself and others, because how we see drives what we do.",
+    "apply": "Pick one recurring friction at work and write down the assumption you hold about it. Ask a colleague how they see the same situation."
+   },
+   {
+    "type": "idea",
+    "text": "Effectiveness balances results with the capacity to produce them",
+    "meaning": "His P/PC balance uses the goose that laid golden eggs: chase eggs (production) and you kill the goose (production capability). Neglecting health, relationships or equipment for short-term output erodes future results.",
+    "apply": "List one 'goose' you are neglecting, such as sleep, a key client relationship or a model you never update, and book an hour for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Habits sit where knowledge, skill and desire overlap",
+    "meaning": "Covey defines a habit as the intersection of knowing what and why, knowing how, and wanting to. The seven habits move a person from dependence to independence (habits 1–3) and then to interdependence (habits 4–6), with habit 7 renewing them all.",
+    "apply": "For one habit you want, check which is missing: knowledge, skill or desire. Work on that missing piece first."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 1: Be proactive, act from values, not conditions",
+    "meaning": "Between stimulus and response we have the freedom to choose. Proactive people focus on their Circle of Influence instead of their Circle of Concern, and their language shifts from 'I have to' to 'I choose to'.",
+    "apply": "Catch yourself saying 'they made me' or 'there's nothing I can do' this week and rephrase it as a choice you control."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 2: Begin with the end in mind",
+    "meaning": "Everything is created twice: first mentally, then physically. Covey asks readers to imagine their own funeral and what they would want people to say, then write a personal mission statement that serves as the blueprint for daily choices.",
+    "apply": "Draft a one-paragraph mission statement for your career. Before your next big project, write what 'done well' looks like."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 3: Put first things first",
+    "meaning": "His time-management matrix sorts tasks by urgency and importance. Effective people live in Quadrant II, important but not urgent work like planning, prevention and relationship-building, and say no to urgent but unimportant demands.",
+    "apply": "Plan next week by roles and goals, then block two hours of Quadrant II work before the urgent stuff fills the calendar."
+   },
+   {
+    "type": "idea",
+    "text": "Trust works like an Emotional Bank Account",
+    "meaning": "Every relationship has a balance. Deposits include courtesy, keeping promises, clarifying expectations and apologising sincerely; withdrawals are the opposite. When the balance is high, communication is easy even after mistakes.",
+    "apply": "Make one deliberate deposit this week: follow through on a small promise you made to a colleague or client, ahead of time."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 4: Think win-win, or no deal",
+    "meaning": "Covey describes win-win as a mindset that seeks mutual benefit rather than splitting a fixed pie. If no agreement serves both sides, it is better to agree not to deal than to accept a win-lose that damages the relationship.",
+    "apply": "In your next negotiation, write down what the other side needs to win before you meet, and be ready to walk away from a lopsided deal."
+   },
+   {
+    "type": "quote",
+    "text": "Seek first to understand, then to be understood.",
+    "meaning": "Habit 5. Covey says most people listen with the intent to reply, filtering everything through their own story. Empathic listening, reflecting back content and feeling, builds trust and gives you the real problem before you prescribe a fix.",
+    "apply": "In your next one-on-one, summarise the other person's view to their satisfaction before you offer your own opinion."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 6: Synergize, value differences to find a third way",
+    "meaning": "When people with high trust and open communication combine perspectives, they can reach solutions better than either side's original plan. Covey sees differences not as obstacles but as the raw material for creative cooperation.",
+    "apply": "When a teammate disagrees, ask 'would you be willing to look for a solution better than either of ours?' and brainstorm together."
+   },
+   {
+    "type": "idea",
+    "text": "Habit 7: Sharpen the saw",
+    "meaning": "His woodcutter is too busy sawing to stop and sharpen the blade. Covey calls for regular renewal in four dimensions: physical, mental, social/emotional and spiritual, because it preserves the capacity that drives every other habit.",
+    "apply": "Schedule one renewal activity in each of the four dimensions this week, such as a walk, a chapter of a book, a call with a friend, reflection."
+   },
+   {
+    "type": "idea",
+    "text": "Change is an upward spiral, from the inside out",
+    "meaning": "Covey closes by arguing that private victories (habits 1–3) must precede public victories (habits 4–6). Growth is a cycle of learning, committing and doing at ever higher levels, and it starts with the person in the mirror.",
+    "apply": "Choose the single habit that would most change your work and practise it daily for the next 30 days."
+   }
+  ]
  }
 ]
