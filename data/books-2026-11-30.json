@@ -1874,5 +1874,90 @@
     "apply": "Turn one competitor or rival team into a collaborator on a shared problem. Ask what you could achieve together."
    }
   ]
+ },
+ {
+  "id": "let-my-people-go-surfing-2026113022",
+  "title": "Let My People Go Surfing",
+  "author": "Yvon Chouinard",
+  "color": "#4a2c17",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 242,
+  "source": "hourly",
+  "createdAt": 1796097153153,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A reluctant businessman builds the company he'd want to work for",
+    "meaning": "Chouinard started as a climber forging pitons to sell from his car, and never wanted to be a 'businessman'. He argues that if you must run a company, you can write your own rules instead of copying corporate norms.",
+    "apply": "List three company norms you follow only because 'that's how it's done'. Question one of them with your team this week."
+   },
+   {
+    "type": "idea",
+    "text": "Drop your best seller if it harms what you love",
+    "meaning": "In the early 1970s pitons were Chouinard Equipment's core product, but they were scarring cliffs. He pushed aluminum chocks and 'clean climbing' instead, betting the business on values. Customers followed.",
+    "apply": "Find one profitable practice in your work that quietly erodes long-term trust. Sketch what replacing it would cost and gain."
+   },
+   {
+    "type": "idea",
+    "text": "Write down your philosophies so people can act without you",
+    "meaning": "The book is built around written philosophies for design, production, distribution, image, finance, people, management and the environment. Clear principles let employees decide well without asking permission.",
+    "apply": "Write a one-page 'how we decide' note for your team's most common judgment call, and share it."
+   },
+   {
+    "type": "idea",
+    "text": "Design for durability, function and simplicity, not fashion",
+    "meaning": "Patagonia's product test asks whether an item is functional, multi-purpose, durable, easy to care for and as simple as possible. A product that lasts builds loyalty and reduces waste at the same time.",
+    "apply": "Run your next deliverable through one test: what could you remove so it works better and lasts longer?"
+   },
+   {
+    "type": "idea",
+    "text": "Quality is the cheapest marketing a company can buy",
+    "meaning": "Chouinard holds that the best product earns word of mouth and repeat customers, so it needs less advertising. For consumer brands, a reputation for quality is a moat that discounts and ads can't copy.",
+    "apply": "When analysing a consumer company, compare its ad spend to sales against repeat-purchase or return rates."
+   },
+   {
+    "type": "idea",
+    "text": "Fast growth can quietly destroy a company's culture",
+    "meaning": "Patagonia chased rapid growth into the 1991 recession, overextended, and had to lay off about a fifth of its staff. Chouinard concluded that growth should be steady and earned, not a goal in itself.",
+    "apply": "Before chasing a big target, ask what breaks first if it's hit: people, quality or cash. Plan for that."
+   },
+   {
+    "type": "idea",
+    "text": "Let people go surfing: trust adults with their own time",
+    "meaning": "The title policy means flexible hours: when the waves are good, employees can go, as long as the work gets done. Treating staff as responsible adults attracts people who own their results.",
+    "apply": "Judge one teammate's work this week purely on outcomes, not on hours visible at a desk."
+   },
+   {
+    "type": "idea",
+    "text": "Hire the people who fit the mission, not just the role",
+    "meaning": "Patagonia prefers hiring 'dirtbag' outdoors people who use the products and share its values. Passionate users make better designers, sellers and critics than polished outsiders who don't care.",
+    "apply": "In your next interview, ask how the candidate actually uses your product or industry outside work."
+   },
+   {
+    "type": "idea",
+    "text": "Support working parents and you keep your best people",
+    "meaning": "Patagonia opened on-site child care at its Ventura headquarters in the early 1980s, rare for its time. Chouinard frames it as good business: it keeps experienced staff and builds deep loyalty.",
+    "apply": "Estimate what losing one experienced teammate would cost. Compare it with the cost of a benefit that would keep them."
+   },
+   {
+    "type": "idea",
+    "text": "Know the full footprint of what you make",
+    "meaning": "When Patagonia studied its cotton, it found conventional growing used heavy pesticides. In 1996 it switched its cotton line to organic despite higher costs, after first proving the supply chain could work.",
+    "apply": "Trace one input to your product or process two steps upstream. Note one hidden cost or risk you find."
+   },
+   {
+    "type": "idea",
+    "text": "Tax yourself for the planet, even when you're losing money",
+    "meaning": "Patagonia pledged 1% of sales, not profits, to environmental groups, and Chouinard co-founded 1% for the Planet in 2002. Tying giving to sales makes it a fixed cost of doing business, not an afterthought.",
+    "apply": "Pick one recurring commitment you make only 'when there's time'. Turn it into a fixed, scheduled habit."
+   },
+   {
+    "type": "idea",
+    "text": "A company is a tool for change, not just for profit",
+    "meaning": "The mission is to build the best product, cause no unnecessary harm, and use business to address the environmental crisis. Chouinard sees profit as the means that keeps the company free to act on its values.",
+    "apply": "Write one sentence on what your team exists to change. Check whether this week's priorities serve it."
+   }
+  ]
  }
 ]
