@@ -611,5 +611,90 @@
     "apply": "When a rival suddenly outruns you, look for the system-level shift behind it before blaming effort or culture."
    }
   ]
+ },
+ {
+  "id": "science-and-islam-2026120107",
+  "title": "Science and Islam: A History",
+  "author": "Ehsan Masood",
+  "color": "#1d3a4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 251,
+  "source": "hourly",
+  "createdAt": 1796129571216,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "For centuries, the frontier of science spoke Arabic",
+    "meaning": "Masood argues that from roughly the 8th to the 15th century, much of the world's most advanced science was done in Arabic across the Islamic world. Leaving it out of the story makes modern science look like it jumped straight from the Greeks to the Renaissance.",
+    "apply": "When you study any field's history this week, ask who carried the knowledge between the famous names. The middle links often explain the most."
+   },
+   {
+    "type": "idea",
+    "text": "Practical needs of faith pushed early astronomy and maths",
+    "meaning": "Finding the direction of Mecca, fixing prayer times and tracking the lunar calendar all needed careful astronomy and spherical trigonometry. Religious duties created steady demand for precise calculation.",
+    "apply": "Find the everyday problem that funds your team's deepest work. Real demand keeps a capability alive far better than curiosity alone."
+   },
+   {
+    "type": "idea",
+    "text": "Caliphs paid translators to bring the world's knowledge home",
+    "meaning": "Under the Abbasids, especially in 9th-century Baghdad, patrons funded the translation of Greek, Persian and Indian works into Arabic. Scholars then corrected and extended them rather than simply copying.",
+    "apply": "Pick one strong idea from outside your industry and translate it into your own context in a short note for your team."
+   },
+   {
+    "type": "idea",
+    "text": "Paper made knowledge cheap enough to spread",
+    "meaning": "Papermaking, learned from China and taken up in Samarkand and then Baghdad, made books far cheaper than parchment. Libraries, booksellers and copyists flourished, and ideas moved faster across the empire.",
+    "apply": "Look for the boring tool that would make sharing knowledge on your team cheaper, like a shared template or searchable notes, and set it up."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Khwarizmi turned solving equations into a method",
+    "meaning": "His 9th-century book on 'al-jabr' gave systematic ways to solve linear and quadratic problems, and it gave us the word algebra. His name, through Latin, gave us the word algorithm.",
+    "apply": "Turn one task you solve by instinct into written steps anyone could follow. A method scales; a knack does not."
+   },
+   {
+    "type": "idea",
+    "text": "Doctors built hospitals and tested treatments with care",
+    "meaning": "Physicians such as al-Razi kept clinical notes and told similar diseases apart, famously smallpox and measles. Ibn Sina's Canon of Medicine was a standard medical text in Europe for centuries.",
+    "apply": "Keep a simple log of a decision you make often, what you expected and what happened. Records beat memory when judging what works."
+   },
+   {
+    "type": "idea",
+    "text": "Ibn al-Haytham insisted claims be tested by experiment",
+    "meaning": "In his Book of Optics he argued that vision works by light entering the eye, and he backed his reasoning with controlled experiments. He urged readers to doubt authorities, including himself.",
+    "apply": "Before accepting a forecast or claim this week, ask what simple test would prove it wrong, then run it if you can."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Biruni measured the Earth with a mountain and maths",
+    "meaning": "Al-Biruni estimated the Earth's radius by measuring the dip of the horizon from a mountain top and using trigonometry. His result came remarkably close to the modern figure.",
+    "apply": "When data is missing, look for a clever indirect measure. Estimate a hard number from two you can actually observe."
+   },
+   {
+    "type": "idea",
+    "text": "Observatories became the first big science institutions",
+    "meaning": "Places like the Maragha observatory in the 13th century gathered teams of astronomers, instruments and libraries under one roof. Nasir al-Din al-Tusi and colleagues worked there on better models of planetary motion.",
+    "apply": "Ask what shared resource would let your team do work none of you could do alone, and make the case for it."
+   },
+   {
+    "type": "idea",
+    "text": "Copernicus may have built on Islamic astronomers' tools",
+    "meaning": "Mathematical devices like the Tusi couple, and Ibn al-Shatir's planetary models, closely match ones Copernicus later used. Historians still debate exactly how these ideas reached Europe.",
+    "apply": "When you present an idea, credit the earlier work it rests on. It strengthens your case and your reputation."
+   },
+   {
+    "type": "idea",
+    "text": "Decline had many causes, not one villain",
+    "meaning": "Masood questions the popular claim that one thinker, often al-Ghazali, ended Islamic science. He points to wars, invasions, shifting trade and patronage, and notes science continued long after the supposed end.",
+    "apply": "When a project or market falters, list at least three causes before blaming one. Single-villain stories lead to wrong fixes."
+   },
+   {
+    "type": "idea",
+    "text": "Science thrives where patrons, tools and openness meet",
+    "meaning": "The book's wider lesson is that science flourished when rulers funded it, scholars could reach books and instruments, and ideas from other cultures were welcome. Remove those and progress slows.",
+    "apply": "Check your own learning setup: who backs it, what tools you lack and which outside voices you ignore. Fix the weakest one."
+   }
+  ]
  }
 ]
