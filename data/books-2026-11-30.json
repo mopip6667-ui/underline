@@ -1704,5 +1704,90 @@
     "apply": "Block one evening this week as fully offline, and notice whether your decisions are sharper afterwards."
    }
   ]
+ },
+ {
+  "id": "beyond-good-and-evil-2026113020",
+  "author": "Friedrich Nietzsche",
+  "cards": [
+   {
+    "apply": "Before your next big analysis, write one line on what answer you are hoping to find. Then look hardest for evidence against it.",
+    "meaning": "Nietzsche opens by turning the tools of philosophy on itself: why do we value truth over untruth or uncertainty at all? He treats the 'will to truth' as a drive with its own motives, not a neutral given.",
+    "text": "Question why you want the truth, not only what it is",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague pitches a strong view, ask what it would let them do or avoid. It often explains the argument better than the data.",
+    "meaning": "In §6 he argues that grand systems grow from a moral aim and from the thinker's own drives, not from pure curiosity. To understand a theory, ask what kind of life its author wanted to justify.",
+    "text": "Every great philosophy is its author's hidden autobiography",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a stalled team or project and ask what would let people use their strengths, not just stay safe. Remove one blocker this week.",
+    "meaning": "From §13. Nietzsche rejects the idea that living things mainly try to survive; they seek to use and expand their strength, and survival is a side effect. This 'will to power' becomes his core lens on people and morals.",
+    "text": "“…life itself is Will to Power; self-preservation is only one of the indirect and most frequent results thereof.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick a plan you like because it feels good. List the one fact that would make it fail, and check that fact before you commit.",
+    "meaning": "From §39. A belief is not true because it makes people happy or good, and a truth can be painful or dangerous. Nietzsche wants thinkers strong enough to accept hard facts rather than comfortable ones.",
+    "text": "“Happiness and virtue are no arguments.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Don't judge a quiet colleague by surface impressions. Set up one longer one-on-one conversation to learn what they actually think.",
+    "meaning": "From §40. Deep people are constantly misread, so a protective surface grows around them, partly by choice and partly from others' shallow readings. Depth, for Nietzsche, often hides behind lightness or reserve.",
+    "text": "“Every profound spirit needs a mask”",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next decision meeting, state your actual view before polling the room. Note where you disagree with the consensus and why.",
+    "meaning": "From §43, on the 'philosophers of the future.' They will love their truths but won't demand that everyone share them. Seeking broad agreement, he suggests, waters ideas down to what is common.",
+    "text": "“One must renounce the bad taste of wishing to agree with many people.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Write down your last big mistake in plain words today, before memory softens it. Keep a short log of errors and review it monthly.",
+    "meaning": "One of the aphorisms in Part IV (§68). It captures how self-image quietly rewrites the record of our own mistakes. Pride doesn't argue with the facts; it simply outlasts them.",
+    "text": "“I did that,” says my memory. “I could not have done that,” says my pride, and remains inexorable. Eventually—the memory yields.",
+    "type": "quote"
+   },
+   {
+    "apply": "If you're in a long fight with a rival or difficult client, list tactics you've copied from them. Drop one that conflicts with your standards.",
+    "meaning": "From §146, which continues: 'if thou gaze long into an abyss, the abyss will also gaze into thee.' Fighting something for long can make you adopt its methods. Nietzsche warns that opposition shapes the opponent.",
+    "text": "“He who fights with monsters should be careful lest he thereby become a monster.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Before backing a popular trade or team decision, write your view privately first. Compare it with the group's only afterwards.",
+    "meaning": "From §156. People who reason well alone can lose their judgment inside a crowd, a faction or a mood of the times. It anticipates later work on groupthink and market manias.",
+    "text": "“Insanity in individuals is something rare—but in groups, parties, nations, and epochs it is the rule.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Choose one skill and commit to a fixed daily practice for the next month. Protect the slot even when it feels pointless.",
+    "meaning": "In §188 Nietzsche credits strict rules and long discipline, not freedom from constraint, with producing virtue, art and intellect. Something worth having grows from sustained, even harsh, commitment over time.",
+    "text": "Greatness comes from long obedience in one direction",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one belief your industry treats as obvious. Spend 30 minutes building the strongest case against it, and share what you find.",
+    "meaning": "In §212 he says real philosophers stand against the ideals of their own time and cut into its favourite virtues. Their value lies in seeing what their era takes for granted and testing it.",
+    "text": "Philosophers should be the bad conscience of their age",
+    "type": "idea"
+   },
+   {
+    "apply": "When you label a competitor 'bad,' ask whether it's their conduct or envy of their success. Study one thing they do well and adapt it.",
+    "meaning": "In §260 he describes two types: one where the strong call their own traits 'good,' and one born of the weak's resentment that calls the strong 'evil.' Both can mix in one person. He wants us to see values as having histories.",
+    "text": "Master morality and slave morality judge good in opposite ways",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f2f4a",
+  "createdAt": 1796089999556,
+  "library": "mind",
+  "order": 240,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Beyond Good and Evil"
  }
 ]
