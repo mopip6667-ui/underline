@@ -526,5 +526,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "The Nvidia Way"
+ },
+ {
+  "id": "the-venture-of-islam-2026120106",
+  "title": "The Venture of Islam",
+  "author": "Marshall G. S. Hodgson",
+  "color": "#3a1f45",
+  "library": "history",
+  "shelf": "islamic-empire",
+  "order": 250,
+  "source": "hourly",
+  "createdAt": 1796125969463,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Islam belongs at the centre of world history, not its edges.",
+    "meaning": "Hodgson, a University of Chicago historian, argued that Western-centred surveys pushed Islam to the margins. He placed it inside the whole Afro-Eurasian story, linking the Mediterranean, India, Central Asia and Africa.",
+    "apply": "Pick one market you cover and list how the story changes when told from that region's own vantage point, not a Western one."
+   },
+   {
+    "type": "idea",
+    "text": "Separate the faith from the civilisation it shaped.",
+    "meaning": "He coined 'Islamicate' for culture tied to Muslim societies, which Jews, Christians and others helped create, keeping 'Islamic' for the religion itself. 'Islamdom' parallels 'Christendom'. Precise words prevent muddled arguments.",
+    "apply": "In your next memo, define one loaded term (e.g. 'value', 'growth') before using it, and hold yourself to that definition."
+   },
+   {
+    "type": "idea",
+    "text": "Geography set the stage: the lands from Nile to Oxus.",
+    "meaning": "Hodgson framed the core region between the Nile and the Oxus as arid, city-based and commercial, with long traditions of trade and empire. Islam grew within that setting rather than outside it.",
+    "apply": "Before judging a company, map its environment: its customers, suppliers and constraints. Context explains more than personality."
+   },
+   {
+    "type": "idea",
+    "text": "Islam inherited a deep Irano-Semitic prophetic tradition.",
+    "meaning": "He saw Islam as heir to older monotheist and moral traditions of the region, from Hebrew prophets to Zoroastrian ideas, in conversation with Greek learning. New movements build on what came before them.",
+    "apply": "When a new idea pitches itself as unprecedented, trace its ancestors. It helps you judge what is truly new."
+   },
+   {
+    "type": "idea",
+    "text": "The 'venture' is a moral one: conscience acting in history.",
+    "meaning": "The title points to Muslims' long effort to live out a demanding vision of a just community. Hodgson took that religious conscience seriously as a historical force, not just a backdrop to politics.",
+    "apply": "Write down the one principle your team says it lives by, then check one recent decision against it."
+   },
+   {
+    "type": "idea",
+    "text": "Piety and power pulled against each other from early on.",
+    "meaning": "Hodgson traced a lasting tension between scholars devoted to the Shari'ah, who pictured an egalitarian moral order, and courts that ran on absolutist and aristocratic ideals inherited from older empires.",
+    "apply": "Notice where your organisation's stated values and its incentive system disagree, and raise one specific case."
+   },
+   {
+    "type": "idea",
+    "text": "Society held together even when central states broke up.",
+    "meaning": "In what he called the Middle Periods, military rulers (amirs) and local notables (a'yan) shared power. Law, scholars, guilds and Sufi orders kept order and trade running without one strong caliphal state.",
+    "apply": "Ask which of your processes would keep working if a key leader left. Strengthen one informal network this week."
+   },
+   {
+    "type": "idea",
+    "text": "A civilisation spread by merchants and mystics, not only armies.",
+    "meaning": "After the caliphate's political unity faded, Islam kept expanding into Africa, India, Central Asia and Southeast Asia. Traders, scholars and Sufi brotherhoods carried it across borders no single empire controlled.",
+    "apply": "Identify the 'carriers' of your product or idea, the people who spread it informally, and give them something useful to share."
+   },
+   {
+    "type": "idea",
+    "text": "Rename the ages to see them clearly.",
+    "meaning": "Hodgson replaced dynasty lists with broad periods: the High Caliphal age, an Earlier and Later Middle Period, and an age of gunpowder empires. Better periods reveal patterns that a ruler-by-ruler chronology hides.",
+    "apply": "Re-cut a long data series into regimes (e.g. rate cycles) instead of calendar years and see what new pattern appears."
+   },
+   {
+    "type": "idea",
+    "text": "Ottomans, Safavids, Mughals: the gunpowder empires.",
+    "meaning": "With his colleague William McNeill, Hodgson is credited with framing these three states as 'gunpowder empires', where firearms helped centralise power. In the sixteenth century they were among the strongest states on earth.",
+    "apply": "When an industry consolidates, ask what new technology made scale pay off, and who controls it now."
+   },
+   {
+    "type": "idea",
+    "text": "Question the easy story of steady 'decline'.",
+    "meaning": "Hodgson rejected the view that Islamic civilisation simply declined after the Abbasids. Its Middle Periods and the gunpowder empires saw major art, thought and power; decline narratives often read the present backwards.",
+    "apply": "Challenge one 'in structural decline' thesis in your coverage by listing evidence that cuts the other way."
+   },
+   {
+    "type": "idea",
+    "text": "The West's rise was a sudden transmutation, not destiny.",
+    "meaning": "He called Europe's 1600-1800 shift the 'Great Western Transmutation': investment in specialised technique transformed productivity. It changed the conditions everyone else faced, rather than proving a timeless cultural superiority.",
+    "apply": "When a rival suddenly outruns you, look for the system-level shift behind it before blaming effort or culture."
+   }
+  ]
  }
 ]
