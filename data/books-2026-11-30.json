@@ -1789,5 +1789,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Beyond Good and Evil"
+ },
+ {
+  "id": "i-contain-multitudes-2026113021",
+  "title": "I Contain Multitudes",
+  "author": "Ed Yong",
+  "color": "#0f3a4a",
+  "library": "science",
+  "shelf": "life",
+  "order": 241,
+  "source": "hourly",
+  "createdAt": 1796093562211,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "You are not an individual; you are an ecosystem",
+    "meaning": "Yong's starting point is that every animal, humans included, carries trillions of microbes that live on and inside it. A body is less a single organism than a living island, shaped by the partners it hosts.",
+    "apply": "Pick one team or company you cover and map the outside partners it quietly depends on. Ask which one would hurt most if it vanished."
+   },
+   {
+    "type": "idea",
+    "text": "We missed the microbial world because we never looked",
+    "meaning": "Leeuwenhoek first saw 'animalcules' in the 1670s, but for centuries microbes were studied mainly as germs. Only when scientists could read their DNA did the true scale and variety of our microbial partners appear.",
+    "apply": "Name one area of your work you judge only by its failures. Spend an hour this week studying what it does well."
+   },
+   {
+    "type": "idea",
+    "text": "Microbes help build the body itself",
+    "meaning": "The Hawaiian bobtail squid only fully develops its glowing light organ after the right bacterium, Vibrio fischeri, colonises it. Germ-free mice show odd guts and immune systems. Development is a joint project, not a solo one.",
+    "apply": "When onboarding someone new, pair them early with the colleague who will shape them most. Early partners set the structure."
+   },
+   {
+    "type": "idea",
+    "text": "No microbe is simply good or bad",
+    "meaning": "The same species can be harmless in one place and dangerous in another, depending on location, numbers and the host's state. Yong argues that context, not a fixed label, decides whether a microbe helps or harms.",
+    "apply": "Before calling a policy, product or asset 'good' or 'bad', write the conditions under which the opposite would be true."
+   },
+   {
+    "type": "idea",
+    "text": "The immune system manages partners, not just enemies",
+    "meaning": "Rather than a pure army fighting invaders, the immune system works more like a park ranger: it keeps helpful microbes in their place and tolerates them. Much of it is learned through contact with those microbes.",
+    "apply": "Review one control process you run. Is it only blocking bad outcomes, or also helping good work flow through?"
+   },
+   {
+    "type": "idea",
+    "text": "Illness can be an ecosystem out of balance",
+    "meaning": "Many conditions are linked to dysbiosis, a disrupted community rather than one villain germ. In Jeffrey Gordon's lab, gut microbes from obese mice moved into germ-free mice made them gain more fat than microbes from lean mice.",
+    "apply": "When a business metric slips, look at the whole system of causes before hunting for a single culprit."
+   },
+   {
+    "type": "idea",
+    "text": "Wolbachia rewrites the rules of insect reproduction",
+    "meaning": "Wolbachia, a bacterium found in a huge share of insect species, spreads by manipulating its hosts: killing males, turning males female, or making uninfected females' matings fail. A tiny partner can steer a host's evolution.",
+    "apply": "Look for the small rule or incentive in your organisation that quietly shapes everyone's behaviour. Small inputs can steer big systems."
+   },
+   {
+    "type": "idea",
+    "text": "Partnerships unlock lives no animal could live alone",
+    "meaning": "Aphids rely on Buchnera bacteria to make nutrients missing from plant sap. Deep-sea tubeworms have no gut and are fed by bacteria inside them. Symbiosis lets animals exploit diets and habitats they could never reach solo.",
+    "apply": "List one capability your team lacks. Instead of building it, find a partner who already has it and propose a trial."
+   },
+   {
+    "type": "idea",
+    "text": "Bacteria trade genes like cards",
+    "meaning": "Microbes swap DNA horizontally, not just parent to child. Some Japanese people's gut bacteria carry seaweed-digesting genes that seem to have come from marine microbes riding in on the food. Innovation can be borrowed.",
+    "apply": "Steal one practice from a different industry this week and test it in your own workflow."
+   },
+   {
+    "type": "idea",
+    "text": "Breast milk feeds the baby's microbes, not just the baby",
+    "meaning": "Human milk is rich in complex sugars called HMOs that infants cannot digest. They feed specific gut microbes such as Bifidobacterium infantis, helping a healthy community get established early.",
+    "apply": "Invest in the support systems around a new hire or project, not only the person or deliverable itself."
+   },
+   {
+    "type": "idea",
+    "text": "Fixing microbiomes is harder than selling probiotics",
+    "meaning": "Yong notes that most probiotic products contain few strains, in small numbers, and rarely settle in for long. Faecal transplants have worked strikingly well for recurrent C. difficile, but most microbiome cures are still unproven.",
+    "apply": "Before buying any 'fix' product or service, ask for the hard evidence it changes the outcome you care about."
+   },
+   {
+    "type": "idea",
+    "text": "We can recruit microbes as allies",
+    "meaning": "The Eliminate Dengue project, now the World Mosquito Program, infects mosquitoes with Wolbachia, which makes them worse at spreading dengue. Working with microbes, not just killing them, opens a new kind of medicine and ecology.",
+    "apply": "Turn one competitor or rival team into a collaborator on a shared problem. Ask what you could achieve together."
+   }
+  ]
  }
 ]
