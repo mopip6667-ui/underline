@@ -1461,5 +1461,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "The Lords of Easy Money"
+ },
+ {
+  "title": "The Storm Before the Storm",
+  "author": "Mike Duncan",
+  "color": "#3a1a4a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 261,
+  "source": "hourly",
+  "createdAt": 1796165567129,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rome's greatest danger arrived the moment it had no rivals",
+    "meaning": "In 146 BC Rome destroyed Carthage and Corinth and stood unchallenged in the Mediterranean. Duncan argues that without an outside threat to unite it, the Republic turned its competitive energy on itself.",
+    "apply": "Ask what is holding your team together right now. If it's a rival or a deadline, plan what will replace it once that pressure is gone."
+   },
+   {
+    "type": "idea",
+    "text": "Conquest made the rich richer and hollowed out the farmers",
+    "meaning": "Plunder and cheap slaves let elites build huge estates, while citizen-soldiers away on long campaigns lost their small farms. The army's recruiting base shrank as inequality grew.",
+    "apply": "When reviewing a company's growth, check who captures the gains. Note one place where success concentrates benefits and creates a hidden fragility."
+   },
+   {
+    "type": "idea",
+    "text": "Tiberius Gracchus pushed land reform by going around the Senate",
+    "meaning": "As tribune in 133 BC, Tiberius took his land bill straight to the popular assembly and had a fellow tribune who vetoed it removed from office. His cause was popular, but his methods broke long-standing norms.",
+    "apply": "Before you bypass a process to get a good result, write down what precedent it sets and how a less careful person might use it later."
+   },
+   {
+    "type": "idea",
+    "text": "A senator's mob killed Tiberius, and political violence returned",
+    "meaning": "In 133 BC senators led by Scipio Nasica clubbed Tiberius and hundreds of supporters to death. Duncan treats this as the moment killing became a tool of Roman politics.",
+    "apply": "When a conflict at work turns personal, name it early and move it back to the issues before it hardens into factions."
+   },
+   {
+    "type": "idea",
+    "text": "Gaius Gracchus widened the reforms and met the same end",
+    "meaning": "Tiberius's younger brother passed subsidised grain and gave juries to the equestrian class. In 121 BC the Senate passed an emergency decree, and Gaius and thousands of followers were killed.",
+    "apply": "Map who wins and who loses from your next big proposal, and meet the biggest losers before the decision, not after."
+   },
+   {
+    "type": "idea",
+    "text": "Jugurtha showed that the Roman elite could be bought",
+    "meaning": "The Numidian prince bribed senators and commanders for years to escape punishment. Sallust has him call Rome a city for sale that would perish once it found a buyer.",
+    "apply": "Review one decision where incentives could sway judgment, like a deal fee or a friendly management team, and add an independent check."
+   },
+   {
+    "type": "idea",
+    "text": "Marius rose as an outsider the old families despised",
+    "meaning": "Gaius Marius was a 'new man' with no consular ancestors. Popular anger at aristocratic failures in Africa made him consul in 107 BC over the nobility's objections.",
+    "apply": "Notice when a team is frustrated with its leaders. That's when outsiders gain support; listen to what the frustration is really about."
+   },
+   {
+    "type": "idea",
+    "text": "Enrolling the landless made armies loyal to their generals",
+    "meaning": "Marius recruited men too poor to meet the property rule. These soldiers depended on their commander to win them land and pay, so their loyalty shifted from the state to him.",
+    "apply": "Look at who controls rewards on your team. If people owe their careers to one person, plan for what happens when that person's goals change."
+   },
+   {
+    "type": "idea",
+    "text": "Emergencies turned rule-breaking into the new normal",
+    "meaning": "Facing the Cimbri and Teutones, Rome elected Marius consul five years running, 104 to 100 BC. Each exception made for a crisis was harder to undo afterwards.",
+    "apply": "If you granted a temporary exception in a crunch, set a date now to review and remove it."
+   },
+   {
+    "type": "idea",
+    "text": "Rome fought a war against allies who only wanted citizenship",
+    "meaning": "In the Social War of 91 to 88 BC, Italian allies who had fought for Rome revolted after being denied the vote. Rome won, then granted citizenship anyway, the deal that could have avoided the war.",
+    "apply": "Find one demand you keep refusing that you will probably grant eventually. Consider giving it now, while it still earns goodwill."
+   },
+   {
+    "type": "idea",
+    "text": "Sulla crossed the last line and marched his army on Rome",
+    "meaning": "In 88 BC, when his Mithridatic command was handed to Marius, Sulla led his legions into the city. No Roman had done it before, and once done, it could be done again.",
+    "apply": "Write down the one line you would never cross at work, even to win. Share it with a colleague who will hold you to it."
+   },
+   {
+    "type": "idea",
+    "text": "Sulla's laws died with him, but his example lived on",
+    "meaning": "As dictator Sulla killed rivals through public proscription lists, then rebuilt the Senate's power and retired. His reforms soon unravelled; the lesson that force wins was what Caesar's generation kept.",
+    "apply": "When you fix a broken process, ask whether you modelled good behaviour while doing it. People copy what you did, not what you wrote."
+   }
+  ],
+  "id": "the-storm-before-the-storm-2026120117"
  }
 ]
