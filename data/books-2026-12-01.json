@@ -1376,5 +1376,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "The Double Helix"
+ },
+ {
+  "id": "the-lords-of-easy-money-2026120116",
+  "author": "Christopher Leonard",
+  "cards": [
+   {
+    "apply": "Find one respected voice who disagrees with your team's consensus view and read their full argument before your next decision.",
+    "meaning": "Leonard builds the book around Thomas Hoenig, president of the Kansas City Fed, who voted no at every FOMC meeting in 2010. His warnings, largely ignored at the time, frame a decade of easy-money policy.",
+    "text": "The Fed's most important story starts with a lone dissenter",
+    "type": "idea"
+   },
+   {
+    "apply": "List one 'temporary' measure in your work that has quietly become permanent, and ask whether it still earns its place.",
+    "meaning": "The Fed cut rates to near zero in December 2008 and kept them there until December 2015. Leonard argues that a crisis tool became the permanent operating setting of the economy.",
+    "text": "Zero rates were meant to be an emergency, not a decade",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you read about Fed purchases, trace who receives the new money first and which assets they are likely to buy.",
+    "meaning": "Under QE the Fed bought Treasuries and mortgage bonds with newly created reserves, swelling its balance sheet into the trillions. The cash landed first with banks and investors, not with workers.",
+    "text": "Quantitative easing creates money by buying bonds from banks",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how much of your net worth's growth came from rising asset prices versus savings, and plan as if that tailwind could fade.",
+    "meaning": "Hoenig warned of allocative effects: cheap money lifts stocks, bonds and property, enriching owners. Wage earners without assets see little gain, so the policy can widen inequality even as it fights unemployment.",
+    "text": "Easy money flows first to those who already own assets",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding a higher-yield investment, write down exactly what extra risk is paying for that extra return.",
+    "meaning": "When safe bonds pay almost nothing, pensions, insurers and funds reach for riskier assets to hit their targets. Leonard calls this the search for yield, and shows how it inflated credit markets.",
+    "text": "Low rates push investors to chase yield into risk",
+    "type": "idea"
+   },
+   {
+    "apply": "When modelling a company this week, separate earnings growth from operations from growth driven by buybacks or added leverage.",
+    "meaning": "With borrowing nearly free, companies and private equity firms loaded up on debt for buybacks and leveraged buyouts. Leonard argues this favoured deals that move money over investment that builds productive capacity.",
+    "text": "Cheap debt rewarded financial engineering over building things",
+    "type": "idea"
+   },
+   {
+    "apply": "If you hold credit funds, look up how much is in leveraged loans or CLOs and how covenant protections have changed.",
+    "meaning": "Leonard traces the boom in loans to heavily indebted companies, bundled into collateralized loan obligations. The structure echoes pre-2008 mortgage securities, and he warns the risks are spread through the system.",
+    "text": "Leveraged loans and CLOs became the new hidden risk",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one holding or deal against a sudden rise in rates of one to two points, and note what breaks first.",
+    "meaning": "In 2013 Bernanke's hint at slowing bond purchases triggered the 'taper tantrum'. Under Powell, rate hikes and balance-sheet shrinking in 2018 were followed by a market slide and a reversal in 2019.",
+    "text": "Once markets depend on stimulus, withdrawing it hurts",
+    "type": "idea"
+   },
+   {
+    "apply": "Review how quickly you or your firm could raise cash in a stressed week, and where that liquidity really comes from.",
+    "meaning": "In September 2019 overnight lending rates in the repo market suddenly spiked, and the Fed stepped in with large cash injections. Leonard reads it as a sign the financial plumbing had come to rely on the Fed.",
+    "text": "The 2019 repo spike exposed the system's fragility",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a credit or equity, ask how much its price assumes a central-bank backstop that may not repeat.",
+    "meaning": "When Covid hit, the Fed cut rates to zero, launched open-ended QE and for the first time bought corporate bonds. Its balance sheet passed $7 trillion, propping up markets far beyond banks.",
+    "text": "In 2020 the Fed crossed lines it had never crossed",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the minutes or statement from the latest FOMC meeting this week and note one decision that affects your portfolio.",
+    "meaning": "Leonard argues that Congress left economic rescue to the Fed, whose committee shapes asset prices and wealth without voters' input. He wants a more open debate about who carries the costs.",
+    "text": "The Fed is powerful, unelected and largely unaccountable",
+    "type": "idea"
+   },
+   {
+    "apply": "For any problem you face, ask whether your fix solves the cause or just buys time, and schedule the real fix.",
+    "meaning": "The book's core message is that monetary policy can stabilise markets but cannot create broad productivity or wage growth. Relying on it alone, Leonard argues, left the economy more indebted and fragile.",
+    "text": "Easy money buys time, but it cannot fix the economy",
+    "type": "idea"
+   }
+  ],
+  "color": "#3f1d14",
+  "createdAt": 1796162010923,
+  "library": "finance",
+  "order": 260,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "The Lords of Easy Money"
  }
 ]
