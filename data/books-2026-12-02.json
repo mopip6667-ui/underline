@@ -1188,5 +1188,90 @@
   "shelf": "materials",
   "source": "hourly",
   "title": "The New Map"
+ },
+ {
+  "id": "skygods-2026120214",
+  "author": "Robert Gandt",
+  "cards": [
+   {
+    "apply": "List the decisions in your team that only one person can make. Pick one and write down how it would be made if they left.",
+    "meaning": "Gandt, a former Pan Am pilot, traces the airline to Juan Trippe, who ran it for four decades with secrecy and sweeping ambition. His vision made Pan Am the world's airline, but it also left a company organised around a founder, not a system.",
+    "text": "Pan Am was built in the image of one man",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your company's edge was when it started, and whether that edge is still scarce today.",
+    "meaning": "Trippe pioneered ocean crossings, from Caribbean mail runs to the Pacific Clipper flying boats of the 1930s. Pan Am's identity became pioneering itself, which worked while being first was the scarce advantage.",
+    "text": "Being first on every route became the whole strategy",
+    "type": "idea"
+   },
+   {
+    "apply": "For a big capital project you're reviewing, model the downside case where demand arrives two years late.",
+    "meaning": "Pan Am's orders helped launch the Boeing 707 in the 1950s and the 747 in the 1960s. Each bet reshaped global travel, but the 747 arrived just as fuel costs and economic slowdown made its huge capacity hard to fill.",
+    "text": "Launch customer of the jet age, twice",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where your customers come from. If one channel you don't control supplies most of them, note it as a key risk.",
+    "meaning": "Regulators kept Pan Am off US domestic routes for decades, so it had no feeder traffic of its own. Rivals could bring passengers to their gateways; Pan Am depended on others to fill its long-haul planes.",
+    "text": "An international giant with no home network",
+    "type": "idea"
+   },
+   {
+    "apply": "If you lead a team, write down the three judgement calls you make most often so a successor could learn your reasoning.",
+    "meaning": "After Trippe retired in 1968, a series of chief executives struggled to replace him. Gandt portrays leaders who inherited prestige and costs but not his authority or a clear plan for a changing industry.",
+    "text": "The founder's exit left a vacuum at the top",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify your company's biggest input cost and check how a 50% rise would hit margins. Note any hedge or pass-through.",
+    "meaning": "The 1970s fuel crises hit Pan Am hard because its business was long flights in big jets. Costs it could not control rose faster than fares, and the airline began losing money for long stretches.",
+    "text": "Oil shocks punished the most fuel-hungry fleet",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask which of your firm's protections come from rules, contracts or habits, and what happens if one disappears.",
+    "meaning": "The 1978 Airline Deregulation Act let new and domestic carriers compete freely. Pan Am's unionised cost base and premium image, assets under the old rules, became handicaps against leaner rivals.",
+    "text": "Deregulation turned old strengths into burdens",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing an acquisition, write the one problem it solves and the evidence it will actually solve it.",
+    "meaning": "In 1980 Pan Am acquired National Airlines to finally get a domestic network. Gandt shows a contested purchase that brought heavy costs and a hard integration rather than the feed system Pan Am needed.",
+    "text": "Buying National was a costly patch for a strategic hole",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company you analyse sells assets, check whether the cash fixes operations or only funds another year of losses.",
+    "meaning": "To stay alive, Pan Am sold the Pan Am Building, its Inter-Continental hotels and in 1985 its Pacific routes to United. Each sale bought time but left a smaller business with the same structural problems.",
+    "text": "Selling the crown jewels to fund the losses",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one tradition on your team that feels essential. Ask honestly whether it still serves customers.",
+    "meaning": "Gandt writes with affection for the crews and their sense of belonging to an elite airline. That pride kept standards high, but it could also make painful change seem like betrayal.",
+    "text": "Culture and pride can outlast the economics",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your business's plan for a sudden reputation shock. Who speaks, what changes, and how much cash covers the gap?",
+    "meaning": "The 1988 bombing of Pan Am Flight 103 over Lockerbie killed 270 people and badly damaged bookings and trust. For a carrier already weakened by losses, it sped the decline.",
+    "text": "Lockerbie struck an airline already near collapse",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one problem your team keeps postponing. Put a decision date on it this week.",
+    "meaning": "After selling its Atlantic routes and shuttle to Delta in 1991, Pan Am stopped flying that December. Gandt's lesson is that great brands rarely die in one blow; they erode through years of deferred decisions.",
+    "text": "Pan Am ended not with a crash but a slow liquidation",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2418",
+  "createdAt": 1796241300000,
+  "library": "finance",
+  "order": 282,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Skygods"
  }
 ]
