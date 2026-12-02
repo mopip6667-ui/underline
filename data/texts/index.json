@@ -21,7 +21,8 @@
   "symposium-2026113009": "symposium.json",
   "the-history-of-the-decline-and-fall-of-the-roman-empire-2026113014": "decline-and-fall.json",
   "beyond-good-and-evil-2026113020": "beyond-good-and-evil.json",
-  "on-anger-2026120120": "on-anger.json"
+  "on-anger-2026120120": "on-anger.json",
+  "leviathan-2026120121": "leviathan.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -49,7 +50,8 @@
   "symposium": "symposium.json",
   "historyofthedeclineandfalloftheromanempire": "decline-and-fall.json",
   "beyondgoodandevil": "beyond-good-and-evil.json",
-  "onanger": "on-anger.json"
+  "onanger": "on-anger.json",
+  "leviathan": "leviathan.json"
  },
  "meta": {
   "apology.json": {
@@ -181,6 +183,11 @@
    "title": "On Anger",
    "author": "Seneca",
    "chapters": 3
+  },
+  "leviathan.json": {
+   "title": "Leviathan",
+   "author": "Thomas Hobbes",
+   "chapters": 53
   }
  }
 }

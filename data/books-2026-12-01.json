@@ -1801,5 +1801,90 @@
     "apply": "Pick one lingering grudge at work and let it go explicitly: a short message, a coffee, or simply dropping it from conversation."
    }
   ]
+ },
+ {
+  "id": "leviathan-2026120121",
+  "author": "Thomas Hobbes",
+  "cards": [
+   {
+    "apply": "Before redesigning a process or incentive this week, write down how people will really respond to it, not how you hope they will.",
+    "meaning": "Hobbes opens Part I by building the state from the ground up: sense, imagination, speech, reason and the passions. His bet is that you can only design institutions that last once you understand how people actually behave, not how they ought to.",
+    "text": "Politics starts with an honest model of human nature",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next memo or model, define your key terms (\"margin\", \"cap rate\", \"active user\") explicitly before arguing from them.",
+    "meaning": "Hobbes warns that words are tools for calculation, not truths in themselves. The wise use terms carefully and define them; fools treat a word as valuable just because an authority used it.",
+    "text": "“For words are wise men’s counters, they do but reckon by them; but they are the money of fools.”",
+    "type": "quote"
+   },
+   {
+    "apply": "When analysing a company or rival, ask what they fear losing; defensive moves often explain behaviour better than ambition.",
+    "meaning": "Hobbes calls this a general inclination of all mankind. It isn't pure greed: people keep seeking power because they can't secure what they already have without getting more.",
+    "text": "“A perpetual and restless desire of power after power, that ceaseth only in death.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Set one next goal for after your current project ends, so finishing it feels like progress rather than a stall.",
+    "meaning": "For Hobbes there is no final resting state of satisfaction. Happiness is motion, getting each thing as a step toward the next, so a mind with no more desires is as stuck as one with no senses.",
+    "text": "“Felicity is a continual progress of the desire, from one object to another.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Don't dismiss a small competitor or junior colleague; list how a weaker player could still hurt your position.",
+    "meaning": "Hobbes argues nature made men so equal in body and mind that even the weakest can kill the strongest by plotting or alliance. That rough equality breeds equal hopes, and equal hopes for the same scarce things breed conflict.",
+    "text": "People are roughly equal, so anyone can threaten anyone",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a negotiation stalls, ask which of the three is driving the other side: gain, safety or reputation, and address that one.",
+    "meaning": "These are Hobbes's three principal causes of quarrel: men invade for gain, for safety and for reputation. \"Diffidence\" here means distrust. Many fights that look like greed are really driven by fear or pride.",
+    "text": "“First, competition; secondly, diffidence; thirdly, glory.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Notice where your team lacks a clear owner or rule; that vacuum is where effort stalls. Assign one owner this week.",
+    "meaning": "Without a common power, Hobbes says, there is no industry, trade, arts or society, because no one can count on keeping the fruits of their work. The famous line is the end of that list, describing life in the state of nature.",
+    "text": "“And the life of man, solitary, poor, nasty, brutish, and short.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Watch for ongoing low-grade turf wars at work; clear up one recurring dispute before it hardens into a culture.",
+    "meaning": "Hobbes defines war as a period when the will to contend is known, like foul weather is a tendency to rain, not a single shower. Peace is the absence of that constant readiness to fight.",
+    "text": "War is the standing threat, not just the fighting",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or partnership relies on goodwill alone, add a clear enforcement mechanism: a written term, milestone or review.",
+    "meaning": "For Hobbes, justice isn't a natural fact; it only exists once there is an authority able to enforce agreements. In the state of nature, \"force and fraud\" are the cardinal virtues.",
+    "text": "“Where there is no common power, there is no law: where no law, no injustice.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Review one contract or agreement you depend on and check what actually happens if the other side breaks it.",
+    "meaning": "Promises only bind when breaking them carries a cost. Hobbes uses this to explain why people hand power to a sovereign: an enforcer makes agreements trustworthy enough to build on.",
+    "text": "“And covenants, without the sword, are but words, and of no strength to secure a man at all.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Map who holds final decision rights on your team or deal. If no one clearly does, propose who should.",
+    "meaning": "By each person authorising one sovereign to act for all, the many become a single artificial person, the commonwealth. Hobbes names it after the biblical sea monster: a power big enough to keep everyone in awe and so keep peace.",
+    "text": "“That great ‘leviathan,’ or rather, to speak more reverently, of that ‘mortal god.’”",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what your organisation gives people in return for loyalty. If that exchange has weakened, expect loyalty to follow.",
+    "meaning": "Hobbes's absolutism has a limit: obedience is owed in exchange for protection. When the sovereign can no longer protect you, the duty ends, because no covenant can give up the right to defend yourself.",
+    "text": "“The obligation of subjects to the sovereign is understood to last as long, and no longer, than the power lasteth by which he is able to protect them.”",
+    "type": "quote"
+   }
+  ],
+  "color": "#2b2440",
+  "createdAt": 1796180021771,
+  "library": "mind",
+  "order": 265,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Leviathan"
  }
 ]
