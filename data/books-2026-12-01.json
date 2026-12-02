@@ -1971,5 +1971,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "The Snowball"
+ },
+ {
+  "id": "skin-in-the-game-2026120123",
+  "title": "Skin in the Game",
+  "author": "Nassim Nicholas Taleb",
+  "color": "#4a1530",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 267,
+  "source": "hourly",
+  "createdAt": 1796187193084,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Whoever gets the upside must also carry the downside.",
+    "meaning": "Taleb's core idea is symmetry: people who take a share of the rewards should also bear part of the harm when things go wrong. Systems where gains are private and losses are pushed onto others become fragile and unfair.",
+    "apply": "List the decisions you made this month whose downside lands on someone else. Pick one and find a way to share its cost."
+   },
+   {
+    "type": "idea",
+    "text": "Hammurabi had the oldest risk-management rule.",
+    "meaning": "Taleb points to Hammurabi's code: if a builder's house collapsed and killed its owner, the builder was put to death. The aim wasn't cruelty but incentives. The builder knows where the hidden flaws are, and harsh accountability stops him hiding them.",
+    "apply": "When you hire a contractor or adviser, tie part of their pay to how the result holds up over time, not just delivery."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers kept the bonuses; taxpayers kept the losses.",
+    "meaning": "Taleb's 'Bob Rubin trade' describes earning steady pay for years from bets with a hidden blow-up risk, then walking away when they explode. After 2008, many bankers kept past bonuses while the public absorbed the bailouts.",
+    "apply": "When analysing a company, check whether management pay rewards short-term earnings or long-term per-share value."
+   },
+   {
+    "type": "idea",
+    "text": "Distrust advisers who pay nothing for being wrong.",
+    "meaning": "Forecasters, consultants and pundits who suffer nothing when they are wrong have little reason to be careful. Taleb argues you should weigh advice by the adviser's exposure, not their credentials or eloquence.",
+    "apply": "Before acting on a recommendation, ask the adviser what they personally own or do in line with it."
+   },
+   {
+    "type": "idea",
+    "text": "A stubborn minority can set the rules for everyone.",
+    "meaning": "Taleb's minority rule: when a small, inflexible group refuses to compromise and the majority is indifferent, the majority adapts. His example is drinks labelled kosher or halal: one product line serves everyone, so the strict few decide for the whole market.",
+    "apply": "Ask which small, inflexible customer group could reshape demand in a sector you follow, and who benefits."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the Intellectual Yet Idiot.",
+    "meaning": "Taleb's provocative label for credentialed experts who are insulated from the results of their theories. They can be confidently wrong about how the world works because reality never sends them a bill.",
+    "apply": "Seek out one practitioner, not a commentator, on a topic you care about and compare their view with the experts'."
+   },
+   {
+    "type": "idea",
+    "text": "One gambler for 100 days differs from 100 gamblers once.",
+    "meaning": "This is ergodicity. If 100 people each gamble once at a casino, a few going broke barely affects the average. If one person gambles 100 days in a row, a single ruin ends the game. Averages across a crowd can hide what happens to you over time.",
+    "apply": "Check your portfolio or business for any single bet that could wipe you out. Size it down, however good the odds look."
+   },
+   {
+    "type": "idea",
+    "text": "Avoid ruin first; everything else comes second.",
+    "meaning": "Because ruin is permanent, Taleb argues it deserves different treatment from ordinary losses. Repeated small risks of total loss add up to near certainty over a lifetime. Rational behaviour starts with survival.",
+    "apply": "Write down your personal 'never' rules, such as maximum leverage or position size, and keep them where you'll see them."
+   },
+   {
+    "type": "idea",
+    "text": "Time is the best judge of what works.",
+    "meaning": "The Lindy effect says that for non-perishable things such as ideas, books and technologies, each year survived points to a longer remaining life. Survival through many conditions is evidence that something fits reality.",
+    "apply": "When choosing a tool, method or book this week, favour one that has worked for decades over the newest one."
+   },
+   {
+    "type": "idea",
+    "text": "Pick the surgeon who doesn't look the part.",
+    "meaning": "Taleb argues that someone who succeeds despite not fitting the image of their profession has had to overcome prejudice, so their results likely come from skill. Polished appearances matter most where real performance is hard to see.",
+    "apply": "Judge the next pitch or candidate you see on track record and results, and consciously discount polish."
+   },
+   {
+    "type": "idea",
+    "text": "Follow the silver rule: don't do to others what you'd hate.",
+    "meaning": "Taleb prefers the negative version of the golden rule. Telling people what not to do is clearer and less intrusive than imposing your idea of their good. Ethics, for him, is about restraint and symmetry, not grand plans for others.",
+    "apply": "Before a decision that affects your team, ask whether you'd accept the same treatment if your roles were reversed."
+   },
+   {
+    "type": "idea",
+    "text": "Judge people by what they risk, not what they say.",
+    "meaning": "Taleb argues that beliefs only count when backed by action. Courage, meaning risking something for what you believe, is for him the highest virtue. Words are cheap; a position you've staked yourself on reveals real conviction.",
+    "apply": "Put your own money, time or name behind one idea you've been recommending to others, or stop recommending it."
+   }
+  ]
  }
 ]
