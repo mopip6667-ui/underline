@@ -508,5 +508,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "The Art of Strategy"
+ },
+ {
+  "id": "think-again-2026120206",
+  "author": "Adam Grant",
+  "cards": [
+   {
+    "apply": "In your next debate, notice which mode you're in. Name it to yourself, then ask one question you don't know the answer to.",
+    "meaning": "Grant argues we slip into preaching to defend our beliefs, prosecuting to attack others' views, and politicking to win approval. In all three we're too busy being right to notice we might be wrong.",
+    "text": "Preacher, prosecutor, politician: three modes that block rethinking",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one business assumption you rely on. Design a small, cheap test this week that could prove it wrong.",
+    "meaning": "The fourth mode is the scientist, who holds views as hypotheses to test. Grant cites a study where entrepreneurs trained to test ideas scientifically pivoted more and earned more than a control group.",
+    "text": "Think like a scientist: treat opinions as hypotheses",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big call, say aloud: 'Here's my view, and here's what would change my mind.' Ask your team to look for that evidence.",
+    "meaning": "Grant wants confidence in your ability to learn, paired with humility about what you know now. That mix lets you act decisively while staying open to finding out you were wrong.",
+    "text": "Confident humility beats both arrogance and self-doubt",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a topic you feel sure about. List three things you'd need to know to call yourself expert, and check whether you know them.",
+    "meaning": "Drawing on the Dunning-Kruger effect, Grant notes that a little knowledge breeds the most overconfidence. Beginners on 'Mount Stupid' don't know enough to see their gaps, so confidence can outrun competence.",
+    "text": "Beware the summit of Mount Stupid",
+    "type": "idea"
+   },
+   {
+    "apply": "When a forecast or thesis of yours misses this week, write one line on what you learned instead of defending it.",
+    "meaning": "Grant urges separating your identity from your opinions and anchoring it in values like curiosity instead. Then discovering an error feels like learning something, not like a personal defeat.",
+    "text": "Find joy in being wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "Name two colleagues who tell you hard truths. Send one of them a current draft and ask, 'What's the weakest part?'",
+    "meaning": "Supporters encourage us; a challenge network is people we trust to point out our blind spots. Grant describes leaders who seek out critics because disagreement is how weak plans get found early.",
+    "text": "Build a challenge network, not just a support network",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next disagreement, frame it as 'this idea versus that idea,' never 'you versus me.' Keep the critique on the work.",
+    "meaning": "Research Grant cites separates task conflict, disagreement about the work, from relationship conflict, personal friction. Task conflict can improve decisions; relationship conflict mostly poisons them.",
+    "text": "Fight about ideas, not about people",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next pitch, cut your list of reasons to your two strongest. Open by naming what you and the other side agree on.",
+    "meaning": "Grant cites research finding skilled negotiators spend more time on common ground and offer fewer reasons. Piling on weak arguments dilutes your best one and gives the other side easy targets.",
+    "text": "Argue like an expert negotiator: fewer, stronger reasons",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague resists a change, ask, 'What might make this worth trying?' Then listen and repeat their own reasons back.",
+    "meaning": "Motivational interviewing, used by doctors and counselors, works by asking open questions, listening, and reflecting back. People change when they find their own reasons, not when they're lectured.",
+    "text": "Ask questions that help people persuade themselves",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next memo, add a short 'where reasonable people disagree' section. Note the key uncertainties instead of hiding them.",
+    "meaning": "Grant argues that framing issues as two sides hardens positions. Showing the range of views, the uncertainty, and the caveats makes people more open to rethinking, even on charged topics.",
+    "text": "Complexify: show the shades of gray",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a recent decision on process, not result: did we weigh the right evidence? Ask the quietest person in the room first.",
+    "meaning": "Grant pairs psychological safety, where people can speak up without fear, with accountability for good process, not just outcomes. He points to NASA's shuttle disasters as costs of silenced doubts.",
+    "text": "Build learning cultures with psychological safety",
+    "type": "idea"
+   },
+   {
+    "apply": "Put a 30-minute 'career checkup' on your calendar. Ask: what have I learned this year, and does my plan still fit?",
+    "meaning": "Grant warns against identity foreclosure, locking into a career or plan too early and never revisiting it. He suggests regular checkups to ask whether your goals still fit who you're becoming.",
+    "text": "Schedule checkups for your life plans",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3b3b",
+  "createdAt": 1796212391166,
+  "library": "psych",
+  "order": 274,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Think Again"
  }
 ]
