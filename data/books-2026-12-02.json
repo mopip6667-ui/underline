@@ -1528,5 +1528,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "The Bankers' New Clothes"
+ },
+ {
+  "id": "romes-last-citizen-2026120218",
+  "author": "Rob Goodman & Jimmy Soni",
+  "cards": [
+   {
+    "apply": "Pick one standard you want your team to keep, such as on-time deliverables, and model it visibly yourself this week before asking anyone else.",
+    "meaning": "Goodman and Soni portray Cato the Younger as a man who used his own conduct as an argument. In a late Republic awash in bribery and luxury, he walked barefoot, dressed plainly and refused favours, so his life became a public standard others were measured against.",
+    "text": "Cato made himself a living rebuke to a corrupt Rome",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next tough meeting, write down the one principle you will not trade away, and check yourself against it afterwards.",
+    "meaning": "Cato embraced Stoicism young and treated it as a discipline for daily life: indifference to comfort, steadiness under insult, duty above self-interest. The authors show how this training made him hard to bribe, flatter or frighten.",
+    "text": "He studied philosophy as a guide to action",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one process you inherited and actually read its underlying records or model inputs instead of trusting the summary.",
+    "meaning": "Elected quaestor, Cato mastered the treasury's records instead of deferring to its entrenched clerks. He chased down old debts owed to the state and stopped improper payments, earning a reputation for incorruptible administration.",
+    "text": "As a junior treasurer, he fixed the books nobody wanted touched",
+    "type": "idea"
+   },
+   {
+    "apply": "When you argue for a hard call, also write down its strongest legal or procedural objection so you own the risk, not just the win.",
+    "meaning": "In 63 BC, as the Senate debated arrested allies of Catiline, Caesar argued against execution. Cato's forceful reply swung the vote toward death, a decision that was legally contested and later haunted Cicero, who carried it out.",
+    "text": "Cato's speech sealed the fate of the Catilinarian conspirators",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where you're winning on process rather than substance this week, and ask whether it builds trust or just delays a fight.",
+    "meaning": "Cato often blocked measures by speaking until sunset, when the Senate had to stop, an early form of filibuster. The authors show how he used process to defend tradition, but also how this obstruction pushed rivals to look outside the system.",
+    "text": "He turned the rules of procedure into a weapon",
+    "type": "idea"
+   },
+   {
+    "apply": "Before rejecting a rival's request outright, ask what coalition your 'no' might create against you, and whether a narrower 'yes' is wiser.",
+    "meaning": "Cato blocked Pompey's requests to ratify his eastern settlements and land for his veterans, and opposed Caesar's ambitions. The book argues this rigidity helped drive Pompey, Caesar and Crassus into the alliance that dominated Rome.",
+    "text": "His refusals helped push Pompey and Caesar together",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one position you hold as non-negotiable and separate the true principle from the tactics you could bend.",
+    "meaning": "Goodman and Soni do not write a simple tribute. They argue that Cato's refusal to compromise, admirable in a corrupt age, also helped hasten the very collapse of the Republic he was trying to protect.",
+    "text": "Integrity without flexibility can backfire",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a clean, backed-up record of any money or budget you control this month; your reputation can hinge on documentation.",
+    "meaning": "Cato was dispatched to Cyprus, partly to get him out of Rome. He handled the annexation and sale of the royal treasure with famous care and brought back an enormous sum, though his account books were lost on the way home.",
+    "text": "Sent to annex Cyprus, he accounted for every coin",
+    "type": "idea"
+   },
+   {
+    "apply": "When choosing sides on a contested issue, decide by which outcome is worse, not by who you personally get along with.",
+    "meaning": "When civil war broke out in 49 BC, Cato sided with Pompey despite past clashes, judging Caesar the greater threat. After Pompey's defeat he kept resisting in North Africa, holding the city of Utica.",
+    "text": "He fought to the end against Caesar's march on power",
+    "type": "idea"
+   },
+   {
+    "apply": "Think about which wins you would refuse if accepting them meant endorsing something you oppose; name one, and why.",
+    "meaning": "After the Republican defeat at Thapsus in 46 BC, Cato helped others escape, then took his own life rather than accept Caesar's pardon. Ancient sources say he read Plato's Phaedo, on the soul, beforehand. His refusal denied Caesar a public act of clemency.",
+    "text": "At Utica, he chose death over Caesar's mercy",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what story people will tell about how you handled a hard project, and act this week in a way that story would honour.",
+    "meaning": "Cicero wrote a eulogy, Caesar answered with an attack, and the argument over Cato's memory raged on. Later writers such as Lucan and Plutarch made him the emblem of republican liberty against one-man rule.",
+    "text": "Dead, Cato became more powerful as a symbol",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose a role model for how you want to handle pressure, and reread one account of how they acted when stakes were highest.",
+    "meaning": "Joseph Addison's 1713 play Cato was hugely popular in colonial America, and George Washington had it performed for his troops at Valley Forge. The authors trace how Cato's example shaped the founders' language of virtue and resistance.",
+    "text": "America's founders embraced Cato as a model of liberty",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f1a",
+  "createdAt": 1796255601506,
+  "library": "history",
+  "order": 286,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Rome's Last Citizen"
  }
 ]
