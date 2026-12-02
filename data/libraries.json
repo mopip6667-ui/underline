@@ -11,16 +11,16 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "Philip Fisher",
-       "t": "Common Stocks and Uncommon Profits"
-      },
-      {
        "a": "John C. Bogle",
        "t": "The Little Book of Common Sense Investing"
       },
       {
-       "t": "The Essays of Warren Buffett",
-       "a": "Warren Buffett & Lawrence Cunningham"
+       "a": "Warren Buffett & Lawrence Cunningham",
+       "t": "The Essays of Warren Buffett"
+      },
+      {
+       "t": "The Warren Buffett Way",
+       "a": "Robert G. Hagstrom"
       }
      ]
     },
@@ -33,12 +33,12 @@
        "t": "The Thinking Machine"
       },
       {
-       "a": "Tae Kim",
-       "t": "The Nvidia Way"
-      },
-      {
        "a": "Dana Mattioli",
        "t": "The Everything War"
+      },
+      {
+       "t": "Super Pumped",
+       "a": "Mike Isaac"
       }
      ]
     },
@@ -47,16 +47,16 @@
      "name": "Industrials",
      "suggest": [
       {
-       "a": "Taiichi Ohno",
-       "t": "Toyota Production System"
-      },
-      {
        "a": "Beth Macy",
        "t": "Factory Man"
       },
       {
        "a": "David Gelles",
        "t": "The Man Who Broke Capitalism"
+      },
+      {
+       "t": "American Icon",
+       "a": "Bryce G. Hoffman"
       }
      ]
     },
@@ -69,12 +69,8 @@
        "t": "Skygods"
       },
       {
-       "a": "Clive Irving",
-       "t": "Wide-Body"
-      },
-      {
-       "t": "Empires of the Sky",
-       "a": "Alastair Gordon"
+       "a": "Alastair Gordon",
+       "t": "Empires of the Sky"
       }
      ]
     },
@@ -83,16 +79,16 @@
      "name": "Materials & Energy",
      "suggest": [
       {
-       "a": "David S. Abraham",
-       "t": "The Elements of Power"
-      },
-      {
        "a": "Ernest Scheyder",
        "t": "The War Below"
       },
       {
        "a": "Morgan Downey",
        "t": "Oil 101"
+      },
+      {
+       "t": "The New Map",
+       "a": "Daniel Yergin"
       }
      ]
     },
@@ -105,12 +101,8 @@
        "t": "Confessions of a Real Estate Entrepreneur"
       },
       {
-       "a": "Conor Dougherty",
-       "t": "Golden Gates"
-      },
-      {
-       "t": "The Big Score",
-       "a": "Michael Gross"
+       "a": "Michael Gross",
+       "t": "The Big Score"
       }
      ]
     },
@@ -123,12 +115,12 @@
        "t": "The Partnership"
       },
       {
-       "a": "Christopher Leonard",
-       "t": "The Lords of Easy Money"
+       "a": "James B. Stewart",
+       "t": "Den of Thieves"
       },
       {
-       "t": "Den of Thieves",
-       "a": "James B. Stewart"
+       "t": "The Bankers' New Clothes",
+       "a": "Anat Admati & Martin Hellwig"
       }
      ]
     },
@@ -145,8 +137,8 @@
        "t": "The Cola Wars"
       },
       {
-       "t": "The Snowball",
-       "a": "Alice Schroeder"
+       "t": "Dream Big",
+       "a": "Cristiane Correa"
       }
      ]
     },
@@ -163,8 +155,8 @@
        "t": "Redefining Health Care"
       },
       {
-       "t": "Bad Blood",
-       "a": "John Carreyrou"
+       "t": "Catastrophic Care",
+       "a": "David Goldhill"
       }
      ]
     },
@@ -173,15 +165,15 @@
      "name": "Macro & Markets",
      "suggest": [
       {
-       "a": "George Soros",
-       "t": "The Alchemy of Finance"
-      },
-      {
        "a": "Edward Chancellor",
        "t": "The Price of Time"
       },
       {
-       "t": "The Changing World Order",
+       "a": "Ray Dalio",
+       "t": "The Changing World Order"
+      },
+      {
+       "t": "Principles for Navigating Big Debt Crises",
        "a": "Ray Dalio"
       }
      ]
@@ -203,12 +195,12 @@
        "t": "The Structure of Scientific Revolutions"
       },
       {
-       "a": "James D. Watson",
-       "t": "The Double Helix"
+       "a": "Richard Rhodes",
+       "t": "The Making of the Atomic Bomb"
       },
       {
-       "t": "The Making of the Atomic Bomb",
-       "a": "Richard Rhodes"
+       "t": "The Code Breaker",
+       "a": "Walter Isaacson"
       }
      ]
     },
@@ -217,16 +209,16 @@
      "name": "Islamic Golden Age",
      "suggest": [
       {
-       "a": "Ehsan Masood",
-       "t": "Science and Islam: A History"
-      },
-      {
        "a": "Seyyed Hossein Nasr",
        "t": "Science and Civilization in Islam"
       },
       {
        "a": "Dimitri Gutas",
        "t": "Greek Thought, Arabic Culture"
+      },
+      {
+       "t": "Islamic Technology: An Illustrated History",
+       "a": "Ahmad Y. al-Hassan & Donald R. Hill"
       }
      ]
     },
@@ -243,8 +235,8 @@
        "t": "The Song of the Cell"
       },
       {
-       "t": "Your Inner Fish",
-       "a": "Neil Shubin"
+       "a": "Neil Shubin",
+       "t": "Your Inner Fish"
       }
      ]
     }
@@ -265,12 +257,12 @@
        "t": "Dynasty"
       },
       {
-       "a": "Mike Duncan",
-       "t": "The Storm Before the Storm"
+       "a": "Rob Goodman & Jimmy Soni",
+       "t": "Rome's Last Citizen"
       },
       {
-       "t": "Rome's Last Citizen",
-       "a": "Rob Goodman & Jimmy Soni"
+       "t": "Pax",
+       "a": "Tom Holland"
       }
      ]
     },
@@ -287,8 +279,8 @@
        "t": "Lords of the Horizons"
       },
       {
-       "a": "Marshall G. S. Hodgson",
-       "t": "The Venture of Islam"
+       "t": "When Baghdad Ruled the Muslim World",
+       "a": "Hugh Kennedy"
       }
      ]
     },
@@ -305,8 +297,8 @@
        "t": "Scipio Africanus: Greater Than Napoleon"
       },
       {
-       "t": "Napoleon's Wars",
-       "a": "Charles Esdaile"
+       "a": "Charles Esdaile",
+       "t": "Napoleon's Wars"
       }
      ]
     },
@@ -315,16 +307,16 @@
      "name": "The Warrior's Way",
      "suggest": [
       {
-       "a": "Steven Pressfield",
-       "t": "Gates of Fire"
-      },
-      {
        "a": "Daidoji Yuzan",
        "t": "Code of the Samurai"
       },
       {
-       "t": "Musashi",
-       "a": "Eiji Yoshikawa"
+       "a": "Eiji Yoshikawa",
+       "t": "Musashi"
+      },
+      {
+       "t": "The Unfettered Mind",
+       "a": "Takuan Soho"
       }
      ]
     }
@@ -343,16 +335,16 @@
       {
        "a": "Homer",
        "free": true,
-       "t": "The Odyssey"
-      },
-      {
-       "a": "Homer",
-       "free": true,
        "t": "The Iliad"
       },
       {
-       "t": "The Last Days of Socrates",
        "a": "Plato",
+       "free": true,
+       "t": "The Last Days of Socrates"
+      },
+      {
+       "t": "Lives of the Eminent Philosophers",
+       "a": "Diogenes Laertius",
        "free": true
       }
      ]
@@ -370,9 +362,8 @@
        "t": "Lives of the Stoics"
       },
       {
-       "t": "On Anger",
-       "a": "Seneca",
-       "free": true
+       "t": "A Guide to the Good Life",
+       "a": "William B. Irvine"
       }
      ]
     },
@@ -391,8 +382,8 @@
        "t": "Thus Spoke Zarathustra"
       },
       {
-       "t": "Leviathan",
-       "a": "Thomas Hobbes",
+       "t": "The Consolation of Philosophy",
+       "a": "Boethius",
        "free": true
       }
      ]
@@ -418,8 +409,8 @@
        "t": "Scarcity"
       },
       {
-       "t": "The Undoing Project",
-       "a": "Michael Lewis"
+       "t": "Behave",
+       "a": "Robert M. Sapolsky"
       }
      ]
     },
@@ -436,8 +427,8 @@
        "t": "The Failure of Risk Management"
       },
       {
-       "t": "Skin in the Game",
-       "a": "Nassim Nicholas Taleb"
+       "t": "The Drunkard's Walk",
+       "a": "Leonard Mlodinow"
       }
      ]
     },
@@ -454,8 +445,8 @@
        "t": "Think Again"
       },
       {
-       "t": "How Minds Change",
-       "a": "David McRaney"
+       "a": "David McRaney",
+       "t": "How Minds Change"
       }
      ]
     }
@@ -480,8 +471,8 @@
        "t": "The Art of Strategy"
       },
       {
-       "t": "The Strategy of Conflict",
-       "a": "Thomas Schelling"
+       "t": "Strategy Rules",
+       "a": "David B. Yoffie & Michael A. Cusumano"
       }
      ]
     },
@@ -490,16 +481,16 @@
      "name": "Founders & Operators",
      "suggest": [
       {
-       "a": "Frank Slootman",
-       "t": "Amp It Up"
+       "a": "Jimmy Soni",
+       "t": "The Founders"
       },
       {
-       "t": "The Founders",
-       "a": "Jimmy Soni"
+       "a": "Nick Bilton",
+       "t": "Hatching Twitter"
       },
       {
-       "t": "Hatching Twitter",
-       "a": "Nick Bilton"
+       "t": "Measure What Matters",
+       "a": "John Doerr"
       }
      ]
     }
@@ -524,8 +515,8 @@
        "t": "Make Time"
       },
       {
-       "t": "The 7 Habits of Highly Effective People",
-       "a": "Stephen R. Covey"
+       "t": "Willpower",
+       "a": "Roy F. Baumeister & John Tierney"
       }
      ]
     },
@@ -542,8 +533,8 @@
        "t": "Hyperfocus"
       },
       {
-       "t": "Stolen Focus",
-       "a": "Johann Hari"
+       "t": "Getting Things Done",
+       "a": "David Allen"
       }
      ]
     }
