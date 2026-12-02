@@ -1358,5 +1358,90 @@
     "apply": "This week, ask where your team's rewards flow; spread credit and upside to those who actually create the value."
    }
   ]
+ },
+ {
+  "id": "willpower-2026120216",
+  "title": "Willpower",
+  "author": "Roy F. Baumeister & John Tierney",
+  "color": "#14393f",
+  "library": "work",
+  "shelf": "habits",
+  "order": 284,
+  "source": "hourly",
+  "createdAt": 1796248423493,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Willpower is a real, limited supply of energy.",
+    "meaning": "Baumeister and Tierney argue self-control draws on one shared reserve that runs down with use. Resisting a snack, holding your temper and pushing through dull work all drain the same tank. Note: later large replication attempts of this 'ego depletion' effect have been mixed.",
+    "apply": "List the three hardest self-control demands of your week and stop stacking them on the same afternoon."
+   },
+   {
+    "type": "idea",
+    "text": "Resisting cookies left people quitting puzzles sooner.",
+    "meaning": "In the famous radish experiment, students who had to eat radishes while warm cookies sat nearby gave up on an unsolvable puzzle faster than those allowed the cookies. The authors use it to show that self-control spent on one thing leaves less for the next.",
+    "apply": "Do your most demanding focused task before the meetings and temptations of the day start chipping away."
+   },
+   {
+    "type": "idea",
+    "text": "Every decision you make taxes the same reserve.",
+    "meaning": "Choosing is tiring. The book links willpower to decision fatigue: after many choices people either default to the easy option or decide impulsively. Shopping, planning and negotiating all wear you down even when nothing feels hard.",
+    "apply": "Cut trivial choices this week: fix your lunch, outfit and meeting slots in advance so judgment is saved for real calls."
+   },
+   {
+    "type": "idea",
+    "text": "Tired judges granted fewer paroles before their breaks.",
+    "meaning": "The authors cite an Israeli study where favourable parole rulings fell sharply as a session wore on and jumped back after a food break. Their point: even experts drift toward the safe default when depleted. Researchers have debated how much case ordering explains.",
+    "apply": "Schedule investment committee votes, hiring calls or big approvals early, or right after a break, not at 5 p.m."
+   },
+   {
+    "type": "idea",
+    "text": "Your brain's fuel gauge runs on food.",
+    "meaning": "The book reports experiments linking self-control to blood glucose: depleted people did better after a sugary drink. The glucose mechanism is now heavily disputed, but the practical lesson stands: don't make important choices hungry.",
+    "apply": "Eat before high-stakes negotiations or reviews and keep a proper snack at your desk instead of running on empty."
+   },
+   {
+    "type": "idea",
+    "text": "Self-control is a muscle that strengthens with training.",
+    "meaning": "Small daily exercises, like improving posture, using your non-dominant hand or avoiding certain words, made people better at self-control on unrelated tasks. The gain comes from practice in overriding impulses, not from the specific drill.",
+    "apply": "Pick one tiny rule to keep for two weeks, such as no phone in the first hour at work, and track it daily."
+   },
+   {
+    "type": "idea",
+    "text": "You can't control what you don't monitor.",
+    "meaning": "Self-control works best when you track the behaviour you want to change. The authors see monitoring as one of the most powerful tools: people who weigh themselves, log spending or count drafts change faster than those relying on good intentions.",
+    "apply": "Start a simple log of one metric you care about, hours of deep work or daily spending, and review it every Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Make a plan and unfinished tasks stop nagging you.",
+    "meaning": "Undone tasks keep intruding on your thoughts. Baumeister's lab found that simply making a specific plan for a task quieted those intrusions, even before doing it. The book ties this to David Allen's Getting Things Done approach of writing down every next action.",
+    "apply": "Write every open loop on one list tonight, with a concrete next step beside each, then let your mind off the hook."
+   },
+   {
+    "type": "idea",
+    "text": "Strong-willed people mostly avoid temptation, not resist it.",
+    "meaning": "Surprisingly, people high in self-control report fewer battles with temptation. They arrange their lives so they rarely need willpower, building routines and habits that run automatically. Self-control is used to set up good habits, then saved.",
+    "apply": "Remove one recurring temptation from your environment, such as notifications or snacks in sight, rather than planning to resist it."
+   },
+   {
+    "type": "idea",
+    "text": "Bind yourself in advance, like Odysseus at the mast.",
+    "meaning": "Precommitment means locking in a choice while you are calm so a weaker future self can't undo it. Odysseus had himself tied up to hear the Sirens safely. Modern versions include automatic savings plans and deadlines with real penalties.",
+    "apply": "Automate one good decision this week: a recurring investment transfer, a blocked focus calendar or a public deadline."
+   },
+   {
+    "type": "idea",
+    "text": "One slip triggers the 'what-the-hell' effect.",
+    "meaning": "Dieters who believe they've blown their diet often binge, reasoning the day is ruined anyway. Rigid all-or-nothing rules make a single lapse the start of a collapse. Treating a slip as a blip keeps it small.",
+    "apply": "When you break a goal this week, write down what happened and restart at the next meal, task or trade, not next Monday."
+   },
+   {
+    "type": "idea",
+    "text": "'Later, not never' tames cravings better than 'no'.",
+    "meaning": "In experiments, people told they could have a treat later ate less than those who flatly denied themselves. Postponing a desire calms it, while forbidding it makes it louder. The authors suggest deferring rather than banning.",
+    "apply": "When tempted to check markets, email or snacks, tell yourself 'at 3 p.m.' and note whether the urge fades by then."
+   }
+  ]
  }
 ]
