@@ -1886,5 +1886,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Leviathan"
+ },
+ {
+  "id": "the-snowball-2026120122",
+  "author": "Alice Schroeder",
+  "cards": [
+   {
+    "apply": "Pull up your own portfolio or 401(k) and check whether fees, taxes or frequent trading are cutting your hill short.",
+    "meaning": "The title comes from Buffett's picture of wealth as a snowball rolling downhill. Good returns are the wet snow; time is the hill. Starting early and never interrupting the roll matters more than any single brilliant year.",
+    "text": "Compounding needs wet snow and a really long hill",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big call, write down the standard you'd judge it by if nobody ever found out the result.",
+    "meaning": "Schroeder makes this the book's thread: Buffett judges himself by his own standards, not by what others applaud. It let him ignore fashion when the crowd paid more for being liked than for being right.",
+    "text": "Live by an inner scorecard, not an outer one",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one small recurring expense and redirect it to an automatic investment this week.",
+    "meaning": "Long before Wall Street, young Warren sold gum, Coca-Cola and magazines, ran paper routes and placed pinball machines in barbershops. He saved obsessively, because every dollar was seed for the snowball.",
+    "text": "The boy was already a business",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one holding as if you didn't own it. Would you buy it today at this price? Act on that, not on your cost basis.",
+    "meaning": "At 11 he bought Cities Service preferred, watched it fall, then sold for a tiny gain once it recovered. It soon soared. He drew lessons he kept for life: don't fixate on your purchase price, and don't let short-term moves rush you.",
+    "text": "His first stock taught him not to anchor",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one thinker whose work most shapes your field and read their primary text, not a summary.",
+    "meaning": "After reading The Intelligent Investor, Buffett enrolled at Columbia to study under Benjamin Graham and pestered him until Graham hired him. Graham's margin of safety became the bedrock of everything that followed.",
+    "text": "Find your teacher, then go to the source",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen for one stock trading below net current assets and note why the market might be right to hate it.",
+    "meaning": "Buffett's early style was pure Graham: buy dull, cheap stocks trading below their liquid assets, take the last puff of value and move on. It worked well at small scale but tied capital to mediocre businesses.",
+    "text": "Cigar butts: one free puff left",
+    "type": "idea"
+   },
+   {
+    "apply": "For a company you follow, test pricing power: how did margins hold the last time it raised prices?",
+    "meaning": "Munger argued it was better to buy a wonderful business at a fair price than a fair business at a wonderful price. The 1972 purchase of See's Candies, with its pricing power, marked Buffett's shift.",
+    "text": "Charlie Munger pushed him toward great businesses",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one decision you're defending mainly because of pride or a grudge, and price what it is really costing you.",
+    "meaning": "Buffett took control of the failing textile mill after its boss tried to shave a tender offer below what they had discussed. He later called it a costly mistake: years of capital poured into a dying industry.",
+    "text": "He bought Berkshire partly out of spite",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one piece of field research on a business you own: visit a store, call support or ask actual customers.",
+    "meaning": "During American Express's salad-oil scandal, Buffett watched Omaha diners and shops to see if customers still used AmEx cards. They did. He concluded the franchise was intact and put a large share of the partnership into it.",
+    "text": "Check the restaurants, not just the reports",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the conditions under which you would stop or step back from a strategy, before you're tempted.",
+    "meaning": "In 1969, finding the market too speculative, Buffett wound up his hugely successful partnership rather than lower his standards. He told partners plainly that he couldn't find opportunities that met his tests.",
+    "text": "Quit when you can no longer find bargains",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of a gray-area choice this week: would I be comfortable seeing it on tomorrow's front page?",
+    "meaning": "As interim chairman during Salomon's 1991 Treasury bond scandal, Buffett told staff he'd understand losing money for the firm but be ruthless about losing any reputation. Candour with regulators helped save the bank.",
+    "text": "Reputation is the asset you can't buy back",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one evening this week fully offline for the people you'd most regret neglecting.",
+    "meaning": "Schroeder does not airbrush the cost: Buffett's single-minded absorption in work strained his marriage and family life, and his wife Susie often carried the emotional load. The book is as much warning as tribute.",
+    "text": "Focus has a price, often paid at home",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2a10",
+  "createdAt": 1796183617166,
+  "library": "finance",
+  "order": 266,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "The Snowball"
  }
 ]
