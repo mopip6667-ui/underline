@@ -933,5 +933,90 @@
   "shelf": "islamic-science",
   "source": "hourly",
   "title": "Greek Thought, Arabic Culture"
+ },
+ {
+  "id": "super-pumped-2026120211",
+  "author": "Mike Isaac",
+  "cards": [
+   {
+    "apply": "Look at a past setback on your team and ask what reflex it left behind. Decide whether that reflex still helps or now hurts.",
+    "meaning": "Before Uber, Travis Kalanick co-founded Scour, a file-sharing service sued into bankruptcy by media companies, then spent years keeping Red Swoosh alive until Akamai bought it. Isaac argues those scars made him combative and convinced that persistence beats rules.",
+    "text": "Kalanick's early startups taught him to fight, not fold",
+    "type": "idea"
+   },
+   {
+    "apply": "When you value a company, separate the product it started with from the market it grew into. Ask which version the price assumes.",
+    "meaning": "Garrett Camp's original UberCab idea was a way to summon black cars in San Francisco with a tap. Only later did cheaper UberX turn it into a mass-market rival to taxis and a global platform.",
+    "text": "Uber began as a luxury black-car app, not a taxi killer",
+    "type": "idea"
+   },
+   {
+    "apply": "Reread your team's stated values and ask how the most aggressive person would interpret each one. Clarify any that could excuse harm.",
+    "meaning": "Kalanick wrote 14 company values, including 'Always Be Hustlin'', 'Toe-Stepping' and 'Super Pumped'. Isaac shows how slogans meant to reward drive were read by some managers as permission to cut corners and ignore complaints.",
+    "text": "Culture values can become licence for bad behaviour",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who your customers are and whether they would speak up for you. A product people rely on is a form of political leverage.",
+    "meaning": "Uber often entered cities before getting permission, then rallied riders to pressure officials. In New York in 2015 it added a 'de Blasio' mode to its app to protest a proposed cap, and the city backed down.",
+    "text": "Launch first, then let customers fight the regulators",
+    "type": "idea"
+   },
+   {
+    "apply": "For any marketplace you analyse, estimate what unit economics look like once incentives stop. Growth bought with subsidies is not yet proof of demand.",
+    "meaning": "Uber paid heavily for both sides of the market, with driver bonuses and cheap fares, to win cities. Isaac describes losses running into the billions as investors kept funding the race for scale.",
+    "text": "Subsidies bought growth but burned billions",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of any clever workaround: would we be comfortable reading about it on a front page? If not, stop and escalate.",
+    "meaning": "Uber built a tool that identified likely regulators and police and showed them a fake version of the app so they couldn't hail cars. Isaac reported it in The New York Times in 2017, and it became one of the company's biggest scandals.",
+    "text": "Greyball let Uber hide from the officials watching it",
+    "type": "idea"
+   },
+   {
+    "apply": "Before entering a market against an entrenched local leader, write down the exit you would accept. Knowing it early saves capital later.",
+    "meaning": "Kalanick said Uber was losing over $1 billion a year fighting Didi Chuxing for Chinese riders. In 2016 it gave up and sold Uber China to Didi in exchange for a stake in the combined company.",
+    "text": "Uber poured money into China, then sold to its rival",
+    "type": "idea"
+   },
+   {
+    "apply": "Check that your team has a reporting path that bypasses a direct manager. Make sure people know it exists and that it works.",
+    "meaning": "In February 2017 former engineer Susan Fowler described sexual harassment and an HR team that protected a high performer. Her post triggered an investigation led by Eric Holder and a wave of firings.",
+    "text": "One engineer's blog post broke the culture open",
+    "type": "idea"
+   },
+   {
+    "apply": "Behave in every heated moment as if it were recorded. Pause before replying when you feel defensive this week.",
+    "meaning": "A dashcam video of Kalanick arguing with an Uber driver over falling fares spread widely in 2017. He apologised and said he needed leadership help, but the clip summed up the image of a company indifferent to drivers.",
+    "text": "Leaders get judged by their worst caught moment",
+    "type": "idea"
+   },
+   {
+    "apply": "When hiring senior people from competitors, ask legal to review what they bring. Talent should come without the old employer's files.",
+    "meaning": "Uber bought Otto, the self-driving truck startup founded by ex-Google engineer Anthony Levandowski. Waymo sued, alleging stolen trade secrets, and Uber settled in 2018 by giving Waymo equity worth about $245 million.",
+    "text": "Hiring from a rival can import a lawsuit",
+    "type": "idea"
+   },
+   {
+    "apply": "When one problem hits, fix the underlying pattern, not just the headline. Reputation damage compounds like interest.",
+    "meaning": "In early 2017 Uber faced the #DeleteUber boycott, the Fowler post, Greyball and the Waymo suit almost at once. Isaac shows how each crisis made the next harder to survive, as staff and riders lost patience.",
+    "text": "A scandal-hit year made #DeleteUber stick",
+    "type": "idea"
+   },
+   {
+    "apply": "In any investment, read the governance terms as closely as the growth story. Ask who can replace the CEO, and how.",
+    "meaning": "In June 2017 investors led by Benchmark delivered a letter demanding Kalanick resign, and he did. Dara Khosrowshahi became CEO that summer. Isaac's lesson is that founder-friendly control can delay a reckoning but rarely prevents it.",
+    "text": "Investors who backed the founder finally forced him out",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1f45",
+  "createdAt": 1796230421914,
+  "library": "finance",
+  "order": 279,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Super Pumped"
  }
 ]
