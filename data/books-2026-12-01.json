@@ -1631,5 +1631,90 @@
     "apply": "If you are waiting for a stock you like to fall a little further, decide this week whether the long-term case justifies buying now."
    }
   ]
+ },
+ {
+  "id": "the-alchemy-of-finance-2026120119",
+  "author": "George Soros",
+  "cards": [
+   {
+    "apply": "Pick one holding and ask how its own share price or credit rating is changing its business, not just measuring it.",
+    "meaning": "Soros calls this reflexivity: participants' views move prices, and prices feed back into the fundamentals they supposedly reflect. A soaring share price lets a company raise cheap capital and buy growth, which seems to justify the price.",
+    "text": "Markets don't just reflect reality, they help shape it",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the one assumption your current investment thesis depends on most, and how you'd know it was wrong.",
+    "meaning": "Drawing on his teacher Karl Popper, Soros argues that thinking participants are part of the situation they are trying to judge, so their understanding is always imperfect. Fallibility is the normal state, not an exception.",
+    "text": "Nobody inside a market can fully understand it",
+    "type": "idea"
+   },
+   {
+    "apply": "When a model says a price 'should' revert, ask what self-reinforcing force could keep it moving the other way.",
+    "meaning": "Classical economics treats markets as tending toward balance. Soros says that view hides what matters: prices can run far from equilibrium for long stretches, and those are the periods where fortunes are made and lost.",
+    "text": "Equilibrium is the exception, not the rule",
+    "type": "idea"
+   },
+   {
+    "apply": "For any hot sector you follow, separate the real trend from the story the market tells about it. Note each in one line.",
+    "meaning": "In Soros's model a boom starts with a genuine underlying trend. A prevailing bias then reinforces it, and the rising prices seem to confirm the bias. Neither ingredient alone produces the extremes.",
+    "text": "A bubble needs a real trend and a misconception",
+    "type": "idea"
+   },
+   {
+    "apply": "Place one crowded trade you know on Soros's sequence. If it is past the 'moment of truth', review your exposure.",
+    "meaning": "Soros sketches the stages: an unrecognised trend, a self-reinforcing acceleration, tests that the trend survives, growing distance between belief and reality, a moment of truth, then a crossover into an accelerating collapse.",
+    "text": "Boom-bust sequences follow a recognisable path",
+    "type": "idea"
+   },
+   {
+    "apply": "In equity research, check how much of a company's EPS growth comes from acquisitions paid in its own shares.",
+    "meaning": "Companies with high share multiples bought slower businesses with stock, which lifted earnings per share and seemed to prove the high multiple. The boom lasted only while acquisitions kept coming, then unwound.",
+    "text": "Conglomerates of the 1960s fed on their own stock",
+    "type": "idea"
+   },
+   {
+    "apply": "On a real estate or credit deal this week, ask what the collateral would be worth if lenders became cautious.",
+    "meaning": "Credit is reflexive: eager lenders push up the value of collateral, which makes borrowers look safer and invites more lending. Soros uses the international debt build-up of the 1970s and its 1980s crisis as his example.",
+    "text": "Lending booms inflate the collateral behind them",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how much of an overseas holding's return came from currency moves, and decide if you're comfortable with that bet.",
+    "meaning": "Soros describes Reagan's 'imperial circle': a budget deficit and high interest rates drew foreign capital, strengthening the dollar and funding the deficit. The loop held for years before it reversed.",
+    "text": "Floating currencies can trend far from fundamentals",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short decision journal this week: before each call, write your reasoning and expected outcome.",
+    "meaning": "Starting in August 1985, Soros recorded his views and positions as he traded, including his large bets around the Plaza Accord. He called it a real-time experiment, exposing his reasoning before outcomes were known.",
+    "text": "The centrepiece is a live trading diary",
+    "type": "idea"
+   },
+   {
+    "apply": "Phrase your next recommendation as a testable hypothesis with a clear sign that would make you exit.",
+    "meaning": "Soros describes forming a thesis about how a reflexive process will unfold, betting on it, and letting the market test it. If events contradict the thesis, the position should change with it.",
+    "text": "Treat every position as a hypothesis to test",
+    "type": "idea"
+   },
+   {
+    "apply": "When a policy change hits your sector, ask how participants will adapt to it, not only what it says.",
+    "meaning": "Soros concludes that financial markets do not correct themselves reliably, so some oversight is needed. But regulators are participants with biases of their own, so their rules can feed the next imbalance.",
+    "text": "Markets are unstable, and regulators are fallible too",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one losing call from this year and write what the earliest warning sign was.",
+    "meaning": "Because fallibility is universal, Soros puts the advantage in recognising errors quickly rather than in being right. Admitting a mistake becomes a source of strength instead of embarrassment.",
+    "text": "Your edge is spotting your own mistakes early",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3a2e",
+  "createdAt": 1796172773396,
+  "library": "finance",
+  "order": 263,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Alchemy of Finance"
  }
 ]
