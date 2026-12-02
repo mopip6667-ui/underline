@@ -20,7 +20,8 @@
   "the-analects-2026112919": "the-analects.json",
   "symposium-2026113009": "symposium.json",
   "the-history-of-the-decline-and-fall-of-the-roman-empire-2026113014": "decline-and-fall.json",
-  "beyond-good-and-evil-2026113020": "beyond-good-and-evil.json"
+  "beyond-good-and-evil-2026113020": "beyond-good-and-evil.json",
+  "on-anger-2026120120": "on-anger.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -47,7 +48,8 @@
   "historyofthepeloponnesianwar": "peloponnesian-war.json",
   "symposium": "symposium.json",
   "historyofthedeclineandfalloftheromanempire": "decline-and-fall.json",
-  "beyondgoodandevil": "beyond-good-and-evil.json"
+  "beyondgoodandevil": "beyond-good-and-evil.json",
+  "onanger": "on-anger.json"
  },
  "meta": {
   "apology.json": {
@@ -174,6 +176,11 @@
    "title": "Beyond Good and Evil",
    "author": "Friedrich Nietzsche",
    "chapters": 11
+  },
+  "on-anger.json": {
+   "title": "On Anger",
+   "author": "Seneca",
+   "chapters": 3
   }
  }
 }

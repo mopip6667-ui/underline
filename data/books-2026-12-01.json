@@ -1716,5 +1716,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Alchemy of Finance"
+ },
+ {
+  "id": "on-anger-2026120120",
+  "title": "On Anger",
+  "author": "Seneca",
+  "color": "#14363f",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 264,
+  "source": "hourly",
+  "createdAt": 1796176429934,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Anger is a short madness",
+    "meaning": "Seneca opens by agreeing with the wise men who called anger a brief insanity: it ignores reason and advice, forgets decorum and kinship, and flares over trivial causes. Seeing it this way strips anger of the dignity it likes to claim.",
+    "apply": "Next time you feel heated in a meeting, label it silently: 'temporary madness'. Make no decision until the label stops fitting."
+   },
+   {
+    "type": "idea",
+    "text": "The first jolt is involuntary; staying angry is a choice",
+    "meaning": "Book II separates the first stirring, which the mind cannot prevent, from anger proper, which needs the mind's approval. Anger only takes hold once you judge you were wronged and decide revenge is due.",
+    "apply": "When an email stings, notice the jolt, then ask: 'Am I agreeing that this deserves revenge?' Reply only after you've answered."
+   },
+   {
+    "type": "idea",
+    "text": "Reason does anger's job better",
+    "meaning": "Anger claims it is needed to punish and correct, but Seneca says reason achieves both more justly. He cites Fabius, who saved Rome from Hannibal by knowing how to delay, something angry men cannot do.",
+    "apply": "Handle one underperforming deal, team member or vendor this week with a calm written plan instead of a heated call."
+   },
+   {
+    "type": "idea",
+    "text": "If anger helps you fight, so does being drunk",
+    "meaning": "Seneca answers the claim that anger fuels courage: by that logic drunkenness is good too, since it makes men daring. Something being useful in a moment doesn't make it a virtue worth keeping.",
+    "apply": "Drop one 'productive anger' habit, like fired-up emails or shouting to motivate, and test whether calm firmness works as well."
+   },
+   {
+    "type": "idea",
+    "text": "We get angry before we've formed an opinion",
+    "meaning": "Seneca warns against lending our ears to slander: people readily believe what they least want to hear, and become angry before forming a judgment. Most anger rests on information nobody checked.",
+    "apply": "Before reacting to a second-hand complaint about a colleague, get the facts from the source first."
+   },
+   {
+    "type": "quote",
+    "text": "The greatest remedy for anger is delay",
+    "meaning": "Seneca asks anger for one concession: wait. Delay is not about pardoning the offence but judging it properly. Once the first heat fades, the mind can see whether the wrong is real and what it deserves.",
+    "apply": "Adopt a 24-hour rule for any angry reply or decision about money, people or a position. Draft it, then send it tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "See what anger does to your face",
+    "meaning": "Seneca reports that some angry people were cured by catching sight of themselves in a mirror, shocked at how changed they looked. And the face, he adds, shows only a small part of the inner ugliness.",
+    "apply": "After a tense call, notice your jaw, shoulders and voice. Use those physical cues as an early warning next time."
+   },
+   {
+    "type": "quote",
+    "text": "A large part of mankind manufacture their own grievances either by entertaining unfounded suspicions or by exaggerating trifles.",
+    "meaning": "In Book III Seneca argues that much of what angers us is self-made: we imagine bad intent or inflate small slights. The insult often exists mainly in our interpretation.",
+    "apply": "List this week's irritations and mark which rest on assumed motives. Ask one person what they actually meant."
+   },
+   {
+    "type": "idea",
+    "text": "Put yourself in the other person's place",
+    "meaning": "Seneca says an inflated sense of our own importance makes us quick to anger: we readily do to others what we can't bear done to us. Swapping places punctures that double standard.",
+    "apply": "Before criticising someone's late or sloppy work, recall the last time you missed a deadline and how you wanted to be treated."
+   },
+   {
+    "type": "idea",
+    "text": "Ask friends for candour when you can least bear it",
+    "meaning": "Seneca advises begging our closest friends to speak freely precisely when we are angry and never to humour us then. Flatterers feed rage; honest friends cool it.",
+    "apply": "Name one trusted colleague who can tell you 'you're heated, wait' before big negotiations or reviews, and give them permission now."
+   },
+   {
+    "type": "quote",
+    "text": "What bad habit of yours have you cured today?",
+    "meaning": "Seneca describes the philosopher Sextius questioning himself each night, and says he does the same, reviewing his whole day. Anger softens when it knows it must face a daily judge.",
+    "apply": "Spend five minutes tonight reviewing where you lost your temper or nearly did, and what you'll do differently tomorrow."
+   },
+   {
+    "type": "quote",
+    "text": "We are bad men, living among bad men: there is only one thing which can afford us peace, and that is to agree to forgive one another.",
+    "meaning": "Seneca's closing argument is humility: nobody is blameless, so demanding perfection from others is absurd. Mutual forgiveness is the only lasting route to peace, and life is too short to waste on rage.",
+    "apply": "Pick one lingering grudge at work and let it go explicitly: a short message, a coffee, or simply dropping it from conversation."
+   }
+  ]
  }
 ]
