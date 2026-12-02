@@ -763,5 +763,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "American Icon"
+ },
+ {
+  "id": "the-unfettered-mind-2026120209",
+  "title": "The Unfettered Mind",
+  "author": "Takuan Sōhō",
+  "color": "#22344a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 277,
+  "source": "hourly",
+  "createdAt": 1796223195275,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A swordsman loses when his mind stops on one thing",
+    "meaning": "Takuan, a Zen monk writing to the sword master Yagyu Munenori, calls this the affliction of the abiding place. Fix your attention on the opponent's blade, your own sword or even your plan, and your mind freezes there while the real threat arrives elsewhere.",
+    "apply": "In your next negotiation, notice when you lock onto one number or phrase. Name it to yourself, then widen back to the whole table."
+   },
+   {
+    "type": "idea",
+    "text": "Immovable wisdom means moving freely, not standing still",
+    "meaning": "Takuan's 'immovable' mind is not rigid. It is a mind that never gets stuck, so it can respond to anything in any direction. Stillness at the centre is what lets the body move without hesitation.",
+    "apply": "Before a high-pressure meeting, take one minute to settle your breathing so your attention is steady but not fixed on any single worry."
+   },
+   {
+    "type": "idea",
+    "text": "The thousand-armed Kannon works because no arm grips the mind",
+    "meaning": "Takuan points to the Buddhist image of Kannon with a thousand arms. If the mind stopped on one arm, the other 999 would be useless. Because attention is spread through the whole body, every arm can act.",
+    "apply": "When juggling several workstreams, avoid sinking all your attention into the loudest one. Run a quick sweep of every project each morning."
+   },
+   {
+    "type": "idea",
+    "text": "Leave no gap between the strike and your response",
+    "meaning": "Takuan describes an interval 'not even a hair's breadth' wide, like the spark struck from flint. The point is not speed for its own sake but responding without the pause that comes from deliberating and doubting.",
+    "apply": "Pick one recurring decision you overthink, such as replying to routine emails, and set a rule so you can act the moment it arrives."
+   },
+   {
+    "type": "idea",
+    "text": "Beginners and masters both act without a cluttered mind",
+    "meaning": "A novice swings without technique or self-consciousness. Training fills the mind with rules and worries. Mastery, Takuan says, returns to the beginner's directness, now with skill built in, so the circle closes.",
+    "apply": "Drill one core skill, such as building a model or a pitch, until it is automatic, so in the moment you can focus on the person, not the steps."
+   },
+   {
+    "type": "idea",
+    "text": "Principle and technique are two wheels of one cart",
+    "meaning": "Takuan warns against both extremes. Understanding the principle without practising technique leaves you helpless, and technique without principle leaves you mechanical. Real skill needs both trained together.",
+    "apply": "Pair each concept you study this week with one hands-on exercise, such as rebuilding a valuation from scratch instead of only reading about it."
+   },
+   {
+    "type": "idea",
+    "text": "Let the mind fill the whole body, not one spot",
+    "meaning": "Asked where to put the mind, Takuan says nowhere in particular. Place it in your hand and it is missing from your feet. A mind spread through the whole self is available wherever it is needed.",
+    "apply": "In presentations, stop rehearsing only your opening. Walk through the whole flow so no section catches your attention and leaves the rest weak."
+   },
+   {
+    "type": "idea",
+    "text": "A right mind flows like water, not frozen ice",
+    "meaning": "Takuan contrasts a mind that moves through the body like water with one that has hardened in one place like ice. Ice cannot wash hands or feet; thawed, the same water can go anywhere.",
+    "apply": "When you feel stuck on a problem, change the setting: a walk, a whiteboard or a colleague. Movement often thaws a frozen line of thought."
+   },
+   {
+    "type": "idea",
+    "text": "Seek the lost mind, then learn to release it",
+    "meaning": "Takuan reconciles Mencius, who said to seek the mind that has strayed, with a later teaching to 'lose the mind.' Beginners must gather a wandering mind; the advanced must let go of a mind that grips too tightly.",
+    "apply": "Notice whether your problem today is distraction or overcontrol. If distracted, block time; if overcontrolling, delegate one task fully."
+   },
+   {
+    "type": "idea",
+    "text": "A released mind is freer than a bound one",
+    "meaning": "Takuan's ideal is the 'released mind,' one let go to roam the whole body. A bound mind, tied like a cat on a leash, may be controlled but cannot respond freely.",
+    "apply": "Trust your preparation in one meeting this week: go in without a script and see how much better you listen."
+   },
+   {
+    "type": "idea",
+    "text": "The sword of Taia: a mind nothing can stop",
+    "meaning": "In the essay 'Annals of the Sword Taia,' Takuan uses a legendary Chinese sword as a symbol for the unhindered mind. Someone who has it cannot be cut down, because they are not caught by fear, gain or the opponent's moves.",
+    "apply": "Write down the one fear that most shapes your work decisions right now, and decide one action you would take if it had no hold on you."
+   },
+   {
+    "type": "idea",
+    "text": "Skill in the sword is skill in living",
+    "meaning": "Takuan's letters were written for a sword teacher to the shogun, but his lessons concern any action under pressure. A mind that does not stop serves the official, the merchant or the warrior equally well.",
+    "apply": "Choose one daily routine, like your commute or a workout, and practise full, unfixed attention there as training for higher-stakes moments."
+   }
+  ]
  }
 ]
