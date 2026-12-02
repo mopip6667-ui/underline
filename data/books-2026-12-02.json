@@ -338,5 +338,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Scipio Africanus: Greater Than Napoleon"
+ },
+ {
+  "id": "redefining-health-care-2026120204",
+  "title": "Redefining Health Care",
+  "author": "Michael E. Porter & Elizabeth Olmsted Teisberg",
+  "color": "#3a1d2c",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 272,
+  "source": "hourly",
+  "createdAt": 1796205212423,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Healthcare competes on the wrong things",
+    "meaning": "Porter and Teisberg argue US healthcare has plenty of competition, but it is aimed at shifting costs, bargaining power and restricting choice. That zero-sum game moves money around without making patients healthier.",
+    "apply": "Look at one market you cover and ask: do players win by creating value or by shifting costs onto others?"
+   },
+   {
+    "type": "idea",
+    "text": "Value means health outcomes per dollar spent",
+    "meaning": "The book's central measure is value for patients: the outcomes achieved relative to the total cost of getting them. Cutting cost alone or adding services alone misses the point; only the ratio matters.",
+    "apply": "Define 'value' for your own work this week as an outcome divided by a cost, and track both sides."
+   },
+   {
+    "type": "idea",
+    "text": "Zero-sum competition shifts costs, it doesn't cut them",
+    "meaning": "Insurers, hospitals and employers battle over who pays, through discounts, denials and network limits. Each wins by making another lose, so total system cost keeps rising while quality barely improves.",
+    "apply": "When a company reports margin gains, check whether they came from real efficiency or from pushing costs to suppliers or customers."
+   },
+   {
+    "type": "idea",
+    "text": "Compete at the level of the medical condition",
+    "meaning": "The authors say the right unit of competition is not the hospital, the plan or the procedure but the patient's condition, such as diabetes or a knee injury. That is where value is actually created or destroyed.",
+    "apply": "Break your business or a company you study into the specific customer problems it solves, and judge each one separately."
+   },
+   {
+    "type": "idea",
+    "text": "Judge care over the full cycle, not single visits",
+    "meaning": "A condition is treated across prevention, diagnosis, treatment, rehab and ongoing management. Optimising one step, like a cheap surgery followed by costly complications, can make the whole cycle worse.",
+    "apply": "Map the full lifecycle cost of one product or deal you own, from start to finish, before judging any single step."
+   },
+   {
+    "type": "idea",
+    "text": "Results must be measured and made public",
+    "meaning": "Porter and Teisberg argue providers rarely measure risk-adjusted outcomes, so patients and payers can't reward the best. Publishing results by condition would let excellence win and push weak performers to improve or exit.",
+    "apply": "Pick one result your team rarely measures and start tracking it, even roughly, so good work can become visible."
+   },
+   {
+    "type": "idea",
+    "text": "Experience and scale drive better outcomes",
+    "meaning": "Teams that treat many patients with the same condition learn faster, specialise more and tend to get better results at lower cost. That creates a virtuous circle where volume, skill and value reinforce each other.",
+    "apply": "Identify where your own repetitions are highest and deliberately build deeper expertise there."
+   },
+   {
+    "type": "idea",
+    "text": "Providers should choose what they excel at",
+    "meaning": "Rather than offering every service to everyone, the book urges hospitals and practices to focus on the conditions where they can deliver superior value, and to partner or exit elsewhere.",
+    "apply": "List the services your team offers and flag one where you're average; consider dropping or partnering on it."
+   },
+   {
+    "type": "idea",
+    "text": "Organise care around integrated teams per condition",
+    "meaning": "Instead of separate departments handing patients off, the authors favour teams that bring together the specialists, facilities and follow-up needed for one condition. Integration cuts duplication and gaps in care.",
+    "apply": "Find one handoff between teams that keeps causing delays and propose a single owner for that whole flow."
+   },
+   {
+    "type": "idea",
+    "text": "Health plans should add value, not just deny claims",
+    "meaning": "The book argues insurers should help members find excellent providers, coordinate care and support prevention, instead of profiting from claim denials and narrow networks. Their role shifts from gatekeeper to adviser.",
+    "apply": "When analysing a middleman business, ask what value it adds to both sides beyond controlling access."
+   },
+   {
+    "type": "idea",
+    "text": "Let competition cross regions and borders",
+    "meaning": "Local monopolies and referral habits keep patients near home even when better care is available elsewhere. The authors argue for regional and national competition so top teams can serve more patients.",
+    "apply": "Benchmark one process against the best outside your local market or industry, not just your nearest peers."
+   },
+   {
+    "type": "idea",
+    "text": "Employers and patients must demand value too",
+    "meaning": "Porter and Teisberg say reform can't wait for government alone. Employers can reward plans and providers on outcomes, and patients can ask about results and choose based on evidence rather than habit.",
+    "apply": "Before your next big purchase or vendor choice, ask for evidence of results, not just price and promises."
+   }
+  ]
  }
 ]
