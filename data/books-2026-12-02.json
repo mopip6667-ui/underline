@@ -168,5 +168,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "Your Inner Fish"
+ },
+ {
+  "id": "getting-things-done-2026120202",
+  "title": "Getting Things Done",
+  "author": "David Allen",
+  "color": "#452238",
+  "library": "work",
+  "shelf": "focus",
+  "order": 270,
+  "source": "hourly",
+  "createdAt": 1796198012232,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Open loops quietly drain your attention.",
+    "meaning": "Allen argues that every unfinished commitment kept only in your head becomes an open loop that keeps tugging at you. The stress comes less from how much you have to do than from not trusting that you'll remember it.",
+    "apply": "Do a 15-minute mind sweep: write down every unfinished commitment, work or personal, on paper."
+   },
+   {
+    "type": "idea",
+    "text": "Capture everything in a few trusted inboxes.",
+    "meaning": "Capture is the first of five steps: capture, clarify, organize, reflect, engage. Every input goes into a small number of collection points you empty regularly, so nothing lives only in memory.",
+    "apply": "Cut your inboxes to three at most, for example email, one notes app and one paper tray."
+   },
+   {
+    "type": "idea",
+    "text": "Ask of every item: is it actionable?",
+    "meaning": "Clarifying means deciding what each thing is. If it needs no action, it gets trashed, filed as reference, or parked on a Someday/Maybe list. If it does, you decide the next action and the outcome.",
+    "apply": "Process your inbox to zero once today, making a decision on every item instead of rereading it."
+   },
+   {
+    "type": "idea",
+    "text": "If it takes under two minutes, do it now.",
+    "meaning": "The two-minute rule: some actions take less time to finish than to track. Doing them immediately keeps your lists for the work that truly needs planning.",
+    "apply": "Today, answer every email that needs under two minutes on the first read instead of flagging it."
+   },
+   {
+    "type": "idea",
+    "text": "Name the very next physical action.",
+    "meaning": "'Do taxes' or 'handle the model' is a vague blob, and vague things invite procrastination. Allen insists on the next visible step, like 'email Sam for last year's figures', which tells you exactly what to do.",
+    "apply": "Rewrite your three stalest to-dos as concrete verbs you could start in five minutes."
+   },
+   {
+    "type": "idea",
+    "text": "A project is any outcome needing more than one step.",
+    "meaning": "Allen defines a project broadly: any result you've committed to that takes more than one action, within about a year. Keep a full projects list, and make sure each one has at least one next action.",
+    "apply": "List every multi-step commitment you have, then check each has a defined next action."
+   },
+   {
+    "type": "idea",
+    "text": "Sort actions by context, not by priority.",
+    "meaning": "Next actions are grouped by where or with what they can be done, such as calls, computer, errands, office or agendas for specific people. You then pick from what fits where you are and how much energy and time you have.",
+    "apply": "Split your to-do list into context lists, including a 'Waiting For' list for things delegated."
+   },
+   {
+    "type": "idea",
+    "text": "Keep the calendar for hard landscape only.",
+    "meaning": "Allen reserves the calendar for time-specific actions, day-specific actions and day-specific information. Putting wish lists on it trains you to ignore it, so it stops being trustworthy.",
+    "apply": "Move any 'hope to do' items off this week's calendar and onto your action lists."
+   },
+   {
+    "type": "idea",
+    "text": "The weekly review keeps the whole system alive.",
+    "meaning": "Allen calls the weekly review the critical success factor. Once a week you collect loose ends, update every list and look ahead, so you can trust the system and stop running it in your head.",
+    "apply": "Book a recurring 60-minute weekly review on Friday afternoon and protect it."
+   },
+   {
+    "type": "idea",
+    "text": "Plan projects the way your brain naturally does.",
+    "meaning": "His natural planning model runs from purpose and principles, to a vision of the outcome, to brainstorming, organizing, and finally next actions. Starting with 'why' and 'what does done look like' clears up fuzzy work.",
+    "apply": "For one stuck project, write its purpose and a one-line picture of success before planning steps."
+   },
+   {
+    "type": "idea",
+    "text": "Review your work from runway to 50,000 feet.",
+    "meaning": "Allen's horizons of focus run from current actions, to projects, areas of responsibility, one-to-two-year goals, a three-to-five-year vision, and life purpose. Higher levels decide what belongs on the lower lists.",
+    "apply": "List your areas of responsibility at work and check each has projects that keep it healthy."
+   },
+   {
+    "type": "idea",
+    "text": "Aim for a 'mind like water'.",
+    "meaning": "Allen borrows a martial-arts image: water responds to a pebble in proportion to its force, then returns to calm. With commitments captured and reviewed, you can respond to each demand appropriately rather than over- or under-reacting.",
+    "apply": "When a new request arrives this week, capture and clarify it before reacting to it."
+   }
+  ]
  }
 ]
