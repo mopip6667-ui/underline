@@ -1018,5 +1018,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "Super Pumped"
+ },
+ {
+  "id": "the-iliad-2026120212",
+  "author": "Homer",
+  "cards": [
+   {
+    "apply": "Before a hard conversation this week, name the emotion driving you in one word. Decide if it should be making the call.",
+    "meaning": "The first word of the Greek poem is 'wrath'. Homer announces that his subject is not the whole Trojan War but one man's anger and the ruin it brings to his own side. Everything that follows traces that single emotion's cost.",
+    "text": "O Goddess! Sing the wrath of Peleus’ son, Achilles",
+    "type": "quote"
+   },
+   {
+    "apply": "If you must take back credit, budget or a role from someone, do it privately and explain why. Public losses of status breed lasting grudges.",
+    "meaning": "Agamemnon must return his captive Chryseis to end Apollo's plague, so he takes Achilles' prize, Briseis, to save face. The real loss is honour in front of the army, and that wound proves far costlier than the girl or the plague.",
+    "text": "A public slight over status sets off the whole tragedy",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one colleague whose disengagement would hurt most. Check in with them this week before a grievance hardens.",
+    "meaning": "Achilles withdraws to his tents and asks his mother Thetis to have Zeus favour the Trojans. The Greeks are driven back to their ships. Homer shows how a talented person's private grievance can sink an entire organisation.",
+    "text": "When the best player walks off, the whole team pays",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick the task you'd most regret leaving undone if this were your last year in the role. Block time for it now.",
+    "meaning": "Glaucus says this to Diomed on the battlefield when asked his lineage. Generations sprout and fall like leaves each year. It is one of literature's oldest reflections on how brief and replaceable any single life is.",
+    "text": "Like the race of leaves Is that of humankind.",
+    "type": "quote"
+   },
+   {
+    "apply": "Stay courteous with a competitor or counterparty you'll face again. Relationships often outlive the current deal.",
+    "meaning": "Glaucus and Diomed discover their grandfathers were guest-friends, so they refuse to fight and swap armour, gold for bronze. Homer notes Glaucus got the worse deal. Old ties of trust outlast the conflict of the moment.",
+    "text": "Enemies can still honour old bonds in the middle of war",
+    "type": "idea"
+   },
+   {
+    "apply": "Name a risk you keep worrying about but can't control. Write down the one action you can take, do it, and let the rest go.",
+    "meaning": "Hector comforts his wife Andromache before returning to battle. He accepts that death will come when it comes, so fear changes nothing; duty does. The scene, with his baby frightened by his helmet, is the poem's tenderest.",
+    "text": "no man of woman born, Coward or brave, can shun his destiny.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next negotiation, say plainly what you actually want. Hidden agendas cost more trust than they gain.",
+    "meaning": "Achilles opens his reply to the embassy sent to win him back with gifts. He signals he will speak bluntly and despises double-dealing. He then refuses Agamemnon's offer, because no gift repairs the insult.",
+    "text": "Hateful to me, as are the gates of hell, Is he who, hiding one thing in his heart, Utters another.",
+    "type": "quote"
+   },
+   {
+    "apply": "Take on the least pleasant part of a team project yourself this week. Visible leadership earns the perks of seniority.",
+    "meaning": "Sarpedon tells Glaucus their people give them the best seats, wine and land so that they will lead where the fighting is hardest. Since death can't be escaped anyway, they should earn their honour. It is an early argument for leaders' duty.",
+    "text": "Privilege is only justified by standing at the front",
+    "type": "idea"
+   },
+   {
+    "apply": "When you delegate, state the limits clearly and check they're understood. Don't hand off a risk you'd refuse to take yourself.",
+    "meaning": "Achilles lends Patroclus his armour to scare the Trojans but warns him not to push to Troy. Patroclus overreaches and is killed by Hector, with Apollo's help. Achilles' half-measure costs him his dearest friend.",
+    "text": "Patroclus dies wearing Achilles' armour: proxies carry real risk",
+    "type": "idea"
+   },
+   {
+    "apply": "When things are going well, ask the most sceptical person on your team for the case against your plan. Listen fully before replying.",
+    "meaning": "Polydamas twice warns Hector, once over an omen and again when Achilles returns, urging the Trojans to retreat inside the walls. Flushed with success, Hector rejects him. The army stays on the plain and is routed, and Hector later admits his folly.",
+    "text": "Hector's fatal error: dismissing his cautious adviser",
+    "type": "idea"
+   },
+   {
+    "apply": "Drop one grudge this week. Send the message or have the conversation you've been withholding out of pride.",
+    "meaning": "Grieving Patroclus, Achilles finally sees what his anger did. Rage feels sweet at first but chokes the person who nurses it. He sets the quarrel aside, but only after the cost has fallen on the friend he loved.",
+    "text": "Wrath, Which makes even wise men cruel, and, though sweet At first as dropping honey, growing, fills The heart with its foul smoke.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before judging someone on the other side of a dispute, ask about their situation. Common ground often begins with shared loss.",
+    "meaning": "Priam risks his life to ransom Hector's body and kisses the hands that killed his son. Achilles, moved to tears, explains that Zeus hands out good and evil mixed. The epic ends not in triumph but in shared grief between enemies.",
+    "text": "Beside Jove’s threshold stand Two casks of gifts for man.",
+    "type": "quote"
+   }
+  ],
+  "color": "#5c3d0e",
+  "createdAt": 1796234077445,
+  "library": "mind",
+  "order": 280,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "The Iliad"
  }
 ]
