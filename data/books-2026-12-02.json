@@ -253,5 +253,90 @@
     "apply": "When a new request arrives this week, capture and clarify it before reacting to it."
    }
   ]
+ },
+ {
+  "id": "scipio-africanus-2026120203",
+  "author": "B. H. Liddell Hart",
+  "cards": [
+   {
+    "apply": "Pick one quiet, consistent performer on your team and study what they do that the loud stars don't.",
+    "meaning": "Liddell Hart argues Scipio Africanus deserves a place above Napoleon: he beat the greatest commander of his age and never lost a major battle. History remembers Hannibal's daring, but Scipio won the war.",
+    "text": "The general history forgot was Hannibal's master.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a competitor looks unbeatable, map where its profits really come from and focus your effort there.",
+    "meaning": "Rather than chase Hannibal around Italy, Scipio went to Spain, Carthage's base of silver, recruits and supply. Liddell Hart calls this the indirect approach: hit the source of power instead of the army in front of you.",
+    "text": "Strike where the enemy draws strength, not where he stands.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big pitch or deal, talk to someone on the ground who knows a detail the desk research missed.",
+    "meaning": "Before his surprise attack on New Carthage in 209 BC, Scipio learned from local fishermen that the lagoon by the walls ran shallow at ebb tide. He timed an assault across it while the main attack drew the defenders away.",
+    "text": "New Carthage fell to homework, not luck.",
+    "type": "idea"
+   },
+   {
+    "apply": "After you win a negotiation, give the other side one thing they value; you'll likely deal with them again.",
+    "meaning": "Scipio returned Spanish hostages to their families and treated captives generously. Liddell Hart shows how this turned wavering tribes into allies and made Rome's hold on Spain far cheaper than force alone.",
+    "text": "Win the people and you keep what you capture.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice which of your rivals' moves have become predictable, and plan one response they won't expect.",
+    "meaning": "At Ilipa in 206 BC, Scipio deployed his weakest troops in the centre for days so the Carthaginians grew used to it. Then he suddenly put his best legions on the wings and won, a deception built on routine.",
+    "text": "Train the habit, then break the pattern at Ilipa.",
+    "type": "idea"
+   },
+   {
+    "apply": "Reconnect this week with a former competitor or a lost client; relationships often outlast the contest.",
+    "meaning": "Scipio won over the Numidian prince Masinissa, who had fought for Carthage. That alliance later gave Rome the cavalry that proved decisive at Zama, a lesson in seeing tomorrow's partner in today's opponent.",
+    "text": "Turn a beaten enemy into your ally.",
+    "type": "idea"
+   },
+   {
+    "apply": "Instead of reacting to a problem's symptoms, act on the thing that forces the other side to respond to you.",
+    "meaning": "Against a cautious Senate, Scipio invaded Africa itself. With Carthage threatened, Hannibal was recalled from Italy, so Scipio got to fight him on ground and terms of his own choosing.",
+    "text": "Take the war home to force the enemy's hand.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether a win you're planning relies on a trick that could cost you trust, and decide if it's worth it.",
+    "meaning": "In Africa Scipio used peace talks to scout the enemy camps near Utica, then set them ablaze at night. Liddell Hart admires the result but notes the bad faith; it shows Scipio's ruthless streak behind the polish.",
+    "text": "Night and fire can do the work of legions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the biggest threat to your current project and design the plan so it passes through without damage.",
+    "meaning": "Facing Hannibal's war elephants in 202 BC, Scipio arranged his maniples in columns with gaps, so the charging beasts ran through harmlessly. Then his returning cavalry hit Hannibal's rear and settled the battle.",
+    "text": "At Zama, he opened lanes for the elephants.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a dispute ends in your favour, set terms the other side can live with so the issue stays settled.",
+    "meaning": "Scipio granted Carthage hard but survivable terms rather than destroying it. Liddell Hart sees grand strategy here: the aim of war is a better peace, not just a crushed enemy, a view he thought modern generals forgot.",
+    "text": "A moderate peace keeps the victory won.",
+    "type": "idea"
+   },
+   {
+    "apply": "Share credit openly for your big wins; visible success without allies tends to attract critics.",
+    "meaning": "Back in Rome, Scipio's fame drew jealousy, and opponents led by Cato attacked him and his brother over money. He withdrew to his estate at Liternum and died there, a sharp contrast to his service.",
+    "text": "Brilliance abroad bred enemies at home.",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge your last big project by what it left behind six months later, not by how it looked on launch day.",
+    "meaning": "Liddell Hart's final case is that Scipio combined tactics, strategy and statesmanship in one person, while Napoleon's conquests collapsed. For him, the real test of a leader is what lasts after the fighting.",
+    "text": "Greatness is winning both the battle and the peace.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3d1c",
+  "createdAt": 1796201589543,
+  "library": "history",
+  "order": 271,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Scipio Africanus: Greater Than Napoleon"
  }
 ]
