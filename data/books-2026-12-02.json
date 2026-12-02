@@ -678,5 +678,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "When Baghdad Ruled the Muslim World"
+ },
+ {
+  "id": "american-icon-2026120208",
+  "author": "Bryce G. Hoffman",
+  "cards": [
+   {
+    "apply": "Ask a smart outsider to review one process your team takes for granted, and write down every question they ask.",
+    "meaning": "When Ford was losing billions in 2006, Bill Ford stepped aside as CEO and recruited Alan Mulally from Boeing. Hoffman shows that a newcomer without loyalties to old fiefdoms could name problems the company had learned to live with.",
+    "text": "A legacy giant hired an outsider because insiders couldn't see it",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the liquidity runway of a company you cover: how many quarters of losses could it survive if credit closed tomorrow?",
+    "meaning": "In late 2006 Mulally's team borrowed about $23.6 billion, pledging nearly all of Ford's assets, even the blue oval logo. That cash cushion, raised before credit markets froze, is why Ford could survive 2008 without a government bailout.",
+    "text": "Mortgage everything before the storm, not during it",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your team's plan on one page with a single goal, and ask every member to explain it back in their own words.",
+    "meaning": "Mulally replaced a federation of regional empires with a single global plan everyone could recite. Shared vehicles, shared engineering and shared targets cut duplication and made each division's success depend on the others.",
+    "text": "One Ford: one team, one plan, one goal",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a fixed weekly review where each owner shows the same metrics in the same format, with no deviations.",
+    "meaning": "Every Thursday, Mulally's top executives presented their numbers in the Business Plan Review. Attendance was mandatory, the format was fixed and side conversations were banned. The ritual forced the whole leadership to look at the same facts together.",
+    "text": "A weekly meeting can change a culture",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your own status reports: if everything is green while results disappoint, ask what is being hidden.",
+    "meaning": "Each project was colour-coded on track, at risk or in trouble. At first every chart was green, even as Ford lost billions. Mulally pointed out the contradiction: years of punishing bad news had taught managers to hide it.",
+    "text": "Red, yellow, green — and nobody admitted red",
+    "type": "idea"
+   },
+   {
+    "apply": "The next time someone flags a problem early, thank them publicly before discussing the fix.",
+    "meaning": "When Mark Fields finally showed a red chart for a delayed Ford Edge launch, colleagues expected him to be fired. Mulally clapped instead and asked who could help. After that, the charts turned honest and problems got fixed faster.",
+    "text": "Applaud the first person who brings bad news",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one risk you've been tracking privately and put it on the shared agenda this week.",
+    "meaning": "Mulally's core belief was that transparency, not heroics, saves a company. Once issues surfaced in the weekly review, the whole team could swarm them. Secrets let small problems quietly compound into crises.",
+    "text": "You can't manage a problem you can't see",
+    "type": "idea"
+   },
+   {
+    "apply": "List the products or clients that drain your attention without earning their keep, and decide which one to exit.",
+    "meaning": "Ford had bought prestige brands it couldn't afford to fix. Under Mulally it sold Aston Martin, Jaguar, Land Rover and later Volvo, and cut its Mazda stake. Focusing on the Ford brand freed cash and attention for the cars that mattered.",
+    "text": "Shrink the brand portfolio to save the core",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit your firm's offerings for a well-known asset you've neglected and propose one way to revive it.",
+    "meaning": "Mulally was puzzled that Ford had dropped the Taurus, one of America's best-known car names, and brought it back. The episode illustrates his push to build fewer, better cars around brands people already valued.",
+    "text": "Customers buy names they trust",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next negotiation, write down what the other side needs to survive, and design your ask around it.",
+    "meaning": "Ford's 2007 deal with the United Auto Workers moved retiree health care into a union-run trust and lowered labour costs. Hoffman shows Mulally treating the union as a stakeholder in Ford's survival rather than an enemy.",
+    "text": "Fix the cost structure with your partners, not against them",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a sector under stress, compare which firms needed outside rescue and how that shaped their later freedom.",
+    "meaning": "In 2008 GM and Chrysler went to Washington for rescue money and later through bankruptcy. Ford asked Congress for a backup credit line it never drew. Staying independent earned Ford goodwill with buyers and kept control in its own hands.",
+    "text": "Turning down the bailout became a competitive weapon",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down three behaviours you expect in meetings and share them with your team before the next one.",
+    "meaning": "Hoffman credits Ford's turnaround less to a single genius than to a simple system: a clear plan, a weekly data review and expected behaviours like respect and helping one another. The same discipline Mulally used at Boeing worked in Detroit.",
+    "text": "Process and behaviour beat charisma",
+    "type": "idea"
+   }
+  ],
+  "color": "#44241a",
+  "createdAt": 1796219598000,
+  "library": "finance",
+  "order": 276,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "American Icon"
  }
 ]
