@@ -593,5 +593,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "Think Again"
+ },
+ {
+  "id": "when-baghdad-ruled-the-muslim-world-2026120207",
+  "author": "Hugh Kennedy",
+  "cards": [
+   {
+    "apply": "List who is underserved at the edge of your market this week; that is where a challenger to the incumbent will recruit first.",
+    "meaning": "The Abbasids rose in 747 from distant Khurasan, rallying discontented converts and Arab settlers under black banners against the Umayyads in Damascus. Kennedy shows how a movement built far from the capital toppled it by 750.",
+    "text": "Revolutions are won at the edges, not the centre",
+    "type": "idea"
+   },
+   {
+    "apply": "When you reorganise a team, change something visible, such as location, meeting rhythm or name, so people feel the new direction.",
+    "meaning": "In 762 the caliph al-Mansur founded Baghdad as a round city on the Tigris, near trade routes and the Persian heartland. Moving power east signalled that the empire was no longer a purely Arab, Syrian project.",
+    "text": "A new capital is a statement of a new order",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one budget line you own and cut what does not compound; boring discipline early buys freedom later.",
+    "meaning": "Kennedy portrays al-Mansur as a hard, frugal ruler who eliminated rivals, including the revolution's own general Abu Muslim, and left a full treasury. The dynasty's long run rested on this sober foundation.",
+    "text": "Al-Mansur built the state on thrift and control",
+    "type": "idea"
+   },
+   {
+    "apply": "Before citing a famous success story in a pitch, check the primary record; legends make poor base rates.",
+    "meaning": "Through the Arabian Nights, Harun became the model of a glittering caliph. Kennedy separates story from record: a capable but conventional ruler whose reign held seeds of later trouble, including his plan to split the succession.",
+    "text": "Harun al-Rashid's legend outgrew his reign",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which decisions in your organisation rest on one person, and document enough that their absence would not freeze the work.",
+    "meaning": "The Barmakid family ran the administration for Harun for years, then in 803 he abruptly destroyed them. Kennedy notes the real causes remain unclear, but the lesson about dependence on a single court faction is plain.",
+    "text": "Trusted advisers can fall overnight",
+    "type": "idea"
+   },
+   {
+    "apply": "If your team has a co-leadership or handover plan, write down who decides in a deadlock before you need the answer.",
+    "meaning": "Harun left the empire to al-Amin in Baghdad with al-Ma'mun holding Khurasan. Rivalry turned into war, and Baghdad suffered a long siege before al-Amin was killed in 813. Ambiguous succession destroyed the stability Harun inherited.",
+    "text": "A divided succession breeds civil war",
+    "type": "idea"
+   },
+   {
+    "apply": "Fund one small learning habit for your team this week, such as a shared reading or a paid course; talent follows visible patronage.",
+    "meaning": "Caliphs and elites funded translations of Greek, Persian and Indian works into Arabic, and scholars flocked to the city. Kennedy treats this as part of court culture, where prestige and learning reinforced each other.",
+    "text": "Patronage turned Baghdad into a knowledge hub",
+    "type": "idea"
+   },
+   {
+    "apply": "Before mandating a new way of working, win over the respected practitioners; authority imposed without them rarely sticks.",
+    "meaning": "Al-Ma'mun launched the mihna, testing officials and scholars on the doctrine that the Quran was created. Resistance, notably by Ahmad ibn Hanbal, showed that religious authority was passing to scholars rather than caliphs.",
+    "text": "Al-Ma'mun tried to impose belief from the top",
+    "type": "idea"
+   },
+   {
+    "apply": "When you hire contractors or a vendor for a core function, set controls now on who holds the keys and the know-how.",
+    "meaning": "Al-Mu'tasim built a corps of Turkish slave soldiers loyal to him personally and in 836 moved the court to the new city of Samarra. It solved his immediate problem but made the army a political force in its own right.",
+    "text": "Outsourcing power to an army you can't control",
+    "type": "idea"
+   },
+   {
+    "apply": "In a turnaround, look first at cash: unpaid obligations multiply problems faster than any strategy can fix them.",
+    "meaning": "After al-Mutawakkil was murdered in 861, the Turkish commanders made and unmade caliphs for nearly a decade. Kennedy shows how lost revenue and unpaid troops fed each other in a spiral of disorder.",
+    "text": "The Samarra anarchy shows how fast a state can break",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company, trace where cash actually originates; a brand outlives its revenue base only briefly.",
+    "meaning": "Kennedy stresses that the caliphate's wealth depended on Iraq's irrigated farmland. As provinces broke away and the Sawad's revenues fell, the caliphs could no longer pay armies or patronise culture.",
+    "text": "Revenue decline drove political decline",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your institution's lasting asset is beyond operations: reputation, standards or trust can keep value when control fades.",
+    "meaning": "When the Buyids took Baghdad in 945, real power passed to military dynasties. Yet the Abbasid caliphate survived as a symbol until the Mongols sacked Baghdad in 1258, still conferring legitimacy on others.",
+    "text": "Prestige can outlast power by centuries",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a5a",
+  "createdAt": 1796215993840,
+  "library": "history",
+  "order": 275,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "When Baghdad Ruled the Muslim World"
  }
 ]
