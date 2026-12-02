@@ -83,5 +83,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "Amp It Up"
+ },
+ {
+  "id": "your-inner-fish-2026120201",
+  "author": "Neil Shubin",
+  "cards": [
+   {
+    "apply": "Next time a process at work seems strange, ask what earlier problem it was built to solve before you redesign it.",
+    "meaning": "Shubin, a paleontologist who also taught human anatomy to medical students, argues that the clearest way to understand our bodies is to read them as hand-me-downs. Hands, heads and genes all carry traces of fish, reptiles and even single cells.",
+    "text": "Your body is a record of 3.5 billion years of history.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before searching for an answer, write down where it would have to be if your theory is right, then look there first.",
+    "meaning": "His team wanted a creature between fish and land animals, so they looked for rocks about 375 million years old, laid down by streams and exposed at the surface. That logic led them to Canada's Ellesmere Island, far from any obvious fossil site.",
+    "text": "Predict where the fossil should be, then go dig there.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the hybrid case in your field: a company or product that sits between two categories often explains how one became the other.",
+    "meaning": "After several seasons of digging, the team found Tiktaalik roseae in 2004. It had scales and fins, but also a mobile neck, sturdy fin bones that could prop it up, and a crocodile-like head, a mix of fish and limb-bearing traits.",
+    "text": "Tiktaalik: a fish with a neck, wrist and flat head.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the common template beneath different deals or reports you handle, and build a checklist around that shared structure.",
+    "meaning": "Every limb, from a bird wing to a human arm, follows the same plan: one upper bone, two forearm bones, a cluster of wrist bones, then fingers. Tiktaalik's fin already showed early versions of this pattern.",
+    "text": "One bone, two bones, many bones, then digits.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before building a new tool or team from scratch, check whether a proven one can be adjusted to do the job.",
+    "meaning": "Genes such as Sonic hedgehog help tell a growing limb which side becomes the thumb and which the pinky. Experiments show these switches work in similar ways in fish, chickens and mice, so evolution tweaked old tools rather than inventing new ones.",
+    "text": "The same genes build fins, wings and hands.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice which early capability in your business later became the base for many others, and protect it.",
+    "meaning": "Shubin traces how hard, mineralised tissue first appeared in the mouthparts and armour of early animals. The same developmental steps that make teeth were later reused for scales, feathers and hair.",
+    "text": "Teeth and hard tissue came before most of the skeleton.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a system looks oddly wired, map its history. The path it took often explains the strange routes it still uses.",
+    "meaning": "Human embryos form a series of arches that, in fish, become gills. In us they become jaw, ear and throat parts, and the major cranial nerves still follow that ancient fish layout, which is why they take such winding routes.",
+    "text": "Your head is built on the gill arches of a fish.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the few core rules that shape every project your team runs; changing those rules changes everything downstream.",
+    "meaning": "Hox genes, lined up along the chromosome, help lay out the head-to-tail order of the body in flies, fish and people alike. A shared genetic toolkit explains why so many very different creatures share a basic front-back and top-bottom design.",
+    "text": "Every animal body plan is set by shared master genes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one skill or tool you no longer use. Drop it on purpose and spend that time on what your work now depends on.",
+    "meaning": "Smell genes make up a large family in mammal genomes, yet many of ours no longer work. Shubin reads this as a sign that primates came to rely more on sight, so the genome kept the old genes as fossils.",
+    "text": "Our noses carry hundreds of broken smell genes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at an underused asset in your portfolio or company and ask what new job it could do in a different setting.",
+    "meaning": "The tiny malleus and incus in the mammal middle ear match bones in the jaws of reptile-like ancestors, while the stapes traces back to a support bone of the fish gill arches. Hearing was built from parts first used for eating and breathing.",
+    "text": "Two of your ear bones were once part of a jaw.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you inherit a legacy system, list its known weak points up front and plan for them rather than assume it is optimal.",
+    "meaning": "Shubin argues hiccups echo a breathing reflex from gill-breathing ancestors, and that men's inguinal hernias stem from testes that descend from deep in the body, leaving a weak spot. Bodies are compromises, not perfect designs.",
+    "text": "Hiccups and hernias are the price of being a remodelled fish.",
+    "type": "idea"
+   },
+   {
+    "apply": "Test an important conclusion with two independent sources of evidence; if they agree, you can act with more confidence.",
+    "meaning": "By laying out which features animals share, from cells to limbs to genes, Shubin shows how they nest into a family tree. Fossils, embryos and DNA all point to the same branching history, and that agreement is what makes the case so strong.",
+    "text": "Compare living creatures and the tree of life appears.",
+    "type": "idea"
+   }
+  ],
+  "color": "#173f47",
+  "createdAt": 1796194408383,
+  "library": "science",
+  "order": 269,
+  "shelf": "life",
+  "source": "hourly",
+  "title": "Your Inner Fish"
  }
 ]
