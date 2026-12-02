@@ -1443,5 +1443,90 @@
     "apply": "When tempted to check markets, email or snacks, tell yourself 'at 3 p.m.' and note whether the urge fades by then."
    }
   ]
+ },
+ {
+  "id": "the-bankers-new-clothes-2026120217",
+  "author": "Anat Admati & Martin Hellwig",
+  "cards": [
+   {
+    "apply": "Pull the equity-to-total-assets ratio for one bank you follow and compare it with a typical industrial company's.",
+    "meaning": "Admati and Hellwig argue that before 2008 many large banks financed well over 95% of their assets with debt. No healthy non-financial company runs that thin, and the authors see this extreme leverage as the core fragility of modern banking.",
+    "text": "Banks fund themselves with far too much borrowed money",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one leveraged position you hold: how big a price drop erases your equity in it?",
+    "meaning": "Like a homebuyer with a tiny down payment, a bank with little equity sees a small drop in asset values wipe out its owners. Leverage turns modest losses into insolvency, and insolvency at banks spreads.",
+    "text": "Borrowing magnifies both gains and losses",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you read \"banks must hold more capital\", restate it as \"fund more with equity\" and see if the argument still holds.",
+    "meaning": "Bank \"capital\" means money from shareholders rather than lenders. It sits on the funding side of the balance sheet and can be lent out freely. Calling it money \"held in reserve\" makes higher requirements sound costlier than they are.",
+    "text": "Capital is not cash set aside; it is funding",
+    "type": "idea"
+   },
+   {
+    "apply": "When a bank or company touts ROE, check how much comes from leverage versus return on assets.",
+    "meaning": "Bankers are often paid on ROE, which leverage boosts in good years without making the bank better. The authors argue this pushes managers toward borrowing more, since shareholders and managers keep the upside while losses spill onto others.",
+    "text": "High return-on-equity targets reward taking more risk",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next valuation, link cost of equity to leverage instead of holding it fixed while debt changes.",
+    "meaning": "Using Modigliani-Miller logic, the authors argue that with less leverage each share carries less risk, so investors should demand a lower return. The bank's overall funding cost need not rise much, contrary to industry claims.",
+    "text": "More equity makes equity safer, and cheaper",
+    "type": "idea"
+   },
+   {
+    "apply": "List which of your counterparties or holdings depend on an implicit guarantee, and price what happens if it vanishes.",
+    "meaning": "Creditors of big banks expect governments to step in, so they lend cheaply regardless of risk. That subsidy makes debt look cheaper than equity to banks, even though taxpayers bear the cost when things go wrong.",
+    "text": "Implicit bailouts subsidise bank borrowing",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing a large institution, ask how its funding costs would change without an expected rescue.",
+    "meaning": "Banks that expect rescue can take bigger risks and grow larger, which makes them even harder to let fail. The authors see this as a market distortion that rewards size and complexity over sound lending.",
+    "text": "Too big to fail distorts the whole system",
+    "type": "idea"
+   },
+   {
+    "apply": "Watch for distressed firms paying dividends while leverage rises; treat it as a red flag in your analysis.",
+    "meaning": "When debt is high, new equity mostly protects existing creditors, so shareholders prefer to keep borrowing. This debt overhang means weak banks rarely fix themselves voluntarily, and regulators must push.",
+    "text": "Indebted banks resist raising equity",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a bank's payout ratio against its equity buffer before assuming a buyback signals strength.",
+    "meaning": "The authors argue banks can raise equity simply by retaining earnings instead of paying dividends and buying back shares. Banks paid out large sums to shareholders even as the 2007-2008 crisis unfolded.",
+    "text": "Stop payouts to rebuild equity quickly",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare one bank's risk-weighted capital ratio with its simple leverage ratio and note the gap.",
+    "meaning": "Rules based on risk-weighted assets let banks report healthy ratios while holding little equity against total assets. Assets rated safe, such as some sovereign debt, received low or zero weights yet still produced big losses.",
+    "text": "Risk weights can be gamed",
+    "type": "idea"
+   },
+   {
+    "apply": "Rerun a bank model with equity at 20% of assets and see how ROE and dividend capacity change.",
+    "meaning": "Their central proposal is that banks fund at least 20-30% of total, unweighted assets with equity, far above Basel III's 3% leverage minimum. They argue this would make banks safer without hurting the economy.",
+    "text": "Aim for equity of 20-30% of total assets",
+    "type": "idea"
+   },
+   {
+    "apply": "When someone argues a safety rule is too costly, ask who bears the cost if the risk materialises.",
+    "meaning": "The book dismantles industry warnings that more equity would choke lending and growth. The authors argue a fragile, overleveraged banking system is what really damages the economy, as 2008 showed.",
+    "text": "Claims that safety hurts lending are mostly flawed",
+    "type": "idea"
+   }
+  ],
+  "color": "#1b2d4f",
+  "createdAt": 1796252018005,
+  "library": "finance",
+  "order": 285,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "The Bankers' New Clothes"
  }
 ]
