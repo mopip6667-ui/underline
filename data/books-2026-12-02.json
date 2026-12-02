@@ -848,5 +848,90 @@
     "apply": "Choose one daily routine, like your commute or a workout, and practise full, unfixed attention there as training for higher-stakes moments."
    }
   ]
+ },
+ {
+  "id": "greek-thought-arabic-culture-2026120210",
+  "author": "Dimitri Gutas",
+  "cards": [
+   {
+    "apply": "When you study a company's big strategic shift, list every group that paid for it and why. Durable change usually has many sponsors.",
+    "meaning": "Gutas studies the movement that rendered almost all available secular Greek works into Arabic, from about 750 to 1000. His point is that it was a sustained social project backed by caliphs, officials, doctors and merchants, not a lucky accident or one ruler's hobby.",
+    "text": "Baghdad translated Greek science for two centuries, on purpose",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one initiative at work you think is driven by pure curiosity. Ask who funds it and what return they expect; it sharpens your read of its future.",
+    "meaning": "The book asks who commissioned translations and what they got from them. Patrons paid huge sums because the texts were useful: medicine, astronomy, astrology, mathematics and argument all solved practical problems for the elite.",
+    "text": "Follow the money and the patrons, not just the ideas",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how a rival frames its own story. A narrative of 'reclaiming' a legacy often signals which assets and talent it will pursue next.",
+    "meaning": "Gutas traces the movement to al-Mansur, who drew on Sasanian Zoroastrian lore claiming all knowledge was once Persian, scattered by Alexander and due to be recovered. Translating Greek books became a way to claim that imperial heritage.",
+    "text": "The Abbasids borrowed a Persian imperial ideology",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the one practical use case that justifies a larger capability. Pitch that first; the adjacent skills can ride in behind it.",
+    "meaning": "Early demand came from court astrology, used to time decisions and legitimise the dynasty. Astrology needed astronomy, and astronomy needed mathematics, so one applied need pulled a whole chain of disciplines into Arabic.",
+    "text": "Astrology opened the door to Greek science",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a sector boom, ask what input cost just collapsed. Cheap inputs often explain growth better than talent or vision.",
+    "meaning": "Papermaking spread into the Abbasid world in the late eighth century, making books far cheaper than papyrus or parchment. Gutas sees this as a precondition for copying and circulating translations at scale.",
+    "text": "A new technology made it cheap: paper",
+    "type": "idea"
+   },
+   {
+    "apply": "When a leader tells a founding anecdote, ask what power claim it supports. Stories that circulate widely usually serve someone.",
+    "meaning": "Later sources say al-Ma'mun dreamt Aristotle told him reason and revelation agree. Gutas reads the story as propaganda backing the caliph's claim to religious authority against traditionalist scholars, not as a sign of private bookishness.",
+    "text": "Al-Ma'mun's dream of Aristotle was political theatre",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one institutional myth in your field against primary records this week. Founding legends often inflate a single building or person.",
+    "meaning": "Popular histories picture the Bayt al-Hikma as a grand research institute. Gutas argues the evidence points to a palace library and archive on the Sasanian model, and that most translation was privately commissioned outside it.",
+    "text": "The House of Wisdom was a library, not a translation academy",
+    "type": "idea"
+   },
+   {
+    "apply": "Before relying on a summary or model output, compare it with at least two original sources. Make cross-checking a standard step, not a rescue.",
+    "meaning": "Early versions were often literal and clumsy. Over time, translators such as Hunayn ibn Ishaq gathered several manuscripts, compared them and rendered meaning into fluent Arabic, because patrons and scholars demanded usable texts.",
+    "text": "Translation improved as the market rewarded accuracy",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a shared glossary for your team's key terms. Precise words let people argue faster and build on each other's work.",
+    "meaning": "To translate Greek, scholars had to build Arabic technical vocabularies in logic, medicine and mathematics. That new vocabulary let later thinkers write original science in Arabic rather than just read borrowed books.",
+    "text": "Arabic became a language of science through this work",
+    "type": "idea"
+   },
+   {
+    "apply": "List the data or expertise your firm already owns but ignores. A competitor may value it more than you do.",
+    "meaning": "Gutas contrasts Abbasid demand with Byzantine indifference to much secular Greek learning in the same period. Owning a heritage did not mean using it; the culture that valued the books did more with them.",
+    "text": "Byzantium neglected the texts that Baghdad sought out",
+    "type": "idea"
+   },
+   {
+    "apply": "When you adopt a framework from elsewhere, note one place it fails in your context. Improving a borrowed tool is where your edge comes from.",
+    "meaning": "Gutas rejects the idea that Arabic scholars only stored Greek knowledge for Europe. Their needs led them to commission new translations, criticise Greek authorities and push fields like algebra and astronomy beyond their sources.",
+    "text": "Translation fed original research, not just preservation",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a programme that is winding down. Ask whether it failed or simply finished its job; ending a project that has succeeded is good management.",
+    "meaning": "By the late tenth century, translation slowed. Gutas argues this was not decline: Arabic scholarship had absorbed and outgrown the Greek texts, so new translations of old books simply had less to offer.",
+    "text": "The movement ended because it had succeeded",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f3a14",
+  "createdAt": 1796226794225,
+  "library": "science",
+  "order": 278,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Greek Thought, Arabic Culture"
  }
 ]
