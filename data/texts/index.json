@@ -23,7 +23,8 @@
   "beyond-good-and-evil-2026113020": "beyond-good-and-evil.json",
   "on-anger-2026120120": "on-anger.json",
   "leviathan-2026120121": "leviathan.json",
-  "the-iliad-2026120212": "iliad.json"
+  "the-iliad-2026120212": "iliad.json",
+  "progress-and-poverty-2026120215": "progress-and-poverty.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -53,7 +54,8 @@
   "beyondgoodandevil": "beyond-good-and-evil.json",
   "onanger": "on-anger.json",
   "leviathan": "leviathan.json",
-  "iliad": "iliad.json"
+  "iliad": "iliad.json",
+  "progressandpoverty": "progress-and-poverty.json"
  },
  "meta": {
   "apology.json": {
@@ -195,6 +197,11 @@
    "title": "The Iliad",
    "author": "Homer",
    "chapters": 25
+  },
+  "progress-and-poverty.json": {
+   "title": "Progress and Poverty",
+   "author": "Henry George",
+   "chapters": 64
   }
  }
 }

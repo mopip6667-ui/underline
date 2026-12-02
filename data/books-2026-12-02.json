@@ -1273,5 +1273,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Skygods"
+ },
+ {
+  "id": "progress-and-poverty-2026120215",
+  "title": "Progress and Poverty",
+  "author": "Henry George",
+  "color": "#3d1a3a",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 283,
+  "source": "hourly",
+  "createdAt": 1796244855187,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "This association of poverty with progress is the great enigma of our times.",
+    "meaning": "George opens with a paradox: 1870s railroads, steam and telegraph multiplied output, yet poverty deepened in the richest cities. The whole book is an attempt to explain why growth did not lift wages.",
+    "apply": "Pick one booming market you follow and check whether local wages kept pace with rents and land prices over ten years."
+   },
+   {
+    "type": "idea",
+    "text": "Wages come from labour's own output, not a fund of capital.",
+    "meaning": "Economists of his day said wages were paid out of a fixed 'wage fund' of capital. George argued workers produce the value they are paid, so more workers should mean more wealth, not lower pay.",
+    "apply": "In your next model, trace where cash for payroll really comes from: customer revenue the team generates, or a pre-funded pool."
+   },
+   {
+    "type": "idea",
+    "text": "Malthus was wrong: denser places are richer, not poorer.",
+    "meaning": "George rejected the idea that population outruns food. He noted that wealth is greatest where people crowd together, because cooperation and trade raise what each person can produce.",
+    "apply": "When screening locations, weight population density and job clustering as drivers of productivity, not just as costs."
+   },
+   {
+    "type": "idea",
+    "text": "Rent is the premium over the worst land in use.",
+    "meaning": "Following Ricardo, George defines rent as what a site yields above the poorest land still worth using, the 'margin'. As the margin moves outward, rent on every better site rises.",
+    "apply": "For a property you know, estimate how much of its value is location premium over a marginal site nearby, not the building."
+   },
+   {
+    "type": "quote",
+    "text": "The increase of land values is always at the expense of the value of labor.",
+    "meaning": "George's core claim: when productivity rises, landowners capture the gain through higher rents, so wages and interest stay flat. Progress shows up in land prices rather than in pay.",
+    "apply": "Compare rent growth with wage growth in your city; if rent wins, ask who is capturing the productivity gains."
+   },
+   {
+    "type": "idea",
+    "text": "Land is fixed, so speculation in it has no natural brake.",
+    "meaning": "Higher prices for goods bring more supply, which caps speculation. Land cannot be produced, so owners hold sites idle, betting on future value, and push usable land out of reach.",
+    "apply": "Flag vacant or underused parcels in a market you track; they often signal speculative holding rather than real demand."
+   },
+   {
+    "type": "idea",
+    "text": "Land speculation is the trigger of boom-and-bust cycles.",
+    "meaning": "George argued every boom ends in a speculative run-up in land values that squeezes producers until activity stalls, a 'lockout of labor and capital by land owners'. The slump lasts until prices reset.",
+    "apply": "Add land-price growth versus rent growth to your cycle dashboard as an early warning of an overheated market."
+   },
+   {
+    "type": "idea",
+    "text": "Thrift, education and unions alone can't beat rising rent.",
+    "meaning": "George tests popular remedies, from cheaper government to cooperatives, and argues each gain is eventually absorbed by higher land values as long as rent flows privately.",
+    "apply": "When a cost saving lands in your business, check whether a landlord or other fixed-asset owner will claw it back at renewal."
+   },
+   {
+    "type": "quote",
+    "text": "It is not necessary to confiscate land; it is only necessary to confiscate rent.",
+    "meaning": "George does not want to seize titles. Owners can keep, sell and bequeath land; the state simply taxes away its rental value, leaving 'the shell' while taking 'the kernel'.",
+    "apply": "Split a property's return into land rent and building income, and ask which part reflects your own work."
+   },
+   {
+    "type": "idea",
+    "text": "A land-value tax doesn't shrink output; it boosts it.",
+    "meaning": "Taxes on buildings, goods or wages discourage production. A tax on land value cannot be passed on or reduce the supply of land, and it pushes owners to use sites or sell them.",
+    "apply": "Look up how your local property tax splits land and improvements, and model how a land-only tax would change a development's returns."
+   },
+   {
+    "type": "idea",
+    "text": "Land value is created by the community, not the owner.",
+    "meaning": "A site's value appears and rises as people gather and build around it. George saw that value as belonging to everyone, which is why he called the land tax the most just of all taxes.",
+    "apply": "In your next valuation, note which public investments, like transit or schools, drive the site's value."
+   },
+   {
+    "type": "quote",
+    "text": "Thus association in equality is the law of progress.",
+    "meaning": "In his closing chapters George argues civilizations advance when people cooperate on equal terms, and decline when inequality concentrates wealth and power. His ideas later inspired land-value taxes and the 'single tax' movement.",
+    "apply": "This week, ask where your team's rewards flow; spread credit and upside to those who actually create the value."
+   }
+  ]
  }
 ]
