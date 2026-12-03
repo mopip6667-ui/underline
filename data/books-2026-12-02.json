@@ -1698,5 +1698,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "The Little Book of Common Sense Investing"
+ },
+ {
+  "id": "scarcity-2026120220",
+  "author": "Sendhil Mullainathan & Eldar Shafir",
+  "cards": [
+   {
+    "apply": "Name the resource you feel shortest of this week. Notice how often your mind drifts back to it during unrelated work.",
+    "meaning": "Mullainathan and Shafir argue that lacking money, time, food or company all trigger the same psychology. Scarcity captures the mind and changes how we see choices, whoever we are.",
+    "text": "Scarcity is a mindset, not just a shortage",
+    "type": "idea"
+   },
+   {
+    "apply": "Set an artificial deadline for one task you keep postponing and see how much faster it moves.",
+    "meaning": "A looming deadline or tight budget sharpens attention on what matters most right now. People often do their most efficient work when short of time.",
+    "text": "Scarcity brings a focus dividend",
+    "type": "idea"
+   },
+   {
+    "apply": "List three important, non-urgent items you've ignored lately. Put one on your calendar this week.",
+    "meaning": "The same focus pushes everything outside the tunnel out of view. Important but not urgent things, like health, maintenance or long-term planning, get neglected.",
+    "text": "Focus becomes tunneling",
+    "type": "idea"
+   },
+   {
+    "apply": "Do your hardest analysis when urgent worries are cleared away, not right after a stressful money or deadline conversation.",
+    "meaning": "Preoccupation with scarcity uses up cognitive capacity, reducing self-control and problem-solving. The authors found the effect large enough to rival losing a night's sleep.",
+    "text": "Scarcity taxes your mental bandwidth",
+    "type": "idea"
+   },
+   {
+    "apply": "Before judging a colleague's poor decision, ask what pressure they were under when they made it.",
+    "meaning": "Farmers in India scored worse on cognitive tests before harvest, when cash was tight, than after it. Their ability hadn't changed; their circumstances had.",
+    "text": "Same person, different mind",
+    "type": "idea"
+   },
+   {
+    "apply": "Check any debt or deferred task you added in a crunch. Write down the real cost of carrying it another month.",
+    "meaning": "When focused on today's gap, people take payday loans or push work to later, ignoring the cost. The borrowing deepens tomorrow's shortage.",
+    "text": "Tunneling invites borrowing from the future",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one recurring crunch in your work. Fix its root cause rather than just surviving it again.",
+    "meaning": "Market vendors in Chennai borrowed daily at very high interest to buy stock. Even when debts were paid off, many slipped back, showing how hard escaping the trap is.",
+    "text": "The scarcity trap keeps you one step behind",
+    "type": "idea"
+   },
+   {
+    "apply": "Leave a buffer in your next project timeline or budget, even if it feels wasteful.",
+    "meaning": "A big suitcase lets you pack without careful trade-offs; a small one forces hard choices. Slack is room for error, and its absence makes every mistake costly.",
+    "text": "Slack is what abundance really buys",
+    "type": "idea"
+   },
+   {
+    "apply": "Block a recurring unscheduled slot in your week to absorb surprises instead of letting them derail plans.",
+    "meaning": "Under scarcity people firefight, handling whatever is most urgent. One hospital kept an operating room free for emergencies and ran its schedule more smoothly.",
+    "text": "Juggling replaces planning",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge a saving by its absolute amount, not as a percentage. $50 off a big purchase is still $50.",
+    "meaning": "People short on money value a dollar consistently, while richer people judge savings relative to the price. Scarcity makes the true cost of each choice vivid.",
+    "text": "The poor are expert at trade-offs",
+    "type": "idea"
+   },
+   {
+    "apply": "Automate one recurring decision this week, such as a savings transfer or a weekly review reminder.",
+    "meaning": "Since scarcity drains attention, the fix is to need less of it. Automatic savings, reminders and defaults do the work a taxed mind can't.",
+    "text": "Make vigilance automatic",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a process you manage. Make it easy for someone who missed a step to catch up without penalty.",
+    "meaning": "Training or aid programs often punish one missed session, though participants are juggling scarcity. Forgiving designs let people re-enter after a slip.",
+    "text": "Design programs for taxed minds",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b2350",
+  "createdAt": 1796262812301,
+  "library": "psych",
+  "order": 288,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Scarcity"
  }
 ]
