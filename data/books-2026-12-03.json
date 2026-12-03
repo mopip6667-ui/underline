@@ -168,5 +168,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "Measure What Matters"
+ },
+ {
+  "id": "the-structure-of-scientific-revolutions-2026120302",
+  "author": "Thomas Kuhn",
+  "cards": [
+   {
+    "apply": "Pick one belief your team treats as settled, like a key valuation assumption, and ask what evidence would force you to replace it.",
+    "meaning": "Kuhn argues the textbook picture of science, adding truth upon truth, is a myth. Long calm stretches of routine work are broken by revolutions that overturn the framework itself, as with Copernicus, Newton, Lavoisier and Einstein.",
+    "text": "Science doesn't advance by steady accumulation of facts",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project stalls this week, ask honestly whether it's a skill problem or a sign the framework itself is wrong.",
+    "meaning": "Most scientists spend their careers not testing fundamentals but solving puzzles the reigning paradigm defines. The framework guarantees a solution exists, so failure is blamed on the researcher, not the theory.",
+    "text": "Normal science is puzzle-solving inside an accepted paradigm",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the 'exemplar' deals or reports your field copies, and note which assumptions you absorbed from them without examining.",
+    "meaning": "Kuhn's paradigms are shared exemplars, like Newton's Principia, that tell a community which problems matter, which methods count and what a good answer looks like. Students learn science by working the standard examples, not by memorising rules.",
+    "text": "A paradigm is a model achievement others copy",
+    "type": "idea"
+   },
+   {
+    "apply": "Protect one block this week for deep work inside your current model before questioning it. Rigor first, rebellion later.",
+    "meaning": "By taking the foundations for granted, a community can dig into esoteric detail that no one would attempt while arguing about basics. The blinkers that resist novelty are also what make deep, precise work possible.",
+    "text": "Narrow focus is what makes normal science so productive",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a running list of results that surprised you, such as a missed forecast or odd metric, and review it monthly for patterns.",
+    "meaning": "New phenomena, such as oxygen or X-rays, surface as anomalies: results the paradigm says shouldn't happen. Only a well-defined set of expectations makes a surprise visible at all, so routine work is what sets up discovery.",
+    "text": "Discovery begins when nature violates expectation",
+    "type": "idea"
+   },
+   {
+    "apply": "Distinguish one-off misses from recurring ones. If the same model error shows up three times, escalate it instead of patching it again.",
+    "meaning": "Every paradigm has unsolved puzzles, and most are shelved. But when anomalies resist repeated attack and touch core questions, confidence erodes, rules blur and rival versions of the theory multiply. Kuhn calls this crisis.",
+    "text": "Anomalies pile up into crisis before a revolution",
+    "type": "idea"
+   },
+   {
+    "apply": "Before criticising a team's process, bring a concrete alternative. Objections without a replacement rarely change how people work.",
+    "meaning": "Kuhn says scientists rarely abandon a paradigm just because it's falsified; rejecting one is always simultaneously accepting another. Without a replacement, a flawed framework beats having no framework to work with.",
+    "text": "A theory is dropped only when a rival is ready",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a colleague from another function to read the same data you're analysing. Note what they see that your training filters out.",
+    "meaning": "Kuhn compares a paradigm change to a gestalt switch, like the duck-rabbit drawing. The same data look different: where earlier chemists saw dephlogisticated air, Lavoisier saw oxygen. Perception itself is shaped by training.",
+    "text": "After a revolution, scientists see a different world",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next disagreement, first agree on what would count as evidence. Many arguments are really about criteria, not conclusions.",
+    "meaning": "Kuhn calls competing paradigms incommensurable: they disagree about which problems matter and what words like 'mass' mean, so neither side can fully prove its case in the other's terms. Debates become partly about standards, not just facts.",
+    "text": "Rival paradigms talk past each other",
+    "type": "idea"
+   },
+   {
+    "apply": "When pitching a new approach, target newer team members and show early wins. Don't expect veterans to convert from argument alone.",
+    "meaning": "Logic and experiment matter, but they don't compel a switch. Scientists weigh promise, simplicity and fit, and some never convert; Kuhn cites Max Planck's view that new truths win as opponents die out and a new generation grows up with them.",
+    "text": "Paradigm choice is settled by persuasion, not proof alone",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the original memo behind one of your firm's big past decisions. Compare the real debate with the tidy story told about it now.",
+    "meaning": "Textbooks rewrite history so each paradigm looks like the natural endpoint of steady progress, dropping the dead ends and debates. That makes science look more linear and inevitable than it really was.",
+    "text": "Textbooks make revolutions invisible",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge your models by how many problems they solve better than the last version, not by whether they feel 'right'.",
+    "meaning": "Kuhn closes by comparing science to Darwinian evolution: it moves forward from earlier states without a fixed goal. Later theories solve more puzzles better, but that doesn't mean they're closer to some ultimate truth.",
+    "text": "Science progresses away from ignorance, not toward final truth",
+    "type": "idea"
+   }
+  ],
+  "color": "#47260f",
+  "createdAt": 1796284437321,
+  "library": "science",
+  "order": 294,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "The Structure of Scientific Revolutions"
  }
 ]
