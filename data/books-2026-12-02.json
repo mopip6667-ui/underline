@@ -1613,5 +1613,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "Rome's Last Citizen"
+ },
+ {
+  "id": "the-little-book-of-common-sense-investing-2026120219",
+  "author": "John C. Bogle",
+  "cards": [
+   {
+    "apply": "Before buying any fund or stock this week, write down who must be on the losing side of your trade for you to win.",
+    "meaning": "Bogle's starting point is simple arithmetic: all investors together own the whole market, so before costs they earn exactly its return. Every dollar one active trader beats the market by is lost by someone else.",
+    "text": "Investors as a group can only earn the market's return",
+    "type": "idea"
+   },
+   {
+    "apply": "Add up every fee you pay on your portfolio, from expense ratios to advisory charges, as one annual dollar figure.",
+    "meaning": "Fees, commissions, spreads and taxes come off the top. Because the group's gross return is fixed at the market's, beating the market is a loser's game in aggregate, and the shortfall equals what the system charges.",
+    "text": "After costs, the average investor must lag the market",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your trades from the past year and estimate whether any of them added return beyond what the costs took.",
+    "meaning": "Bogle retells Warren Buffett's parable of a family that owned every stock. Brokers and managers persuade members to trade with each other, adding fees but no gains, until the family's wealth drifts down.",
+    "text": "The Gotrocks family paid helpers to make them poorer",
+    "type": "idea"
+   },
+   {
+    "apply": "Run a 30-year compounding calculation on your portfolio at your current fee level and at 0.1% to see the gap.",
+    "meaning": "Small annual fees grow into enormous sums over decades because they compound against you. Bogle shows how a cost gap of one or two points a year can consume a large share of an investor's lifetime gains.",
+    "text": "Compounding costs are as relentless as compounding returns",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your core equity holding is a broad, low-cost total-market or S&P 500 index fund.",
+    "meaning": "Rather than searching for the few managers or stocks that will win, Bogle argues for owning the entire market through a low-cost index fund. You give up the hope of beating the market to guarantee you capture nearly all of it.",
+    "text": "Don't hunt for the needle; buy the haystack",
+    "type": "idea"
+   },
+   {
+    "apply": "For one stock you follow, split last decade's return into earnings growth, dividends and change in the P/E ratio.",
+    "meaning": "Bogle splits returns into investment return, the dividend yield plus earnings growth, and speculative return, the change in valuation multiples. Over long periods the speculative part tends to wash out while the business returns remain.",
+    "text": "Long-run stock returns come from dividends and earnings growth",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull the top-performing fund from five years ago and see how it has done since then.",
+    "meaning": "Bogle documents reversion to the mean: funds that top the rankings in one period seldom repeat in the next. Past performance attracts money just before results fade, so chasing it tends to hurt investors.",
+    "text": "Yesterday's winning funds rarely stay on top",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare your own money-weighted return with your funds' published returns over the same period.",
+    "meaning": "Because people buy after strong runs and sell after slumps, the return investors actually receive trails the funds' reported returns. Bogle blames emotion and bad timing, not the funds themselves, for this gap.",
+    "text": "Investors earn less than the funds they own",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the turnover ratio and tax-cost figures for every fund held in your taxable accounts.",
+    "meaning": "High-turnover funds realise gains often, handing taxable investors a yearly bill that index funds largely avoid. Bogle counts taxes as another cost that the arithmetic of active management rarely overcomes.",
+    "text": "Taxes and turnover quietly drain active funds",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a rule for yourself to trade your index holdings no more than once or twice a year, when rebalancing.",
+    "meaning": "Bogle praised the classic index fund but was wary of using ETFs for frequent trading. The low cost is real, he argued, but trading in and out of the market throws away the benefit of owning it for the long term.",
+    "text": "An index fund held is not the same as one traded",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the stock-bond mix you would keep through a 40% equity drop, and compare it with your current one.",
+    "meaning": "Bogle treats bonds as a stabiliser and offers holding roughly your age in bonds as a rough starting point, not a law. The right mix is one you can hold through a crash without selling.",
+    "text": "Balance stocks with bonds to fit your age and nerves",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-page investing policy for yourself and agree to review it only once a year.",
+    "meaning": "Bogle's closing message is to choose a low-cost, diversified portfolio and then leave it alone. Doing less, paying less and ignoring market noise is, for most people, the surest way to a good result.",
+    "text": "Simplicity wins: stay the course",
+    "type": "idea"
+   }
+  ],
+  "color": "#3f1d47",
+  "createdAt": 1796259213994,
+  "library": "finance",
+  "order": 287,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "The Little Book of Common Sense Investing"
  }
 ]
