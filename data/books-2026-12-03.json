@@ -1279,5 +1279,90 @@
     "apply": "Answer doubts about your work with a clear live demonstration rather than more argument."
    }
   ]
+ },
+ {
+  "id": "oil-101-2026120315",
+  "title": "Oil 101",
+  "author": "Morgan Downey",
+  "color": "#3a2a12",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 307,
+  "source": "hourly",
+  "createdAt": 1796331186978,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Crude oil is a mix of thousands of different molecules",
+    "meaning": "Downey starts with chemistry: crude is a blend of hydrocarbons that varies by field. Its density (API gravity) and sulfur content set how easy, and how valuable, it is to refine.",
+    "apply": "Next time you see an oil price quoted, check which grade it refers to and its API gravity and sulfur content."
+   },
+   {
+    "type": "idea",
+    "text": "Light, sweet crude earns a premium over heavy, sour crude",
+    "meaning": "Lighter, low-sulfur oils yield more gasoline and diesel with less processing, so refiners pay more for them. The light-heavy spread shifts as refinery capacity and supply change.",
+    "apply": "Look up the current Brent versus a heavy-sour benchmark spread and note what it says about refiner demand."
+   },
+   {
+    "type": "idea",
+    "text": "Refineries split crude by boiling point, then upgrade the heavy parts",
+    "meaning": "Distillation separates crude into fractions; cracking, coking and reforming turn low-value heavy streams into lighter fuels. Complex refineries can run cheaper crude and earn more.",
+    "apply": "When analysing a refiner, find its complexity (e.g. Nelson index) and the crude slate it can process."
+   },
+   {
+    "type": "idea",
+    "text": "Refiners earn the crack spread, not the oil price",
+    "meaning": "A refiner's margin is roughly the value of the products it sells minus the cost of crude it buys. The 3-2-1 crack spread is a common shorthand for that margin.",
+    "apply": "Track a 3-2-1 crack spread for a few weeks alongside a refiner's share price to see how closely they move."
+   },
+   {
+    "type": "idea",
+    "text": "A few benchmarks price most of the world's oil",
+    "meaning": "Grades like WTI, Brent and Dubai act as reference prices; most physical cargoes trade at a differential to one of them. Knowing which benchmark applies explains regional price gaps.",
+    "apply": "Pick one oil producer you follow and find out which benchmark its realised prices are tied to."
+   },
+   {
+    "type": "idea",
+    "text": "Futures markets turn oil into a tradable promise",
+    "meaning": "Exchange-traded futures let producers, refiners and airlines lock in prices and let speculators take the other side. The futures curve is the market's price for oil delivered over time.",
+    "apply": "Pull up the current WTI futures curve and compare the front month with the contract a year out."
+   },
+   {
+    "type": "idea",
+    "text": "Contango and backwardation reveal how tight the market is",
+    "meaning": "When future prices sit above spot (contango), supply is ample and storage pays. When spot exceeds futures (backwardation), barrels are needed now. The curve's shape is a fast read on balance.",
+    "apply": "Note whether the oil curve is in contango or backwardation today and what it implies for storage owners."
+   },
+   {
+    "type": "idea",
+    "text": "Storage connects today's oil to tomorrow's price",
+    "meaning": "Tanks, salt caverns and even tankers let traders hold oil when the curve pays for it. Storage costs and capacity limit how steep contango can get.",
+    "apply": "For a midstream or tanker company you follow, check how much of its revenue depends on storage demand."
+   },
+   {
+    "type": "idea",
+    "text": "Shipping is a market of its own",
+    "meaning": "Oil moves mostly by tanker and pipeline. Freight rates, vessel classes and chokepoints affect delivered cost and can widen price gaps between regions.",
+    "apply": "Identify the main shipping route or pipeline behind one regional oil price spread you care about."
+   },
+   {
+    "type": "idea",
+    "text": "Inventories are the scoreboard traders watch",
+    "meaning": "Weekly stock data, such as US EIA reports, show whether supply is outrunning demand. Changes versus normal levels often move prices more than headline output.",
+    "apply": "Read this week's EIA petroleum status report and note crude and gasoline stock changes versus expectations."
+   },
+   {
+    "type": "idea",
+    "text": "OPEC's spare capacity is the market's shock absorber",
+    "meaning": "Producers able to raise output quickly can calm price spikes; when spare capacity is thin, small disruptions move prices sharply.",
+    "apply": "Check current estimates of OPEC spare capacity before forming a view on oil price risk."
+   },
+   {
+    "type": "idea",
+    "text": "Price signals ripple through the whole value chain",
+    "meaning": "From upstream drilling to refining, shipping and retail fuel, each segment earns money differently. Understanding where margin sits explains why oil companies react differently to the same price move.",
+    "apply": "Map one integrated oil company's segments and note which benefit and which suffer when crude rises."
+   }
+  ]
  }
 ]
