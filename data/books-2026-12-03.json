@@ -1364,5 +1364,90 @@
     "apply": "Map one integrated oil company's segments and note which benefit and which suffer when crude rises."
    }
   ]
+ },
+ {
+  "id": "ibn-sina-avicenna-2026120316",
+  "title": "Ibn Sina (Avicenna)",
+  "author": "Life and work",
+  "color": "#2e1f4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 308,
+  "source": "hourly",
+  "createdAt": 1796334806264,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A teenage prodigy who outran his teachers",
+    "meaning": "Born around 980 near Bukhara, Ibn Sina had memorised the Quran by about ten and mastered logic, mathematics and medicine as a teenager. By his own account he soon found his tutors had little left to teach him and went on alone.",
+    "apply": "Pick one skill where you rely on others to explain everything. Spend two hours this week learning it from primary sources yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Forty readings, then a three-dirham breakthrough",
+    "meaning": "He said he read Aristotle's Metaphysics forty times and still couldn't grasp its purpose. A bookseller pressed a cheap commentary by al-Farabi on him, and it suddenly unlocked the whole work.",
+    "apply": "If a hard text or model isn't clicking after real effort, stop rereading it. Find one good commentary or explainer written by someone who already gets it."
+   },
+   {
+    "type": "idea",
+    "text": "Cure the king, earn the library",
+    "meaning": "Still in his teens, he helped treat the Samanid ruler Nuh ibn Mansur. His reward was access to the royal library, where he read books he said he had never seen before and never saw again.",
+    "apply": "Ask for access, not just pay: when you deliver for a senior client or boss, request entry to the data, people or rooms you couldn't otherwise reach."
+   },
+   {
+    "type": "idea",
+    "text": "When stuck, step away, then return",
+    "meaning": "In his autobiography he describes going to the mosque to pray when a problem defeated him, and working late into the night. He said answers sometimes came to him in his sleep.",
+    "apply": "Next time a model or memo stalls, write the exact question down, take a walk or sleep on it, and revisit it first thing the next morning."
+   },
+   {
+    "type": "idea",
+    "text": "The Canon: medicine as one ordered system",
+    "meaning": "His Canon of Medicine gathered Greek, Persian and Indian medicine with his own observations into five organised books. Translated into Latin in the 12th century, it was taught in European universities into the 1600s.",
+    "apply": "Turn your scattered notes on one topic into a single structured document with sections. Organisation is how knowledge becomes usable by others."
+   },
+   {
+    "type": "idea",
+    "text": "Test a remedy under strict conditions",
+    "meaning": "The Canon set out rules for judging a drug: test it pure, on a clear-cut condition, watch its effect over time and check that the result repeats. It is an early framework for controlled testing.",
+    "apply": "Before trusting a new tactic, define the test: one change at a time, a clear metric and a repeat. Run one such small experiment this week."
+   },
+   {
+    "type": "idea",
+    "text": "The Book of Healing heals the mind",
+    "meaning": "Despite its name, his Kitab al-Shifa is not about medicine. It is a vast encyclopedia of logic, natural science, mathematics and metaphysics, meant to cure ignorance the way the Canon treats the body.",
+    "apply": "Map your knowledge gaps in your field: list the three topics outside your speciality that most affect your work, and start one."
+   },
+   {
+    "type": "idea",
+    "text": "The floating man knows he exists",
+    "meaning": "Imagine a person created in mid-air, blindfolded, limbs apart, sensing nothing. Ibn Sina argued this person would still be aware of their own self, so the self is not the same as the body.",
+    "apply": "Take ten quiet minutes without inputs this week. Notice what you think when nothing external is feeding you; it shows what you actually believe."
+   },
+   {
+    "type": "idea",
+    "text": "Existence is not part of what a thing is",
+    "meaning": "He distinguished a thing's essence, what it is, from the fact that it exists. Since ordinary things need not exist, he argued their existence must ultimately trace back to a Necessary Existent.",
+    "apply": "In analysis, separate what a business is from whether it should exist at all. Ask what has to stay true for it to keep existing."
+   },
+   {
+    "type": "idea",
+    "text": "Doing great work while the world shifts",
+    "meaning": "After the Samanid state fell he moved from court to court, at times a vizier, once imprisoned, often fleeing. He kept writing through all of it, reportedly dictating whole works on the move.",
+    "apply": "Build a portable work habit: one notebook or file and a fixed daily block you can keep even on travel or during upheaval."
+   },
+   {
+    "type": "idea",
+    "text": "Write so more people can learn",
+    "meaning": "Most of his works were in Arabic, the scholarly language, but his Danishnama, written for a patron, set out philosophy in Persian. It is among the earliest philosophical works in that language.",
+    "apply": "Rewrite one technical idea from your field in plain language for a non-specialist. If you can't, you may not understand it as well as you think."
+   },
+   {
+    "type": "idea",
+    "text": "A short wide life over a long narrow one",
+    "meaning": "He died in Hamadan in 1037, in his late fifties. A line often credited to him says he preferred a short life with breadth to a long, narrow one; the attribution is traditional, not certain.",
+    "apply": "Choose one new field to explore this month alongside your main work, and block a weekly hour for it."
+   }
+  ]
  }
 ]
