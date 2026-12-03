@@ -83,5 +83,90 @@
     "apply": "Identify one goal where you've stopped after a few rejections and commit to a specific number of further attempts."
    }
   ]
+ },
+ {
+  "id": "measure-what-matters-2026120301",
+  "author": "John Doerr",
+  "cards": [
+   {
+    "apply": "Rewrite one goal this week as 'I will ___ as measured by ___', with a number and a date in the second blank.",
+    "meaning": "Doerr defines an Objective as what you want to achieve: significant, concrete and inspiring. Key Results are how you'll know you got there: specific, time-bound and verifiable. Together they turn vague ambition into a checkable commitment.",
+    "text": "OKRs pair a direction with proof you got there",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask how your best-run team sets goals today, and steal one practice from them for your own work.",
+    "meaning": "Grove adapted Peter Drucker's management by objectives into what Intel called iMBOs. Doerr learned it as a young Intel employee in the 1970s, then carried it to Google's founders in 1999, when the startup had a few dozen employees.",
+    "text": "The method was born inside Intel under Andy Grove",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the single competitive threat to your business this quarter, and set one measurable result that answers it.",
+    "meaning": "When Motorola's chip threatened Intel's 8086 around 1980, Intel set company-wide OKRs to win design contracts. Every level aligned on one measurable goal, and Intel won the key IBM PC deal. Doerr uses it to show OKRs focusing a whole firm fast.",
+    "text": "Operation Crush: OKRs rallied Intel to win a war",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut your current priority list to three. Tell your manager which items you're dropping and why.",
+    "meaning": "Doerr argues the hardest part is choosing a few priorities and saying no to the rest. He suggests three to five objectives per cycle, each with a handful of key results. Too many goals dilute effort and blur what success means.",
+    "text": "Superpower one: focus and commit to what matters most",
+    "type": "idea"
+   },
+   {
+    "apply": "Share your quarterly goals with a colleague in another team and ask where your work overlaps or conflicts.",
+    "meaning": "Public OKRs, visible to everyone from the CEO down, let people see how their work ladders up. Doerr favours mixing top-down goals with bottom-up ones, roughly half each, so teams own their targets instead of just receiving them.",
+    "text": "Superpower two: align goals and connect the teams",
+    "type": "idea"
+   },
+   {
+    "apply": "Book a 15-minute weekly slot to score each of your key results honestly and note what's off track.",
+    "meaning": "OKRs are meant to be graded, often on a 0 to 1 scale, and checked in on through the cycle rather than filed away. Regular tracking surfaces problems early, while there's still time to adjust, drop or rewrite a goal.",
+    "text": "Superpower three: track progress so accountability is routine",
+    "type": "idea"
+   },
+   {
+    "apply": "Mark each goal as 'committed' or 'stretch'. For one stretch goal, sketch what you'd do differently to hit 10x.",
+    "meaning": "Doerr separates committed OKRs, which must be fully hit, from aspirational ones meant to stretch. At Google, hitting about 70% of a stretch goal counted as success. Ambitious targets push teams to rethink approaches rather than tweak.",
+    "text": "Superpower four: stretch goals unlock outsized results",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your team's headline metric measures real value to customers or just activity, and propose a better one.",
+    "meaning": "Doerr tells how YouTube set a bold goal of one billion hours of watch time per day, shifting its focus from views to time watched. The single metric reshaped search, recommendations and infrastructure, and it was reached in 2016.",
+    "text": "YouTube aimed for a billion hours of daily viewing",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit your key results: reword any that describe tasks into outcomes, and add a quality check beside one volume target.",
+    "meaning": "A key result like 'launch the feature' is a task; 'raise weekly active users 10%' is an outcome. Doerr warns against writing activities as results, and suggests pairing quantity goals with quality ones so a team can't hit a number by cutting corners.",
+    "text": "Key results measure outcomes, not a to-do list",
+    "type": "idea"
+   },
+   {
+    "apply": "Hold a short check-in with a report or peer this week focused only on their goals and what's blocking them.",
+    "meaning": "Doerr argues OKRs work best alongside continuous performance management. Frequent one-on-one conversations, two-way feedback and peer recognition keep goals alive and people engaged, instead of a once-a-year review that looks backward.",
+    "text": "CFRs: conversations, feedback and recognition replace annual reviews",
+    "type": "idea"
+   },
+   {
+    "apply": "When you set targets, notice where pay incentives push you to lowball. Set one goal you'd pick if pay weren't tied to it.",
+    "meaning": "If goals drive compensation, people sandbag and set safe targets. Doerr recommends decoupling OKRs from pay so teams feel free to aim high and report honestly. Reviews can still consider results, but not as a mechanical formula.",
+    "text": "Keep OKRs separate from bonuses and pay",
+    "type": "idea"
+   },
+   {
+    "apply": "Post your own goals and current score where your team can see them, misses included.",
+    "meaning": "Doerr stresses that the system amplifies existing culture; it can't replace trust. Leaders must model transparency by sharing their own OKRs and grading them openly, including misses, or the process becomes box-ticking.",
+    "text": "Culture decides whether OKRs take root or wither",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3d3a",
+  "createdAt": 1796280804600,
+  "library": "business",
+  "order": 293,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "Measure What Matters"
  }
 ]
