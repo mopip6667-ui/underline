@@ -1953,5 +1953,90 @@
     "apply": "For any cost-cutting story you invest in, check whether marketing and R&D are being starved. Ask where the next decade of growth comes from."
    }
   ]
+ },
+ {
+  "id": "principles-for-navigating-big-debt-crises-2026120223",
+  "author": "Ray Dalio",
+  "cards": [
+   {
+    "apply": "Pick one past crisis relevant to your sector and map its stages. Note which stage today's data most resembles.",
+    "meaning": "Dalio argues that debt crises are not freak events. By studying dozens of them across countries and centuries, he finds the same cause-and-effect sequence repeating, which lets you recognise where you are in the cycle.",
+    "text": "Debt crises follow a template, so they can be studied",
+    "type": "idea"
+   },
+   {
+    "apply": "For any company you cover, ask how much of recent revenue growth was funded by customers' or its own borrowing.",
+    "meaning": "Borrowing pulls future spending into the present. That boosts growth while debt rises, but the bill arrives later, when debt service eats into income and spending must fall below what it would otherwise be.",
+    "text": "Credit lets you spend more now and less later",
+    "type": "idea"
+   },
+   {
+    "apply": "Check where policy rates sit versus past cuts. Little room to cut means the next downturn may need other tools.",
+    "meaning": "Ordinary business cycles of roughly 5 to 10 years are managed by central banks moving interest rates. Underneath runs a long-term debt cycle lasting decades, where debt builds until rates can no longer be cut to fix things.",
+    "text": "Short debt cycles ride on top of a long one",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare debt growth to income growth for one market you invest in, like housing or private credit.",
+    "meaning": "In the bubble phase, rising asset prices make borrowers look creditworthy, so lending loosens and prices rise further. The danger sign is debt and debt service climbing much faster than incomes.",
+    "text": "A bubble is debt outgrowing the income to repay it",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one holding: what happens to its coverage ratios if rates rise two points and revenue falls 10%?",
+    "meaning": "Bubbles usually burst when central banks tighten or cash flows fall short of debt payments. Highly leveraged buyers are forced to sell, prices drop, collateral shrinks, and lending contracts in a self-reinforcing loop.",
+    "text": "The top comes when tightening meets heavy debt",
+    "type": "idea"
+   },
+   {
+    "apply": "Flag any company or sovereign you follow with large foreign-currency debt and weak domestic-currency revenue.",
+    "meaning": "If debt is in a country's own currency, its central bank can print and spread out the pain. If it is in foreign currency, there is no such escape, which is why emerging-market crises are often harsher and come with currency collapses.",
+    "text": "Who owes the debt, and in what currency, matters most",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask which kind of risk your portfolio is exposed to, and whether it holds anything that does well in the other.",
+    "meaning": "Dalio separates crises where falling demand and asset prices push toward deflation, like the US in the 1930s, from inflationary ones where money printing and a weak currency drive prices up, like Weimar Germany.",
+    "text": "Deflationary depressions and inflationary ones differ",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading central bank or budget news, label each action with the lever it pulls. It clarifies what comes next.",
+    "meaning": "Policymakers can cut spending (austerity), restructure or default on debt, print money and buy assets, or transfer wealth from haves to have-nots. Each lever has side effects, so none works alone.",
+    "text": "There are four levers to reduce debt burdens",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge policy by the balance, not any single move. Ask whether nominal growth is now above nominal interest rates.",
+    "meaning": "Austerity and defaults are deflationary, while printing money is inflationary. When they are balanced, debt burdens fall relative to income while growth stays positive and inflation stays moderate. That is Dalio's 'beautiful deleveraging'.",
+    "text": "A beautiful deleveraging balances the levers",
+    "type": "idea"
+   },
+   {
+    "apply": "For a leveraged business you know, compare its cost of debt to its revenue growth rate. A wider gap means safer.",
+    "meaning": "The key test for reducing debt burdens is whether incomes grow faster than the interest rate on the debt. Holding rates below growth slowly shrinks the debt ratio, but pushed too far it risks inflation and a falling currency.",
+    "text": "Keep nominal growth above nominal interest rates",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the decision you'd take if a key risk hit your work tomorrow, so you can act fast rather than debate.",
+    "meaning": "The worst outcomes come when leaders move too slowly or are blocked by law and politics. Dalio credits the 2008 response with quick, large moves, and stresses that crises are as much about political will as economics.",
+    "text": "Act early, forcefully, and within political limits",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a one-page checklist of the debt cycle signals in this book and review it each quarter.",
+    "meaning": "Dalio's core message is that when debts are in a currency the country controls, debt crises can be managed with the right understanding and policies. The real risk is ignorance and paralysis, not inevitability.",
+    "text": "Most debt crises can be managed well",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2440",
+  "createdAt": 1796273604493,
+  "library": "finance",
+  "order": 291,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Principles for Navigating Big Debt Crises"
  }
 ]
