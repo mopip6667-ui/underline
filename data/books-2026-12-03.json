@@ -1018,5 +1018,90 @@
     "apply": "Track where your energy actually goes for a week. Rare breakthroughs need a surplus, so protect the time that creates one."
    }
   ]
+ },
+ {
+  "id": "empire-of-ai-2026120312",
+  "author": "Karen Hao",
+  "cards": [
+   {
+    "apply": "Pick one AI vendor you rely on and list what it consumes beyond your fee: your data, workflows, lock-in. Price those in.",
+    "meaning": "Hao's central frame: a few labs claim resources that aren't theirs (data, land, water, energy), lean on cheap hidden labour, dominate research, and justify it all with a civilising mission. The metaphor is the lens for the whole book.",
+    "text": "Today's AI giants behave like empires, not ordinary companies.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading any mission statement, check whether the governance and incentives would still enforce it under pressure.",
+    "meaning": "Founded in 2015 with Elon Musk and Sam Altman among its backers, OpenAI pitched itself as a counterweight to corporate AI, sharing research openly. Hao traces how money and rivalry steadily eroded that founding promise.",
+    "text": "OpenAI began as a nonprofit promising openness for humanity.",
+    "type": "idea"
+   },
+   {
+    "apply": "In AI names you cover, model how much revenue must grow to justify each step up in training and data-centre capex.",
+    "meaning": "Leaders like Ilya Sutskever believed bigger models trained on more compute would keep getting smarter. That bet made progress a function of capital, which pushed OpenAI toward huge fundraising and away from its nonprofit roots.",
+    "text": "Scale became the strategy: more data, more chips, more money.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company changes its legal structure, map who gains control rights and whose returns become senior. Write it down.",
+    "meaning": "In 2019 OpenAI created a for-profit arm with capped returns, and Microsoft invested $1 billion soon after. Hao shows how the new structure tied the lab's direction ever closer to a commercial partner's needs.",
+    "text": "A capped-profit structure let the nonprofit raise billions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time someone argues 'we must move fast because it's dangerous', ask what evidence would justify slowing down instead.",
+    "meaning": "Hao describes rival camps she calls Boomers, eager to build and release, and Doomers, focused on catastrophic risk. Both, she argues, used urgency to justify speed and secrecy, and to keep control concentrated.",
+    "text": "Fear of danger and the race to ship pulled opposite ways.",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit one forecast built before a big shock in your sector. Ask which assumptions the shock quietly made obsolete.",
+    "meaning": "Released in November 2022 as a low-key research preview, ChatGPT drew millions of users within days. Its success turned OpenAI into a product company and set off an arms race of spending among Big Tech rivals.",
+    "text": "ChatGPT's surprise success reshaped the whole industry overnight.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one supplier how its AI training or moderation labour is sourced and paid. Note it as an ESG and headline risk.",
+    "meaning": "Hao reports on contractors in Kenya paid a few dollars an hour to label violent and abusive text so models would avoid it, and on Venezuelans doing data work during economic collapse. The polish depends on labour kept out of sight.",
+    "text": "Hidden workers clean the data that makes chatbots look polished.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any data-centre or utility exposure, check local water stress and permitting fights. They can delay projects and raise costs.",
+    "meaning": "Hao visits communities in Chile and Uruguay that pushed back against planned data centres during droughts. Training and serving large models needs vast energy and cooling, costs often borne locally while profits flow elsewhere.",
+    "text": "Data centres drain water and power where both are scarce.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a vendor cites its own benchmark, look for one independent evaluation before you repeat the number in a memo.",
+    "meaning": "As top researchers moved to well-paid corporate labs, Hao argues, independent academic work on AI's limits and harms shrank. When the companies fund and publish most of the science, outsiders struggle to check their claims.",
+    "text": "Industry money now shapes what AI research gets done.",
+    "type": "idea"
+   },
+   {
+    "apply": "Test a governance structure by asking what happens if the board actually uses its powers. Who could overrule it in practice?",
+    "meaning": "In November 2023 OpenAI's board fired Altman, saying he had not been consistently candid. Within days, nearly all staff threatened to quit and Microsoft offered them jobs, and Altman was reinstated. The nonprofit's oversight proved fragile.",
+    "text": "The 2023 board crisis exposed who really held power.",
+    "type": "idea"
+   },
+   {
+    "apply": "Track senior departures from risk and compliance roles at companies you follow. They are often an early warning sign.",
+    "meaning": "In 2024 Sutskever and other leaders of OpenAI's long-term safety team departed, and some former staff criticised the company's priorities. Hao reads this as the commercial engine overriding the founding safety rationale.",
+    "text": "Safety teams left as product launches took priority.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before buying the biggest model for a task, test whether a smaller, specialised one meets the need at lower cost and risk.",
+    "meaning": "Hao ends with Te Hiku Media in New Zealand, which built Māori speech recognition with consent and community control of the data. Her point: useful AI need not require ever-bigger models and extractive scale.",
+    "text": "Smaller, community-led AI shows another path is possible.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b1e2e",
+  "createdAt": 1796320440201,
+  "library": "finance",
+  "order": 304,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Empire of AI"
  }
 ]
