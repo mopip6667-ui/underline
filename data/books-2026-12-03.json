@@ -1449,5 +1449,90 @@
     "apply": "Choose one new field to explore this month alongside your main work, and block a weekly hour for it."
    }
   ]
+ },
+ {
+  "id": "the-millionaire-real-estate-investor-2026120317",
+  "author": "Gary Keller, Dave Jenks & Jay Papasan",
+  "cards": [
+   {
+    "apply": "Calculate the monthly passive income you'd need to cover your current lifestyle. Write that number down as your target.",
+    "meaning": "Keller frames the goal as reaching the point where passive income from investments covers your lifestyle. Real estate is presented as one of the most dependable vehicles for getting there because it pays rent while it appreciates.",
+    "text": "Financial freedom means your money works so you don't have to",
+    "type": "idea"
+   },
+   {
+    "apply": "List the top reason you haven't invested more. Next to it, write one step that would weaken that excuse this month.",
+    "meaning": "The book opens by tackling beliefs like 'I don't have the money', 'it's too risky' or 'the timing isn't right'. Keller argues these stop people from ever starting, while millionaire investors treat them as problems to solve.",
+    "text": "Most myths about investing are excuses in disguise",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your net worth goal for ten years from now. Then pick one habit a person at that level would already have and start it.",
+    "meaning": "Keller says big results start with big goals and the mindset to match. Investors who aim small tend to stay small, so he urges readers to think in terms of a million-dollar net worth and act like the investor they want to become.",
+    "text": "Think a million before you make a million",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one investor whose track record you respect. Write down three rules they follow and test one on your next deal.",
+    "meaning": "A core message is that successful investors use repeatable models. Rather than reinventing the wheel, study what millionaire investors actually do and copy the systems that work.",
+    "text": "Follow proven models instead of inventing your own",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a one-page net worth sheet this week: assets, debts, equity. Set a recurring reminder to update it every month.",
+    "meaning": "The Net Worth Model asks you to measure assets and liabilities regularly and focus on growing equity and cash flow. What gets measured gets managed, so a simple tracking habit drives better decisions.",
+    "text": "Net worth grows when you track it",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up an automatic transfer on payday into a dedicated investing account, even if the amount is small to begin with.",
+    "meaning": "The Budget Model treats saving as fuel for investing. Keller pushes readers to keep lifestyle costs in check and direct the surplus into assets that produce income, rather than letting raises disappear into bigger spending.",
+    "text": "Budget to invest, not just to spend less",
+    "type": "idea"
+   },
+   {
+    "apply": "Contact two people who see property deals before the public does, such as a broker or lender, and ask what they're seeing.",
+    "meaning": "The Lead Generation Model says you can't buy good properties if you never see them. Millionaire investors build networks of agents, lenders, owners and other investors so a stream of opportunities reaches them first.",
+    "text": "Great deals come from a steady flow of leads",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who is on your 'investment team' today. Identify the one missing role that would most improve your next deal and fill it.",
+    "meaning": "Keller stresses surrounding yourself with experts: agents, lenders, attorneys, accountants, property managers and mentors. The right team saves you money and mistakes and frees your time for finding and judging deals.",
+    "text": "Build a team; you can't invest at scale alone",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your own buy box: five non-negotiable criteria a property or stock must meet before you'll spend time on it.",
+    "meaning": "The book argues investors should define what makes a good property (location, condition, price versus value, cash flow) and what makes good terms (down payment, rate, flexibility). Deals that fail your criteria get passed over.",
+    "text": "Judge every deal by criteria and terms",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next valuation, estimate the price at which the deal stops making sense, and commit to walking away above it.",
+    "meaning": "A recurring idea is that profit is locked in at purchase. Buying below value with good terms creates a margin of safety; overpaying can't easily be fixed later, however well you manage the asset.",
+    "text": "You make your money when you buy",
+    "type": "idea"
+   },
+   {
+    "apply": "Rate yourself 1–10 on finding, buying and owning deals. Spend an hour this week improving your weakest skill.",
+    "meaning": "Keller breaks investing into three skills: finding opportunities, buying them on good terms, and owning them well. Ownership means managing tenants, maintenance and finances so the property keeps producing cash and gaining value.",
+    "text": "Find it, buy it, own it",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch a five-year plan with one investing milestone per year. Pin it where you'll see it when you set quarterly goals.",
+    "meaning": "The book describes a gradual path: start with one property, learn, then repeat and scale using equity and experience. Patience and consistency matter more than any single big win.",
+    "text": "Wealth is built over years, one property at a time",
+    "type": "idea"
+   }
+  ],
+  "color": "#0e3b2e",
+  "createdAt": 1796338392368,
+  "library": "finance",
+  "order": 309,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Millionaire Real Estate Investor"
  }
 ]
