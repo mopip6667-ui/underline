@@ -253,5 +253,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "The Structure of Scientific Revolutions"
+ },
+ {
+  "id": "digital-minimalism-2026120303",
+  "author": "Cal Newport",
+  "cards": [
+   {
+    "apply": "List the apps you open daily. Mark only those that clearly serve something you value, and question the rest.",
+    "meaning": "Newport defines digital minimalism as focusing online time on a small number of carefully chosen activities that strongly support what you value. Everything else you let go without guilt, instead of adopting every app that offers some small benefit.",
+    "text": "Choose a few tools on purpose; happily miss the rest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn off every non-essential notification on your phone today and see which ones you actually miss.",
+    "meaning": "He argues compulsive use is no accident. Features like unpredictable rewards and the pull of social approval, from likes to notifications, are designed to capture attention, so willpower alone is a weak defence.",
+    "text": "Many apps are engineered to keep you checking.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one service you use out of habit and estimate the hours it took last month. Decide if it was worth it.",
+    "meaning": "Borrowing Thoreau's idea that the cost of a thing is the amount of life you exchange for it, Newport says small benefits from many services can add up to a large total cost in attention and time.",
+    "text": "Clutter is costly: every tool charges you in time.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one tool you keep, set a rule: a time, a place or a purpose. Example: news only on desktop after lunch.",
+    "meaning": "His second principle is optimisation. Choosing a technology is only the first step; deciding exactly how and when to use it is what turns it from a distraction into something that truly helps.",
+    "text": "How you use a tool matters as much as which.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence on what you want your phone to do for you, and judge each new app against it.",
+    "meaning": "Newport points to the Amish, who judge new tools by whether they serve community values rather than rejecting tech outright. Deciding deliberately gives a sense of control that matters beyond the time saved.",
+    "text": "Being intentional with technology is satisfying in itself.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the optional apps you'd pause for 30 days and set a start date. Keep tools your job truly requires.",
+    "meaning": "His method: step away from optional technologies for thirty days, rediscover offline activities you enjoy, then bring back only tools that pass a strict test of real value and come with clear rules for use.",
+    "text": "Try a 30-day digital declutter.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one task this week, such as a commute or chore, with no audio or screen and let your mind wander.",
+    "meaning": "Newport defines solitude as a state free from input from other minds, not physical isolation. Podcasts, feeds and texts all count as input, and he warns that constant connection leaves many people with almost none.",
+    "text": "Solitude is time alone with your own thoughts.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule two 20-minute walks this week and leave the phone behind or switch it to airplane mode.",
+    "meaning": "He cites thinkers who used walking to think, and suggests regular phone-free walks as a simple way to win back solitude and give your mind space to process problems.",
+    "text": "Take long walks without your phone.",
+    "type": "idea"
+   },
+   {
+    "apply": "Instead of reacting to a colleague's post, message or call them to talk about it properly.",
+    "meaning": "Newport argues one-click feedback offers little of the value of real talk, while crowding it out. He favours conversation-centric communication: calls, meetings and visits over quick digital signals.",
+    "text": "Likes are a poor substitute for real conversation.",
+    "type": "idea"
+   },
+   {
+    "apply": "Tell your team or friends you're free for calls during one set slot each week, like Friday at 4pm.",
+    "meaning": "He suggests fixing a regular time when people know they can reach you for a call. It keeps conversation in your life without the endless back-and-forth of texting.",
+    "text": "Set conversation office hours.",
+    "type": "idea"
+   },
+   {
+    "apply": "Fix, build or practise something with your hands this week, and put it on your calendar.",
+    "meaning": "Newport argues free time feels best when it asks something of you: crafts, sport, learning a skill or group activities. Building things in the physical world gives a satisfaction that scrolling cannot.",
+    "text": "Prefer demanding leisure over passive consumption.",
+    "type": "idea"
+   },
+   {
+    "apply": "Move one social app off your phone for a week and use it only on a laptop at a set time.",
+    "meaning": "His practical tactics include deleting social apps from your phone, using them on a computer only, and treating social media like a professional who uses it for set purposes rather than idle browsing.",
+    "text": "Make your devices less addictive by design.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1d33",
+  "createdAt": 1796288018031,
+  "library": "work",
+  "order": 295,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Digital Minimalism"
  }
 ]
