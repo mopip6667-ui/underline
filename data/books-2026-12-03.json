@@ -338,5 +338,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Digital Minimalism"
+ },
+ {
+  "title": "The Price We Pay",
+  "author": "Marty Makary",
+  "color": "#3b3a14",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 296,
+  "source": "hourly",
+  "createdAt": 1796291607710,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Medical prices are a hidden tax on ordinary Americans",
+    "meaning": "Makary, a Johns Hopkins surgeon, argues the crisis is less about medicine than pricing. Bills are opaque, unpredictable and often unrelated to cost, and the burden falls on working families through premiums, deductibles and stagnant wages.",
+    "apply": "Pull your last explanation of benefits and list each line's billed vs paid amount. Note how far apart they are."
+   },
+   {
+    "type": "idea",
+    "text": "Some hospitals sue their own patients over unpaid bills",
+    "meaning": "He documents nonprofit hospitals filing lawsuits and garnishing wages from low-income patients, often over inflated list prices. The practice shows how far billing can drift from a hospital's charitable mission.",
+    "apply": "When reviewing a hospital system's credit or bonds, ask how much of revenue relies on aggressive collections."
+   },
+   {
+    "type": "idea",
+    "text": "The same procedure can cost wildly different amounts nearby",
+    "meaning": "Prices for identical services vary several-fold between hospitals in one city, with no link to quality. Without visible prices, patients can't shop and providers face little pressure to compete on cost.",
+    "apply": "Before any planned scan or procedure, call two providers and ask for the cash price. Record the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Surprise bills turn routine care into financial shocks",
+    "meaning": "Patients chose an in-network hospital yet got billed by out-of-network anesthesiologists, radiologists or ambulances they never picked. Makary treats this as a predatory design flaw, not bad luck.",
+    "apply": "Ask before any planned procedure: are all clinicians, including anesthesia, in my network? Get it in writing."
+   },
+   {
+    "type": "idea",
+    "text": "Middlemen profit from complexity, not from care",
+    "meaning": "Pharmacy benefit managers and other intermediaries earn on rebates and spreads tied to high list prices. Their incentives can favour pricier drugs, so complexity itself becomes a profit centre.",
+    "apply": "When analysing any company, ask who gains if prices rise. Map the fees every intermediary takes."
+   },
+   {
+    "type": "idea",
+    "text": "A large share of care is unnecessary",
+    "meaning": "Makary cites surveys of doctors who believe a meaningful portion of tests, procedures and prescriptions isn't needed. Fee-for-service pay rewards volume, so overtreatment is a business model as much as a mistake.",
+    "apply": "For your next non-urgent test, ask your doctor: what changes if we skip this? Decide with that answer."
+   },
+   {
+    "type": "idea",
+    "text": "Doctors can be measured against peers to curb overuse",
+    "meaning": "He describes using data to show surgeons how their rates of a procedure compare with colleagues. Most outliers changed behaviour once they saw the numbers, without punishment.",
+    "apply": "Build a simple peer comparison for one metric your team controls. Share it privately and watch behaviour shift."
+   },
+   {
+    "type": "idea",
+    "text": "Price transparency is the most powerful reform",
+    "meaning": "Makary highlights clinics like the Surgery Center of Oklahoma that post all-in cash prices online, often far below hospital rates. Visible prices let patients and employers reward value.",
+    "apply": "In your own business, publish one price you currently hide. Test whether clarity wins more customers."
+   },
+   {
+    "type": "idea",
+    "text": "Employers can bypass the system by contracting directly",
+    "meaning": "Some self-insured employers negotiate bundled prices directly with high-quality providers, even paying travel for surgery. They cut costs while improving outcomes, showing buyers have more power than they use.",
+    "apply": "If your firm is self-insured, ask HR whether it uses direct contracts or centres of excellence."
+   },
+   {
+    "type": "idea",
+    "text": "Health care's waste is someone's revenue",
+    "meaning": "Every inefficiency has a constituency defending it, which is why reform stalls. Makary argues change must come from honest doctors, employers and patients demanding fairness rather than waiting for Washington.",
+    "apply": "When a process looks wasteful, identify who is paid by it before proposing a fix. Plan for their objections."
+   },
+   {
+    "type": "idea",
+    "text": "Fair pricing restores trust in medicine",
+    "meaning": "Makary's core plea is moral: medicine depends on trust, and predatory billing erodes it. Fixing prices is not just economics but a way to return the profession to its mission.",
+    "apply": "Audit one customer touchpoint at work that could feel predatory. Remove it, even at a small cost to revenue."
+   },
+   {
+    "type": "idea",
+    "text": "Investors should watch where pricing power hides",
+    "meaning": "For analysts, the book is a map of rents in health care: list prices, rebates, out-of-network billing and collections. Policy shifts like transparency rules threaten exactly those profit pools.",
+    "apply": "For a health care holding, estimate revenue at risk if prices became public. Factor it into your thesis."
+   }
+  ],
+  "id": "the-price-we-pay-2026120304"
  }
 ]
