@@ -1103,5 +1103,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "Empire of AI"
+ },
+ {
+  "id": "code-of-the-samurai-2026120313",
+  "author": "Daidoji Yuzan",
+  "cards": [
+   {
+    "apply": "Before your next big meeting, ask: if this were my last week here, what would I do properly instead of half-heartedly?",
+    "meaning": "Daidoji Yuzan opens with this as the samurai's first duty. Remembering that any day could be your last is meant to make you careful and dutiful in the present, not grim.",
+    "text": "Keep your own death in mind, every single day.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring habit you know is quietly costing you, like late nights or a petty feud, and drop it this week.",
+    "meaning": "Yuzan argues that someone aware of death avoids needless quarrels, overindulgence and careless risks. The awareness is practical: it protects health, relationships and reputation.",
+    "text": "Remembering death makes you live better, and longer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block two hours this week to read deeply in a field next to your own, such as accounting if you're in sales.",
+    "meaning": "A warrior who knows only fighting is incomplete, Yuzan says. Young samurai should study letters and history alongside martial skill, so they can judge well and understand the principles behind their conduct.",
+    "text": "Learning is a duty, not a luxury.",
+    "type": "idea"
+   },
+   {
+    "apply": "Call or visit a parent or mentor who invested in you, and thank them for one specific thing.",
+    "meaning": "For Yuzan, filial piety comes first: someone who neglects the parents who raised them cannot be trusted to serve a lord faithfully. Character shows first at home.",
+    "text": "Duty to parents is the root of all loyalty.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do a 30-minute 'readiness check': back up files, update your CV and review your emergency fund.",
+    "meaning": "Writing in a long era of peace, Yuzan warns that samurai were growing soft. Readiness means keeping equipment, skills and attention in order before anything is needed.",
+    "text": "Stay alert and ready, even in peaceful times.",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut one recurring expense you don't value, and redirect half of it to something generous.",
+    "meaning": "Yuzan praises thrift that keeps a household solvent, but condemns hoarding and meanness. Money is saved so you can meet obligations and help others when it matters, not for its own sake.",
+    "text": "Be frugal, but never stingy.",
+    "type": "idea"
+   },
+   {
+    "apply": "List every debt you carry with its rate, and set up one extra payment on the most expensive one.",
+    "meaning": "He warns against borrowing and living beyond one's means: debt makes a retainer anxious, distracted and vulnerable to dishonourable choices. Solvency underpins integrity.",
+    "text": "Avoid debt and live within your stipend.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before any big purchase this month, write down what it commits you to keep paying for in the future.",
+    "meaning": "Yuzan advises modest homes and possessions. Lavish building drains resources, invites envy and ties you to comfort, while a samurai should be ready to move or serve at short notice.",
+    "text": "Don't build a grand house you can't defend or afford.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team update, credit a colleague's contribution by name and leave your own wins understated.",
+    "meaning": "Yuzan is scornful of warriors who brag about past exploits or gossip about colleagues' failings. Real courage stays quiet; talk inflates your record and poisons the group.",
+    "text": "Never boast, and never belittle others' deeds.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you repeat any piece of internal news this week, ask whether the person who told you would be comfortable.",
+    "meaning": "A retainer who repeats confidential matters, even casually, betrays his lord and harms his own standing. Discretion is treated as a basic test of whether someone can be trusted with responsibility.",
+    "text": "Keep secrets entrusted to you.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a junior team member what slows their work down, and remove one obstacle for them.",
+    "meaning": "Yuzan urges care for servants and subordinates: being harsh to people who can't answer back is a sign of a small character. Loyalty from below is earned by fair treatment.",
+    "text": "Treat those below you with consideration.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one useful task this week that nobody will see or reward, purely because it's the right thing for the team.",
+    "meaning": "Yuzan contrasts true retainers with those who serve only for stipend and advancement. Someone motivated only by reward will abandon you in hard times; character is revealed when there's no payoff.",
+    "text": "Serve out of loyalty, not for the paycheck.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2f1a",
+  "createdAt": 1796324035023,
+  "library": "history",
+  "order": 305,
+  "shelf": "warrior",
+  "source": "hourly",
+  "title": "Code of the Samurai"
  }
 ]
