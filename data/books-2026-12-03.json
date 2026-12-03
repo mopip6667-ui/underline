@@ -1534,5 +1534,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "The Millionaire Real Estate Investor"
+ },
+ {
+  "id": "den-of-thieves-2026120318",
+  "author": "James B. Stewart",
+  "cards": [
+   {
+    "apply": "List the confidential deal or company information you hold this week, and confirm who is and isn't allowed to see it.",
+    "meaning": "Dennis Levine, an M&A banker who ended up at Drexel Burnham Lambert, traded on confidential deal information through an offshore account at Bank Leu in the Bahamas. Stewart shows how ordinary ambition slid into crime one tip at a time.",
+    "text": "Insider trading started small, with one banker and a secret account",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat the odd complaint or unexplained data point on your desk as a lead, not noise. Trace one back to its source this week.",
+    "meaning": "In 1985 Merrill Lynch received an anonymous letter from Caracas about brokers trading on inside information. Following that thread led the SEC to Bank Leu and then to Levine. Huge frauds often surface through one small, odd signal.",
+    "text": "An anonymous letter unravelled the whole ring",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing a counterparty, ask who depends on whom. Map which relationships would expose you if one person started talking.",
+    "meaning": "Levine pleaded guilty and named Ivan Boesky, the star arbitrageur who had paid him for tips. Boesky then cooperated too, even recording conversations. Each deal with prosecutors moved the case further up the chain.",
+    "text": "Every cooperator hands investigators a bigger fish",
+    "type": "idea"
+   },
+   {
+    "apply": "For any manager or analyst with an unusually smooth record, write down the specific, repeatable source of their edge.",
+    "meaning": "Boesky was celebrated as a genius of risk arbitrage, betting on takeover targets. Stewart shows much of his record rested on illegal tips about deals before they were announced. A track record that seems too consistent deserves scrutiny.",
+    "text": "Boesky's edge was information, not analysis",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask how your portfolio or firm would fare if a key partner admitted wrongdoing tomorrow. Note your single biggest reputational dependency.",
+    "meaning": "Boesky agreed to pay $100 million and plead guilty to a felony, and the announcement stunned markets. It revealed that respected names had been trading on stolen information and opened inquiries into far bigger players.",
+    "text": "Boesky Day shook Wall Street in November 1986",
+    "type": "idea"
+   },
+   {
+    "apply": "When a new financing tool succeeds, separate the product's merit from the incentives around it. Judge both before investing.",
+    "meaning": "Michael Milken built Drexel into a powerhouse by selling high-yield bonds that funded companies and takeovers banks would not touch. Stewart separates a genuinely useful market from the trading abuses that grew up around it.",
+    "text": "Junk bonds were a real innovation with real abuses",
+    "type": "idea"
+   },
+   {
+    "apply": "Where one person controls pricing, data and relationships in your team, add a second set of eyes on the books this week.",
+    "meaning": "Milken's desk dominated the junk market so completely that it set prices and terms with little challenge. Stewart argues that unchecked dominance made it easier to hide improper arrangements, such as secret parking of stock.",
+    "text": "Market power without oversight invites rule-bending",
+    "type": "idea"
+   },
+   {
+    "apply": "Decline any gift, perk or favour this week that you would hesitate to disclose to your compliance team or your boss.",
+    "meaning": "Kidder Peabody banker Martin Siegel passed inside information to Boesky in exchange for cash delivered in briefcases. Once someone takes the first improper payment, they lose the freedom to say no.",
+    "text": "Small favours and side deals become a web of obligation",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your largest contracts for clauses that give the other side outsized leverage, like cross-default or freeze rights.",
+    "meaning": "Rudy Giuliani's office in Manhattan threatened racketeering charges, which could freeze a firm's assets before trial. That threat helped push Drexel to plead guilty rather than fight. Legal leverage can decide outcomes before facts are tested.",
+    "text": "Prosecutors used RICO to pressure Wall Street firms",
+    "type": "idea"
+   },
+   {
+    "apply": "Before forming a view on a public accusation, wait for the specific charge and evidence. Separate the allegation from the proof.",
+    "meaning": "Goldman Sachs arbitrageur Robert Freeman was arrested in his office in 1987, but the initial charges were dropped and he later pleaded to a far narrower count. Stewart shows zeal for headlines can damage innocent reputations.",
+    "text": "Some arrests overreached and later fell apart",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your team rewards in practice. If it is only revenue, propose one metric that also rewards doing things the right way.",
+    "meaning": "Drexel pleaded guilty, paid a $650 million penalty, and filed for bankruptcy in February 1990. Its culture rewarded revenue above everything, and when trust broke, funding disappeared fast. Reputation is a balance-sheet asset.",
+    "text": "Drexel's fall shows a firm can die of one culture",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one grey-area practice in your industry you've accepted as normal, and decide whether you'd defend it publicly.",
+    "meaning": "Milken pleaded guilty in 1990 to six securities violations, paid hundreds of millions in fines and settlements, and went to prison. Stewart's lesson is that brilliance and wealth do not exempt anyone from the rules.",
+    "text": "Even the king of junk bonds was not untouchable",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d1c24",
+  "createdAt": 1796341968174,
+  "library": "finance",
+  "order": 310,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "Den of Thieves"
  }
 ]
