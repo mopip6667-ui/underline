@@ -1868,5 +1868,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "The Consolation of Philosophy"
+ },
+ {
+  "id": "dream-big-2026120222",
+  "title": "Dream Big",
+  "author": "Cristiane Correa",
+  "color": "#5a2a0a",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 290,
+  "source": "hourly",
+  "createdAt": 1796269994301,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Three Brazilians copied Goldman Sachs and built an empire",
+    "meaning": "In 1971 Jorge Paulo Lemann bought a small Rio brokerage, Garantia, and modelled it on Goldman Sachs. Marcel Telles and Beto Sicupira joined and became partners. The culture they forged there became the template for everything they bought later.",
+    "apply": "Name one firm whose culture you admire and write down the two habits you would copy into your own team."
+   },
+   {
+    "type": "idea",
+    "text": "Hire people who are poor, smart and hungry to win",
+    "meaning": "Garantia looked for \"PSDs\": poor, smart, with a deep desire to get rich. Pedigree mattered less than drive. Young recruits were handed real responsibility early and judged only on results.",
+    "apply": "In your next hiring discussion, ask what the candidate has already built or won on their own, not just where they studied."
+   },
+   {
+    "type": "idea",
+    "text": "Make your best people owners, not employees",
+    "meaning": "Top performers were offered partnership stakes, and the partners kept recycling equity to the next generation. Pay was modest; bonuses and ownership were large. People who owned the upside behaved like owners.",
+    "apply": "Check how your own pay or your team's incentives are tied to results. Propose one change that links reward more directly to outcomes."
+   },
+   {
+    "type": "idea",
+    "text": "Dreaming big costs the same as dreaming small",
+    "meaning": "A motto closely associated with Lemann: a huge ambition takes no more effort to hold than a modest one. The trio set goals that looked absurd for a Brazilian firm, such as owning the world's largest brewer, and then worked backwards.",
+    "apply": "Rewrite one goal for this quarter at ten times the size, then list what would have to be true to hit it."
+   },
+   {
+    "type": "idea",
+    "text": "Steal shamelessly from the best operators you can find",
+    "meaning": "When they bought retailer Lojas Americanas in 1982, they wrote to leading American retailers and went to learn from them, including Sam Walton of Walmart. They imported practices wholesale rather than inventing their own.",
+    "apply": "Pick the best competitor or peer in your field and study one specific process of theirs in detail this week."
+   },
+   {
+    "type": "idea",
+    "text": "Buy a sleepy company and install a hungry culture",
+    "meaning": "In 1989 Garantia bought Brahma, a bureaucratic old brewer. Telles moved in, scrapped executive perks, opened up the offices and brought in Garantia-style targets and bonuses. The beer did not change; the management did.",
+    "apply": "When you analyse a company, ask whether its problem is the business or the managers. A fixable culture can be a mispriced asset."
+   },
+   {
+    "type": "idea",
+    "text": "Justify every cost from zero, every single year",
+    "meaning": "Zero-based budgeting became the group's signature: no line item survives just because it existed last year. Each manager must defend spending from scratch, and savings are tracked as tightly as sales.",
+    "apply": "Take one recurring cost you control and ask: if we were starting today, would we pay this? Cut or renegotiate it if not."
+   },
+   {
+    "type": "idea",
+    "text": "Set a few simple targets and cascade them down",
+    "meaning": "Goals start at the top and break into concrete targets for every level, down to the front line. Everyone knows the few numbers they are measured on, and results are reviewed constantly.",
+    "apply": "Write the three numbers you are really judged on. If you can't, ask your manager this week and agree them in writing."
+   },
+   {
+    "type": "idea",
+    "text": "When you can't beat your rival, merge with it",
+    "meaning": "Brahma combined with its old enemy Antarctica to form AmBev in 1999. AmBev then joined Interbrew to create InBev in 2004, and InBev bought Anheuser-Busch in 2008. Each deal brought more scale for the same cost-cutting machine.",
+    "apply": "In any industry you cover, map who could merge with whom and where the cost savings would come from. Consolidation often drives returns."
+   },
+   {
+    "type": "idea",
+    "text": "Even a great culture can rot from the top",
+    "meaning": "Garantia itself faltered in the 1990s: the founders stepped back, partners chased short-term gains, and the bank was hurt in the emerging-market crises. It was sold to Credit Suisse in 1998. The trio learned that culture needs constant tending.",
+    "apply": "Ask who in your team would carry its standards if you left tomorrow. Spend time this week developing that person."
+   },
+   {
+    "type": "idea",
+    "text": "Partner with patient capital for the biggest deals",
+    "meaning": "Through 3G Capital, founded in 2004, they bought Burger King in 2010 and teamed up with Warren Buffett's Berkshire Hathaway to buy Heinz in 2013. Pairing operators with long-term money let them reach far bigger targets.",
+    "apply": "If you pitch an idea, think about who could back it with patient money and what you would bring that they lack."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting costs is a tool, not a growth strategy",
+    "meaning": "Events after the book tested the model. Kraft Heinz took a $15.4 billion write-down in 2019 as its brands lagged, and Lojas Americanas revealed a multibillion-real accounting hole in 2023. Cost discipline works best alongside investment in products.",
+    "apply": "For any cost-cutting story you invest in, check whether marketing and R&D are being starved. Ask where the next decade of growth comes from."
+   }
+  ]
  }
 ]
