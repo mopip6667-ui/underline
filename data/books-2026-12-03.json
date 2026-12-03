@@ -678,5 +678,90 @@
   "source": "hourly",
   "title": "A Guide to the Good Life",
   "id": "a-guide-to-the-good-life-2026120307"
+ },
+ {
+  "id": "the-art-of-thinking-clearly-2026120308",
+  "author": "Rolf Dobelli",
+  "cards": [
+   {
+    "apply": "Before copying a winning strategy this week, list three people or firms that tried it and failed. Ask what separated them.",
+    "meaning": "For every famous author, founder or fund you hear about, many more tried the same thing and vanished. Because only the winners stay visible, we overrate our own odds of success.",
+    "text": "Survivorship bias hides the graveyard of failures",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a programme or school boasts about its graduates' results, ask how strong those people were before they joined.",
+    "meaning": "Swimmers don't get their physique from swimming so much as people built that way become top swimmers. Dobelli warns we often confuse what selects people with what shapes them.",
+    "text": "The swimmer's body illusion: selection, not cause",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one ongoing project and ask: knowing what I know now, would I start this today? If not, plan the exit.",
+    "meaning": "Money, time or effort already spent is gone whatever you do next. Yet we keep funding bad projects to justify past choices, which only adds to the loss.",
+    "text": "Sunk costs should not steer the next decision",
+    "type": "idea"
+   },
+   {
+    "apply": "When a stock or idea is suddenly popular in your circle, write your own thesis first, before reading what everyone else thinks.",
+    "meaning": "We assume something is correct because many others are doing it. It's a useful shortcut in unfamiliar situations, but it fuels bubbles, fads and herd panics.",
+    "text": "Social proof: the crowd feels right, even when wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "For your biggest current conviction, write down the evidence that would prove you wrong, then go look for it.",
+    "meaning": "Dobelli calls it the mother of all misconceptions. We read new information so it supports our existing views and quietly ignore what contradicts them.",
+    "text": "Confirmation bias: we filter for what we already believe",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, judge a senior person's claim on its evidence. Ask one clarifying question you'd ask anyone else.",
+    "meaning": "We defer to experts, uniforms and rank more than their track record deserves. Dobelli points to doctors, economists and pilots whose errors went unchallenged.",
+    "text": "Authority bias: titles make us stop thinking",
+    "type": "idea"
+   },
+   {
+    "apply": "Before estimating a risk this week, look up the base rate instead of relying on the stories you remember.",
+    "meaning": "We judge how common something is by how easily examples come to mind. Dramatic, recent or memorable events crowd out duller but more frequent risks.",
+    "text": "Availability bias: vivid examples feel more likely",
+    "type": "idea"
+   },
+   {
+    "apply": "Test an expert's depth by asking a follow-up two levels below the headline. Real knowledge holds up; scripts run out.",
+    "meaning": "Dobelli separates true expertise from people who've learned to perform it. His opening tale of Max Planck's driver giving the lecture is a well-known anecdote, likely apocryphal.",
+    "text": "Chauffeur knowledge: fluent talk isn't real understanding",
+    "type": "idea"
+   },
+   {
+    "apply": "When you get a recommendation from a broker, banker or vendor this week, note exactly how they get paid for it.",
+    "meaning": "People respond to the rewards built into a system, often in ways its designers never intended. Dobelli urges asking who benefits before trusting advice.",
+    "text": "Incentives explain more than intentions do",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one recent decision based on what you knew at the time, not on how it turned out. Note what you'd change.",
+    "meaning": "A good result doesn't prove a good decision, and a bad one doesn't prove a bad call. Luck matters, so judging by outcomes alone teaches the wrong lessons.",
+    "text": "Outcome bias: judge decisions by process, not results",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing a pitch or forecast, find the typical success rate for that category and adjust from there.",
+    "meaning": "Vivid details pull our attention away from basic statistics. A specific story can make a rare outcome seem likely even when the underlying odds are tiny.",
+    "text": "Base-rate neglect: start with how common things are",
+    "type": "idea"
+   },
+   {
+    "apply": "Try one week without news apps. Replace that time with one long-form article or book chapter on your field.",
+    "meaning": "Dobelli argues news is mostly irrelevant noise that distorts our sense of risk and eats attention. He suggests deeper sources such as long articles and books instead.",
+    "text": "The news illusion: less news, clearer thinking",
+    "type": "idea"
+   }
+  ],
+  "color": "#173d4a",
+  "createdAt": 1796305982334,
+  "library": "psych",
+  "order": 300,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "The Art of Thinking Clearly"
  }
 ]
