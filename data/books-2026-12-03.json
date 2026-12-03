@@ -848,5 +848,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Freedom's Forge"
+ },
+ {
+  "id": "the-prophet-and-the-age-of-the-caliphates-2026120310",
+  "author": "Hugh Kennedy",
+  "cards": [
+   {
+    "apply": "Before judging a new team or market, map its old loyalties. Write down who owes what to whom before proposing change.",
+    "meaning": "Kennedy opens with pre-Islamic Arabia: nomadic and settled tribes, Meccan trade and shrine prestige. Tribal loyalty and honour stayed central long after the conquests, steering alliances, armies and feuds for centuries.",
+    "text": "Arabia's tribal world shaped everything that followed",
+    "type": "idea"
+   },
+   {
+    "apply": "Ideas spread through structures. Pair your next proposal with a concrete mechanism: an owner, a forum and a way to settle disagreements.",
+    "meaning": "In Medina the Prophet became arbiter, lawgiver and commander, binding rival tribes into one umma. Kennedy stresses that this political community, able to raise armies and settle disputes, is what made later expansion possible.",
+    "text": "Muhammad built a community, not just a creed",
+    "type": "idea"
+   },
+   {
+    "apply": "When a team is fighting internally, give it a shared external target. Name one competitor or customer problem for everyone to attack.",
+    "meaning": "Under Abu Bakr and Umar, Arab armies broke Byzantine and Sasanian power in barely a generation. Raiding that once set tribes against each other was redirected against wealthy, exhausted empires, rewarding loyalty with booty and stipends.",
+    "text": "Conquest channelled tribal energy outward",
+    "type": "idea"
+   },
+   {
+    "apply": "Where people sit shapes what they become. Look at how your team is physically or digitally grouped and whether it isolates anyone.",
+    "meaning": "Conquerors were settled in new camp-cities like Kufa, Basra and Fustat rather than scattered across the land. Paid from a central register, the diwan, they stayed a distinct ruling class, and these cities became political tinderboxes.",
+    "text": "The garrison city was the engine of early Islam",
+    "type": "idea"
+   },
+   {
+    "apply": "Follow the money in any organisation. Before a reorg or deal, trace who controls budgets; that is where real authority sits.",
+    "meaning": "A thread through the book: power belonged to whoever controlled revenue and could pay soldiers. Disputes over who received stipends and booty lay behind the murder of Uthman and much of the turmoil that followed.",
+    "text": "Who pays the army rules the state",
+    "type": "idea"
+   },
+   {
+    "apply": "Unresolved succession fights leave scars for decades. Make sure your key roles have a clear, agreed backup before they are needed.",
+    "meaning": "Uthman's killing in 656 led to war between Ali and Mu'awiya, including the stand-off at Siffin. The conflict hardened divisions that became Sunni, Shi'a and Kharijite positions, shaping Islam's politics and theology ever after.",
+    "text": "The first civil war split the community for good",
+    "type": "idea"
+   },
+   {
+    "apply": "A loyal core is powerful but can alienate everyone else. List the groups outside your inner circle and one way to bring each in.",
+    "meaning": "Mu'awiya won by building a disciplined Syrian army tied to him by patronage. Kennedy shows Umayyad power rested on that regional base, a strength that became a weakness as Iraq, Iran and other provinces felt excluded.",
+    "text": "The Umayyads ruled through Syria's loyal army",
+    "type": "idea"
+   },
+   {
+    "apply": "Consolidate after a win. This week standardise one messy process, a template, a report or a naming system, that everyone uses.",
+    "meaning": "After the second civil war, Abd al-Malik switched administration to Arabic, minted distinctively Islamic coins and built the Dome of the Rock. These steps gave the state a clear Arab-Islamic identity and a working bureaucracy.",
+    "text": "Abd al-Malik turned a conquest into an empire",
+    "type": "idea"
+   },
+   {
+    "apply": "Second-class insiders become your biggest risk. Check whether newer or acquired staff get the same voice and rewards as the old guard.",
+    "meaning": "Non-Arab converts, the mawali, often found themselves treated as second-class, while tribal feuds between Qays and Yaman split the army. Resentment in Khurasan gave the Abbasid movement its recruits and its chance.",
+    "text": "Exclusion of converts fuelled revolution",
+    "type": "idea"
+   },
+   {
+    "apply": "Location signals priorities. If your growth is in a new market or segment, move real resources and leadership attention there, not just slides.",
+    "meaning": "After overthrowing the Umayyads in 750, the Abbasids founded Baghdad in 762 under al-Mansur. The shift toward Iraq and Iranian traditions of court and bureaucracy made the caliphate a cosmopolitan empire rather than an Arab one.",
+    "text": "The Abbasids moved the centre east to Baghdad",
+    "type": "idea"
+   },
+   {
+    "apply": "Beware solutions that create a new power you can't control. Before outsourcing a core function, ask who will hold the leverage in five years.",
+    "meaning": "To escape unreliable factions, al-Mu'tasim built an army of Turkish slave soldiers and moved the court to Samarra. Within a generation these troops were making and murdering caliphs, and central authority began to unravel.",
+    "text": "Slave soldiers brought strength, then capture",
+    "type": "idea"
+   },
+   {
+    "apply": "Decentralisation isn't failure if the culture holds. Identify which shared values matter most and protect those over control.",
+    "meaning": "By the tenth century, provincial dynasties ruled much of the empire and the Buyids took Baghdad in 945, leaving the caliph a figurehead. Kennedy shows that Islamic civilisation kept flourishing even as political unity dissolved.",
+    "text": "The caliphate fragmented into successor states",
+    "type": "idea"
+   }
+  ],
+  "color": "#5c1a1a",
+  "createdAt": 1796313203571,
+  "library": "history",
+  "order": 302,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "The Prophet and the Age of the Caliphates"
  }
 ]
