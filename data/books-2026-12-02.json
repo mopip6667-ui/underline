@@ -1783,5 +1783,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Scarcity"
+ },
+ {
+  "id": "the-consolation-of-philosophy-2026120221",
+  "author": "Boethius",
+  "cards": [
+   {
+    "apply": "Next time a setback hits, write down what you're telling yourself about it, then ask what a calm doctor would say.",
+    "meaning": "Boethius wrote this around 524 in prison, awaiting execution under King Theodoric. Lady Philosophy arrives, drives off the weeping Muses of self-pity, and diagnoses him: he has forgotten what he is. The whole book is her cure.",
+    "text": "Philosophy visits a condemned man as a physician, not a mourner",
+    "type": "idea"
+   },
+   {
+    "apply": "If you're stinging from a lost deal or role, list what you actually still have before judging the loss.",
+    "meaning": "Boethius admits that losing wealth, office and reputation hurts most by comparison with what he had. Philosophy replies that the pain comes from a mistaken belief that those gifts were ever permanently his.",
+    "text": "“In adverse fortune the worst sting of misery is to have been happy.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Stress-test one plan this week against a downturn. Assume the wheel turns and decide now what you'd do.",
+    "meaning": "Fortune speaks for herself: change is her nature, so complaining that she turned is like complaining the sea has waves. Whoever accepted her gifts accepted her terms.",
+    "text": "“If it takes to standing still, it ceases to be the wheel of Fortune.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Separate one goal into what you control (effort, judgement) and what you don't (outcome). Measure yourself on the first.",
+    "meaning": "Money, status and praise are on loan from outside. Philosophy argues you cannot lose what never belonged to you, and the only thing truly your own is your mind and character.",
+    "text": "Nothing Fortune gave you was ever truly yours",
+    "type": "idea"
+   },
+   {
+    "apply": "Reframe one frustration this week by asking how someone who'd envy your position would see it.",
+    "meaning": "In H. R. James's translation the line continues: every lot is happy if borne with equanimity. Exile to one man is home to another. The similar line in Hamlet (“nothing either good or bad”) came a millennium later.",
+    "text": "“Nothing is wretched, but thinking makes it so.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Before your next status purchase, ask what it would add to you, not just to how you look.",
+    "meaning": "Owning beautiful things does not make the owner beautiful. Boethius goes through wealth, rank and fine possessions and shows each borrows its shine from outside the person.",
+    "text": "“The flashing light is in the jewels, not in the man.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one thing you're chasing and name the deeper good behind it. Look for a more direct route to that good.",
+    "meaning": "People chase these because each promises a piece of the true good: sufficiency, respect, power, renown or joy. But each delivers only a slice, and often its opposite. Riches, for instance, bring the need for guards.",
+    "text": "Wealth, power, fame and pleasure are only fragments of happiness",
+    "type": "idea"
+   },
+   {
+    "apply": "Drop one task this week that's purely for appearances and give the time to work that has real substance.",
+    "meaning": "Philosophy notes the earth is a dot in the heavens and only a small part is inhabited. Any name, however famous, lasts a moment compared with eternity, so living for reputation is building on sand.",
+    "text": "Fame shrinks to nothing against the scale of the universe",
+    "type": "idea"
+   },
+   {
+    "apply": "Reach out this week to someone who stood by you during a hard stretch and thank them specifically.",
+    "meaning": "Good fortune deceives with flattery, while bad fortune reveals what is fleeting and who stays. Philosophy tells Boethius that in true friends he has found the most precious of all riches.",
+    "text": "Bad luck shows you who your real friends are",
+    "type": "idea"
+   },
+   {
+    "apply": "When a rival wins by cutting corners, refocus on your own standards rather than copying their shortcut.",
+    "meaning": "In Book IV Philosophy argues that the good are always strong and the bad weak, because evil cuts a person off from the good everyone naturally seeks. Getting away with wrongdoing is worse for the wrongdoer than being caught.",
+    "text": "The wicked are punished by their own wickedness",
+    "type": "idea"
+   },
+   {
+    "apply": "Zoom out on a recent annoying setback: review it against your five-year goals before reacting.",
+    "meaning": "Boethius distinguishes the single divine plan seen all at once from fate, its working out step by step in events. What looks random or unjust from inside the timeline can make sense from the whole.",
+    "text": "Providence is the plan, fate is how it unfolds in time",
+    "type": "idea"
+   },
+   {
+    "apply": "Make one key decision this week as if you'll answer for it, since your choices stay genuinely yours.",
+    "meaning": "To reconcile free will with God's foreknowledge, Boethius argues God sees all time as one present. Knowing what we will freely choose no more forces the choice than watching someone walk forces them to walk.",
+    "text": "“Eternity is the possession of endless life whole and perfect at a single moment.”",
+    "type": "quote"
+   }
+  ],
+  "color": "#3a2f12",
+  "createdAt": 1796266479132,
+  "library": "mind",
+  "order": 289,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "The Consolation of Philosophy"
  }
 ]

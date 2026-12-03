@@ -24,7 +24,8 @@
   "on-anger-2026120120": "on-anger.json",
   "leviathan-2026120121": "leviathan.json",
   "the-iliad-2026120212": "iliad.json",
-  "progress-and-poverty-2026120215": "progress-and-poverty.json"
+  "progress-and-poverty-2026120215": "progress-and-poverty.json",
+  "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -55,7 +56,8 @@
   "onanger": "on-anger.json",
   "leviathan": "leviathan.json",
   "iliad": "iliad.json",
-  "progressandpoverty": "progress-and-poverty.json"
+  "progressandpoverty": "progress-and-poverty.json",
+  "consolationofphilosophy": "consolation-of-philosophy.json"
  },
  "meta": {
   "apology.json": {
@@ -202,6 +204,11 @@
    "title": "Progress and Poverty",
    "author": "Henry George",
    "chapters": 64
+  },
+  "consolation-of-philosophy.json": {
+   "title": "The Consolation of Philosophy",
+   "author": "Boethius",
+   "chapters": 42
   }
  }
 }
