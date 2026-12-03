@@ -11,16 +11,16 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "John C. Bogle",
-       "t": "The Little Book of Common Sense Investing"
-      },
-      {
        "a": "Warren Buffett & Lawrence Cunningham",
        "t": "The Essays of Warren Buffett"
       },
       {
-       "t": "The Warren Buffett Way",
-       "a": "Robert G. Hagstrom"
+       "a": "Robert G. Hagstrom",
+       "t": "The Warren Buffett Way"
+      },
+      {
+       "t": "The Joys of Compounding",
+       "a": "Gautam Baid"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "The Everything War"
       },
       {
-       "t": "Super Pumped",
-       "a": "Mike Isaac"
+       "t": "Empire of AI",
+       "a": "Karen Hao"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "The Man Who Broke Capitalism"
       },
       {
-       "t": "American Icon",
-       "a": "Bryce G. Hoffman"
+       "t": "Freedom's Forge",
+       "a": "Arthur Herman"
       }
      ]
     },
@@ -65,12 +65,12 @@
      "name": "Aviation",
      "suggest": [
       {
-       "a": "Robert Gandt",
-       "t": "Skygods"
-      },
-      {
        "a": "Alastair Gordon",
        "t": "Empires of the Sky"
+      },
+      {
+       "t": "The Wright Brothers",
+       "a": "David McCullough"
       }
      ]
     },
@@ -87,8 +87,8 @@
        "t": "Oil 101"
       },
       {
-       "t": "The New Map",
-       "a": "Daniel Yergin"
+       "t": "Volt Rush",
+       "a": "Henry Sanderson"
       }
      ]
     },
@@ -103,6 +103,10 @@
       {
        "a": "Michael Gross",
        "t": "The Big Score"
+      },
+      {
+       "t": "The Millionaire Real Estate Investor",
+       "a": "Gary Keller"
       }
      ]
     },
@@ -119,8 +123,8 @@
        "t": "Den of Thieves"
       },
       {
-       "t": "The Bankers' New Clothes",
-       "a": "Anat Admati & Martin Hellwig"
+       "t": "Morgan: American Financier",
+       "a": "Jean Strouse"
       }
      ]
     },
@@ -137,8 +141,8 @@
        "t": "The Cola Wars"
       },
       {
-       "t": "Dream Big",
-       "a": "Cristiane Correa"
+       "t": "Onward",
+       "a": "Howard Schultz"
       }
      ]
     },
@@ -151,12 +155,12 @@
        "t": "The Price We Pay"
       },
       {
-       "a": "Michael E. Porter & Elizabeth Olmsted Teisberg",
-       "t": "Redefining Health Care"
+       "a": "David Goldhill",
+       "t": "Catastrophic Care"
       },
       {
-       "t": "Catastrophic Care",
-       "a": "David Goldhill"
+       "t": "The Truth About the Drug Companies",
+       "a": "Marcia Angell"
       }
      ]
     },
@@ -173,8 +177,8 @@
        "t": "The Changing World Order"
       },
       {
-       "t": "Principles for Navigating Big Debt Crises",
-       "a": "Ray Dalio"
+       "t": "The Alchemists",
+       "a": "Neil Irwin"
       }
      ]
     }
@@ -199,8 +203,8 @@
        "t": "The Making of the Atomic Bomb"
       },
       {
-       "t": "The Code Breaker",
-       "a": "Walter Isaacson"
+       "a": "Walter Isaacson",
+       "t": "The Code Breaker"
       }
      ]
     },
@@ -213,12 +217,12 @@
        "t": "Science and Civilization in Islam"
       },
       {
-       "a": "Dimitri Gutas",
-       "t": "Greek Thought, Arabic Culture"
+       "a": "Ahmad Y. al-Hassan & Donald R. Hill",
+       "t": "Islamic Technology: An Illustrated History"
       },
       {
-       "t": "Islamic Technology: An Illustrated History",
-       "a": "Ahmad Y. al-Hassan & Donald R. Hill"
+       "t": "Medieval Islamic Medicine",
+       "a": "Peter E. Pormann & Emilie Savage-Smith"
       }
      ]
     },
@@ -235,8 +239,8 @@
        "t": "The Song of the Cell"
       },
       {
-       "a": "Neil Shubin",
-       "t": "Your Inner Fish"
+       "t": "Entangled Life",
+       "a": "Merlin Sheldrake"
       }
      ]
     }
@@ -257,12 +261,12 @@
        "t": "Dynasty"
       },
       {
-       "a": "Rob Goodman & Jimmy Soni",
-       "t": "Rome's Last Citizen"
+       "a": "Tom Holland",
+       "t": "Pax"
       },
       {
-       "t": "Pax",
-       "a": "Tom Holland"
+       "t": "Augustus",
+       "a": "Adrian Goldsworthy"
       }
      ]
     },
@@ -279,7 +283,7 @@
        "t": "Lords of the Horizons"
       },
       {
-       "t": "When Baghdad Ruled the Muslim World",
+       "t": "The Prophet and the Age of the Caliphates",
        "a": "Hugh Kennedy"
       }
      ]
@@ -293,12 +297,12 @@
        "t": "Alexander the Great"
       },
       {
-       "a": "B. H. Liddell Hart",
-       "t": "Scipio Africanus: Greater Than Napoleon"
-      },
-      {
        "a": "Charles Esdaile",
        "t": "Napoleon's Wars"
+      },
+      {
+       "t": "The Mask of Command",
+       "a": "John Keegan"
       }
      ]
     },
@@ -315,8 +319,8 @@
        "t": "Musashi"
       },
       {
-       "t": "The Unfettered Mind",
-       "a": "Takuan Soho"
+       "t": "The Warrior Ethos",
+       "a": "Steven Pressfield"
       }
      ]
     }
@@ -333,18 +337,18 @@
      "name": "Ancient Greeks",
      "suggest": [
       {
-       "a": "Homer",
-       "free": true,
-       "t": "The Iliad"
-      },
-      {
        "a": "Plato",
        "free": true,
        "t": "The Last Days of Socrates"
       },
       {
-       "t": "Lives of the Eminent Philosophers",
        "a": "Diogenes Laertius",
+       "free": true,
+       "t": "Lives of the Eminent Philosophers"
+      },
+      {
+       "t": "Poetics",
+       "a": "Aristotle",
        "free": true
       }
      ]
@@ -362,8 +366,8 @@
        "t": "Lives of the Stoics"
       },
       {
-       "t": "A Guide to the Good Life",
-       "a": "William B. Irvine"
+       "a": "William B. Irvine",
+       "t": "A Guide to the Good Life"
       }
      ]
     },
@@ -382,8 +386,8 @@
        "t": "Thus Spoke Zarathustra"
       },
       {
-       "t": "The Consolation of Philosophy",
-       "a": "Boethius",
+       "t": "Pensées",
+       "a": "Blaise Pascal",
        "free": true
       }
      ]
@@ -405,12 +409,12 @@
        "t": "The Righteous Mind"
       },
       {
-       "a": "Sendhil Mullainathan & Eldar Shafir",
-       "t": "Scarcity"
+       "a": "Robert M. Sapolsky",
+       "t": "Behave"
       },
       {
-       "t": "Behave",
-       "a": "Robert M. Sapolsky"
+       "t": "The Elephant in the Brain",
+       "a": "Kevin Simler & Robin Hanson"
       }
      ]
     },
@@ -427,8 +431,8 @@
        "t": "The Failure of Risk Management"
       },
       {
-       "t": "The Drunkard's Walk",
-       "a": "Leonard Mlodinow"
+       "t": "Radical Uncertainty",
+       "a": "John Kay & Mervyn King"
       }
      ]
     },
@@ -441,12 +445,12 @@
        "t": "Unfair Advantage"
       },
       {
-       "a": "Adam Grant",
-       "t": "Think Again"
-      },
-      {
        "a": "David McRaney",
        "t": "How Minds Change"
+      },
+      {
+       "t": "The Art of Thinking Clearly",
+       "a": "Rolf Dobelli"
       }
      ]
     }
@@ -467,12 +471,12 @@
        "t": "Understanding Michael Porter"
       },
       {
-       "a": "Avinash Dixit and Barry Nalebuff",
-       "t": "The Art of Strategy"
+       "a": "David B. Yoffie & Michael A. Cusumano",
+       "t": "Strategy Rules"
       },
       {
-       "t": "Strategy Rules",
-       "a": "David B. Yoffie & Michael A. Cusumano"
+       "t": "The Innovator's Solution",
+       "a": "Clayton Christensen & Michael Raynor"
       }
      ]
     },
@@ -489,8 +493,8 @@
        "t": "Hatching Twitter"
       },
       {
-       "t": "Measure What Matters",
-       "a": "John Doerr"
+       "a": "John Doerr",
+       "t": "Measure What Matters"
       }
      ]
     }
@@ -515,8 +519,8 @@
        "t": "Make Time"
       },
       {
-       "t": "Willpower",
-       "a": "Roy F. Baumeister & John Tierney"
+       "t": "The Power of Full Engagement",
+       "a": "Jim Loehr & Tony Schwartz"
       }
      ]
     },
@@ -533,8 +537,8 @@
        "t": "Hyperfocus"
       },
       {
-       "t": "Getting Things Done",
-       "a": "David Allen"
+       "t": "Digital Minimalism",
+       "a": "Cal Newport"
       }
      ]
     }
