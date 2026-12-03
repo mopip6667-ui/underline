@@ -593,5 +593,90 @@
     "apply": "Put one small exploratory bet on your calendar now, while your main work is going well, rather than when it slows."
    }
   ]
+ },
+ {
+  "author": "William B. Irvine",
+  "cards": [
+   {
+    "apply": "Write one sentence describing what you want your life to be about. Check this week's calendar against it.",
+    "meaning": "Irvine argues most people drift without a clear grand goal for living or a strategy for reaching it. The danger is a life spent chasing things that, on reflection, never mattered. Stoicism offers one ready-made answer worth testing.",
+    "text": "You need a philosophy of life, not just a career plan",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one negative emotion that cost you energy this week and ask what belief sat underneath it.",
+    "meaning": "The Stoics are caricatured as cold and joyless. Irvine shows their aim was a calm state free of grief, anger and anxiety, filled with positive feelings like joy. Virtue, living as reason suggests, was the route to it.",
+    "text": "The Stoic goal was tranquility, not suppressing emotion",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a routine meeting with a colleague or client, briefly imagine it was your last. Notice what you'd do differently.",
+    "meaning": "Spend a moment imagining the loss of your job, health or loved ones. Irvine calls it negative visualization. It is not meant to cause worry but to fight hedonic adaptation, the habit of taking good things for granted.",
+    "text": "Negative visualization: picture losing what you have",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big purchase or promotion push, list three things you already have that you once badly wanted.",
+    "meaning": "We quickly get used to a raise, a bigger house or a new gadget, then want more. Irvine sees this treadmill as a main source of dissatisfaction. Learning to want what you already have breaks it.",
+    "text": "Hedonic adaptation steals the joy from every upgrade",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort your top three work worries into the three buckets. Drop the ones you can't touch at all.",
+    "meaning": "Epictetus divided things into what is and isn't up to us. Irvine adds a middle category: things we influence but don't control. That middle zone, like winning a deal or a game, is where most worry lives.",
+    "text": "Split life into what you control, partly control, or don't",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite one outcome goal, like 'close the deal', as an effort goal, like 'deliver the strongest pitch I can'.",
+    "meaning": "For things you only partly control, Irvine suggests internalizing goals. A tennis player aims to play their best, not to win. You keep full effort while making failure far less painful.",
+    "text": "Set internal goals: aim at your effort, not the outcome",
+    "type": "idea"
+   },
+   {
+    "apply": "When a setback lands, give yourself one minute, then ask only: 'What's my best next move from here?'",
+    "meaning": "The past can't be changed, and the present moment is already fixed. Irvine reads the Stoics as urging acceptance of both, while still working to shape the future. Wishing things were otherwise only adds misery.",
+    "text": "Be a fatalist about the past and the present moment",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one small voluntary discomfort this week: a cold shower, skipping a snack, or walking instead of driving.",
+    "meaning": "The Stoics sometimes chose cold, hunger or plain living on purpose. Irvine explains this builds confidence that you can handle harder times, and makes ordinary comforts feel richer.",
+    "text": "Choose discomfort voluntarily, so hardship can't break you",
+    "type": "idea"
+   },
+   {
+    "apply": "Tonight, spend five minutes asking: what upset me today, was it in my control, and how would I respond next time?",
+    "meaning": "Seneca described examining his day before sleep, asking where he fell short and how to improve. Irvine recommends this habit of reflection to make Stoic practice stick, without harsh self-punishment.",
+    "text": "Review your day each evening like a Stoic",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time someone takes a dig at you, try a light self-deprecating reply instead of a defense.",
+    "meaning": "Irvine draws on Stoic advice that insults only harm if we accept them. Consider whether the critic is right or poorly informed. Self-deprecating humor, or simply not responding, often works best.",
+    "text": "Answer insults with humor, or with nothing at all",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one decision this week you're making mainly to impress someone. Ask what you'd choose if no one would know.",
+    "meaning": "Seeking status makes your happiness depend on others' opinions, which you don't control. The Stoics valued their own judgment over applause. Irvine sees freeing yourself from this as a major gain in tranquility.",
+    "text": "Stop chasing fame and other people's approval",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one technique from this book and use it daily for a week without telling anyone. Then judge the results.",
+    "meaning": "Irvine advises adopting Stoicism without announcing it, to avoid mockery and pressure. Progress is gradual, and lapses are normal. The aim is steady improvement, not instant sagehood.",
+    "text": "Start practicing quietly, and expect to stumble",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a3d",
+  "createdAt": 1796302428616,
+  "library": "mind",
+  "order": 299,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "A Guide to the Good Life",
+  "id": "a-guide-to-the-good-life-2026120307"
  }
 ]
