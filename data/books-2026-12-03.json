@@ -423,5 +423,90 @@
    }
   ],
   "id": "the-price-we-pay-2026120304"
+ },
+ {
+  "title": "The Mask of Command",
+  "author": "John Keegan",
+  "color": "#2c2a4a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 297,
+  "source": "hourly",
+  "createdAt": 1796295234980,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Leadership is a mask the commander wears for the troops",
+    "meaning": "Keegan argues generalship is partly theatre: a commander must project a chosen persona to the men he leads. That mask is shaped by the culture, the army and the age, not just by personal temperament.",
+    "apply": "Write down the persona your team sees in you during a crisis. Ask one colleague whether it matches what you intend to project."
+   },
+   {
+    "type": "idea",
+    "text": "Five imperatives every commander must answer",
+    "meaning": "Keegan names kinship, prescription, sanction, action and example. A leader must bond with his men, speak to them directly, reward and punish, choose when to fight, and share their danger.",
+    "apply": "Score yourself 1-5 on each of the five for your current role. Pick the weakest and do one thing about it before Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Alexander: heroic leadership from the very front",
+    "meaning": "Alexander led charges in person and was wounded repeatedly, nearly dying at the siege of a Malli town in India. His authority rested on visibly sharing, and exceeding, the risks his Macedonians took.",
+    "apply": "On your hardest project this week, take the most unpleasant task yourself rather than delegating it."
+   },
+   {
+    "type": "idea",
+    "text": "Heroism has a cost: the leader becomes irreplaceable",
+    "meaning": "Because everything depended on Alexander's personal example, his empire had no stable successor and split apart soon after his death. Heroic command inspires, but it concentrates risk in one person.",
+    "apply": "List decisions only you can make on your team. Hand one of them, with clear guardrails, to a deputy this week."
+   },
+   {
+    "type": "idea",
+    "text": "Wellington: anti-heroic, but always at the crisis point",
+    "meaning": "Wellington disliked theatrics and showed little emotion, yet at Waterloo he rode to wherever the line was threatened. Keegan calls this anti-heroic: presence and judgement without glamour.",
+    "apply": "When a deal or deadline wobbles, show up in person at the point of trouble instead of asking for a status email."
+   },
+   {
+    "type": "idea",
+    "text": "See the ground with your own eyes",
+    "meaning": "Wellington relied heavily on personal observation, riding the field to judge events himself rather than trusting reports alone. Keegan stresses that information decays as it travels up a chain.",
+    "apply": "Before your next investment or hiring call, go see the asset, site or person directly instead of relying only on the memo."
+   },
+   {
+    "type": "idea",
+    "text": "Grant: the unheroic general who won by clarity",
+    "meaning": "Grant dressed plainly, avoided display and showed little interest in personal glory. His strength lay in clear written orders, persistence and a firm grip on the strategic aim of destroying enemy armies.",
+    "apply": "Rewrite your next instruction to the team so it fits in three plain sentences: goal, deadline, who decides."
+   },
+   {
+    "type": "idea",
+    "text": "Democratic armies need leaders who look like citizens",
+    "meaning": "Keegan argues Grant's plain style suited a citizen army of a republic. Soldiers of a democracy respond to a leader who seems one of them, not to aristocratic grandeur.",
+    "apply": "Drop one status signal in your next team meeting, such as sitting at the head of the table or speaking first."
+   },
+   {
+    "type": "idea",
+    "text": "Hitler: the false hero who commanded from a bunker",
+    "meaning": "Hitler built his image on his record as a front-line soldier in the First World War. Yet in the Second he rarely visited the fighting and directed armies from distant headquarters through maps.",
+    "apply": "Check whether your decisions rest on fresh contact with customers or staff, or on dashboards. Book a real conversation this week."
+   },
+   {
+    "type": "idea",
+    "text": "Distance from the front corrupts judgement",
+    "meaning": "Far from the fighting, Hitler issued rigid no-retreat orders and overrode generals who could see the situation. Keegan shows how isolation plus a heroic self-image produced disastrous micromanagement.",
+    "apply": "Identify one call you are making from a distance. Ask the person closest to it what they would do, and weigh it seriously."
+   },
+   {
+    "type": "idea",
+    "text": "Personal example still matters in modern war",
+    "meaning": "Even as weapons kept commanders further back, troops still judged leaders by whether they shared risk and hardship. Keegan treats example as the imperative a commander can least afford to neglect.",
+    "apply": "Stay late or come in early alongside your team during the next crunch, not just send encouragement."
+   },
+   {
+    "type": "idea",
+    "text": "The nuclear age demands post-heroic leaders",
+    "meaning": "Keegan concludes that with nuclear weapons, the heroic urge to seek decisive battle could be catastrophic. Modern leaders must value caution, restraint and calculation over glory.",
+    "apply": "Before a bold move this week, write the worst plausible outcome. If it is ruinous, size the bet down."
+   }
+  ],
+  "id": "the-mask-of-command-2026120305"
  }
 ]
