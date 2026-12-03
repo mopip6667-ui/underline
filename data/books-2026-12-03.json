@@ -1188,5 +1188,96 @@
   "shelf": "warrior",
   "source": "hourly",
   "title": "Code of the Samurai"
+ },
+ {
+  "id": "the-wright-brothers-2026120314",
+  "title": "The Wright Brothers",
+  "author": "David McCullough",
+  "color": "#1e3050",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 306,
+  "source": "hourly",
+  "createdAt": 1796327613501,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A cheap toy and a house of books started it all",
+    "meaning": "Their father, Bishop Milton Wright, filled the Dayton home with books and once brought back a rubber-band toy helicopter. McCullough shows the boys' lifelong curiosity grew from a home that rewarded reading and tinkering.",
+    "apply": "Spend 30 minutes this week reading outside your field, and note one idea you could test at work."
+   },
+   {
+    "type": "idea",
+    "text": "No degrees, just a bicycle shop and skilled hands",
+    "meaning": "Neither brother formally finished high school. Their bicycle business paid for the experiments and taught them light, precise machinery, the very skills flight demanded.",
+    "apply": "List the practical skills your current job gives you, and ask which bigger problem they could help you solve."
+   },
+   {
+    "type": "idea",
+    "text": "Begin by reading everything the experts have written",
+    "meaning": "After glider pioneer Otto Lilienthal died in a crash in 1896, Wilbur wrote to the Smithsonian in 1899 asking for its publications on flight. They studied what others had tried before building anything.",
+    "apply": "Before starting a new project, gather the three best existing sources on it and read them first."
+   },
+   {
+    "type": "idea",
+    "text": "Treat flight as a control problem, not a power problem",
+    "meaning": "Others chased bigger engines. The Wrights saw that the real unsolved problem was balancing and steering a machine in shifting air, much as a cyclist balances a bike.",
+    "apply": "Identify the true bottleneck in a stalled project this week, rather than just adding more resources to it."
+   },
+   {
+    "type": "idea",
+    "text": "Watch birds, twist a box, and find the answer",
+    "meaning": "Wilbur noticed birds twisting their wingtips to keep balance. Idly twisting a long cardboard box in the shop, he saw how wings could be warped to do the same, the root of their control system.",
+    "apply": "Look for a working solution in a nearby field or system and ask how it could transfer to your problem."
+   },
+   {
+    "type": "idea",
+    "text": "Pick your test ground with data, not convenience",
+    "meaning": "They asked the Weather Bureau for wind records and chose Kitty Hawk, North Carolina, for its steady winds, soft sand and isolation. The remote site cost comfort but gave ideal conditions for testing.",
+    "apply": "Choose where you test your next idea for the quality of feedback it gives, not for what is easiest."
+   },
+   {
+    "type": "idea",
+    "text": "When the published numbers fail, make your own",
+    "meaning": "Their 1901 glider lifted far less than accepted tables predicted, and a discouraged Wilbur doubted men would fly in his lifetime. Instead of quitting, they decided the established data was wrong.",
+    "apply": "When a trusted assumption keeps failing in your model, test it directly instead of blaming your execution."
+   },
+   {
+    "type": "idea",
+    "text": "A homemade wind tunnel beat the world's experts",
+    "meaning": "Back in Dayton they built a small wind tunnel and tested a couple of hundred miniature wing shapes. The data they gathered let them design the far better 1902 glider.",
+    "apply": "Build a small, cheap test that generates your own evidence before committing serious money to a decision."
+   },
+   {
+    "type": "idea",
+    "text": "Build what you can't buy",
+    "meaning": "No manufacturer could supply a light enough engine, so their mechanic Charlie Taylor built one in about six weeks. They designed the propellers themselves, treating them as rotating wings.",
+    "apply": "If a key tool or vendor doesn't fit your need, sketch what a simple in-house version would take."
+   },
+   {
+    "type": "idea",
+    "text": "Twelve seconds on December 17, 1903 changed history",
+    "meaning": "Orville flew about 120 feet in 12 seconds near Kitty Hawk. That day's fourth flight, by Wilbur, covered 852 feet in 59 seconds. Few newspapers paid serious attention.",
+    "apply": "Ship a small, working first version of your idea; the world needn't notice for it to count."
+   },
+   {
+    "type": "idea",
+    "text": "The well-funded rival lost to the frugal brothers",
+    "meaning": "Samuel Langley had War Department money and fame, yet his Aerodrome plunged into the Potomac in December 1903. The Wrights funded their work themselves from the bike shop.",
+    "apply": "When sizing up a competitor, weigh their learning speed and discipline, not just their budget."
+   },
+   {
+    "type": "idea",
+    "text": "Practice in a cow pasture made flight practical",
+    "meaning": "At Huffman Prairie near Dayton in 1904 and 1905 they flew again and again, learning to turn and circle. By October 1905 Wilbur stayed up for about 39 minutes.",
+    "apply": "Schedule repeated, deliberate practice on one core skill this week instead of waiting for a big moment."
+   },
+   {
+    "type": "idea",
+    "text": "Proof silenced the skeptics in 1908",
+    "meaning": "Doubters, especially in France, called them bluffers until Wilbur's flights near Le Mans in August 1908 stunned crowds. Orville's trials at Fort Myer that year ended in a crash that killed Lt. Thomas Selfridge.",
+    "apply": "Answer doubts about your work with a clear live demonstration rather than more argument."
+   }
+  ]
  }
 ]
