@@ -508,5 +508,90 @@
    }
   ],
   "id": "the-mask-of-command-2026120305"
+ },
+ {
+  "id": "the-innovators-solution-2026120306",
+  "title": "The Innovator's Solution",
+  "author": "Clayton M. Christensen & Michael E. Raynor",
+  "color": "#3a1530",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 298,
+  "source": "hourly",
+  "createdAt": 1796298817020,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Disruption is predictable once you know the causal forces.",
+    "meaning": "Christensen and Raynor argue that creating new growth businesses feels like a lottery only because managers use bad theory. Sound theory sorts by circumstance, not by attributes like size or industry, so outcomes become far more predictable.",
+    "apply": "Before backing a new initiative this week, write down which circumstance it is in and why that predicts success, not just which firm it resembles."
+   },
+   {
+    "type": "idea",
+    "text": "Incumbents almost always win sustaining battles.",
+    "meaning": "When the fight is over making better products for the best customers at higher margins, established leaders have the resources and motivation to win. Entrants who attack head-on with a better product usually lose or get acquired.",
+    "apply": "Review a competitor or startup you track: is it attacking the leader's best customers? If so, bet on the leader unless the business model is different."
+   },
+   {
+    "type": "idea",
+    "text": "Disruptors win by offering less, for customers the leader ignores.",
+    "meaning": "Disruptive innovations start with products that are worse on traditional measures but simpler, cheaper or more convenient. Leaders rationally ignore them because they serve unattractive customers at low margins, until it is too late.",
+    "apply": "List one cheap, 'inferior' rival in your sector and track how its product improved over the last two years."
+   },
+   {
+    "type": "idea",
+    "text": "Low-end disruption feeds on customers who are overserved.",
+    "meaning": "When products overshoot what many customers can use, a firm with a lower-cost business model can win them with a good-enough offering. The test is whether it can make attractive profits at the discounted prices the low end will pay.",
+    "apply": "In an equity model, check whether a low-price entrant's unit economics work at its prices, not just whether it is growing."
+   },
+   {
+    "type": "idea",
+    "text": "New-market disruption competes against nonconsumption.",
+    "meaning": "The most powerful disruptions reach people who previously could not buy or use a product at all, because it was too costly or required too much skill. Early on these customers are delighted with simple products, so incumbents feel no threat.",
+    "apply": "Identify a group that currently does nothing instead of using your product, and ask what simpler version would let them start."
+   },
+   {
+    "type": "idea",
+    "text": "Customers hire products to get a job done.",
+    "meaning": "Segmenting by demographics or product category misleads. The authors urge asking what job a customer is trying to do, illustrated by a fast-food chain whose milkshakes were bought by morning commuters wanting a filling, slow-to-finish drive companion.",
+    "apply": "Interview two customers this week and ask what they were trying to get done when they chose you, not what features they liked."
+   },
+   {
+    "type": "idea",
+    "text": "Integrate when products aren't good enough yet.",
+    "meaning": "When performance still falls short of what customers need, interdependent, proprietary architectures win because engineers must optimise across every component. Firms that control the whole system can push performance fastest.",
+    "apply": "When analysing a company, ask whether its market still rewards performance gains; if yes, vertical integration may be a strength."
+   },
+   {
+    "type": "idea",
+    "text": "Once products overshoot, modular specialists take over.",
+    "meaning": "When a product is more than good enough, competition shifts to speed, convenience and price. Standard interfaces let specialist suppliers mix and match components, and integrated incumbents lose their edge.",
+    "apply": "Look for a product in your industry where buyers no longer pay for extra performance, and note which modular players are gaining share."
+   },
+   {
+    "type": "idea",
+    "text": "Attractive profits migrate to where performance is still lacking.",
+    "meaning": "The 'law of conservation of attractive profits' says that when one stage of a value chain commoditises, the ability to earn high margins moves to an adjacent stage where performance is not yet good enough, such as a key subsystem.",
+    "apply": "Map your sector's value chain and mark which stage still has a performance gap; that is where to look for pricing power."
+   },
+   {
+    "type": "idea",
+    "text": "Capabilities live in resources, processes and values.",
+    "meaning": "An organisation's processes and values, meaning how it works and how it decides priorities, are built for its core business. They make it great at sustaining work and poor at disruptive ventures that look small and low-margin.",
+    "apply": "If you're launching something small and different, give it its own team, metrics and approval path instead of the core business's process."
+   },
+   {
+    "type": "idea",
+    "text": "Be patient for growth but impatient for profit.",
+    "meaning": "Capital that demands big revenue fast pushes new ventures into large, existing markets where incumbents win. Better money expects the business to be profitable early while its market stays small, which forces a viable model to emerge.",
+    "apply": "For a new project, set an early profitability or unit-economics milestone rather than a big revenue target."
+   },
+   {
+    "type": "idea",
+    "text": "Start new growth while the core is still healthy.",
+    "meaning": "The authors warn that firms usually wait until core growth stalls to seek new businesses, when urgency demands they be big immediately. Launching disruptive ventures while the core still grows gives them time to start small.",
+    "apply": "Put one small exploratory bet on your calendar now, while your main work is going well, rather than when it slows."
+   }
+  ]
  }
 ]
