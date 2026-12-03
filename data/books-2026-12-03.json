@@ -933,5 +933,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "The Prophet and the Age of the Caliphates"
+ },
+ {
+  "id": "life-ascending-2026120311",
+  "title": "Life Ascending",
+  "author": "Nick Lane",
+  "color": "#1d3a2a",
+  "library": "science",
+  "shelf": "life",
+  "order": 303,
+  "source": "hourly",
+  "createdAt": 1796316824703,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Life's history turns on ten radical inventions",
+    "meaning": "Nick Lane picks ten evolutionary breakthroughs, from the origin of life to death itself, that transformed the planet. Each looked impossible until it happened, and each set the stage for everything that followed.",
+    "apply": "List the three 'inventions' that made your company possible. Ask which one a competitor could reinvent next."
+   },
+   {
+    "type": "idea",
+    "text": "Life likely began in warm alkaline vents",
+    "meaning": "Lane favours deep-sea alkaline hydrothermal vents, like the Lost City field found in 2000. Their mineral pores offered natural compartments and chemical gradients that could drive the first metabolism before genes existed.",
+    "apply": "When starting something new, look for a setting where energy and structure already exist rather than building both from scratch."
+   },
+   {
+    "type": "idea",
+    "text": "DNA is a code that copies itself, imperfectly",
+    "meaning": "The genetic code is not a frozen accident: its patterns hint at an origin rooted in chemistry. Copying with small errors gave life both stability and the variation natural selection needs.",
+    "apply": "Build processes that copy reliably but leave room for small experiments. Pick one routine and test a single tweak this week."
+   },
+   {
+    "type": "idea",
+    "text": "Splitting water changed the whole planet",
+    "meaning": "Photosynthesis that pulls electrons from water released oxygen as waste. That waste eventually filled the air, enabling energy-hungry animal life. One chemical trick reshaped the atmosphere and the oceans.",
+    "apply": "Look for a by-product in your work that others could use. Waste in one process is often the input that unlocks another."
+   },
+   {
+    "type": "idea",
+    "text": "Complex cells came from one rare merger",
+    "meaning": "Every plant, animal and fungus descends from a single event where one cell took in a bacterium that became the mitochondrion. Lane argues this energy partnership, not gradual drift, made complexity possible.",
+    "apply": "Before planning an acquisition or partnership, ask what new energy or capacity it gives you that growth alone never could."
+   },
+   {
+    "type": "idea",
+    "text": "Sex is costly, yet nearly all complex life uses it",
+    "meaning": "Sexual reproduction halves how many of your genes pass on and wastes effort finding mates. It persists because shuffling genes clears out bad mutations and keeps species ahead of fast-evolving parasites.",
+    "apply": "Mix up your team or sources of ideas regularly. Recombining perspectives clears out stale assumptions that a closed group keeps."
+   },
+   {
+    "type": "idea",
+    "text": "Muscle let life move, hunt and flee",
+    "meaning": "Movement relies on myosin and actin, protein machinery with deep roots in simpler cells. Once animals could move with power, predation and an evolutionary arms race took off in the Cambrian era.",
+    "apply": "Identify the one capability that would let your work move faster than rivals. Invest an hour this week strengthening it."
+   },
+   {
+    "type": "idea",
+    "text": "The eye was built step by step, not at once",
+    "meaning": "Darwin admitted the eye seemed hard to explain by gradual change. Lane shows light-sensitive proteins and simple eye-spots grading smoothly into camera eyes, each stage useful on its own.",
+    "apply": "Break a daunting project into stages that each deliver value on their own, so it never depends on finishing everything."
+   },
+   {
+    "type": "idea",
+    "text": "Warm blood buys stamina at a huge price",
+    "meaning": "Mammals and birds burn many times more energy than reptiles just to stay warm. Lane suggests the real prize was endurance: sustained aerobic power to range widely and keep going.",
+    "apply": "Weigh your expensive habits by what they enable over time. Keep the ones that buy endurance, cut those that only feel productive."
+   },
+   {
+    "type": "idea",
+    "text": "Consciousness may have a physical answer",
+    "meaning": "Lane surveys how brains might give rise to felt experience, treating it as a biological product of evolution rather than a mystery beyond science. He is candid that this is the least settled chapter.",
+    "apply": "When a question is unsettled, say so plainly. Mark which parts of your next analysis are known facts and which are informed guesses."
+   },
+   {
+    "type": "idea",
+    "text": "Death and ageing are evolved, not inevitable",
+    "meaning": "Ageing reflects trade-offs between reproduction and body maintenance, tied to how cells handle energy and free radicals. Because it evolved, Lane argues, it can in principle be studied and slowed.",
+    "apply": "Question one 'inevitable' decline in your work or health. Find the trade-off behind it and test one change that shifts it."
+   },
+   {
+    "type": "idea",
+    "text": "Evolution is a story of energy and chance",
+    "meaning": "Across all ten inventions, Lane returns to energy: how cells capture it and what that permits. Contingency matters too, since several breakthroughs seem to have happened only once in four billion years.",
+    "apply": "Track where your energy actually goes for a week. Rare breakthroughs need a surplus, so protect the time that creates one."
+   }
+  ]
  }
 ]
