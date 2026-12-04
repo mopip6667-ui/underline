@@ -423,5 +423,90 @@
   "source": "hourly",
   "title": "The One Thing",
   "id": "the-one-thing-2026120404"
+ },
+ {
+  "id": "the-truth-about-the-drug-companies-2026120405",
+  "author": "Marcia Angell",
+  "cards": [
+   {
+    "apply": "Pick one company you follow and split its operating costs into R&D versus selling and admin. Compare that mix to how management describes the business.",
+    "meaning": "Marcia Angell, a former editor-in-chief of the New England Journal of Medicine, argues that Big Pharma presents itself as a research engine but behaves mainly as a marketing machine. Its profits are among the highest of any industry.",
+    "text": "The drug industry's story about itself doesn't match its books",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company defends its pricing with costs, check which costs actually dominate the income statement before accepting the argument.",
+    "meaning": "Angell shows that the big drug companies spend far more on 'marketing and administration' than on research and development. The high prices are justified by R&D, yet R&D is the smaller line.",
+    "text": "Marketing and administration outspend research by a wide margin",
+    "type": "idea"
+   },
+   {
+    "apply": "In any pharma or biotech thesis, trace where the key science came from. Licensed-in assets carry different risk and royalty costs than home-grown ones.",
+    "meaning": "Many breakthrough drugs trace back to research paid for by the NIH and done at universities. The cancer drug Taxol, developed with government support and licensed to Bristol-Myers Squibb, is one of her examples.",
+    "text": "Much of the real innovation is publicly funded",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a portfolio company's key patents and note which are licensed from universities. Model the royalty stack, not just the headline margin.",
+    "meaning": "The 1980 Bayh-Dole Act let universities and small businesses patent discoveries made with federal grants and license them to companies. Angell argues it sped transfer but let firms profit from taxpayer-funded science.",
+    "text": "Bayh-Dole turned public research into private patents",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company touts its pipeline, sort each asset into 'new mechanism' or 'variant of an existing drug'. Value them very differently.",
+    "meaning": "Angell argues that most new approvals are minor variations on existing drugs rather than real advances. Firms crowd into lucrative classes like cholesterol and acid reflux drugs instead of unmet needs.",
+    "text": "Most 'new' drugs are me-too copies of old ones",
+    "type": "idea"
+   },
+   {
+    "apply": "For any drug maker you analyse, list its top products by patent expiry date and ask what the plan is for each one.",
+    "meaning": "As Prilosec's patent neared expiry, AstraZeneca marketed Nexium, a closely related version of the same molecule, and moved patients onto it. Angell treats it as a model of extending a franchise without real gain.",
+    "text": "Nexium shows how a patent cliff gets dodged",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't trust a single patent date. Check litigation, exclusivity extensions and reformulations before forecasting when generics arrive.",
+    "meaning": "Companies extend exclusivity with new formulations, new uses and extra patents, and use legal tactics under the Hatch-Waxman Act to delay generics. Repackaging Prozac as Sarafem for a new indication is one example she gives.",
+    "text": "Evergreening stretches monopolies far past their intended life",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading a trial result, ask 'compared to what?' A win against placebo says little about commercial share against the standard of care.",
+    "meaning": "Because sponsors fund and control most clinical trials, studies often compare new drugs with placebos rather than existing treatments. That proves a drug works, not that it beats what doctors already use.",
+    "text": "Trials are often designed to win, not to inform",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat any industry-sponsored cost estimate as a negotiating position. Find the assumptions and rebuild the number yourself before using it.",
+    "meaning": "Angell disputes the widely cited estimate that each new drug costs hundreds of millions of dollars to develop. She argues it bundles in failures, the cost of capital and costs she thinks are inflated, and relies on undisclosed company data.",
+    "text": "The R&D cost figure is the industry's favourite shield",
+    "type": "idea"
+   },
+   {
+    "apply": "In any regulated sector, map who funds the regulator. Incentives there often explain approval timing better than the rules on paper.",
+    "meaning": "Since the Prescription Drug User Fee Act of 1992, drug companies have paid fees that fund a large part of the FDA's drug review work. Angell argues this pushes the agency toward speed and away from tough scrutiny.",
+    "text": "User fees make the regulator dependent on the regulated",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one 'educational' input you rely on, like a sponsored report or webinar, and note who paid for it before trusting its conclusions.",
+    "meaning": "Sales reps, free samples, sponsored medical education and paid speakers shape what doctors prescribe. Angell argues much of what the industry calls education is promotion aimed at the prescription pad.",
+    "text": "Education is often marketing in disguise",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down which of her reforms would most hurt your favourite pharma stock. That is a policy risk worth tracking in your thesis.",
+    "meaning": "Angell calls for trials against existing drugs, full disclosure of R&D costs, shorter and cleaner exclusivity, and a more independent FDA. Her goal is to reward real innovation rather than marketing and legal games.",
+    "text": "Fix the incentives and the industry can still thrive",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a2335",
+  "createdAt": 1796381578928,
+  "library": "finance",
+  "order": 321,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "The Truth About the Drug Companies"
  }
 ]
