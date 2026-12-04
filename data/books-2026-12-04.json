@@ -508,5 +508,90 @@
   "shelf": "healthcare",
   "source": "hourly",
   "title": "The Truth About the Drug Companies"
+ },
+ {
+  "id": "risk-savvy-2026120406",
+  "author": "Gerd Gigerenzer",
+  "cards": [
+   {
+    "apply": "Before trusting a forecast this week, ask whether its inputs are truly knowable. If not, add a simple rule or buffer instead of more decimals.",
+    "meaning": "Gigerenzer separates known risks, where odds can be computed, from real uncertainty, where the options and odds are unknown. Treating uncertain worlds like casinos breeds false precision; there, simple rules of thumb often work better.",
+    "text": "Risk can be calculated; uncertainty can't, so it needs different tools.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one model you rely on and write down the event that would make its history useless. Check how exposed you are to it.",
+    "meaning": "A turkey fed every day grows more confident it is safe, right up until the day before the feast. Models built on stable past data can give the most confidence just before a break, as banks' risk models did before 2008.",
+    "text": "Beware the turkey illusion: calm data can hide the coming shock.",
+    "type": "idea"
+   },
+   {
+    "apply": "When someone promises a sure outcome this week, ask for the error rate or the downside case. No answer is a warning sign.",
+    "meaning": "People crave guarantees: a test that is never wrong, an investment that cannot fall. Gigerenzer argues every test and plan carries error, and accepting that is the first step to deciding well rather than being sold false comfort.",
+    "text": "The zero-risk illusion makes us pay for certainty that doesn't exist.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next report, show any risk or return change in absolute terms, like 'from 2 to 3 in 100', not just as a percent jump.",
+    "meaning": "In 1995 UK women were told a newer pill doubled their risk of thrombosis. The real change was about 1 in 7,000 to 2 in 7,000, but the scare led many to stop the pill and was followed by thousands of extra unwanted pregnancies and abortions.",
+    "text": "Relative risk scares; absolute risk informs.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite one probability claim in your work as 'out of 100 cases, X happen'. Use that version when you explain it to others.",
+    "meaning": "Many doctors misjudge what a positive mammogram means when given conditional probabilities. Recast as counts, such as 'of 1,000 women, 10 have cancer', most can see that only about 1 in 10 positives is real.",
+    "text": "Natural frequencies turn confusing odds into clear pictures.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a metric improves, ask whether the outcome changed or just when you started measuring. Compare against a hard end result.",
+    "meaning": "Five-year survival can climb simply because screening finds disease earlier, starting the clock sooner. Gigerenzer cites a US claim of 82% prostate cancer survival versus 44% in the UK, while death rates in both were similar.",
+    "text": "Survival rates can rise while nobody lives longer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a dramatic headline tempts you to change course, compare the base rate of the new risk you'd be taking on.",
+    "meaning": "After 9/11, many Americans avoided flying and drove instead. Gigerenzer estimates about 1,600 extra road deaths in the following year, more than the passengers killed on the four planes, because rare vivid dangers feel worse than common ones.",
+    "text": "Dread risks push us into deadlier choices.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a recent decision you made and ask: did I pick it because it was best, or because it was safest to defend? Say so honestly.",
+    "meaning": "Gigerenzer finds many managers and doctors pick the second-best option because it is easier to justify if things go wrong. This blame-avoidance quietly costs firms money and patients health, and it thrives where errors are punished.",
+    "text": "Defensive decisions protect the decider, not the organisation.",
+    "type": "idea"
+   },
+   {
+    "apply": "When your experienced gut disagrees with a spreadsheet this week, note why. Then test the specific assumption causing the gap.",
+    "meaning": "Intuition draws on years of experience processed below awareness. Gigerenzer reports that many executives make gut calls but then hunt for data to justify them afterwards, wasting time and money on cover rather than insight.",
+    "text": "Gut feelings are fast intelligence, not random guesses.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding parameters to a model, compare it with the simplest sensible rule on data it hasn't seen. Keep the simple one if it holds up.",
+    "meaning": "Harry Markowitz won a Nobel for portfolio optimisation, yet reportedly split his own retirement savings evenly. Studies found this 1/N rule often matched or beat optimised portfolios out of sample, since complex models overfit noisy data.",
+    "text": "Less can be more: simple rules can beat complex models.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a short, blame-free log of near-misses on your team this week, and review it together for one fix.",
+    "meaning": "Aviation became safer by reporting mistakes without blame and using checklists. Gigerenzer contrasts this with fields where errors are hidden for fear of lawsuits or careers, so the same mistakes repeat.",
+    "text": "Learn from errors openly, like pilots do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Teach one colleague or family member to translate a percent into counts out of 100 using a real example from the news.",
+    "meaning": "Gigerenzer argues the problem isn't that people are hopeless with numbers but that risks are shown badly. With natural frequencies and simple pictures, even children can reason about chance, so schools should teach it.",
+    "text": "Risk literacy can be taught, and early.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b3a1c",
+  "createdAt": 1796385179613,
+  "library": "psych",
+  "order": 322,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "Risk Savvy"
  }
 ]
