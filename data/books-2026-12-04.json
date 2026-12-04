@@ -593,5 +593,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "Risk Savvy"
+ },
+ {
+  "id": "the-halo-effect-2026120407",
+  "title": "The Halo Effect",
+  "author": "Phil Rosenzweig",
+  "color": "#3a2a14",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 323,
+  "source": "hourly",
+  "createdAt": 1796388784941,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Success makes everything about a company look brilliant.",
+    "meaning": "Rosenzweig's core claim: once a firm performs well, observers rate its strategy, culture and leaders highly, and when it slips the same traits get called flaws. Judgments flow from results, not the other way round.",
+    "apply": "Before praising a company's culture or CEO this week, ask whether you would describe them the same way if the stock were down 40%."
+   },
+   {
+    "type": "idea",
+    "text": "Cisco went from model company to cautionary tale in two years.",
+    "meaning": "Around 2000 the press hailed Cisco's customer focus and acquisition skill; after the dot-com crash the same practices were recast as arrogance and sloppy deals. Little inside the company had changed except its results.",
+    "apply": "Pull two old articles on a company you follow, one from a peak and one from a slump, and note how the same facts get spun."
+   },
+   {
+    "type": "idea",
+    "text": "Much famous business research measures the halo, not the cause.",
+    "meaning": "Studies built on interviews, press coverage and surveys of successful firms collect data already coloured by their success. Rosenzweig argues this taints work like In Search of Excellence, Built to Last and Good to Great.",
+    "apply": "When a report cites 'best practices of top performers,' check whether the data came from sources that already knew who won."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation in business data rarely tells you which way causation runs.",
+    "meaning": "Satisfied employees may follow high profits rather than produce them. Without data gathered independently of performance, you cannot tell whether a practice drives results or results flatter the practice.",
+    "apply": "For one KPI you track, write down the reverse story: how might the outcome be causing the 'driver' instead?"
+   },
+   {
+    "type": "idea",
+    "text": "No single factor explains most of a company's success.",
+    "meaning": "Many studies each claim one lever, like culture, leadership or customer focus, explains a large share of performance. Those factors overlap heavily, so their claimed effects can't simply be added; together they would exceed 100%.",
+    "apply": "Next time you hear 'X is the key to our success,' list three other factors that moved at the same time."
+   },
+   {
+    "type": "idea",
+    "text": "Studying only winners tells you nothing about what makes winners.",
+    "meaning": "If you pick successful firms and look for common traits, you'll find some, but failed firms may share them too. Rosenzweig calls this connecting the winning dots, a classic sample-selection error.",
+    "apply": "When screening for investments or hires, compare your 'winning traits' against the losers as well as the winners."
+   },
+   {
+    "type": "idea",
+    "text": "A mountain of data can't fix data that is biased.",
+    "meaning": "Big datasets and confident statistics give research an air of rigour. But if the inputs are halo-tainted judgments, more of them only makes the wrong answer look more precise.",
+    "apply": "Before trusting a large survey or dataset, ask how each data point was produced and who knew the outcome when it was recorded."
+   },
+   {
+    "type": "idea",
+    "text": "Great performance almost never lasts for long.",
+    "meaning": "Rosenzweig points to evidence that most high-flying firms drift back toward average over time. Competition erodes advantages, so promises of a formula for enduring greatness overstate what any firm can control.",
+    "apply": "In your next valuation or forecast, model fading excess returns rather than assuming today's margins last forever."
+   },
+   {
+    "type": "idea",
+    "text": "Performance is relative: you can improve and still fall behind.",
+    "meaning": "Kmart got better at logistics and operations, yet lost ground because Walmart and Target improved faster. Doing well depends on rivals, not only on following a checklist of good practices.",
+    "apply": "Benchmark one of your key metrics against your best competitor's trend, not just against your own last year."
+   },
+   {
+    "type": "idea",
+    "text": "Business is not physics; there are no laws that guarantee results.",
+    "meaning": "Rosenzweig rejects the idea that following the right principles reliably produces success. Companies operate in shifting markets with rivals, so the same actions can lead to very different outcomes.",
+    "apply": "Rewrite one 'rule' your team follows as a hypothesis, and note the conditions under which it could fail."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is a bet made under real uncertainty.",
+    "meaning": "Choosing a strategy means placing bets on customers, technology and competitors that could go either way. Even a well-reasoned choice can fail, so a bad outcome doesn't automatically mean a bad decision.",
+    "apply": "Write down the key assumptions behind your current plan and what evidence would tell you they were wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Judge decisions by their process, not only their outcome.",
+    "meaning": "Rosenzweig urges managers to think in probabilities, separate luck from skill, and keep their own judgment rather than copying celebrated firms. Outcomes mix strategy, execution and chance.",
+    "apply": "In your next post-mortem, grade the quality of the information and reasoning behind the decision before looking at the result."
+   }
+  ]
  }
 ]
