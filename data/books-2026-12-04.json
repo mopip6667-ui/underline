@@ -763,5 +763,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Changing World Order"
+ },
+ {
+  "id": "the-inner-citadel-2026120409",
+  "author": "Pierre Hadot",
+  "cards": [
+   {
+    "apply": "Keep a private note this week where you restate one principle you work by, in fresh words, each morning.",
+    "meaning": "Hadot argues Marcus Aurelius wrote these notes to himself, for himself, to reshape his own judgments. They were never meant as a book or a confession; each entry is a drill to make Stoic principles vivid again in the moment.",
+    "text": "The Meditations were exercises, not a diary",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one lesson from a past mistake and rewrite it in a new way each day, rather than just rereading it.",
+    "meaning": "Readers notice that Marcus repeats the same ideas many times. Hadot shows this is deliberate: a rule kept alive only by constant rewording and rehearsal, because principles fade unless they are re-practised.",
+    "text": "Repetition was the point, not a flaw",
+    "type": "idea"
+   },
+   {
+    "apply": "Describe a status symbol or scary deal in plain physical terms this week and note how much of its pull was your own judgment.",
+    "meaning": "Marcus describes things bluntly, like the purple robe as wool dyed in shellfish blood. Hadot calls this 'physical definition': stripping off the value we add so we see things as they are and stop being dazzled or frightened.",
+    "text": "Gloomy lines are a technique, not despair",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort today's frustrations into the three buckets: a judgment to correct, an outcome to accept, or an action to take.",
+    "meaning": "Hadot finds a structure Marcus took from Epictetus: discipline of assent (how we judge), of desire (what we accept), and of action (how we treat others). They line up with Stoic logic, physics and ethics.",
+    "text": "Three disciplines run through the whole book",
+    "type": "idea"
+   },
+   {
+    "apply": "When bad news lands, write down the bare fact first, then separately the story you are telling about it.",
+    "meaning": "The discipline of assent means refusing to add opinions to the bare impression. Something happened; that it is 'a disaster' is a verdict we supply. Hadot shows this is where Stoic freedom begins.",
+    "text": "Judge only what is actually there",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a tense meeting, name the one thing in it you fully control: your own reading of what is said.",
+    "meaning": "The title comes from Marcus's image of the mind freed from passions as a fortress. Events cannot enter the ruling part of the soul by themselves; only our own judgments let them in.",
+    "text": "Your guiding mind is an inner citadel",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one setback you cannot change and ask what it would mean to fully accept it rather than just tolerate it.",
+    "meaning": "The discipline of desire asks us to accept events as part of the order of the universe. Hadot ties this to Stoic physics: seeing yourself as a part of the whole turns resentment into consent.",
+    "text": "Want what the whole of nature brings",
+    "type": "idea"
+   },
+   {
+    "apply": "When a small conflict eats your day, picture it from ten years out and decide how much energy it really deserves.",
+    "meaning": "Marcus often imagines viewing human affairs from a great height, across vast time and space. Hadot treats this 'view from above' as an exercise that shrinks petty worries and fame to their true size.",
+    "text": "Look at life from above",
+    "type": "idea"
+   },
+   {
+    "apply": "Do your next important task as if it were the last of your career: single-tasked, careful and complete.",
+    "meaning": "Hadot stresses Marcus's practice of cutting attention down to the present, the only time we actually live. Doing each act as if it were your last is meant to focus effort, not to frighten.",
+    "text": "Live inside the present moment",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your top goal this week with an explicit 'unless blocked by X' and pre-decide your fallback.",
+    "meaning": "The discipline of action means working for the common good while adding 'if nothing prevents it'. Hadot explains this Stoic reserve clause lets you commit fully without being crushed when outcomes are blocked.",
+    "text": "Act for others, with a reserve clause",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one obstacle at work and the specific quality it lets you practise in response, then act on it.",
+    "meaning": "Because only virtue is truly good, a blocked plan simply becomes a chance to show patience, fairness or courage. Hadot shows how Marcus turns every impediment into a new field for right action.",
+    "text": "Obstacles become material for virtue",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one idea you admire from a book and schedule a concrete daily practice for it, not just a highlight.",
+    "meaning": "Hadot's larger claim is that ancient philosophy was a practice to transform the self. He rejects reading the Meditations as symptoms of a sick or bitter emperor; they record a man training himself daily.",
+    "text": "Philosophy is a way of life, not a theory",
+    "type": "idea"
+   }
+  ],
+  "color": "#3f1d1d",
+  "createdAt": 1796395989302,
+  "library": "mind",
+  "order": 325,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "The Inner Citadel"
  }
 ]
