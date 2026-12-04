@@ -1443,5 +1443,90 @@
     "apply": "Find one stakeholder your work tends to ignore, such as suppliers or junior staff. Take one small step this week that treats them as a partner."
    }
   ]
+ },
+ {
+  "id": "black-box-thinking-2026120417",
+  "author": "Matthew Syed",
+  "cards": [
+   {
+    "apply": "Pick one recent miss on your team and write a blameless one-page review of what the process allowed to happen.",
+    "meaning": "Syed contrasts two safety-critical fields. Aviation treats accidents as data, with black boxes, independent investigations and shared findings. Healthcare, he argues, has often framed errors as one-offs, so the same mistakes repeat.",
+    "text": "Aviation learns from every crash; healthcare often buries its errors.",
+    "type": "idea"
+   },
+   {
+    "apply": "In tense meetings, ask one person to call out elapsed time and remaining options at fixed intervals.",
+    "meaning": "In 2005 a routine operation went wrong as doctors fixated on getting an airway while minutes slipped by; nurses had readied a tracheotomy kit but didn't press it. Her husband, an airline pilot, pushed for an independent review.",
+    "text": "Elaine Bromiley's death shows how experts lose track of time.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next decision meeting, ask the most junior person to give their view first.",
+    "meaning": "In 1978 the crew circled Portland troubleshooting a landing-gear warning as fuel ran low; the engineer's hints were too deferential. Lessons like this fed Crew Resource Management, training juniors to speak up and captains to listen.",
+    "text": "United 173 ran dry while its crew fixated on a light.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before reviewing a past investment or project call, write down what evidence would prove you wrong.",
+    "meaning": "When evidence threatens our self-image, we tend to reframe the evidence rather than admit error. Syed argues seniority can make this worse, because the more reputation is at stake, the harder it is to say 'I was wrong.'",
+    "text": "Cognitive dissonance makes smart people reinterpret their failures.",
+    "type": "idea"
+   },
+   {
+    "apply": "When new data contradicts your thesis, list three alternative explanations before defending the original.",
+    "meaning": "Syed describes wrongful-conviction cases where DNA pointed away from the convicted man, yet prosecutors spun new theories to keep the verdict. It's dissonance at an institutional scale, with real lives at stake.",
+    "text": "Some prosecutors fought DNA evidence rather than admit a mistake.",
+    "type": "idea"
+   },
+   {
+    "apply": "Track the outcome of one recurring decision you make, so you can see whether it actually works.",
+    "meaning": "Syed calls a system 'closed loop' when failures are ignored or explained away, so nothing improves; bloodletting lasted centuries this way. Open loops feed outcome data back into practice, letting errors drive progress.",
+    "text": "Closed loops: when failure never feeds back into learning.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ship two rough versions of a deliverable and let real feedback choose the winner.",
+    "meaning": "A detergent nozzle kept clogging and expert theory didn't solve it. Biologists instead made small variations, tested them, kept the best and repeated. Syed's point: rapid trial and error can beat top-down design.",
+    "text": "Unilever fixed its nozzle by testing variants, not by theory.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat this week's first draft as prototype one, and schedule time for the revisions it will need.",
+    "meaning": "Syed uses James Dyson to show that breakthroughs usually emerge from long iteration on failure, not a single flash of genius. Each failed prototype taught him something the next one could fix.",
+    "text": "Dyson built 5,127 prototypes before his bagless vacuum worked.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before crediting an initiative for a result, ask what would likely have happened without it.",
+    "meaning": "The programme took young offenders into prisons to frighten them. Anecdotes made it look effective, but randomized trials found participants offended more, not less. Without a control group, you can't see the counterfactual.",
+    "text": "Scared Straight looked great until someone ran a control group.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one workflow and list five tiny tweaks you can test and measure this week.",
+    "meaning": "Dave Brailsford's British cycling teams hunted for tiny improvements everywhere, from equipment to sleep, and tested each. Syed links this to Mercedes in Formula 1, where data on small changes compounds into an edge.",
+    "text": "Marginal gains: break big problems into small, testable pieces.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time something goes wrong, ask 'what happened?' and gather facts before asking 'who did it?'",
+    "meaning": "When people are punished for honest errors, they hide them, and the organization loses the data it needs to improve. Syed separates negligence from honest mistakes and urges investigating before blaming.",
+    "text": "Blame culture drives mistakes underground.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next feedback conversation, start with 'what did we learn?' before discussing what went wrong.",
+    "meaning": "Drawing on Carol Dweck, Syed argues that people who see ability as something that grows engage with their mistakes instead of avoiding them. Organizations with that outlook learn faster.",
+    "text": "A growth mindset turns failure into information, not a verdict.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a10",
+  "createdAt": 1796424789477,
+  "library": "finance",
+  "order": 333,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Black Box Thinking"
  }
 ]
