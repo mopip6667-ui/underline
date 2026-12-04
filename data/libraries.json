@@ -19,8 +19,8 @@
        "t": "The Warren Buffett Way"
       },
       {
-       "t": "The Joys of Compounding",
-       "a": "Gautam Baid"
+       "a": "Gautam Baid",
+       "t": "The Joys of Compounding"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "The Everything War"
       },
       {
-       "t": "Empire of AI",
-       "a": "Karen Hao"
+       "t": "Steve Jobs",
+       "a": "Walter Isaacson"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "The Man Who Broke Capitalism"
       },
       {
-       "t": "Freedom's Forge",
-       "a": "Arthur Herman"
+       "t": "Lights Out",
+       "a": "Thomas Gryta and Ted Mann"
       }
      ]
     },
@@ -69,8 +69,12 @@
        "t": "Empires of the Sky"
       },
       {
-       "t": "The Wright Brothers",
-       "a": "David McCullough"
+       "t": "The Southwest Airlines Way",
+       "a": "Jody Hoffer Gittell"
+      },
+      {
+       "t": "Black Box Thinking",
+       "a": "Matthew Syed"
       }
      ]
     },
@@ -83,12 +87,12 @@
        "t": "The War Below"
       },
       {
-       "a": "Morgan Downey",
-       "t": "Oil 101"
+       "a": "Henry Sanderson",
+       "t": "Volt Rush"
       },
       {
-       "t": "Volt Rush",
-       "a": "Henry Sanderson"
+       "t": "Titan",
+       "a": "Ron Chernow"
       }
      ]
     },
@@ -105,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "The Millionaire Real Estate Investor",
-       "a": "Gary Keller"
+       "t": "Real Estate Finance and Investments",
+       "a": "William Brueggeman and Jeffrey Fisher"
       }
      ]
     },
@@ -119,12 +123,12 @@
        "t": "The Partnership"
       },
       {
-       "a": "James B. Stewart",
-       "t": "Den of Thieves"
+       "a": "Jean Strouse",
+       "t": "Morgan: American Financier"
       },
       {
-       "t": "Morgan: American Financier",
-       "a": "Jean Strouse"
+       "t": "The Last Tycoons",
+       "a": "William D. Cohan"
       }
      ]
     },
@@ -141,8 +145,8 @@
        "t": "The Cola Wars"
       },
       {
-       "t": "Onward",
-       "a": "Howard Schultz"
+       "t": "Delivering Happiness",
+       "a": "Tony Hsieh"
       }
      ]
     },
@@ -151,16 +155,16 @@
      "name": "Healthcare",
      "suggest": [
       {
-       "a": "Marty Makary",
-       "t": "The Price We Pay"
-      },
-      {
        "a": "David Goldhill",
        "t": "Catastrophic Care"
       },
       {
-       "t": "The Truth About the Drug Companies",
-       "a": "Marcia Angell"
+       "a": "Marcia Angell",
+       "t": "The Truth About the Drug Companies"
+      },
+      {
+       "t": "Overtreated",
+       "a": "Shannon Brownlee"
       }
      ]
     },
@@ -177,8 +181,8 @@
        "t": "The Changing World Order"
       },
       {
-       "t": "The Alchemists",
-       "a": "Neil Irwin"
+       "a": "Neil Irwin",
+       "t": "The Alchemists"
       }
      ]
     }
@@ -195,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Thomas Kuhn",
-       "t": "The Structure of Scientific Revolutions"
-      },
-      {
        "a": "Richard Rhodes",
        "t": "The Making of the Atomic Bomb"
       },
       {
        "a": "Walter Isaacson",
        "t": "The Code Breaker"
+      },
+      {
+       "t": "Einstein: His Life and Universe",
+       "a": "Walter Isaacson"
       }
      ]
     },
@@ -221,8 +225,8 @@
        "t": "Islamic Technology: An Illustrated History"
       },
       {
-       "t": "Medieval Islamic Medicine",
-       "a": "Peter E. Pormann & Emilie Savage-Smith"
+       "a": "Peter E. Pormann & Emilie Savage-Smith",
+       "t": "Medieval Islamic Medicine"
       }
      ]
     },
@@ -231,16 +235,16 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "a": "Nick Lane",
-       "t": "Life Ascending"
-      },
-      {
        "a": "Siddhartha Mukherjee",
        "t": "The Song of the Cell"
       },
       {
-       "t": "Entangled Life",
-       "a": "Merlin Sheldrake"
+       "a": "Merlin Sheldrake",
+       "t": "Entangled Life"
+      },
+      {
+       "t": "The Blind Watchmaker",
+       "a": "Richard Dawkins"
       }
      ]
     }
@@ -258,14 +262,14 @@
      "suggest": [
       {
        "a": "Tom Holland",
-       "t": "Dynasty"
-      },
-      {
-       "a": "Tom Holland",
        "t": "Pax"
       },
       {
-       "t": "Augustus",
+       "a": "Adrian Goldsworthy",
+       "t": "Augustus"
+      },
+      {
+       "t": "Caesar: Life of a Colossus",
        "a": "Adrian Goldsworthy"
       }
      ]
@@ -283,8 +287,8 @@
        "t": "Lords of the Horizons"
       },
       {
-       "t": "The Prophet and the Age of the Caliphates",
-       "a": "Hugh Kennedy"
+       "t": "God's Crucible",
+       "a": "David Levering Lewis"
       }
      ]
     },
@@ -301,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "The Mask of Command",
-       "a": "John Keegan"
+       "t": "Washington: A Life",
+       "a": "Ron Chernow"
       }
      ]
     },
@@ -311,16 +315,16 @@
      "name": "The Warrior's Way",
      "suggest": [
       {
-       "a": "Daidoji Yuzan",
-       "t": "Code of the Samurai"
-      },
-      {
        "a": "Eiji Yoshikawa",
        "t": "Musashi"
       },
       {
-       "t": "The Warrior Ethos",
-       "a": "Steven Pressfield"
+       "a": "Steven Pressfield",
+       "t": "The Warrior Ethos"
+      },
+      {
+       "t": "The Code of the Warrior",
+       "a": "Shannon E. French"
       }
      ]
     }
@@ -347,7 +351,7 @@
        "t": "Lives of the Eminent Philosophers"
       },
       {
-       "t": "Poetics",
+       "t": "Politics",
        "a": "Aristotle",
        "free": true
       }
@@ -366,8 +370,8 @@
        "t": "Lives of the Stoics"
       },
       {
-       "a": "William B. Irvine",
-       "t": "A Guide to the Good Life"
+       "t": "The Daily Stoic",
+       "a": "Ryan Holiday and Stephen Hanselman"
       }
      ]
     },
@@ -381,13 +385,13 @@
        "t": "Essays"
       },
       {
-       "a": "Friedrich Nietzsche",
+       "a": "Blaise Pascal",
        "free": true,
-       "t": "Thus Spoke Zarathustra"
+       "t": "Pensées"
       },
       {
-       "t": "Pensées",
-       "a": "Blaise Pascal",
+       "t": "Utopia",
+       "a": "Thomas More",
        "free": true
       }
      ]
@@ -405,16 +409,16 @@
      "name": "Behavioral Science",
      "suggest": [
       {
-       "a": "Jonathan Haidt",
-       "t": "The Righteous Mind"
-      },
-      {
        "a": "Robert M. Sapolsky",
        "t": "Behave"
       },
       {
-       "t": "The Elephant in the Brain",
-       "a": "Kevin Simler & Robin Hanson"
+       "a": "Kevin Simler & Robin Hanson",
+       "t": "The Elephant in the Brain"
+      },
+      {
+       "t": "Alchemy",
+       "a": "Rory Sutherland"
       }
      ]
     },
@@ -431,8 +435,8 @@
        "t": "The Failure of Risk Management"
       },
       {
-       "t": "Radical Uncertainty",
-       "a": "John Kay & Mervyn King"
+       "a": "John Kay & Mervyn King",
+       "t": "Radical Uncertainty"
       }
      ]
     },
@@ -449,8 +453,8 @@
        "t": "How Minds Change"
       },
       {
-       "t": "The Art of Thinking Clearly",
-       "a": "Rolf Dobelli"
+       "t": "Mindware",
+       "a": "Richard E. Nisbett"
       }
      ]
     }
@@ -475,8 +479,8 @@
        "t": "Strategy Rules"
       },
       {
-       "t": "The Innovator's Solution",
-       "a": "Clayton Christensen & Michael Raynor"
+       "t": "The Halo Effect",
+       "a": "Phil Rosenzweig"
       }
      ]
     },
@@ -493,8 +497,8 @@
        "t": "Hatching Twitter"
       },
       {
-       "a": "John Doerr",
-       "t": "Measure What Matters"
+       "t": "Turn the Ship Around!",
+       "a": "L. David Marquet"
       }
      ]
     }
@@ -519,8 +523,8 @@
        "t": "Make Time"
       },
       {
-       "t": "The Power of Full Engagement",
-       "a": "Jim Loehr & Tony Schwartz"
+       "t": "The Now Habit",
+       "a": "Neil Fiore"
       }
      ]
     },
@@ -537,8 +541,8 @@
        "t": "Hyperfocus"
       },
       {
-       "t": "Digital Minimalism",
-       "a": "Cal Newport"
+       "t": "The One Thing",
+       "a": "Gary Keller and Jay Papasan"
       }
      ]
     }
