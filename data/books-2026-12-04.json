@@ -933,5 +933,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "How Minds Change"
+ },
+ {
+  "id": "washington-a-life-2026120411",
+  "author": "Ron Chernow",
+  "cards": [
+   {
+    "apply": "Write down your biggest early-career mistake and the one rule it taught you. Check whether you still follow it this week.",
+    "meaning": "In 1754 a 22-year-old Washington led an ambush at Jumonville Glen, then surrendered at Fort Necessity. Chernow shows how this raw, ambitious start helped trigger the French and Indian War and taught him hard lessons in humility.",
+    "text": "An early blunder in the wilderness helped ignite a world war",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next tense meeting, decide in advance the one reaction you will not show, and pause three seconds before replying.",
+    "meaning": "Chernow rejects the marble-statue image. Washington had a volcanic temper and strong passions, and his famous composure came from decades of deliberate self-control rather than a naturally placid nature.",
+    "text": "His calm was a hard-won mask over a fierce temper",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one habit of conduct you want colleagues to associate with you, such as punctuality or follow-through, and practise it daily.",
+    "meaning": "As a teenager he copied out 110 \"Rules of Civility\" on conduct and courtesy. Chernow sees in them the roots of an almost obsessive concern with character, dignity and how others judged him.",
+    "text": "Copied rules of manners shaped a lifelong focus on reputation",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one supplier or client relationship where you lack pricing power. List one step that would reduce that dependence.",
+    "meaning": "At Mount Vernon, Washington grew frustrated selling tobacco through British agents who kept him in debt. He switched to wheat and milling, and his economic grievances fed his growing resentment of imperial control.",
+    "text": "Debt to London merchants turned a planter into a rebel",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one asset your team cannot afford to lose this quarter. Cut any project that puts it at serious risk.",
+    "meaning": "After losing New York in 1776, Washington learned he could not beat Britain in big set battles. He shifted toward preserving his army, striking only when odds favoured him, because the army's survival was the Revolution's survival.",
+    "text": "Keep the army alive, and the cause stays alive",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project is stalling, look for one small, visible win you can deliver within days to rebuild momentum.",
+    "meaning": "On Christmas night 1776, with enlistments expiring and morale collapsing, he crossed the icy Delaware and surprised the garrison at Trenton. The small victory, followed by Princeton, restored belief in the war.",
+    "text": "A desperate river crossing revived a dying cause",
+    "type": "idea"
+   },
+   {
+    "apply": "In a rough stretch, stay visible to your team. Spend time on the floor or on calls with them rather than only in planning meetings.",
+    "meaning": "In the winter of 1777–78 his army starved and froze while Congress failed to supply it. Washington stayed with his men, lobbied relentlessly, and with Baron von Steuben's drilling the army emerged more disciplined.",
+    "text": "Valley Forge proved that endurance is a form of leadership",
+    "type": "idea"
+   },
+   {
+    "apply": "When persuading a frustrated group, lead with what you share and have sacrificed alongside them before making your argument.",
+    "meaning": "At Newburgh in 1783, unpaid officers flirted with defying Congress. Washington spoke to them, then fumbled for his glasses, remarking that he had grown grey and nearly blind in their service. The moment moved many to tears and ended the threat.",
+    "text": "He defused a coup with a pair of spectacles",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one responsibility you hold out of habit rather than need. Hand it to someone ready to grow into it.",
+    "meaning": "In December 1783 he resigned his commission to Congress and went home, astonishing a world that expected victorious generals to seize control. The tale that George III called him the greatest man in the world comes secondhand and is unverified.",
+    "text": "Giving up power was his greatest act of power",
+    "type": "idea"
+   },
+   {
+    "apply": "If you are starting a new role or process, write down three norms you want to set now, before habits harden by default.",
+    "meaning": "Washington knew that his choices, from titles to cabinet meetings to dealings with Congress, would become templates. He weighed even ceremony carefully, aware the new republic's legitimacy depended on getting the forms right.",
+    "text": "As the first president, every act set a precedent",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next big decision, ask the colleague most likely to disagree with you for their strongest objection first.",
+    "meaning": "His cabinet contained the bitter feud between Hamilton and Jefferson. Chernow shows Washington drawing on both minds, though he more often sided with Hamilton's policies, and grieving as partisan factions formed anyway.",
+    "text": "He held rivals together rather than picking one",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a practice you benefit from but privately doubt. Decide on one concrete change you will make, not just intend.",
+    "meaning": "Chernow does not soften Washington's long reliance on enslaved labour. His views shifted over time, and his will provided for freeing the people he owned after Martha's death, a step few founders of his standing took.",
+    "text": "A slaveholder who freed his slaves, but only at the end",
+    "type": "idea"
+   }
+  ],
+  "color": "#1c3a34",
+  "createdAt": 1796403187665,
+  "library": "history",
+  "order": 327,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Washington: A Life"
  }
 ]
