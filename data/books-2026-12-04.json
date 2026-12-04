@@ -253,5 +253,90 @@
   "source": "hourly",
   "title": "Turn the Ship Around!",
   "id": "turn-the-ship-around-2026120402"
+ },
+ {
+  "id": "the-making-of-the-atomic-bomb-2026120403",
+  "author": "Richard Rhodes",
+  "cards": [
+   {
+    "apply": "When an expert calls something impossible, write down exactly what would have to be true for them to be wrong.",
+    "meaning": "In 1933 Leo Szilard, irritated by Rutherford calling atomic power 'moonshine', saw while crossing a London street that a neutron-driven chain reaction could release vast energy. Rhodes opens with this moment: one idea, years before the physics existed to test it.",
+    "text": "A chain reaction, imagined at a London traffic light",
+    "type": "idea"
+   },
+   {
+    "apply": "Share a result you can't explain with someone outside your team; a fresh field often reads the anomaly first.",
+    "meaning": "Otto Hahn and Fritz Strassmann found barium after bombarding uranium in late 1938 and could not explain it. Lise Meitner and her nephew Otto Frisch worked out that the nucleus had split, and Frisch borrowed the biology term 'fission'.",
+    "text": "Fission was found by chemists and explained over Christmas",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at where strong talent is being pushed out of a firm or sector, and whether you can be the place that takes them in.",
+    "meaning": "Nazi racial laws drove out scientists such as Einstein, Szilard, Teller, Bethe and Wigner, while Fermi left Fascist Italy. Rhodes shows how much of the Allied bomb effort rested on people Europe's dictatorships had pushed away.",
+    "text": "Persecution handed the Allies their best physicists",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair any warning you send upward with a specific, costed next step, so it creates action rather than a committee.",
+    "meaning": "Szilard drafted, and Einstein signed, the 1939 letter warning Roosevelt that uranium could make a bomb. It produced a committee and little money; the US effort crawled for two years until harder evidence arrived.",
+    "text": "A letter signed by Einstein started a slow machine",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the one number your thesis hinges on and estimate it yourself this week instead of relying on consensus.",
+    "meaning": "In 1940 Frisch and Rudolf Peierls estimated that a bomb of pure uranium-235 needed kilograms, not tons. That memo, and the British MAUD report built on it, made the weapon look practical and pushed America to move faster.",
+    "text": "One calculation turned tons into kilograms",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big launch, build the smallest real test that proves the core mechanism, with a clear way to shut it down.",
+    "meaning": "On 2 December 1942 Enrico Fermi's team brought Chicago Pile-1, a stack of graphite and uranium under Stagg Field, to a self-sustaining reaction. It proved the theory, and it was run cautiously, with control rods and safety crews ready.",
+    "text": "Under a football stand, the first controlled chain reaction",
+    "type": "idea"
+   },
+   {
+    "apply": "If a deadline is fixed and the best approach is unclear, run two cheap options in parallel rather than betting on one.",
+    "meaning": "General Leslie Groves backed electromagnetic, gaseous diffusion and other methods of separating uranium-235 at once, plus plutonium reactors at Hanford. Paying for parallel paths cost money but bought time, the scarcest resource in the war.",
+    "text": "When you don't know which method works, fund several",
+    "type": "idea"
+   },
+   {
+    "apply": "Hold one short cross-team session this week where people share their hardest open problem, not their status update.",
+    "meaning": "Groves wanted strict secrecy between groups. Oppenheimer argued that the lab's scientists had to talk freely with one another, and regular colloquia let problems cross from one team to the next while the site stayed sealed from outside.",
+    "text": "Oppenheimer won open debate inside Los Alamos",
+    "type": "idea"
+   },
+   {
+    "apply": "When new evidence breaks your main plan, revisit the side idea you shelved earlier before starting from zero.",
+    "meaning": "In 1944 reactor-made plutonium proved to fission spontaneously too often for the simple gun-type bomb. Los Alamos reorganised around implosion, a once-fringe idea pushed by Seth Neddermeyer, and solved it within a year.",
+    "text": "Bad data killed one design, and implosion replaced it",
+    "type": "idea"
+   },
+   {
+    "apply": "After a big win, write down the risks it creates as well as the gains, while the result is still fresh.",
+    "meaning": "The first test, in the New Mexico desert on 16 July 1945, worked beyond many estimates. Rhodes records the awe and unease among the scientists; Oppenheimer later recalled a line from the Bhagavad Gita that came to his mind.",
+    "text": "Trinity proved the weapon and sobered its makers",
+    "type": "idea"
+   },
+   {
+    "apply": "When you present a model's upside, add one slide on who bears the downside and how badly.",
+    "meaning": "The book does not stop at the physics. It sets out the bombings of Hiroshima and Nagasaki through survivors' accounts, so the reader weighs the achievement against what it did to people on the ground.",
+    "text": "Rhodes makes the human cost impossible to skip",
+    "type": "idea"
+   },
+   {
+    "apply": "On a decision that will change the rules of your market, ask how rivals will respond, not just how you win this round.",
+    "meaning": "Niels Bohr argued in 1944 that the bomb would change war itself and urged Roosevelt and Churchill to approach the Soviets early. He was rebuffed. Rhodes closes on his point: a weapon this destructive makes total war between great powers self-defeating.",
+    "text": "Bohr saw that the bomb would make openness necessary",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d1a3d",
+  "createdAt": 1796374390693,
+  "library": "science",
+  "order": 319,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "The Making of the Atomic Bomb"
  }
 ]
