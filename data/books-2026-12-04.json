@@ -678,5 +678,90 @@
     "apply": "In your next post-mortem, grade the quality of the information and reasoning behind the decision before looking at the result."
    }
   ]
+ },
+ {
+  "id": "the-changing-world-order-2026120408",
+  "author": "Ray Dalio",
+  "cards": [
+   {
+    "apply": "Pick one market you cover and sketch where it sits in its long cycle: early growth, peak, or late overextension. Note what would confirm or refute it.",
+    "meaning": "Dalio studied 500 years of reserve-currency empires (the Dutch, British, American and Chinese) and found a recurring arc of rise, peak and decline lasting roughly 250 years. He argues you can't read today without seeing where we sit in that arc.",
+    "text": "History rhymes: empires rise and fall in a repeating Big Cycle",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next market note, add one line on each of the three cycles and how it could hit the asset or sector you're analysing.",
+    "meaning": "The long-term debt and money cycle, the cycle of internal cooperation versus conflict, and the cycle of global peace versus great-power rivalry interact. When all three turn bad together, as Dalio says they are now, big shifts follow.",
+    "text": "Three cycles drive everything: debt, internal order and external order",
+    "type": "idea"
+   },
+   {
+    "apply": "Score a company or country you follow on a handful of leading versus lagging strengths. Ask whether the market is paying for lagging ones.",
+    "meaning": "Dalio scores empires on education, innovation, competitiveness, economic output, share of trade, military strength, financial-centre status and reserve-currency status. Education and innovation tend to rise first; reserve status lingers longest, after the real strength has faded.",
+    "text": "Power rests on eight measurable strengths, and they peak in order",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how much of a portfolio's 'safe' assets sit in one currency. Write down what you'd do if its purchasing power fell 20%.",
+    "meaning": "Because the world keeps transacting and saving in it out of habit, a reserve currency outlives the economic dominance that earned it. That lets the issuer borrow cheaply for years, which tempts it to overborrow and sows its own decline.",
+    "text": "Reserve currency status is the last strength to go",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one holding's sensitivity to inflation and real rates. Decide whether it would protect or lose value in a money-printing period.",
+    "meaning": "When debts grow too large to service and rates can't fall further, central banks create money and buy debt. Dalio shows this pattern from the Dutch guilder to the 1930s and 2008: it eases the crisis but devalues the money people save in.",
+    "text": "Debt cycles end with printing money, not paying it back",
+    "type": "idea"
+   },
+   {
+    "apply": "Calculate the real (after-inflation) return on your cash and bond holdings over the last five years, and decide if that's acceptable.",
+    "meaning": "Devaluation shifts wealth from creditors to debtors. Dalio argues that in late-cycle periods cash and bonds can look safe in nominal terms while losing real value, so 'safe' assets can be the riskiest long-term holdings.",
+    "text": "Holders of cash and bonds quietly pay for the bailouts",
+    "type": "idea"
+   },
+   {
+    "apply": "Note one policy risk (tax, regulation, nationalisation) that rising populism could pose to a sector you follow, and size its impact.",
+    "meaning": "Dalio describes six stages of the internal order, from a new regime's founding to civil disorder. Large wealth and values gaps, combined with an economic squeeze, push societies toward populism of left and right and away from compromise.",
+    "text": "Wide wealth gaps plus bad times breed internal conflict",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your exposure to US–China decoupling: suppliers, revenue and capital markets. Flag the single biggest point of vulnerability.",
+    "meaning": "When a rising power nears an existing one, conflict tends to escalate through trade, technology, capital, geopolitical and finally military fronts. Dalio frames US–China rivalry this way and urges preparing for each stage rather than predicting war.",
+    "text": "A rising power challenges the incumbent: watch for the trade-war stage",
+    "type": "idea"
+   },
+   {
+    "apply": "When you value a business, separate cyclical earnings from productivity-driven growth. Only pay a premium for the second.",
+    "meaning": "Beyond the cycles, human inventiveness raises living standards over time. Dalio sees productivity and innovation as the main long-term driver, with cycles as the swings around that rising trend.",
+    "text": "Productivity is the force that lifts nations over the long run",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one natural-disaster or pandemic scenario to your next stress test, and estimate its effect on cash flow.",
+    "meaning": "Droughts, floods and pandemics have repeatedly toppled dynasties and shifted power, Dalio notes. He treats them as one of the big forces alongside debt, conflict and technology, not as rare footnotes.",
+    "text": "Acts of nature reshape orders as much as wars do",
+    "type": "idea"
+   },
+   {
+    "apply": "List your portfolio's split by country and currency. Move one step toward balance if one exceeds what you'd choose from scratch.",
+    "meaning": "Because no one knows exactly when a power shift will happen, Dalio's practical advice is broad diversification. He argues most investors are overexposed to their home country and currency, which has been a costly bias in past transitions.",
+    "text": "Diversify across countries, currencies and asset classes",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big call, find one historical analogue from before 1950 and write how it played out.",
+    "meaning": "Dalio's core method is to look at many cases over centuries so events that seem unprecedented in one lifetime appear as familiar patterns. Surprises, he argues, come from studying too narrow a window of history.",
+    "text": "Study the past to see what has never happened to you",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b2346",
+  "createdAt": 1796392383380,
+  "library": "finance",
+  "order": 324,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Changing World Order"
  }
 ]
