@@ -1018,5 +1018,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Washington: A Life"
+ },
+ {
+  "id": "the-blind-watchmaker-2026120412",
+  "author": "Richard Dawkins",
+  "cards": [
+   {
+    "apply": "Next time a process at work looks perfectly planned, ask whether it was designed or grew from many small fixes. That changes how you should improve it.",
+    "meaning": "Dawkins borrows William Paley's watchmaker argument: a watch found on a heath implies a watchmaker. He agrees organisms are far more intricate, but argues natural selection is a 'blind watchmaker' that produces the look of design with no foresight.",
+    "text": "Living things look designed, but no designer is needed.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one 'big bang' plan on your list this week and rewrite it as a series of small, testable steps.",
+    "meaning": "A complex thing assembled by a single stroke of chance is astronomically improbable. Dawkins' core point is that the only workable explanation is gradual change, where each step is small enough to be plausible on its own.",
+    "text": "Complexity cannot arise in one lucky leap.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run your next deliverable as quick iterations, keeping the best version each round, instead of waiting for one perfect attempt.",
+    "meaning": "His 'weasel' program mutates random letters and keeps the closest copy each generation; it reaches 'METHINKS IT IS LIKE A WEASEL' in dozens of generations rather than near-forever. He admits the fixed target makes it a toy, since real evolution has no goal.",
+    "text": "Cumulative selection beats single-step chance by astronomical margins.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one product or process you admire and list the hidden problems it solves. You'll understand what it takes to compete with it.",
+    "meaning": "Bats emit calls and read the echoes to hunt insects in the dark, with some species even exploiting Doppler shifts. Dawkins uses them to show that the thing to be explained is genuine engineering, not a trivial pattern.",
+    "text": "Bats reveal how sophisticated 'good design' really is.",
+    "type": "idea"
+   },
+   {
+    "apply": "Give your team a few simple constraints for a brainstorm, then keep breeding the best ideas instead of starting from scratch each time.",
+    "meaning": "Dawkins wrote a program that draws branching 'biomorphs' from a handful of genes. By choosing which offspring breed, he got insect-, tree- and even letter-like shapes he never planned, showing how small rules open a vast space of bodies.",
+    "text": "Simple rules plus selection yield endless forms.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ship the smallest version of your idea that is already useful by itself, then improve it in steps based on real feedback.",
+    "meaning": "Critics ask what use half an eye is. Dawkins answers that even a light-sensitive patch gives an edge, and every step toward a camera eye can be a slight improvement, so useful intermediates exist the whole way.",
+    "text": "Five percent of an eye beats no eye at all.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one process only you know how to run. Documented knowledge, like DNA, survives and compounds; tacit knowledge gets lost.",
+    "meaning": "Genes are coded instructions copied with very high fidelity, much like computer data. That digital copying, with rare errors, is what lets small improvements be preserved and built on across many generations.",
+    "text": "DNA is a digital archive of instructions.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a plan relies on luck, make sure it needs only one break, not a chain of them, and build the rest on repeatable steps.",
+    "meaning": "Dawkins argues one improbable chance, the first self-copying molecule, is acceptable given billions of planets and years; after that, selection takes over. He discusses Graham Cairns-Smith's clay-crystal idea for early replicators as speculation.",
+    "text": "Life's origin needed only one lucky event.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the rival whose moves force yours. Decide which race is worth running and where you can step off and save resources.",
+    "meaning": "Predators and prey, parasites and hosts push each other: faster cheetahs favour faster gazelles. Dawkins shows how such coevolution builds progressively refined equipment, even when neither side ends up better off.",
+    "text": "Arms races drive ever-better adaptations.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your team's KPIs for vanity metrics chased only because others reward them, and drop one that no longer serves the real goal.",
+    "meaning": "Following R.A. Fisher, a preference for a trait and the trait itself can reinforce each other, spiralling into extremes like a peacock's tail that may even hurt survival. Evolution tracks reproductive success, not engineering sense.",
+    "text": "Sexual selection can run away into extravagance.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a market seems to shift overnight, look for the slow build-up that preceded it. The signals were usually there.",
+    "meaning": "Dawkins argues Eldredge and Gould's idea of long stasis broken by rapid change is no revolt against Darwin. 'Rapid' in geology still means thousands of years of small steps, not single-generation leaps.",
+    "text": "Punctuated equilibrium is still gradual change, just faster.",
+    "type": "idea"
+   },
+   {
+    "apply": "When weighing competing explanations at work, ask which one accounts for the hardest fact, not just the easy ones.",
+    "meaning": "In his final chapter Dawkins weighs alternatives such as Lamarckism and mutationism, and argues only cumulative natural selection can, in principle, account for adaptive complexity. The others either don't work or smuggle the improbability back in.",
+    "text": "Rival theories fail to explain organised complexity.",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a4a",
+  "createdAt": 1796406787706,
+  "library": "science",
+  "order": 328,
+  "shelf": "life",
+  "source": "hourly",
+  "title": "The Blind Watchmaker"
  }
 ]
