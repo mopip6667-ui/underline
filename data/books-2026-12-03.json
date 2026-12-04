@@ -1959,5 +1959,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Thus Spoke Zarathustra"
+ },
+ {
+  "id": "dynasty-2026120323",
+  "author": "Tom Holland",
+  "cards": [
+   {
+    "apply": "When you study a company, read its founding story closely. Origins often explain the culture and conflicts you see today.",
+    "meaning": "Holland opens with Romulus killing Remus to show how deep the Roman link ran between power and violence. That founding story haunted a dynasty in which relatives were routinely exiled, poisoned or forced to suicide.",
+    "text": "Rome was founded on a brother's murder, and never forgot it",
+    "type": "idea"
+   },
+   {
+    "apply": "Look past titles in any organisation you deal with. Map who actually controls budget, people and decisions before you pitch.",
+    "meaning": "Augustus claimed he had restored the Republic, kept the Senate and old titles, and called himself merely 'first citizen'. Real power, the legions and the treasury, sat with him. The façade made one-man rule acceptable to Romans who hated kings.",
+    "text": "Augustus ruled as a king while insisting he was not one",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the succession plan for your own key roles. If you left tomorrow, who would carry your work, and do they know it?",
+    "meaning": "There was no law of succession, so power passed through marriage, adoption and bloodline. Augustus kept rearranging marriages and adopting heirs as each one died, and wives and mothers like Livia became central political players.",
+    "text": "In the dynasty, family was the constitution",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the person in your firm whose informal influence exceeds their title, and make sure they understand your project.",
+    "meaning": "Augustus's wife held no office, yet she advised him for decades and secured the throne for her son Tiberius. Holland treats her as a shrewd operator, while noting that ancient claims she poisoned rivals rest on hostile gossip.",
+    "text": "Livia shows how influence works without any official title",
+    "type": "idea"
+   },
+   {
+    "apply": "If part of your role drains you, delegate it with oversight rather than walking away. Absence invites someone else to fill the gap.",
+    "meaning": "Tiberius was an experienced soldier and administrator but loathed the flattery and theatre the role required. He withdrew to Capri and left Rome to his prefect Sejanus, a choice that bred plots, treason trials and fear.",
+    "text": "Tiberius was a capable general who hated the job of emperor",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether any one person controls all the information reaching you on a key decision, and open a second channel.",
+    "meaning": "As commander of the Praetorian Guard, Sejanus controlled who could reach Tiberius and nearly made himself heir. When Tiberius finally saw it, he had him denounced and executed in AD 31, and a bloody purge followed.",
+    "text": "Sejanus proves the danger of a single gatekeeper",
+    "type": "idea"
+   },
+   {
+    "apply": "Reputation outlasts tenure. Ask yourself what colleagues would say about your work if you moved on next month.",
+    "meaning": "Tiberius's nephew and adopted son Germanicus was a popular commander whose sudden death in Syria in AD 19 led to suspicions of poisoning. His popularity later helped carry his son Caligula and grandson Nero to power.",
+    "text": "Germanicus became a legend by dying young and loved",
+    "type": "idea"
+   },
+   {
+    "apply": "When a leader drops the polite norms of a system, treat it as a signal of risk. Ask what checks still exist in practice.",
+    "meaning": "Welcomed with joy in AD 37, Caligula soon humiliated senators and demanded divine honours. Holland reads much of this as deliberate mockery that stripped away Augustus's polite fiction of a shared Republic. He was murdered by his own guards in AD 41.",
+    "text": "Caligula exposed how naked imperial power really was",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't write off the quiet colleague everyone underestimates. Give them a real assignment and judge them by results.",
+    "meaning": "After Caligula's murder, Praetorians reportedly found Claudius hiding behind a curtain and proclaimed him emperor. The scholarly, often-mocked Claudius proved an able administrator and launched the conquest of Britain in AD 43.",
+    "text": "The guard made Claudius emperor, and every ruler noticed",
+    "type": "idea"
+   },
+   {
+    "apply": "Power gained through one patron is fragile. Build a broad base of support for your work, not dependence on one sponsor.",
+    "meaning": "Claudius's niece and fourth wife, Agrippina got her son Nero adopted over Claudius's own son Britannicus. After Claudius died in AD 54, ancient writers accused her of poisoning him, and Nero later had her killed.",
+    "text": "Agrippina played the succession game better than anyone",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate what wins applause from what builds trust. Before your next public move, ask how your harshest critic will read it.",
+    "meaning": "Nero performed on stage, raced chariots and sang in public, delighting crowds and appalling the elite. After the Great Fire of AD 64 he built his vast Golden House on burned land, feeding rumours he had wanted the fire.",
+    "text": "Nero wanted applause more than authority",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the real foundation your business or career rests on. Strengthen it this week, since façades fail when tested.",
+    "meaning": "Nero's suicide in AD 68 ended Augustus's line and triggered the Year of the Four Emperors. Holland's closing lesson: the dynasty had hidden the fact that power rested on the legions, and once revealed it could not be hidden again.",
+    "text": "When the bloodline ended, anyone with an army could rule",
+    "type": "idea"
+   }
+  ],
+  "color": "#4f1f14",
+  "createdAt": 1796359985090,
+  "library": "history",
+  "order": 315,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Dynasty"
  }
 ]
