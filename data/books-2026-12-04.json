@@ -168,5 +168,90 @@
     "apply": "Total the fees across your retirement accounts. If any fund charges well over a low-cost index, price out a switch."
    }
   ]
+ },
+ {
+  "author": "L. David Marquet",
+  "cards": [
+   {
+    "apply": "Pick one task you usually direct step by step and this week state only the outcome and limits, then let the owner choose the method.",
+    "meaning": "Marquet took over the USS Santa Fe, a submarine rated among the worst in the fleet, after a year preparing to command a different submarine. He couldn't rely on knowing every answer, so he had to make his crew think instead of just obey.",
+    "text": "Command by intent beats command by order",
+    "type": "idea"
+   },
+   {
+    "apply": "List the decisions on your team that wait for you. Circle one that someone closer to the work could make and hand it over.",
+    "meaning": "In the traditional model a few people think and the rest execute. Marquet argues this caps performance at the leader's own ability and leaves the crew passive, which breaks down the moment the leader is wrong or absent.",
+    "text": "Leader-follower structures waste everyone below the top",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask yourself: if you vanished for a month, which decisions would stall? Start coaching someone on the first of them.",
+    "meaning": "The aim is not one strong commander but a crew where everyone acts like an owner. Done right, the organisation keeps performing after the leader leaves, which Marquet sees as the real test of leadership.",
+    "text": "A leader-leader model creates leaders at every level",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, invite someone to tell you where your plan is wrong, and thank them in front of the group when they do.",
+    "meaning": "Marquet once gave a command the boat physically couldn't execute, and an officer relayed it anyway because the captain had said so. It showed him that blind obedience was a safety risk, not a virtue.",
+    "text": "The order he gave that couldn't be followed",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask your team to bring you proposals in the form 'I intend to X because Y', instead of questions about what to do.",
+    "meaning": "Officers stopped asking permission and started announcing what they intended to do. The captain only had to say 'very well', and the officer had already done the thinking a captain would do.",
+    "text": "Say 'I intend to,' not 'request permission'",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one approval that routinely waits on you though someone else knows more. Delegate it outright this week.",
+    "meaning": "Pushing every decision upward means data travels to the boss and gets stale. Marquet instead let decisions sit with the people who held the facts, cutting delays and building ownership.",
+    "text": "Move authority to the information, not the other way",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair any decision you delegate with a short teaching session or checklist so the new owner has what they need to get it right.",
+    "meaning": "Handing out authority to people who lack technical knowledge is dangerous. Marquet paired more control with relentless training, so people were genuinely able to make the calls they now owned.",
+    "text": "Control only works when competence comes with it",
+    "type": "idea"
+   },
+   {
+    "apply": "Before sending a high-stakes email or trade, say out loud what it does and why. Notice how often you catch something.",
+    "meaning": "Crew members were asked to say aloud and gesture at what they were about to do before doing it. That brief pause let them catch their own errors and let others step in before a mistake happened.",
+    "text": "Take deliberate action: pause, then speak, then act",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace your next status briefing with a quick check: ask each owner to explain their part and the biggest risk in it.",
+    "meaning": "Rather than the leader briefing a plan while everyone nodded, the team had to explain the plan and answer questions. Passive listening turned into active preparation, exposing gaps before they mattered.",
+    "text": "Certify understanding instead of briefing it",
+    "type": "idea"
+   },
+   {
+    "apply": "Write the top three priorities of your team in one sentence each and share them, so people can test their own decisions against them.",
+    "meaning": "Distributed decisions only align when people understand the purpose behind them. Marquet wrote down guiding principles and kept repeating why the mission mattered, so choices made below him still pointed the same way.",
+    "text": "Clarity means everyone knows what the goal is",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a recent mistake by asking what process change would prevent it, not who to blame or what extra sign-off to add.",
+    "meaning": "A crew focused only on not failing becomes timid and checklist-bound. Marquet pushed for outcomes worth achieving, treating mistakes as signals to fix the process rather than reasons to tighten top-down control.",
+    "text": "Aim for excellence, not just avoiding errors",
+    "type": "idea"
+   },
+   {
+    "apply": "Track not just your team's results but how many people on it are ready to lead. Name one person you're preparing to take your job.",
+    "meaning": "The Santa Fe went from among the worst to among the best-rated boats, and an unusual number of its officers went on to command. Marquet sees that lasting bench of leaders as the point of the whole approach.",
+    "text": "The proof came after he left",
+    "type": "idea"
+   }
+  ],
+  "color": "#14324a",
+  "createdAt": 1796370774719,
+  "library": "business",
+  "order": 318,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "Turn the Ship Around!",
+  "id": "turn-the-ship-around-2026120402"
  }
 ]
