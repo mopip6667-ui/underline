@@ -1273,5 +1273,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "God's Crucible"
+ },
+ {
+  "id": "steve-jobs-2026120415",
+  "title": "Steve Jobs",
+  "author": "Walter Isaacson",
+  "color": "#263238",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 331,
+  "source": "hourly",
+  "createdAt": 1796417579583,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Jobs fused the humanities with technology",
+    "meaning": "Isaacson frames Jobs's edge as standing at the intersection of liberal arts and engineering. Apple products won not on specs alone but on taste, typography and how they felt to use.",
+    "apply": "In your next memo or model, spend 20 minutes on presentation: clear labels, one key chart, no clutter."
+   },
+   {
+    "type": "idea",
+    "text": "Focus means saying no to hundreds of good ideas",
+    "meaning": "Returning to a nearly bankrupt Apple in 1997, Jobs slashed a sprawling product line to a simple grid: consumer and pro, desktop and portable. Cutting gave the company room to do a few things superbly.",
+    "apply": "List every project on your plate and drop or delegate the bottom third this week."
+   },
+   {
+    "type": "idea",
+    "text": "The reality distortion field bent deadlines and people",
+    "meaning": "Colleagues coined the phrase for Jobs's ability to convince teams the impossible was doable. It often pushed people to achieve far more than they thought possible, but it also led to denial when facts were inconvenient.",
+    "apply": "Set one stretch goal for your team, but write down the real constraints beside it so ambition stays grounded."
+   },
+   {
+    "type": "idea",
+    "text": "Care about the parts nobody will see",
+    "meaning": "Jobs's father taught him to finish the back of a cabinet as well as the front. Jobs carried this into insisting the circuit boards inside the Macintosh look neat, believing craftsmanship must run all the way through.",
+    "apply": "Tidy one hidden part of your work this week: model formulas, file names, or source notes a reviewer may never open."
+   },
+   {
+    "type": "quote",
+    "text": "Real artists ship.",
+    "meaning": "Jobs told the Macintosh team this in 1983 as deadlines loomed. Perfectionism mattered, but only in service of getting a product into customers' hands; unfinished brilliance counts for nothing.",
+    "apply": "Pick one piece of work stuck in polishing and send it out by Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Control the whole widget, hardware to software",
+    "meaning": "Jobs insisted on end-to-end integration, unlike Microsoft's licensing model. It cost Apple market share in the PC era but later made the iPod, iPhone and iPad seamless and highly profitable.",
+    "apply": "When analysing a company, ask which parts of the customer experience it controls and which it rents from others."
+   },
+   {
+    "type": "idea",
+    "text": "Exile at NeXT and Pixar matured him",
+    "meaning": "Ousted from Apple in 1985, Jobs founded NeXT and bought what became Pixar. NeXT's software became the core of Apple's future operating systems, and Pixar taught him patience and how to let talent lead.",
+    "apply": "Reframe a recent setback: write down one skill or asset it is forcing you to build."
+   },
+   {
+    "type": "idea",
+    "text": "Don't ask customers what they want",
+    "meaning": "Jobs believed people often cannot picture products that don't exist yet, so Apple led rather than polled. Isaacson shows this relied on deep intuition about users, not ignoring them.",
+    "apply": "Watch one client or colleague use your product or report, and note where they struggle without asking."
+   },
+   {
+    "type": "idea",
+    "text": "Cannibalize yourself before someone else does",
+    "meaning": "Jobs pushed the iPhone even though it would eat into the hugely profitable iPod. He argued that if Apple didn't disrupt its own products, a competitor would.",
+    "apply": "Identify one of your strongest offerings and sketch what could make it obsolete in three years."
+   },
+   {
+    "type": "idea",
+    "text": "A-players hire A-players; B-players hire C-players",
+    "meaning": "Jobs believed tolerating mediocrity let it spread. He kept small teams of top performers, though his bluntness often wounded people, a cost Isaacson does not hide.",
+    "apply": "Raise the bar on your next hire or vendor: define what excellent looks like before you interview."
+   },
+   {
+    "type": "idea",
+    "text": "Simplicity is the ultimate sophistication",
+    "meaning": "An early Apple brochure used this line, and Jobs made it a design creed with Jony Ive. True simplicity means understanding a problem so deeply that complexity can be removed, not just hidden.",
+    "apply": "Rewrite your next presentation's key point in one sentence before building any slides."
+   },
+   {
+    "type": "idea",
+    "text": "His flaws and genius were tangled together",
+    "meaning": "Isaacson presents Jobs as both visionary and often cruel, ending with a mixed verdict. His impatience drove extraordinary products while straining relationships, including with his family.",
+    "apply": "Ask a trusted peer which of your strengths sometimes overdoes it, and adjust one habit."
+   }
+  ]
  }
 ]
