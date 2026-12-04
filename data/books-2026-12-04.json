@@ -1358,5 +1358,90 @@
     "apply": "Ask a trusted peer which of your strengths sometimes overdoes it, and adjust one habit."
    }
   ]
+ },
+ {
+  "id": "the-man-who-broke-capitalism-2026120416",
+  "title": "The Man Who Broke Capitalism",
+  "author": "David Gelles",
+  "color": "#1f2f3d",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 332,
+  "source": "hourly",
+  "createdAt": 1796421193056,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Old GE was a company that shared its gains",
+    "meaning": "Gelles opens with the postwar GE that paid well, offered security and invested in research. Profits were split among workers, communities and shareholders, and that balance was seen as normal for a great American company.",
+    "apply": "Ask how your company or a stock you cover splits its gains between staff, reinvestment and owners. Write down who gets squeezed first in a downturn."
+   },
+   {
+    "type": "idea",
+    "text": "Welch made the share price the scorecard for everything",
+    "meaning": "When Jack Welch became CEO in 1981 he set out to grow faster than the slow-growth economy around GE. Over time, hitting the numbers Wall Street wanted became the measure of success, and other stakeholders came second.",
+    "apply": "Pick one metric your team is judged on. List one decision this week that would lift it while quietly hurting customers or staff, and avoid it."
+   },
+   {
+    "type": "idea",
+    "text": "Be number one or two in a market, or get out",
+    "meaning": "Welch told GE businesses to lead their markets or be fixed, sold or closed. The rule focused the company, but Gelles shows it also became a licence to dump whole divisions and the people in them.",
+    "apply": "Rank your projects by market position. For a weak one, write the real case to fix it before you assume selling or cutting it is the answer."
+   },
+   {
+    "type": "idea",
+    "text": "Downsizing became a strategy, not a last resort",
+    "meaning": "Welch cut huge numbers of jobs in his early years, earning the nickname 'Neutron Jack' for removing people while leaving buildings standing. Gelles argues this turned layoffs into a routine tool to lift margins even in good times.",
+    "apply": "When you model a company's cost cuts, separate one-off savings from lost capability. Ask what the cut does to output and morale in year three."
+   },
+   {
+    "type": "idea",
+    "text": "Rank and yank: fire the bottom ten percent every year",
+    "meaning": "GE's 'vitality curve' sorted staff into a top 20%, a vital middle 70% and a bottom 10% to be pushed out. Gelles says it bred fear and internal competition, and many companies that copied it later dropped it.",
+    "apply": "Give honest feedback to someone on your team this week, but frame it around growth. Notice whether your review process rewards helping colleagues."
+   },
+   {
+    "type": "idea",
+    "text": "Financial engineering hid how the real businesses performed",
+    "meaning": "GE Capital grew into a giant lender that supplied a large share of GE's profits. Gelles shows how it gave managers room to smooth earnings and meet forecasts quarter after quarter, masking weakness in the industrial core.",
+    "apply": "In the next filing you read, find how much profit comes from the finance arm or one-off gains. Strip it out and see what the core business earns."
+   },
+   {
+    "type": "idea",
+    "text": "Deals replaced invention as the engine of growth",
+    "meaning": "Welch bought and sold hundreds of businesses, from NBC via RCA to the troubled Kidder Peabody. Gelles argues GE shifted from making new things to trading companies, and research and long-term investment suffered.",
+    "apply": "For any acquisition you review, ask what the buyer could have built for the same money. Compare the deal's promised synergies with past results."
+   },
+   {
+    "type": "idea",
+    "text": "Buybacks and offshoring pushed value away from workers",
+    "meaning": "Gelles links Welchism to heavy share buybacks and to moving production abroad to cut costs. Both lifted earnings per share, while wages, local suppliers and towns that depended on GE paid the price.",
+    "apply": "Check a company's last five years of buybacks against its capex and R&D. If buybacks dwarf investment, ask management what that says about growth."
+   },
+   {
+    "type": "idea",
+    "text": "Welch's disciples spread his playbook across corporate America",
+    "meaning": "Many GE executives went on to run other giants. Gelles traces the approach through leaders at Home Depot, Chrysler and Boeing, where he connects a cost-and-margin focus to the engineering culture behind the 737 MAX crisis.",
+    "apply": "When a new CEO arrives at a company you follow, read their record at past employers. Past cost-cutting playbooks tend to repeat."
+   },
+   {
+    "type": "idea",
+    "text": "The empire unravelled after Welch left",
+    "meaning": "Under successor Jeff Immelt, GE Capital nearly sank the company in the 2008 crisis. GE later left the Dow and was eventually split into separate companies, showing how much of the old growth had been fragile.",
+    "apply": "Stress-test one holding or plan: what happens if cheap funding disappears? Write the one weak point you would check first."
+   },
+   {
+    "type": "quote",
+    "text": "On the face of it, shareholder value is the dumbest idea in the world.",
+    "meaning": "Welch said this to the Financial Times in 2009, after the crisis. Gelles uses it to show that even Welch later argued shareholder value should be a result of good strategy, not the strategy itself.",
+    "apply": "Rewrite your team's goal so the share price or profit is the outcome, and customers, product and people are the drivers."
+   },
+   {
+    "type": "idea",
+    "text": "Companies can choose a fairer kind of capitalism",
+    "meaning": "Gelles closes with firms that invest in workers and long-term value, such as Costco and Patagonia. His point is that Welchism was a choice, and leaders can decide to share gains more widely and still compete.",
+    "apply": "Find one stakeholder your work tends to ignore, such as suppliers or junior staff. Take one small step this week that treats them as a partner."
+   }
+  ]
  }
 ]
