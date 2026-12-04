@@ -338,5 +338,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "The Making of the Atomic Bomb"
+ },
+ {
+  "author": "Gary Keller & Jay Papasan",
+  "cards": [
+   {
+    "apply": "Before opening email tomorrow, write your answer to the focusing question for this week and put it at the top of your list.",
+    "meaning": "Keller's focusing question asks what single thing you could do such that, by doing it, everything else becomes easier or unnecessary. Asking it repeatedly turns a long to-do list into one clear priority.",
+    "text": "Find the one task that makes everything else easier",
+    "type": "idea"
+   },
+   {
+    "apply": "List your projects and mark the one that would move your year most. Pause or hand off one item that competes with it.",
+    "meaning": "Keller argues that outsized results rarely come from doing many things well. They come from concentrating effort on the few activities with the biggest leverage, and saying no to the rest.",
+    "text": "Extraordinary results are directly determined by how narrow you can make your focus.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one small first action toward a big goal, such as one model, one call or one page, and finish it before lunch today.",
+    "meaning": "Keller cites physicist Lorne Whitehead's finding that a domino can knock over one about 50% larger. Lined up in sequence, small wins compound into results far bigger than the first push.",
+    "text": "Small dominoes topple bigger ones",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one skill to build this month and decline new commitments that would split your attention from it.",
+    "meaning": "Achievement builds one step at a time: a habit, then a skill, then a result. Trying to master everything at once spreads effort too thin for any one domino to fall.",
+    "text": "Success is sequential, not simultaneous.",
+    "type": "quote"
+   },
+   {
+    "apply": "Review last month's work and find the 20% that produced most of your results. Schedule more of it next week.",
+    "meaning": "The first 'lie' Keller attacks is that every task deserves equal weight. Applying the 80/20 principle, and then narrowing further to the vital few, reveals that a tiny fraction of work drives most outcomes.",
+    "text": "Not everything matters equally",
+    "type": "idea"
+   },
+   {
+    "apply": "Close chat and email during your next hour of deep work, and keep a notepad for stray thoughts instead of switching.",
+    "meaning": "Keller argues the brain switches between tasks rather than doing them at once, and each switch carries a cost in time and errors. Doing two important things at once usually means doing both worse.",
+    "text": "Multitasking is a myth that costs you",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one habit tied to your priority and track it daily on a calendar for the next nine weeks.",
+    "meaning": "You do not need a fully disciplined life, just enough discipline to install the right habit. Keller cites research suggesting habits take about 66 days on average to form, after which they run with less effort.",
+    "text": "Discipline only has to last until a habit forms",
+    "type": "idea"
+   },
+   {
+    "apply": "Move your hardest task to the first 90 minutes of your workday and push meetings later where you can.",
+    "meaning": "Keller treats willpower as a daily resource that drains with use and poor fuel. Doing your most important work before decisions and distractions pile up protects it from a depleted tank.",
+    "text": "Willpower runs low, so spend it early",
+    "type": "idea"
+   },
+   {
+    "apply": "Name what you are deliberately neglecting this quarter, and book one fixed weekly block for the part of life you cannot let slip.",
+    "meaning": "Keller says a perfectly balanced life is a myth, because extraordinary results need time out of balance. The skill is to go long on your priority at work while returning often enough to health, family and rest.",
+    "text": "Don't chase balance; counterbalance",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your five-year goal, then cascade it down to one action you can take in the next hour, and do it.",
+    "meaning": "Keller links a someday goal to a five-year goal, then one year, month, week, day, and finally what to do right now. Each step asks the focusing question, so today's action connects to the long-term aim.",
+    "text": "Goal set to the now",
+    "type": "idea"
+   },
+   {
+    "apply": "Book a recurring two-to-four hour block on your calendar this week for your priority work and treat it as unmovable.",
+    "meaning": "Keller recommends protecting a large daily block, around four hours, for your single most important work, and defending it fiercely. If it isn't on the calendar, other people's priorities will take the time.",
+    "text": "Time-block your one thing like an appointment",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify which thief cost you most last week and make one change, like a scripted 'no' or a quieter workspace.",
+    "meaning": "Keller names four thieves: an inability to say no, fear of chaos, poor health habits, and an environment that doesn't support your goals. Each quietly steals the time and energy your priority needs.",
+    "text": "Watch for the four thieves of productivity",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a3a",
+  "createdAt": 1796377962432,
+  "library": "work",
+  "order": 320,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "The One Thing",
+  "id": "the-one-thing-2026120404"
  }
 ]
