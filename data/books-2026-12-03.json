@@ -1619,5 +1619,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "Den of Thieves"
+ },
+ {
+  "id": "poetics-2026120319",
+  "title": "Poetics",
+  "author": "Aristotle",
+  "color": "#1a4038",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 311,
+  "source": "hourly",
+  "createdAt": 1796345878606,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Art begins with imitation, and imitation is how we learn.",
+    "meaning": "Aristotle argues humans are the most imitative of animals and gain their first knowledge by copying. We even enjoy accurate images of things painful to see, because recognising them is a form of learning.",
+    "apply": "Before building a new deck or model from scratch, study two excellent examples closely and copy their structure first."
+   },
+   {
+    "type": "idea",
+    "text": "Tragedy imitates a serious, complete action of real magnitude.",
+    "meaning": "His famous definition: tragedy depicts a serious, whole action of fitting length, performed rather than narrated, which through pity and fear brings about a catharsis of those emotions. Scholars still debate what catharsis exactly means.",
+    "apply": "When pitching an idea, make the stakes serious and concrete; people engage with consequences, not abstractions."
+   },
+   {
+    "type": "idea",
+    "text": "Plot is the soul of tragedy; character comes second.",
+    "meaning": "Of tragedy's six parts (plot, character, thought, diction, song, spectacle), Aristotle ranks plot highest. Stories are about actions and their outcomes; character is revealed through the choices people make.",
+    "apply": "In your next update, lead with what happened and why it matters, then the people involved, not the reverse."
+   },
+   {
+    "type": "idea",
+    "text": "A whole has a beginning, a middle and an end.",
+    "meaning": "This sounds obvious, but he means each part must follow necessarily from what came before. A good plot neither starts nor stops at random; it has causal shape.",
+    "apply": "Check your next memo: does each section follow from the last? Cut any part that could be moved without loss."
+   },
+   {
+    "type": "idea",
+    "text": "Right size matters: grasped in one view, yet substantial.",
+    "meaning": "A beautiful thing must have a magnitude the mind can take in as a whole. Too small and it blurs; too large and the unity is lost. Plots should be long enough to move from good fortune to bad, or bad to good.",
+    "apply": "Size your next presentation so the audience can hold the whole argument in mind; split anything bigger into parts."
+   },
+   {
+    "type": "idea",
+    "text": "Unity comes from one action, not one hero.",
+    "meaning": "Many events happen to a single person that do not connect. Aristotle praises Homer for building the Odyssey around one action rather than every adventure of Odysseus. Unity is about causal connection, not a shared subject.",
+    "apply": "Give your project one clear objective; drop side-tasks that share an owner but not a purpose."
+   },
+   {
+    "type": "idea",
+    "text": "Poetry is more philosophical than history.",
+    "meaning": "History tells what happened; poetry tells what could happen, according to probability or necessity. So poetry speaks to universals, while history records particulars, which makes it closer to philosophy.",
+    "apply": "When analysing a company, ask what would probably happen next given its incentives, not just what it reported last quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Events should follow by probability or necessity.",
+    "meaning": "The best plots unfold so each event is caused by the one before, not merely after it. Surprise is strongest when things happen unexpectedly yet because of one another.",
+    "apply": "Map your investment thesis as a chain of causes; any link that is just hope, not consequence, is a risk to flag."
+   },
+   {
+    "type": "idea",
+    "text": "Reversal and recognition are a plot's strongest tools.",
+    "meaning": "Reversal is a sudden turn of the action into its opposite; recognition is a change from ignorance to knowledge. Aristotle singles out Oedipus, where both arrive together, as the finest example.",
+    "apply": "Look for the moment in your data where the obvious story flips; build your next presentation around that turn."
+   },
+   {
+    "type": "idea",
+    "text": "The best tragic hero falls through error, not vice.",
+    "meaning": "A perfectly good man ruined is merely shocking; a villain ruined satisfies but stirs no pity. The ideal is someone like us, of good standing, who falls through hamartia, a mistake or error of judgement.",
+    "apply": "In your next post-mortem, look for the reasonable judgement that went wrong, rather than hunting for a villain."
+   },
+   {
+    "type": "idea",
+    "text": "Prefer a convincing impossibility to an unconvincing possibility.",
+    "meaning": "Aristotle says what matters in poetry is believability within the story's logic. An impossible event that feels probable works better than a possible one that feels contrived.",
+    "apply": "When forecasting, test whether your assumptions feel coherent together; an internally inconsistent model fails even if each input is possible."
+   },
+   {
+    "type": "idea",
+    "text": "A command of metaphor is the mark of genius.",
+    "meaning": "He calls mastery of metaphor the greatest gift in diction, one that cannot be taught, because it shows an eye for resemblances. Clear language uses common words; striking language adds metaphor sparingly.",
+    "apply": "Find one apt comparison that makes your key point instantly clear, and use it once in your next pitch."
+   }
+  ]
  }
 ]
