@@ -848,5 +848,90 @@
   "shelf": "stoicism",
   "source": "hourly",
   "title": "The Inner Citadel"
+ },
+ {
+  "id": "how-minds-change-2026120410",
+  "author": "David McRaney",
+  "cards": [
+   {
+    "apply": "Before your next hard conversation, ask what the other person would lose socially by agreeing with you.",
+    "meaning": "McRaney opens with Charlie Veitch, a conspiracy YouTuber who reversed course after meeting engineers and victims' families in New York. His audience then turned on him. The story frames the book: changing your mind is rarely about facts alone; it's about what it costs you socially.",
+    "text": "A 9/11 truther changed his mind in one visit",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague digs in, separate the idea from their identity: make it easy to agree without admitting they were foolish.",
+    "meaning": "Beliefs double as badges of belonging. For a social animal, losing the tribe once felt deadlier than holding a mistaken view, so the brain defends identity-linked beliefs like it defends the body.",
+    "text": "We fear exile from our group more than being wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "In a stuck debate, ask each side to list their assumptions about the unclear facts. The disagreement often lives there.",
+    "meaning": "In 2015 a photo split the internet into blue-black and white-gold. Researchers traced it to unconscious assumptions about lighting. McRaney's takeaway, called SURFPAD: under substantial uncertainty, people's differing ranked assumptions produce confident disagreement.",
+    "text": "The dress showed that brains fill gaps differently",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short list of facts that don't fit your current investment thesis. When it grows, revisit the thesis.",
+    "meaning": "Borrowing from Piaget, McRaney describes assimilation (squeezing new information into what we already believe) and accommodation (rebuilding the model when anomalies pile up). Minds do update, but usually only after the old frame stops working.",
+    "text": "New evidence is first bent to fit old models",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a teammate to attack your next proposal before you send it. Their critique will catch what your own review won't.",
+    "meaning": "Drawing on Hugo Mercier and Dan Sperber, McRaney argues we are lazy when making our own case but sharp at spotting flaws in others'. That's why groups that argue well together reason better than lone thinkers.",
+    "text": "Reasoning evolved to win arguments, not to find truth",
+    "type": "idea"
+   },
+   {
+    "apply": "Correct errors calmly and promptly instead of avoiding them for fear of backlash.",
+    "meaning": "McRaney once popularised the idea that corrections make people believe falsehoods harder. He revisits it honestly: larger replication studies found that corrections usually nudge people toward accuracy. Facts help; they just aren't enough by themselves.",
+    "text": "The backfire effect turned out to be rare",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next persuasion attempt, ask about a personal experience related to the issue before you make any argument.",
+    "meaning": "Volunteers from the Los Angeles LGBT Center found that long, non-judgmental doorstep talks, where voters recalled their own experiences, shifted attitudes. A 2016 study by Broockman and Kalla found the effect lasted months.",
+    "text": "Deep canvassing changes views through listening, not lecturing",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you disagree on a forecast, ask: 'How confident are you, 1 to 10? What would move that number?'",
+    "meaning": "Street epistemology, shown through Anthony Magnabosco's conversations, focuses on how someone knows what they believe, not on the claim itself. Asking for a confidence number, then why it isn't higher or lower, prompts people to examine their own reasoning.",
+    "text": "Ask people to rate their certainty from one to ten",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one person you strongly disagree with and aim for curiosity, not victory, in your next exchange.",
+    "meaning": "Raised in the Westboro Baptist Church, she began debating strangers on Twitter. The ones who changed her stayed kind, curious and persistent rather than hostile. Warmth gave her a safe place to land outside her community.",
+    "text": "Megan Phelps-Roper left Westboro through patient online talks",
+    "type": "idea"
+   },
+   {
+    "apply": "For busy decision-makers, keep the case tight and credible. For engaged ones, bring the full evidence.",
+    "meaning": "Petty and Cacioppo's elaboration likelihood model separates a central route, where people weigh arguments carefully, from a peripheral route driven by cues like status and likability. Which route someone takes depends on their motivation and ability to think it through.",
+    "text": "Arguments persuade only when people are motivated to think",
+    "type": "idea"
+   },
+   {
+    "apply": "Before pushing a change at work, restate the other person's view until they say 'yes, that's it.'",
+    "meaning": "Across techniques, McRaney finds a shared pattern: establish trust, clarify what the person actually believes, explore how they reached it, and let them do the reasoning. Persuasion works best as a joint inquiry, not an attack.",
+    "text": "Build rapport first, then explore reasons together",
+    "type": "idea"
+   },
+   {
+    "apply": "If you privately disagree with a team norm, say so. Others may be waiting for someone to go first.",
+    "meaning": "McRaney shows that big shifts, like American views on same-sex marriage, can look sudden but build quietly. Once enough people see that others have changed, saying so feels safe, and change cascades.",
+    "text": "Society shifts when private doubts become public",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1f4a",
+  "createdAt": 1796399579857,
+  "library": "psych",
+  "order": 326,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "How Minds Change"
  }
 ]
