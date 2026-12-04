@@ -1874,5 +1874,90 @@
     "apply": "When judging any organisation's culture, look at its rituals and practices, not just its stated values or mission statement."
    }
   ]
+ },
+ {
+  "id": "thus-spoke-zarathustra-2026120322",
+  "author": "Friedrich Nietzsche",
+  "cards": [
+   {
+    "apply": "Pick one rule you follow at work only because 'that's how it's done.' Write down the actual reason for it, or drop it.",
+    "meaning": "Zarathustra comes down from the mountain and is struck that a hermit hasn't heard the news. Nietzsche means the old shared foundation for values has collapsed, and people haven't faced what that leaves them to rebuild.",
+    "text": "This old saint in the forest hath not yet heard of it, that God is dead!",
+    "type": "quote"
+   },
+   {
+    "apply": "Name one skill you've settled at 'good enough' on. Book a weekly hour to push it past that point.",
+    "meaning": "For Nietzsche, a human isn't a finished thing but a crossing. The 'Superman' (Übermensch) is his image of a self-made person who creates their own values; the danger lies in stopping halfway.",
+    "text": "Man is a rope stretched between the animal and the Superman—a rope over an abyss.",
+    "type": "quote"
+   },
+   {
+    "apply": "Look at your week's calendar. Mark anything kept purely to stay comfortable, and swap one slot for a harder, more meaningful task.",
+    "meaning": "The 'last man' is Nietzsche's warning: a person who wants only comfort, safety and sameness, and calls that happiness. The crowd cheers for him, which is exactly what disturbs Zarathustra.",
+    "text": "“We have discovered happiness”—say the last men, and blink thereby.",
+    "type": "quote"
+   },
+   {
+    "apply": "Keep a running page of half-formed ideas and open questions this week, without editing. Review it Friday for one worth pursuing.",
+    "meaning": "Creativity needs some inner restlessness and contradiction. A mind that is fully tidied and settled has nothing left to make new things from.",
+    "text": "One must still have chaos in one, to give birth to a dancing star.",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask which stage you're in at work: still loading up, pushing back, or building your own thing. Pick one move that gets you to the next.",
+    "meaning": "First the spirit carries every burden and duty (camel), then it fights the great 'Thou shalt' to win its freedom (lion), and finally it creates freely, like a child at play, saying a 'holy Yea' to new beginnings.",
+    "text": "The spirit grows from camel to lion to child.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next memo or pitch, cut one generic line and replace it with something you actually saw or learned firsthand.",
+    "meaning": "Nietzsche prizes writing and thinking that cost the author something: lived, earned, personal. Secondhand opinions, however polished, leave him cold.",
+    "text": "Of all that is written, I love only what a person hath written with his blood.",
+    "type": "quote"
+   },
+   {
+    "apply": "Block two phone-free hours this week for your most important problem, with notifications and news off.",
+    "meaning": "Zarathustra tells his friend to flee to solitude, away from the 'flies of the market': the crowd's buzz, petty stings and celebrity noise. Deep work and independent judgement need distance from it.",
+    "text": "Guard your solitude from the noise of the marketplace.",
+    "type": "idea"
+   },
+   {
+    "apply": "Finish this sentence in writing: 'If I had five free hours this week, I would use them for ___.' Then schedule one of them.",
+    "meaning": "Escaping constraints is the easy half of freedom. Nietzsche asks the harder question: what will you build with it? Freedom without a purpose tends to drift.",
+    "text": "Free from what? What doth that matter to Zarathustra! Clearly, however, shall thine eye show unto me: free for what?",
+    "type": "quote"
+   },
+   {
+    "apply": "Write your own top three priorities for this quarter, in your words, before reading your team's or company's list.",
+    "meaning": "Values aren't simply found lying in the world; people and peoples make them by deciding what to esteem. Nietzsche wants us to own that choice rather than inherit it blindly.",
+    "text": "Valuing is creating: hear it, ye creating ones!",
+    "type": "quote"
+   },
+   {
+    "apply": "Take a framework you rely on from a favourite author or boss. Note one place where it fails in your own work.",
+    "meaning": "Zarathustra tells his disciples not to simply follow him. The best way to honour a teacher, a mentor or a book is to go beyond it and think for yourself.",
+    "text": "One requiteth a teacher badly if one remain merely a scholar.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before saying yes to your next commitment, ask: would I be glad to do this again and again? Let that guide the answer.",
+    "meaning": "Nietzsche's 'eternal recurrence' is a thought test: imagine living this exact life again, endlessly. Courage, says Zarathustra, answers even death with: 'Was that life? Well! Once more!'",
+    "text": "Live so you would gladly repeat this life forever.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 15 minutes alone this week with no input, no phone, podcast or screen, and notice what you think about.",
+    "meaning": "This isn't vanity. Nietzsche means a steady self-respect that lets you sit with your own company, rather than restlessly chasing distraction or approval.",
+    "text": "One must learn to love oneself—thus do I teach—with a wholesome and healthy love: that one may endure to be with oneself, and not go roving about.",
+    "type": "quote"
+   }
+  ],
+  "color": "#1b3a1b",
+  "createdAt": 1796356395193,
+  "library": "mind",
+  "order": 314,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Thus Spoke Zarathustra"
  }
 ]

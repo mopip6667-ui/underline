@@ -25,7 +25,8 @@
   "leviathan-2026120121": "leviathan.json",
   "the-iliad-2026120212": "iliad.json",
   "progress-and-poverty-2026120215": "progress-and-poverty.json",
-  "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json"
+  "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json",
+  "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -57,7 +58,8 @@
   "leviathan": "leviathan.json",
   "iliad": "iliad.json",
   "progressandpoverty": "progress-and-poverty.json",
-  "consolationofphilosophy": "consolation-of-philosophy.json"
+  "consolationofphilosophy": "consolation-of-philosophy.json",
+  "thusspokezarathustra": "thus-spoke-zarathustra.json"
  },
  "meta": {
   "apology.json": {
@@ -209,6 +211,11 @@
    "title": "The Consolation of Philosophy",
    "author": "Boethius",
    "chapters": 42
+  },
+  "thus-spoke-zarathustra.json": {
+   "title": "Thus Spoke Zarathustra",
+   "author": "Friedrich Nietzsche",
+   "chapters": 83
   }
  }
 }
