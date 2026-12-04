@@ -1103,5 +1103,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "The Blind Watchmaker"
+ },
+ {
+  "id": "titan-2026120413",
+  "title": "Titan",
+  "author": "Ron Chernow",
+  "color": "#4a1f2e",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 329,
+  "source": "hourly",
+  "createdAt": 1796410382646,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A con-man father and a devout, frugal mother shaped him",
+    "meaning": "Rockefeller's father William was a travelling huckster who lived a double life; his mother Eliza was a strict, thrifty Baptist. Chernow argues John absorbed both: his father's commercial savvy and his mother's discipline, order and piety.",
+    "apply": "Write down two habits you inherited from people who raised you. Keep one deliberately this week and drop the other."
+   },
+   {
+    "type": "idea",
+    "text": "His first bookkeeping job became a lifelong ritual",
+    "meaning": "At 16 he landed a clerk's job in Cleveland and celebrated that date as 'Job Day' for the rest of his life. He logged every cent he earned, spent and gave away in a small ledger, tithing from his very first wages.",
+    "apply": "Track every expense for seven days in one note. Review it Friday and cut one recurring cost that surprised you."
+   },
+   {
+    "type": "idea",
+    "text": "He bet on oil refining when the industry was chaos",
+    "meaning": "In 1863 he backed a refinery with Samuel Andrews, then in 1865 bought out his partners at a private auction. Crude prices swung wildly and drillers came and went; he saw that refining and transport, not drilling, offered more control.",
+    "apply": "In a volatile sector you follow, find the most stable link in the value chain. Note who captures margin when prices swing."
+   },
+   {
+    "type": "idea",
+    "text": "His edge was cost control, down to one drop of solder",
+    "meaning": "Chernow tells how he had workers cut the solder on each kerosene can from 40 drops to 39. Multiplied across millions of cans, tiny savings compounded into a cost advantage rivals couldn't match.",
+    "apply": "Pick one process you repeat daily. Shave a single step or cost from it and estimate the annual saving."
+   },
+   {
+    "type": "idea",
+    "text": "Scale bought him secret railroad rebates",
+    "meaning": "Standard Oil shipped so much oil that railroads gave it discounts, and at times even payments on rivals' shipments. These deals, hidden from competitors, became the most damning charge against him.",
+    "apply": "When analysing a company's margins, ask whether they come from real efficiency or from bargaining power that regulators could remove."
+   },
+   {
+    "type": "idea",
+    "text": "The 'Cleveland Massacre' swallowed rivals in weeks",
+    "meaning": "In early 1872, tied to the South Improvement Company rebate scheme, Standard bought out 22 of its 26 Cleveland competitors within about two months. Owners were offered cash or Standard shares and warned they could not survive alone.",
+    "apply": "Look at a consolidating industry near you. List who is buying, who is selling, and why sellers feel they have no choice."
+   },
+   {
+    "type": "idea",
+    "text": "He owned every step from barrel to buyer",
+    "meaning": "Standard made its own barrels, owned pipelines, tank cars, warehouses and eventually retail distribution. Vertical integration cut costs and made the company independent of suppliers who might squeeze it.",
+    "apply": "Map the suppliers your business depends on most. Identify one you could replace or bring in-house if it raised prices."
+   },
+   {
+    "type": "idea",
+    "text": "The trust invented a new kind of corporate empire",
+    "meaning": "In 1882 Standard's owners pooled their holdings into the Standard Oil Trust, run by a board of trustees. By then it refined roughly nine-tenths of America's oil, a level of control few businesses have ever had.",
+    "apply": "Read the ownership structure of a company you hold or cover. Sketch who really controls voting and cash flow."
+   },
+   {
+    "type": "idea",
+    "text": "Ida Tarbell's reporting turned the public against him",
+    "meaning": "Tarbell, whose father's oil business was hurt by Standard's tactics, published a meticulous history of the company in 1904. Her documented account helped turn Rockefeller into the face of monopoly power.",
+    "apply": "Ask how your firm would look under a patient investigator's scrutiny. Fix one practice you'd hate to see in print."
+   },
+   {
+    "type": "idea",
+    "text": "Breaking up Standard Oil made him even richer",
+    "meaning": "In 1911 the Supreme Court ordered the trust split into 34 companies. Their shares soared as investors valued the parts separately, and Rockefeller, a major holder in each, saw his fortune grow.",
+    "apply": "When a conglomerate faces a breakup or spin-off, value the pieces separately. Sum-of-the-parts can beat the whole."
+   },
+   {
+    "type": "idea",
+    "text": "He gave away fortunes as systematically as he made them",
+    "meaning": "Guided by adviser Frederick Gates, he funded the University of Chicago, the Rockefeller Institute for Medical Research and the Rockefeller Foundation. Campaigns like the fight against hookworm in the American South applied business-style rigour to giving.",
+    "apply": "Choose one cause you support and set a measurable goal for your giving this year, like a business budget."
+   },
+   {
+    "type": "idea",
+    "text": "Chernow's verdict: a man of deep contradictions",
+    "meaning": "Rockefeller was pious, calm, frugal and generous, yet also secretive and ruthless in business. Chernow refuses to make him a pure villain or saint, showing how both sides drove the same relentless method.",
+    "apply": "Next time you judge a business leader, list their strengths and their harms side by side before deciding."
+   }
+  ]
  }
 ]
