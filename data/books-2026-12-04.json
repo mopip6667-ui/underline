@@ -1528,5 +1528,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Black Box Thinking"
+ },
+ {
+  "id": "the-code-of-the-warrior-2026120418",
+  "author": "Shannon E. French",
+  "cards": [
+   {
+    "apply": "Write down three lines you will not cross at work, even under pressure to hit a number. Share them with one colleague.",
+    "meaning": "French argues every warrior culture needed a code to mark who may be killed, how, and why. Without it, trained violence is just killing. The code gives soldiers a moral identity that society can trust.",
+    "text": "A warrior code is what separates a warrior from a murderer",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a tough negotiation this week, decide what you won't do to win. Check afterwards whether you kept to it.",
+    "meaning": "Her core claim is that restraint shields fighters from lasting moral injury. People who act outside their own code can lose their sense of self. A code lets them return home still recognisable to themselves.",
+    "text": "Codes protect the warrior as much as the enemy",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where a drive for recognition is pushing you toward excess. Pick one goal and define 'enough' for it.",
+    "meaning": "In the Iliad, honour and lasting fame drive Achilles and Hector. French shows how this code inspired great courage but also excess, as when Achilles abuses Hector's corpse and loses his own humanity in rage.",
+    "text": "Homer's heroes fought for glory that outlives the body",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project result is out of your hands, list the two actions that are in them. Judge your week by those.",
+    "meaning": "French uses Stoic thought, including Marcus Aurelius, to show a code built on duty and mastering one's own passions. A soldier controls only his choices and character, not outcomes, so that is where his honour lies.",
+    "text": "Roman Stoicism made duty and self-command the warrior's core",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your team's culture rewards boldness but neglects decency. Name one way to praise both.",
+    "meaning": "The Norse code prized fearless death in battle and a good name after it. French notes how this freed warriors from terror, yet left little room for mercy, showing that a code can be brave without being humane.",
+    "text": "Viking courage centred on facing death without fear",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one promise you made casually this month and keep it fully. Small kept words build a reputation fastest.",
+    "meaning": "Medieval chivalry joined Christian ideals to the warrior's role: protect the weak, keep your word, show mercy to a beaten foe. French shows the gap between ideal and practice, but argues the ideal still shaped behaviour.",
+    "text": "Chivalry tried to tame knights with faith and courtesy",
+    "type": "idea"
+   },
+   {
+    "apply": "Loyalty to a boss or firm is good until it overrides your judgment. Name one decision where you'd speak up anyway.",
+    "meaning": "The samurai code stressed loyalty to one's lord, self-discipline and readiness to die. French examines how this gave samurai great composure but could also turn loyalty into blind obedience and needless death.",
+    "text": "Bushido asked samurai to accept death and serve loyally",
+    "type": "idea"
+   },
+   {
+    "apply": "Measure your team's wins by the hard calls people made, not only by output. Recognise one brave call this week.",
+    "meaning": "French discusses Native American warrior traditions where touching an enemy and escaping, counting coup, could earn more honour than killing. Courage was proven by exposure to danger, not by body counts.",
+    "text": "Plains warriors valued bravery that risked, not took, life",
+    "type": "idea"
+   },
+   {
+    "apply": "Watch how your group talks about competitors or rival teams. Respectful language keeps judgment sharp.",
+    "meaning": "Across cultures, codes told warriors who deserved respect in combat and who was outside it. French warns that when an enemy is seen as less than human, codes collapse and atrocities follow.",
+    "text": "Every code defines who counts as a worthy opponent",
+    "type": "idea"
+   },
+   {
+    "apply": "Agree one shared standard with your team and how you'll flag lapses. Standards held together outlast solo willpower.",
+    "meaning": "Warrior codes relied on peers who would praise courage and despise cowardice. French stresses that a code is a shared promise, kept alive by a community that holds its members to it.",
+    "text": "Shame and honour work only inside a community",
+    "type": "idea"
+   },
+   {
+    "apply": "Rules cover the common cases. For your role, write one sentence on the kind of professional you want to be when none apply.",
+    "meaning": "French, who taught ethics at the US Naval Academy, argues that laws of war and rules of engagement are not enough. Fighters need an internalised identity of honour to guide them where no rule reaches.",
+    "text": "Modern soldiers still need a code, not just rules",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next win, be generous with the other side. How you behave on top shapes future deals and trust.",
+    "meaning": "Across the traditions she studies, how warriors treated defeated or helpless enemies revealed the strength of their code. Power without restraint is where codes most often fail.",
+    "text": "Restraint in victory is the true test of honour",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b1d4a",
+  "createdAt": 1796428381063,
+  "library": "history",
+  "order": 334,
+  "shelf": "warrior",
+  "source": "hourly",
+  "title": "The Code of the Warrior"
  }
 ]
