@@ -83,5 +83,90 @@
     "apply": "Put a quarterly reminder in your calendar to reread your team's core priorities and check for slow drift."
    }
   ]
+ },
+ {
+  "id": "the-essays-of-warren-buffett-2026120401",
+  "title": "The Essays of Warren Buffett",
+  "author": "Warren Buffett (ed. Lawrence A. Cunningham)",
+  "color": "#1d2b4f",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 317,
+  "source": "hourly",
+  "createdAt": 1796367175085,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Run the company as if shareholders were your partners",
+    "meaning": "Buffett opens with his owner-related principles: managers are stewards, not landlords. He wants shareholders to think of themselves as part-owners of businesses, and managers to report candidly, as they'd want to be told if roles were reversed.",
+    "apply": "In your next update to a client or boss, lead with the bad news and what you'd want to know if you owned the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Intrinsic value is the only number that really matters",
+    "meaning": "Book value records what was put in; intrinsic value is the discounted cash a business will produce over its remaining life. It is an estimate, not a precise figure, but it is the right question to ask of any investment.",
+    "apply": "Pick one holding or deal this week and write a rough range for its intrinsic value, with the three assumptions driving it."
+   },
+   {
+    "type": "quote",
+    "text": "Price is what you pay; value is what you get.",
+    "meaning": "Buffett used this line in his shareholder letters to separate a market quote from what a business is actually worth. Confusing the two is how investors overpay for excitement and pass on bargains.",
+    "apply": "Before your next buy, write the value you think you're getting next to the price. If you can't fill in the value, wait."
+   },
+   {
+    "type": "idea",
+    "text": "Better a wonderful business at a fair price than the reverse",
+    "meaning": "Early on Buffett bought cheap, mediocre companies. Influenced by Charlie Munger, he learned that a great business compounds for you, while a poor one's problems keep eating whatever discount you got at purchase.",
+    "apply": "Screen your watchlist for return on capital first and cheapness second. Drop one 'cheap' name whose business you wouldn't want to own."
+   },
+   {
+    "type": "idea",
+    "text": "Look for an economic castle with a wide, lasting moat",
+    "meaning": "Buffett prizes franchises protected by brand, cost advantage or customer habit, like See's Candies or Coca-Cola. The key question isn't how much an industry will grow, but how durable a company's advantage is.",
+    "apply": "For a company you cover, list what stops a well-funded rival from taking its customers. If the list is thin, haircut your multiple."
+   },
+   {
+    "type": "quote",
+    "text": "Our favorite holding period is forever.",
+    "meaning": "From his 1988 letter. Buffett means that for an outstanding business run by able, honest managers, selling just to lock in a gain usually makes little sense. Taxes and trading costs drag on returns, and great compounders are rare.",
+    "apply": "Look at your last few sales. Did any sell a great business only to book a profit? Note what would have to change before you sell next time."
+   },
+   {
+    "type": "idea",
+    "text": "Mr. Market is there to serve you, not guide you",
+    "meaning": "Borrowing from Ben Graham, Buffett pictures a moody partner who quotes a new price every day. You can ignore his offers or take advantage of his swings, but you shouldn't let his mood set your view of value.",
+    "apply": "Turn off price alerts on long-term holdings for a week and decide on fundamentals alone."
+   },
+   {
+    "type": "idea",
+    "text": "Know where your circle of competence ends",
+    "meaning": "What matters isn't how big your circle is but how well you know its edges. Buffett avoided businesses he couldn't understand and accepted missing some winners as the cost of avoiding big mistakes.",
+    "apply": "Write down three sectors you genuinely understand and one you don't. Pass on the next idea that falls outside the line."
+   },
+   {
+    "type": "idea",
+    "text": "Insurance float lets you invest other people's money",
+    "meaning": "Insurers collect premiums before paying claims, and Berkshire invests that float meanwhile. If underwriting breaks even or makes a profit, the float costs less than nothing, which is a big reason Berkshire was built around insurance.",
+    "apply": "In any business you analyse, check whether customers pay upfront. Negative working capital is cheap funding worth valuing."
+   },
+   {
+    "type": "idea",
+    "text": "Keep earnings only if each dollar creates more than a dollar",
+    "meaning": "Buffett's test for retained earnings: over time, every dollar a company keeps should produce at least a dollar of market value for owners. If managers can't clear that bar, the cash belongs to shareholders through dividends or sensible buybacks.",
+    "apply": "Compare a company's retained earnings over five years with its gain in market value. Flag it if value grew less than what was kept."
+   },
+   {
+    "type": "idea",
+    "text": "Owner earnings beat reported earnings",
+    "meaning": "Buffett defines owner earnings as reported profit plus depreciation and similar non-cash charges, minus the capital spending needed to maintain the business. Accounting profit can flatter companies that must reinvest heavily just to stand still.",
+    "apply": "Rebuild one company's earnings this week: add back D&A, subtract maintenance capex, and compare it with reported EPS."
+   },
+   {
+    "type": "idea",
+    "text": "For most investors, a low-cost index fund wins",
+    "meaning": "Buffett writes that investors who don't know how to value businesses do best by owning a broad, low-cost index fund steadily over time. Fees and frequent trading quietly take a large share of returns.",
+    "apply": "Total the fees across your retirement accounts. If any fund charges well over a low-cost index, price out a switch."
+   }
+  ]
  }
 ]
