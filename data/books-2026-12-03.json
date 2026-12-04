@@ -1789,5 +1789,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "The Power of Full Engagement"
+ },
+ {
+  "id": "the-righteous-mind-2026120321",
+  "title": "The Righteous Mind",
+  "author": "Jonathan Haidt",
+  "color": "#4a1a2e",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 313,
+  "source": "hourly",
+  "createdAt": 1796352769794,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Intuitions come first, strategic reasoning second.",
+    "meaning": "Haidt's first principle of moral psychology. We judge right and wrong in a flash of feeling, then reason to justify the verdict we already reached. Reasoning mostly works like a lawyer, not a judge.",
+    "apply": "Before your next debate at work, write down your gut answer first. Then ask whether your arguments came before or after it."
+   },
+   {
+    "type": "idea",
+    "text": "Your mind is a small rider on a big elephant",
+    "meaning": "The rider is conscious reasoning; the elephant is fast, automatic intuition. The rider can steer a little and see ahead, but mostly it serves the elephant, explaining where it already wants to go.",
+    "apply": "When pitching an idea this week, lead with a story or concrete example that moves the elephant before you show the spreadsheet."
+   },
+   {
+    "type": "idea",
+    "text": "To persuade someone, talk to the elephant first",
+    "meaning": "Arguments rarely change minds directly because the listener's intuitions are already set. Warmth, respect and genuinely seeing their side open the door; logic only works once the elephant is leaning your way.",
+    "apply": "In your next disagreement, state the other person's position back to them fairly before making a single counter-argument."
+   },
+   {
+    "type": "idea",
+    "text": "We care more about looking right than being right",
+    "meaning": "Haidt borrows Glaucon's ring of invisibility: people behave well largely because they're watched. Reasoning evolved to manage reputation and win arguments, so we are skilled at defending ourselves, not at finding truth.",
+    "apply": "Make a decision accountable: tell a respected colleague you'll explain your process, not just your result, before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "We ask 'Can I believe it?' or 'Must I believe it?'",
+    "meaning": "Drawing on psychologist Tom Gilovich, Haidt notes we search for any evidence when we like a conclusion, and demand airtight proof when we don't. Motivated reasoning feels like careful thinking from the inside.",
+    "apply": "For your favourite investment thesis, write the 'must I believe it' test: what evidence would you demand if you disliked it?"
+   },
+   {
+    "type": "idea",
+    "text": "Morality is broader than harm and fairness",
+    "meaning": "Studies of WEIRD societies (Western, educated, industrialised, rich, democratic) found morality mostly about harm and rights. Elsewhere, people also moralise loyalty, duty, purity and the sacred. Our own culture is the outlier.",
+    "apply": "When a colleague's priorities seem irrational, ask which value they're protecting, such as loyalty or tradition, before you judge."
+   },
+   {
+    "type": "idea",
+    "text": "The righteous mind has six moral taste receptors",
+    "meaning": "Haidt compares morality to a tongue. His foundations are care/harm, fairness/cheating, loyalty/betrayal, authority/subversion, sanctity/degradation, and liberty/oppression. Cultures and parties build different cuisines on the same receptors.",
+    "apply": "Review a message you're about to send to a team. Which foundations does it appeal to? Add one your audience values most."
+   },
+   {
+    "type": "idea",
+    "text": "Liberals and conservatives taste different moral flavours",
+    "meaning": "In Haidt's surveys, liberals lean heavily on care, fairness and liberty, while conservatives draw on all six foundations more evenly. Each side sees real moral concerns the other tends to miss.",
+    "apply": "Read one thoughtful piece from the side you disagree with this week, and list one concern it raises that you'd underweighted."
+   },
+   {
+    "type": "quote",
+    "text": "Morality binds and blinds.",
+    "meaning": "Shared values bind people into cooperative teams that can achieve great things. The same bonds blind us to the arguments and decency of rival teams, which is why moral disagreements get so heated.",
+    "apply": "Notice where your team's shared belief goes unquestioned. Invite one outsider to challenge it in your next review."
+   },
+   {
+    "type": "idea",
+    "text": "We are 90% chimp and 10% bee",
+    "meaning": "Mostly we are selfish primates, but Haidt argues we also have a 'groupish' side shaped by competition between groups. Under the right conditions we lose ourselves in something larger, like bees in a hive.",
+    "apply": "Build one shared ritual for your team this month, such as a weekly win review, that strengthens group identity."
+   },
+   {
+    "type": "idea",
+    "text": "Flip the hive switch with synchrony and shared purpose",
+    "meaning": "Marching, singing, rituals and common challenges can switch off the self and switch on the group. Haidt sees this as why awe, team sports and religious worship feel so powerful and bonding.",
+    "apply": "Kick off your next project with the whole team in one room, agreeing on a shared goal that no one can hit alone."
+   },
+   {
+    "type": "idea",
+    "text": "Religion is a team sport, not just a set of beliefs",
+    "meaning": "Haidt argues religions are best understood as practices that bind communities and build trust, not merely as claims about the supernatural. Focusing only on beliefs misses why they have lasted.",
+    "apply": "When judging any organisation's culture, look at its rituals and practices, not just its stated values or mission statement."
+   }
+  ]
  }
 ]
