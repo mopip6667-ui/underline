@@ -1704,5 +1704,90 @@
     "apply": "Find one apt comparison that makes your key point instantly clear, and use it once in your next pitch."
    }
   ]
+ },
+ {
+  "id": "the-power-of-full-engagement-2026120320",
+  "author": "Jim Loehr & Tony Schwartz",
+  "cards": [
+   {
+    "apply": "This week, rate your energy 1–10 at three points each day and note which meetings and tasks drain or lift it.",
+    "meaning": "Loehr and Schwartz argue that hours are fixed but the energy you bring to them is not. Performance, health and happiness depend on how well you manage energy, so a packed calendar run on empty produces little.",
+    "text": "Manage your energy, not your time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick the weakest of the four for you right now and set one small fix for it, like a fixed bedtime or a daily walk.",
+    "meaning": "The authors split energy into physical, emotional, mental and spiritual. Each one feeds the next: poor sleep erodes patience, and drained emotions scatter focus. You need all four to be fully present at work.",
+    "text": "Full engagement draws on four sources of energy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block two short recovery breaks into each workday this week and treat them as firmly as client calls.",
+    "meaning": "Living is a rhythm of spending and recovering. The authors say the real enemy is not stress but stress without recovery, which leads to burnout. Steady output with no breaks is the trap.",
+    "text": "Energy is spent and must be renewed in cycles.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do your hardest analysis in one 90-minute block each morning, then step away for 10 minutes before the next task.",
+    "meaning": "Drawing on research into ultradian rhythms, the book notes that alertness tends to rise and fall in cycles of roughly 90 to 120 minutes. Working with those waves, not through them, keeps quality high.",
+    "text": "Work in sprints of about 90 minutes, then recover.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one skill, like presenting or modelling, and stretch it slightly beyond comfort this week, then take a genuine break.",
+    "meaning": "Athletes get stronger by pushing past their normal limits and then recovering. The authors apply the same rule to patience, focus and resilience: small, deliberate overloads followed by real rest build capacity.",
+    "text": "Grow capacity like a muscle: stress, then rest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap one heavy lunch for a lighter meal plus a mid-afternoon snack and notice your energy at 3pm.",
+    "meaning": "Sleep, food, fitness and breaks are treated as performance basics, not lifestyle extras. The book recommends eating smaller amounts more often, drinking water, and keeping a regular sleep schedule to steady your energy through the day.",
+    "text": "Physical energy is the foundation for everything else.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or project frustrates you this week, pause and reframe it as a challenge before you reply.",
+    "meaning": "Frustration, impatience and fear may drive short bursts but drain you quickly. Confidence, challenge and connection sustain effort. The authors suggest renewing emotional energy through activities and people you genuinely enjoy.",
+    "text": "Positive emotions are fuel; negative ones are expensive.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn off email for one hour a day this week and spend it on a single report or model.",
+    "meaning": "Constant switching between tasks costs attention and leaves you busy but shallow. The book urges protecting stretches of focused time and shifting mental gears regularly so the mind can recover.",
+    "text": "Mental energy means focus, not endless multitasking.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence on why your current role matters to you, and reread it before a draining task.",
+    "meaning": "Spiritual energy, in the authors' sense, is about values and meaning, not religion. When work connects to what you care about, you find energy you did not know you had and recover faster from setbacks.",
+    "text": "Purpose is the deepest and most durable energy source.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one trusted colleague how you come across under pressure, and listen without defending yourself.",
+    "meaning": "Change starts with an honest look at the gap between the person you want to be and how you actually behave. The authors note we often deceive ourselves about habits like overwork, poor sleep or snapping at colleagues.",
+    "text": "Face the truth about how you spend your energy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Define one ritual with an exact time and action, like a 7am walk, and repeat it every day this week.",
+    "meaning": "Willpower is limited, so the authors recommend positive rituals: precise, scheduled behaviours that become automatic. A ritual frees you from deciding each time and protects energy for what matters.",
+    "text": "Rituals beat willpower for lasting change.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sunday evening, write your purpose, one honest gap, and one ritual to start Monday. Review it on Friday.",
+    "meaning": "The book's change process has three steps: clarify what matters, look honestly at your current state, then build rituals to close the gap. Start small, and add one or two new rituals at a time.",
+    "text": "Define purpose, face the truth, take action.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b2d10",
+  "createdAt": 1796349142240,
+  "library": "work",
+  "order": 312,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "The Power of Full Engagement"
  }
 ]
