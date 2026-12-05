@@ -338,5 +338,90 @@
     "apply": "List which suppliers or creators a competitor could poach from your business, and what it would cost to keep them."
    }
   ]
+ },
+ {
+  "id": "relativity-the-special-and-general-theory-2026120504",
+  "title": "Relativity: The Special and General Theory",
+  "author": "Albert Einstein",
+  "color": "#0f3a44",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 344,
+  "source": "hourly",
+  "createdAt": 1796464404835,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Einstein wrote this for readers without advanced maths",
+    "meaning": "He aimed the 1916 book at curious people who know school-level maths, not physicists. He said he sacrificed elegance for clarity, building each idea from everyday pictures like trains and embankments.",
+    "apply": "Explain one complex idea from your field this week using only a concrete everyday example, with no jargon."
+   },
+   {
+    "type": "idea",
+    "text": "Every position is measured from some chosen frame",
+    "meaning": "Einstein starts by showing that saying where an event happens only means something relative to a reference body, like a railway embankment. Physics needs coordinates tied to something physical.",
+    "apply": "When comparing numbers, state the baseline explicitly: versus last year, versus peers, or versus plan."
+   },
+   {
+    "type": "idea",
+    "text": "Motion's laws look the same in any smoothly moving frame",
+    "meaning": "A passenger in a train gliding at constant speed cannot tell, from mechanics alone, whether the train or the embankment is moving. This is the classical principle of relativity Galileo and Newton accepted.",
+    "apply": "Test an argument by reframing it from the other side's position and checking whether it still holds."
+   },
+   {
+    "type": "idea",
+    "text": "Light's constant speed seems to break the old rules",
+    "meaning": "Experiments show light travels at the same speed for every observer, yet everyday addition of velocities says it should not. Einstein argues the conflict lies in our hidden assumptions about time and space, not in either principle.",
+    "apply": "When two solid facts seem to clash, list the unstated assumptions linking them; one is usually wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Simultaneity depends on who is watching",
+    "meaning": "Two lightning strikes that are simultaneous for someone on the embankment are not simultaneous for a passenger on the moving train. Einstein insists time must be defined by how we actually measure it.",
+    "apply": "Agree on a precise definition and measurement method before debating any key metric with colleagues."
+   },
+   {
+    "type": "idea",
+    "text": "Moving clocks run slow and moving rods contract",
+    "meaning": "Using the Lorentz transformation, Einstein shows that lengths and time intervals differ between frames in relative motion. The effects are tiny at everyday speeds, which is why nobody noticed them before.",
+    "apply": "Remember that a model that works at normal scale can fail at extremes; stress-test your assumptions at the edges."
+   },
+   {
+    "type": "idea",
+    "text": "Mass and energy are two forms of the same thing",
+    "meaning": "Special relativity implies that a body's mass rises when it absorbs energy, linking the two through E = mc squared. The old separate laws of conservation of mass and of energy merge into one.",
+    "apply": "Look for two metrics you track separately that are really one quantity, and combine them into a single view."
+   },
+   {
+    "type": "idea",
+    "text": "Space and time fuse into a four-dimensional continuum",
+    "meaning": "Following Minkowski, Einstein shows that events are best described with four coordinates, three of space and one of time, which mix when you change frame. Neither space nor time alone is absolute.",
+    "apply": "Add the time dimension to your next analysis: chart how a key figure moves over time, not just its level today."
+   },
+   {
+    "type": "idea",
+    "text": "A falling observer feels no gravity at all",
+    "meaning": "Einstein imagines a man inside a closed chest being pulled upward at constant acceleration: he cannot tell this from standing in a gravitational field. This equivalence of inertial and gravitational mass is the seed of general relativity.",
+    "apply": "Ask whether a pressure you feel comes from the environment or from your own acceleration, such as overcommitment."
+   },
+   {
+    "type": "idea",
+    "text": "Gravity bends light and curves the geometry of space",
+    "meaning": "In a gravitational field, rods and clocks behave so that Euclidean geometry no longer holds. Einstein uses a heated marble slab measured with rods to show how geometry can vary from place to place.",
+    "apply": "Check whether rules of thumb from one market or team actually transfer before applying them to another."
+   },
+   {
+    "type": "idea",
+    "text": "The universe may be finite yet have no edge",
+    "meaning": "Einstein suggests space might be like the surface of a sphere in more dimensions: finite in size but without a boundary. This avoided problems with an infinite universe of evenly spread stars.",
+    "apply": "Write down a constraint you treat as fixed and ask whether it is really a boundary or just a curve you can follow."
+   },
+   {
+    "type": "idea",
+    "text": "A theory earns trust through predictions that could fail",
+    "meaning": "Einstein closes with tests: the orbit of Mercury, light bending near the Sun, confirmed by the 1919 eclipse, and gravitational redshift. He presents the theory as standing or falling on observation.",
+    "apply": "For your current thesis, write one specific, checkable prediction and the date by which you will check it."
+   }
+  ]
  }
 ]
