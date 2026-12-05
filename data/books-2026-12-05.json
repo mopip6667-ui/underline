@@ -678,5 +678,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "Capital in the Twenty-First Century"
+ },
+ {
+  "id": "augustus-2026120508",
+  "title": "Augustus",
+  "author": "Anthony Everitt",
+  "color": "#3d3412",
+  "library": "history",
+  "shelf": "rome",
+  "order": 348,
+  "source": "hourly",
+  "createdAt": 1796478793929,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A teenager turned a dead man's name into power",
+    "meaning": "When Julius Caesar was murdered in 44 BC, his will adopted his 18-year-old great-nephew Octavius. Everitt shows how the youth seized on the name 'Caesar' and the loyalty of Caesar's veterans, which proved worth more than experience or office.",
+    "apply": "List the assets you already hold but underuse: a reputation, a network, a brand. Put one to work on a goal this week."
+   },
+   {
+    "type": "idea",
+    "text": "He raised a private army at nineteen",
+    "meaning": "With no office to authorise it, Octavian recruited Caesar's veterans with his own and borrowed money. He later opened his own account of his reign, the Res Gestae, with this act, framing an illegal move as rescuing the state.",
+    "apply": "Notice where you wait for permission you don't strictly need. Pick one small initiative and start it, documenting why it serves the team."
+   },
+   {
+    "type": "idea",
+    "text": "Cicero thought he could use him; he was wrong",
+    "meaning": "The elder statesman backed young Octavian against Antony, expecting to discard him later. Octavian instead allied with Antony and Lepidus in 43 BC, and Cicero was among those killed in the proscriptions that followed.",
+    "apply": "When someone seems easy to steer, ask what they want from you. Map each party's real incentives before your next negotiation."
+   },
+   {
+    "type": "idea",
+    "text": "Weak at war, he hired the best general he knew",
+    "meaning": "Octavian was often ill and no great commander. His boyhood friend Marcus Agrippa won his key battles, including Naulochus in 36 BC and Actium in 31 BC. Everitt treats the partnership as central to the whole career.",
+    "apply": "Name your weakest skill that matters to your job. Find the colleague strongest at it and propose working together on one project."
+   },
+   {
+    "type": "idea",
+    "text": "He won the story before he won the battle",
+    "meaning": "Before Actium, Octavian painted Antony as a man captured by Cleopatra and the East, even reading Antony's seized will aloud in Rome. War was declared on Cleopatra, not Antony, so it looked like defending Rome, not civil war.",
+    "apply": "Before your next big pitch, write the one-sentence story you want people to repeat. Make sure every slide supports it."
+   },
+   {
+    "type": "idea",
+    "text": "He took total power by pretending to give it back",
+    "meaning": "In 27 BC Octavian announced the Republic restored and handed his powers to the Senate, which gave many of them back along with the name Augustus. He called himself princeps, 'first citizen', and kept the old forms while holding the real levers.",
+    "apply": "When you change how a team works, keep the familiar names and rituals where you can. Change substance first, symbols last."
+   },
+   {
+    "type": "idea",
+    "text": "After a near-fatal illness, he rebuilt the system",
+    "meaning": "In 23 BC Augustus fell gravely ill, then gave up the consulship he had held each year. He relied instead on tribunician power and broad command over the provinces, a less visible and more durable base of authority.",
+    "apply": "Ask what would break if you were out for a month. Fix the single biggest dependency on you this week."
+   },
+   {
+    "type": "quote",
+    "text": "\"Make haste slowly.\"",
+    "meaning": "Suetonius says this Greek proverb, festina lente, was one of Augustus's favourite sayings, along with 'better a safe commander than a bold one'. It sums up his style: patient, cautious, unwilling to gamble what he had already won.",
+    "apply": "Before an irreversible decision this week, sleep on it once. For reversible ones, move fast."
+   },
+   {
+    "type": "idea",
+    "text": "He found Rome brick and left it marble",
+    "meaning": "Suetonius reports Augustus boasting that he found Rome built of brick and left it in marble. He and Agrippa rebuilt temples, aqueducts and public spaces, using construction to show Rome that peace paid.",
+    "apply": "Pick one visible, lasting improvement in your area, such as a cleaner process or better template, and ship it so people can see progress."
+   },
+   {
+    "type": "idea",
+    "text": "He legislated family values his own family ignored",
+    "meaning": "Augustus passed laws from 18 BC promoting marriage and punishing adultery. His daughter Julia was then exiled in 2 BC amid scandal. Everitt uses the episode to show the limits of reshaping private life by decree.",
+    "apply": "Before setting a rule for others, check whether you and your inner circle would keep it. Drop rules you wouldn't enforce at home."
+   },
+   {
+    "type": "idea",
+    "text": "Succession was the problem he never solved cleanly",
+    "meaning": "Augustus groomed one heir after another: his nephew Marcellus, then his grandsons Gaius and Lucius, all of whom died young. He finally adopted his stepson Tiberius, a choice of necessity rather than affection.",
+    "apply": "Name a backup for your most important responsibility and start teaching them one part of it this week."
+   },
+   {
+    "type": "idea",
+    "text": "He died asking whether he had played his part well",
+    "meaning": "Suetonius says Augustus, dying in AD 14, asked friends if he had played the comedy of life fittingly, then asked for applause like an actor. It fits a ruler who spent 40 years staging a republic while running an empire.",
+    "apply": "At the end of this week, write down which roles you played well and which you only performed. Keep one, fix one."
+   }
+  ]
  }
 ]
