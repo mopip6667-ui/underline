@@ -593,5 +593,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "The Misbehavior of Markets"
+ },
+ {
+  "id": "capital-in-the-twenty-first-century-2026120507",
+  "author": "Thomas Piketty",
+  "cards": [
+   {
+    "apply": "When you read a forecast that something is 'inevitable', ask which policy or institution it quietly assumes stays fixed.",
+    "meaning": "Piketty builds two centuries of tax and estate records from France, Britain, the US and others into one dataset. His conclusion: markets do not automatically spread or concentrate wealth; wars, taxes, laws and institutions decide how unequal a society becomes.",
+    "text": "Inequality is shaped by politics, not a law of nature",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a trend in your data, check whether a one-off shock in the sample period is driving it.",
+    "meaning": "In the 1950s Simon Kuznets saw US inequality falling and suggested growth naturally narrows gaps. Piketty argues that drop came from the shocks of 1914–1945, not from mature capitalism, and that inequality rose again once those shocks faded.",
+    "text": "Kuznets's hopeful curve was a mid-century accident",
+    "type": "idea"
+   },
+   {
+    "apply": "Size your own balance sheet the same way: divide net worth by annual income and track that ratio yearly, not just the total.",
+    "meaning": "The capital/income ratio compares all private wealth with a year of national income. In Britain and France it sat near six to seven years before 1914, collapsed to two or three after the wars, and has climbed back toward five or six.",
+    "text": "Measure a nation's wealth in years of its income",
+    "type": "idea"
+   },
+   {
+    "apply": "In a valuation or market view, ask how your thesis changes if nominal GDP growth runs 1–2 points lower for a decade.",
+    "meaning": "Piketty's 'second law' says that over the long run the capital/income ratio tends toward the savings rate divided by the growth rate. When growth slows, as with ageing populations, past savings loom ever larger relative to current income.",
+    "text": "Slow growth lets accumulated wealth pile up",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare the long-run return you expect on your investments with your expected salary growth; let the gap shape how much you save.",
+    "meaning": "The book's central inequality, r > g, means the return on capital has usually exceeded economic growth. If so, inherited fortunes can grow faster than wages and output, so the weight of the past increases over time.",
+    "text": "When returns beat growth, old wealth outruns work",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a portfolio against inflation and policy change, not just market drawdowns; those erased far more wealth last century.",
+    "meaning": "Physical destruction, inflation, nationalisations, rent controls and steep new taxes between 1914 and 1945 wiped out much of Europe's inherited wealth. The relatively equal postwar era was the result of that rupture, not of a new economic order.",
+    "text": "The world wars, not markets, flattened fortunes",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one classic novel's money details this month, rents, dowries and annuities, and note what they reveal about returns then.",
+    "meaning": "Piketty uses novels as data. In Balzac's Père Goriot, the convict Vautrin tells young Rastignac that marrying an heiress beats years of study and honest work, because inherited capital paid far more than any profession of the day.",
+    "text": "Balzac and Austen knew where the money came from",
+    "type": "idea"
+   },
+   {
+    "apply": "In the next proxy statement you review, compare CEO pay growth with per-share value creation over the same five years.",
+    "meaning": "Unlike old Europe, the rise of America's top 1% since 1980 came largely from labour income: executive salaries and bonuses. Piketty doubts this reflects productivity, arguing top pay is set partly by peers and boards and grew as top tax rates fell.",
+    "text": "US inequality surged on 'supermanager' pay",
+    "type": "idea"
+   },
+   {
+    "apply": "List which asset classes or deals you can't access at your scale and ask whether a fund, co-investment or partnership closes that gap.",
+    "meaning": "Piketty cites US university endowments: from 1980 to 2010 Harvard, Yale and Princeton earned around 10% a year, well above smaller endowments. Size buys access to private equity, hedge funds and skilled managers, so the largest pools compound fastest.",
+    "text": "Bigger fortunes earn bigger returns",
+    "type": "idea"
+   },
+   {
+    "apply": "If you advise families or own property, review estate plans now; inheritance rules may matter more to outcomes than returns.",
+    "meaning": "Piketty estimates that in France the yearly flow of inheritances and gifts fell sharply after the wars but has risen back toward levels seen in the 19th century. In a slow-growth world, what you inherit matters more again relative to what you earn.",
+    "text": "Inheritance is staging a quiet comeback",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch how a 1–2% annual wealth tax would change a long-held asset's after-tax return, and what you'd do differently.",
+    "meaning": "Piketty proposes a small annual tax on large fortunes, rising with wealth, coordinated across countries and backed by bank data-sharing, plus very high top income tax rates. He calls the global tax utopian but useful as a goal to work toward.",
+    "text": "His remedy: a progressive global tax on capital",
+    "type": "idea"
+   },
+   {
+    "apply": "When a big thesis persuades you, spend 20 minutes finding its best critique before acting on it.",
+    "meaning": "The Financial Times disputed some of his wealth figures in 2014, and economist Matthew Rognlie argued the rise in capital's share is mostly housing. Others doubt returns stay high as capital piles up. The debate itself sharpened inequality research.",
+    "text": "Critics challenge the data and the mechanism",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1c1c",
+  "createdAt": 1796475198756,
+  "library": "finance",
+  "order": 347,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Capital in the Twenty-First Century"
  }
 ]
