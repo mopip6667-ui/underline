@@ -423,5 +423,90 @@
     "apply": "For your current thesis, write one specific, checkable prediction and the date by which you will check it."
    }
   ]
+ },
+ {
+  "id": "slow-productivity-2026120505",
+  "author": "Cal Newport",
+  "cards": [
+   {
+    "apply": "Write down the two outputs that actually matter in your role this quarter. Check how many hours last week went to them.",
+    "meaning": "Newport calls it pseudo-productivity: using visible activity like emails, meetings and fast replies as a proxy for real output. Knowledge work lacks clear measures, so busyness filled the gap, and it burns people out without producing much.",
+    "text": "Looking busy has replaced doing valuable work",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one principle to test this week and note what changes in your output and energy by Friday.",
+    "meaning": "Do fewer things, work at a natural pace, and obsess over quality. Newport frames this as a sustainable way to organise knowledge work that still produces impressive results over time.",
+    "text": "Slow productivity rests on three principles",
+    "type": "idea"
+   },
+   {
+    "apply": "List every open project. For each, estimate weekly hours spent just coordinating rather than producing.",
+    "meaning": "Each project brings meetings, emails and check-ins just to keep it alive. Take on too many and the coordination overhead eats the day, leaving little time for the work itself.",
+    "text": "Every commitment carries a hidden overhead tax",
+    "type": "idea"
+   },
+   {
+    "apply": "Cap yourself at three active projects. Move everything else to a written 'next up' list you revisit weekly.",
+    "meaning": "Newport suggests a small number of active projects at each scale, from mission to daily tasks, with everything else waiting in a holding list. Finishing a few things beats advancing many slowly.",
+    "text": "Limit active projects; park the rest in a queue",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short, shareable list of current commitments and point to it the next time a new request lands.",
+    "meaning": "People pile requests on because the load is invisible. Sharing a clear list of what you're working on, or pricing new tasks in time, makes saying no feel reasonable rather than personal.",
+    "text": "Make the cost of your workload visible to others",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up a simple team board with 'waiting' and 'doing' columns so nothing starts until something finishes.",
+    "meaning": "Borrowed from lean manufacturing, a pull system means new tasks wait in a visible queue until you have capacity. It replaces a constant stream of assignments with deliberate choices about what starts next.",
+    "text": "Pull work in when ready instead of having it pushed",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a five-year goal for your craft, then judge this month by whether it moved you toward it.",
+    "meaning": "Newport points to figures like Newton and Marie Curie, whose major achievements unfolded over long, uneven stretches. Judging yourself on a weekly or monthly timescale creates needless pressure.",
+    "text": "Great work historically took years, not weeks",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one lighter week on your calendar this quarter with no new commitments, used for reflection and learning.",
+    "meaning": "Farmers and academics have natural rhythms of intense and lighter periods. Newport argues knowledge workers should build similar seasonality rather than sprinting at the same pace all year.",
+    "text": "Work in seasons, with deliberate slower stretches",
+    "type": "idea"
+   },
+   {
+    "apply": "Take the deadline on your next important deliverable and push your internal plan to assume twice the time.",
+    "meaning": "We consistently underestimate how long ambitious work takes. Newport suggests giving projects far more time than feels necessary, which removes rushed corners and makes quality possible.",
+    "text": "Double your timeline estimates for important projects",
+    "type": "idea"
+   },
+   {
+    "apply": "Designate one spot or setup used only for focused work and go there for your next hard task.",
+    "meaning": "Newport describes how setting and ritual shape focus, from writers' cabins to dedicated rooms. A place tied to deep work helps you slip into it more easily.",
+    "text": "Make your workspace support the work you value",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one deliverable this week and raise its standard well above what's expected, even if it takes longer.",
+    "meaning": "Becoming genuinely good at something valuable gives you leverage to control your schedule and turn down busywork. Quality, not volume, is what earns you the right to slow down.",
+    "text": "Obsess over quality to earn freedom",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the best equity report, memo or deck you know in your field and dissect what makes it superior.",
+    "meaning": "Newport encourages studying excellent work in your field to sharpen your sense of what good looks like. Better taste exposes gaps in your own work and drives improvement.",
+    "text": "Raise your taste before raising your output",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1438",
+  "createdAt": 1796467963686,
+  "library": "work",
+  "order": 345,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Slow Productivity"
  }
 ]
