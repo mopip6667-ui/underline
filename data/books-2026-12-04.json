@@ -1698,5 +1698,90 @@
   "shelf": "islamic-science",
   "source": "hourly",
   "title": "Science and Civilization in Islam"
+ },
+ {
+  "id": "essays-2026120420",
+  "title": "Essays",
+  "author": "Michel de Montaigne",
+  "color": "#3d2b4f",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 336,
+  "source": "hourly",
+  "createdAt": 1796435593892,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Write to know yourself, not to impress others.",
+    "meaning": "Montaigne retired from public life in 1571 and began writing about the one subject he knew best: himself. He tells readers up front the book is a private portrait, warts included, and that this honesty is its whole point.",
+    "apply": "Spend ten minutes Friday writing what actually went well and badly this week, for no audience but you."
+   },
+   {
+    "type": "idea",
+    "text": "An essay is a trial run of your own judgement.",
+    "meaning": "Montaigne coined the form: 'essai' means an attempt or test. Each piece weighs a question from several angles without forcing a conclusion, letting the reader watch a mind work rather than receive a verdict.",
+    "apply": "Before your next recommendation, write one page testing the opposite view as fairly as you can."
+   },
+   {
+    "type": "quote",
+    "text": "Que sais-je? — What do I know?",
+    "meaning": "Montaigne adopted this question as his motto and had it struck on a medal. It sums up his scepticism: our senses, customs and reasoning are fallible, so certainty should be held loosely and tested often.",
+    "apply": "Pick one belief behind a current decision and list the evidence that would change your mind."
+   },
+   {
+    "type": "idea",
+    "text": "To philosophise is to learn how to die.",
+    "meaning": "Following Cicero and the Stoics, Montaigne argues that rehearsing death in thought strips it of terror. Someone who has made peace with mortality is freed from a whole class of fears, and lives more fully.",
+    "apply": "Ask of one worry this week: will this matter in a year? Drop or shrink what doesn't pass."
+   },
+   {
+    "type": "idea",
+    "text": "What we call barbarous is often just unfamiliar.",
+    "meaning": "In 'Of Cannibals' Montaigne compares Brazilian natives with Europeans and concludes each people calls barbarism whatever is not its own custom. He notes that Europe's tortures and wars were hardly more civilised.",
+    "apply": "When a colleague or market does things differently, list what their approach gets right before judging it."
+   },
+   {
+    "type": "idea",
+    "text": "Custom rules us more than reason does.",
+    "meaning": "Montaigne catalogues bizarre practices from many lands to show that habit makes almost anything seem natural. Much of what we defend as obvious is simply what we were raised with, so it deserves questioning.",
+    "apply": "Identify one 'that's how we've always done it' process at work and ask whether anyone would design it today."
+   },
+   {
+    "type": "idea",
+    "text": "Our judgement is unsteady and easily swayed.",
+    "meaning": "Mood, health, weather and passion all bend our opinions, Montaigne observes, often without our noticing. The same person reasons differently fasting or fed, calm or angry, so firm conclusions deserve a second look.",
+    "apply": "Don't send important emails when angry or tired. Draft, sleep on it, then reread before sending."
+   },
+   {
+    "type": "idea",
+    "text": "We are all patchwork, inconsistent from moment to moment.",
+    "meaning": "In 'Of the Inconstancy of Our Actions' Montaigne argues people are made of shreds and patches. Judging someone by a single act misleads, because character shifts with circumstance more than we admit.",
+    "apply": "Before labelling a colleague by one bad meeting, recall three other times you've seen them work."
+   },
+   {
+    "type": "idea",
+    "text": "Friendship at its best merges two souls into one.",
+    "meaning": "Montaigne's essay on friendship honours Étienne de La Boétie, who died in 1563. Asked why he loved him, Montaigne wrote, in effect, because it was him, because it was me — a bond beyond calculation.",
+    "apply": "Reach out this week to one friend you've let drift, with no ask attached."
+   },
+   {
+    "type": "idea",
+    "text": "Teach children to think, not to recite.",
+    "meaning": "In his essay on education Montaigne prefers a well-made head to a well-filled one. Learning should build judgement through travel, conversation and testing ideas, not stuffing memory with authorities.",
+    "apply": "When mentoring someone, ask them to explain their reasoning before you give yours."
+   },
+   {
+    "type": "idea",
+    "text": "Learn from experience, especially your own mistakes.",
+    "meaning": "The final essay, 'Of Experience', argues that close attention to our own life teaches more than any law or system. Montaigne studies his habits, illnesses and errors to find what actually works for him.",
+    "apply": "Keep a short decisions log: what you expected, what happened, and what you'd do differently."
+   },
+   {
+    "type": "idea",
+    "text": "Live appropriately: that is our great masterpiece.",
+    "meaning": "Montaigne closes by praising an ordinary life lived well over grand deeds. Eating, sleeping, conversing and enjoying the present with attention is, for him, the real achievement of a human being.",
+    "apply": "Protect one unhurried meal or walk this week with no phone and full attention."
+   }
+  ]
  }
 ]
