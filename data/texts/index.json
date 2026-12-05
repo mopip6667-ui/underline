@@ -26,7 +26,8 @@
   "the-iliad-2026120212": "iliad.json",
   "progress-and-poverty-2026120215": "progress-and-poverty.json",
   "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json",
-  "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json"
+  "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json",
+  "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -59,7 +60,9 @@
   "iliad": "iliad.json",
   "progressandpoverty": "progress-and-poverty.json",
   "consolationofphilosophy": "consolation-of-philosophy.json",
-  "thusspokezarathustra": "thus-spoke-zarathustra.json"
+  "thusspokezarathustra": "thus-spoke-zarathustra.json",
+  "livesoftheeminentphilosophers": "lives-of-eminent-philosophers.json",
+  "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json"
  },
  "meta": {
   "apology.json": {
@@ -216,6 +219,11 @@
    "title": "Thus Spoke Zarathustra",
    "author": "Friedrich Nietzsche",
    "chapters": 83
+  },
+  "lives-of-eminent-philosophers.json": {
+   "title": "Lives of the Eminent Philosophers",
+   "author": "Diogenes Laërtius",
+   "chapters": 84
   }
  }
 }

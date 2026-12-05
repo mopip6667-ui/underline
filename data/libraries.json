@@ -11,16 +11,16 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "Warren Buffett & Lawrence Cunningham",
-       "t": "The Essays of Warren Buffett"
-      },
-      {
        "a": "Robert G. Hagstrom",
        "t": "The Warren Buffett Way"
       },
       {
        "a": "Gautam Baid",
        "t": "The Joys of Compounding"
+      },
+      {
+       "t": "Margin of Safety",
+       "a": "Seth Klarman"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "The Everything War"
       },
       {
-       "t": "Steve Jobs",
-       "a": "Walter Isaacson"
+       "t": "Hard Drive",
+       "a": "James Wallace & Jim Erickson"
       }
      ]
     },
@@ -51,12 +51,12 @@
        "t": "Factory Man"
       },
       {
-       "a": "David Gelles",
-       "t": "The Man Who Broke Capitalism"
+       "a": "Thomas Gryta and Ted Mann",
+       "t": "Lights Out"
       },
       {
-       "t": "Lights Out",
-       "a": "Thomas Gryta and Ted Mann"
+       "t": "Car Guys vs. Bean Counters",
+       "a": "Bob Lutz"
       }
      ]
     },
@@ -69,12 +69,12 @@
        "t": "Empires of the Sky"
       },
       {
-       "t": "The Southwest Airlines Way",
-       "a": "Jody Hoffer Gittell"
+       "a": "Jody Hoffer Gittell",
+       "t": "The Southwest Airlines Way"
       },
       {
-       "t": "Black Box Thinking",
-       "a": "Matthew Syed"
+       "t": "Pan Am: An Aviation Legend",
+       "a": "Barnaby Conrad"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Volt Rush"
       },
       {
-       "t": "Titan",
-       "a": "Ron Chernow"
+       "t": "Oil, Power, and War",
+       "a": "Matthieu Auzanneau"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Real Estate Finance and Investments",
-       "a": "William Brueggeman and Jeffrey Fisher"
+       "t": "The Intelligent REIT Investor",
+       "a": "Stephanie Krewson-Kelly & R. Brad Thomas"
       }
      ]
     },
@@ -119,16 +119,16 @@
      "name": "Banks & Financials",
      "suggest": [
       {
-       "a": "Charles D. Ellis",
-       "t": "The Partnership"
-      },
-      {
        "a": "Jean Strouse",
        "t": "Morgan: American Financier"
       },
       {
-       "t": "The Last Tycoons",
-       "a": "William D. Cohan"
+       "a": "William D. Cohan",
+       "t": "The Last Tycoons"
+      },
+      {
+       "t": "The Money Machine",
+       "a": "Philip L. Zweig"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "The Cola Wars"
       },
       {
-       "t": "Delivering Happiness",
-       "a": "Tony Hsieh"
+       "a": "Tony Hsieh",
+       "t": "Delivering Happiness"
       }
      ]
     },
@@ -159,12 +159,12 @@
        "t": "Catastrophic Care"
       },
       {
-       "a": "Marcia Angell",
-       "t": "The Truth About the Drug Companies"
+       "a": "Shannon Brownlee",
+       "t": "Overtreated"
       },
       {
-       "t": "Overtreated",
-       "a": "Shannon Brownlee"
+       "t": "The Great Influenza",
+       "a": "John M. Barry"
       }
      ]
     },
@@ -177,12 +177,12 @@
        "t": "The Price of Time"
       },
       {
-       "a": "Ray Dalio",
-       "t": "The Changing World Order"
-      },
-      {
        "a": "Neil Irwin",
        "t": "The Alchemists"
+      },
+      {
+       "t": "Capital in the Twenty-First Century",
+       "a": "Thomas Piketty"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Richard Rhodes",
-       "t": "The Making of the Atomic Bomb"
-      },
-      {
        "a": "Walter Isaacson",
        "t": "The Code Breaker"
       },
       {
-       "t": "Einstein: His Life and Universe",
-       "a": "Walter Isaacson"
+       "a": "Walter Isaacson",
+       "t": "Einstein: His Life and Universe"
+      },
+      {
+       "t": "The Man Who Knew Infinity",
+       "a": "Robert Kanigel"
       }
      ]
     },
@@ -217,16 +217,16 @@
      "name": "Islamic Golden Age",
      "suggest": [
       {
-       "a": "Seyyed Hossein Nasr",
-       "t": "Science and Civilization in Islam"
-      },
-      {
        "a": "Ahmad Y. al-Hassan & Donald R. Hill",
        "t": "Islamic Technology: An Illustrated History"
       },
       {
        "a": "Peter E. Pormann & Emilie Savage-Smith",
        "t": "Medieval Islamic Medicine"
+      },
+      {
+       "t": "Islamic Science: An Illustrated Study",
+       "a": "Seyyed Hossein Nasr"
       }
      ]
     },
@@ -243,7 +243,7 @@
        "t": "Entangled Life"
       },
       {
-       "t": "The Blind Watchmaker",
+       "t": "The Ancestor's Tale",
        "a": "Richard Dawkins"
       }
      ]
@@ -269,8 +269,8 @@
        "t": "Augustus"
       },
       {
-       "t": "Caesar: Life of a Colossus",
-       "a": "Adrian Goldsworthy"
+       "a": "Adrian Goldsworthy",
+       "t": "Caesar: Life of a Colossus"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "Lords of the Horizons"
       },
       {
-       "t": "God's Crucible",
-       "a": "David Levering Lewis"
+       "t": "In the Shadow of the Sword",
+       "a": "Tom Holland"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "Washington: A Life",
-       "a": "Ron Chernow"
+       "t": "Supreme Command",
+       "a": "Eliot A. Cohen"
       }
      ]
     },
@@ -323,8 +323,8 @@
        "t": "The Warrior Ethos"
       },
       {
-       "t": "The Code of the Warrior",
-       "a": "Shannon E. French"
+       "t": "On Killing",
+       "a": "Dave Grossman"
       }
      ]
     }
@@ -346,14 +346,13 @@
        "t": "The Last Days of Socrates"
       },
       {
-       "a": "Diogenes Laertius",
+       "a": "Aristotle",
        "free": true,
-       "t": "Lives of the Eminent Philosophers"
+       "t": "Politics"
       },
       {
-       "t": "Politics",
-       "a": "Aristotle",
-       "free": true
+       "t": "The Greeks",
+       "a": "H. D. F. Kitto"
       }
      ]
     },
@@ -362,16 +361,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "Pierre Hadot",
-       "t": "The Inner Citadel"
-      },
-      {
        "a": "Ryan Holiday and Stephen Hanselman",
        "t": "Lives of the Stoics"
       },
       {
-       "t": "The Daily Stoic",
-       "a": "Ryan Holiday and Stephen Hanselman"
+       "a": "Ryan Holiday and Stephen Hanselman",
+       "t": "The Daily Stoic"
+      },
+      {
+       "t": "The Practicing Stoic",
+       "a": "Ward Farnsworth"
       }
      ]
     },
@@ -380,18 +379,18 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "a": "Michel de Montaigne",
-       "free": true,
-       "t": "Essays"
-      },
-      {
        "a": "Blaise Pascal",
        "free": true,
        "t": "Pensées"
       },
       {
-       "t": "Utopia",
        "a": "Thomas More",
+       "free": true,
+       "t": "Utopia"
+      },
+      {
+       "t": "The Praise of Folly",
+       "a": "Erasmus",
        "free": true
       }
      ]
@@ -417,8 +416,8 @@
        "t": "The Elephant in the Brain"
       },
       {
-       "t": "Alchemy",
-       "a": "Rory Sutherland"
+       "a": "Rory Sutherland",
+       "t": "Alchemy"
       }
      ]
     },
@@ -427,16 +426,16 @@
      "name": "Risk & Uncertainty",
      "suggest": [
       {
-       "a": "Gerd Gigerenzer",
-       "t": "Risk Savvy"
-      },
-      {
        "a": "Douglas W. Hubbard",
        "t": "The Failure of Risk Management"
       },
       {
        "a": "John Kay & Mervyn King",
        "t": "Radical Uncertainty"
+      },
+      {
+       "t": "The Misbehavior of Markets",
+       "a": "Benoit Mandelbrot"
       }
      ]
     },
@@ -449,12 +448,12 @@
        "t": "Unfair Advantage"
       },
       {
-       "a": "David McRaney",
-       "t": "How Minds Change"
+       "a": "Richard E. Nisbett",
+       "t": "Mindware"
       },
       {
-       "t": "Mindware",
-       "a": "Richard E. Nisbett"
+       "t": "Thinking in Systems",
+       "a": "Donella Meadows"
       }
      ]
     }
@@ -479,8 +478,8 @@
        "t": "Strategy Rules"
       },
       {
-       "t": "The Halo Effect",
-       "a": "Phil Rosenzweig"
+       "t": "The Strategy Paradox",
+       "a": "Michael E. Raynor"
       }
      ]
     },
@@ -497,8 +496,8 @@
        "t": "Hatching Twitter"
       },
       {
-       "t": "Turn the Ship Around!",
-       "a": "L. David Marquet"
+       "t": "The Cold Start Problem",
+       "a": "Andrew Chen"
       }
      ]
     }
@@ -519,12 +518,12 @@
        "t": "Discipline Is Destiny"
       },
       {
-       "a": "Jake Knapp and John Zeratsky",
-       "t": "Make Time"
+       "a": "Neil Fiore",
+       "t": "The Now Habit"
       },
       {
-       "t": "The Now Habit",
-       "a": "Neil Fiore"
+       "t": "The Courage to Be Disliked",
+       "a": "Ichiro Kishimi & Fumitake Koga"
       }
      ]
     },
@@ -541,8 +540,8 @@
        "t": "Hyperfocus"
       },
       {
-       "t": "The One Thing",
-       "a": "Gary Keller and Jay Papasan"
+       "t": "Time Smart",
+       "a": "Ashley Whillans"
       }
      ]
     }

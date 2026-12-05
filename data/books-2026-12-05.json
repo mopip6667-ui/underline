@@ -1,0 +1,87 @@
+[
+ {
+  "id": "lives-of-the-eminent-philosophers-2026120500",
+  "title": "Lives of the Eminent Philosophers",
+  "author": "Diogenes Laërtius",
+  "color": "#4a1f2e",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 340,
+  "source": "hourly",
+  "createdAt": 1796450037991,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The ancient gossip column that saved Greek philosophy",
+    "meaning": "Diogenes Laërtius, probably writing in the 3rd century AD, compiled the lives of about 80 thinkers from Thales to Epicurus: doctrines, jokes, wills and rumours side by side. Much of what we know of early Greek philosophy survives only here, though his sources vary a lot in reliability.",
+    "apply": "Next time you research a company or person, tag each claim by source: filing, interview or anecdote. Weight them accordingly."
+   },
+   {
+    "type": "quote",
+    "text": "When he was asked what was very difficult, he said, “To know oneself.” And what was easy, “To advise another.”",
+    "meaning": "Thales, the first figure in the book, puts self-knowledge at the top of the difficulty scale. Spotting flaws in others is cheap; seeing your own takes work. The Delphic motto 'Know thyself' is credited to several of the Seven Sages.",
+    "apply": "Before giving advice this week, apply the same advice to your own work first. Note where you fall short."
+   },
+   {
+    "type": "idea",
+    "text": "Thales bet on an olive harvest to prove wisdom pays",
+    "meaning": "Laërtius, citing Hieronymus, says Thales foresaw a great olive crop, took large olive plantations and grew rich, to show that it was easy to get wealthy. Aristotle tells a version with olive presses. The point: philosophers chose not to chase money, not that they couldn't.",
+    "apply": "Write down one forecast you hold with real conviction, how you'd position for it, and what evidence would prove you wrong."
+   },
+   {
+    "type": "quote",
+    "text": "Laws were like cobwebs—for that if any trifling or powerless thing fell into them, they held it fast",
+    "meaning": "Solon, Athens' great lawgiver, finishes the thought: anything large breaks through and escapes. Rules tend to catch the weak while the powerful tear free. Coming from the man who wrote the laws, it is a striking admission.",
+    "apply": "Audit one policy on your team: does it bind senior people as tightly as junior ones? If not, flag it."
+   },
+   {
+    "type": "quote",
+    "text": "“How many things are there which I do not want.”",
+    "meaning": "Socrates said this to himself while looking at the goods for sale in the market. Freedom came from needing little, not owning much. Wanting less cut his dependence on money, flattery and fortune.",
+    "apply": "Before your next non-essential purchase or subscription, wait 48 hours and ask whether you'd miss it."
+   },
+   {
+    "type": "quote",
+    "text": "It was not absurd to learn anything that one did not know",
+    "meaning": "Socrates took up the lyre late in life and defended it with this line. He also called knowledge the only good and ignorance the only evil. Being a beginner in public was, to him, no embarrassment at all.",
+    "apply": "Pick one skill you've avoided because you'd look clumsy — a tool, a model, a language — and book an hour on it this week."
+   },
+   {
+    "type": "quote",
+    "text": "He was asked on one occasion what learning was the most necessary, and he replied: “To unlearn one’s bad habits.”",
+    "meaning": "Antisthenes, a pupil of Socrates and forerunner of the Cynics, ranked subtraction above addition. New knowledge is wasted if old habits keep steering. Progress often means stopping something rather than starting something.",
+    "apply": "List one work habit that costs you time or quality, and set a specific replacement for it starting tomorrow."
+   },
+   {
+    "type": "quote",
+    "text": "Having lighted a candle in the daytime, he said: “I am looking for a man.”",
+    "meaning": "Diogenes the Cynic used street theatre to make his point: crowds everywhere, yet hardly anyone living by reason and virtue. Later retellings made the candle a lantern and the man an 'honest man'. He also mocked Plato's definition of man by holding up a plucked chicken.",
+    "apply": "Pick one meeting where everyone nods along, and be the person who asks what the evidence actually is."
+   },
+   {
+    "type": "quote",
+    "text": "Alexander was standing by, and said to him: “Ask any favor you choose of me.” And he replied: “Cease to shade me from the sun.”",
+    "meaning": "Offered anything by the most powerful man alive, Diogenes asked only that he step aside. Someone who needs nothing cannot be bought or threatened. Laërtius adds that Alexander said if he weren't Alexander, he'd like to be Diogenes.",
+    "apply": "Identify one thing you want so badly it weakens your negotiating position. Build an alternative so you can walk away."
+   },
+   {
+    "type": "quote",
+    "text": "There were three things necessary to education: natural qualifications, instruction, and practice.",
+    "meaning": "Aristotle's recipe: talent alone stalls, teaching without practice evaporates, and practice without guidance drifts. He also said the roots of education are bitter but the fruit sweet — the early grind is the price of the payoff.",
+    "apply": "For a skill you're building, rate yourself on instruction and practice. Fix the weaker one this week."
+   },
+   {
+    "type": "quote",
+    "text": "“This is the reason why we have two ears and only one mouth, that we may hear more and speak less.”",
+    "meaning": "Zeno of Citium, founder of Stoicism, said this to a young man talking nonsense. Listening is how you learn; talking mostly repeats what you already know. Laërtius' long chapter on Zeno is a key source for early Stoic doctrine.",
+    "apply": "In your next meeting, speak only after two other people have, and summarise their point before adding yours."
+   },
+   {
+    "type": "quote",
+    "text": "“Death is nothing to us; for that which is dissolved is devoid of sensation, and that which is devoid of sensation is nothing to us.”",
+    "meaning": "Laërtius ends with Epicurus and preserves his letters and Principal Doctrines, among the very few complete writings of Epicurus to survive. The argument: where death is, we are not, so fearing it wastes the life we have.",
+    "apply": "Name one decision you're delaying out of fear of a bad outcome. Write the worst realistic case and act on it this week."
+   }
+  ]
+ }
+]
