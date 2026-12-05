@@ -933,5 +933,90 @@
    }
   ],
   "createdAt": 1796485986134
+ },
+ {
+  "id": "margin-of-safety-2026120511",
+  "author": "Seth Klarman",
+  "cards": [
+   {
+    "apply": "For each holding, write down the cash it produces and what it's worth if you could never sell it.",
+    "meaning": "Klarman opens with the trading-sardines story: cans traded up and up until a buyer opened one and found them spoiled. An investment produces cash flow; a speculation only works if someone pays more later.",
+    "text": "Investments pay you; speculations depend on the next buyer.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a stock you follow drops sharply this week, ask whether the business changed or only the quote did.",
+    "meaning": "Borrowing Graham's parable, Klarman treats the market as a moody partner quoting prices daily. You're free to ignore him, and to trade with him only when his mood makes an offer absurdly cheap or rich.",
+    "text": "Mr. Market offers prices, not values.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next buy, write the downside case and the realistic loss in it, not just the upside target.",
+    "meaning": "Klarman argues the first job is not to lose money, because big losses take outsized gains to recover. A strategy that compounds steadily without blowups beats one that soars and then craters.",
+    "text": "Avoiding losses comes before chasing gains.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a required discount, say 30%, to your value estimate and pass on any idea that doesn't clear it.",
+    "meaning": "The margin of safety is the gap between price and estimated value. It protects against bad luck, analytical error and the unknowable future, which is why Klarman insists on buying well below value, not near it.",
+    "text": "Buy at a discount wide enough to absorb mistakes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rework one valuation as low, base and high cases, then judge the price against the low case.",
+    "meaning": "Businesses can't be valued precisely: forecasts shift with rates, competition and the economy. Klarman urges thinking in conservative ranges and leaning on the low end rather than trusting a precise-looking model.",
+    "text": "Value is a range, never a single number.",
+    "type": "idea"
+   },
+   {
+    "apply": "Value one company or property two ways, e.g. DCF and comparable sales, and investigate any big gap.",
+    "meaning": "Klarman describes three valuation methods: present value of future cash flows, liquidation or breakup value, and what informed buyers pay for comparable whole businesses. When they agree, confidence rises.",
+    "text": "Use several lenses: cash flows, liquidation, private-market value.",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap 'how volatile is it?' for 'how much can I lose permanently at this price?' in your next investment memo.",
+    "meaning": "Klarman rejects beta as a risk measure. The same asset can be risky at a high price and safe at a low one; a falling price can actually reduce risk if the value holds.",
+    "text": "Risk depends on the price you pay, not on volatility.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any pitch you receive, note who gets paid if you act and how much, before weighing the merits.",
+    "meaning": "Brokers and underwriters earn fees on transactions and new issues, so their incentives lean bullish and toward selling whatever is in fashion. Klarman says to view their advice with that bias in mind.",
+    "text": "Wall Street profits from activity, not your returns.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before buying an IPO or new fund, ask why the seller chose this moment and what they know that you don't.",
+    "meaning": "Sellers choose when to issue securities, so offerings cluster when prices are high and buyers enthusiastic. Klarman, writing after the 1980s junk-bond boom, warns that fashionable new issues tilt the odds against buyers.",
+    "text": "New issues are rarely bargains.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one forced-selling situation, such as an index deletion or spin-off, and value it on its own merits.",
+    "meaning": "Klarman describes a short-term performance derby: managers fear lagging peers more than losing money, so they dump unloved or illiquid securities. Investors free of that pressure can buy what institutions must sell.",
+    "text": "Institutions chasing relative returns create bargains.",
+    "type": "idea"
+   },
+   {
+    "apply": "For each undervalued idea you hold, name the catalyst and a rough timeline; if there's none, size it smaller.",
+    "meaning": "Klarman favors situations where an event, such as a liquidation, spin-off, restructuring or bankruptcy reorganization, can unlock value regardless of market mood. Complex, overlooked areas are where mispricings persist.",
+    "text": "Catalysts help close the gap between price and value.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your minimum buy criteria on one page and commit to holding cash rather than lowering them.",
+    "meaning": "Klarman says patience and discipline matter more than staying fully invested. When nothing meets your criteria, cash keeps you ready to act when others are forced to sell.",
+    "text": "Holding cash is fine when bargains are scarce.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e3b14",
+  "createdAt": 1796489580710,
+  "library": "finance",
+  "order": 351,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "Margin of Safety"
  }
 ]
