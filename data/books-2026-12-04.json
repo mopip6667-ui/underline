@@ -1868,5 +1868,90 @@
     "apply": "This week, compare a listed REIT's implied cap rate with private-market cap rates for the same property type."
    }
   ]
+ },
+ {
+  "id": "make-time-2026120422",
+  "title": "Make Time",
+  "author": "Jake Knapp & John Zeratsky",
+  "color": "#1d3b2f",
+  "library": "work",
+  "shelf": "habits",
+  "order": 338,
+  "source": "hourly",
+  "createdAt": 1796442761460,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Busy and distraction are defaults, not personal failings.",
+    "meaning": "Knapp and Zeratsky argue two forces eat our time: the Busy Bandwagon (an always-full calendar) and Infinity Pools (endlessly refilling apps and feeds). Both are designed in, so willpower alone loses; you need to change the defaults.",
+    "apply": "List the two biggest time sinks from last week and label each 'busy' or 'infinity pool' before choosing a fix."
+   },
+   {
+    "type": "idea",
+    "text": "Pick one Highlight to anchor every day.",
+    "meaning": "Instead of trying to do everything, choose a single activity each day that you want to look back on. It gives the day a focus without needing a rigid schedule or a perfect to-do list.",
+    "apply": "Tomorrow morning, write one Highlight on a sticky note before opening email, and protect 60–90 minutes for it."
+   },
+   {
+    "type": "idea",
+    "text": "Choose by urgency, satisfaction or joy.",
+    "meaning": "The authors offer three ways to pick a Highlight: the most pressing task, the one that will feel most satisfying to finish, or simply what brings you joy. Rotating between them keeps the habit from becoming another chore.",
+    "apply": "For each workday this week, note which of the three criteria drove your Highlight and see which day felt best."
+   },
+   {
+    "type": "idea",
+    "text": "Put the Highlight on your calendar.",
+    "meaning": "A Highlight that lives only in your head gets eaten by meetings. Blocking it on the calendar treats your own priority like an appointment, which makes it far more likely to happen.",
+    "apply": "Book three recurring 90-minute Highlight blocks this week and decline meeting requests that collide with them."
+   },
+   {
+    "type": "idea",
+    "text": "Laser mode means making distraction harder to reach.",
+    "meaning": "Rather than relying on discipline, add friction between you and the Infinity Pools. Small speed bumps, like logging out or moving apps, are enough to break the reflexive reach for a screen.",
+    "apply": "Log out of one social or news site on your work computer so each visit requires typing a password."
+   },
+   {
+    "type": "idea",
+    "text": "Try a distraction-free phone.",
+    "meaning": "One author removed email, browsers and social apps from his phone and kept tools like maps and the camera. The phone stays useful but stops pulling him into endless scrolling.",
+    "apply": "Delete or hide the one app you open most mindlessly for five days, then decide whether to bring it back."
+   },
+   {
+    "type": "idea",
+    "text": "Turn off notifications by default.",
+    "meaning": "Every buzz is someone else's agenda interrupting yours. The authors suggest turning off nearly all alerts and checking messages on your own schedule instead.",
+    "apply": "Go into your phone settings today and disable notifications for everything except calls and messages from key people."
+   },
+   {
+    "type": "idea",
+    "text": "Batch email and messages at set times.",
+    "meaning": "Checking inboxes constantly fragments attention and keeps you reactive. Processing them in a few fixed sessions per day handles the same volume while freeing long stretches for real work.",
+    "apply": "Pick two or three fixed inbox times (say 11am and 4pm) and close email outside them for the rest of the week."
+   },
+   {
+    "type": "idea",
+    "text": "Energy is the fuel for focus.",
+    "meaning": "Time alone isn't enough if you're exhausted. The book's Energize section treats the body as the battery for attention, drawing on how people lived before modern office life.",
+    "apply": "Notice when your energy dips on two workdays this week and schedule your Highlight away from those hours."
+   },
+   {
+    "type": "idea",
+    "text": "Move a little every day.",
+    "meaning": "You don't need heroic workouts; daily movement, even a short walk, lifts energy and mood. The authors favour consistency over intensity.",
+    "apply": "Add a 20-minute walk to your calendar every workday this week, ideally right before your Highlight block."
+   },
+   {
+    "type": "idea",
+    "text": "Go offline to recharge properly.",
+    "meaning": "Real rest means stepping away from screens, through time outdoors, face-to-face conversation and genuine breaks. Scrolling during a break drains attention rather than restoring it.",
+    "apply": "Take one lunch this week fully without your phone, outside or with a colleague."
+   },
+   {
+    "type": "idea",
+    "text": "Treat your routine as an experiment.",
+    "meaning": "The final step, Reflect, asks you to note each evening whether you did your Highlight, how focused you felt and which tactics helped. Then you keep what works and drop what doesn't.",
+    "apply": "Each evening this week, jot one line: Highlight done? Focus 1–5? Which tactic helped? Review it on Friday."
+   }
+  ]
  }
 ]
