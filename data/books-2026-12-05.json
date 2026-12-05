@@ -253,5 +253,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "The Elephant in the Brain"
+ },
+ {
+  "id": "the-cold-start-problem-2026120503",
+  "title": "The Cold Start Problem",
+  "author": "Andrew Chen",
+  "color": "#4a3416",
+  "library": "business",
+  "shelf": "operators",
+  "order": 343,
+  "source": "hourly",
+  "createdAt": 1796460790712,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Network effects are real only when growth improves the product",
+    "meaning": "Chen argues that many startups claim network effects loosely. A true network effect means each new user makes the product more valuable to others, which shows up as better engagement and retention as the network grows.",
+    "apply": "Pick one product you cover or build and check: does retention rise as users grow? If not, don't credit it with a network-effect moat."
+   },
+   {
+    "type": "idea",
+    "text": "Five stages: cold start, tipping point, escape velocity, ceiling, moat",
+    "meaning": "The book's framework follows a network from launch to maturity. Each stage has a different main problem, so tactics that work early, like manual recruiting, stop working later, and late-stage worries are a distraction at launch.",
+    "apply": "Write down which of the five stages your product or a company you track is in, and name the one problem that stage demands solving."
+   },
+   {
+    "type": "idea",
+    "text": "Small networks self-destruct: empty products drive people away",
+    "meaning": "Chen calls this anti-network effects. When a new network is too small, users arrive, find no one to message, ride with or buy from, and leave, making it emptier for the next person. Most new networks die here.",
+    "apply": "Before any launch, define the minimum number of active users needed for a first visit to feel alive, and plan how to hit it."
+   },
+   {
+    "type": "idea",
+    "text": "Start with the smallest network that can sustain itself",
+    "meaning": "The atomic network is the smallest group that stays useful on its own: one team for Slack, one city for a ride-hailing service. Win that first, then repeat it, instead of spreading thin across a whole market.",
+    "apply": "Narrow your next initiative to one team, client segment or city where you can reach critical mass, and measure success there first."
+   },
+   {
+    "type": "idea",
+    "text": "Win the hard side: the few who create most value",
+    "meaning": "In most networks a minority does the hard work: drivers, hosts, sellers, creators. They are harder to attract and keep than consumers, so the product, incentives and pitch should be built around them first.",
+    "apply": "Identify the hard side in a marketplace you invest in or run, and list what would make them stay if a rival paid more."
+   },
+   {
+    "type": "idea",
+    "text": "Come for the tool, stay for the network",
+    "meaning": "Chen borrows this line from investor Chris Dixon. A product that is useful to a single user, like a photo filter or a document editor, can attract people before the network exists, then keep them once it does.",
+    "apply": "Ask whether your product is worth using alone on day one; if not, design one solo feature that is."
+   },
+   {
+    "type": "idea",
+    "text": "Fake the missing side by hand until it fills in",
+    "meaning": "Early on, founders often do things that don't scale to bootstrap supply, which Chen calls Flintstoning. Reddit's founders famously seeded posts themselves, and many marketplaces had staff fulfil orders manually at first.",
+    "apply": "Find one gap in your workflow or launch you could fill manually this week to prove demand before automating it."
+   },
+   {
+    "type": "idea",
+    "text": "Tip the market by copying atomic networks one by one",
+    "meaning": "Once one atomic network works, the playbook is to replicate it nearby. Facebook spread campus by campus and Tinder grew through college parties; each success makes the next network easier to start.",
+    "apply": "Document exactly how your first success happened, step by step, so a teammate could repeat it in the next segment."
+   },
+   {
+    "type": "idea",
+    "text": "Escape velocity rests on three engines working together",
+    "meaning": "Chen splits mature network effects into the engagement effect (more users, more usage), the acquisition effect (users bring users) and the economic effect (monetisation and conversion improve with scale).",
+    "apply": "When analysing a platform, score each of the three effects separately with a metric; weak ones show where growth may stall."
+   },
+   {
+    "type": "idea",
+    "text": "Every growth channel decays over time",
+    "meaning": "Chen notes that marketing channels lose effectiveness as everyone piles in and users tune out, so click-through rates fall and acquisition costs rise. Growth that relies on one channel eventually hits a ceiling.",
+    "apply": "Chart cost per customer by channel over the last year for a business you follow; a rising line is an early warning."
+   },
+   {
+    "type": "idea",
+    "text": "Growth brings crowding, spam and context collapse",
+    "meaning": "Big networks attract spammers and trolls, and the original community gets drowned out as unrelated audiences mix. Chen argues mature products must split networks into smaller spaces, like channels or groups, to stay useful.",
+    "apply": "If a team channel or client list has grown unwieldy, split it by purpose this week so signal stays high."
+   },
+   {
+    "type": "idea",
+    "text": "Rivals attack by cherry-picking the incumbent's hard side",
+    "meaning": "Competition between networks is network against network. A smaller rival often targets a valuable niche of an incumbent's hard side with better incentives, as Uber and Lyft did by bidding for each other's drivers.",
+    "apply": "List which suppliers or creators a competitor could poach from your business, and what it would cost to keep them."
+   }
+  ]
  }
 ]
