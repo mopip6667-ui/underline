@@ -763,5 +763,90 @@
     "apply": "At the end of this week, write down which roles you played well and which you only performed. Keep one, fix one."
    }
   ]
+ },
+ {
+  "id": "the-great-influenza-2026120509",
+  "title": "The Great Influenza",
+  "author": "John M. Barry",
+  "color": "#3a1a24",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 349,
+  "source": "hourly",
+  "createdAt": 1796482391536,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Before the virus came, American medicine had to be reinvented.",
+    "meaning": "Barry opens with Johns Hopkins and William Welch, who dragged US medicine from apprenticeships into laboratory science. That new generation of researchers was the only real defence the country had when the pandemic struck.",
+    "apply": "Ask what capability your team would need in a crisis that it doesn't have today. Start building it this week, while it's still cheap."
+   },
+   {
+    "type": "idea",
+    "text": "The 1918 pandemic may have started on a Kansas farm.",
+    "meaning": "Barry makes the case that the 1918 virus first surfaced in rural Haskell County, Kansas, then reached nearby Camp Funston as men were drafted. He presents it as a strong hypothesis, not a settled fact.",
+    "apply": "When you trace a problem to its source, label your conclusion as a hypothesis or a fact. Do this in your next memo or model note."
+   },
+   {
+    "type": "idea",
+    "text": "War turned army camps and troopships into incubators.",
+    "meaning": "Packed barracks, crowded ships and soldiers moving between continents spread the virus faster than any peacetime pathogen could travel. The war effort took priority over limiting contagion.",
+    "apply": "List the places where your business concentrates risk, like a single supplier, client or site. Pick one and add a backup."
+   },
+   {
+    "type": "idea",
+    "text": "The second wave was far deadlier than the first.",
+    "meaning": "A milder spring outbreak gave way to a lethal autumn wave in 1918 as the virus changed. People who had grown complacent after the first wave were hit hardest.",
+    "apply": "Don't judge a risk by its first, mild appearance. Revisit one 'contained' issue in your portfolio or project and stress-test it."
+   },
+   {
+    "type": "idea",
+    "text": "It killed the young and strong, not just the frail.",
+    "meaning": "Most flu kills infants and the elderly, but 1918 struck hard at healthy adults in their twenties and thirties. Barry describes how a powerful immune response could flood the lungs, and how secondary bacterial pneumonia finished off many more.",
+    "apply": "Check where your assumptions say 'this group is safe'. Test one of them against data instead of habit."
+   },
+   {
+    "type": "idea",
+    "text": "Philadelphia held a parade, and then it buried its dead.",
+    "meaning": "Officials let a huge Liberty Loan parade go ahead in late September 1918. Within days hospitals were overwhelmed and the city became one of the worst hit in America.",
+    "apply": "When a decision trades a visible short-term goal for an invisible risk, write down the downside before you approve it."
+   },
+   {
+    "type": "idea",
+    "text": "Officials lied to protect morale, and the lies cost lives.",
+    "meaning": "Wartime propaganda and sedition laws pushed officials and newspapers to call it ordinary influenza. People could see bodies piling up, so they stopped believing anything they were told and fear spread.",
+    "apply": "In your next piece of bad news, say plainly what you know and don't know. Credibility is the asset you'll need later."
+   },
+   {
+    "type": "idea",
+    "text": "Society began to fray when trust broke down.",
+    "meaning": "Barry shows nurses, doctors and gravediggers in short supply, and neighbours too afraid to help families who were sick. The breakdown came less from the virus than from fear without reliable information.",
+    "apply": "Make sure your team knows who to ask and where to look when something goes wrong. Write that down this week."
+   },
+   {
+    "type": "idea",
+    "text": "Scientists raced to find a cause they could not yet see.",
+    "meaning": "Researchers like Paul Lewis chased Pfeiffer's bacillus, a bacterium wrongly blamed for influenza. The true cause, a virus, was too small for their microscopes and wasn't isolated until the 1930s.",
+    "apply": "When your analysis keeps pointing at the obvious culprit, ask what you can't measure yet. Name one blind spot in your current thesis."
+   },
+   {
+    "type": "idea",
+    "text": "Good science is patient, even in a panic.",
+    "meaning": "Barry praises researchers who resisted announcing cures they couldn't prove, while quack remedies and rushed vaccines spread. Real progress came from careful, repeated experiments.",
+    "apply": "Before acting on an exciting result, ask for a second data point. Hold one decision this week until it's verified."
+   },
+   {
+    "type": "idea",
+    "text": "A dead end in 1918 led to the discovery of DNA.",
+    "meaning": "Oswald Avery's long work on pneumococcus, the bacteria behind many flu deaths, eventually showed in 1944 that DNA carries genetic information. Barry uses this to show how crisis research pays off decades later.",
+    "apply": "Keep funding one slow, foundational project that won't pay off this quarter. Long-term bets are where outsized returns hide."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders must tell the truth so people keep trusting them.",
+    "meaning": "Barry's closing lesson is that in any pandemic those in authority must keep the public's trust by being honest, even when the news is frightening. Fear is managed with candour, not reassurance.",
+    "apply": "If you lead people, share one hard number with your team this week, along with the plan for dealing with it."
+   }
+  ]
  }
 ]
