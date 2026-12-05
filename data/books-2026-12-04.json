@@ -1783,5 +1783,90 @@
     "apply": "Protect one unhurried meal or walk this week with no phone and full attention."
    }
   ]
+ },
+ {
+  "id": "real-estate-finance-and-investments-2026120421",
+  "title": "Real Estate Finance and Investments",
+  "author": "William Brueggeman & Jeffrey Fisher",
+  "color": "#4a2a1a",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 337,
+  "source": "hourly",
+  "createdAt": 1796439171515,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every real estate decision is a time-value-of-money problem.",
+    "meaning": "The book opens with compounding and discounting because rents, loan payments and sale proceeds all arrive at different times. Before you can judge a property or a loan, you have to put those cash flows on the same footing by converting them to present values.",
+    "apply": "Take one deal you're watching and discount its yearly cash flows to today at your required return. Compare that to the asking price."
+   },
+   {
+    "type": "idea",
+    "text": "A mortgage is just an annuity with a lien attached.",
+    "meaning": "A fixed-rate loan's payment is set so the present value of all payments equals the amount borrowed. Early payments are mostly interest; principal paydown speeds up later. Knowing the amortisation schedule tells you what you'll still owe at any sale date.",
+    "apply": "Build an amortisation table for a loan you hold or are pricing, and note the balance at year 5 and year 10."
+   },
+   {
+    "type": "idea",
+    "text": "Points and fees raise the true cost of borrowing.",
+    "meaning": "Discount points and origination fees mean you receive less cash than the face amount but repay it all. The effective borrowing cost is the rate that equates what you actually got with what you repay, and it rises the sooner you pay the loan off.",
+    "apply": "Next time you compare loan quotes, compute each one's effective rate for your realistic holding period, not the headline rate."
+   },
+   {
+    "type": "idea",
+    "text": "Adjustable-rate loans shift interest-rate risk to the borrower.",
+    "meaning": "Lenders price ARMs below fixed loans because the borrower absorbs part of the risk of rising rates. Caps, margins and the index chosen decide how much risk moves. The lower start rate is payment for bearing that risk, not free money.",
+    "apply": "For any floating-rate debt you track, model the payment if the index rises 2 points and hits the cap."
+   },
+   {
+    "type": "idea",
+    "text": "Value income property by capitalising its net operating income.",
+    "meaning": "Net operating income is rent minus vacancy and operating expenses, before debt service. Dividing it by a market cap rate gives a quick estimate of value. The cap rate reflects investors' required return minus expected income growth, so it is not a fixed constant.",
+    "apply": "Recalculate one property's NOI from its rent roll and expenses, then value it at cap rates 50 basis points either side of market."
+   },
+   {
+    "type": "idea",
+    "text": "Judge deals by NPV and IRR, not year one alone.",
+    "meaning": "A going-in cap rate captures only year one. Discounted cash flow analysis adds rent growth, capital spending and the eventual sale. NPV tells you whether a deal clears your required return; IRR shows the return it earns, though it can mislead when cash flows change sign.",
+    "apply": "Rebuild a deal summary as a 10-year DCF with an exit at a stated cap rate, and report both NPV and IRR."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage helps only when the property out-earns the loan.",
+    "meaning": "Positive leverage happens when the unlevered return beats the after-tax cost of debt, so borrowing lifts equity returns. When the debt costs more, leverage drags returns down. Either way, more debt widens the range of outcomes and raises risk.",
+    "apply": "Compare a deal's unlevered IRR with its loan cost. If the spread is thin, test returns at lower loan-to-value."
+   },
+   {
+    "type": "idea",
+    "text": "Lenders underwrite cash flow first, then collateral.",
+    "meaning": "Income-property lenders lean on the debt service coverage ratio and loan-to-value limits. Coverage shows whether NOI comfortably pays the loan; LTV caps exposure if value falls. The tighter of the two sets the maximum loan you can get.",
+    "apply": "Size the maximum loan on a property using both a 1.25x DSCR and a 65% LTV, and see which one binds."
+   },
+   {
+    "type": "idea",
+    "text": "Taxes and depreciation shape after-tax returns.",
+    "meaning": "Depreciation shelters income, interest is deductible, and gains face tax at sale, including recapture of depreciation taken. Comparing deals properly means comparing after-tax cash flows, since two buildings with the same NOI can deliver different results to the investor.",
+    "apply": "Add a simple after-tax line to your next deal model: depreciation, interest deduction, and tax on sale."
+   },
+   {
+    "type": "idea",
+    "text": "Construction loans fund risk that permanent lenders won't.",
+    "meaning": "Development is financed in stages: a short-term construction loan drawn as work progresses, then a permanent loan once the building is leased. Interest accrues on drawn funds, and lease-up risk is the gap that equity and sponsors must cover.",
+    "apply": "For any development you review, list the lease-up assumptions behind the takeout loan and ask what happens if lease-up runs a year late."
+   },
+   {
+    "type": "idea",
+    "text": "Partnership structures decide who gets paid first.",
+    "meaning": "Joint ventures split cash between a sponsor and capital partners through preferred returns, waterfalls and promotes. The structure changes each party's risk and incentives as much as the property itself does, so read the waterfall before trusting the headline IRR.",
+    "apply": "Model a two-tier waterfall for a deal: an 8% preferred return to investors, then a split. Check each side's IRR."
+   },
+   {
+    "type": "idea",
+    "text": "Securitisation links property to the capital markets.",
+    "meaning": "REITs, mortgage-backed securities and CMBS let investors own slices of real estate equity or debt. These markets add liquidity and set prices that private deals feel too. Following REIT pricing and spreads gives an early read on private market values.",
+    "apply": "This week, compare a listed REIT's implied cap rate with private-market cap rates for the same property type."
+   }
+  ]
  }
 ]
