@@ -1358,5 +1358,90 @@
   "source": "hourly",
   "title": "Supreme Command",
   "id": "supreme-command-2026120515"
+ },
+ {
+  "id": "the-war-below-2026120516",
+  "title": "The War Below",
+  "author": "Ernest Scheyder",
+  "color": "#3d2a14",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 356,
+  "source": "hourly",
+  "createdAt": 1796507594031,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The energy transition is a mining story first.",
+    "meaning": "Scheyder argues that electric cars, batteries and grid upgrades all depend on lithium, copper, nickel and rare earths dug from the ground. Decarbonisation swaps oil wells for mines, and that shift brings its own trade-offs.",
+    "apply": "Pick one clean-energy stock you follow and list which raw materials its products need and where they come from."
+   },
+   {
+    "type": "idea",
+    "text": "America wants the metals but resists the mines.",
+    "meaning": "Policymakers call for domestic supply of critical minerals, yet new US mines face years of lawsuits, permits and local opposition. The book follows that gap between national goals and what communities will accept nearby.",
+    "apply": "When a thesis depends on new supply, check how long similar projects actually took to permit and build."
+   },
+   {
+    "type": "idea",
+    "text": "Thacker Pass shows lithium's promise and its fights.",
+    "meaning": "Lithium Americas' Nevada project holds one of the largest known US lithium deposits. It also drew opposition from ranchers, environmentalists and tribes who consider the area sacred, showing how one site can carry national stakes.",
+    "apply": "For any single-asset company, write down the three stakeholder groups who could delay it."
+   },
+   {
+    "type": "idea",
+    "text": "A rare flower can stall a lithium mine.",
+    "meaning": "At Rhyolite Ridge, ioneer's lithium-boron project collided with Tiehm's buckwheat, a wildflower found almost nowhere else. The case shows that biodiversity rules can matter as much as geology or price.",
+    "apply": "Add environmental and endangered-species reviews to your project-risk checklist, not just ore grade and cost."
+   },
+   {
+    "type": "idea",
+    "text": "Copper at Oak Flat pits supply against sacred land.",
+    "meaning": "Resolution Copper's Arizona deposit is among the largest untapped in North America, but sits beneath land the San Carlos Apache hold sacred. Scheyder treats it as a test of whose values count when resources are scarce.",
+    "apply": "In ESG work, separate risks that money can solve from ones it cannot, and weigh them differently."
+   },
+   {
+    "type": "idea",
+    "text": "Nickel near pristine wilderness divides a state.",
+    "meaning": "In Minnesota, proposed copper-nickel mines near the Boundary Waters split mining towns that want jobs from people who prize clean water and tourism. Both sides make economic arguments, not only moral ones.",
+    "apply": "Model the local economy around a project: who gains jobs and who bears costs if it is built?"
+   },
+   {
+    "type": "idea",
+    "text": "Mining is the easy part; processing is the choke point.",
+    "meaning": "Even ore mined in the West is often shipped to China for refining, because China built most of the world's processing capacity for lithium, cobalt and rare earths. Control of the middle of the chain is real leverage.",
+    "apply": "When mapping a supply chain, mark the processing stage and count how many countries can do it at scale."
+   },
+   {
+    "type": "idea",
+    "text": "Rare earths show how a lead was lost.",
+    "meaning": "The US once led rare-earth production at Mountain Pass, California, before cheaper Chinese supply took over. MP Materials revived the mine, but rebuilding a full domestic chain takes years and steady investment.",
+    "apply": "Look for industries where a past leader exited; ask what it would cost and how long to rebuild."
+   },
+   {
+    "type": "idea",
+    "text": "Recycling helps, but can't yet replace new mines.",
+    "meaning": "Firms such as Redwood Materials recover metals from old batteries, and recycling will grow as EVs age. For now, demand is rising far faster than the supply of scrap, so new mining is still required.",
+    "apply": "Check whether a 'circular' business has enough feedstock today, or is betting on volumes years away."
+   },
+   {
+    "type": "idea",
+    "text": "Deep-sea mining is a frontier with unknown costs.",
+    "meaning": "Companies want to collect metal-rich nodules from the ocean floor, avoiding fights over land. Scientists warn we understand deep-sea ecosystems poorly, so the damage could be large and hard to reverse.",
+    "apply": "When a new technology promises to skip an old problem, list what it might be creating instead."
+   },
+   {
+    "type": "idea",
+    "text": "Permitting time is a hidden cost of every metal.",
+    "meaning": "US mines can take a decade or more to move from discovery to production, much of it spent on permits and court cases. Long timelines raise financing costs and push supply further into the future.",
+    "apply": "In a project valuation, test what a three-year permitting delay does to your NPV."
+   },
+   {
+    "type": "idea",
+    "text": "Every choice has a cost; the question is which one.",
+    "meaning": "Scheyder's core point is that there is no impact-free path: refuse local mines and you import metals from places with weaker rules. Honest debate starts by admitting the trade-off.",
+    "apply": "In your next decision memo, state plainly what you're giving up, not just what you gain."
+   }
+  ]
  }
 ]
