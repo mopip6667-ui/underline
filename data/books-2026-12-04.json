@@ -1613,5 +1613,90 @@
   "shelf": "warrior",
   "source": "hourly",
   "title": "The Code of the Warrior"
+ },
+ {
+  "id": "science-and-civilization-in-islam-2026120419",
+  "author": "Seyyed Hossein Nasr",
+  "cards": [
+   {
+    "apply": "Before diving into details on a project this week, write one paragraph on how it connects to the bigger goal it serves.",
+    "meaning": "Nasr argues that tawhid, the unity of God, shaped how Muslim scholars saw nature: as an interconnected whole pointing beyond itself. Science was never meant to stand apart from metaphysics and ethics.",
+    "text": "Islamic science grew from the idea of unity",
+    "type": "idea"
+   },
+   {
+    "apply": "When you borrow a framework from a peer or competitor, note one way you adapted it to your context instead of copying it whole.",
+    "meaning": "A common story treats Muslims as mere caretakers of Greek texts. Nasr shows they absorbed Greek, Persian and Indian learning, then transformed it into a distinct civilisation of science with its own aims.",
+    "text": "Not just a bridge between Greece and Europe",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes this week reading outside your field, then jot down one idea you could carry back into your work.",
+    "meaning": "Figures like al-Kindi, al-Razi, Ibn Sina and al-Biruni wrote across medicine, philosophy, mathematics and astronomy. For them, breadth was natural because all knowledge belonged to one ordered whole.",
+    "text": "Universal scholars mastered many fields at once",
+    "type": "idea"
+   },
+   {
+    "apply": "Rank your current projects by how much they serve your top priority, and drop or delegate the one at the bottom.",
+    "meaning": "Thinkers like al-Farabi classified the sciences, placing practical crafts and natural sciences beneath metaphysics. Each field had a rightful place and purpose, which kept learning from fragmenting.",
+    "text": "Knowledge was ranked in a hierarchy, not flattened",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one process only you know how to run, so your team can keep it going without you.",
+    "meaning": "Nasr describes madrasas, libraries, hospitals and observatories as the backbone of Islamic learning. Teaching circles and endowed institutions let knowledge outlive any single scholar.",
+    "text": "Institutions turned individual genius into lasting tradition",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring metric you track, and agree with a colleague on a shared, consistent way to measure it.",
+    "meaning": "The Maragha observatory under Nasir al-Din al-Tusi gathered astronomers and instruments for years of systematic observation. Its work refined Ptolemaic models and produced new astronomical tables.",
+    "text": "Observatories made astronomy a team effort",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair theory with practice this week: apply one thing you recently read to a live task the same day.",
+    "meaning": "Medieval Islamic hospitals, or bimaristans, treated patients and trained physicians in practice. Ibn Sina's Canon of Medicine later served as a core medical text in Europe for centuries.",
+    "text": "Hospitals were places of teaching and care",
+    "type": "idea"
+   },
+   {
+    "apply": "Rebuild one clunky spreadsheet calculation into a cleaner formula or model you can reuse.",
+    "meaning": "Mathematics flourished as scholars blended Greek geometry with Indian numerals. Al-Khwarizmi's work on algebra and the decimal place-value system later reshaped European calculation.",
+    "text": "Al-Khwarizmi gave the world algebra and new numerals",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next estimate or forecast, write down the method and assumptions so others can check them.",
+    "meaning": "Al-Biruni estimated the earth's radius using a mountain and the dip of the horizon, reaching a figure close to modern values. Nasr presents him as a model of precise, patient observation.",
+    "text": "Al-Biruni measured the earth with careful method",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what deeper skill a routine task is building, such as patience in a tedious reconciliation, and name it.",
+    "meaning": "Nasr reads the alchemy linked to Jabir ibn Hayyan as a practical chemistry of substances and a symbolic science of inner transformation. The two layers were meant to be held together.",
+    "text": "Alchemy was both a craft and a symbol",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing data this week, ask not only what happened but what it signals about the bigger trend.",
+    "meaning": "In Nasr's account, Muslim scholars studied plants, minerals and stars as signs of a higher order. Natural history and cosmology aimed at understanding meaning, not only mechanism.",
+    "text": "Nature was read as a book of signs",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one metric you chase and add a second check on its human or long-term cost before acting on it.",
+    "meaning": "Nasr closes by contrasting the Islamic view with modern science, which he sees as cutting nature off from the sacred. He argues the older tradition offers a more balanced relationship with the world.",
+    "text": "Modern science gained power but lost wholeness",
+    "type": "idea"
+   }
+  ],
+  "color": "#12403c",
+  "createdAt": 1796431976426,
+  "library": "science",
+  "order": 335,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Science and Civilization in Islam"
  }
 ]
