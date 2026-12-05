@@ -1103,5 +1103,90 @@
     "apply": "Before changing a process, plot its last year of data and see what pattern it already follows."
    }
   ]
+ },
+ {
+  "id": "lives-of-the-stoics-2026120513",
+  "author": "Ryan Holiday & Stephen Hanselman",
+  "cards": [
+   {
+    "apply": "Pick one principle you say you hold. This week, write down one concrete moment where you acted on it, or didn't.",
+    "meaning": "Holiday and Hanselman tell Stoicism through the lives of its practitioners rather than its doctrines. Their point is that the ancients judged a philosophy by how its followers acted under pressure, not by how cleverly they argued.",
+    "text": "Stoicism was a way of living, not a theory",
+    "type": "idea"
+   },
+   {
+    "apply": "Name a recent setback at work. List one opportunity it opened that you wouldn't have looked for otherwise.",
+    "meaning": "Zeno, a merchant from Citium, lost his cargo at sea and ended up in Athens. Reading about Socrates in a bookshop, he asked where such men could be found and was pointed to Crates the Cynic. A disaster became the founding of the Stoa.",
+    "text": "A shipwreck sent Zeno to philosophy",
+    "type": "idea"
+   },
+   {
+    "apply": "Block 30 minutes before work this week for the skill you keep postponing. Protect it like a paid shift.",
+    "meaning": "Cleanthes, a former boxer, worked nights drawing water so he could attend Zeno's lectures. He was slow but relentless, and succeeded Zeno as head of the school. Persistence, not brilliance, carried the tradition forward.",
+    "text": "Cleanthes hauled water at night to study by day",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one informal process on your team and write it up as a clear one-page checklist others can follow.",
+    "meaning": "Chrysippus wrote hundreds of works on logic, physics and ethics, giving Stoicism its rigour. The ancients said that without Chrysippus there would have been no Stoa. Ideas survive when someone does the unglamorous work of structuring them.",
+    "text": "Chrysippus turned a way of life into a system",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a meeting turns sharp, pause and ask one clarifying question before responding.",
+    "meaning": "Seneca records that Diogenes of Babylon, spat on while lecturing about anger, calmly said he wasn't angry but wasn't sure he shouldn't be. Self-command in the moment was the whole lesson.",
+    "text": "Keep your temper when you're insulted",
+    "type": "idea"
+   },
+   {
+    "apply": "Translate one ideal you hold into a specific duty in your actual role, such as how you review a colleague's work.",
+    "meaning": "Panaetius of Rhodes joined the circle of Scipio Aemilianus and adapted Stoicism to public life, stressing duty and practical virtue over sage-like perfection. That shift made the philosophy usable for statesmen, soldiers and administrators.",
+    "text": "Panaetius made Stoicism Roman",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one article this week far outside your field, and note one idea you could borrow from it.",
+    "meaning": "Posidonius studied tides, geography, history and astronomy alongside ethics. When Pompey visited, the story goes, he lectured through the pain of illness on the idea that only virtue is good. Breadth of learning and steadiness of mind went together.",
+    "text": "Posidonius stayed curious about everything",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one line you won't cross at work. Then ask whether you are being principled or just inflexible.",
+    "meaning": "Cato the Younger refused bribes, compromises and shortcuts, even when it cost him politically. He resisted Caesar to the end and took his own life at Utica rather than accept his pardon. The authors present him as admirable and, at times, too rigid to win.",
+    "text": "Cato made integrity his strategy",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one way your daily behaviour falls short of what you advise others. Fix one small piece of it.",
+    "meaning": "Seneca wrote brilliantly on virtue while serving as Nero's adviser and amassing a fortune. The authors don't excuse him; they use his contradictions to show how hard it is to live up to Stoic ideals in power.",
+    "text": "Seneca shows the gap between ideals and life",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one small discomfort to practise this week, like skipping a convenience, to build tolerance for bigger ones.",
+    "meaning": "Musonius Rufus, exiled more than once, insisted philosophy must be trained like a skill, through habits of food, dress and endurance. He also argued women should study philosophy. His student Epictetus carried his teaching on.",
+    "text": "Musonius taught that practice beats theory",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next stressful task, list what you control and what you don't. Spend your effort only on the first list.",
+    "meaning": "Born a slave and lame in one leg, Epictetus built his teaching on the line between what is up to us and what is not. Our judgments and choices are ours; almost everything else isn't. That distinction became Stoicism's core tool.",
+    "text": "Epictetus found freedom inside slavery",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short end-of-day note this week: one thing you handled well, one you'd handle better tomorrow.",
+    "meaning": "The most powerful man in the world used private notes to restrain himself, facing plague, war and betrayal. The book ends with him as proof that the philosophy works at the top, where temptation is greatest.",
+    "text": "Marcus Aurelius practised Stoicism with total power",
+    "type": "idea"
+   }
+  ],
+  "color": "#123d3a",
+  "createdAt": 1796496797817,
+  "library": "mind",
+  "order": 353,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "Lives of the Stoics"
  }
 ]
