@@ -168,5 +168,90 @@
     "apply": "Write one line on the purpose behind your current role beyond pay. Use it to decide which task gets your best hours this week."
    }
   ]
+ },
+ {
+  "id": "the-elephant-in-the-brain-2026120502",
+  "author": "Kevin Simler & Robin Hanson",
+  "cards": [
+   {
+    "apply": "Pick one habit you defend with a noble reason. Write down the less flattering motive that might also be at work.",
+    "meaning": "Simler and Hanson argue that much human behaviour is driven by selfish, status-seeking motives we prefer not to admit. The 'elephant' is the topic everyone avoids; the book's aim is to name it so we can see institutions more clearly.",
+    "text": "Our brains hide our real motives — even from us",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next negotiation, list what you want that you would rather not say aloud. Knowing it keeps it from steering you unnoticed.",
+    "meaning": "Drawing on Robert Trivers, they argue we fool ourselves so we can mislead others more convincingly. If you sincerely believe your flattering story, you won't leak the tells of a liar.",
+    "text": "Self-deception helps us deceive others",
+    "type": "idea"
+   },
+   {
+    "apply": "When explaining a decision this week, add 'and here is what I'm unsure about'. It forces you past the instant, polished story.",
+    "meaning": "Citing split-brain studies, the authors describe the conscious self as a spokesperson that invents plausible reasons after the fact. It often doesn't know why we acted, but it always has an answer.",
+    "text": "The conscious mind is a press secretary, not a president",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice who in your team does favours that build alliances. Reciprocate one deliberately rather than leaving it to chance.",
+    "meaning": "Like primates who groom to build coalitions, humans compete for mates, allies and standing. Norms against open bragging push that competition underground, so it shows up as subtle signals instead.",
+    "text": "Social life is a quiet contest for status and allies",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, ask two questions before offering your own view. Listening well is a rarer, more valuable signal.",
+    "meaning": "Conversation looks like information exchange, but speakers compete to be heard far more than listeners compete to listen. Talking advertises what we know, like showing off a well-stocked toolkit to potential allies.",
+    "text": "We talk to show off, not just to share",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your last three big purchases. Ask which feature you paid for, and which signal you were really buying.",
+    "meaning": "Building on Veblen's conspicuous consumption, they show how products signal wealth, taste or values. A green car or designer label often says more about the owner's image than about function.",
+    "text": "Much buying is advertising about ourselves",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next donation, spend ten minutes checking the charity's measured impact, not just how good it feels.",
+    "meaning": "People give more when giving is visible, local and socially pressured, and rarely research effectiveness. The authors read this as a sign that charity partly signals generosity rather than maximising good done.",
+    "text": "Charity is shaped by who is watching",
+    "type": "idea"
+   },
+   {
+    "apply": "When hiring, test the actual skill with a work sample instead of relying on credentials alone.",
+    "meaning": "Much of a degree's value, they argue, comes from certifying traits like intelligence and conscientiousness. The 'sheepskin effect', a pay jump for finishing, suggests employers pay for the credential, not just learning.",
+    "text": "School sells a signal more than skills",
+    "type": "idea"
+   },
+   {
+    "apply": "When evaluating a health or benefits plan, ask what evidence links each extra service to outcomes, not just access.",
+    "meaning": "They cite the RAND Health Insurance Experiment: people given more medical care did not end up measurably healthier on average. Much spending, they argue, is 'conspicuous caring', showing loyalty to the sick.",
+    "text": "Medicine is partly a way to show we care",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your team's rituals. Keep the ones that build trust and drop the costly ones that signal nothing useful.",
+    "meaning": "Religion's costly rituals and odd beliefs make sense as commitment signals: they show loyalty and bind communities who can then trust each other. The book focuses on the social function, not on truth claims.",
+    "text": "Shared beliefs can be badges of membership",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one view you hold strongly and write the best case for the other side. If you can't, your view may be a badge.",
+    "meaning": "Voters rarely research policies, yet hold strong opinions and cheer for their side. The authors argue political beliefs often work as badges showing which team we belong to.",
+    "text": "Political views often signal loyalty, not reasoning",
+    "type": "idea"
+   },
+   {
+    "apply": "When a policy at work isn't working, ask what status or signal people are really chasing, and redesign around it.",
+    "meaning": "The goal isn't cynicism. Once we admit the elephant, we can build institutions that channel status-seeking toward useful ends, and judge reforms by what people actually want rather than what they claim.",
+    "text": "See hidden motives to design better systems",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3d4f",
+  "createdAt": 1796457180883,
+  "library": "psych",
+  "order": 342,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "The Elephant in the Brain"
  }
 ]
