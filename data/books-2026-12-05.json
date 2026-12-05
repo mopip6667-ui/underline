@@ -1273,5 +1273,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "Lords of the Horizons"
+ },
+ {
+  "author": "Eliot A. Cohen",
+  "cards": [
+   {
+    "apply": "Pick one project you oversee and ask its lead three detailed questions about how, not just what, this week.",
+    "meaning": "Cohen rejects the 'normal theory' that politicians should set goals and then step back for the generals. Studying four great wartime statesmen, he finds each probed, questioned and overruled their commanders, and wars went better for it.",
+    "text": "The best war leaders meddled in military detail.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you delegate, name the few operational choices that could change the outcome and ask to review those personally.",
+    "meaning": "The normal theory assumes a neat line between political ends and military means. Cohen argues the line blurs: a raid, a bombing target or a timetable can carry big political consequences, so leaders cannot wall themselves off from operations.",
+    "text": "Strategy can't be cut cleanly from tactics.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big decision outside your expertise, spend two hours reading primary material so you can question the experts.",
+    "meaning": "With almost no military experience, Lincoln borrowed books on strategy, haunted the War Department telegraph office and grilled his commanders. That study let him see McClellan's caution for what it was and pick generals who would fight.",
+    "text": "Lincoln taught himself war to judge his generals.",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one instruction to your team this week with a question that makes them defend their plan.",
+    "meaning": "Lincoln's preferred tool was a stream of pointed questions and suggestions to his generals. It kept him informed, exposed weak plans and forced commanders to justify themselves, while still leaving execution to them.",
+    "text": "Lincoln asked questions more than he gave orders.",
+    "type": "idea"
+   },
+   {
+    "apply": "Visit the front line of your business this week: a site, a customer call or a support queue, and compare it to the reports.",
+    "meaning": "Taking power in late 1917, the elderly French premier toured the trenches constantly. Seeing conditions firsthand let him judge generals and morale directly instead of trusting staff reports alone.",
+    "text": "Clemenceau went to the front to see for himself.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify a decision you've left entirely to specialists that carries strategic stakes, and take ownership of it.",
+    "meaning": "The line 'war is too important to be left to the generals' is widely credited to Clemenceau, though the exact wording and origin are uncertain. It captures his stance: soldiers advise, but elected leaders own the war.",
+    "text": "War too important for generals? Clemenceau, attributed.",
+    "type": "idea"
+   },
+   {
+    "apply": "Where two teams keep colliding on a shared goal, propose one accountable owner and settle it this week.",
+    "meaning": "In the 1918 crisis Clemenceau supported placing Allied armies under one coordinating commander, Ferdinand Foch. Cohen shows how a civilian leader shaped the military structure itself, not just its goals.",
+    "text": "Clemenceau backed unified command under Foch.",
+    "type": "idea"
+   },
+   {
+    "apply": "Send short, specific written follow-ups after key meetings, with owners and dates, and track the replies.",
+    "meaning": "Churchill bombarded his military chiefs with memos, some tagged 'Action This Day.' His generals found him exhausting, yet Cohen argues his prodding often caught weak plans and pushed the war effort forward.",
+    "text": "Churchill's relentless minutes kept his chiefs honest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the person on your team most willing to disagree with you, and ask their view first on your next big call.",
+    "meaning": "Churchill clashed fiercely with his chiefs, especially Alan Brooke, yet kept them in post. The friction was productive: he needed strong-minded soldiers who would push back, and they needed his drive.",
+    "text": "Argue hard, but keep the right advisers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run your own 'seminar': interview five people deep in your organisation about readiness for the biggest risk you see.",
+    "meaning": "In 1947 Ben-Gurion spent months on what he called his 'Seminar,' interviewing commanders and studying the Haganah. He concluded it was built for local skirmishes, not the war with Arab armies he expected, and pushed to transform it.",
+    "text": "Ben-Gurion studied his army before the war came.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for duplicate teams or tools doing the same job, and push to consolidate one of them this quarter.",
+    "meaning": "Ben-Gurion forced rival armed groups into a single Israel Defense Forces in 1948, at real political cost, including the Altalena affair and dissolving the Palmach's separate command. Cohen sees this as decisive civilian leadership.",
+    "text": "One state, one army.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next review, invite blunt disagreement, then state your decision and the reasons clearly so ownership is unambiguous.",
+    "meaning": "Cohen's model is a frank, often uncomfortable dialogue between leaders and soldiers in which both speak openly but authority is unequal: the civilian has the final word. Later failures, he argues, came from too little such questioning, not too much.",
+    "text": "The unequal dialogue: candid, but civilians decide.",
+    "type": "idea"
+   }
+  ],
+  "color": "#20343f",
+  "createdAt": 1796503974435,
+  "library": "history",
+  "order": 355,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Supreme Command",
+  "id": "supreme-command-2026120515"
  }
 ]
