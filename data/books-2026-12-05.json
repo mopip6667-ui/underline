@@ -1443,5 +1443,90 @@
     "apply": "In your next decision memo, state plainly what you're giving up, not just what you gain."
    }
   ]
+ },
+ {
+  "id": "the-ancestors-tale-2026120517",
+  "author": "Richard Dawkins",
+  "cards": [
+   {
+    "apply": "Trace one problem at work backwards from today to its root, step by step, instead of guessing forward from causes.",
+    "meaning": "Modelled on Chaucer's Canterbury Tales, the book starts with humans today and walks back through time. At each step another group of living things joins the march, until all life converges on its single origin.",
+    "text": "Read evolution backwards, like pilgrims walking to a common origin.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a past win, list what you'd conclude if a rival's outcome were the 'ending'. It exposes hindsight bias.",
+    "meaning": "Told forwards, evolution looks like a ladder climbing toward us. Told backwards, any species could be the endpoint, so the story stays honest: we are one twig on a vast bush, not the destination it was aiming for.",
+    "text": "Walking backwards stops us treating humans as evolution's goal.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who you share a 'common ancestor' with on a deal or project: the shared assumption both sides built on.",
+    "meaning": "Dawkins coins 'concestor' for the most recent ancestor shared by two lineages. Our first rendezvous is with chimpanzees and bonobos, whose concestor with us lived roughly six million years ago in Africa.",
+    "text": "Every pair of species shares a 'concestor', a common ancestor.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before treating a group as separate from yours, look for the shared history you have with it. There's usually more than you think.",
+    "meaning": "Because family trees collapse inward as you go back, everyone alive descends from people who lived only thousands of years ago, far more recently than most assume. 'Mitochondrial Eve' is just one lineage, not the only ancestor.",
+    "text": "All living humans share surprisingly recent common ancestors.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one rigid category in your work (e.g. 'value' vs 'growth') and ask what sits on the blurry boundary between them.",
+    "meaning": "Dawkins warns that our habit of sorting the world into neat boxes misleads us. Species, like ages or income bands, are labels drawn on a continuum. Every ancestor belonged to the same species as its parents and its children.",
+    "text": "Beware the 'tyranny of the discontinuous mind'.",
+    "type": "idea"
+   },
+   {
+    "apply": "When change feels sudden, line up the small intermediate steps that led to it. You'll often find a smooth gradient.",
+    "meaning": "In the Salamander's Tale, Ensatina salamanders form a ring around California's Central Valley. Neighbouring populations interbreed, yet the two ends of the ring meet and behave as separate species: time's slow divergence made visible.",
+    "text": "Ring species show evolution's gradual change laid out in space.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask which of your industry's 'costly signals' exist mainly to impress clients rather than to work. Decide if you need them.",
+    "meaning": "The Peacock's Tale shows how choosy mates can drive costly ornaments like tails and songs. A trait that hurts survival can still spread if it wins partners, which is why nature is full of seemingly wasteful display.",
+    "text": "Sexual selection explains extravagant traits survival alone cannot.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at the processes and tools your team built: they are your 'extended phenotype'. Improve one that shapes daily behaviour.",
+    "meaning": "The Beaver's Tale revisits Dawkins's 'extended phenotype': genes are selected for effects outside the body too, such as dams, nests and termite mounds. The lake a beaver creates is shaped by beaver genes as surely as its teeth are.",
+    "text": "A beaver's dam is part of its genes' reach.",
+    "type": "idea"
+   },
+   {
+    "apply": "When forecasting, calibrate your 'clock' on a few hard data points first, then state a range, not a single date.",
+    "meaning": "Mutations accumulate in DNA at roughly steady rates, so differences between species' genes work as a clock. Calibrated against fossils and dating methods like tree rings, it estimates when lineages diverged, with real uncertainty.",
+    "text": "Molecular clocks let us date splits no fossil records.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a market looks odd, check the 'geology' first: regulation, history or infrastructure that split it long ago.",
+    "meaning": "The Elephant Bird's Tale shows how the break-up of Gondwana scattered related creatures across Madagascar, Africa, Australia and South America. Geography isn't a backdrop to evolution; moving landmasses actively shaped it.",
+    "text": "Continental drift explains where animals live today.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a partner whose strength complements your weakness. Some of the biggest leaps come from merging, not competing.",
+    "meaning": "Mitochondria, the power plants of our cells, descend from free-living bacteria engulfed by an ancient host cell. This partnership, championed by Lynn Margulis, was a turning point that made all plants, animals and fungi possible.",
+    "text": "Complex cells began when one microbe moved inside another.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a solution that several unconnected competitors reached on their own. It's likely a strong answer worth adopting.",
+    "meaning": "Closing the book, Dawkins weighs Stephen Jay Gould's view that history is pure contingency. He leans toward convergence: eyes, flight and echolocation evolved many times independently, hinting that some solutions are predictable.",
+    "text": "Rerun life's tape and convergence suggests some outcomes recur.",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3b4a",
+  "createdAt": 1796511201037,
+  "library": "science",
+  "order": 357,
+  "shelf": "life",
+  "source": "hourly",
+  "title": "The Ancestor's Tale"
  }
 ]
