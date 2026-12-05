@@ -1018,5 +1018,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "Margin of Safety"
+ },
+ {
+  "id": "thinking-in-systems-2026120512",
+  "title": "Thinking in Systems",
+  "author": "Donella H. Meadows",
+  "color": "#2b2350",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 352,
+  "source": "hourly",
+  "createdAt": 1796493194380,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A system is elements, interconnections and a purpose",
+    "meaning": "Meadows defines a system as interconnected parts organised to achieve something. The least visible pieces, the connections and the purpose, usually matter most: replace every player and a team is still the same team.",
+    "apply": "Map one process you own: list its parts, then the flows between them, then what it actually optimises for."
+   },
+   {
+    "type": "idea",
+    "text": "Read a system's purpose from its behaviour, not its slogans",
+    "meaning": "A system's real goal shows in what it does, not what it says. A firm that preaches quality but rewards only speed is a speed system, and it will keep behaving like one.",
+    "apply": "Compare your team's stated priority with what actually gets rewarded, and raise the gap in your next one-on-one."
+   },
+   {
+    "type": "idea",
+    "text": "Stocks change slowly; flows set the pace",
+    "meaning": "Stocks are accumulations such as cash, inventory or trust, and they change only through inflows and outflows. Because stocks buffer change, they create lags, which is why fixes take time to show.",
+    "apply": "For one metric you track, write its inflow and outflow separately and ask which one you can actually move."
+   },
+   {
+    "type": "idea",
+    "text": "Balancing loops seek a goal; reinforcing loops snowball",
+    "meaning": "Balancing feedback pushes a stock toward a target, like a thermostat. Reinforcing feedback feeds on itself, like compound interest, producing runaway growth or collapse. Much behaviour comes from these loops competing.",
+    "apply": "Find one reinforcing loop in a business you follow and name the balancing loop that will eventually cap it."
+   },
+   {
+    "type": "idea",
+    "text": "Delayed feedback makes people overcorrect",
+    "meaning": "When information or action arrives late, decision-makers overshoot, as in her car-dealer inventory example. Reacting faster can make swings worse; sometimes the cure is to respond more slowly.",
+    "apply": "Before reacting to this week's numbers, check the lag involved and whether last month's change has even landed."
+   },
+   {
+    "type": "idea",
+    "text": "Healthy systems are resilient, self-organising and hierarchical",
+    "meaning": "Meadows names three traits of systems that work: resilience to bounce back, self-organisation to build new structure, and hierarchy so subsystems serve the whole. Chasing efficiency often erodes resilience unseen.",
+    "apply": "Spot one place your team cut all slack for efficiency and decide whether a buffer is worth restoring."
+   },
+   {
+    "type": "idea",
+    "text": "Structure, not villains, drives recurring problems",
+    "meaning": "Events are the surface; patterns come from structure. Blaming outside shocks or individuals misses that the same structure will produce the same results with new people in the seats.",
+    "apply": "Next time something breaks, ask what structure made it likely before asking who caused it."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the drift to low performance",
+    "meaning": "One of her system traps: goals slide toward recent results, results slip, goals slide again. Her way out is to keep standards absolute and let the best past performance, not the worst, set the target.",
+    "apply": "Check whether a standard you hold has quietly slipped, and reset it to your best recent result rather than your average."
+   },
+   {
+    "type": "idea",
+    "text": "Define the goal badly and the system will deliver it",
+    "meaning": "Systems produce exactly what they are set up to measure, which may not be what anyone wants. Her example is GNP, which counts output rather than welfare. Rule beating follows the letter while defeating the purpose.",
+    "apply": "Take one KPI your team chases and ask how it could be hit while the real outcome gets worse."
+   },
+   {
+    "type": "idea",
+    "text": "Numbers are weak leverage; paradigms are strong",
+    "meaning": "Her ranked list of places to intervene puts parameters like taxes and targets near the bottom, though they get most attention. Stronger levers are feedback loops, information flows, rules, goals and mindsets.",
+    "apply": "On a problem you're stuck on, go up a level: instead of tweaking a number, change who sees what information."
+   },
+   {
+    "type": "quote",
+    "text": "“We can’t control systems or figure them out. But we can dance with them!”",
+    "meaning": "Meadows ends with humility: complex systems surprise even experts. The point is not passivity but engaged learning, watching closely, listening to feedback and adjusting as you go.",
+    "apply": "Treat your next big change as an experiment: write what you expect, set a review date, and adjust when results differ."
+   },
+   {
+    "type": "idea",
+    "text": "Get the beat of a system before you disturb it",
+    "meaning": "Among her systems wisdoms: watch how a system behaves and learn its history before intervening, honour accurate information, and lengthen your time horizon. Data beats theory about what is really happening.",
+    "apply": "Before changing a process, plot its last year of data and see what pattern it already follows."
+   }
+  ]
  }
 ]
