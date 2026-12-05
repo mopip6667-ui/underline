@@ -1528,5 +1528,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "The Ancestor's Tale"
+ },
+ {
+  "id": "the-southwest-airlines-way-2026120518",
+  "author": "Jody Hoffer Gittell",
+  "cards": [
+   {
+    "apply": "List the one capability your best competitor can't buy or copy. Check whether your thesis on that company actually rests on it.",
+    "meaning": "Gittell argues rivals copied Southwest's visible moves, like point-to-point routes and one aircraft type, yet failed to match its results. The hard-to-copy advantage was how employees across functions worked together.",
+    "text": "Southwest's edge is relationships, not low fares alone",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one handoff you rely on each week. Ask the other person what they need from you that you don't currently give.",
+    "meaning": "Her core concept is that coordination runs through relationships. When people share goals, understand each other's jobs, and respect each other, they communicate in ways that keep complex work moving.",
+    "text": "Relational coordination: shared goals, shared knowledge, mutual respect",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a deliverable slips, open with 'how do we fix it' instead of 'whose fault'. Note how the conversation changes.",
+    "meaning": "Strong relationships show up in communication quality. Groups that talk often, early and accurately, and that solve problems rather than assign blame, coordinate far better under time pressure.",
+    "text": "Good communication is frequent, timely, accurate and problem-solving",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the steps in your slowest recurring process. Find where work waits on another person and fix that one handoff.",
+    "meaning": "Turning a plane fast means pilots, gate agents, ramp, fuel, catering and cleaners all act in tight sequence. Gittell's field study of flight departures found relational coordination predicted faster, higher-quality turns.",
+    "text": "The 15-minute turnaround is a coordination feat, not a trick",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one shared metric to your team's tracker that no single person owns. Review it together this week.",
+    "meaning": "Southwest moved away from blaming a single department for each delay and used a 'team delay' category. Broad measures push people to solve problems together instead of defending their own numbers.",
+    "text": "Measure the team, not the function, to stop finger-pointing",
+    "type": "idea"
+   },
+   {
+    "apply": "Share one piece of real context with your team this week that you'd normally keep to yourself.",
+    "meaning": "Leaders who are honest and visibly care about employees earn trust that flows down the organization. Gittell links this trust to people's willingness to coordinate rather than protect turf.",
+    "text": "Lead with credibility and caring from the top",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes alongside someone doing frontline work in your area. Ask what slows them down.",
+    "meaning": "Southwest had more supervisors per frontline worker than rivals did. Those supervisors coached and helped with the work rather than only policing, which built relationships and caught problems early.",
+    "text": "Invest in frontline supervisors with small spans of control",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one teamwork question to your next interview, such as how the candidate handled a peer who dropped the ball.",
+    "meaning": "Southwest screened for teamwork and attitude even in technical roles like pilots and mechanics. Skills can be taught, but a habit of respecting colleagues is harder to build later.",
+    "text": "Hire and train for relational competence, not just skill",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a lingering disagreement with a colleague. Book 20 minutes to walk through each other's constraints, not positions.",
+    "meaning": "Rather than burying cross-functional friction, Southwest brought the parties together to work through it. Handled openly, conflict becomes a way to build shared understanding of each other's jobs.",
+    "text": "Use conflict to build relationships instead of hiding it",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify who links your team to others. Make sure they get context early, not after decisions are made.",
+    "meaning": "Southwest used operations agents who tracked each flight and coordinated across groups. These roles succeed when they have time to build relationships, not just push information around.",
+    "text": "Boundary spanners connect the pieces of complex work",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, do one small task outside your role that unblocks a teammate, and ask them to tell you when to repeat it.",
+    "meaning": "Narrow work rules make people wait for 'their' job. Southwest kept jobs flexible enough that employees could pitch in across roles, which sped work and built respect between groups.",
+    "text": "Flexible job boundaries let people help each other",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company, check its labor relations history. Adversarial unions often signal coordination costs in the numbers.",
+    "meaning": "Southwest was heavily unionized yet kept workable relations with its unions. It also invested in relationships with airports and regulators, extending relational coordination beyond its own walls.",
+    "text": "Treat unions and suppliers as partners, not opponents",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a1f12",
+  "createdAt": 1796514787000,
+  "library": "finance",
+  "order": 358,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "The Southwest Airlines Way"
  }
 ]
