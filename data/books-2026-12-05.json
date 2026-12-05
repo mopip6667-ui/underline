@@ -508,5 +508,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Slow Productivity"
+ },
+ {
+  "id": "the-misbehavior-of-markets-2026120506",
+  "author": "Benoit Mandelbrot & Richard L. Hudson",
+  "cards": [
+   {
+    "apply": "Pick one model you rely on this week and write down its distribution assumption. If it's normal, note where that could break.",
+    "meaning": "Mandelbrot traces standard theory back to Louis Bachelier's 1900 random walk, which assumed price changes follow a normal distribution. Portfolio theory, CAPM and option pricing all inherited that assumption.",
+    "text": "Modern finance was built on the bell curve—and that's the flaw",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull 20 years of daily returns for a stock you cover and count moves beyond 4 standard deviations. Compare with what a normal curve predicts.",
+    "meaning": "In the early 1960s Mandelbrot studied a century of cotton prices and found far more huge moves than a bell curve allows. Big jumps weren't freak exceptions; they were a built-in feature of how prices behave.",
+    "text": "Cotton prices revealed fat tails decades before the crashes",
+    "type": "idea"
+   },
+   {
+    "apply": "When a risk report labels an event a '1-in-10,000-year' loss, ask how many times something similar happened in the last 50 years.",
+    "meaning": "Under Gaussian assumptions, days like the October 1987 crash should essentially never happen in the life of the universe. Yet markets deliver such days repeatedly, which shows the models, not the markets, are wrong.",
+    "text": "Standard models call real crashes nearly impossible",
+    "type": "idea"
+   },
+   {
+    "apply": "Classify your biggest exposures as mild or wild. For the wild ones, size positions by survivability, not by average expected return.",
+    "meaning": "Mild randomness, like human height, averages out quickly; no single observation dominates. Wild randomness, like market returns, lets a few extreme events swamp everything else. Treating wild risk as mild is the core error of finance.",
+    "text": "Randomness comes in two kinds: mild and wild",
+    "type": "idea"
+   },
+   {
+    "apply": "Check any stop-loss or hedge you depend on and ask what happens if the price gaps straight through it overnight.",
+    "meaning": "Markets often gap from one price to another with no trades in between, especially on news. Strategies that assume you can exit smoothly at a chosen price, such as stop-losses or dynamic hedging, can fail exactly when needed.",
+    "text": "Prices leap; they don't glide",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a fund's or stock's return history and see how much of the total came from its ten best and ten worst days.",
+    "meaning": "Mandelbrot named abrupt discontinuities after the biblical flood. A small number of extreme days account for a large share of total market movement, so missing or suffering them changes long-run outcomes dramatically.",
+    "text": "The Noah effect: sudden, flood-like jumps",
+    "type": "idea"
+   },
+   {
+    "apply": "Before assuming a recent trend in a sector has 'no memory', check whether past regimes lasted years rather than weeks.",
+    "meaning": "Named after Joseph's seven fat and seven lean years, this is long-range dependence: what happened long ago still shapes what comes next. Mandelbrot drew on Harold Hurst's study of Nile floods to measure it.",
+    "text": "The Joseph effect: trends and memory persist",
+    "type": "idea"
+   },
+   {
+    "apply": "After a volatile week in your portfolio, plan for more turbulence rather than assuming a quick return to normal.",
+    "meaning": "Big price changes tend to be followed by more big changes, and calm by calm. Risk isn't spread evenly through time, so a quiet stretch says little about the storm that may follow.",
+    "text": "Volatility clusters: turbulence breeds turbulence",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing performance, note how many high-volatility days a period held, not just how many calendar days.",
+    "meaning": "Mandelbrot argued that market time stretches and compresses: in hectic periods months of activity happen in days, in calm ones little happens for weeks. Clock time is a poor measure of how much risk has passed.",
+    "text": "Markets keep their own clock, called trading time",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a short-term chart looks 'unusually' chaotic, compare it with a long-term one and see whether the pattern really differs.",
+    "meaning": "Strip the labels off a daily, weekly or monthly chart and they look alike. This self-similarity lets Mandelbrot describe market roughness with fractal and multifractal models instead of smooth bell curves.",
+    "text": "Price charts are fractal: the same jagged shape at every scale",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your holdings by assuming correlations jump toward one in a crash, and see if the resulting loss is survivable.",
+    "meaning": "Because markets are wild and correlated in crises, assets that seemed independent often fall together. Mandelbrot points to Long-Term Capital Management in 1998, whose models badly underestimated such joint moves.",
+    "text": "Diversification fails just when you need it",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut leverage on any position whose worst plausible day would force you to sell. Survival first, returns second.",
+    "meaning": "Mandelbrot doesn't claim to predict where prices go. His point is that realistic models can estimate how violent markets may be, letting investors hold more cash, use less leverage, and avoid being wiped out.",
+    "text": "Forecast turbulence, not prices",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f4a3a",
+  "createdAt": 1796471584564,
+  "library": "psych",
+  "order": 346,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "The Misbehavior of Markets"
  }
 ]
