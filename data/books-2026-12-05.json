@@ -1188,5 +1188,90 @@
   "shelf": "stoicism",
   "source": "hourly",
   "title": "Lives of the Stoics"
+ },
+ {
+  "id": "lords-of-the-horizons-2026120514",
+  "author": "Jason Goodwin",
+  "cards": [
+   {
+    "apply": "List the partners or teams you could bring into a project instead of competing with. Invite one of them in this week.",
+    "meaning": "Goodwin opens around 1300 with Osman, one of many Turkish warlords on the Byzantine frontier in Anatolia. His family outlasted its rivals by absorbing fighters, Christians and townspeople rather than simply raiding them, and their state grew for three centuries.",
+    "text": "From a frontier band, Osman's heirs built a world empire",
+    "type": "idea"
+   },
+   {
+    "apply": "When you take over a team or acquire a business, keep what already works locally. Change only what blocks the goal.",
+    "meaning": "The Ottomans let Christian and Jewish communities keep their faith, courts and leaders in exchange for taxes and loyalty, a system later called the millet. Ruling through local institutions made a vast, mixed empire cheaper to hold and slower to revolt.",
+    "text": "Conquered peoples were run through their own communities",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how your firm promotes. Is it by ability or by connections? Back one capable person this week who lacks a sponsor.",
+    "meaning": "Christian boys from the Balkans were levied, converted and trained as Janissary soldiers or palace administrators. Cut off from family and owing everything to the sultan, they rose on merit, and some became grand viziers.",
+    "text": "The devshirme turned outsiders into the empire's elite",
+    "type": "idea"
+   },
+   {
+    "apply": "Facing a blocked route on a deal or project, ask what would get around the obstacle rather than through it. Sketch one such route.",
+    "meaning": "Mehmed II, about 21, besieged the Byzantine capital with huge cannon and famously had ships hauled overland into the Golden Horn to get around the harbour chain. Its capture ended the Byzantine Empire and gave the Ottomans their capital.",
+    "text": "Constantinople fell in 1453 to cannon, ships and nerve",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the asset that would most change your position, not just add to it. Spend an hour this week studying how to get it.",
+    "meaning": "In 1516 and 1517 Selim defeated the Mamluks, taking Syria, Egypt and the holy cities of Mecca and Medina. The Ottomans now ruled the heart of the Arab world, and later sultans claimed the title of caliph.",
+    "text": "Selim I doubled the empire by conquering Egypt and Syria",
+    "type": "idea"
+   },
+   {
+    "apply": "Peaks are when to build institutions, not just win. Write down one process that would keep your team strong after you leave.",
+    "meaning": "Suleiman the Magnificent (1520 to 1566) took Belgrade, Rhodes and much of Hungary and reached Vienna in 1529. At home he was known as the Lawgiver, and the architect Sinan built the mosques that still define Istanbul's skyline.",
+    "text": "Suleiman's reign was the empire at its height",
+    "type": "idea"
+   },
+   {
+    "apply": "Check where your growth plan outruns its supply chain, staff or cash. Fix the weakest link before adding scope.",
+    "meaning": "Suleiman's siege failed as supply lines stretched across the Balkans and winter came on. Campaigns that started from Istanbul each spring could only travel so far before the season ended, a hard limit on expansion.",
+    "text": "Vienna in 1529 marked the edge of reach",
+    "type": "idea"
+   },
+   {
+    "apply": "After a setback, measure what actually changed in your position, not how it felt. Replace the lost piece first.",
+    "meaning": "In 1571 a Holy League fleet destroyed the Ottoman navy at Lepanto. Within about a year the Ottomans rebuilt it, and they kept Cyprus, taken just before. Europe celebrated, but the balance shifted less than it hoped.",
+    "text": "Lepanto was a defeat the empire quickly absorbed",
+    "type": "idea"
+   },
+   {
+    "apply": "Make sure your successors get real responsibility now. Hand one decision you would normally make to a junior colleague.",
+    "meaning": "After Suleiman, sultans rarely led armies, and from the 1600s princes were confined in the palace rather than trained in provinces. Power passed to mothers, viziers and court factions, leaving rulers with little experience of the world.",
+    "text": "The palace and harem became the centre of power",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot a group in your organisation defending a privilege that no longer serves the goal. Raise it with one decision-maker.",
+    "meaning": "Once allowed to marry, trade and pass on places, the Janissaries became a hereditary lobby that toppled sultans and blocked military reform. Mahmud II finally destroyed the corps in 1826, an event Ottomans called the Auspicious Incident.",
+    "text": "The Janissaries went from elite force to vested interest",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't wait for a crisis to reform. Pick one outdated system you rely on and schedule its replacement this quarter.",
+    "meaning": "The Tanzimat reforms from 1839 modernised law, schools and the army, but debts mounted and Balkan peoples broke away. Europe began calling the empire the sick man of Europe, a phrase linked to Tsar Nicholas I.",
+    "text": "Late reform raced against European power and nationalism",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge institutions by how long they lasted, not just how they ended. Note what made a long-lived firm you admire endure.",
+    "meaning": "Defeat in 1918 led to occupation and partition, and the sultanate was abolished in 1922 as Mustafa Kemal built the Turkish Republic. Goodwin presents the empire less as a story of decline than as one of remarkable endurance.",
+    "text": "Six centuries of empire ended with the First World War",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1a3a",
+  "createdAt": 1796500397386,
+  "library": "history",
+  "order": 354,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Lords of the Horizons"
  }
 ]
