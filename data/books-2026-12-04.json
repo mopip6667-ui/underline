@@ -1953,5 +1953,90 @@
     "apply": "Each evening this week, jot one line: Highlight done? Focus 1–5? Which tactic helped? Review it on Friday."
    }
   ]
+ },
+ {
+  "id": "the-partnership-2026120423",
+  "title": "The Partnership",
+  "author": "Charles D. Ellis",
+  "color": "#14284a",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 339,
+  "source": "hourly",
+  "createdAt": 1796446375323,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Goldman began as one man buying IOUs on foot",
+    "meaning": "Marcus Goldman started in 1869 buying merchants' short-term promissory notes in lower Manhattan and reselling them to banks. Ellis shows the firm's DNA, a thin-margin, relationship-driven trade, was set long before it became a giant.",
+    "apply": "List the unglamorous core service your business or portfolio company really earns money on, and protect it before chasing new lines."
+   },
+   {
+    "type": "idea",
+    "text": "The 1929 trust fiasco nearly destroyed the firm's name",
+    "meaning": "The Goldman Sachs Trading Corporation, a leveraged investment trust launched in late 1928, collapsed after the crash and wiped out investors. The reputational damage haunted the partnership for years.",
+    "apply": "Before you launch a levered product or deal, write down who loses if it goes wrong and whether your reputation can survive that."
+   },
+   {
+    "type": "idea",
+    "text": "Sidney Weinberg rebuilt trust one boardroom at a time",
+    "meaning": "After the crash, Weinberg restored the firm by becoming a trusted adviser to CEOs, sitting on many corporate boards. His personal relationships made Goldman a fixture in American industry.",
+    "apply": "Pick two senior people in your network and offer them something useful this week with no ask attached."
+   },
+   {
+    "type": "idea",
+    "text": "The Ford IPO showed what patient advice can win",
+    "meaning": "Weinberg spent years advising on the 1956 public offering of Ford stock held by the Ford Foundation, then the largest IPO in history. The mandate came from deep trust, not a pitch.",
+    "apply": "For one key client or stakeholder, ask what problem they'll face in a year and start helping on it now."
+   },
+   {
+    "type": "idea",
+    "text": "Gus Levy bet the firm's capital on block trading",
+    "meaning": "Levy built Goldman into a leader in buying large blocks of stock from institutions, taking risk on the firm's own books. It turned trading into a core strength alongside banking.",
+    "apply": "Identify where you could take a measured, sized risk that competitors avoid, and define your loss limit first."
+   },
+   {
+    "type": "idea",
+    "text": "Be long-term greedy, not short-term greedy",
+    "meaning": "Levy's phrase captured the firm's ethos: forgo a quick profit if it damages a relationship worth far more over decades. It framed client trust as an investment with compounding returns.",
+    "apply": "Next time you're tempted by a one-off gain that strains a relationship, estimate the relationship's ten-year value instead."
+   },
+   {
+    "type": "quote",
+    "text": "Our clients' interests always come first.",
+    "meaning": "The first of the business principles John Whitehead wrote down in the 1970s. Ellis presents the principles as the glue that turned a loose partnership into a shared culture.",
+    "apply": "Write your team's top three operating principles on one page and share them; unwritten values drift."
+   },
+   {
+    "type": "idea",
+    "text": "Penn Central's collapse put every partner's wealth at risk",
+    "meaning": "Goldman had sold Penn Central commercial paper before the railroad's 1970 bankruptcy, and investor lawsuits threatened partners' capital. The firm survived, but it learned how unlimited liability concentrates the mind.",
+    "apply": "Re-check the credit of anything you recommend or hold that 'everyone knows' is safe; ask what happens if it defaults."
+   },
+   {
+    "type": "idea",
+    "text": "Partners with their own money at risk behave differently",
+    "meaning": "As a private partnership, Goldman's leaders had most of their wealth in the firm. Ellis argues this made them cautious, collegial and focused on the long run.",
+    "apply": "Look at an investment's management: how much of their own net worth is in it? Weigh that before you buy."
+   },
+   {
+    "type": "idea",
+    "text": "Teamwork over stars was a deliberate culture, not luck",
+    "meaning": "The firm discouraged the word 'I', promoted collaboration and judged people partly on how they helped others. Ellis credits this culture with attracting and keeping top talent.",
+    "apply": "In your next review or update, credit the specific teammates who moved the work forward."
+   },
+   {
+    "type": "idea",
+    "text": "The 1994 bond rout tested the partnership to breaking",
+    "meaning": "Heavy trading losses in 1994 prompted a wave of partner departures that pulled capital out of the firm. The crisis exposed how fragile partnership capital could be under stress.",
+    "apply": "Stress-test one position or plan for a bad year: what if your funding or key people left at once?"
+   },
+   {
+    "type": "idea",
+    "text": "Going public in 1999 traded control for permanent capital",
+    "meaning": "After long debate, Goldman listed its shares in 1999 to secure capital that partners couldn't withdraw. Ellis weighs what was gained in scale against what the old partnership culture risked losing.",
+    "apply": "When raising outside capital, list which cultural habits it could erode and how you'll protect them."
+   }
+  ]
  }
 ]
