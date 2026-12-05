@@ -848,5 +848,90 @@
     "apply": "If you lead people, share one hard number with your team this week, along with the plan for dealing with it."
    }
   ]
+ },
+ {
+  "id": "understanding-michael-porter-2026120510",
+  "title": "Understanding Michael Porter",
+  "author": "Joan Magretta",
+  "color": "#1d2f4d",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 350,
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Competing to be the best is a race nobody wins",
+    "meaning": "Magretta opens with Porter's core warning: if every rival chases the same 'best' product, competition becomes a zero-sum fight where prices and margins erode. Strategy means competing to be unique, serving different needs in a different way.",
+    "apply": "List three ways your offering differs from your closest rival's. If you can't name any, that's the gap to work on this week."
+   },
+   {
+    "type": "idea",
+    "text": "Profitability, not market share, is the true goal",
+    "meaning": "Porter judges success by sustained return on invested capital. Size and share can be bought with low prices and heavy spending, yet still destroy value. Superior returns are the evidence that a strategy actually works.",
+    "apply": "For a company you follow, compare its ROIC with its revenue growth over five years. Ask whether growth created value or just consumed capital."
+   },
+   {
+    "type": "idea",
+    "text": "Five forces set an industry's profit potential",
+    "meaning": "Rivalry, buyer power, supplier power, threat of substitutes and threat of new entrants together decide how much value an industry's firms keep. This explains why airlines struggle while some software or spirits businesses earn high returns for decades.",
+    "apply": "Score one industry you cover on each of the five forces, 1 to 5. Flag the single strongest force squeezing its margins."
+   },
+   {
+    "type": "idea",
+    "text": "Industry structure matters more than growth or hype",
+    "meaning": "Magretta stresses Porter's point that a fast-growing industry is not automatically attractive. Growth can draw entrants and strengthen buyers. Fashionable factors like technology or government policy matter only through how they shift the five forces.",
+    "apply": "Next time someone pitches a 'high-growth market', ask which of the five forces that growth will weaken or strengthen."
+   },
+   {
+    "type": "idea",
+    "text": "Competitive advantage shows up as relative price or relative cost",
+    "meaning": "A real advantage means you can charge more than rivals, operate at lower cost, or both. Every claim of advantage must eventually trace back to one of these two numbers on the income statement, or it isn't an advantage.",
+    "apply": "Take a company's claimed moat and find it in the numbers: is it a price premium, a cost edge, or neither?"
+   },
+   {
+    "type": "idea",
+    "text": "The value chain is where advantage is actually built",
+    "meaning": "A company is a chain of activities: designing, sourcing, making, selling, servicing. Price and cost differences come from performing these activities differently from rivals. Breaking a business into its activities shows where an edge really lives.",
+    "apply": "Map your team's work as a chain of five to eight activities. Mark which ones you do differently from competitors, not just better."
+   },
+   {
+    "type": "idea",
+    "text": "Operational effectiveness is not strategy",
+    "meaning": "Doing the same things better—best practices, lean, benchmarking—is necessary but easily copied, so gains get competed away. Strategy means choosing different activities or performing them in a different way to deliver a distinct value.",
+    "apply": "Sort your current initiatives into 'doing things better' and 'doing different things'. Make sure the second list isn't empty."
+   },
+   {
+    "type": "idea",
+    "text": "A strategy starts with a distinctive value proposition",
+    "meaning": "Magretta frames the value proposition around three choices: which customers to serve, which needs to meet, and at what relative price. The answer should differ from rivals' answers, and the value chain must then be tailored to deliver it.",
+    "apply": "Write one sentence naming your target customer, the need you meet and your relative price. Test it against a competitor's version."
+   },
+   {
+    "type": "idea",
+    "text": "Trade-offs are what make a strategy hard to copy",
+    "meaning": "A trade-off is a choice where more of one thing means less of another, like Southwest's no-frills model, which can't coexist with full service. Trade-offs force choices, protect a position from imitators and stop a company from trying to serve everyone.",
+    "apply": "Name one customer request you will deliberately say no to because it conflicts with your positioning. Explain why to your team."
+   },
+   {
+    "type": "idea",
+    "text": "Fit makes the activities reinforce each other",
+    "meaning": "Strong strategies link activities so each makes the others more valuable. A rival can copy one practice, but copying a whole interlocking system is far harder. Fit raises both competitive advantage and its sustainability.",
+    "apply": "Pick two activities in your business and ask how each could make the other work better. Look for one link you can tighten."
+   },
+   {
+    "type": "idea",
+    "text": "Continuity of direction lets a strategy compound",
+    "meaning": "Porter argues strategies need years to deepen trade-offs and fit, and frequent repositioning wipes that out. Continuity doesn't mean standing still: companies should keep improving execution while holding a stable core position.",
+    "apply": "Look at the last three strategic shifts you've seen at work. Ask which were genuine responses to change and which were drift."
+   },
+   {
+    "type": "idea",
+    "text": "Five tests tell you whether a strategy is good",
+    "meaning": "Magretta closes with Porter's checklist: a distinctive value proposition, a tailored value chain, trade-offs different from rivals, fit across the chain, and continuity over time. A plan that fails these tests is a goal or an aspiration, not a strategy.",
+    "apply": "Run your company's or a portfolio holding's strategy through all five tests and note which one is weakest."
+   }
+  ],
+  "createdAt": 1796485986134
  }
 ]
