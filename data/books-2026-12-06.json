@@ -848,5 +848,90 @@
     "apply": "For five nights, write three lines: one thing done well, one done badly, one to change tomorrow."
    }
   ]
+ },
+ {
+  "id": "becoming-trader-joe-2026120610",
+  "author": "Joe Coulombe",
+  "cards": [
+   {
+    "apply": "Name the competitor that could beat you at your current game. Write one way you could change the game instead of playing it harder.",
+    "meaning": "Joe Coulombe was running Pronto Markets, a small convenience chain, when 7-Eleven began expanding into California. Rather than fight a bigger rival on its own terms, he rebuilt the concept, opening the first Trader Joe's in Pasadena in 1967.",
+    "text": "A big threat can be the push to reinvent",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a two-line description of your ideal client or reader. Test this week's main deliverable against it and cut whatever doesn't serve them.",
+    "meaning": "Coulombe aimed at the 'overeducated and underpaid': teachers, academics and curious readers with sophisticated tastes and modest budgets. That one picture guided product choices, store tone and pricing for decades.",
+    "text": "Pick a customer so precisely you can picture them",
+    "type": "idea"
+   },
+   {
+    "apply": "List one trend in your sector that incumbents dismiss as niche. Note which companies would win if it went mainstream.",
+    "meaning": "He saw that cheap jet travel and rising education were giving ordinary Americans a taste for foreign food and wine. Supermarkets were built for the mass market; he built for where tastes were heading.",
+    "text": "Ride the shift in tastes before rivals notice",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one dry thing you send regularly, like a report or update, and give it a consistent voice or format people will recognise.",
+    "meaning": "The South Seas trading-post theme, Hawaiian shirts and crew titles like 'captain' and 'mate' made a small grocer memorable. Personality gave customers a reason to come back that price alone could not.",
+    "text": "Give the store a story, not just shelves",
+    "type": "idea"
+   },
+   {
+    "apply": "When you next scope a hire or contractor, price the cost of turnover and mistakes, not just the hourly rate.",
+    "meaning": "Coulombe wanted full-time crew to earn a solid middle-class living, well above typical grocery pay. In return he could hire better people, keep them longer and rely on their judgement in the store.",
+    "text": "Pay people well and expect a lot in return",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your watchlist, product line or project list. Cut the bottom fifth that gets attention but never earns it.",
+    "meaning": "Instead of tens of thousands of items, Trader Joe's stocked a far narrower range and dropped what didn't earn its space. Fewer products meant better buying, faster turnover and less waste.",
+    "text": "Carry fewer products and know each one",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one area where you're merely competent and either commit to excelling at it or hand it off this month.",
+    "meaning": "Coulombe would only carry a product category when the store could offer something clearly better on quality or value. Being average at many things was the supermarket's game, not his.",
+    "text": "If you can't be outstanding at it, don't sell it",
+    "type": "idea"
+   },
+   {
+    "apply": "When screening a retailer, compare sales per square foot and inventory turns against peers before looking at headline growth.",
+    "meaning": "He liked goods such as wine, nuts, cheese and dried fruit that packed a lot of value into a small footprint. Shelf space is a small store's scarcest asset, so each square foot had to earn its keep.",
+    "text": "Favour products with high value in little space",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next consumer-company analysis, check what share of sales is private label and how that has moved margins.",
+    "meaning": "Trader Joe's increasingly sold products under its own name, often sourced directly from producers. Private label let it control quality and margin and gave shoppers things they couldn't price-check elsewhere.",
+    "text": "Own the label and you own the relationship",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one generic pitch or update with a short note that teaches the reader something useful about the subject.",
+    "meaning": "Rather than standard grocery advertising, the chain mailed the Fearless Flyer, a witty newsletter that explained products and their backstories. It built trust and loyalty at a fraction of the cost of mass media.",
+    "text": "Skip the ads; write something people want to read",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how you price or negotiate. Is there a simpler, fixed offer that would save both sides time?",
+    "meaning": "Coulombe avoided the coupon-and-sale cycle of big grocers in favour of steady, low prices. Customers didn't need to time their trips, and the store avoided the costs and gimmicks of promotions.",
+    "text": "Simple, honest pricing beats constant promotions",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down who would run your key work if you stepped away tomorrow, and spend an hour this week preparing them.",
+    "meaning": "In 1979 Coulombe sold the company to the Albrecht family behind Aldi Nord, then stayed on as CEO for years. He kept the culture intact while securing his own future on his terms.",
+    "text": "Plan your exit while you are still in charge",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a2a5a",
+  "createdAt": 1796572384316,
+  "library": "finance",
+  "order": 374,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "Becoming Trader Joe"
  }
 ]
