@@ -1358,5 +1358,90 @@
     "apply": "Rank your holdings by conviction. Consider trimming the bottom third and adding to the top, then commit to reviewing quarterly, not daily."
    }
   ]
+ },
+ {
+  "id": "entangled-life-2026120616",
+  "title": "Entangled Life",
+  "author": "Merlin Sheldrake",
+  "color": "#4f2a14",
+  "library": "science",
+  "shelf": "life",
+  "order": 380,
+  "source": "hourly",
+  "createdAt": 1796593982994,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most of a fungus is hidden underground as mycelium",
+    "meaning": "Mushrooms are only fruiting bodies. The real organism is mycelium, a branching web of thread-like hyphae that runs through soil, wood and living bodies. Sheldrake asks us to picture fungi as networks, not objects.",
+    "apply": "Look at one project you judge by its visible output. Map the hidden work and relationships underneath that actually keep it alive."
+   },
+   {
+    "type": "idea",
+    "text": "We know shockingly little about the fungal kingdom",
+    "meaning": "Estimates put fungal species at roughly 2.2 to 3.8 million, and only a small share, around 6 percent, have been described. A huge part of life on Earth is still unmapped.",
+    "apply": "Write down one area of your field where you assume the map is complete. Spend 30 minutes finding what is still unknown or unmeasured."
+   },
+   {
+    "type": "idea",
+    "text": "Networks can solve problems without a brain",
+    "meaning": "Hyphae grow at their tips, explore, and reroute resources toward food, so mycelium behaves like a decentralised problem-solver. Sheldrake also covers slime moulds (not true fungi) that found efficient routes mimicking Tokyo's rail map.",
+    "apply": "Give a team a clear goal and let them try several small routes at once, then push resources toward whichever path shows traction."
+   },
+   {
+    "type": "idea",
+    "text": "Lichens show that individuals are really partnerships",
+    "meaning": "A lichen is a fungus living with algae or bacteria, a 19th-century idea that scandalised biologists. Lichens even survived exposure to open space. Sheldrake uses them to argue that we are all ecosystems, not lone selves.",
+    "apply": "List the partners your results quietly depend on. Thank one of them this week and ask what would make the partnership stronger."
+   },
+   {
+    "type": "idea",
+    "text": "Fungi talk in chemistry, and truffles are scent signals",
+    "meaning": "Truffles grow underground, so they cannot rely on wind. They release a potent aroma that draws animals to dig them up and spread their spores. Fungi live in a world of chemical messages.",
+    "apply": "Ask whether your best work is buried where no one finds it. Give it a clear signal: a summary, a demo or a one-line pitch."
+   },
+   {
+    "type": "idea",
+    "text": "A fungus can hijack an ant's behaviour",
+    "meaning": "The 'zombie ant' fungus Ophiocordyceps steers infected ants to climb and clamp onto a leaf at the right height, then grows a stalk from the body to rain spores. It shows how far a fungus can reach into another creature.",
+    "apply": "Notice an incentive that quietly steers your behaviour, like notifications or a metric. Decide whether you still choose it or should reset it."
+   },
+   {
+    "type": "idea",
+    "text": "Psilocybin mushrooms reshape how minds work",
+    "meaning": "Some fungi make compounds like psilocybin that alter perception. Sheldrake describes research into their effects on the brain and on conditions like depression, and asks why fungi would make such chemicals at all.",
+    "apply": "Pick one belief about your work you have never questioned. Argue the opposite for ten minutes and note anything that survives."
+   },
+   {
+    "type": "idea",
+    "text": "Plants conquered land by partnering with fungi",
+    "meaning": "Mycorrhizal fungi live in and around the roots of most plants, trading minerals and water for sugars. This alliance likely helped early plants move onto dry land hundreds of millions of years ago.",
+    "apply": "Find a partner whose strength fills your gap, the way fungi bring nutrients plants can't reach. Propose one concrete trade of value."
+   },
+   {
+    "type": "idea",
+    "text": "The 'wood wide web' is real but easily overhyped",
+    "meaning": "Fungal networks can link plants and move carbon, water and signals between them. Sheldrake explores the excitement and the disputes, and warns against framing forests purely as caring families or markets.",
+    "apply": "When a tidy story explains your data, write down the strongest counter-explanation before you present it to anyone."
+   },
+   {
+    "type": "idea",
+    "text": "Yeast gave us bread, beer and modern biotech",
+    "meaning": "Yeasts are single-celled fungi, and fermentation has shaped human diets and societies for thousands of years. Today engineered yeast also brews medicines like insulin. A tiny fungus became one of our oldest collaborators.",
+    "apply": "Identify a small, boring tool your business relies on daily. Ask what new product or saving it could unlock if used more boldly."
+   },
+   {
+    "type": "idea",
+    "text": "Fungi can digest pollution and grow new materials",
+    "meaning": "Fungi evolved to break down tough substances like lignin in wood. 'Radical mycologists' and companies now use them to clean up some pollutants and to grow packaging, building materials and leather-like products.",
+    "apply": "Look at a waste stream in your work, like unused data or idle space, and brainstorm one way to turn it into an input."
+   },
+   {
+    "type": "idea",
+    "text": "Sheldrake ends by feeding his book to a fungus",
+    "meaning": "In the epilogue he grows oyster mushrooms on a copy of his own book and eats them. It is a playful image of the book's theme: fungi decompose and remake the world, and we are tangled up in the process.",
+    "apply": "Recycle one old piece of your own work this week: turn a past report, deck or note into raw material for something new."
+   }
+  ]
  }
 ]
