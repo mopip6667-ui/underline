@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cardo&family=Manrope:wght@500;700;800&family=Montserrat:wght@500&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b0c0f;--sheet:#1a1c21;--sink:#eceef2;--muted:#a3a8b3;--line:#30333b;--soft:#24272e;--hl:#ffd23f;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root{--sheet:#ffffff;--sink:#14161a;--muted:#5a5f69;--line:#dfe2e8;--soft:#f0f2f5}}
@@ -205,9 +205,35 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--hl);outline-offset:
 .reel{contain:strict}.reel.act,.reel[data-d]{content-visibility:visible}
 .reel.act .bg,.reel.act .blob{will-change:transform}
 .feed,.rfeed{-webkit-overflow-scrolling:touch}
+
+#intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#06130D url(icons/splash-bg.jpg) center/cover no-repeat;transition:opacity .7s ease;cursor:pointer}
+#intro.out{opacity:0;pointer-events:none}
+#intro .in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px;animation:introUp 1.1s ease both}
+#intro svg{width:min(34vw,170px);height:auto;margin-bottom:5vh}
+#intro .word{font:400 min(13vw,64px)/1 Cardo,Georgia,serif;letter-spacing:.28em;margin-right:-.28em;background:linear-gradient(135deg,#8C6A3C,#E9CF98 35%,#8C6A3C 55%,#F3DFB0 78%,#8C6A3C);-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro .tag{margin-top:2.6vh;font:500 min(3.4vw,15px)/1.4 Montserrat,Manrope,sans-serif;letter-spacing:.18em;color:#E3B576;animation:introFade 1s .6s ease both}
+@keyframes introUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes introFade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#intro .in,#intro .tag{animation:none}#intro{transition:none}}
 </style>
 </head>
 <body>
+<div id="intro" role="img" aria-label="Eerah. She reads so you don't have to.">
+  <div class="in">
+    <svg viewBox="-160 -180 320 340" aria-hidden="true"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8C6A3C"/><stop offset=".35" stop-color="#E9CF98"/><stop offset=".55" stop-color="#8C6A3C"/><stop offset=".78" stop-color="#F3DFB0"/><stop offset="1" stop-color="#8C6A3C"/></linearGradient></defs><g id="profile" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-10,-170 C40,-175 70,-140 72,-100 C73,-80 70,-68 76,-58 L92,-34 C95,-29 92,-25 86,-24 L80,-23 C82,-17 82,-13 78,-10 C82,-6 82,-1 78,3 C84,12 82,24 70,28 C60,31 48,32 44,40 L40,90 C38,110 30,130 10,150"/>
+    <path d="M-10,-170 C-70,-168 -110,-120 -105,-60 C-100,-10 -80,30 -100,80 C-112,110 -140,130 -150,160 C-110,140 -70,130 -50,95 C-35,70 -40,40 -30,10 C-20,-20 -30,-60 -10,-90 C5,-115 30,-125 52,-118"/>
+    <path d="M58,-6 C64,-4 70,-5 74,-8"/>
+  </g></svg>
+    <div class="word">EERAH</div>
+    <div class="tag">SHE READS SO YOU DON&#8217;T HAVE TO</div>
+  </div>
+</div>
+<script>
+(function(){var el=document.getElementById('intro'),done=false;
+function hide(){if(done)return;done=true;el.classList.add('out');setTimeout(function(){el.remove()},800)}
+setTimeout(hide,3500);el.addEventListener('click',hide);})();
+</script>
 <div class="app">
   <header class="top">
     <div class="bar">
@@ -274,6 +300,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--hl);outline-offset:
   <div class="rscroll" id="rScroll"><article class="rbody" id="rBody"></article></div>
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
