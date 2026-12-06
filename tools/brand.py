@@ -1,51 +1,47 @@
-"""Draw Eerah's icon, splash and store artwork from brand/eera-face.svg (needs rsvg-convert + Pillow)."""
+"""Draw Eerah's icon, splash and store artwork from brand/eerah-profile.svg (needs rsvg-convert + Pillow).
+Brand: gold line-art profile on emerald. Fonts: Cardo (wordmark), Montserrat (tagline); falls back to DejaVu."""
 import io, re, subprocess
-from PIL import Image, ImageDraw, ImageFont
-BURGUNDY, NAVY, IVORY, GOLD, DARK = '#6b1f33', (19, 36, 46), (245, 239, 226), (232, 184, 74), (11, 12, 15)
-SERIF = '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf'
-SERIF_B = '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
-SANS = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
-FACE = re.search(r'<g id="eera">.*</g>', open('brand/eera-face.svg').read(), re.S).group(0)
-TAG = "She reads so you don't have to."
+from PIL import Image
+EMERALD_IN, EMERALD_OUT = '#1D4A3E', '#06140F'
+GOLD = '<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8C6A3C"/><stop offset=".35" stop-color="#E9CF98"/><stop offset=".55" stop-color="#8C6A3C"/><stop offset=".78" stop-color="#F3DFB0"/><stop offset="1" stop-color="#8C6A3C"/></linearGradient>'
+BG = f'<radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="{EMERALD_IN}"/><stop offset="1" stop-color="{EMERALD_OUT}"/></radialGradient>'
+PROFILE = re.search(r'<g id="profile".*?</g>', open('brand/eerah-profile.svg').read(), re.S).group(0)
+TAG = "SHE READS SO YOU DON&#8217;T HAVE TO"
 
-def svg(n, scale=1.0, bg=BURGUNDY, dy=0):
-    s = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="{n}" height="{n}">
-    {'<rect width="1024" height="1024" fill="%s"/>' % bg if bg else ''}
-    <g transform="translate({512 - 512 * scale} {512 - 512 * scale + dy}) scale({scale})">{FACE}</g></svg>'''
-    png = subprocess.run(['rsvg-convert', '-w', str(n), '-h', str(n)], input=s.encode(), capture_output=True, check=True).stdout
+def render(w, h, body, bg=True):
+    s = f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><defs>{GOLD}{BG}</defs>' \
+        + (f'<rect width="{w}" height="{h}" fill="url(#bg)"/>' if bg else '') + body + '</svg>'
+    png = subprocess.run(['rsvg-convert', '-w', str(w), '-h', str(h)], input=s.encode(), capture_output=True, check=True).stdout
     return Image.open(io.BytesIO(png)).convert('RGBA')
 
-def icon(n, safe=1.0):
-    return svg(n, 1.22 * safe, dy=-28 * safe).convert('RGB')   # zoomed so the face reads at home-screen size; blazer runs off the bottom
+def mark(x, y, s, w=6):   # profile centred at (x, y); s=1 is about 340 units tall
+    return f'<g transform="translate({x} {y + 10 * s}) scale({s})" stroke-width="{w}">{PROFILE.replace(chr(34)+"6"+chr(34), chr(34)+str(w)+chr(34))}</g>'
+
+def text(x, y, t, font, size, fill, ls=0, weight='normal', anchor='middle'):
+    return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{font}, DejaVu Serif" font-weight="{weight}" font-size="{size}" letter-spacing="{ls}" fill="{fill}">{t}</text>'
+
+def icon(n, scale=2.15):   # no text: the profile alone reads at home-screen size
+    return render(n, n, mark(n / 2 + 0.02 * n, n / 2, scale * n / 1024, 6)).convert('RGB')
 
 def splash(n):
-    im = Image.new('RGB', (n, n), DARK); face = svg(int(n * 0.30), 1.0)
-    m = Image.new('L', face.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, *face.size), radius=face.size[0] // 4.5, fill=255)
-    im.paste(face, ((n - face.size[0]) // 2, int(n * 0.26)), m)
-    d = ImageDraw.Draw(im); f = ImageFont.truetype(SERIF_B, int(n * 0.05)); t = ImageFont.truetype(SANS, int(n * 0.016))
-    y = int(n * 0.26) + face.size[1] + int(n * 0.03)
-    d.text((n / 2, y), 'Eerah', font=f, fill=IVORY, anchor='mt')
-    d.text((n / 2, y + int(n * 0.075)), TAG, font=t, fill=(200, 196, 188), anchor='mt')
-    return im
+    c = n / 2
+    return render(n, n, mark(c, c - 0.12 * n, 0.95 * n / 1080, 5)
+                  + text(c + 0.012 * n, c + 0.15 * n, 'EERAH', 'Cardo', 0.11 * n, 'url(#gold)', 0.025 * n)
+                  + text(c, c + 0.22 * n, TAG, 'Montserrat', 0.022 * n, '#DCCAA6', 0.004 * n)).convert('RGB')
 
 def feature():
-    im = Image.new('RGB', (1024, 500), DARK); d = ImageDraw.Draw(im)
-    face = svg(380, 1.0); m = Image.new('L', face.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 380, 380), radius=84, fill=255)
-    im.paste(face, (600, 60), m)
-    fb = ImageFont.truetype(SERIF_B, 110); d.text((60, 130), 'Eerah', font=fb, fill=IVORY)
-    d.rounded_rectangle((62, 262, d.textbbox((60, 130), 'Eerah', font=fb)[2], 272), radius=4, fill=GOLD)
-    s = ImageFont.truetype(SANS, 30)
-    d.text((62, 300), TAG, font=s, fill=(225, 228, 234))
-    d.text((62, 344), 'Big ideas from great books, one swipe at a time.', font=ImageFont.truetype(SANS, 21), fill=(170, 174, 182))
-    return im
+    return render(1024, 500, mark(240, 250, 0.82, 5)
+                  + text(470, 240, 'EERAH', 'Cardo', 104, 'url(#gold)', 22, anchor='start')
+                  + text(474, 300, TAG, 'Montserrat', 21, '#DCCAA6', 4, anchor='start')
+                  + text(474, 345, 'Big ideas from great books, one swipe at a time.', 'Montserrat', 19, '#9FB3A8', 0, anchor='start')).convert('RGB')
 
 if __name__ == '__main__':
     icon(1024).save('assets/icon-only.png')
-    svg(1024, 0.62, bg=None).save('assets/icon-foreground.png')      # Android adaptive icon: keep inside the safe circle
-    Image.new('RGB', (1024, 1024), BURGUNDY).save('assets/icon-background.png')
+    render(1024, 1024, mark(522, 512, 1.35, 6), bg=False).save('assets/icon-foreground.png')   # Android adaptive: inside the safe circle
+    render(1024, 1024, '').convert('RGB').save('assets/icon-background.png')
     splash(2732).save('assets/splash.png'); splash(2732).save('assets/splash-dark.png')
     icon(1024).save('store/app-store-icon-1024.png'); icon(512).save('store/play-icon-512.png')
     feature().save('store/play-feature-graphic-1024x500.png')
     icon(180).save('icons/apple-touch-icon.png'); icon(192).save('icons/icon-192.png'); icon(512).save('icons/icon-512.png')
-    svg(512, 0.78).convert('RGB').save('icons/maskable-512.png')
+    icon(512, 1.6).save('icons/maskable-512.png')
     print('artwork done')
