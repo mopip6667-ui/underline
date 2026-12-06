@@ -678,5 +678,90 @@
     "apply": "List the three assumptions in your portfolio most exposed to higher-for-longer rates. Size one hedge this week."
    }
   ]
+ },
+ {
+  "id": "hyperfocus-2026120608",
+  "author": "Chris Bailey",
+  "cards": [
+   {
+    "apply": "Pick the one task that most moves your week forward and give it your first focused hour tomorrow.",
+    "meaning": "Bailey argues that how you manage attention matters more than how you manage time. Hours are fixed; what you put your focus on inside them decides what gets done and how well.",
+    "text": "Your attention is the ingredient of every productive hour.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before deep work, write down every nagging to-do on paper so it stops occupying your head.",
+    "meaning": "Bailey calls working memory your 'attentional space': the small mental area that holds what you're thinking about right now. Research suggests it fits only a handful of items, so every open loop crowds out real work.",
+    "text": "Your attentional space holds only a few things at once.",
+    "type": "idea"
+   },
+   {
+    "apply": "Label today's tasks with the four categories and schedule your purposeful ones before you open email.",
+    "meaning": "Bailey splits tasks into four kinds: purposeful (productive, often unattractive), necessary, distracting (attractive but unproductive) and unnecessary. The trap is that distracting work feels good while purposeful work feels hard.",
+    "text": "Sort work by whether it's productive and whether it's attractive.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a 30-minute timer, name the single task out loud, and work on nothing else until it rings.",
+    "meaning": "Hyperfocus is Bailey's name for working on a single, consciously chosen task with full attention. It rests on four steps: choose a productive object, remove distractions, focus on it, and bring yourself back when your mind wanders.",
+    "text": "Hyperfocus means choosing one object and holding it deliberately.",
+    "type": "idea"
+   },
+   {
+    "apply": "Each morning, write three intentions for the day and check them at lunch.",
+    "meaning": "Working intently on the wrong thing wastes the effort. Bailey stresses setting intentions so your attention goes to what matters, rather than simply reacting to whatever arrives next.",
+    "text": "Choosing your focus is as important as focusing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn off every non-essential notification on your phone and laptop today.",
+    "meaning": "Willpower in the moment is weak, so Bailey recommends shaping your environment in advance: silence notifications, close tabs, block sites and keep your phone in another room. Distractions removed ahead of time can't pull you away.",
+    "text": "Tame distractions before they start, not while they're tempting.",
+    "type": "idea"
+   },
+   {
+    "apply": "Batch email and messages into two or three set windows instead of checking them all day.",
+    "meaning": "Bailey cites research showing people at computers switch tasks very often. Each switch leaves attention partly stuck on the last task, so juggling many things makes all of them slower and shallower.",
+    "text": "Constant task-switching quietly drains your output.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set an hourly chime this week and ask yourself: am I working on what I meant to?",
+    "meaning": "Bailey calls this meta-awareness: stepping back to check what's actually occupying your mind. The more often you notice drifting, the faster you can steer back to what you intended.",
+    "text": "Notice where your attention is, often.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take a 15-minute walk without a phone or podcast and see what ideas surface.",
+    "meaning": "The flip side of hyperfocus is scatterfocus, deliberately letting your thoughts roam. Bailey argues this mode is where you plan, recharge and connect ideas, so it deserves intentional time rather than guilt.",
+    "text": "Scatterfocus: let your mind wander on purpose.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one stuck problem into a shower or chore today and jot down whatever comes to you after.",
+    "meaning": "Bailey describes ways to use scatterfocus: capturing whatever is on your mind, holding a problem loosely and letting it simmer, or doing a simple habitual task while your thoughts drift. Each serves a different need.",
+    "text": "Use wandering time to capture, solve or recharge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one feed scroll this week with a long article or chapter in your field.",
+    "meaning": "Scatterfocus connects ideas already in your head, so what you feed your mind matters. Bailey suggests consuming fewer low-value inputs and more material that is useful or entertaining in a lasting way.",
+    "text": "Creative ideas come from the dots you've collected.",
+    "type": "idea"
+   },
+   {
+    "apply": "Protect seven-plus hours of sleep for three nights this week and compare your focus.",
+    "meaning": "Bailey notes that a tired brain has less attentional space and drifts more. Practices like adequate sleep, meditation and real breaks enlarge your capacity to focus and to think clearly.",
+    "text": "Rest, sleep and meditation expand your attention.",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a4f",
+  "createdAt": 1796565160285,
+  "library": "work",
+  "order": 372,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Hyperfocus"
  }
 ]
