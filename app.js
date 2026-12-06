@@ -660,13 +660,18 @@ async function load() {
     config = cfg && Array.isArray(cfg.libraries) ? cfg : { libraries: [] };
     books = [...byId.values()];
     phase = 'ready';
+    if (!load.shuffledOnce && scope.kind === 'all') {   // new order every time the app opens
+      load.shuffledOnce = true; const ids = rr(sortedBooks()).map(c => c.id);
+      for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+      shuffled = ids; store.set('underline.pos', null);
+    }
     if (!window.__eerahCounted) { window.__eerahCounted = 1; track('/', 'App opened (' + PLATFORM + ')'); }
   } catch (e) { phase = 'error'; }
   render(store.get('underline.pos', null));
   if (NATIVE) { renderDaily(); scheduleDaily(); if (P.SplashScreen) P.SplashScreen.hide().catch(() => {}); }
 }
 load();
-const APP_VERSION = '11';
+const APP_VERSION = '13';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;
