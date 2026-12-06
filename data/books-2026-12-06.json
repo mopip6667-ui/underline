@@ -508,5 +508,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "Einstein: His Life and Universe"
+ },
+ {
+  "id": "ten-caesars-2026120606",
+  "title": "Ten Caesars",
+  "author": "Barry Strauss",
+  "color": "#4a0f2a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 370,
+  "source": "hourly",
+  "createdAt": 1796557974761,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Augustus built a monarchy and called it a restored republic.",
+    "meaning": "After winning the civil wars, Octavian kept the Senate, consuls and old titles while holding the army and the purse. Calling himself princeps, first citizen, let Romans accept one-man rule without admitting it. Strauss sees this disguise as his greatest invention.",
+    "apply": "When you push a big change at work, keep the familiar names and rituals people trust. Frame the new system as a continuation, not a revolution."
+   },
+   {
+    "type": "idea",
+    "text": "Livia shows the women behind the throne mattered.",
+    "meaning": "Strauss gives real weight to empresses and mothers like Livia, Agrippina the Younger and Julia Domna. They shaped succession, advised rulers and built networks of loyalty, even though Roman law gave them no formal office. Ignoring them misreads how power worked.",
+    "apply": "Map who actually influences a decision you need, not just who holds the title. Brief the informal advisers too."
+   },
+   {
+    "type": "idea",
+    "text": "Tiberius proved a reluctant ruler invites a dangerous deputy.",
+    "meaning": "Tiberius was an able general who never wanted the job. He withdrew to Capri and let Sejanus, prefect of the Praetorian Guard, run Rome until he turned on him in AD 31. Delegating power without oversight nearly cost him everything.",
+    "apply": "If you hand a big project to a deputy, set a regular check-in and clear limits. Delegation is not disappearing."
+   },
+   {
+    "type": "idea",
+    "text": "Nero charmed the crowd but lost the elites and the army.",
+    "meaning": "Nero courted ordinary Romans with games, art and building, and some mourned him. But he alienated senators and generals, and after the great fire of AD 64 and revolts in the provinces, he was abandoned and took his own life in 68. Popularity without key allies is fragile.",
+    "apply": "List the three stakeholders who could end your project. Ask which of them you have neglected lately, and fix it."
+   },
+   {
+    "type": "idea",
+    "text": "Vespasian rose from outside the old nobility to restore order.",
+    "meaning": "After Nero's fall came the Year of the Four Emperors, AD 69. Vespasian, from an undistinguished Italian family, won it with the eastern legions, rebuilt the treasury and began the Colosseum. Competence and steady finances mattered more than pedigree.",
+    "apply": "After a messy period on your team, focus first on the boring fundamentals: budget, cash and a visible quick win."
+   },
+   {
+    "type": "idea",
+    "text": "Domitian ruled capably but fear made him a target.",
+    "meaning": "Domitian was an energetic administrator who strengthened the frontiers and Rome's finances. Yet his suspicion of senators and his treason trials bred terror, and he was murdered in a palace plot in AD 96. Results do not protect a leader whom insiders fear.",
+    "apply": "Ask a trusted colleague whether people feel safe bringing you bad news. If not, change how you react to it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Trajan, the first provincial emperor, took Rome to its peak.",
+    "meaning": "Born in Hispania and adopted by the elderly Nerva, Trajan conquered Dacia and pushed into Mesopotamia; the empire reached its greatest extent at his death in 117. The Senate hailed him as optimus princeps, the best ruler, a sign the empire now belonged to provincials too.",
+    "apply": "Look for talent outside the usual pipeline. Put one strong person from another team or background on your next key project."
+   },
+   {
+    "type": "idea",
+    "text": "Hadrian knew when to stop expanding and consolidate.",
+    "meaning": "Hadrian gave up Trajan's new lands beyond the Euphrates, built his wall in Britain and spent years touring the provinces. He chose secure borders over glory. Strauss also notes his brutal crushing of the Bar Kokhba revolt in Judaea.",
+    "apply": "Review your portfolio or project list. Drop or pause the one you added for prestige that you cannot defend well."
+   },
+   {
+    "type": "idea",
+    "text": "Adoption gave Rome its best run of emperors.",
+    "meaning": "From Nerva through Marcus Aurelius, emperors picked capable adult heirs by adoption rather than relying on sons. The result was decades of stability. When Marcus handed power to his own son Commodus, the streak ended badly.",
+    "apply": "Build succession on merit: name and train a capable backup for your own role, not just the most convenient one."
+   },
+   {
+    "type": "idea",
+    "text": "Septimius Severus ruled by keeping the soldiers paid.",
+    "meaning": "Born in Leptis Magna in Africa, Severus won another civil war and openly based his rule on the army, raising its pay. Cassius Dio reports his deathbed advice to his sons was to agree, enrich the soldiers and scorn the rest. It worked short term but strained the treasury.",
+    "apply": "Check whether you rely on one group's goodwill bought with perks. Plan how you would keep them if the budget tightened."
+   },
+   {
+    "type": "idea",
+    "text": "Diocletian saved the empire by splitting the job.",
+    "meaning": "After decades of crisis in the third century, Diocletian shared power in the Tetrarchy, two senior and two junior emperors, and reorganised taxes and the army. He also persecuted Christians. Then, unusually, he retired voluntarily in 305.",
+    "apply": "If a role is too big for one person, redesign it. Split responsibilities by region or function before burnout forces it."
+   },
+   {
+    "type": "idea",
+    "text": "Constantine remade Rome with a new faith and capital.",
+    "meaning": "After winning at the Milvian Bridge in 312, Constantine backed Christianity and founded Constantinople in 330, shifting the empire's centre east. He was also ruthless, executing his son Crispus and wife Fausta. Strauss ends here: Rome survived by changing.",
+    "apply": "Name one assumption your business treats as permanent. Sketch how you would adapt if it changed in the next five years."
+   }
+  ]
  }
 ]
