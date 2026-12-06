@@ -933,5 +933,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "Becoming Trader Joe"
+ },
+ {
+  "id": "the-crux-2026120611",
+  "title": "The Crux",
+  "author": "Richard Rumelt",
+  "color": "#5c1a3a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 375,
+  "source": "hourly",
+  "createdAt": 1796575971260,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Strategy is a response to a challenge, not a goal",
+    "meaning": "Rumelt defines strategy as a mix of policy and action designed to overcome a high-stakes challenge. Starting from goals skips the hard part: understanding what is actually in the way.",
+    "apply": "For your biggest project, write one sentence naming the obstacle, not the target. Share it with your team before planning anything."
+   },
+   {
+    "type": "idea",
+    "text": "Find the crux: the critical part you can actually solve",
+    "meaning": "The crux is the piece of a challenge that matters most and is also addressable. Rumelt borrows the word from rock climbing, where the crux is the hardest move on a route.",
+    "apply": "List the problems facing your team, then circle the one that is both decisive and fixable within a quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Don't rush to goals and slogans",
+    "meaning": "Rumelt warns that many leaders announce ambitious targets and call it strategy. Without a diagnosis of the obstacles, a goal is closer to a wish than a plan.",
+    "apply": "Take your team's top goal and ask: what specifically stops us from hitting it today? Write the answers down."
+   },
+   {
+    "type": "idea",
+    "text": "Diagnosis comes first and is usually the hardest work",
+    "meaning": "A good strategy begins by explaining what is going on, simplifying a messy situation into its key forces. A sharp diagnosis often makes the right action obvious.",
+    "apply": "Before your next decision meeting, write a half-page diagnosis of the situation and circulate it in advance."
+   },
+   {
+    "type": "idea",
+    "text": "The kernel: diagnosis, guiding policy, coherent action",
+    "meaning": "Carried over from Good Strategy Bad Strategy: a strategy needs a diagnosis, a guiding policy for dealing with it, and actions that reinforce each other. Missing any one leaves it hollow.",
+    "apply": "Check your current plan for all three parts. If one is missing, draft it in a sentence or two."
+   },
+   {
+    "type": "idea",
+    "text": "Most real challenges are gnarly and ill-structured",
+    "meaning": "Business problems rarely arrive neatly defined. Their causes are tangled, information is incomplete, and it is unclear what counts as a solution, so they demand judgment rather than formulas.",
+    "apply": "Pick one messy problem and map its causes on a page before proposing any fix."
+   },
+   {
+    "type": "idea",
+    "text": "Resist jumping to the first solution",
+    "meaning": "Rumelt notes how quickly people latch onto an early answer and stop thinking. Holding the problem open longer surfaces better options and hidden assumptions.",
+    "apply": "In your next brainstorm, ban solutions for the first 15 minutes and only discuss what is causing the problem."
+   },
+   {
+    "type": "idea",
+    "text": "Advantage is an asymmetry you can exploit",
+    "meaning": "An edge comes from something you have or can do that rivals cannot easily copy. Strategy means finding such asymmetries and pressing them where they matter most.",
+    "apply": "Name one thing your firm or team does unusually well. Ask where it could be applied harder this month."
+   },
+   {
+    "type": "idea",
+    "text": "Ride waves of change instead of fighting them",
+    "meaning": "Shifts in technology, regulation or customer habits open windows for those who see them early. Rumelt urges leaders to look for the change that makes a new advantage possible.",
+    "apply": "List three shifts hitting your industry. For each, note who gains and whether you could be on that side."
+   },
+   {
+    "type": "idea",
+    "text": "Use a strategy foundry, not an annual planning ritual",
+    "meaning": "Rumelt proposes working sessions where senior people examine challenges together, rather than filling in templates. Long-range plans that are really budgets are not strategy.",
+    "apply": "Swap one routine planning meeting for a session that only discusses the top two challenges and their cruxes."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is not performance management",
+    "meaning": "Setting targets and tracking metrics keeps an organisation running, but it does not tell you how to overcome a new obstacle. Rumelt separates the two so neither is mistaken for the other.",
+    "apply": "Review your team's dashboard and ask which metric would change if you solved your crux. Track that one closely."
+   },
+   {
+    "type": "idea",
+    "text": "Focus beats a long list of priorities",
+    "meaning": "Concentrating effort on the crux lets limited resources create real progress. Spreading them across many goals usually means none get done well.",
+    "apply": "Cut your priority list to the single most important item for the next month and say so to your manager."
+   }
+  ]
  }
 ]
