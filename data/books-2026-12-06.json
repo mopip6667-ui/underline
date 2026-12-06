@@ -1018,5 +1018,90 @@
     "apply": "Cut your priority list to the single most important item for the next month and say so to your manager."
    }
   ]
+ },
+ {
+  "id": "overtreated-2026120612",
+  "title": "Overtreated",
+  "author": "Shannon Brownlee",
+  "color": "#3d1f4f",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 376,
+  "source": "hourly",
+  "createdAt": 1796579567685,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A third of US health spending may buy no health",
+    "meaning": "Brownlee argues that a large share of American medical spending, by some estimates around a third, goes to care that doesn't improve outcomes. The problem isn't only too little care for some, but too much care for many.",
+    "apply": "Pick one recurring cost in your business or portfolio and ask what share of it actually moves the outcome you care about."
+   },
+   {
+    "type": "idea",
+    "text": "Where you live predicts your care more than what you have",
+    "meaning": "Drawing on John Wennberg's Dartmouth Atlas research, she shows that similar patients get very different amounts of surgery, tests and hospital days depending on the region. Medical need alone can't explain the gaps.",
+    "apply": "When comparing two similar operations or companies, look for unexplained variation in costs; it often signals habit, not necessity."
+   },
+   {
+    "type": "idea",
+    "text": "More spending regions don't get better outcomes",
+    "meaning": "Dartmouth researchers found that Medicare patients in high-spending regions received far more care, yet their survival and satisfaction were no better, and sometimes worse. More intervention also brings more chances for errors and complications.",
+    "apply": "Before adding resources to a problem, check whether units that already spend more actually perform better."
+   },
+   {
+    "type": "idea",
+    "text": "Supply drives demand in medicine",
+    "meaning": "Supply-sensitive care, like hospital days, specialist visits and imaging, tends to rise with the number of beds, doctors and scanners available. Capacity gets used because it exists, not because patients need it.",
+    "apply": "Audit one area where capacity sets usage, such as meetings or headcount, and ask whether demand is real or created by supply."
+   },
+   {
+    "type": "idea",
+    "text": "A built bed is a filled bed",
+    "meaning": "Brownlee cites Roemer's law, the observation by health researcher Milton Roemer that new hospital beds tend to fill regardless of local need. It explains why building capacity can raise costs without improving health.",
+    "apply": "In a healthcare or real estate deal, test demand assumptions against need, not just against past utilisation of existing supply."
+   },
+   {
+    "type": "idea",
+    "text": "Fee-for-service pays for volume, not results",
+    "meaning": "Doctors and hospitals are mostly paid per procedure, test and visit, so the system rewards doing more. Few payments reward keeping patients healthy or avoiding unnecessary treatment.",
+    "apply": "Map how one team or vendor you work with is paid, and check whether the incentive rewards activity or the result you want."
+   },
+   {
+    "type": "idea",
+    "text": "Many popular procedures rest on thin evidence",
+    "meaning": "She describes treatments that spread widely before rigorous trials tested them, including some heart and back procedures. When trials finally came, several proved no better than simpler or cheaper options for many patients.",
+    "apply": "Ask for the evidence behind one widely accepted practice at work; popularity is not proof it works."
+   },
+   {
+    "type": "idea",
+    "text": "Imaging finds problems that would never have hurt you",
+    "meaning": "Scans increasingly reveal small abnormalities that would never have caused symptoms. Chasing them leads to more tests, procedures and anxiety, a cascade that can harm healthy people.",
+    "apply": "When a new metric or dashboard flags an anomaly, ask whether acting on it will actually change the outcome before you react."
+   },
+   {
+    "type": "idea",
+    "text": "Overtreatment carries real physical harm",
+    "meaning": "Extra care is not just wasteful; every test, drug and operation carries risks of side effects, infections and errors. Brownlee argues that unnecessary care injures and kills patients, not just budgets.",
+    "apply": "Next time you push for 'doing something', list the downside risks of the action alongside the risks of waiting."
+   },
+   {
+    "type": "idea",
+    "text": "Integrated systems show a better way is possible",
+    "meaning": "She points to organisations such as the Mayo Clinic and Intermountain Healthcare, where salaried doctors, shared records and a focus on evidence deliver high quality at lower cost. Structure shapes behaviour.",
+    "apply": "Study one competitor or peer known for low cost and high quality, and note which structural choices make it possible."
+   },
+   {
+    "type": "idea",
+    "text": "The VA's turnaround came from data and accountability",
+    "meaning": "Brownlee describes how the Veterans Health Administration, once seen as failing, improved in the 1990s through electronic records, performance measures and a focus on prevention. It became a model for quality.",
+    "apply": "Pick one process you own and define two measurable quality indicators you'll track every week."
+   },
+   {
+    "type": "idea",
+    "text": "Patients should ask whether more care is better care",
+    "meaning": "Her closing argument is that patients, doctors and payers must question the assumption that more medicine means better health. Shared decision-making and better evidence can cut harm and cost together.",
+    "apply": "Before your next big recommendation, write down what would happen if the client chose to do less, and present that option too."
+   }
+  ]
  }
 ]
