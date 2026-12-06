@@ -83,5 +83,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "The Intelligent REIT Investor"
+ },
+ {
+  "id": "morgan-american-financier-2026120601",
+  "author": "Jean Strouse",
+  "cards": [
+   {
+    "apply": "Write down the two or three standards a mentor drilled into you, and check whether your current work still meets them.",
+    "meaning": "Strouse, drawing on family papers, shows Junius Morgan, a leading American banker in London, steering his son's schooling in Switzerland and Germany and drilling him in reputation and caution. Pierpont's career began as an apprentice to that network.",
+    "text": "Pierpont was built by his father's exacting standards",
+    "type": "idea"
+   },
+   {
+    "apply": "Before judging a company or leader by its headlines, read one primary source: a filing, a letter or a transcript.",
+    "meaning": "Strouse sets out to test the myths around Morgan against the record. She finds a man who was ruthless about order and control, but whose power came from trust and judgment more than plunder.",
+    "text": "The robber-baron cartoon hides a more complicated banker",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who in your network could introduce you to a new pool of capital or clients, and make one ask this week.",
+    "meaning": "In 1871 Morgan joined Philadelphia's Anthony Drexel to form Drexel, Morgan & Co., linking New York, Philadelphia and his father's London house. Transatlantic ties let him channel European capital into American growth.",
+    "text": "Partnerships with old money gave him reach and credibility",
+    "type": "idea"
+   },
+   {
+    "apply": "In your sector, find where price wars are destroying returns, and ask which player is best placed to restore discipline.",
+    "meaning": "Morgan saw railroad rate wars and overbuilding as waste that destroyed investors' money. His fix was to bring rivals to terms and impose discipline, putting stability ahead of a free-for-all.",
+    "text": "He hated ruinous competition and sold order instead",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a turnaround, judge the new controlling party: what governance rights do they hold, and what is their track record?",
+    "meaning": "When bankrupt railroads came to him, Morgan cut debt, merged lines and installed managers he trusted, often keeping control through voting trusts and board seats. Investors bought the bonds because his name stood behind them.",
+    "text": "'Morganization': rescue the railroad, then take a board seat",
+    "type": "idea"
+   },
+   {
+    "apply": "If two parties you deal with are locked in a costly fight, propose a private, neutral meeting to settle the terms.",
+    "meaning": "In 1885 Morgan brought the heads of the New York Central and Pennsylvania railroads aboard his yacht Corsair and got them to stop invading each other's territory. A deal among rivals saved both from mutual ruin.",
+    "text": "Peace talks on a yacht ended a railroad war",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour this week on one emerging technology in your coverage and note which incumbents could finance or absorb it.",
+    "meaning": "Drexel, Morgan financed Thomas Edison's electric lighting venture, and Morgan had his own house wired. His firm later helped merge Edison's company into General Electric in 1892, showing he would fund new technology, not just railroads.",
+    "text": "He backed Edison's electric light early",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the single counterparty your portfolio or firm depends on most, and sketch what happens if they step back.",
+    "meaning": "As Treasury gold reserves drained, Morgan and August Belmont organised a syndicate to supply gold to the government under President Cleveland. It worked, but it also showed how much the nation leaned on private bankers.",
+    "text": "In 1895 a private banker shored up the US gold supply",
+    "type": "idea"
+   },
+   {
+    "apply": "For any big merger you follow, separate the real cost savings from the pricing power, and note which one regulators will watch.",
+    "meaning": "In 1901 Morgan bought Andrew Carnegie's steel business and combined it with rivals to form US Steel, capitalised at over a billion dollars. It was the peak of his consolidating vision, and it drew public fears about monopoly.",
+    "text": "US Steel became the first billion-dollar company",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal depends on scale or control, add a line to your thesis on regulatory risk and the politics behind it.",
+    "meaning": "Morgan helped build Northern Securities to tie up rival railroads, and Roosevelt's government sued under the Sherman Antitrust Act. The Supreme Court broke it up in 1904, showing that political power now checked financial power.",
+    "text": "Theodore Roosevelt drew a line Morgan couldn't buy past",
+    "type": "idea"
+   },
+   {
+    "apply": "In a crisis, sort problems into 'insolvent' and 'short of cash' first: only the second deserves a rescue.",
+    "meaning": "With trust companies failing and no central bank, the seventy-year-old Morgan gathered bankers, judged which firms were solvent and pressed them into funding rescues. The episode helped lead to the Federal Reserve in 1913, the year he died.",
+    "text": "In the Panic of 1907, Morgan acted as the central bank",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next deal or hire, write down what you know about the counterparty's character, not just their numbers.",
+    "meaning": "Morgan's answer at the 1912 Pujo hearings when asked if credit rested mainly on money or property. He said he lent on character before money or anything else. Critics found it naive, but it summed up how his business really ran.",
+    "text": "The first thing is character.",
+    "type": "quote"
+   }
+  ],
+  "color": "#1e3d1a",
+  "createdAt": 1796539967009,
+  "library": "finance",
+  "order": 365,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "Morgan: American Financier"
  }
 ]
