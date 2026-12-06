@@ -1103,5 +1103,90 @@
     "apply": "Before your next big recommendation, write down what would happen if the client chose to do less, and present that option too."
    }
   ]
+ },
+ {
+  "id": "how-to-measure-anything-2026120613",
+  "author": "Douglas W. Hubbard",
+  "cards": [
+   {
+    "apply": "Pick one estimate you're stuck on this week and ask: what observation would narrow my range, even a little?",
+    "meaning": "Hubbard defines measurement as a quantitatively expressed reduction of uncertainty based on observation. You never need perfect certainty; you only need to know more than you did before, enough to make a better decision.",
+    "text": "Measurement means reducing uncertainty, not eliminating it",
+    "type": "idea"
+   },
+   {
+    "apply": "Take a fuzzy goal on your team, such as 'better client service', and list three observable changes that would show it improved.",
+    "meaning": "Things like quality, risk or brand strength seem unmeasurable because people never pin down what they mean. Ask what you would actually see if it were better or worse, and a measurable quantity usually appears.",
+    "text": "Most 'intangibles' are just things nobody has defined yet",
+    "type": "idea"
+   },
+   {
+    "apply": "When someone says 'we can't measure that', ask which of the three is the real blocker before giving up.",
+    "meaning": "Hubbard calls them concept, object and method: misunderstanding what measurement is, not defining the thing being measured, and not knowing the methods available. Clear all three and almost nothing is truly unmeasurable.",
+    "text": "Three myths keep people from measuring",
+    "type": "idea"
+   },
+   {
+    "apply": "Size a market or a cost line this week by splitting it into 3–4 factors you can estimate, then multiply them out.",
+    "meaning": "Following Enrico Fermi, who famously estimated quantities like the number of piano tuners in Chicago, Hubbard shows that decomposing a problem into parts you can roughly estimate often gives a surprisingly good answer.",
+    "text": "Break big unknowns into smaller guessable pieces",
+    "type": "idea"
+   },
+   {
+    "apply": "Design one low-cost test of a claim your team takes for granted, such as which email subject line gets replies.",
+    "meaning": "Hubbard tells how nine-year-old Emily Rosa tested 'therapeutic touch' practitioners with a cheap, clever setup; her results were published in JAMA. Useful measurement rarely needs big budgets, only a clear question.",
+    "text": "Simple experiments can beat expert opinion",
+    "type": "idea"
+   },
+   {
+    "apply": "Before commissioning a big study, search for existing records, reports or past deals that already speak to the question.",
+    "meaning": "Hubbard's core assumptions: your problem isn't unique, you already hold more data than you realise, you need less data than you assume, and new observations are more accessible than you think.",
+    "text": "You have more data than you think and need less",
+    "type": "idea"
+   },
+   {
+    "apply": "Write 90% ranges for ten facts you can check later (prices, dates, figures) and score how many you got right.",
+    "meaning": "When people give 90% confidence ranges, far fewer than 90% of the true answers fall inside. Hubbard shows that short training with feedback teaches people to give ranges that are right as often as they claim.",
+    "text": "Most experts are overconfident, but calibration is trainable",
+    "type": "idea"
+   },
+   {
+    "apply": "Apply the bet test to your next forecast, such as a revenue or completion-date estimate, and widen it if you'd take the spin.",
+    "meaning": "The equivalent bet test asks whether you'd rather bet on your range containing the answer or on a spin with a 90% chance of winning. If you prefer the spin, your range is too narrow.",
+    "text": "Test your range with an imaginary bet",
+    "type": "idea"
+   },
+   {
+    "apply": "Need a quick read on typical time, cost or price? Pull five random examples and use their range as a first estimate.",
+    "meaning": "The Rule of Five: take five random samples from any population and there is a 93.75% chance the median lies between the smallest and largest. Tiny samples can sharply reduce uncertainty.",
+    "text": "Five samples tell you a lot about the median",
+    "type": "idea"
+   },
+   {
+    "apply": "Rebuild one key spreadsheet assumption as a low/high range and see how often the result turns negative.",
+    "meaning": "Instead of one 'best guess', Hubbard puts ranges into a Monte Carlo simulation, which runs thousands of scenarios and shows the chance of each outcome, including the odds of losing money.",
+    "text": "Model uncertainty with ranges, not single numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "List the inputs in a current decision and ask which one, if wrong, would hurt most; spend your research time there.",
+    "meaning": "The value of information depends on how uncertain a variable is and how much a wrong call would cost. Hubbard finds that what matters most is often ignored while easy, low-value metrics get tracked: the 'measurement inversion'.",
+    "text": "Measure where information is worth the most",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next analysis, write the decision it informs in one sentence; drop any metric that couldn't change it.",
+    "meaning": "His Applied Information Economics method: define the decision, model what you know with calibrated ranges, compute the value of more information, measure only what's worth it, then decide.",
+    "text": "Start with the decision, then measure",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a3a1a",
+  "createdAt": 1796583164155,
+  "library": "psych",
+  "order": 377,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "How to Measure Anything"
  }
 ]
