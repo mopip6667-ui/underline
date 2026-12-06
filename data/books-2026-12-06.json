@@ -423,5 +423,90 @@
     "apply": "In your next post-mortem, focus on the conditions and incentives that led to the mistake rather than on who deserves blame."
    }
   ]
+ },
+ {
+  "id": "einstein-2026120605",
+  "author": "Walter Isaacson",
+  "cards": [
+   {
+    "apply": "This week, list one assumption your team treats as settled and spend 20 minutes testing whether it still holds.",
+    "meaning": "Isaacson traces Einstein's genius partly to his rebellion against rote learning in German schools. A freer Swiss school in Aarau rewarded visual, independent thinking, and that habit of questioning received wisdom became the engine of his science.",
+    "text": "A misfit's distrust of authority fueled his creativity",
+    "type": "idea"
+   },
+   {
+    "apply": "Before modelling a hard problem, sketch it as a concrete scenario: one customer, one deal, one plant. Reason through the picture first.",
+    "meaning": "At 16 Einstein imagined chasing a beam of light, a puzzle that led a decade later to special relativity. His thought experiments turned abstract problems into scenes he could reason about before reaching for equations.",
+    "text": "He solved physics by picturing it first",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the skill your least glamorous task is teaching you, and use it deliberately on your main project this week.",
+    "meaning": "Unable to land an academic post, Einstein spent seven years examining inventions at the Swiss patent office in Bern. Isaacson argues the work trained him to strip ideas to their essentials and kept him thinking about devices like synchronized clocks.",
+    "text": "A patent clerk's day job sharpened his thinking",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one colleague who will push back hard and walk them through your current thesis before you commit to it.",
+    "meaning": "Einstein talked through ideas with his reading circle, the self-styled Olympia Academy, and with his friend Michele Besso. Besso was the only person thanked in the 1905 relativity paper, a sign of how much conversation mattered.",
+    "text": "Friends who argued with him were part of the method",
+    "type": "idea"
+   },
+   {
+    "apply": "Block two uninterrupted half-days this week for your most ambitious piece of work, not the urgent queue.",
+    "meaning": "While still a clerk, Einstein published papers on light quanta, Brownian motion, special relativity and the equivalence of mass and energy. Each challenged a pillar of classical physics, and together they launched modern physics.",
+    "text": "1905: four papers that remade physics in one year",
+    "type": "idea"
+   },
+   {
+    "apply": "When two data sources disagree, ask whether they share the same definitions and timing before deciding which one is wrong.",
+    "meaning": "Special relativity holds that the speed of light is the same for every observer, so measurements of time and length must vary with motion. Einstein got there by questioning what it means for two events to be simultaneous.",
+    "text": "Space and time bend to keep light's speed constant",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the one insight behind your current project in a sentence. If you can't, you may not have found it yet.",
+    "meaning": "In 1907 Einstein realised that gravity and acceleration are locally indistinguishable. This equivalence principle became the seed of general relativity, which took him eight more years of struggle to complete.",
+    "text": "His 'happiest thought': a falling man feels no weight",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the technical gap slowing you down and book time this week with the person who already knows it.",
+    "meaning": "To express general relativity, Einstein turned to his old classmate Marcel Grossmann for tensor calculus. Even after false starts, he kept revising until he published the final field equations in November 1915.",
+    "text": "He asked for help with the math he lacked",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next analysis, add one section on what would have to be true for a surprising outcome, not just the base case.",
+    "meaning": "Einstein said this in a 1929 interview with George Sylvester Viereck. Isaacson uses it to capture his belief that knowledge describes what is known, while imagination points to what could be discovered.",
+    "text": "\"Imagination is more important than knowledge.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Find one testable prediction your view of a company or market makes, and write down what evidence would prove it wrong.",
+    "meaning": "British expeditions led by Arthur Eddington measured starlight bending around the sun by roughly the amount general relativity predicted. Newspapers hailed the result, and Einstein became the world's first scientific superstar.",
+    "text": "A 1919 eclipse turned him into a global celebrity",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit a view you have held for years and write the strongest case against it as if a smart rival wrote it.",
+    "meaning": "Einstein's light-quanta paper helped found quantum physics, and his 1921 Nobel Prize honoured it, not relativity. Yet he never accepted that nature is fundamentally probabilistic. Isaacson argues the stubbornness that served him young later held him back.",
+    "text": "The rebel who launched quantum theory later resisted it",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one long-term question for your career and spend an hour this week on it, even with no near-term payoff.",
+    "meaning": "From the 1920s until his death in 1955, Einstein sought a single theory uniting gravity and electromagnetism, and never found it. He accepted isolation from mainstream physics rather than abandon a question he thought mattered.",
+    "text": "He chased a unified theory until his last day",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3b3a",
+  "createdAt": 1796554369421,
+  "library": "science",
+  "order": 369,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "Einstein: His Life and Universe"
  }
 ]
