@@ -1783,5 +1783,90 @@
     "apply": "Re-check one piece of work you've already submitted for an error no one would catch, and fix it if you find one."
    }
   ]
+ },
+ {
+  "id": "the-courage-to-be-disliked-2026120521",
+  "author": "Ichiro Kishimi & Fumitake Koga",
+  "cards": [
+   {
+    "apply": "Pick one story you tell about why you can't do something. Ask what that story lets you avoid this week.",
+    "meaning": "Drawing on Alfred Adler, the philosopher rejects trauma as destiny. We aren't driven by past causes but use past experiences to serve goals we hold now. The meaning we give events is what shapes us.",
+    "text": "Your past doesn't cause your present; your goals do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you feel heated in a meeting, name what you want. Then find a calmer way to ask for it directly.",
+    "meaning": "The book's example: a man shouts at a waiter who spills coffee, then claims anger overtook him. Adler says the emotion was fabricated to serve a goal, here to make the waiter submit. Emotions are means, not masters.",
+    "text": "Anger is a tool you choose, not a force.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one small habit of thought you've kept for years. Try the opposite response twice this week and note what happens.",
+    "meaning": "Adler calls our way of seeing the world a 'lifestyle', and says it can be changed. People stay unhappy because changing feels riskier than the familiar. What they lack, the philosopher says, is courage.",
+    "text": "Unhappiness can be a lifestyle you keep choosing.",
+    "type": "idea"
+   },
+   {
+    "apply": "List your top three work frustrations. Rewrite each as a relationship issue and name the one conversation that would help.",
+    "meaning": "A core Adlerian claim in the book: even loneliness or self-doubt exists only in relation to other people. Shift how you relate to others and most of what troubles you shifts too.",
+    "text": "All problems are interpersonal relationship problems.",
+    "type": "idea"
+   },
+   {
+    "apply": "Catch one 'because I'm not...' excuse you use. Replace it with the first concrete step you could take despite it.",
+    "meaning": "Everyone feels short of an ideal, and that feeling can drive growth. A complex is different: using that feeling as a reason not to act, as in 'I can't because I lack a degree.' Boasting is often its flip side.",
+    "text": "Feeling inferior is healthy; an inferiority complex is an excuse.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a peer gets praise this week, congratulate them sincerely. Then measure yourself only against your own last quarter.",
+    "meaning": "If you see people as rivals, every win of theirs feels like your loss and the world turns hostile. Healthy striving compares you with your ideal self, not with colleagues. Then others' success stops being a threat.",
+    "text": "Life is not a competition; others are comrades, not rivals.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before stepping into a teammate's decision, ask who lives with the outcome. If it's them, offer help but leave the call to them.",
+    "meaning": "The 'separation of tasks' is the book's key tool. A task belongs to whoever finally bears its consequences. Don't intrude on others' tasks, and don't let others intrude on yours.",
+    "text": "Ask of every problem: whose task is this?",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one thing you do mainly to be seen doing it. Drop or rework it so it serves your own standard.",
+    "meaning": "Seeking recognition means living by others' expectations, which is living their life instead of yours. How others judge you is their task, not yours. You can't control it, so stop organising your life around it.",
+    "text": "Stop living to win other people's approval.",
+    "type": "idea"
+   },
+   {
+    "apply": "Voice one honest view you've held back to keep the peace. Say it respectfully, and let others' reactions be theirs.",
+    "meaning": "The book's title idea: you can't be free while trying never to be disliked. Some people will dislike you whatever you do. Accepting that cost is what lets you act on your own principles.",
+    "text": "Freedom means being willing to be disliked.",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap one 'great job' for a specific thank-you about how someone's work helped you. Notice how it lands.",
+    "meaning": "Praise and scolding both assume a vertical relationship, with a judge above and the judged below. Adler favours horizontal relationships of equals. Encouragement and simple gratitude, such as 'thank you', build them.",
+    "text": "Don't praise or rebuke; encourage as an equal.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one useful thing for a colleague this week with no expectation of credit. Note how it affects your own sense of worth.",
+    "meaning": "Happiness, the philosopher argues, rests on 'community feeling': accepting yourself, trusting others and contributing to them. You need not be thanked; the subjective sense of being useful is enough.",
+    "text": "Worth comes from feeling you contribute to others.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one routine task tomorrow and give it full attention for its own sake, not as a step to something else.",
+    "meaning": "Life isn't a line toward a distant goal but a series of moments, like dancing. Each moment is complete in itself. Treating now as a rehearsal for later means never really living, the book says.",
+    "text": "Live earnestly here and now, like a dance.",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a2a3c",
+  "createdAt": 1796525569193,
+  "library": "work",
+  "order": 361,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "The Courage to Be Disliked"
  }
 ]
