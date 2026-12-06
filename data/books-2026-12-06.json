@@ -338,5 +338,90 @@
     "apply": "Reach out to one former colleague from a tough project this week; strong networks are built from shared hard times."
    }
   ]
+ },
+ {
+  "id": "behave-2026120604",
+  "title": "Behave",
+  "author": "Robert Sapolsky",
+  "color": "#36204a",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 368,
+  "source": "hourly",
+  "createdAt": 1796550775243,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Explain a behavior across every timescale, not just one",
+    "meaning": "Sapolsky asks what happened a second before an act, then minutes, hours, years, even millennia before it. Neurons, hormones, childhood, genes, culture and evolution all play a part, and no single level explains behavior alone.",
+    "apply": "Next time a colleague surprises you, list three causes at different timescales before you settle on a story about their character."
+   },
+   {
+    "type": "idea",
+    "text": "The frontal cortex makes you do the harder, right thing",
+    "meaning": "The prefrontal cortex handles impulse control, long-term planning and emotional regulation. It's the brain's brake on the emotion-driven amygdala, and it's also the part that tires most easily under stress or fatigue.",
+    "apply": "Schedule your highest-stakes decisions, like sizing a position or pushing back on a client, for when you're rested, not late in a draining day."
+   },
+   {
+    "type": "idea",
+    "text": "Your choices bend to cues you never consciously notice",
+    "meaning": "Seconds to minutes before an act, sights, smells, words and faces shift behavior below awareness. Sapolsky cites research such as the hungry-judges parole study, though later work has argued its effect was overstated.",
+    "apply": "Before a big call, look at what in your setting might be nudging you: hunger, a vivid anecdote, or the order you saw the data in."
+   },
+   {
+    "type": "idea",
+    "text": "Testosterone amplifies what you already do to keep status",
+    "meaning": "Sapolsky argues testosterone doesn't simply cause aggression. It tends to boost whatever behavior earns or protects status in a given setting, which can sometimes mean more generosity rather than more hostility.",
+    "apply": "Look at what your team rewards with status. Whatever earns it, whether credit-grabbing or helping others, is what competitive people will do more of."
+   },
+   {
+    "type": "idea",
+    "text": "Oxytocin makes us kinder to Us and warier of Them",
+    "meaning": "Oxytocin is often called the 'love hormone,' but Sapolsky stresses that its prosocial effects mostly apply to the in-group. Some studies find it can make people more defensive or hostile toward outsiders.",
+    "apply": "When you build team cohesion, also build ties to other teams on purpose, so close loyalty doesn't turn into hostility toward the rest of the firm."
+   },
+   {
+    "type": "idea",
+    "text": "Chronic stress wears down memory, judgment and health",
+    "meaning": "Short bursts of glucocorticoids help you survive a crisis, but prolonged stress harms the hippocampus, strengthens fear circuits in the amygdala and weakens frontal control. Over time, stress makes people more anxious and impulsive.",
+    "apply": "Find one recurring stressor you can actually control this week, such as an unclear deadline or a notification stream, and remove or redefine it."
+   },
+   {
+    "type": "idea",
+    "text": "The adolescent brain is still unfinished into the mid-20s",
+    "meaning": "The frontal cortex is the last brain region to fully mature, which is why teenagers take risks and react strongly to peers. Sapolsky notes that this late maturation also leaves it the region most shaped by experience.",
+    "apply": "When you mentor junior staff, pair autonomy with clear guardrails, and give feedback often, while their judgment is still taking shape."
+   },
+   {
+    "type": "idea",
+    "text": "Genes work through environments, not as fixed destinies",
+    "meaning": "Sapolsky argues genes rarely determine behavior on their own. Their effects depend on context, such as childhood adversity, so the same variant can raise or lower risk depending on how someone was raised.",
+    "apply": "Be skeptical of any claim that a trait is 'just genetic.' Ask what conditions the finding depends on before you act on it."
+   },
+   {
+    "type": "idea",
+    "text": "Ecology shapes culture, and culture shapes behavior",
+    "meaning": "Over centuries, how people made a living left lasting marks. Herding societies, where livestock can be stolen, tend toward cultures of honor, while rice-farming regions lean more collectivist than wheat-farming ones.",
+    "apply": "With a new client or counterpart from another culture, learn how they view honor, hierarchy and the group before you negotiate."
+   },
+   {
+    "type": "idea",
+    "text": "We sort people into Us and Them in a flash",
+    "meaning": "People sort others into in-groups and out-groups almost instantly, based on even trivial markers. The good news, Sapolsky argues, is that those categories are fluid and can be redrawn by shared goals and contact.",
+    "apply": "If two teams are clashing, give them one shared goal and a joint win, so the 'Us' line moves to include both."
+   },
+   {
+    "type": "idea",
+    "text": "The brain reuses old circuits for moral feelings",
+    "meaning": "The insula reacts to rotten food, and the same region activates in response to moral violations. Sapolsky argues that this reuse helps explain why physical metaphors like 'dirty' deals or 'cold' people sway moral judgment.",
+    "apply": "When you catch yourself calling an idea or person 'disgusting,' pause and state the actual objection in neutral words first."
+   },
+   {
+    "type": "idea",
+    "text": "Understanding behavior's causes should change how we judge",
+    "meaning": "Sapolsky is deeply skeptical of free will. He compares a person who does harm to a car with faulty brakes: we keep it off the road, but blaming it as evil makes little sense. That view should make justice less about retribution.",
+    "apply": "In your next post-mortem, focus on the conditions and incentives that led to the mistake rather than on who deserves blame."
+   }
+  ]
  }
 ]
