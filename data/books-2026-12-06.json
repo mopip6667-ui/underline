@@ -763,5 +763,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Hyperfocus"
+ },
+ {
+  "id": "how-to-be-a-stoic-2026120609",
+  "title": "How to Be a Stoic",
+  "author": "Massimo Pigliucci",
+  "color": "#5c2e1a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 373,
+  "source": "hourly",
+  "createdAt": 1796569101921,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stoicism is a practical philosophy for living, not a lecture topic",
+    "meaning": "Pigliucci, a philosopher and former evolutionary biologist, presents Stoicism as an operating system for daily life. He takes Epictetus as his imagined guide and asks how ancient advice holds up against modern science and modern problems.",
+    "apply": "Pick one recurring frustration at work and, this week, treat it as a test case for the ideas that follow."
+   },
+   {
+    "type": "idea",
+    "text": "Sort everything into what is and isn't up to you",
+    "meaning": "The dichotomy of control is the core of the book. Your judgments, intentions and actions are yours; outcomes, other people and your reputation are not. Peace comes from investing effort in the first group and accepting the second.",
+    "apply": "Before your next big meeting, write two lists: what you control (prep, tone) and what you don't (the decision)."
+   },
+   {
+    "type": "idea",
+    "text": "Aim at the archer's shot, not at hitting the target",
+    "meaning": "Using an image Cicero attributes to the Stoics, Pigliucci notes an archer can practise and aim well, but a gust of wind may still move the arrow. Judge yourself by the quality of your effort and choices, not by results you can't fully command.",
+    "apply": "Rewrite one goal from an outcome (\"win the deal\") into an internal one (\"prepare the best pitch I can\")."
+   },
+   {
+    "type": "idea",
+    "text": "Live according to nature means using reason socially",
+    "meaning": "For the Stoics, human nature is to be rational and social. Living well therefore means applying reason to improve life in the community, not just for yourself. A clever person who uses their mind only for selfish ends is missing the point.",
+    "apply": "Use your expertise this week to make one colleague's work easier, without being asked."
+   },
+   {
+    "type": "idea",
+    "text": "The ethics work whether the universe is God or atoms",
+    "meaning": "The ancient Stoics believed in a rational, providential cosmos; Pigliucci doesn't. He argues the ethics stand either way: whether the world is ordered by Logos or by chance, the right response is to act well within what you control.",
+    "apply": "Notice a belief you hold back from acting on until it's settled; ask what you'd do well regardless."
+   },
+   {
+    "type": "idea",
+    "text": "Virtue is the only true good; the rest is preferred",
+    "meaning": "Wealth, health and status are \"preferred indifferents\": reasonable to pursue, but not what makes a life good. Only character, expressed through wisdom, courage, justice and temperance, is good in itself, and it can't be taken from you.",
+    "apply": "When weighing a lucrative but ethically murky option, ask which of the four virtues it would cost you."
+   },
+   {
+    "type": "idea",
+    "text": "Play the game well; the ball itself doesn't matter",
+    "meaning": "Drawing on Epictetus, Pigliucci compares life to a ball game: players care about skill and fair play, not about the ball. Externals are the ball. What counts is how you handle them, which is why Socrates could play his part well even at his trial.",
+    "apply": "In a negotiation this week, focus on playing fairly and skillfully rather than clinging to one outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Role models make abstract virtue concrete",
+    "meaning": "Pigliucci recommends keeping exemplars in mind, from Socrates and Cato to people in your own life. Asking how they would act turns a vague ideal into a practical question you can answer in the moment.",
+    "apply": "Pick one person whose conduct you admire and, when a hard call comes up, ask what they would do."
+   },
+   {
+    "type": "idea",
+    "text": "Anger is a judgment you can examine and drop",
+    "meaning": "Following Seneca, the book treats anger, anxiety and similar emotions as following from judgments, like \"this is an outrage\". Pausing to question that judgment gives reason a chance before you react, which the Stoics saw as key to keeping your character.",
+    "apply": "When an email angers you, wait an hour and name the judgment behind the anger before replying."
+   },
+   {
+    "type": "idea",
+    "text": "Contemplate loss so you value what you have",
+    "meaning": "Pigliucci discusses the Stoic practice of remembering that people and things are impermanent, including our own deaths. Done right, it isn't morbid: it counters taking life for granted and softens the blow when loss comes.",
+    "apply": "Tonight, spend two minutes imagining losing something you take for granted, then thank someone for it."
+   },
+   {
+    "type": "idea",
+    "text": "Add a reserve clause: \"if nothing prevents it\"",
+    "meaning": "Stoics framed plans with a mental footnote such as \"fate permitting\". You commit fully to acting while accepting the world may intervene. It keeps ambition intact but removes the shock and bitterness when plans fail for reasons outside your control.",
+    "apply": "Attach an inner \"if nothing prevents it\" to your top three priorities for this week."
+   },
+   {
+    "type": "idea",
+    "text": "End each day with a short Stoic review",
+    "meaning": "Among the book's closing spiritual exercises is Seneca's evening review: what did I do badly, what did I do well, what can I improve? The goal is calm self-correction, not self-punishment, so character improves steadily.",
+    "apply": "For five nights, write three lines: one thing done well, one done badly, one to change tomorrow."
+   }
+  ]
  }
 ]
