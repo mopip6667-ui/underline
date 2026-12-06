@@ -1868,5 +1868,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "The Courage to Be Disliked"
+ },
+ {
+  "id": "lights-out-2026120522",
+  "author": "Thomas Gryta and Ted Mann",
+  "cards": [
+   {
+    "apply": "For one company you follow, compare ten years of reported earnings to operating cash flow. Unusually smooth earnings deserve a closer look.",
+    "meaning": "Gryta and Mann trace GE's fall to a culture built under Jack Welch, where hitting quarterly earnings targets became sacred. Smooth, predictable profits won investors' trust, but the habit of managing toward a number hid how the businesses really performed.",
+    "text": "Welch's GE ran on always making the number.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break a conglomerate's profits down by segment this week. Ask which unit is doing the heavy lifting and what happens if its funding dries up.",
+    "meaning": "The finance arm grew into a huge share of GE's earnings, letting the industrial giant behave partly like a bank. It offered flexibility to fill gaps in any quarter, but it also tied the whole company to credit markets it didn't control.",
+    "text": "GE Capital quietly became the engine of the profits.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how much short-term debt your company or a holding must roll over in the next year. Funding risk matters most when markets seize up.",
+    "meaning": "When the financial crisis froze short-term funding, GE Capital's reliance on commercial paper became a threat to the whole company. GE leaned on a government debt guarantee program and a $3 billion investment from Warren Buffett to steady itself.",
+    "text": "2008 showed how close a AAA giant came to the edge.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next update to a boss or client, lead with the one number that is going worse than planned, and what you're doing about it.",
+    "meaning": "The authors describe a culture under Jeff Immelt where bad news struggled to reach the top and confident projections were rewarded. Leaders kept promising a turnaround that the numbers didn't support, a pattern often described as 'success theater.'",
+    "text": "Immelt's optimism became a management system.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company announces a big divestiture, model the business without it. Judge what's left on its own cash flows, not the story.",
+    "meaning": "After the crisis, GE spent years dismantling GE Capital and selling assets like NBCUniversal to become a 'pure' industrial company again. The exits were often made at weak points in the cycle, and they removed the profit cushion the old model depended on.",
+    "text": "Selling the crown jewels to shrink back to industry.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing any large deal, write down the one market assumption it depends on, then ask what the deal is worth if that assumption fails.",
+    "meaning": "GE bought Alstom's power business in 2015, its largest industrial acquisition, betting on demand for gas turbines. Demand soon fell as renewables gained ground, and the power unit that was meant to anchor GE became its biggest problem.",
+    "text": "The Alstom deal was a big bet at the wrong time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare a business's backlog and order trend with its revenue guidance. If orders slow while guidance holds, ask why.",
+    "meaning": "GE Power had been booking growth on projections and service contracts that assumed strong future demand. When orders slowed, inventories, write-downs and cash shortfalls revealed how far the forecasts had drifted from reality.",
+    "text": "Power's collapse exposed years of optimistic forecasting.",
+    "type": "idea"
+   },
+   {
+    "apply": "Scan the footnotes of a company you own for legacy liabilities such as pensions, insurance reserves or legal claims. Size them against equity.",
+    "meaning": "In early 2018 GE took a multibillion-dollar charge to shore up reserves for long-term care insurance it had largely stopped writing years before. A forgotten corner of GE Capital showed how long-tail risks can stay hidden on a balance sheet.",
+    "text": "Old liabilities can wait decades before they bite.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one recurring expense in your team that exists for comfort or habit rather than results, and decide whether it would survive scrutiny.",
+    "meaning": "The book recounts reports that a second, empty corporate jet sometimes trailed the CEO's plane as a backup. To investors and employees it became a symbol of a leadership that had lost touch with the costs and struggles of the business.",
+    "text": "Small perks can reveal a big blind spot.",
+    "type": "idea"
+   },
+   {
+    "apply": "If you inherit a troubled team or project, publish your full list of problems in the first 90 days, so nothing later looks like a surprise.",
+    "meaning": "John Flannery replaced Immelt in 2017 promising a hard review, then cut the dividend and broke up assets. The board removed him after about 14 months as problems kept surfacing, a sign of how much damage had built up out of view.",
+    "text": "Flannery's quick exit showed time runs out fast.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at the biggest weight in your portfolio or index fund and ask what would have to go wrong for it to be a GE. Decide your sell triggers now.",
+    "meaning": "In 2018 GE was removed from the Dow Jones Industrial Average, the last original member to go. Its dividend was cut to a penny, a stark end for what had once been the most valuable company in America.",
+    "text": "A fallen icon left the Dow after a century.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-page 'what's actually broken' memo on a project you lead. Share it with one trusted colleague before planning fixes.",
+    "meaning": "Larry Culp became GE's first outside CEO in 2018 and focused on paying down debt, fixing operations and telling investors plainly what was broken. The lesson the authors draw is that honest accounting of problems must come before any comeback.",
+    "text": "Outsiders and candor started the repair.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2f45",
+  "createdAt": 1796529156344,
+  "library": "finance",
+  "order": 362,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Lights Out"
  }
 ]
