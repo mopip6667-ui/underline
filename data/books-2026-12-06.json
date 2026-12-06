@@ -1443,5 +1443,90 @@
     "apply": "Recycle one old piece of your own work this week: turn a past report, deck or note into raw material for something new."
    }
   ]
+ },
+ {
+  "id": "the-generals-2026120617",
+  "title": "The Generals",
+  "author": "Thomas E. Ricks",
+  "color": "#0f3b3a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 381,
+  "source": "hourly",
+  "createdAt": 1796597591205,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Marshall fired failing generals fast, then often gave them another shot.",
+    "meaning": "In World War II, George Marshall's army relieved commanders who weren't delivering, quickly and without much ceremony. Relief wasn't always career death: Terry Allen lost the 1st Division in Sicily, then later led the 104th Division well.",
+    "apply": "If someone is in the wrong seat, move them now. Then look for a role that fits them better instead of writing them off."
+   },
+   {
+    "type": "idea",
+    "text": "Real accountability is a system, not a mood.",
+    "meaning": "Ricks argues that WWII performance came less from genius than from a routine: set clear standards, judge results, and act on them. Removing people was normal, so it carried less stigma and happened before small failures grew.",
+    "apply": "Write down what success looks like for each direct report this quarter, and agree a date to review it honestly together."
+   },
+   {
+    "type": "idea",
+    "text": "Marshall spent years tracking talent before he needed it.",
+    "meaning": "Ricks describes how Marshall kept notes on promising officers during the lean interwar years. When the army grew fast after 1940, he already knew whom to promote over more senior but weaker men.",
+    "apply": "Keep a short running list of standout people you meet. Note what impressed you, so you're ready when a role opens."
+   },
+   {
+    "type": "idea",
+    "text": "Eisenhower was picked for building teams, not tactical brilliance.",
+    "meaning": "Eisenhower's gift was holding together a quarrelsome coalition of British, American and other allies. Marshall saw that the top job in a huge alliance war was mostly about cooperation, judgement and keeping strong egos pulling the same way.",
+    "apply": "For your next leadership hire, weigh how well they get peers to work together as heavily as their individual skill."
+   },
+   {
+    "type": "idea",
+    "text": "Brilliant but difficult people need a short leash, not exile.",
+    "meaning": "Patton was aggressive and gifted, and also a liability, as when he slapped soldiers in hospital. Eisenhower punished him but kept him, then gave him a role where his drive counted most: the breakout across France in 1944.",
+    "apply": "If you manage a star with sharp edges, set firm limits in writing and point them at the problem that most needs their strengths."
+   },
+   {
+    "type": "idea",
+    "text": "MacArthur shows how talent without accountability becomes dangerous.",
+    "meaning": "Ricks treats MacArthur as the anti-model: gifted, vain and dismissive of civilian control. After Chinese forces routed his advance in Korea and he publicly challenged policy, President Truman relieved him in 1951.",
+    "apply": "Check that no one on your team, however senior, is exempt from review. Raise it now if someone is acting beyond their brief."
+   },
+   {
+    "type": "idea",
+    "text": "After Korea, the army almost stopped firing generals for failure.",
+    "meaning": "Ricks's central claim is that relief for poor combat performance became rare from Korea onward. Promotion turned into protecting the institution and a smooth career path, so mediocre commanders tended to stay in place.",
+    "apply": "Ask whether underperformance in your group has any real consequence. If not, decide what one consistent response would look like."
+   },
+   {
+    "type": "idea",
+    "text": "Westmoreland's body counts measured activity, not progress.",
+    "meaning": "In Vietnam, Westmoreland pursued attrition and judged success by enemy dead. Ricks argues the metric was easy to inflate and said little about whether the war was being won, which helped hide a failing strategy for years.",
+    "apply": "Pick one key metric you report. Ask whether it could rise while the real goal gets worse, and add a measure that tracks the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Generals who didn't tell presidents hard truths share the blame.",
+    "meaning": "Ricks is harsh on senior officers in the Vietnam era, such as Maxwell Taylor, for telling political leaders what they wanted to hear. Candid military advice, he argues, is a duty, not an act of disloyalty.",
+    "apply": "Before your next big meeting, write down the one uncomfortable point the decision-maker needs to hear and make sure you say it."
+   },
+   {
+    "type": "idea",
+    "text": "The post-Vietnam army got superb at tactics and neglected strategy.",
+    "meaning": "The army rebuilt itself after Vietnam with hard, realistic training, and it showed in the swift 1991 Gulf War. But Ricks argues officers learned how to win battles far better than how to think about what a war is for.",
+    "apply": "Next time you plan a project, write one paragraph on the end state you want before you list any tasks."
+   },
+   {
+    "type": "idea",
+    "text": "Iraq in 2003: a fast victory with no plan for afterward.",
+    "meaning": "Ricks faults Tommy Franks for treating the 2003 invasion as the whole job. Baghdad fell quickly, but there was little preparation for governing and securing the country, and the insurgency that followed caught commanders unready.",
+    "apply": "For your current initiative, sketch what happens the day after launch: who runs it, what can break and what you'll measure."
+   },
+   {
+    "type": "idea",
+    "text": "Ricks's fix: bring back candour, relief and adaptive leaders.",
+    "meaning": "Ricks credits commanders who adapted in Iraq, such as David Petraeus during the 2007 surge. He urges the army to reward flexible thinking, speak frankly to civilians and once again remove leaders who fail, as Marshall did.",
+    "apply": "This week, name one person on your team who adapts well to surprises and give them a harder, more open-ended problem."
+   }
+  ]
  }
 ]
