@@ -1528,5 +1528,90 @@
     "apply": "This week, name one person on your team who adapts well to surprises and give them a harder, more open-ended problem."
    }
   ]
+ },
+ {
+  "id": "the-model-thinker-2026120618",
+  "author": "Scott E. Page",
+  "cards": [
+   {
+    "apply": "On your next big decision, write down at least three different frameworks for it and note where they disagree.",
+    "meaning": "Page argues every model is wrong in some way because it simplifies. Looking at a problem through several different models exposes blind spots that any single lens hides, and their combined view is usually wiser than the best one alone.",
+    "text": "Use many models, not one, to make sense of the world",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding more data to a report, ask which model you are using to interpret it, and say so explicitly.",
+    "meaning": "Page uses a hierarchy: data, then information, then knowledge, then wisdom. Models are the step that turns facts into knowledge, and wisdom is knowing which model fits the situation in front of you.",
+    "text": "Data becomes wisdom only when models organise it",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one model you rely on at work and name which of the REDCAPE uses it actually serves you for.",
+    "meaning": "Page sums up the uses of models with the acronym REDCAPE. A model forces clear logic, explains outcomes, guides the design of rules and systems, makes ideas shareable, and lets us test choices before acting.",
+    "text": "Models help us reason, explain, design, communicate, act, predict, explore",
+    "type": "idea"
+   },
+   {
+    "apply": "When forecasting, average estimates from people or methods that think differently rather than picking the single 'best' one.",
+    "meaning": "The diversity prediction theorem says a crowd's error equals the average individual error minus the diversity of predictions. Different models err in different directions, so their average cancels out mistakes. Accuracy and variety both matter.",
+    "text": "Diverse models beat a single smart model",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your advisers or data sources share the same assumptions; if they do, seek one truly independent view.",
+    "meaning": "The Condorcet jury theorem shows that if each model or person is right more often than not and their errors are independent, majority verdicts get more reliable as the group grows. Correlated thinking destroys that benefit.",
+    "text": "Adding independent votes makes a group more likely to be right",
+    "type": "idea"
+   },
+   {
+    "apply": "For a risk you track, ask whether outcomes add up or compound; if they compound, plan for far larger extremes.",
+    "meaning": "Sums of many small independent effects produce normal distributions, where extremes are rare. When effects multiply or reinforce each other, you get lognormal or power-law outcomes, where giant events dominate. Knowing which applies changes how you plan.",
+    "text": "Bell curves come from adding things; long tails from linking them",
+    "type": "idea"
+   },
+   {
+    "apply": "Plot a key business driver against results and check whether returns are flattening or accelerating before projecting forward.",
+    "meaning": "Simple linear regressions often predict better than expert judgment. Yet many real relationships are concave, with diminishing returns, or convex, with accelerating ones. Mistaking a curve for a line leads to bad extrapolation.",
+    "text": "Linear models are a strong baseline, but curves rule reality",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who in your organisation connects separate teams, and route an important message through those bridges.",
+    "meaning": "Network models show that structure matters: a few hubs can carry most links, and short paths connect distant people. How information, disease or influence spreads depends as much on the network's shape as on the thing spreading.",
+    "text": "Small differences in connections shape whole networks",
+    "type": "idea"
+   },
+   {
+    "apply": "If a fix keeps wearing off, look for the underlying rate it needs to change, not just a one-time push.",
+    "meaning": "A Markov model moves between fixed states with fixed transition probabilities. Under its conditions it settles into one equilibrium no matter where it started, so one-off interventions wash out unless they change the transition rates themselves.",
+    "text": "In Markov processes, history fades and equilibria take over",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify an early default being set on your team now, since it may be far harder to change later.",
+    "meaning": "Models such as the Pólya urn show how early random events can tilt a process permanently, because each outcome makes the same outcome more likely next time. Technologies, cities and habits can lock in this way.",
+    "text": "Path dependence means early choices can lock in outcomes",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching an incentive, game out how a self-interested colleague might respond to it.",
+    "meaning": "Game models like the prisoners' dilemma and Colonel Blotto show how rational players respond to each other. Cooperation can emerge through repetition and reputation, and in competitive contests, where you allocate resources matters as much as how much you have.",
+    "text": "Strategic models reveal how incentives shape behaviour",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a one-page list of your go-to models and add one new one this month from a field outside your own.",
+    "meaning": "Page closes by stressing that no model is universally best. The many-model thinker builds a toolkit, applies several lenses, and judges which ones fit the facts at hand rather than forcing every problem into a favourite framework.",
+    "text": "Wisdom is choosing the right model for the moment",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2350",
+  "createdAt": 1796601168361,
+  "library": "psych",
+  "order": 382,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "The Model Thinker"
  }
 ]
