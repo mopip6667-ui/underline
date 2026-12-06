@@ -1273,5 +1273,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "Politics"
+ },
+ {
+  "id": "the-warren-buffett-way-2026120615",
+  "title": "The Warren Buffett Way",
+  "author": "Robert G. Hagstrom",
+  "color": "#3a4512",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 379,
+  "source": "hourly",
+  "createdAt": 1796590373290,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Buffett blended Graham's price discipline with Fisher's quality focus",
+    "meaning": "Hagstrom traces Buffett's method to two teachers: Benjamin Graham, who demanded a margin of safety, and Philip Fisher, who sought great businesses run by able managers. Charlie Munger pushed Buffett further toward paying fair prices for wonderful companies.",
+    "apply": "List the last three stocks or deals you liked. Mark each as cheap, high-quality, or both; only 'both' deserves serious work."
+   },
+   {
+    "type": "idea",
+    "text": "Think like a business buyer, not a stock trader",
+    "meaning": "Buffett treats a share as a fractional stake in a real company. The question is never where the price goes next month, but whether you would be happy owning the whole business at that price for years.",
+    "apply": "For one holding, write a paragraph on why you'd buy the entire company at today's market value. If you can't, revisit the position."
+   },
+   {
+    "type": "idea",
+    "text": "Stay inside what you can understand",
+    "meaning": "The first business tenet is simplicity: Buffett invests only where he can grasp how the company makes money. Hagstrom calls this a circle of competence; its size matters less than knowing where its edges are.",
+    "apply": "Draw your circle of competence: list three industries you truly understand and three you don't. Drop any idea from the second list."
+   },
+   {
+    "type": "idea",
+    "text": "Favour a consistent operating history",
+    "meaning": "Buffett avoids companies in the middle of turnarounds or radical change. A business that has sold the same product the same way for years gives you a track record to judge, while big transitions bring big chances of error.",
+    "apply": "Pull ten years of revenue and margins for a company you follow. Note any years of major strategy shifts and how results changed."
+   },
+   {
+    "type": "idea",
+    "text": "Look for a durable franchise with pricing power",
+    "meaning": "Hagstrom contrasts franchises, needed products with no close substitute and room to raise prices, with commodity businesses that compete on cost. Franchises can earn high returns even with average management; commodities rarely can.",
+    "apply": "Ask of one company: if it raised prices 10% tomorrow, would customers leave? Write down your answer and the evidence behind it."
+   },
+   {
+    "type": "idea",
+    "text": "Judge managers by how they allocate capital",
+    "meaning": "Rational managers reinvest only when they can earn more than the cost of capital and otherwise return cash through dividends or buybacks. Hagstrom shows Buffett prizing this skill above almost any other in a CEO.",
+    "apply": "Review the last five years of a firm's cash use: capex, deals, buybacks, dividends. Score each against the returns it actually produced."
+   },
+   {
+    "type": "idea",
+    "text": "Prize candour and beware the institutional imperative",
+    "meaning": "Buffett values managers who admit mistakes openly in their reports. He warns of the institutional imperative: the urge of firms to copy peers, chase growth and spend cash just because it's there, regardless of return.",
+    "apply": "Read one CEO letter and highlight any admitted mistakes. If there are none in years of letters, treat that as a warning sign."
+   },
+   {
+    "type": "idea",
+    "text": "Focus on return on equity, not earnings per share",
+    "meaning": "EPS can rise just because a company retains profits and grows its equity base. Buffett prefers return on equity, using little debt, as a truer gauge of how well management uses shareholders' money.",
+    "apply": "For a company you cover, chart ROE and debt-to-equity together over ten years. Flag any ROE gains driven mainly by more leverage."
+   },
+   {
+    "type": "idea",
+    "text": "Value the business on owner earnings",
+    "meaning": "Owner earnings are net income plus depreciation and amortisation, minus the capital spending needed to keep the business competitive. Hagstrom notes this is closer to real cash than reported profit, though it requires judgment on maintenance capex.",
+    "apply": "Calculate owner earnings for one company and compare with reported net income. Explain any large gap in two sentences."
+   },
+   {
+    "type": "idea",
+    "text": "Every retained dollar should create at least a dollar of value",
+    "meaning": "Buffett's one-dollar test asks whether market value has risen at least as much as the earnings a company kept over time. If not, management would have done better paying the cash out.",
+    "apply": "Add up five years of retained earnings for a holding and compare with its change in market cap. Note whether it passed the test."
+   },
+   {
+    "type": "idea",
+    "text": "Buy only at a discount to intrinsic value",
+    "meaning": "Buffett estimates value as future cash flows discounted to today, then waits for a price well below it. That gap, Graham's margin of safety, protects against errors in the estimate and sets up the return.",
+    "apply": "Build a simple discounted cash flow for one stock with conservative inputs. Write the price at which you'd buy and set an alert."
+   },
+   {
+    "type": "idea",
+    "text": "Concentrate on your best ideas and let time work",
+    "meaning": "Hagstrom argues for focus investing: a small number of well-understood businesses held for years. Low turnover cuts costs and taxes, and short-term price swings matter little if the businesses keep compounding value.",
+    "apply": "Rank your holdings by conviction. Consider trimming the bottom third and adding to the top, then commit to reviewing quarterly, not daily."
+   }
+  ]
  }
 ]
