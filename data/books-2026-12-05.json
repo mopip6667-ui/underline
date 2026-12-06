@@ -1953,5 +1953,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Lights Out"
+ },
+ {
+  "id": "hard-drive-2026120523",
+  "author": "James Wallace & Jim Erickson",
+  "cards": [
+   {
+    "apply": "For one company you cover, ask which layer of its value chain keeps the profits as volumes grow. Write it down in one line.",
+    "meaning": "As teenagers at Lakeside School, Gates and Paul Allen saw that cheap microprocessors would make computers common. Their bet was that whoever wrote the software running on everyone's machines would capture more value than the box makers.",
+    "text": "Software, not hardware, was where the lasting money would be",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one idea you've been polishing. Pitch a rough version to a real customer or stakeholder this week before building more.",
+    "meaning": "When the Altair 8800 appeared on Popular Electronics' cover in 1975, Gates and Allen offered MITS a BASIC they hadn't finished writing. They built it in weeks, and Allen first ran it on the real machine at the MITS demo in Albuquerque.",
+    "text": "Sell the product first, then build it fast",
+    "type": "idea"
+   },
+   {
+    "apply": "List one thing you give away at work that clients clearly value. Decide whether to price it, scope it or stop doing it.",
+    "meaning": "Gates's 1976 'Open Letter to Hobbyists' attacked the copying of Microsoft's BASIC. It was unpopular with hobbyists, but it set out the principle the company was built on: code is a product, not a free extra.",
+    "text": "Software has value, and somebody has to pay for it",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one past project that 'failed'. Note two skills it gave you that you can use on a current assignment.",
+    "meaning": "Before Microsoft, Gates and Allen's Traf-O-Data venture analysed traffic-counter tapes and never became a real business. The authors show how such teenage projects gave them programming depth and deal experience that paid off later.",
+    "text": "Early setbacks can be cheap training for the real thing",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next negotiation, list the rights you could keep, such as reuse or resale, not just the headline price.",
+    "meaning": "In 1980 IBM needed an operating system for its PC. Microsoft bought rights to Tim Paterson's QDOS from Seattle Computer Products, reworked it into MS-DOS, and licensed it to IBM while keeping the right to sell it to other makers.",
+    "text": "The IBM deal: own the license, not the hardware",
+    "type": "idea"
+   },
+   {
+    "apply": "For a business you follow, ask who earns money each time a competitor wins. That player may be the better investment.",
+    "meaning": "Because the IBM PC used off-the-shelf parts and Microsoft could license DOS to anyone, clone makers like Compaq could ship compatible machines. Every clone sold paid Microsoft, so the standard spread faster than IBM could control it.",
+    "text": "Clones turned a single contract into an industry standard",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where your own intensity helps your team and where it drains it. Drop one late-night habit that isn't adding value.",
+    "meaning": "The book depicts Gates as fiercely competitive, sleeping little and grilling staff in technical reviews. That intensity set a demanding culture of long hours and blunt argument, which drove output but also burned people out.",
+    "text": "Gates ran Microsoft on relentless personal intensity",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team meeting, invite the strongest counter-argument to your own proposal before deciding.",
+    "meaning": "Microsoft favoured young, very bright programmers over seasoned managers, and expected ideas to survive tough debate. The authors credit this with fast execution while noting that it made the company hard on outsiders and critics.",
+    "text": "Hire for raw intelligence and let smart people argue",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one key partner who could become a competitor. Note one way to keep working with them while lowering your dependence.",
+    "meaning": "Microsoft wrote software for Apple's Macintosh while building Windows, and later worked with IBM on OS/2 before going its own way. Gates kept options open, using partners' platforms while preparing alternatives of his own.",
+    "text": "Partnerships can be useful even with future rivals",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one project stuck at 'not good enough'. Release a version to a small group and set a date for the next improvement.",
+    "meaning": "Early versions of Windows were slow and widely criticised. Microsoft kept releasing upgrades until Windows 3.0 in 1990 became a major hit, showing how persistence on a platform can outlast early failures.",
+    "text": "Ship an imperfect version, then keep improving it",
+    "type": "idea"
+   },
+   {
+    "apply": "If you hold equity or options, reread the vesting terms this week and note what you'd need to see to keep holding.",
+    "meaning": "Microsoft's 1986 IPO made Gates, Allen and many early employees rich, partly through stock options. Being public also brought more scrutiny of a company that had grown from a two-man shop to a major firm.",
+    "text": "Going public brought capital, wealth and discipline",
+    "type": "idea"
+   },
+   {
+    "apply": "For a dominant company you cover, list the regulatory risks to its moat and how much of its value depends on them.",
+    "meaning": "By the early 1990s, Microsoft's control of PC operating systems drew complaints from rivals and a Federal Trade Commission investigation. The book closes with Microsoft hugely powerful but facing growing questions about how it competed.",
+    "text": "Dominance invites antitrust scrutiny",
+    "type": "idea"
+   }
+  ],
+  "color": "#143a52",
+  "createdAt": 1796532753507,
+  "library": "finance",
+  "order": 363,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Hard Drive"
  }
 ]
