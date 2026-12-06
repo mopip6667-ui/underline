@@ -1613,5 +1613,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "The Southwest Airlines Way"
+ },
+ {
+  "title": "Al-Biruni",
+  "author": "Life and work",
+  "color": "#0f4a2e",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 359,
+  "source": "hourly",
+  "createdAt": 1796518362403,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Born on the edge of empires, he learned from everyone",
+    "meaning": "Al-Biruni was born in 973 near Kath in Khwarazm, today's Uzbekistan. He worked under a string of rulers across Central Asia and Persia, and wrote mostly in Arabic while drawing on Persian, Greek and later Indian learning.",
+    "apply": "Pick one field next door to yours and read one serious source from it this week. Note one idea you could borrow."
+   },
+   {
+    "type": "idea",
+    "text": "Young, he challenged Ibn Sina on Aristotle",
+    "meaning": "In letters exchanged around 997, al-Biruni sent the young Ibn Sina questions attacking points in Aristotle's physics and cosmology, such as whether a vacuum is possible. The exchange shows two great minds testing authority instead of repeating it.",
+    "apply": "Write down one belief your team treats as settled. Ask a sharp colleague to argue against it for ten minutes."
+   },
+   {
+    "type": "idea",
+    "text": "Every culture keeps time differently; he mapped them all",
+    "meaning": "His early book, The Chronology of Ancient Nations, compared the calendars, eras and festivals of Persians, Greeks, Jews, Christians, Arabs and others. To line up dates he had to understand each people's astronomy and customs.",
+    "apply": "When two reports use different definitions, like fiscal years or adjusted earnings, build a simple bridge table before comparing them."
+   },
+   {
+    "type": "idea",
+    "text": "Conquest carried him to Ghazni, and then to India",
+    "meaning": "When Mahmud of Ghazni took Khwarazm in 1017, al-Biruni was brought to Ghazni. He travelled into northwestern India with the sultan's campaigns and turned a forced posting into years of fieldwork.",
+    "apply": "Treat an assignment you didn't choose as research. List three things you can learn there that peers elsewhere can't."
+   },
+   {
+    "type": "idea",
+    "text": "He learned Sanskrit to read India in its own words",
+    "meaning": "Rather than rely on hearsay, al-Biruni studied Sanskrit with Indian scholars and read texts on philosophy, astronomy and religion. His book on India, finished around 1030, quotes those sources directly.",
+    "apply": "Before judging a company or market, read a primary source: the filing, the contract, the customer review, not just a summary."
+   },
+   {
+    "type": "idea",
+    "text": "Describe others fairly before you judge them",
+    "meaning": "His India book sets out Hindu beliefs as Hindus explained them, often comparing them with Greek ideas and with Islam. Scholars see it as an early model of careful, comparative study of another culture.",
+    "apply": "In your next disagreement, restate the other side's view until they agree it's accurate. Only then give your own."
+   },
+   {
+    "type": "idea",
+    "text": "He measured the Earth from a single mountain",
+    "meaning": "Near the fort of Nandana, in today's Pakistan, he measured how far the horizon dipped as seen from a hilltop of known height. With trigonometry he estimated the Earth's radius at a figure close to the modern value.",
+    "apply": "Look for a clever shortcut measure: one number you can collect cheaply that tells you most of what a costly study would."
+   },
+   {
+    "type": "idea",
+    "text": "Does the Earth spin? He kept the question open",
+    "meaning": "Al-Biruni discussed whether the Earth rotates and noted that the astronomical calculations work either way. He judged the question hard to settle and left it to further argument rather than claim certainty.",
+    "apply": "Separate what your model needs from what you'd like to be true. Flag the open questions instead of quietly assuming them."
+   },
+   {
+    "type": "idea",
+    "text": "A rich astronomy handbook, dedicated to a sultan",
+    "meaning": "His Mas'udic Canon, written for Mahmud's son Mas'ud, gathered astronomy, mathematical geography and trigonometry in one large reference work. It drew on and corrected earlier Greek, Indian and Islamic results.",
+    "apply": "Turn your scattered notes on one topic into a single reference document your team can reuse and correct."
+   },
+   {
+    "type": "idea",
+    "text": "Weighing gems and metals with careful precision",
+    "meaning": "In his book on precious stones and minerals he recorded the specific gravity of many metals and gems, measured with a vessel that displaced water. He also collected trade lore on prices and sources.",
+    "apply": "Back up one qualitative claim in your current work with a measured number, and note how you got it."
+   },
+   {
+    "type": "idea",
+    "text": "Healing plants catalogued from many languages",
+    "meaning": "Late in life he wrote a book on pharmacology, listing medicinal substances with their names in Arabic, Persian, Greek, Syriac, Sanskrit and other languages. Clear names, he saw, prevent dangerous mix-ups.",
+    "apply": "Write a short glossary of the terms your team uses loosely. Agree on one meaning each before the next big project."
+   },
+   {
+    "type": "idea",
+    "text": "Curious to the last breath",
+    "meaning": "A well-known story holds that, close to death around 1050, he asked a visitor about a fine point of inheritance law, saying it was better to die knowing than ignorant. The tale may be embellished, but it fits his life.",
+    "apply": "Keep a running list of questions you want answered. Close one this week, however small."
+   }
+  ],
+  "id": "al-biruni-2026120519"
  }
 ]
