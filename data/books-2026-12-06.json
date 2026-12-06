@@ -168,5 +168,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "Morgan: American Financier"
+ },
+ {
+  "id": "utopia-2026120602",
+  "title": "Utopia",
+  "author": "Thomas More",
+  "color": "#3b2a5a",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 366,
+  "source": "hourly",
+  "createdAt": 1796543587696,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The name is a pun: 'no place' echoing 'good place'",
+    "meaning": "More coined Utopia from Greek ou-topos (no place), echoing eu-topos (good place). The joke frames everything: an ideal society offered as a thought experiment, not a blueprint, so readers must decide what is serious.",
+    "apply": "When you pitch an ideal end state this week, label it as a north star and list which parts are realistic now."
+   },
+   {
+    "type": "idea",
+    "text": "Should a wise person advise kings, or stay out of it?",
+    "meaning": "Book I opens with Raphael Hythloday refusing to serve a prince: rulers prefer war and flattery to honest counsel. The character More replies that a counsellor should still work indirectly, making bad things less bad when he cannot make them good.",
+    "apply": "Pick one decision you can't win outright and push for the smaller improvement you can actually get."
+   },
+   {
+    "type": "idea",
+    "text": "Hanging thieves fails when poverty is what makes thieves",
+    "meaning": "Hythloday argues England executes thieves yet theft keeps rising, because men without land or work have no other way to eat. Harsh punishment without addressing the cause is both cruel and useless.",
+    "apply": "For a recurring problem at work, ask what pushes people into it before adding a new penalty or rule."
+   },
+   {
+    "type": "idea",
+    "text": "Enclosure turned gentle sheep into devourers of men",
+    "meaning": "The book's most famous image: landlords fencing fields for profitable wool pasture evicted farming families, leaving villages empty and people destitute. More saw how a lucrative business shift could quietly wreck communities.",
+    "apply": "In your next investment memo, add a line on who bears the cost of the company's most profitable move."
+   },
+   {
+    "type": "idea",
+    "text": "Utopia abolishes private property and money inside the island",
+    "meaning": "Hythloday claims that wherever property is private and money measures everything, justice and prosperity are nearly impossible. Utopians share goods from common storehouses, and families take what they need.",
+    "apply": "Notice one place your team hoards information or budget; propose a shared pool and see what changes."
+   },
+   {
+    "type": "idea",
+    "text": "A six-hour workday is enough when no one is idle",
+    "meaning": "Utopians work six hours and still have plenty, because everyone works: no idle nobles, retinues or beggars, and no labour wasted on luxuries. Free time goes to lectures, study and conversation.",
+    "apply": "Audit a week of your hours for work that only serves status or vanity, and cut one block of it."
+   },
+   {
+    "type": "idea",
+    "text": "City and country rotate so everyone learns to farm",
+    "meaning": "Citizens take turns living on rural farms for two years before returning to the cities, so farming knowledge is spread across the whole people and no class is stuck with the hardest work forever.",
+    "apply": "Spend an hour this week doing the front-line work your decisions affect, then adjust one decision."
+   },
+   {
+    "type": "idea",
+    "text": "Gold is used for chamber pots and prisoners' chains",
+    "meaning": "To keep people from worshipping gold, Utopians make it into chamber pots and the fetters of slaves; children play with jewels and drop them as they grow up. Foreign envoys dressed in gold are mistaken for servants.",
+    "apply": "Before a big purchase or deal, ask what the thing is actually useful for, apart from what it signals."
+   },
+   {
+    "type": "idea",
+    "text": "Pleasure is the goal, but only pleasure rightly ordered",
+    "meaning": "Utopians hold that happiness lies in pleasure, yet they rank honest, healthy and mental pleasures above false ones like gambling, hunting or pride in fine clothes. It is a reasoned, almost Epicurean ethics.",
+    "apply": "List what gave you real satisfaction last week versus what just felt urgent, and schedule more of the first."
+   },
+   {
+    "type": "idea",
+    "text": "Few laws, plain enough that everyone can read them",
+    "meaning": "Utopia keeps a small set of simple laws and has no lawyers; each person pleads his own case. More's point is that complexity favours the clever and the rich over ordinary people seeking justice.",
+    "apply": "Rewrite one policy, contract clause or process doc so a new hire could follow it without help."
+   },
+   {
+    "type": "idea",
+    "text": "They avoid battle, preferring bribes, hirelings and cunning",
+    "meaning": "Utopians despise war's glory, hire mercenaries, and offer rewards for an enemy king's death to end conflicts with less bloodshed. More presents this calculating approach with irony; Utopia also keeps slaves, so it is no simple paradise.",
+    "apply": "When a conflict flares, look for the cheapest path to resolution rather than the most satisfying win."
+   },
+   {
+    "type": "idea",
+    "text": "More wishes for much of Utopia rather than expects it",
+    "meaning": "In the closing lines the character More says many of Utopia's customs seem absurd, yet there are many things he would wish rather than hope to see in his own country. The book leaves the gap between ideal and real open.",
+    "apply": "Write down one ideal you'd like for your team, then one step that moves toward it within current limits."
+   }
+  ]
  }
 ]
