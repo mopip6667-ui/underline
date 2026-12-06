@@ -1,0 +1,87 @@
+[
+ {
+  "id": "the-intelligent-reit-investor-2026120600",
+  "author": "Stephanie Krewson-Kelly & R. Brad Thomas",
+  "cards": [
+   {
+    "apply": "List the buildings you use most (offices, stores, warehouses, towers) and look up which listed REIT owns one of them.",
+    "meaning": "Congress created REITs in 1960 so ordinary savers could own income-producing property the way they own stocks. A REIT pools capital to own or finance real estate, and its shares trade daily instead of tying money up for years.",
+    "text": "REITs let anyone own a slice of the landlord business",
+    "type": "idea"
+   },
+   {
+    "apply": "When you screen a REIT, check how its growth is funded: retained cash, new shares or new debt.",
+    "meaning": "To keep REIT status, a company must distribute at least 90% of its taxable income as dividends, and in return it generally avoids corporate income tax. That makes REITs income machines, but it also means growth must be funded with new debt or equity.",
+    "text": "Pay out 90% of income, skip the corporate tax",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at any REIT or real estate fund you hold and confirm whether it owns properties, loans, or both.",
+    "meaning": "Equity REITs own property and earn rent. Mortgage REITs hold real estate loans and securities and earn the spread between borrowing and lending, which makes them far more sensitive to interest rates and leverage.",
+    "text": "Know whether you own buildings or loans",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one property sector and write down its typical lease length and its main demand driver.",
+    "meaning": "Offices, malls, warehouses, apartments, hospitals, self-storage and data centres differ in lease length, tenant quality and what drives demand. Hotels reprice nightly; net-lease properties can lock in rent for a decade or more.",
+    "text": "Every property type has its own economics",
+    "type": "idea"
+   },
+   {
+    "apply": "For one REIT you follow, find its weighted average lease term and how much rent rolls over in the next two years.",
+    "meaning": "Short leases let a landlord raise rents quickly in a boom but expose it fast in a bust. Long leases with built-in escalators behave more like bonds: steadier, but slow to capture inflation or rising market rents.",
+    "text": "Lease length decides how fast income can change",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull a REIT's last earnings release and compare its net income per share with its FFO per share.",
+    "meaning": "Accounting depreciation treats buildings as if they steadily lose value, which often understates real estate earnings. Funds from operations (FFO) adds depreciation back and strips out gains on property sales, giving a truer picture of operating results.",
+    "text": "Judge REITs by FFO, not net income",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting an AFFO figure, read the reconciliation table and note what the company chose to add back.",
+    "meaning": "Adjusted FFO subtracts recurring capital spending, leasing costs and non-cash rent adjustments. It's a better gauge of dividend capacity, but it has no standard definition, so check how each company calculates it.",
+    "text": "AFFO shows the cash that can actually be paid out",
+    "type": "idea"
+   },
+   {
+    "apply": "Divide a REIT's annual dividend by its AFFO per share. Flag anything near or above 100%.",
+    "meaning": "If a REIT pays out more than its adjusted cash flow, the gap is being filled with debt, asset sales or new shares. A payout with a cushion below AFFO is more likely to survive a downturn and still grow.",
+    "text": "A dividend above AFFO is borrowed, not earned",
+    "type": "idea"
+   },
+   {
+    "apply": "Find an analyst NAV estimate for one REIT and work out its premium or discount to the share price.",
+    "meaning": "Net asset value estimates what the properties would fetch privately, minus debt. A REIT at a premium can issue shares to buy property and raise value per share; one at a discount may be cheap, or the market may doubt its assets or management.",
+    "text": "Compare the share price with net asset value",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one REIT's debt maturity schedule. Note how much comes due in the next three years and at what rates.",
+    "meaning": "Leverage, debt maturities and the mix of fixed and floating rates determine whether a REIT can ride out a credit freeze. In 2008–09, heavily indebted REITs had to sell shares near the lows, permanently diluting holders.",
+    "text": "The balance sheet decides who survives a crunch",
+    "type": "idea"
+   },
+   {
+    "apply": "Read a REIT's proxy statement and find how management is paid and how many shares insiders own.",
+    "meaning": "Look at who runs the REIT and how they're paid. Externally managed REITs that pay fees based on asset size can reward growth for its own sake; meaningful insider ownership and a record of disciplined capital allocation are better signs.",
+    "text": "Management and alignment matter as much as buildings",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your real estate exposure by sector. If one sector dominates, decide whether that is a deliberate bet.",
+    "meaning": "Rate moves can swing REIT prices in the short run, but over long periods rent growth and reinvested dividends drive returns. The authors argue for owning REITs across several sectors as part of a broader portfolio, for income and diversification.",
+    "text": "Build a diversified REIT mix for the long run",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a12",
+  "createdAt": 1796536405291,
+  "library": "finance",
+  "order": 364,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Intelligent REIT Investor"
+ }
+]

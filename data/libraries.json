@@ -19,8 +19,8 @@
        "t": "The Joys of Compounding"
       },
       {
-       "t": "Margin of Safety",
-       "a": "Seth Klarman"
+       "t": "Richer, Wiser, Happier",
+       "a": "William Green"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "The Everything War"
       },
       {
-       "t": "Hard Drive",
-       "a": "James Wallace & Jim Erickson"
+       "t": "Character Limit",
+       "a": "Kate Conger & Ryan Mac"
       }
      ]
     },
@@ -51,12 +51,12 @@
        "t": "Factory Man"
       },
       {
-       "a": "Thomas Gryta and Ted Mann",
-       "t": "Lights Out"
+       "a": "Bob Lutz",
+       "t": "Car Guys vs. Bean Counters"
       },
       {
-       "t": "Car Guys vs. Bean Counters",
-       "a": "Bob Lutz"
+       "t": "Power Play",
+       "a": "Tim Higgins"
       }
      ]
     },
@@ -69,12 +69,12 @@
        "t": "Empires of the Sky"
       },
       {
-       "a": "Jody Hoffer Gittell",
-       "t": "The Southwest Airlines Way"
+       "a": "Barnaby Conrad",
+       "t": "Pan Am: An Aviation Legend"
       },
       {
-       "t": "Pan Am: An Aviation Legend",
-       "a": "Barnaby Conrad"
+       "t": "Skyfaring",
+       "a": "Mark Vanhoenacker"
       }
      ]
     },
@@ -83,16 +83,16 @@
      "name": "Materials & Energy",
      "suggest": [
       {
-       "a": "Ernest Scheyder",
-       "t": "The War Below"
-      },
-      {
        "a": "Henry Sanderson",
        "t": "Volt Rush"
       },
       {
-       "t": "Oil, Power, and War",
-       "a": "Matthieu Auzanneau"
+       "a": "Matthieu Auzanneau",
+       "t": "Oil, Power, and War"
+      },
+      {
+       "t": "Private Empire",
+       "a": "Steve Coll"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "The Intelligent REIT Investor",
-       "a": "Stephanie Krewson-Kelly & R. Brad Thomas"
+       "t": "What Every Real Estate Investor Needs to Know About Cash Flow",
+       "a": "Frank Gallinelli"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "The Last Tycoons"
       },
       {
-       "t": "The Money Machine",
-       "a": "Philip L. Zweig"
+       "a": "Philip L. Zweig",
+       "t": "The Money Machine"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "The Cola Wars"
       },
       {
-       "a": "Tony Hsieh",
-       "t": "Delivering Happiness"
+       "t": "Becoming Trader Joe",
+       "a": "Joe Coulombe"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Overtreated"
       },
       {
-       "t": "The Great Influenza",
-       "a": "John M. Barry"
+       "t": "America's Bitter Pill",
+       "a": "Steven Brill"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "The Alchemists"
       },
       {
-       "t": "Capital in the Twenty-First Century",
-       "a": "Thomas Piketty"
+       "t": "Trade Wars Are Class Wars",
+       "a": "Matthew Klein & Michael Pettis"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "Einstein: His Life and Universe"
       },
       {
-       "t": "The Man Who Knew Infinity",
-       "a": "Robert Kanigel"
+       "a": "Robert Kanigel",
+       "t": "The Man Who Knew Infinity"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Medieval Islamic Medicine"
       },
       {
-       "t": "Islamic Science: An Illustrated Study",
-       "a": "Seyyed Hossein Nasr"
+       "a": "Seyyed Hossein Nasr",
+       "t": "Islamic Science: An Illustrated Study"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Entangled Life"
       },
       {
-       "t": "The Ancestor's Tale",
-       "a": "Richard Dawkins"
+       "t": "An Immense World",
+       "a": "Ed Yong"
       }
      ]
     }
@@ -266,11 +266,11 @@
       },
       {
        "a": "Adrian Goldsworthy",
-       "t": "Augustus"
+       "t": "Caesar: Life of a Colossus"
       },
       {
-       "a": "Adrian Goldsworthy",
-       "t": "Caesar: Life of a Colossus"
+       "t": "Ten Caesars",
+       "a": "Barry Strauss"
       }
      ]
     },
@@ -283,12 +283,12 @@
        "t": "The Sword of Allah"
       },
       {
-       "a": "Jason Goodwin",
-       "t": "Lords of the Horizons"
+       "a": "Tom Holland",
+       "t": "In the Shadow of the Sword"
       },
       {
-       "t": "In the Shadow of the Sword",
-       "a": "Tom Holland"
+       "t": "Osman's Dream",
+       "a": "Caroline Finkel"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "Supreme Command",
-       "a": "Eliot A. Cohen"
+       "t": "The Generals",
+       "a": "Thomas E. Ricks"
       }
      ]
     },
@@ -319,12 +319,12 @@
        "t": "Musashi"
       },
       {
-       "a": "Steven Pressfield",
-       "t": "The Warrior Ethos"
+       "a": "Dave Grossman",
+       "t": "On Killing"
       },
       {
-       "t": "On Killing",
-       "a": "Dave Grossman"
+       "t": "The Last Samurai",
+       "a": "Mark Ravina"
       }
      ]
     }
@@ -351,8 +351,8 @@
        "t": "Politics"
       },
       {
-       "t": "The Greeks",
-       "a": "H. D. F. Kitto"
+       "a": "H. D. F. Kitto",
+       "t": "The Greeks"
       }
      ]
     },
@@ -362,15 +362,15 @@
      "suggest": [
       {
        "a": "Ryan Holiday and Stephen Hanselman",
-       "t": "Lives of the Stoics"
-      },
-      {
-       "a": "Ryan Holiday and Stephen Hanselman",
        "t": "The Daily Stoic"
       },
       {
-       "t": "The Practicing Stoic",
-       "a": "Ward Farnsworth"
+       "a": "Ward Farnsworth",
+       "t": "The Practicing Stoic"
+      },
+      {
+       "t": "How to Be a Stoic",
+       "a": "Massimo Pigliucci"
       }
      ]
     },
@@ -389,9 +389,9 @@
        "t": "Utopia"
       },
       {
-       "t": "The Praise of Folly",
        "a": "Erasmus",
-       "free": true
+       "free": true,
+       "t": "The Praise of Folly"
       }
      ]
     }
@@ -412,12 +412,12 @@
        "t": "Behave"
       },
       {
-       "a": "Kevin Simler & Robin Hanson",
-       "t": "The Elephant in the Brain"
-      },
-      {
        "a": "Rory Sutherland",
        "t": "Alchemy"
+      },
+      {
+       "t": "The Mind Is Flat",
+       "a": "Nick Chater"
       }
      ]
     },
@@ -434,8 +434,8 @@
        "t": "Radical Uncertainty"
       },
       {
-       "t": "The Misbehavior of Markets",
-       "a": "Benoit Mandelbrot"
+       "t": "How to Measure Anything",
+       "a": "Douglas W. Hubbard"
       }
      ]
     },
@@ -452,8 +452,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Thinking in Systems",
-       "a": "Donella Meadows"
+       "t": "The Model Thinker",
+       "a": "Scott E. Page"
       }
      ]
     }
@@ -470,16 +470,16 @@
      "name": "Strategy",
      "suggest": [
       {
-       "a": "Joan Magretta",
-       "t": "Understanding Michael Porter"
-      },
-      {
        "a": "David B. Yoffie & Michael A. Cusumano",
        "t": "Strategy Rules"
       },
       {
-       "t": "The Strategy Paradox",
-       "a": "Michael E. Raynor"
+       "a": "Michael E. Raynor",
+       "t": "The Strategy Paradox"
+      },
+      {
+       "t": "The Crux",
+       "a": "Richard Rumelt"
       }
      ]
     },
@@ -496,8 +496,8 @@
        "t": "Hatching Twitter"
       },
       {
-       "t": "The Cold Start Problem",
-       "a": "Andrew Chen"
+       "t": "Founders at Work",
+       "a": "Jessica Livingston"
       }
      ]
     }
@@ -522,8 +522,8 @@
        "t": "The Now Habit"
       },
       {
-       "t": "The Courage to Be Disliked",
-       "a": "Ichiro Kishimi & Fumitake Koga"
+       "t": "Good Habits, Bad Habits",
+       "a": "Wendy Wood"
       }
      ]
     },
@@ -532,16 +532,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Cal Newport",
-       "t": "Slow Productivity"
-      },
-      {
        "a": "Chris Bailey",
        "t": "Hyperfocus"
       },
       {
-       "t": "Time Smart",
-       "a": "Ashley Whillans"
+       "a": "Ashley Whillans",
+       "t": "Time Smart"
+      },
+      {
+       "t": "The Shallows",
+       "a": "Nicholas Carr"
       }
      ]
     }
