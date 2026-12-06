@@ -1188,5 +1188,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "How to Measure Anything"
+ },
+ {
+  "id": "politics-2026120614",
+  "author": "Aristotle",
+  "cards": [
+   {
+    "apply": "List the three groups at work whose debates shape your results most. Show up prepared to one of their discussions this week.",
+    "meaning": "In Book I Aristotle argues we only reach our full potential inside a community, not alone. Speech exists so we can debate what is just and useful, which makes us more political than bees or herds.",
+    "text": "Man is by nature a political animal.",
+    "type": "quote"
+   },
+   {
+    "apply": "Write one sentence on what your team exists to achieve beyond keeping the lights on. Test your next big decision against it.",
+    "meaning": "Households and villages form to meet daily needs, but the city (polis) exists so people can live well. Aristotle judges every community by the purpose it serves, not just by whether it holds together.",
+    "text": "The city exists for the good life, not mere survival.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next purchase or deal, ask what need it serves. If the only answer is 'more', pause and reconsider.",
+    "meaning": "Aristotle separates managing a household's real needs from trade pursued for unlimited gain. He sees endless accumulation as confusing a means (money) with the end (living well), and he condemns interest on loans as the least natural form.",
+    "text": "Wealth-getting has a natural limit; money-chasing does not.",
+    "type": "idea"
+   },
+   {
+    "apply": "Give each recurring task on your team a single named owner. Shared ownership usually means nobody follows through.",
+    "meaning": "Book II critiques Plato's Republic: abolishing private property and families would weaken care, since what belongs to everyone is looked after by no one. Aristotle prefers private ownership with generous shared use.",
+    "text": "He tested Plato's ideal city and found it wanting.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one decision forum you only watch from the sidelines. Contribute a concrete proposal to it this week.",
+    "meaning": "Aristotle defines citizenship by participation: holding office and serving in the courts and assembly. Living somewhere is not enough; what counts is taking part in deliberation and decisions.",
+    "text": "A citizen is one who shares in judging and ruling.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where your company's incentives reward behaviour you wouldn't call good. Flag one such misalignment to your manager.",
+    "meaning": "A good citizen is good relative to his constitution, so the virtue varies by regime. Only in the best city do the two coincide, because there the regime itself aims at virtue.",
+    "text": "A good citizen is not always a good person.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one policy you control: does it serve the whole group or a few insiders? Adjust it if the latter.",
+    "meaning": "Rule by one, few or many can serve the common good (kingship, aristocracy, polity) or the rulers' own interest (tyranny, oligarchy, democracy). The test is whose interest the rulers serve, not how many rule.",
+    "text": "Six constitutions: three true forms and their corruptions.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next dispute, name the specific kind of fairness each side assumes. Agreeing on the measure often ends the fight.",
+    "meaning": "Aristotle observes that the true difference is rich versus poor, not few versus many. Each side mistakes equality in one respect, freedom or money, for equality in all, and that partial idea of justice breeds conflict.",
+    "text": "Oligarchy and democracy really divide over wealth.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one rule you keep making exceptions to. Either enforce it consistently or rewrite it.",
+    "meaning": "Aristotle argues that law is reason without passion, while even good rulers get swayed by anger or interest. Officials should decide only where the law cannot speak in detail.",
+    "text": "Laws, well made, should rule rather than any person.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a market or company, check whether the customer base is concentrated at the extremes. A broad middle usually means steadier demand.",
+    "meaning": "Book IV praises a constitution resting on people of moderate means, who neither covet others' goods nor provoke envy. Where the middle is large, extremes of rich and poor cannot easily seize power.",
+    "text": "A large middle class makes a city stable.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a quiet team member what feels unfair right now. Fix small grievances before they become a resignation.",
+    "meaning": "Book V traces upheaval to perceived inequality, insolence, fear and disproportionate growth of one group. The trigger may be trivial, but the cause is a deep grievance about justice that has built up.",
+    "text": "Revolutions start over small things but not for small reasons.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one hour this week of reading unrelated to your job targets. Treat good use of free time as a skill to build.",
+    "meaning": "In Books VII and VIII Aristotle insists the city must educate its young publicly and in its own spirit. Its highest aim is preparing people to use leisure well, not only to work or fight.",
+    "text": "Education should fit the constitution and train for leisure.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3d4a",
+  "createdAt": 1796587091084,
+  "library": "mind",
+  "order": 378,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Politics"
  }
 ]
