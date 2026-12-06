@@ -593,5 +593,90 @@
     "apply": "Name one assumption your business treats as permanent. Sketch how you would adapt if it changed in the next five years."
    }
   ]
+ },
+ {
+  "id": "the-price-of-time-2026120607",
+  "title": "The Price of Time",
+  "author": "Edward Chancellor",
+  "color": "#2c3f1a",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 371,
+  "source": "hourly",
+  "createdAt": 1796561580298,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Interest is the price of time",
+    "meaning": "Chancellor argues interest is how a society values the present against the future. It pays savers to wait, charges borrowers for impatience and sets the discount rate behind every asset price.",
+    "apply": "Pick one holding and note the discount rate your valuation assumes. Ask how the price changes if that rate rises two points."
+   },
+   {
+    "type": "idea",
+    "text": "Interest is older than money itself",
+    "meaning": "Interest-bearing loans of grain and livestock appear in Mesopotamian records thousands of years before coins existed. Chancellor uses this to argue interest is a basic feature of economic life, not a modern invention to be managed away.",
+    "apply": "When a model treats near-zero rates as normal, flag it. Base cases built on historically unusual conditions deserve a stress test."
+   },
+   {
+    "type": "idea",
+    "text": "Judge low rates by what is not seen",
+    "meaning": "Borrowing Bastiat's idea of the seen and the unseen, Chancellor says central banks see the jobs and asset gains cheap money creates. They miss the hidden costs: misallocated capital, fragile balance sheets and future crises.",
+    "apply": "For your next decision memo, add a line listing the second-order costs nobody will measure. Make the unseen side explicit."
+   },
+   {
+    "type": "quote",
+    "text": "John Bull can stand many things, but he cannot stand two per cent.",
+    "meaning": "Walter Bagehot's line from Lombard Street, which Chancellor revives. When safe returns fall too low, savers abandon caution and chase yield into speculative schemes, which is how cheap money breeds manias.",
+    "apply": "Check where you have stretched for yield lately. List any position you would not own if cash paid 5%."
+   },
+   {
+    "type": "idea",
+    "text": "John Law showed how cheap money inflates bubbles",
+    "meaning": "Law's paper-money scheme in 1710s France pushed rates down and Mississippi Company shares up, then collapsed in 1720. Chancellor treats it as the template for every later episode of easy credit chasing assets.",
+    "apply": "Compare a hot sector's valuations to its cost of funding. Note how much of the story depends on money staying cheap."
+   },
+   {
+    "type": "idea",
+    "text": "Market rates should track the natural rate",
+    "meaning": "Following Knut Wicksell, Chancellor says trouble starts when banks hold the market rate below the economy's natural rate of return. Credit then expands faster than real savings, fuelling booms that end in busts.",
+    "apply": "When rates are cut sharply, watch credit growth in your coverage area. Fast loan growth without income growth is an early warning."
+   },
+   {
+    "type": "idea",
+    "text": "Each rescue sets up a bigger crisis",
+    "meaning": "Chancellor criticises the habit of cutting rates after every market slump since the late 1980s. Investors come to expect a central-bank safety net, take more risk, and the next downturn needs even lower rates.",
+    "apply": "Ask whether your thesis assumes policymakers will rescue the market. Price a version of the case where they don't."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap money keeps zombie companies alive",
+    "meaning": "Firms that can't cover interest from profits survive when credit is nearly free. Chancellor, drawing on BIS research, argues they tie up workers and capital and help explain weak productivity growth after 2008.",
+    "apply": "Screen your universe for companies whose operating profit has trailed interest expense for three years. Note who refinances next."
+   },
+   {
+    "type": "idea",
+    "text": "Low rates widen the wealth gap",
+    "meaning": "Easy money lifts the prices of shares and property, which the already wealthy own. Chancellor, echoing Cantillon, argues those closest to new credit gain first, while savers and young buyers fall behind.",
+    "apply": "When you assess housing or equity markets, separate gains from earnings growth and gains from falling rates."
+   },
+   {
+    "type": "idea",
+    "text": "Financial engineering thrives on near-zero rates",
+    "meaning": "Leveraged buyouts, share buybacks funded with debt and long-duration bets all look brilliant when borrowing is cheap. Chancellor says they move wealth around more than they create it, and cheap money rewards them.",
+    "apply": "For a buyout or buyback story, rerun the returns at a higher cost of debt. See how much value survives."
+   },
+   {
+    "type": "idea",
+    "text": "Repressed savers pay a hidden tax",
+    "meaning": "Holding rates below inflation shrinks the real value of debt while quietly eroding savings and pension funding. Chancellor sees this financial repression as a transfer from savers to governments and borrowers.",
+    "apply": "Compare the yield on your cash and bonds to inflation. If the real return is negative, decide whether that's deliberate."
+   },
+   {
+    "type": "idea",
+    "text": "Ignore the price of time and it returns",
+    "meaning": "Writing as inflation came back in 2021 and 2022, Chancellor argues that suppressing interest can't last forever. When rates rise, the fragilities built during the cheap-money years are exposed at once.",
+    "apply": "List the three assumptions in your portfolio most exposed to higher-for-longer rates. Size one hedge this week."
+   }
+  ]
  }
 ]
