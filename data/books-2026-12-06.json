@@ -1613,5 +1613,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "The Model Thinker"
+ },
+ {
+  "id": "private-empire-2026120619",
+  "title": "Private Empire",
+  "author": "Steve Coll",
+  "color": "#4a1f2c",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 383,
+  "source": "hourly",
+  "createdAt": 1796604702000,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "ExxonMobil behaves less like a company than a state",
+    "meaning": "Coll's central argument is that Exxon runs its own foreign policy, security operations and diplomacy, often independent of Washington. With revenues rivalling national economies, it negotiates with governments as a near-equal.",
+    "apply": "For one large holding, list where it has more leverage than the governments it deals with. That's a risk and a moat worth pricing."
+   },
+   {
+    "type": "idea",
+    "text": "The Valdez spill rewired the culture around safety",
+    "meaning": "After the 1989 Exxon Valdez disaster in Alaska, Exxon built a rigid system of operational controls known as OIMS. Coll shows how this discipline became near-religious, measuring and auditing almost everything that could go wrong.",
+    "apply": "Pick the one failure that would hurt your team most and write a short checklist that stops it. Review it monthly."
+   },
+   {
+    "type": "idea",
+    "text": "Lee Raymond built a culture of fierce, insular discipline",
+    "meaning": "Raymond, CEO from 1993 to 2005, was brilliant, combative and contemptuous of outside opinion. He drove costs down and returns up, but his style made Exxon feared and distrusted far beyond the oil patch.",
+    "apply": "Ask a peer outside your team how your group is perceived. Results without trust carry a cost you may not see yet."
+   },
+   {
+    "type": "idea",
+    "text": "The Mobil merger created a giant built for decades",
+    "meaning": "The 1999 Exxon–Mobil deal, one of the largest mergers of its time, recombined two pieces of Rockefeller's old Standard Oil. Scale let Exxon fund megaprojects that smaller rivals couldn't carry alone.",
+    "apply": "When screening an industry, ask which projects only the biggest player can finance. That's where scale truly matters."
+   },
+   {
+    "type": "idea",
+    "text": "Return on capital was the company's true religion",
+    "meaning": "Exxon judged everything by return on capital employed and refused to chase assets at peak prices. That patience made it the industry's most profitable major for years while rivals overpaid in booms.",
+    "apply": "For your next model or pitch, show return on capital alongside growth. A business that grows while earning poor returns destroys value."
+   },
+   {
+    "type": "idea",
+    "text": "Oil majors live on a treadmill of replacing reserves",
+    "meaning": "Every barrel pumped must be replaced by a new one found or bought, or the company slowly shrinks. Coll shows how pressure to book proved reserves shaped deals in risky countries.",
+    "apply": "For any asset that depletes, whether a mine, a client list or a license, estimate how fast it runs down and what replaces it."
+   },
+   {
+    "type": "idea",
+    "text": "Most of the world's oil belongs to governments, not majors",
+    "meaning": "National oil companies control the bulk of global reserves, so Exxon must bargain for access. When Venezuela's Chávez seized projects in 2007, Exxon refused his terms, left and fought through international arbitration.",
+    "apply": "Map the counterparty who can change the rules on you. Plan your walk-away terms before you need them."
+   },
+   {
+    "type": "idea",
+    "text": "Operating in kleptocracies brings oil money and moral hazard",
+    "meaning": "In places like Equatorial Guinea and Chad, Exxon's payments flowed to ruling elites while ordinary citizens stayed poor. A World Bank plan to steer Chad's oil revenue to the poor collapsed when the government rewrote the rules.",
+    "apply": "Before entering a deal, ask where the cash ultimately goes. Reputational risk often hides in the payment trail."
+   },
+   {
+    "type": "idea",
+    "text": "Security for hire can make a company complicit",
+    "meaning": "In Aceh, Indonesia, soldiers guarding Exxon's gas fields were accused of serious abuses against villagers, leading to a long US lawsuit. Coll uses it to show how hard it is to outsource force cleanly.",
+    "apply": "Review one key vendor whose conduct could become your headline. Know what they do in your name."
+   },
+   {
+    "type": "idea",
+    "text": "Exxon spent years fighting the politics of climate change",
+    "meaning": "Under Raymond, Exxon funded groups that cast doubt on climate science and lobbied against carbon limits. Rex Tillerson, CEO from 2006, softened the tone and voiced support for a carbon tax as a cleaner alternative.",
+    "apply": "Identify one long-term risk your firm treats as a PR issue. Write down what you'd do if it became a regulation."
+   },
+   {
+    "type": "idea",
+    "text": "The XTO deal was a big bet on American shale gas",
+    "meaning": "In 2009 Exxon bought XTO Energy, a major US natural gas producer, for around $40 billion. It marked a shift toward shale just before gas prices slumped, a reminder that even disciplined giants misjudge cycles.",
+    "apply": "For a deal you admire, check what the commodity price did in the two years after. Timing can matter as much as strategy."
+   },
+   {
+    "type": "idea",
+    "text": "Thinking in decades outlasts any president",
+    "meaning": "Exxon's projects run 30 to 40 years, longer than any administration, so it treats politicians as passing weather. That long horizon is its edge and also why it often seemed unaccountable.",
+    "apply": "Write down one decision you'd make differently if you judged it over ten years rather than one quarter."
+   }
+  ]
  }
 ]
