@@ -423,5 +423,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Candide"
+ },
+ {
+  "id": "all-the-devils-are-here-2026120705",
+  "title": "All the Devils Are Here",
+  "author": "Bethany McLean & Joe Nocera",
+  "color": "#3b1e4a",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 393,
+  "source": "hourly",
+  "createdAt": 1796640785185,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "No single villain caused the crisis; nearly everyone took part",
+    "meaning": "The title echoes Shakespeare's Tempest: hell is empty and all the devils are here. McLean and Nocera argue the 2008 crash came from lenders, banks, rating agencies, regulators and borrowers each acting on their own incentives at once.",
+    "apply": "When reviewing a failure this week, list every party whose incentives fed it rather than hunting for one culprit."
+   },
+   {
+    "type": "idea",
+    "text": "Mortgage securitization began as a genuinely useful idea",
+    "meaning": "In the 1980s Wall Street learned to pool home loans and sell slices to investors, spreading risk and widening access to credit. The tool was sound; the trouble came when the people making loans no longer kept the risk of them going bad.",
+    "apply": "For any deal you analyse, ask who holds the loss if it fails, and whether the originator still has skin in the game."
+   },
+   {
+    "type": "idea",
+    "text": "Fannie and Freddie privatised profits and socialised risk",
+    "meaning": "The two mortgage giants were shareholder-owned yet widely assumed to have government backing, letting them borrow cheaply and grow huge. The authors show how they fought oversight and capital rules while that implicit guarantee sat with taxpayers.",
+    "apply": "When valuing a company, flag any advantage that rests on an implied guarantee and ask what happens if it's withdrawn."
+   },
+   {
+    "type": "idea",
+    "text": "Credit default swaps were invented to manage risk, not hide it",
+    "meaning": "A JPMorgan team in the 1990s built credit derivatives so banks could shed loan risk and free up capital. Later others used the same tools to pile on leverage and make bets far larger than the underlying loans.",
+    "apply": "Pick one hedge or instrument you use and write down what it protects against, and how it could amplify losses instead."
+   },
+   {
+    "type": "idea",
+    "text": "Subprime lenders were paid for volume, not for loans that lasted",
+    "meaning": "Firms like Ameriquest and Countrywide earned fees on each loan they sold on to Wall Street, so they pushed ever riskier mortgages on borrowers. Once the loan was sold, its future was someone else's problem.",
+    "apply": "Check how your team is paid: if rewards come at signing, add a measure that tracks how the deal performs a year later."
+   },
+   {
+    "type": "idea",
+    "text": "Rating agencies were paid by the issuers they graded",
+    "meaning": "Moody's and S&P earned fees from the banks whose securities they rated, and competed for that business. The authors describe how market-share pressure led to AAA ratings on mortgage bonds that soon collapsed.",
+    "apply": "Treat any third-party rating as a starting point; read the method and ask who paid for it before relying on it."
+   },
+   {
+    "type": "idea",
+    "text": "Capital rules made AAA paper look almost free to hold",
+    "meaning": "Bank rules required little capital against top-rated securities, so banks loaded up on highly rated mortgage bonds. Rules built to make banks safer instead steered them into the very assets that blew up.",
+    "apply": "Ask how a regulation or KPI could be gamed by meeting its letter, and look for where your own metrics invite that."
+   },
+   {
+    "type": "idea",
+    "text": "Regulators trusted markets to police themselves",
+    "meaning": "The book faults Alan Greenspan's Fed and other agencies for declining to rein in predatory lending and derivatives, believing markets would discipline bad actors. Watchdogs also competed to be lenient so banks wouldn't switch to rival regulators.",
+    "apply": "When a process relies on self-policing, add one independent check this week instead of assuming incentives will keep people honest."
+   },
+   {
+    "type": "idea",
+    "text": "Merrill Lynch chased league tables straight into its own losses",
+    "meaning": "Under Stan O'Neal, Merrill raced to lead in mortgage CDOs and kept the hard-to-sell super-senior slices on its books. Being top of the rankings mattered more than the risk building up inside the firm.",
+    "apply": "Before celebrating a ranking or volume target, ask what risk the firm had to keep to hit it."
+   },
+   {
+    "type": "idea",
+    "text": "Goldman cut its mortgage exposure early and kept selling to clients",
+    "meaning": "Goldman grew alarmed about housing in late 2006 and moved to reduce its risk, even betting against mortgages. The authors show how it kept selling mortgage securities to clients, raising hard questions about whose side it was on.",
+    "apply": "When an adviser recommends something, ask directly how they are positioned on it themselves."
+   },
+   {
+    "type": "idea",
+    "text": "AIG insured the crisis without the money to pay claims",
+    "meaning": "AIG's Financial Products unit sold protection on super-senior mortgage debt, collecting premiums on risk it believed would never come due. When values fell, collateral calls drained it, and the government stepped in to rescue it in September 2008.",
+    "apply": "Stress-test one position for liquidity: if you had to post cash tomorrow, where would it come from?"
+   },
+   {
+    "type": "idea",
+    "text": "The fatal assumption: house prices never fall nationwide",
+    "meaning": "Models across Wall Street assumed regional slumps but no national decline, which made pooled mortgages look safe. When prices fell everywhere at once, correlations jumped and supposedly diversified bets failed together.",
+    "apply": "Rerun one model this week with your 'impossible' scenario, such as a broad price drop, and see what breaks."
+   }
+  ]
  }
 ]
