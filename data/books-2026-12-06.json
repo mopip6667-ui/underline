@@ -1953,5 +1953,90 @@
     "apply": "Separate a vivid argument from settled evidence. When a claim feels compelling, ask what research would prove it wrong."
    }
   ]
+ },
+ {
+  "id": "medieval-islamic-medicine-2026120623",
+  "author": "Peter E. Pormann & Emilie Savage-Smith",
+  "cards": [
+   {
+    "apply": "Before building something new, find the best existing work in your field and study it closely. Write down the three ideas you'd reuse.",
+    "meaning": "In 9th-century Baghdad, translators led by Hunayn ibn Ishaq rendered Galen and Hippocrates into Syriac and Arabic. That Greek inheritance became the shared grammar of medicine across the Islamic world.",
+    "text": "Islamic medicine began as an act of translation.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one 'non-natural' lever (sleep, diet, movement or stress) and treat it as part of your performance plan this week.",
+    "meaning": "Physicians worked inside Galenic theory: blood, phlegm, yellow bile and black bile had to stay in balance. Diet, sleep, exercise and emotions were treated as levers for keeping that equilibrium.",
+    "text": "Health meant balance among four humours.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one assumption your team treats as settled and test it against your own recent data before the next review.",
+    "meaning": "Al-Razi wrote 'Doubts about Galen', arguing that his own clinical observations sometimes contradicted the master. The authors show reverence and criticism coexisting in the tradition.",
+    "text": "Respect for Galen didn't stop al-Razi from doubting him.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a simple log of decisions and outcomes for your work. Ten entries in, look for patterns you'd otherwise forget.",
+    "meaning": "Al-Razi recorded readings and patient cases throughout his career; after his death students compiled them into 'al-Hawi', the Comprehensive Book. Observation was gathered patiently, case by case.",
+    "text": "Careful case notes turned into a medical encyclopedia.",
+    "type": "idea"
+   },
+   {
+    "apply": "When two problems look alike, list the specific signs that separate them before choosing a fix.",
+    "meaning": "Al-Razi's treatise on the two diseases set out how their symptoms and course differ. Precise description of what a patient actually showed was as valuable as theory.",
+    "text": "Telling smallpox from measles was a landmark of clinical description.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn a messy area of your expertise into a one-page structure: principles, tools, common problems, standard responses.",
+    "meaning": "The Canon of Medicine arranged theory, drugs, diseases and treatment into a structured whole. Its clarity made it a core textbook in the Islamic world and, in Latin, in European universities for centuries.",
+    "text": "Ibn Sina's Canon organised all of medicine into one system.",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one hands-on process you know with screenshots or diagrams so a colleague could repeat it without you.",
+    "meaning": "In al-Andalus, al-Zahrawi's encyclopedia, the Tasrif, closed with a surgical treatise that drew the instruments themselves. Showing tools visually helped pass on hands-on skill.",
+    "text": "Surgery got its own illustrated manual.",
+    "type": "idea"
+   },
+   {
+    "apply": "Think of one service your organisation offers informally. What would it look like as a lasting, funded system?",
+    "meaning": "The bimaristan, a Persian word for 'house of the sick', grew into large endowed hospitals. Cairo's al-Mansuri hospital, founded by Sultan Qalawun in 1284, had separate wards and served the public.",
+    "text": "Hospitals became civic institutions.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a long-held explanation doesn't fit the facts, write out the alternative clearly instead of patching the old one.",
+    "meaning": "In 13th-century Damascus and Cairo, Ibn al-Nafis argued blood cannot pass through the heart's septum and must travel through the lungs. It is the earliest known description of pulmonary transit.",
+    "text": "Ibn al-Nafis challenged Galen on how blood moves.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who your clients could turn to instead of you, including informal options. Note one reason each might win.",
+    "meaning": "Learned physicians competed with bonesetters, eye doctors, pharmacists, folk healers and practitioners of 'Prophetic medicine'. Patients chose among them, and the authors stress this plurality.",
+    "text": "Patients shopped in a crowded medical marketplace.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the standards a client should hold you to, and check this week's work against them.",
+    "meaning": "Writers such as al-Ruhawi set out a physician's duties and conduct. Sources report that in 931 a Baghdad caliph had Sinan ibn Thabit examine practitioners after a fatal medical error.",
+    "text": "Trust in doctors was earned through ethics and examination.",
+    "type": "idea"
+   },
+   {
+    "apply": "Be wary of tidy rise-and-fall narratives about markets or companies. Ask what kept evolving after the headline peak.",
+    "meaning": "Pormann and Savage-Smith push back on the story of early brilliance followed by decline. Medical writing, hospitals and practice kept developing in later centuries and across many regions.",
+    "text": "Islamic medicine didn't stop after a 'golden age'.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1c2f45",
+  "createdAt": 1796619198480,
+  "library": "science",
+  "order": 387,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Medieval Islamic Medicine"
  }
 ]
