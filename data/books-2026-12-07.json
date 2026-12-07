@@ -678,5 +678,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "Creativity, Inc."
+ },
+ {
+  "id": "an-immense-world-2026120708",
+  "title": "An Immense World",
+  "author": "Ed Yong",
+  "color": "#1e4a3a",
+  "library": "science",
+  "shelf": "life",
+  "order": 396,
+  "source": "hourly",
+  "createdAt": 1796651592942,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every animal lives inside its own sensory bubble",
+    "meaning": "Yong builds on Jakob von Uexküll's idea of the Umwelt: the slice of reality a creature can actually perceive. A tick, a bat and a person in one room inhabit different worlds. Our senses feel complete, but they are a narrow filter.",
+    "apply": "Before your next negotiation or pitch, list what the other side can and can't see from their seat. Frame your case for their view, not yours."
+   },
+   {
+    "type": "idea",
+    "text": "Senses are expensive, so each species keeps only what it needs",
+    "meaning": "Nervous tissue costs a lot of energy, so evolution tunes senses to a creature's way of life rather than to the truth. No animal perceives everything. Each one gets just enough information to eat, mate and avoid being eaten.",
+    "apply": "Audit the reports and dashboards you track. Drop one that never changes a decision and keep the signals that do."
+   },
+   {
+    "type": "idea",
+    "text": "A dog sniffing a lamppost is reading a newspaper",
+    "meaning": "Dogs' noses are built to separate air for smelling from air for breathing, and they explore the world through scent the way we use sight. Elephants carry around 2,000 smell-receptor genes. For many animals, smell is the main channel of information.",
+    "apply": "Spend 15 minutes this week reading a company's or market's raw data in a format you rarely use, like transcripts or filings, to catch what charts hide."
+   },
+   {
+    "type": "idea",
+    "text": "More colour receptors doesn't mean better colour vision",
+    "meaning": "Mantis shrimp have around a dozen types of colour receptor, yet tests show they are poor at telling similar colours apart. Bees, meanwhile, see ultraviolet patterns on flowers that are invisible to us. How a brain uses inputs matters more than how many it has.",
+    "apply": "Don't add another data source to a model by reflex. Ask how the extra input would change your judgment before paying for it."
+   },
+   {
+    "type": "idea",
+    "text": "Detecting harm is not the same as suffering",
+    "meaning": "Many animals have nociceptors that sense damage and trigger reflexes, but pain as a felt experience is harder to prove. Yong walks through the evidence on fish and insects carefully, showing how hard it is to know another being's inner life.",
+    "apply": "When a colleague reacts to a change, separate the visible reaction from how they actually feel. Ask one open question before assuming either way."
+   },
+   {
+    "type": "idea",
+    "text": "Pit vipers see the warmth of their prey",
+    "meaning": "Rattlesnakes and other pit vipers have pit organs that detect infrared heat, letting them strike warm-blooded prey in total darkness. Some beetles even seek out forest fires by sensing their heat. Yong shows senses we lack entirely.",
+    "apply": "Name one market signal your team can't measure today, like customer churn intent, and sketch a cheap proxy you could start tracking."
+   },
+   {
+    "type": "idea",
+    "text": "Insects sing to each other through plant stems",
+    "meaning": "Treehoppers and many other insects send vibrations through leaves and stems, a hidden world of signals researchers only hear with special equipment. A huge share of animal communication travels through surfaces we never notice.",
+    "apply": "Find the 'surface vibrations' in your organisation: informal chats where decisions really form. Join one this week and just listen."
+   },
+   {
+    "type": "idea",
+    "text": "Bats and dolphins build pictures out of echoes",
+    "meaning": "Echolocating bats and toothed whales send out sounds and read the returning echoes to judge distance, shape and texture. It is an active sense: they choose what to probe. Yong shows how fast and precise this sensing can be.",
+    "apply": "Instead of waiting for feedback, send a deliberate probe: a short test email, pilot or price change, and read what bounces back."
+   },
+   {
+    "type": "idea",
+    "text": "Some fish sense the world through electric fields",
+    "meaning": "Weakly electric fish generate a field around their bodies and detect distortions in it to navigate and talk. Sharks and rays use special pores to pick up the tiny electric fields of hidden prey. It is a whole sensory channel humans can only imagine.",
+    "apply": "Ask a peer from a different field how they'd read your current problem. Outside 'senses' often detect what yours miss."
+   },
+   {
+    "type": "idea",
+    "text": "The magnetic sense is real, yet still largely a mystery",
+    "meaning": "Sea turtles, birds and other animals clearly use Earth's magnetic field to navigate, but scientists still argue over how they detect it. Yong treats it as a lesson in humility: the evidence for the behaviour is strong even where the mechanism is unknown.",
+    "apply": "In your next review, label each claim as 'proven', 'observed but unexplained' or 'assumed'. Treat the last group as risks."
+   },
+   {
+    "type": "idea",
+    "text": "Brains weave many senses into one experience",
+    "meaning": "Animals don't use senses one by one; they combine them. An octopus has most of its neurons in its arms, which taste and touch on their own. Yong ends by showing that each creature's world is an integrated whole, not a list of parts.",
+    "apply": "When analysing a company, combine at least three lenses, such as financials, customers and management, before forming a view."
+   },
+   {
+    "type": "idea",
+    "text": "We are flooding other animals' worlds with light and noise",
+    "meaning": "Artificial light draws insects to their deaths and can lead hatchling sea turtles away from the sea, while ship noise drowns out whale calls. Yong argues that protecting nature means protecting its sensescapes, not just its habitats.",
+    "apply": "Cut one source of 'noise' from your team this week, such as a recurring meeting or alert, so the signals that matter can be heard."
+   }
+  ]
  }
 ]
