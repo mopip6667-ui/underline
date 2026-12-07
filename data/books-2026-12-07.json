@@ -1194,5 +1194,90 @@
     "apply": "When criticism stings this week, ask what it shows about your foundations and reply, if at all, with calm rather than heat."
    }
   ]
+ },
+ {
+  "author": "David Goldhill",
+  "cards": [
+   {
+    "apply": "Pick one process at work that 'everyone accepts' is broken. Ask the outsider's question: would a paying customer tolerate this?",
+    "meaning": "Goldhill's father died after picking up an infection in a New York hospital. A media executive, not a doctor, he asked why an industry so expensive tolerates failures that customers would punish anywhere else.",
+    "text": "A preventable hospital infection sparked an outsider's inquiry",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your own policies (health, auto, home). Are you paying to insure small, predictable costs you could simply self-fund?",
+    "meaning": "Real insurance pools rare, ruinous risks. American health coverage instead prepays everyday visits and tests, adding paperwork and overhead to small costs people could budget for themselves.",
+    "text": "Insurance should cover catastrophes, not routine care",
+    "type": "idea"
+   },
+   {
+    "apply": "In any business you cover, find where the end user never sees the price. That's usually where costs drift upward unchecked.",
+    "meaning": "Because insurers and employers pay most bills, patients rarely see or compare prices. Without that pressure, costs rise and providers have little reason to compete on value.",
+    "text": "When someone else pays, nobody shops",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who actually pays a company you're analysing. Its incentives follow that payer, not necessarily the user.",
+    "meaning": "Hospitals and doctors organise around billing codes and payer rules because insurers and Medicare are their real customers. The patient's convenience and safety become secondary.",
+    "text": "Providers serve whoever pays them, and that isn't the patient",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your total compensation statement this week and find what your employer spends on your health plan.",
+    "meaning": "Employer premiums feel like a gift, but they're part of compensation. As health costs climbed, Goldhill argues, they quietly absorbed raises workers would otherwise have received.",
+    "text": "Your 'free' health coverage is paid from your paycheck",
+    "type": "idea"
+   },
+   {
+    "apply": "When modelling any long-dated promise, a pension or a subsidy, separate what was funded from what is merely assumed.",
+    "meaning": "Many retirees believe they prepaid their Medicare through payroll taxes. Goldhill argues most receive far more care than they contributed, with the gap funded by younger workers and borrowing.",
+    "text": "Medicare is a promise, not a savings account",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big purchase or vendor choice, insist on a written price and one quality metric to compare.",
+    "meaning": "Hospital charges are opaque and vary wildly for the same procedure. When neither price nor outcome is visible, good providers can't win share from bad ones.",
+    "text": "Hidden prices make quality impossible to compare",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one metric your team tracks. Is it measuring activity or outcomes? Swap one volume metric for a results metric.",
+    "meaning": "The system pays for volume: more tests, procedures and visits. Goldhill notes that extra spending often brings little added benefit and can bring extra risk.",
+    "text": "More care is not the same as better health",
+    "type": "idea"
+   },
+   {
+    "apply": "When a fix is proposed at work, ask whether it changes incentives or just scales the existing setup.",
+    "meaning": "Goldhill sees reforms like the Affordable Care Act as extending third-party payment rather than fixing it. More people covered under the same incentives means the same cost growth.",
+    "text": "Expanding coverage expands the broken model",
+    "type": "idea"
+   },
+   {
+    "apply": "If you have access to an HSA or similar account, check whether you're using it fully and investing the balance.",
+    "meaning": "His proposal: catastrophic insurance for big events plus personal health accounts funded from wages, so people pay routine costs directly and keep what they don't spend.",
+    "text": "Put health money back in patients' hands",
+    "type": "idea"
+   },
+   {
+    "apply": "In budgeting, make cross-subsidies explicit. Show who pays for whom so the trade-off can be judged openly.",
+    "meaning": "Goldhill keeps a safety net for the poor and chronically ill, but argues targeted subsidies are fairer and cheaper than burying support inside everyone's insurance.",
+    "text": "Help those who need it directly, not through everyone's premiums",
+    "type": "idea"
+   },
+   {
+    "apply": "Talk to one end customer this week about a recent failure. Let their view, not internal metrics, set the fix.",
+    "meaning": "Industries that answer to customers, like airlines, drove errors down because failure cost them business. Goldhill argues healthcare would improve the same way if patients held the purse.",
+    "text": "Treat patients as customers and safety will follow",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f4a10",
+  "createdAt": 1796673170135,
+  "library": "finance",
+  "order": 402,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Catastrophic Care",
+  "id": "catastrophic-care-2026120714"
  }
 ]
