@@ -1698,5 +1698,90 @@
     "apply": "Write down one decision you'd make differently if you judged it over ten years rather than one quarter."
    }
   ]
+ },
+ {
+  "id": "skyfaring-2026120620",
+  "author": "Mark Vanhoenacker",
+  "cards": [
+   {
+    "apply": "On your next flight, skip the screen for the first 20 minutes of the climb and simply watch the ground fall away.",
+    "meaning": "Vanhoenacker, a long-haul airline pilot, argues that air travel became so routine that we treat one of humanity's great wonders as an inconvenience. The book is an attempt to restore that sense of wonder.",
+    "text": "Flying became ordinary, so we stopped seeing the wonder",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one technical idea in your field you use but can't explain simply, and write a three-sentence version a teenager would follow.",
+    "meaning": "He explains flight in plain terms: wings shape moving air to hold up hundreds of tonnes. Seeing air as a substance with weight and currents, not empty space, changes how you experience a flight.",
+    "text": "Lift: aircraft ride on air as ships ride on water",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next trip, block 30 minutes on arrival to walk around before diving into meetings, so your head catches up.",
+    "meaning": "He coins 'place lag' for the disorientation of being in a new city hours after leaving another, separate from jet lag. Fast travel moves us faster than our minds can register the change of place.",
+    "text": "'Place lag': your body lands before your sense of place does",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one 'obvious' assumption in a model or report this week by looking at it from a different projection: per-unit, per-capita or over time.",
+    "meaning": "Long-haul flights follow great-circle routes, which is why a flight from Europe to the US West Coast can pass over Greenland. Flat maps distort what is actually direct.",
+    "text": "On a round planet, the shortest route looks curved",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the invisible 'airways' of your work: write down the hand-offs and approvals a typical deal or project passes through.",
+    "meaning": "Pilots navigate by waypoints and airways laid over the globe, many with five-letter names, some playful. An unseen layer of human order sits over every ocean and desert.",
+    "text": "Wayfinding: invisible roads and named points map the sky",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the 'jet stream' in your market, a tailwind or headwind you don't control, and note how your plan changes if it reverses.",
+    "meaning": "Jet streams high in the atmosphere can add or subtract a lot of time, so eastbound and westbound flights between the same cities take different durations. Planning means working with forces you can't control.",
+    "text": "Wind is a co-pilot that can add or subtract an hour",
+    "type": "idea"
+   },
+   {
+    "apply": "Zoom out on one problem this week: ask how big it looks against your whole year, portfolio or career, then prioritise accordingly.",
+    "meaning": "Hours over oceans, ice and deserts show how little of the planet is covered by cities. The pilot's view gives a humbling sense of scale and of how thinly humans are spread.",
+    "text": "From the cockpit, Earth is mostly water and empty land",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the 'clouds' in your data, early indicators like pipeline, churn or inventory, and review them before the headline numbers.",
+    "meaning": "He describes clouds as information: their shape and height reveal moisture, instability and turbulence ahead. What passengers see as scenery, crews treat as a forecast.",
+    "text": "Pilots read clouds as weather made visible",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one error-prone recurring task into a short written checklist and use it every time this week.",
+    "meaning": "Airliners are built with backups for critical systems and flown by checklists and standard procedures. Much of aviation's safety comes from disciplined routine rather than heroics.",
+    "text": "The machine is a marvel of redundancy and routine",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend ten minutes on a hard problem away from screens tonight; distance and quiet often show patterns daylight busyness hides.",
+    "meaning": "Crossing the dark side of the Earth, he describes city lights, stars and sometimes auroras visible from the flight deck. Night flying turns the planet into a map of human life.",
+    "text": "Night flights reveal a planet lit by cities and stars",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-page 'how I work' note (preferences, hand-off style, deadlines) and share it with a new collaborator.",
+    "meaning": "Pilots often fly with colleagues they've never met, yet shared procedures and language let them cooperate within minutes. Standard ways of working make trust portable.",
+    "text": "Flight crews are strangers who must cooperate at once",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next trip or project, write three things you now notice about your usual routine that you'd stopped seeing.",
+    "meaning": "He closes on homecoming: after crossing the world, seeing your own city from above gives it fresh meaning. Travel's gift is partly how it changes what you see when you return.",
+    "text": "The best part of a journey may be coming home",
+    "type": "idea"
+   }
+  ],
+  "color": "#22406a",
+  "createdAt": 1796608386459,
+  "library": "finance",
+  "order": 384,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Skyfaring"
  }
 ]
