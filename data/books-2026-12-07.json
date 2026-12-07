@@ -1370,5 +1370,90 @@
   "source": "hourly",
   "title": "Gorgias",
   "id": "gorgias-2026120715"
+ },
+ {
+  "id": "radical-uncertainty-2026120716",
+  "title": "Radical Uncertainty",
+  "author": "John Kay and Mervyn King",
+  "color": "#0f3a4a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 404,
+  "source": "hourly",
+  "createdAt": 1796680349212,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Risk can be priced; radical uncertainty cannot.",
+    "meaning": "Following Frank Knight and Keynes, the authors separate risks with known odds, like dice, from uncertainty where we can't even list the outcomes. Most important decisions in business, finance and policy fall in the second group.",
+    "apply": "Pick one big decision on your desk and ask: do I really know the possible outcomes and their odds, or am I pretending?"
+   },
+   {
+    "type": "idea",
+    "text": "Obama called the bin Laden raid a coin flip on purpose.",
+    "meaning": "Advisers gave him confidence levels from about 30% to 95%. He judged that averaging made-up numbers added nothing and decided on the evidence instead. A probability that nobody can ground is false precision.",
+    "apply": "Next time a forecast arrives as one precise percentage, ask what evidence sits behind the number before you lean on it."
+   },
+   {
+    "type": "quote",
+    "text": "What is going on here?",
+    "meaning": "This is the question Kay and King put at the heart of good decisions. Before modelling or estimating, you need a shared understanding of the situation you actually face.",
+    "apply": "Open your next problem-solving meeting by having each person answer this in two sentences before anyone shows a spreadsheet."
+   },
+   {
+    "type": "idea",
+    "text": "Probability works in small worlds, not the large one.",
+    "meaning": "Borrowing from statistician Jimmy Savage, they note that probability theory fits closed 'small worlds' with defined rules. The real 'large world' keeps changing, so the same tools give a false sense of control there.",
+    "apply": "When you build a model, write down the closed-world assumptions it needs, and flag which ones the real market could break."
+   },
+   {
+    "type": "idea",
+    "text": "Puzzles have answers; mysteries only have better framings.",
+    "meaning": "A puzzle, like a crossword, has a clear solution. A mystery, like whether a war will break out, does not; more data helps you frame it but won't settle it. Treating mysteries as puzzles breeds overconfidence.",
+    "apply": "Sort your current open questions into puzzles and mysteries, and stop waiting for data that won't settle the mysteries."
+   },
+   {
+    "type": "idea",
+    "text": "We reason through stories, and that is no defect.",
+    "meaning": "People make sense of complex situations by building narratives, not by computing odds. The authors argue this is how good judgment usually works, while stressing that stories must be checked against evidence.",
+    "apply": "Write the story behind your next recommendation in one paragraph, then list the facts that would prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Test plans against a reference narrative.",
+    "meaning": "A reference narrative is the expected, realistic course of events for a plan. Rather than one precise forecast, it gives a baseline story that you then stress with other plausible stories.",
+    "apply": "For a deal or project you're assessing, draft the most likely story plus two credible alternatives and see where the plan breaks."
+   },
+   {
+    "type": "idea",
+    "text": "'25-sigma' days showed the banks' models were wrong.",
+    "meaning": "In 2007 Goldman's CFO said they had seen 25-standard-deviation moves several days running. Under the models that is practically impossible, which tells you the models, not the world, had failed.",
+    "apply": "When results fall far outside your model's range, revisit the model's assumptions before calling the event a freak."
+   },
+   {
+    "type": "idea",
+    "text": "Many 'biases' are sensible shortcuts in a messy world.",
+    "meaning": "Kay and King push back on the idea that departures from textbook rationality are always errors. In real uncertainty, rules of thumb shaped by experience often do better than axioms built for small worlds.",
+    "apply": "Before overriding a seasoned colleague's gut call, ask what experience it draws on that your model may be missing."
+   },
+   {
+    "type": "idea",
+    "text": "Models illustrate; they don't forecast the future.",
+    "meaning": "Simple models help you see how a system works and what drives it. They mislead when made-up inputs make their outputs look like real predictions, as with many risk and economic models.",
+    "apply": "Present your next model as a sensitivity map of key drivers rather than one point estimate."
+   },
+   {
+    "type": "idea",
+    "text": "Choose strategies that are robust and resilient.",
+    "meaning": "Since you can't optimise for an unknown future, pick plans that do acceptably across many outcomes and can absorb shocks. Buffers, flexibility and slack beat finely tuned optimisation.",
+    "apply": "Check one plan or portfolio this week for a single point of failure, and add a buffer or fallback for it."
+   },
+   {
+    "type": "idea",
+    "text": "Good decisions come from argument and challenge.",
+    "meaning": "The authors favour decision-making where narratives are openly debated and tested by people with different views. Groups that welcome challenge spot weak stories that a lone expert would miss.",
+    "apply": "Assign someone to argue against your next major recommendation before it goes to the decision-maker."
+   }
+  ]
  }
 ]
