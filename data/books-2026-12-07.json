@@ -1018,5 +1018,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "The Conspiracy of Catiline"
+ },
+ {
+  "id": "mistakes-were-made-but-not-by-me-2026120712",
+  "author": "Carol Tavris & Elliot Aronson",
+  "cards": [
+   {
+    "apply": "Next time you feel defensive this week, pause and name the two beliefs that are clashing before you reply.",
+    "meaning": "Building on Leon Festinger, the authors argue that holding two clashing thoughts, like 'I'm smart' and 'I just did something dumb', feels so uncomfortable that we quietly rewrite one of them. Usually we protect the flattering self-image and explain away the evidence.",
+    "text": "Dissonance makes us defend mistakes instead of admitting them",
+    "type": "idea"
+   },
+   {
+    "apply": "List one project you've sunk lots of time into and ask: would I start it today knowing what I now know?",
+    "meaning": "Festinger studied a group expecting the world to end. When the date passed, the most committed members did not quit; many grew more devoted. The more someone has sacrificed for a belief, the harder it is to admit it was wrong.",
+    "text": "When a prophecy fails, true believers often believe harder",
+    "type": "idea"
+   },
+   {
+    "apply": "When you dismiss a colleague's view as obviously wrong, ask what small early choice set you on your path.",
+    "meaning": "Two similar people face a minor temptation, such as cheating on an exam. One gives in, one resists, and each then justifies the choice. Step by step they end up far apart, each convinced the other is plainly wrong.",
+    "text": "Small choices slide people down opposite sides of a pyramid",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next disagreement, state the other side's view so well they'd agree before you argue yours.",
+    "meaning": "The authors call this naive realism: we assume our own view is objective, so anyone who disagrees must be biased or misinformed. We spot others' blind spots easily but feel our own judgment is clean.",
+    "text": "We all think we see the world as it really is",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down every perk, fee or relationship tied to a decision you're making, and disclose them to a peer.",
+    "meaning": "Doctors, scientists and officials who take modest perks from interested parties rarely feel bought. Yet each small favour is justified, and that justification nudges later decisions. Self-justification makes conflicts of interest invisible to the person inside them.",
+    "text": "Small gifts quietly bend the judgment of honest people",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a sceptical stakeholder for a small favour, like their advice on a draft, to start building goodwill.",
+    "meaning": "Known as the Ben Franklin effect: after helping a person, we justify the effort by deciding they deserved it. The mechanism also runs in reverse, since harming someone pushes us to decide they deserved that too.",
+    "text": "Do someone a favour and you'll start to like them",
+    "type": "idea"
+   },
+   {
+    "apply": "Before relying on your memory of a key meeting, check it against notes, emails or someone else's account.",
+    "meaning": "The book calls memory a self-justifying historian. We remember ourselves as wiser, kinder and more consistent than we were, and confident memories can still be wrong. Vividness is no proof of accuracy.",
+    "text": "Memory edits the past to flatter the present self",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one judgment you make often and track outcomes for a month to see how often you're actually right.",
+    "meaning": "Clinicians, therapists and other professionals who never test their judgments get no feedback that they're wrong. Without data, experience breeds confidence rather than accuracy, and evidence against their methods is dismissed.",
+    "text": "Experts can be trapped in a closed loop of certainty",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big decision, assign someone to argue the strongest case that your favoured conclusion is wrong.",
+    "meaning": "The authors show how police and prosecutors who believe they have the right person can explain away contradicting evidence, even DNA exonerations. Admitting a wrongful conviction threatens their sense of being good at the job.",
+    "text": "Investigators who commit to a suspect resist evidence of innocence",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next conflict at work or home, describe the specific action that bothered you, not the person's character.",
+    "meaning": "In relationships, self-justification turns 'you did a thoughtless thing' into 'you are a thoughtless person'. Each partner protects their own story, and the gap widens until contempt sets in.",
+    "text": "Couples fail when blame shifts from behaviour to character",
+    "type": "idea"
+   },
+   {
+    "apply": "If you've upset someone, acknowledge the harm as they experienced it before explaining your intentions.",
+    "meaning": "After a hurt, the one who caused it tends to minimise it and move on, while the one harmed remembers it as larger and more deliberate. Both distortions are self-justifying, and together they keep rifts and feuds going.",
+    "text": "Perpetrators shrink the harm while victims enlarge it",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, admit one small mistake plainly to your team, with what you learned and what you'll change.",
+    "meaning": "The authors argue that saying 'I was wrong' is rare but powerful, and that seeing errors as part of learning makes them easier to admit. Separating the mistake from your worth as a person is the way out.",
+    "text": "Owning a mistake openly builds trust rather than destroying it",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1a5a",
+  "createdAt": 1796665975396,
+  "library": "psych",
+  "order": 400,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Mistakes Were Made (But Not by Me)"
  }
 ]
