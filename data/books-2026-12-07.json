@@ -933,5 +933,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "For God, Country, and Coca-Cola"
+ },
+ {
+  "id": "the-conspiracy-of-catiline-2026120711",
+  "author": "Sallust",
+  "cards": [
+   {
+    "apply": "Pick one piece of work this week you'd want remembered in five years and give it your best hours first.",
+    "meaning": "Sallust opens by arguing that the body is shared with animals but the mind with the gods. Fame won by intellect and deeds lasts; wealth and beauty fade. He frames writing history as a worthy way to serve the state.",
+    "text": "Use your mind to leave something that outlasts you",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big decision this week, write down whether you're acting on analysis or on an urge, and wait a day if it's the urge.",
+    "meaning": "Sallust's line: we use the mind to command and the body to serve. It sets up his whole moral lens: a person, or a city, goes wrong when appetite rules judgment.",
+    "text": "Animi imperio, corporis servitio magis utimur.",
+    "type": "quote"
+   },
+   {
+    "apply": "Scan one company or deal you follow for the same pattern: aggressive acquisitions funded by a stretched balance sheet.",
+    "meaning": "Sallust's portrait of Catiline: greedy for what belonged to others, lavish with his own. The pairing explains his ruin: debt drove his ambition, and ambition deepened his debt.",
+    "text": "Alieni appetens, sui profusus.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next pitch meeting, separate how well the case is told from how well it holds up; score them separately.",
+    "meaning": "Catiline had eloquence enough but too little wisdom. Sallust's point is that persuasive talent without judgment is dangerous, because it can gather followers for a bad cause.",
+    "text": "Satis eloquentiae, sapientiae parum.",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what keeps your team sharp once the big competitor is gone; set one hard external benchmark to measure against.",
+    "meaning": "After Carthage fell in 146 BCE, Sallust says, fortune turned cruel. Without an external threat, the Romans who had endured hardship were undone by leisure and riches, and greed and ambition took over.",
+    "text": "Rome's decline began when it had no rival left",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your own goals this quarter: name what each one is for beyond the money it brings.",
+    "meaning": "Sallust ranks the two drivers of decay. Ambition at least seeks glory, honour and power, which good men also want. Avarice wants money for itself and corrupts body and mind alike.",
+    "text": "Ambition is a nearer vice to virtue than greed",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing credit exposure, look for borrowers who'd gain from chaos; desperation changes behaviour.",
+    "meaning": "Catiline drew in the indebted, the disgraced and veterans who had spent their land grants. Sallust shows how a large class with nothing to lose becomes fuel for whoever promises to wipe the slate clean.",
+    "text": "Debt and ruin make men ready for revolution",
+    "type": "idea"
+   },
+   {
+    "apply": "Limit sensitive deal details to the people who truly need them, and assume anything widely shared will get out.",
+    "meaning": "The plot leaked through Quintus Curius, who boasted to his mistress Fulvia, who passed it to Cicero. Secrets held by many indebted, vain men rarely stay secret for long.",
+    "text": "A conspiracy is undone by a loose tongue",
+    "type": "idea"
+   },
+   {
+    "apply": "Before approving an exception to a rule at work, ask how it would look if someone you distrust invoked it later.",
+    "meaning": "In the Senate debate Caesar argues against executing the conspirators without trial: every bad precedent began as a good measure. Powers granted for a just cause may later be used by the unjust.",
+    "text": "Omnia mala exempla ex rebus bonis orta sunt.",
+    "type": "quote"
+   },
+   {
+    "apply": "Rewrite one euphemism in your next report in plain terms, such as 'adjusted' earnings or a 'reset', and see if the case still holds.",
+    "meaning": "Cato answers Caesar that Rome now calls giving away others' property generosity and recklessness courage. When words are bent, he argues, the state cannot judge danger clearly. His speech carried the Senate.",
+    "text": "Cato: we've lost the true names of things",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice which style your role rewards, then borrow one habit from the other column this week.",
+    "meaning": "Sallust compares the two men he thought greatest of his age. Caesar was praised for generosity and mercy, Cato for integrity and severity; Cato preferred to be good rather than seem good.",
+    "text": "Caesar won by giving, Cato by refusing",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your strongest strengths are aimed at the right goal; redirect one, rather than just working harder.",
+    "meaning": "At Pistoria in 62 BCE Catiline's army was destroyed. His body was found far ahead of his own men, among enemy dead. Sallust notes that courage like his could have served Rome had it been joined to a good cause.",
+    "text": "Catiline died fighting at the front",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2a10",
+  "createdAt": 1796662387309,
+  "library": "history",
+  "order": 399,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "The Conspiracy of Catiline"
  }
 ]
