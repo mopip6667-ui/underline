@@ -593,5 +593,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "Good Habits, Bad Habits"
+ },
+ {
+  "id": "creativity-inc-2026120707",
+  "author": "Ed Catmull with Amy Wallace",
+  "cards": [
+   {
+    "apply": "Before staffing your next project, rank who works on it above which idea you pursue. Swap one weak link before the kickoff.",
+    "meaning": "Catmull argues that a good idea handed to a mediocre team gets fumbled, while a strong team will fix or replace a weak idea. Ideas come from people, so getting the team and its working relationships right comes first.",
+    "text": "Back a great team over a great idea",
+    "type": "idea"
+   },
+   {
+    "apply": "Share a rough first draft of a memo or model with a colleague two days earlier than feels comfortable.",
+    "meaning": "Even Pixar's hits started as confused, broken drafts. Admitting this openly takes the shame out of early failure and makes it normal to show unfinished work, which is the only way it gets better.",
+    "text": "Early on, all of our movies suck.",
+    "type": "quote"
+   },
+   {
+    "apply": "Set up a 45-minute review where peers critique your deal or plan, but you keep the final call. Ask for problems, not solutions.",
+    "meaning": "Pixar's Braintrust is a group of experienced filmmakers who watch a film in progress and speak frankly about what isn't working. Crucially, the director decides what to do with the notes; the group has no authority to force changes.",
+    "text": "The Braintrust: candid notes, no power to command",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, thank the first person who disagrees with you, in front of the group.",
+    "meaning": "Most people know the truth but hold it back to avoid conflict or looking foolish. Catmull uses 'candor' for forthrightness without fear, and says leaders must build trust so it flows instead of waiting for it to appear.",
+    "text": "Candor beats honesty when people feel safe",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one experiment this week small enough that failing costs little, and write down what you'd learn if it fails.",
+    "meaning": "If you try to avoid all mistakes, you avoid originality too. Catmull wants failures to come early and be survivable, so people learn quickly rather than hiding problems until they are expensive.",
+    "text": "Failure is the cost of doing anything new",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one early-stage idea on your team and shield it from KPIs for a month while it takes shape.",
+    "meaning": "The 'Beast' is an organisation's hunger for output that keeps staff busy and budgets met. New ideas start as 'Ugly Babies', awkward and easy to kill. Managers must balance the two so the Beast doesn't eat what's new.",
+    "text": "Feed the Beast, but protect the Ugly Baby",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask two people several levels away from you: what's one thing going wrong here that I probably don't know about?",
+    "meaning": "Catmull found that as Pixar succeeded, leaders saw less of what was really happening; rank filters what reaches the top. Assuming you see everything is the trap. Accept that much is hidden and keep looking for it.",
+    "text": "Most problems are hidden from the people in charge",
+    "type": "idea"
+   },
+   {
+    "apply": "Skip the chain once this week: contact the analyst or engineer who actually owns the data you need.",
+    "meaning": "The org chart describes who reports to whom, not who should communicate. Pixar learned that routing every question through managers slowed work and bred frustration, so it encouraged people to go directly to whoever could help.",
+    "text": "Anyone should be able to talk to anyone",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one deliverable where you've accepted 'good enough' and decide whether it's genuinely B-team work or a reputation risk.",
+    "meaning": "When Toy Story 2 was planned as a cheaper direct-to-video sequel, Pixar decided a lower-quality film would damage the company. It remade the film in roughly nine months, making quality a shared value rather than a step on a checklist.",
+    "text": "Toy Story 2: quality is not optional",
+    "type": "idea"
+   },
+   {
+    "apply": "Visit a site, store or customer you've only read about in reports before finalising your next recommendation.",
+    "meaning": "Pixar sent teams on research trips, such as cooks' kitchens in Paris for Ratatouille, to escape familiar assumptions. Seeing reality first-hand produced details and ideas no one could have invented at a desk.",
+    "text": "Go see for yourself: research beats cliché",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next project, ask everyone for the top five things to repeat and five to never do again.",
+    "meaning": "People dread post-mortems and quickly learn to game them. Catmull suggests changing the format, asking what you'd repeat and what you wouldn't, and using data so the review teaches rather than just assigning blame.",
+    "text": "Post-mortems only work if you vary them",
+    "type": "idea"
+   },
+   {
+    "apply": "When you take over a struggling team, change how people give feedback before you change who is on it.",
+    "meaning": "After Disney bought Pixar in 2006, Catmull and John Lasseter ran Walt Disney Animation Studios too. Instead of merging them, they applied Pixar's ideas about candor and trust to a separate team, which later made hits like Frozen.",
+    "text": "The same principles rebuilt Disney Animation",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a5a",
+  "createdAt": 1796647985641,
+  "library": "business",
+  "order": 395,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "Creativity, Inc."
  }
 ]
