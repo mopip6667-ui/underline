@@ -1103,5 +1103,96 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Mistakes Were Made (But Not by Me)"
+ },
+ {
+  "id": "on-the-happy-life-2026120713",
+  "title": "On the Happy Life",
+  "author": "Seneca",
+  "color": "#1a3a2a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 401,
+  "source": "hourly",
+  "createdAt": 1796669618828,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Decide where you're going before you start running",
+    "meaning": "Seneca opens a letter to his brother Gallio by noting that everyone wants a happy life, yet speed on the wrong road only carries you further from it. First define the goal, then pick the path, and you can measure each day's progress.",
+    "apply": "Write one sentence defining what a good year looks like for you, then check this week's calendar against it."
+   },
+   {
+    "type": "quote",
+    "text": "Nothing, therefore, is more important than that we should not, like sheep, follow the flock that has gone before us",
+    "meaning": "His main enemy is imitation: we treat whatever is popular as good and live by copying others. He even warns that a majority view proves little, since in his words the more people do a thing, the worse it is likely to be.",
+    "apply": "Before your next big call, write down your own reasoning first, then look at what peers or consensus think."
+   },
+   {
+    "type": "idea",
+    "text": "Let the mind, not the eyes, judge what is good",
+    "meaning": "Seneca won't judge a person by wealth or rank, by woollen cloak or crown. Imagining a successful man alone with his thoughts, he has him admit that the prizes he chased made him a target for envy and left him at war with himself.",
+    "apply": "List the goals you're chasing mainly to be seen. Cut or shrink one and give that time to something you'd value unseen."
+   },
+   {
+    "type": "quote",
+    "text": "on the day on which he becomes proof against pleasure he also becomes proof against pain.",
+    "meaning": "Stoic happiness means a mind that is free, steady and not ruled by fear or desire. Pleasure and pain are fickle masters; whoever stops craving the first loosens the grip of the second, because both work on the same hooks.",
+    "apply": "Notice one comfort you feel you can't do without, and go without it for a day to prove to yourself that you can."
+   },
+   {
+    "type": "idea",
+    "text": "Pleasure is a bonus of virtue, not its purpose",
+    "meaning": "His image: a farmer ploughs for corn and finds flowers in the field too, but he didn't plough for flowers. Good conduct can bring joy, but you seek it for itself; asked what he wants from virtue, Seneca answers that she is her own reward.",
+    "apply": "Pick one task you do only for praise or perks and set yourself a standard of quality you'd keep even if no one noticed."
+   },
+   {
+    "type": "idea",
+    "text": "Let virtue lead the way and pleasure follow like a shadow",
+    "meaning": "Seneca doesn't ban pleasure; he ranks it. Bodily comforts should serve like auxiliary troops, servants not masters. Put pleasure in front and you lose virtue and end up possessed by pleasure rather than possessing it.",
+    "apply": "This week, decide your priorities first and only then slot in treats or rewards, never the other way round."
+   },
+   {
+    "type": "quote",
+    "text": "nor does he buy pleasure for himself, but sells himself to pleasure.",
+    "meaning": "Chasing pleasure, like hunting wild beasts, costs effort and danger, and even a caught pleasure can turn on its keeper. The person ruled by appetite gives up the first essential, liberty, and becomes a slave to more masters the more he has.",
+    "apply": "Audit one recurring purchase or habit: is it serving you, or are you now organising your week around it?"
+   },
+   {
+    "type": "idea",
+    "text": "Epicurus has a bad name he doesn't deserve",
+    "meaning": "Unusually for a Stoic, Seneca says Epicurus taught a sober, even stern ethics that also told pleasure to obey nature. The trouble is the label: people with vices hide behind the word 'pleasure' and ignore the discipline behind it.",
+    "apply": "When you dismiss an idea, check whether you're judging the thinker's actual argument or a cartoon of it."
+   },
+   {
+    "type": "quote",
+    "text": "I am satisfied, if every day I take away something from my vices and correct my faults.",
+    "meaning": "Answering critics who call philosophers hypocrites, Seneca admits he is no sage. He asks to be judged as someone making progress, better than the worst rather than equal to the best. Daily, steady improvement is the realistic goal.",
+    "apply": "Choose one small fault, like interrupting or checking email in meetings, and track it daily for a week."
+   },
+   {
+    "type": "idea",
+    "text": "Respect people who aim high, even when they fall short",
+    "meaning": "Those who climb a steep path rarely reach the top, yet they deserve honour for the attempt. Seneca lists the aspirant's rules: despise riches whether present or absent, act from conscience not opinion, and remember you were born for others.",
+    "apply": "Before criticising a colleague's ambitious plan, name one thing it gets right and say it out loud."
+   },
+   {
+    "type": "quote",
+    "text": "In fine, my riches belong to me, you belong to your riches.",
+    "meaning": "Seneca, among Rome's richest men, faced charges of hypocrisy. His answer: wealth is not a good, but it is preferable to poverty and gives virtue more room. The test is attachment; if his money left, it would take only itself.",
+    "apply": "Ask how your mood would change if your portfolio fell 30%. If badly, revisit your risk and how much identity rides on it."
+   },
+   {
+    "type": "idea",
+    "text": "Give with an open pocket, but one without a hole",
+    "meaning": "Wealth must be honestly earned and wisely spent. Seneca says giving well is hard: choose recipients with care and treat a gift badly placed as a shameful loss. He compares a good benefit to treasure buried deep, there if ever needed.",
+    "apply": "Before your next donation or favour, spend ten minutes checking where it will do the most good, not just the easiest place."
+   },
+   {
+    "type": "quote",
+    "text": "The hardness of flint is known to none so well as to those who strike it.",
+    "meaning": "Seneca closes by imagining Socrates in prison telling his attackers that blows only show how firm virtue is. Like a rock in the sea, the steady person isn't moved by abuse, and the attacker mostly injures himself.",
+    "apply": "When criticism stings this week, ask what it shows about your foundations and reply, if at all, with calm rather than heat."
+   }
+  ]
  }
 ]

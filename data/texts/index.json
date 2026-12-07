@@ -28,7 +28,8 @@
   "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json",
   "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json",
   "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json",
-  "candide-2026120704": "candide.json"
+  "candide-2026120704": "candide.json",
+  "on-the-happy-life-2026120713": "happy-life.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -64,7 +65,8 @@
   "thusspokezarathustra": "thus-spoke-zarathustra.json",
   "livesoftheeminentphilosophers": "lives-of-eminent-philosophers.json",
   "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json",
-  "candide": "candide.json"
+  "candide": "candide.json",
+  "onthehappylife": "happy-life.json"
  },
  "meta": {
   "apology.json": {
@@ -231,6 +233,11 @@
    "title": "Candide",
    "author": "Voltaire",
    "chapters": 31
+  },
+  "happy-life.json": {
+   "title": "On the Happy Life",
+   "author": "Seneca",
+   "chapters": 28
   }
  }
 }
