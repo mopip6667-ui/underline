@@ -168,5 +168,90 @@
     "apply": "Add an MIRR line next to IRR in your model, using a realistic reinvestment rate, and note the difference."
    }
   ]
+ },
+ {
+  "id": "the-shallows-2026120702",
+  "title": "The Shallows",
+  "author": "Nicholas Carr",
+  "color": "#2a3a5c",
+  "library": "work",
+  "shelf": "focus",
+  "order": 390,
+  "source": "hourly",
+  "createdAt": 1796629994825,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Carr noticed he could no longer sink into a book.",
+    "meaning": "The book opens with Carr's unease: after years online, his mind drifted after a page or two and craved the next link. He suspected the problem wasn't willpower but a change in how his brain had learned to work.",
+    "apply": "This week, time how long you can read a long report before reaching for your phone. That number is your baseline."
+   },
+   {
+    "type": "idea",
+    "text": "The medium shapes how we think, not just what we see.",
+    "meaning": "Following Marshall McLuhan, Carr argues we focus on content and miss the bigger effect: every medium trains particular mental habits. The internet's form, fast and fragmented, matters more than any single page on it.",
+    "apply": "Pick one tool you use all day, like email or Slack, and write down the habit of mind it rewards. Decide if you want that habit."
+   },
+   {
+    "type": "idea",
+    "text": "The adult brain keeps rewiring itself around what we repeat.",
+    "meaning": "Neuroscience overturned the idea of a fixed adult brain. Neural circuits strengthen with use and weaken with neglect, so a daily routine of skimming builds a skimming brain while deep reading skills fade.",
+    "apply": "Treat focus like a muscle: schedule one 45-minute block of uninterrupted reading or analysis on three days this week."
+   },
+   {
+    "type": "idea",
+    "text": "Maps and clocks quietly changed human thinking.",
+    "meaning": "Carr calls them intellectual technologies. Maps trained abstract, bird's-eye thought; the mechanical clock split time into measured units and pushed people to think in schedules. Tools that extend the mind also remake it.",
+    "apply": "Notice where a dashboard or metric now frames how your team thinks about a problem. Ask what it leaves out."
+   },
+   {
+    "type": "idea",
+    "text": "Nietzsche's typewriter changed the way he wrote.",
+    "meaning": "When failing eyesight led Nietzsche to a typewriter in 1882, a friend saw his prose grow terser. Nietzsche agreed our writing tools work on our thoughts too. Carr uses it to show that even small tools shape style.",
+    "apply": "Draft your next important memo by hand or in a plain editor with no notifications, then compare it to your usual writing."
+   },
+   {
+    "type": "idea",
+    "text": "The printed book trained centuries of deep, linear attention.",
+    "meaning": "Reading a long text silently is unnatural: our ancestors were wired to scan for danger. The book taught people to hold one line of thought for hours, which fed reflection, imagination and complex argument.",
+    "apply": "Read one chapter of a serious book this week in a single sitting, phone in another room."
+   },
+   {
+    "type": "idea",
+    "text": "The web is an ecosystem of interruption.",
+    "meaning": "Links, alerts, feeds and ads all compete for a sliver of attention. Each is small, but together they keep us in a state of constant partial attention, rewarding quick switching over sustained thought.",
+    "apply": "Turn off every non-essential notification on your phone and laptop for five working days and note what changes."
+   },
+   {
+    "type": "idea",
+    "text": "Overloaded working memory stops ideas from sticking.",
+    "meaning": "Working memory holds only a few items at once. When distractions and choices pile on cognitive load, information never transfers into long-term memory, so we absorb more but understand and retain less.",
+    "apply": "Before a complex task, close all tabs except the two you need. Single-task until the first draft is done."
+   },
+   {
+    "type": "idea",
+    "text": "Hyperlinks make reading feel richer but comprehension worse.",
+    "meaning": "Carr cites studies where people reading linked text understood and remembered less than those reading plain, linear text. Every link forces a small decision to click or not, pulling attention away from meaning.",
+    "apply": "When studying a filing or long article, print it or use reader mode, and save follow-up links for a list at the end."
+   },
+   {
+    "type": "idea",
+    "text": "Search engines profit from fast clicks, not slow thought.",
+    "meaning": "Carr compares Google to Frederick Taylor's efficiency drive applied to the mind. Its revenue grows with the number of pages viewed and ads seen, so its incentives favour speed and skimming over lingering.",
+    "apply": "Ask who profits from your attention in each app you open first thing in the morning. Drop or move one of them."
+   },
+   {
+    "type": "idea",
+    "text": "Outsourcing memory to the web weakens our own.",
+    "meaning": "Biological memory isn't a hard drive. Recalling and consolidating facts links them to what we know, building understanding. If we always look things up, we skip that work and our thinking gets shallower.",
+    "apply": "Memorise five key numbers for your industry or portfolio this week instead of googling them each time."
+   },
+   {
+    "type": "idea",
+    "text": "Quiet time in nature restores worn-out attention.",
+    "meaning": "Carr cites research by Marc Berman and colleagues: people who walked in a park did better on attention tests than those who walked busy streets. Calm settings let the mind recover from constant demands.",
+    "apply": "Take a 20-minute walk without headphones before your hardest thinking task one day this week."
+   }
+  ]
  }
 ]
