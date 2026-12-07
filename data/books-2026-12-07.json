@@ -1279,5 +1279,96 @@
   "source": "hourly",
   "title": "Catastrophic Care",
   "id": "catastrophic-care-2026120714"
+ },
+ {
+  "author": "Plato",
+  "cards": [
+   {
+    "apply": "Before your next pitch, write down what you actually know versus what you only need the audience to believe.",
+    "meaning": "Socrates presses Gorgias until he admits rhetoric is the 'artificer of persuasion', producing belief rather than knowledge about right and wrong. A speaker can move a crowd on medicine or justice without understanding either.",
+    "text": "Persuasion without knowledge is power without direction.",
+    "type": "idea"
+   },
+   {
+    "apply": "In this week's review meeting, ask a colleague to attack your weakest assumption and thank them when they land a hit.",
+    "meaning": "Socrates sets the rules: he counts being shown wrong as a bigger gain than winning, since it frees him from a false belief. The whole dialogue turns on who is willing to play by that rule.",
+    "text": "“I am one of those who are very willing to be refuted if I say anything which is not true…”",
+    "type": "quote"
+   },
+   {
+    "apply": "When a management deck sways you, ask whether it would still convince someone who knows the numbers cold.",
+    "meaning": "Gorgias boasts his speakers can beat doctors in front of an assembly. Socrates points out this only works with an audience that doesn't know the subject, so rhetoric's power depends on the listeners' ignorance.",
+    "text": "The ignorant persuade the ignorant better than the expert can.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one report you write regularly: is it built to inform the reader or to please them? Cut one flattering section.",
+    "meaning": "Socrates calls rhetoric a knack, not an art. Like cookery posing as medicine, it gives people what tastes good now instead of what makes them healthy, and it can't explain its own reasons.",
+    "text": "Flattery imitates an art: it aims at pleasure, not good.",
+    "type": "idea"
+   },
+   {
+    "apply": "If a deal only works by misleading the other side, walk away from it, even at a cost to your numbers.",
+    "meaning": "Polus thinks it obvious that suffering injustice is worse than committing it. Socrates insists the reverse: doing wrong damages the soul, the thing that matters most, while suffering wrong only harms what you own or your body.",
+    "text": "“I should not like either, but if I must choose between them, I would rather suffer than do.”",
+    "type": "quote"
+   },
+   {
+    "apply": "When you make a mistake at work, report it early and take the correction rather than hoping no one notices.",
+    "meaning": "For Socrates, just punishment works like medicine for the soul. The wrongdoer who gets away with it keeps the disease; the one corrected is cured, so the tyrant who is never checked is the most miserable of all.",
+    "text": "Escaping punishment is worse than being punished.",
+    "type": "idea"
+   },
+   {
+    "apply": "Steelman a view you find repugnant this week; writing its best case shows you exactly where your own reasons must hold.",
+    "meaning": "Callicles argues convention and nature clash. By nature the superior should take more; the many weak make laws calling grasping 'unjust' to protect themselves. It is one of the earliest and sharpest statements of might-makes-right.",
+    "text": "Callicles: laws are the weak ganging up on the strong.",
+    "type": "idea"
+   },
+   {
+    "apply": "Balance analysis with action: set a deadline after which you stop researching a decision and commit.",
+    "meaning": "Callicles mocks Socrates: philosophy is fine for youths, but a grown man who keeps at it becomes helpless in court and public life. Plato lets the worldly critic speak with real force, and Socrates' later trial makes the warning ring true.",
+    "text": "“…too much philosophy is the ruin of human life.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one want you keep 'topping up' (a gadget, a raise, a metric) and set a clear point where enough is enough.",
+    "meaning": "Callicles says happiness means letting appetites grow and feeding them all. Socrates answers with the image of a vessel full of holes: the intemperate man must keep refilling forever and is never satisfied.",
+    "text": "A life of unlimited desire is a leaky jar.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your calendar: drop one task you do because it feels productive, not because it moves a real goal.",
+    "meaning": "Socrates shows that pleasure and pain can occur together while good and bad cannot, and that cowards can feel as much pleasure as the brave. So we must choose pleasures by asking which are good, which takes expertise.",
+    "text": "Pleasant and good are not the same thing.",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging a company or leader, ask what they built into people and culture, not just the assets on the balance sheet.",
+    "meaning": "Socrates says even Pericles and Themistocles filled Athens with docks and revenue but failed to make citizens better. Statesmen who feed a city's appetites are pastry cooks, and the crisis falls on whoever is in charge later.",
+    "text": "Harbours and walls without justice leave a city sick.",
+    "type": "idea"
+   },
+   {
+    "apply": "Expect unpopular advice to be resisted, and state its long-term payoff plainly when you give it.",
+    "meaning": "Socrates foresees his own trial: one who offers hard truths instead of sweets will lose before judges who want pleasure. Plato wrote knowing Athens did execute him, so this reads as a defence of his teacher's choice.",
+    "text": "“I shall be tried just as a physician would be tried in a court of little boys at the indictment of the cook.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask yourself: if my title and pay vanished, what would my actual work and conduct say about me? Fix one thing.",
+    "meaning": "Socrates closes with a myth: souls are judged after death, stripped of wealth, rank and fine clothes, and the scars of injustice show. Whether one believes the tale, the point is to live so that your character could bear inspection.",
+    "text": "In the final judgment, every soul stands naked.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a10",
+  "createdAt": 1796676874406,
+  "library": "mind",
+  "order": 403,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Gorgias",
+  "id": "gorgias-2026120715"
  }
 ]

@@ -29,7 +29,8 @@
   "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json",
   "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json",
   "candide-2026120704": "candide.json",
-  "on-the-happy-life-2026120713": "happy-life.json"
+  "on-the-happy-life-2026120713": "happy-life.json",
+  "gorgias-2026120715": "gorgias.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -66,7 +67,8 @@
   "livesoftheeminentphilosophers": "lives-of-eminent-philosophers.json",
   "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json",
   "candide": "candide.json",
-  "onthehappylife": "happy-life.json"
+  "onthehappylife": "happy-life.json",
+  "gorgias": "gorgias.json"
  },
  "meta": {
   "apology.json": {
@@ -238,6 +240,11 @@
    "title": "On the Happy Life",
    "author": "Seneca",
    "chapters": 28
+  },
+  "gorgias.json": {
+   "title": "Gorgias",
+   "author": "Plato",
+   "chapters": 5
   }
  }
 }
