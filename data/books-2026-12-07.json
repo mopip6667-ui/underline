@@ -83,5 +83,90 @@
     "apply": "Ask of your biggest project this week: does this make the thing we deliver better? If not, rethink where your hours go."
    }
   ]
+ },
+ {
+  "id": "what-every-real-estate-investor-needs-to-know-about-cash-flow-2026120701",
+  "title": "What Every Real Estate Investor Needs to Know About Cash Flow",
+  "author": "Frank Gallinelli",
+  "color": "#2b4a3f",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 389,
+  "source": "hourly",
+  "createdAt": 1796626379992,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Judge a property by its cash flow, not hoped-for appreciation.",
+    "meaning": "Gallinelli's starting point is that a property is worth what it can pay you. Rising prices are welcome, but counting on them is speculation; the income stream is what you can measure and finance.",
+    "apply": "Take one property or REIT you follow and write down its current cash flow before you look at any price-growth assumption."
+   },
+   {
+    "type": "idea",
+    "text": "Rebuild the operating statement yourself; never trust the seller's.",
+    "meaning": "He has investors build an annual property operating data sheet from actual rents, vacancy and expenses. A seller's pro forma tends to show best-case rents and leave out costs, so the real numbers often look worse.",
+    "apply": "On your next deal or model, replace one pro forma line with a verified actual figure and note the gap."
+   },
+   {
+    "type": "idea",
+    "text": "NOI is the number everything else is built on.",
+    "meaning": "Net operating income is gross scheduled rent, minus vacancy and credit loss, minus operating expenses. Debt service, depreciation and capital spending are left out, so NOI shows what the property earns on its own.",
+    "apply": "Recompute NOI for one asset and check whether the reported figure quietly excludes recurring costs."
+   },
+   {
+    "type": "idea",
+    "text": "Cap rate is a one-year snapshot, not a full valuation.",
+    "meaning": "Capitalisation rate is NOI divided by price. It is handy for comparing similar properties and estimating value from market rates, but it ignores financing, future rent changes and the eventual sale.",
+    "apply": "Back out the implied value of a property from NOI and a local market cap rate, then ask what the snapshot misses."
+   },
+   {
+    "type": "idea",
+    "text": "Gross rent multipliers are a fast screen and nothing more.",
+    "meaning": "Price divided by gross rent lets you rank many listings quickly. Because it ignores expenses and vacancy, two buildings with the same multiplier can produce very different income.",
+    "apply": "Use a rent multiplier to shortlist, then run full NOI on only the top three candidates."
+   },
+   {
+    "type": "idea",
+    "text": "Cash-on-cash shows what your own money earns.",
+    "meaning": "Cash-on-cash return is annual pre-tax cash flow divided by the cash you put in. It captures the effect of a mortgage on your equity, but only for one year and without the time value of money.",
+    "apply": "Compare cash-on-cash and cap rate on one deal to see how much financing is doing for the return."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage helps only when the property out-earns the loan.",
+    "meaning": "Borrowing raises your return when the property's yield beats the loan constant, the annual debt payment as a share of the loan. When it does not, debt shrinks your return and adds risk.",
+    "apply": "Calculate the loan constant on a current mortgage quote and check it against the cap rate of a target property."
+   },
+   {
+    "type": "idea",
+    "text": "Lenders read the debt coverage ratio first.",
+    "meaning": "Debt coverage ratio is NOI divided by annual debt service. Lenders typically want a cushion above 1.0 so the property can still pay its loan if income dips; it often caps how much you can borrow.",
+    "apply": "For one financed property, compute how far NOI could fall before debt coverage hits 1.0."
+   },
+   {
+    "type": "idea",
+    "text": "The break-even ratio shows how much vacancy you can survive.",
+    "meaning": "Adding operating expenses and debt service and dividing by gross operating income tells you the share of income needed just to cover costs. The lower it is, the more room the investment has for bad months.",
+    "apply": "Work out the break-even occupancy for a property you own or analyse and compare it with the local vacancy rate."
+   },
+   {
+    "type": "idea",
+    "text": "A dollar received later is worth less than one today.",
+    "meaning": "Gallinelli builds on the time value of money: future cash flows and sale proceeds must be discounted back to the present. That is what lets you compare deals with different timing on equal terms.",
+    "apply": "Lay out a five-year cash flow for one deal, including sale proceeds, and discount it at your required return."
+   },
+   {
+    "type": "idea",
+    "text": "NPV and IRR judge the whole holding period, not one year.",
+    "meaning": "Net present value says whether a deal clears your required return; internal rate of return gives the single rate that sets NPV to zero. Both capture income, timing and the exit, unlike the one-year ratios.",
+    "apply": "Run NPV and IRR on one live opportunity and see whether the answer changes your view from cap rate alone."
+   },
+   {
+    "type": "idea",
+    "text": "IRR has blind spots, so check MIRR as well.",
+    "meaning": "Standard IRR implicitly assumes interim cash is reinvested at the same rate, which can flatter results. The modified IRR uses explicit financing and reinvestment rates, giving a more realistic figure.",
+    "apply": "Add an MIRR line next to IRR in your model, using a realistic reinvestment rate, and note the difference."
+   }
+  ]
  }
 ]
