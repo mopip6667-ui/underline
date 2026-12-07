@@ -508,5 +508,90 @@
     "apply": "Rerun one model this week with your 'impossible' scenario, such as a broad price drop, and see what breaks."
    }
   ]
+ },
+ {
+  "id": "good-habits-bad-habits-2026120706",
+  "author": "Wendy Wood",
+  "cards": [
+   {
+    "apply": "Log your actions for one workday and mark which ones were automatic. Pick one you'd like to change.",
+    "meaning": "Wood's diary studies asked people what they were doing and thinking every hour. About 43% of actions were done almost automatically, usually while thinking about something else. A huge share of life runs on autopilot, so that's where change has to happen.",
+    "text": "Roughly 43% of what you do each day is habit.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop restating a goal you keep missing. Ask instead what automatic routine currently fills that slot.",
+    "meaning": "The conscious, decision-making mind sets goals; the habit mind repeats what worked before in the same setting. Good intentions speak to the first mind, but the second runs most behaviour, which is why resolutions fade.",
+    "text": "You have two minds, and only one reads your intentions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one temptation you fight daily and design it away, rather than planning to resist it harder.",
+    "meaning": "Research Wood reviews found people high in self-control report fewer temptations to resist. Their secret is not grit but routines that make the right action automatic and keep temptation out of reach.",
+    "text": "People with great self-control use willpower less, not more.",
+    "type": "idea"
+   },
+   {
+    "apply": "Tie one desired habit to a fixed time and place, like reviewing your pipeline right after your first coffee.",
+    "meaning": "Habits are cued by the surroundings where they formed: a location, a time of day, a preceding action, the people around you. The cue fires the behaviour before you deliberate, so change the context and you change the habit.",
+    "text": "Context is the trigger: habits live in places, times and people.",
+    "type": "idea"
+   },
+   {
+    "apply": "Remove one step from a good habit (gym bag by the door) and add one to a bad habit (log out of social apps).",
+    "meaning": "Small obstacles, a few steps or seconds, strongly shape what people do. Wood borrows Kurt Lewin's idea of driving and restraining forces: removing friction from good behaviour and adding it to bad works better than pushing harder.",
+    "text": "Friction quietly beats motivation.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for one rule or default in your team that makes the wrong behaviour easy, and propose changing it.",
+    "meaning": "Wood points to the decline in smoking as a case study in context change. Higher prices, smoking bans and fewer places to buy cigarettes added friction everywhere, and behaviour followed. Society changed the setting, not just minds.",
+    "text": "Smoking fell through laws, taxes and bans more than through willpower.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a small daily action and do it in the same slot for the next two months. Track streaks, not effort.",
+    "meaning": "Habits form as the same response is repeated in the same context. In one study Wood cites, automaticity took about 66 days on average, with a wide range between people and behaviours. Consistency matters more than intensity.",
+    "text": "Repetition builds the habit; there's no magic 21 days.",
+    "type": "idea"
+   },
+   {
+    "apply": "Attach an immediate pleasure to a hard habit, like your favourite podcast only during workouts.",
+    "meaning": "The habit system learns from immediate rewards, not distant payoffs. Exercise's health benefits arrive too late to train it, so pairing the behaviour with something enjoyable right away helps it stick. Unpredictable rewards make habits especially strong.",
+    "text": "Rewards must come fast to teach the habit mind.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one long-running routine, such as a weekly report, and ask whether anyone still values the output.",
+    "meaning": "In a cinema study, habitual popcorn eaters ate stale week-old popcorn about as much as fresh, while non-habitual eaters ate less. Once formed, a habit responds to its cue, not to whether the outcome is still good.",
+    "text": "Habits keep running even after the reward is gone.",
+    "type": "idea"
+   },
+   {
+    "apply": "If you're starting a new role, project or office, decide this week which three routines you want from day one.",
+    "meaning": "Moving, a new job or a new school disrupts the cues that sustained old habits. Wood's research on students who changed universities found habits survived mainly when the new setting resembled the old. These moments are rare chances to rebuild.",
+    "text": "Life changes open a window to reset habits.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one 'after I X, I will Y' plan, e.g. after I open my laptop, I write my top three priorities.",
+    "meaning": "An existing habit is a reliable cue. Linking a new behaviour to something you already do automatically, like brushing teeth or opening your laptop, borrows that routine's stability.",
+    "text": "Stack new habits onto routines you already have.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose the habit you've failed at most and change one element: its cue, its friction or its reward.",
+    "meaning": "Wood's central message is that failing to change is usually not a moral flaw. Behaviour follows context, friction, repetition and reward, and those can be engineered. Treat yourself as a system to design, not a will to discipline.",
+    "text": "Stop blaming character; redesign the situation.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f2e",
+  "createdAt": 1796644379770,
+  "library": "work",
+  "order": 394,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "Good Habits, Bad Habits"
  }
 ]
