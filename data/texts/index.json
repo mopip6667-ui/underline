@@ -27,7 +27,8 @@
   "progress-and-poverty-2026120215": "progress-and-poverty.json",
   "the-consolation-of-philosophy-2026120221": "consolation-of-philosophy.json",
   "thus-spoke-zarathustra-2026120322": "thus-spoke-zarathustra.json",
-  "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json"
+  "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json",
+  "candide-2026120704": "candide.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -62,7 +63,8 @@
   "consolationofphilosophy": "consolation-of-philosophy.json",
   "thusspokezarathustra": "thus-spoke-zarathustra.json",
   "livesoftheeminentphilosophers": "lives-of-eminent-philosophers.json",
-  "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json"
+  "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json",
+  "candide": "candide.json"
  },
  "meta": {
   "apology.json": {
@@ -224,6 +226,11 @@
    "title": "Lives of the Eminent Philosophers",
    "author": "Diogenes Laërtius",
    "chapters": 84
+  },
+  "candide.json": {
+   "title": "Candide",
+   "author": "Voltaire",
+   "chapters": 31
   }
  }
 }

@@ -338,5 +338,90 @@
     "apply": "Score your top three dependencies (platform, supplier, customer) from 1 to 5 on how easily they could hurt you. Make a plan for the highest one."
    }
   ]
+ },
+ {
+  "id": "candide-2026120704",
+  "author": "Voltaire",
+  "cards": [
+   {
+    "apply": "Name one belief about your company or portfolio you've never stress-tested. Write down what would have to be true for it to be wrong.",
+    "meaning": "Pangloss, Candide's tutor, parodies the philosophy of Leibniz: everything has a reason, so whatever exists must be best. Voltaire opens on a comfortable bubble so he can spend the rest of the book popping it.",
+    "text": "In this best of all possible worlds, the Baron’s castle was the most magnificent of castles",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what your plan looks like if your biggest client, job or tenant vanished tomorrow. Draft the first three moves now.",
+    "meaning": "Candide is expelled from the castle in chapter one for kissing Cunégonde behind a screen. Voltaire shows how quickly a sheltered life can end, and how little the people inside it were prepared for the outside world.",
+    "text": "Kicked out of paradise for one kiss",
+    "type": "idea"
+   },
+   {
+    "apply": "When a process produces an obviously bad outcome, don't hide behind 'policy'. Flag it to someone who can change the rule.",
+    "meaning": "Press-ganged into the Bulgarian army, Candide sees a village burnt 'according to the laws of war'. Voltaire's dry tone exposes how respectable institutions can launder cruelty by calling it procedure.",
+    "text": "Thousands die, and it's all perfectly legal",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time something breaks at work, act first: contain the damage, then hold the post-mortem.",
+    "meaning": "After the Lisbon earthquake, Pangloss argues about sufficient reasons while a sailor drowns and survivors die in the rubble. Voltaire, who was shaken by the real 1755 quake, mocks theory that soothes the thinker but does nothing for the victims.",
+    "text": "Explaining a disaster is not the same as helping",
+    "type": "idea"
+   },
+   {
+    "apply": "Before chasing the next promotion or deal, list what you already have that you once wanted badly.",
+    "meaning": "In El Dorado gold is roadside pebble, there are no courts or prisons, and everyone is content. Yet Candide leaves, wanting Cunégonde and the chance to be richer than kings back home. Even paradise can't cure restlessness or status-seeking.",
+    "text": "El Dorado: a perfect world Candide chooses to leave",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one product or holding you profit from and look up how its supply chain treats workers. Decide if that changes anything.",
+    "meaning": "An enslaved man in Surinam, missing a hand and a leg, tells Candide what plantation labour costs. It is the book's starkest moment: comfort elsewhere is paid for by someone's suffering, and Candide finally rejects Pangloss's optimism.",
+    "text": "This is the price at which you eat sugar in Europe.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next review meeting, ask the room: 'What's going wrong that we're explaining away?' Then write the answers down.",
+    "meaning": "Asked by his valet Cacambo what optimism is, Candide gives this definition. Voltaire's target isn't hope; it's the refusal to see problems because a theory says they can't exist.",
+    "text": "It is the madness of maintaining that everything is right when it is wrong.",
+    "type": "quote"
+   },
+   {
+    "apply": "Balance your forecasts: for every risk you list on a project, list one concrete upside and how you'd capture it.",
+    "meaning": "Martin, the scholar Candide hires as a companion, expects the worst of everyone and is usually proved right. But his gloom gives him nothing to live for. Voltaire rejects both blind optimism and blind pessimism.",
+    "text": "The pessimist is right more often, and no happier",
+    "type": "idea"
+   },
+   {
+    "apply": "When something fails on your team, look for the system cause before looking for someone to blame.",
+    "meaning": "In Portsmouth Candide watches an admiral shot for not engaging the enemy closely enough, a jab at Britain's 1757 execution of Admiral Byng. Voltaire mocks punishment staged for show rather than justice.",
+    "text": "In this country it is found good, from time to time, to kill one Admiral to encourage the others.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one thing you consume out of habit and drop it for a week. Notice whether you miss it.",
+    "meaning": "The Venetian senator Pococurante, whose name means 'caring little', has fine paintings, music and books and finds them all boring. Candide thinks him the happiest of men; Martin sees he is disgusted with everything he owns.",
+    "text": "The man who owns everything and enjoys nothing",
+    "type": "idea"
+   },
+   {
+    "apply": "Block two hours this week for work with a visible output, something you finish and can point to by Friday.",
+    "meaning": "An old Turk with only twenty acres is calmer than the six dethroned kings Candide dined with in Venice. Steady useful work, not wealth or philosophy, keeps him content.",
+    "text": "Our labour preserves us from three great evils—weariness, vice, and want.",
+    "type": "quote"
+   },
+   {
+    "apply": "Choose one thing within your control this week, your desk, a process or a skill, and improve it instead of debating what you can't change.",
+    "meaning": "Candide's last words end the arguments. After all the theories, Voltaire's advice is practical: stop debating the universe and tend what's in front of you. The little farm thrives once everyone does their share.",
+    "text": "Let us cultivate our garden.",
+    "type": "quote"
+   }
+  ],
+  "color": "#5a2a0f",
+  "createdAt": 1796637219825,
+  "library": "mind",
+  "order": 392,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Candide"
  }
 ]
