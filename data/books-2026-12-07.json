@@ -1455,5 +1455,90 @@
     "apply": "Assign someone to argue against your next major recommendation before it goes to the decision-maker."
    }
   ]
+ },
+ {
+  "author": "Robert Kanigel",
+  "cards": [
+   {
+    "apply": "Look past credentials this week: review one idea or candidate you dismissed for lacking the usual pedigree.",
+    "meaning": "Srinivasa Ramanujan grew up poor in southern India, largely self-taught. Kanigel's point is that raw genius can surface far from elite institutions, and that the system nearly missed him entirely.",
+    "text": "A clerk from Kumbakonam with no degree rewrote mathematics",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one dense reference in your field, like a 10-K or a valuation text, and work through it end to end yourself.",
+    "meaning": "As a teenager Ramanujan found G. S. Carr's Synopsis, a dense list of thousands of formulas with few proofs. Working through it alone shaped his style: leaps to results, little interest in formal proof.",
+    "text": "One old textbook of bare results lit the fuse",
+    "type": "idea"
+   },
+   {
+    "apply": "Name your one area of real edge, then decide what minimum you must still do elsewhere so it doesn't sink you.",
+    "meaning": "He neglected every subject but mathematics and failed college exams, losing his scholarship. Kanigel shows how focus that makes greatness possible can also look like failure to institutions built for all-rounders.",
+    "text": "Obsession cost him his scholarship, twice",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a running notebook of your own ideas and models; ten minutes a day compounds into a body of work.",
+    "meaning": "For years he filled notebooks with results while poor and without a post, later finding work as a clerk at the Madras Port Trust. Patrons who saw something in him kept him afloat.",
+    "text": "He kept working in notebooks while living on almost nothing",
+    "type": "idea"
+   },
+   {
+    "apply": "Send one well-prepared cold email this week to someone whose work you admire, leading with your best concrete work.",
+    "meaning": "In 1913 he wrote to G. H. Hardy with pages of theorems. Hardy nearly dismissed it, then with Littlewood concluded the author was a genius. Some results were known, some wrong, many astonishing.",
+    "text": "A cold letter to Cambridge changed everything",
+    "type": "idea"
+   },
+   {
+    "apply": "Reach out to a colleague whose style is unlike yours and propose working on one problem together.",
+    "meaning": "Hardy later described the discovery as the one romantic incident in his life. The partnership between the reserved English atheist and the devout Indian is the emotional core of the book.",
+    "text": "Hardy called finding Ramanujan his one romantic incident",
+    "type": "idea"
+   },
+   {
+    "apply": "Before acting on your next strong hunch, write down the evidence that would prove it wrong, then go check it.",
+    "meaning": "Hardy insisted Ramanujan learn modern proof, while trying not to smother his intuition. Their clash and compromise show that insight and verification are different skills, and both are needed.",
+    "text": "Intuition supplied the answers; rigor had to prove them",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where your best ideas actually arrive, whether walks, mornings or sleep, and protect that time.",
+    "meaning": "Ramanujan reportedly said the goddess Namagiri revealed formulas to him. Kanigel treats his faith seriously without explaining it away, showing how a mind can be deeply religious and mathematically exact.",
+    "text": "He credited a family goddess with his formulas",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair your deep specialist knowledge with someone's complementary skill on one project this month.",
+    "meaning": "With Hardy he produced a formula estimating how many ways an integer can be written as a sum. It opened new methods in number theory still used today, an example of their combined strengths.",
+    "text": "Partitions: counting the ways to split a number",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit your sleep, food and support this week; fix one thing that is quietly draining your capacity.",
+    "meaning": "England during World War I was hard on him: strict vegetarianism amid shortages, isolation, and serious illness. Kanigel shows how environment, not just talent, decides how long a gift can last.",
+    "text": "Cambridge's cold, war and diet broke his health",
+    "type": "idea"
+   },
+   {
+    "apply": "Learn your key numbers cold, like margins, multiples or rents, so patterns jump out at you as Ramanujan's did.",
+    "meaning": "Visiting him ill, Hardy mentioned taxi number 1729 as dull. Ramanujan replied it is the smallest number expressible as a sum of two cubes in two different ways. The anecdote captures his intimacy with numbers.",
+    "text": "1729: even in a sickbed he saw patterns",
+    "type": "idea"
+   },
+   {
+    "apply": "Write up one thing you know well this week so others can build on it after you move on.",
+    "meaning": "He returned to India in 1919 and died in 1920. His notebooks and a 'lost notebook' found decades later kept yielding theorems, showing how much one short life can leave behind.",
+    "text": "Dead at 32, he left work mathematicians still mine",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f4a4a",
+  "createdAt": 1796683950673,
+  "library": "science",
+  "order": 405,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "The Man Who Knew Infinity",
+  "id": "the-man-who-knew-infinity-2026120717"
  }
 ]
