@@ -1868,5 +1868,90 @@
     "apply": "Reforms that come late must move faster than the pressures driving them; set a deadline on one change you've delayed."
    }
   ]
+ },
+ {
+  "id": "on-killing-2026120622",
+  "title": "On Killing",
+  "author": "Dave Grossman",
+  "color": "#402018",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 386,
+  "source": "hourly",
+  "createdAt": 1796615565096,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The hardest thing to teach a soldier is to kill",
+    "meaning": "Grossman argues that most healthy people carry a deep, often hidden resistance to killing another human, even under fire. Armies, he says, have spent centuries quietly working around that resistance rather than assuming it away.",
+    "apply": "When a team keeps avoiding a task, ask what instinct it violates before blaming effort. Name the resistance out loud in your next meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Many soldiers in history fired to miss, not to kill",
+    "meaning": "He leans on S.L.A. Marshall's claim that only 15-20% of WWII riflemen fired at the enemy. Historians later questioned how Marshall gathered that data, so treat the exact figure with caution; the broader pattern of reluctance is better supported.",
+    "apply": "Before citing a striking statistic in a memo or model, trace it to its original source and note how it was measured."
+   },
+   {
+    "type": "idea",
+    "text": "Fight or flight leaves out posture and submission",
+    "meaning": "Grossman says animals facing their own kind usually posture or submit rather than fight to the death. In battle, firing over heads, shouting and noise can be posturing: looking dangerous without actually killing.",
+    "apply": "In a negotiation, separate the other side's posturing from real red lines. List which demands they'd actually walk away over."
+   },
+   {
+    "type": "idea",
+    "text": "Gettysburg's muskets told a story of reluctance",
+    "meaning": "Thousands of loaded muskets were recovered from the battlefield, many holding several charges. Grossman reads this as men going through the motions of reloading instead of firing, though other explanations, like battlefield confusion, exist.",
+    "apply": "Look for activity that mimics progress, like busy reports with no decisions. Ask one project owner what actually shipped this week."
+   },
+   {
+    "type": "idea",
+    "text": "The closer the target, the harder the kill",
+    "meaning": "Resistance rises as physical distance shrinks. Bomber crews and artillery rarely balk; bayonet and hand-to-hand killing are rare and deeply traumatic. Distance lets the mind avoid the human cost of the act.",
+    "apply": "Hard calls, like layoffs or killing a deal, get easier on a spreadsheet. Meet one affected person before you finalise a decision."
+   },
+   {
+    "type": "idea",
+    "text": "Emotional distance does what physical distance can't",
+    "meaning": "Cultural, moral, social and mechanical distance, such as treating the enemy as less than human or seeing them through a screen, makes killing easier. Grossman shows how propaganda and technology manufacture this gap.",
+    "apply": "Notice when your team calls customers or rivals by dismissive labels. Replace one such label with a real name or story this week."
+   },
+   {
+    "type": "idea",
+    "text": "Authority and the group make soldiers fire",
+    "meaning": "Drawing on Milgram, Grossman shows that a nearby leader demanding action sharply raises firing rates. Crew-served weapons spread responsibility across a group, so no single person feels they did the killing.",
+    "apply": "Diffused responsibility also hides mistakes. Give every open task in your project one named owner, not a team."
+   },
+   {
+    "type": "idea",
+    "text": "Training changed firing rates by conditioning reflexes",
+    "meaning": "Armies replaced bullseyes with man-shaped pop-up targets and drilled instant responses. Grossman credits this conditioning with firing rates he puts near 55% in Korea and 90-95% in Vietnam.",
+    "apply": "Skills you need under pressure must be drilled, not just understood. Rehearse your toughest pitch or call out loud three times."
+   },
+   {
+    "type": "idea",
+    "text": "Killing follows predictable emotional stages",
+    "meaning": "Grossman describes a common sequence: concern about freezing, the kill itself, a burst of exhilaration, then remorse and finally rationalisation. Soldiers who get stuck in a stage, especially remorse, suffer most.",
+    "apply": "After a hard decision, expect relief then doubt. Write down why you made the call today so future-you can judge it fairly."
+   },
+   {
+    "type": "idea",
+    "text": "Everyone breaks in prolonged combat",
+    "meaning": "He cites WWII research suggesting that after about 60 days of continuous combat, nearly all soldiers became psychiatric casualties. Courage is a resource that depletes, not a fixed trait some men simply have.",
+    "apply": "Treat resilience like a budget. Schedule real recovery after your next crunch period before it starts, not after people burn out."
+   },
+   {
+    "type": "idea",
+    "text": "How a society welcomes soldiers home shapes their healing",
+    "meaning": "Grossman argues Vietnam veterans suffered more partly because they rotated home alone, without their unit, and met hostility instead of rituals of return. Shared purification and acceptance help people integrate what they did.",
+    "apply": "When a tough project ends, hold a proper debrief and thank-you. Shared closure helps a team carry hard experiences."
+   },
+   {
+    "type": "idea",
+    "text": "Grossman warns violent media mimic military conditioning",
+    "meaning": "His most debated claim is that violent films and games desensitise and condition young people the way military drills do. Researchers remain divided on how strongly media violence drives real-world violence.",
+    "apply": "Separate a vivid argument from settled evidence. When a claim feels compelling, ask what research would prove it wrong."
+   }
+  ]
  }
 ]
