@@ -1783,5 +1783,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Skyfaring"
+ },
+ {
+  "id": "osmans-dream-2026120621",
+  "title": "Osman's Dream",
+  "author": "Caroline Finkel",
+  "color": "#5a1428",
+  "library": "history",
+  "shelf": "islamic-empire",
+  "order": 385,
+  "source": "hourly",
+  "createdAt": 1796611969613,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A dream became a dynasty's founding myth",
+    "meaning": "Ottoman chroniclers told of Osman dreaming of a tree growing from his body whose branches covered the world. Finkel notes the story was written down long after Osman's death, a legitimising legend crafted once the dynasty was already powerful.",
+    "apply": "When you read a company's founding story in a filing or pitch, ask when it was first told and what it was meant to justify."
+   },
+   {
+    "type": "idea",
+    "text": "A small frontier principality outgrew its bigger rivals",
+    "meaning": "Around 1300 Osman's band was one of many Turkish emirates on the Byzantine frontier in Anatolia. Flexible alliances, a mixed Muslim and Christian following and steady raiding let it absorb neighbours that once looked stronger.",
+    "apply": "Map the smallest competitor in a market you follow and list what it can do that the incumbents can't."
+   },
+   {
+    "type": "idea",
+    "text": "Bursa, then Europe: momentum through bold crossings",
+    "meaning": "Osman's son Orhan took Bursa in 1326 and made it a capital. In the 1350s Ottoman forces crossed the Dardanelles and took Gallipoli, giving them a foothold in Europe decades before Constantinople fell.",
+    "apply": "Identify one beachhead move this quarter, a small client or market, that opens a much bigger one later."
+   },
+   {
+    "type": "idea",
+    "text": "Ankara 1402: the empire nearly ended overnight",
+    "meaning": "Bayezid I was defeated and captured by Timur at the Battle of Ankara. His sons fought a decade-long civil war, the Interregnum, and the state survived only because its institutions and loyalties outlasted the ruler.",
+    "apply": "Write down what in your team or portfolio company would break if its leader vanished tomorrow, and fix one item."
+   },
+   {
+    "type": "idea",
+    "text": "Recruiting talent from outside the ruling class",
+    "meaning": "Through the devshirme, Christian boys were levied, converted and trained for the Janissary corps or palace service. Many rose to grand vizier, giving the sultan a professional elite that owed everything to him rather than to family or tribe.",
+    "apply": "Look at who gets promoted on your team: is merit or network deciding? Sponsor one overlooked high performer."
+   },
+   {
+    "type": "idea",
+    "text": "1453: Mehmed II takes Constantinople",
+    "meaning": "Mehmed II captured the Byzantine capital after a siege that used massive cannon. He made Istanbul his capital, repopulated it with Muslims, Christians and Jews, and presented himself as heir to Rome as well as a Muslim sultan.",
+    "apply": "After a big win, spend as much effort integrating what you acquired as you did winning it."
+   },
+   {
+    "type": "idea",
+    "text": "Selim I doubles the empire in a few years",
+    "meaning": "Selim defeated the Safavids at Chaldiran in 1514 and conquered the Mamluk sultanate in 1516–17, bringing Syria, Egypt and the holy cities of Mecca and Medina under Ottoman rule and transforming the empire's Islamic standing.",
+    "apply": "When a rival is weakened, ask whether a decisive move now beats years of slow competition later."
+   },
+   {
+    "type": "idea",
+    "text": "Süleyman: conqueror and lawgiver",
+    "meaning": "Europeans called him the Magnificent; Ottomans called him Kanuni, the Lawgiver. Alongside campaigns to Belgrade, Hungary and Vienna in 1529, his reign codified administrative law, showing that holding an empire takes rules as much as armies.",
+    "apply": "Turn one process you run from memory into a written rule others can follow without you."
+   },
+   {
+    "type": "idea",
+    "text": "The 'decline after Süleyman' story is too simple",
+    "meaning": "A central argument of the book is that the old narrative of steady decline after the 1560s misreads the evidence. The empire changed, decentralised and adapted, and it endured for another three and a half centuries.",
+    "apply": "Before calling a company 'in decline', check whether it is actually shrinking or just changing how it operates."
+   },
+   {
+    "type": "idea",
+    "text": "Köprülü viziers rescue a state in crisis",
+    "meaning": "In 1656 Köprülü Mehmed Pasha became grand vizier with sweeping powers amid war and revolt. He and his successors restored order and finances, showing how capable administrators could steer the empire even when sultans were weak.",
+    "apply": "In a turnaround, give one capable person clear authority and a short list of priorities, then get out of the way."
+   },
+   {
+    "type": "idea",
+    "text": "Vienna 1683 and Karlowitz: the first big losses",
+    "meaning": "The failed second siege of Vienna led to a long war with a Habsburg-led coalition. The Treaty of Karlowitz in 1699 ceded most of Hungary, the first major permanent territorial loss and a shift toward diplomacy over conquest.",
+    "apply": "When a strategy stops working, negotiate from strength early rather than waiting until you have to concede more."
+   },
+   {
+    "type": "idea",
+    "text": "Reform, nationalism and the end in 1922",
+    "meaning": "The Tanzimat reforms from 1839 tried to modernise law and administration, and the Young Turks seized power in 1908. Defeat in the First World War broke the empire; the sultanate was abolished in 1922 and the Turkish Republic declared in 1923.",
+    "apply": "Reforms that come late must move faster than the pressures driving them; set a deadline on one change you've delayed."
+   }
+  ]
  }
 ]
