@@ -763,5 +763,90 @@
     "apply": "Cut one source of 'noise' from your team this week, such as a recurring meeting or alert, so the signals that matter can be heard."
    }
   ]
+ },
+ {
+  "id": "the-alchemists-2026120709",
+  "author": "Neil Irwin",
+  "cards": [
+   {
+    "apply": "When you model a company or property, note which assumptions depend on central-bank policy, like rates and credit spreads, and flag them.",
+    "meaning": "Irwin's title is the frame: a central bank can create money with a keystroke, a power once reserved for kings and mints. Used well it calms panics; used badly it debases savings. The book asks who should hold that power and how it is checked.",
+    "text": "Central bankers are modern alchemists, conjuring money from nothing",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the origin story of one institution you rely on, like your bank or regulator. Knowing why it exists tells you how it behaves under stress.",
+    "meaning": "Irwin traces the lineage from Sweden's Riksbank and the Bank of England, created partly to finance the state, to the Fed, founded in 1913 after the Panic of 1907. Each grew out of a crisis that private bankers could not contain alone.",
+    "text": "Central banks were born to fund governments and stop panics",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down your own crisis rule for liquidity: what you would sell, borrow against or hold if credit froze tomorrow.",
+    "meaning": "Walter Bagehot's 1873 advice to the Bank of England, lend freely at a penalty rate to solvent firms with good collateral, became the playbook. Irwin shows Bernanke, King and Trichet arguing over how far that rule could stretch in 2008.",
+    "text": "Bagehot's rule: in a panic, lend freely against good collateral",
+    "type": "idea"
+   },
+   {
+    "apply": "Check which of your holdings or counterparties depend on short-term funding. Ask what happens if that funding vanishes for a month.",
+    "meaning": "When BNP Paribas froze funds it could no longer value, banks stopped trusting each other overnight. The ECB injected tens of billions of euros that same day. Irwin marks this as the start of the crisis, a year before Lehman.",
+    "text": "August 2007: the day the money markets froze",
+    "type": "idea"
+   },
+   {
+    "apply": "When you set a hard line on a policy at work, also decide in advance what evidence would make you change course.",
+    "meaning": "Mervyn King at first resisted rescuing banks, worried that bailouts would reward recklessness. Weeks later depositors queued outside Northern Rock in Britain's first bank run in over a century. Principle met panic, and panic won.",
+    "text": "Fear of moral hazard can turn a wobble into a run",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one past downturn in your sector and list what made it worse. Use it as a checklist for your next risk review.",
+    "meaning": "As an academic, Bernanke argued the Fed deepened the 1930s by letting banks fail and money shrink. Irwin shows him applying that lesson: cutting rates fast, inventing lending programmes and backing rescues few thought the Fed could do.",
+    "text": "Bernanke studied the Depression, then had to prevent another",
+    "type": "idea"
+   },
+   {
+    "apply": "If you own foreign stocks or bonds, check how much of each company's debt is in a currency it doesn't earn in. That mismatch bites in a crisis.",
+    "meaning": "Global banks had borrowed heavily in dollars, so the crisis created a worldwide dollar shortage. The Fed lent dollars to other central banks through swap lines, quietly backstopping banks far beyond America. Few voters noticed.",
+    "text": "Swap lines made the Fed the world's last-resort lender",
+    "type": "idea"
+   },
+   {
+    "apply": "When you value an asset, run one case with long-term rates a few points higher. See how much of the price rests on cheap money.",
+    "meaning": "With rates near zero, the Fed and the Bank of England bought government bonds and other assets with newly created money to push long-term rates down. Irwin presents it as an experiment whose side effects, like higher asset prices, were hard to foresee.",
+    "text": "Quantitative easing: buying bonds when rates hit zero",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who actually pays when a joint project at work goes over budget. Ambiguity there is where the crisis will start.",
+    "meaning": "The euro gave many countries one central bank but no common budget or bank backstop. When Greece's debts surfaced in 2009–10, the ECB was left as the only institution able to act quickly, stretching its mandate.",
+    "text": "A shared currency without a shared treasury is fragile",
+    "type": "idea"
+   },
+   {
+    "apply": "Before tightening anything, a budget, a hiring freeze, a credit limit, check whether the conditions you're reacting to are already fading.",
+    "meaning": "The ECB raised rates twice in 2011 to fight inflation while the euro area was sliding back into trouble. Many economists, and Irwin's narrative, treat this as a mistake later reversed by his successor, Mario Draghi.",
+    "text": "Trichet's rate hikes in 2011 show how timing can misfire",
+    "type": "idea"
+   },
+   {
+    "apply": "Make one commitment this week you're sure you can keep, and state it plainly. Reliability builds the trust that lets your words carry weight.",
+    "meaning": "In 2012 Draghi pledged the ECB would do whatever it took to preserve the euro. Bond yields in Spain and Italy fell sharply even before the bank spent anything. Credibility, Irwin shows, is a central banker's most potent tool.",
+    "text": "Credible words can do the work of money",
+    "type": "idea"
+   },
+   {
+    "apply": "When you read a central-bank statement, note what it promises and who holds it to account. It sharpens your view of policy risk in any forecast.",
+    "meaning": "Unelected officials moved trillions, chose which firms survived and pressed elected governments on budgets. Irwin credits them with averting a depression but asks whether independent central banks can hold such power without losing legitimacy.",
+    "text": "Enormous power, little democratic say",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1438",
+  "createdAt": 1796655230073,
+  "library": "finance",
+  "order": 397,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Alchemists"
  }
 ]
