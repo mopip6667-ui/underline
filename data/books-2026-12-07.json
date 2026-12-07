@@ -1,0 +1,87 @@
+[
+ {
+  "id": "car-guys-vs-bean-counters-2026120700",
+  "title": "Car Guys vs. Bean Counters",
+  "author": "Bob Lutz",
+  "color": "#5a1f1f",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 388,
+  "source": "hourly",
+  "createdAt": 1796622795012,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Detroit lost its soul when finance took over product",
+    "meaning": "Lutz argues that from the 1970s on, GM let financial staff and MBA-style metrics decide what cars got built. Cost and short-term numbers beat design and passion, and the products slowly became forgettable.",
+    "apply": "Look at one recent decision your team made on cost alone. Write down what it did to the customer's experience, not just the margin."
+   },
+   {
+    "type": "idea",
+    "text": "Car guys and bean counters both matter, but balance broke",
+    "meaning": "The title isn't anti-accountant. Lutz says every company needs cost discipline, but when the people who count the money also decide what to make, the product loses to the spreadsheet.",
+    "apply": "In your next review, ask who owns the product call versus the cost call. If it's the same person, flag it."
+   },
+   {
+    "type": "idea",
+    "text": "Committees with clinics gave the world the Pontiac Aztek",
+    "meaning": "Lutz uses the Aztek as the emblem of process-driven design: every box got ticked, every gate passed, and the result was a car almost nobody wanted. Process can't substitute for judgment and taste.",
+    "apply": "When a project has passed every checkpoint yet nobody on the team is excited about it, treat that as a red flag."
+   },
+   {
+    "type": "idea",
+    "text": "Let designers lead, then make engineering serve the design",
+    "meaning": "On returning to GM in 2001, Lutz put design back at the front of the process. Designers set the look and feel, and engineering and manufacturing found ways to build it instead of dictating the shape.",
+    "apply": "Before costing out your next proposal, sketch what the ideal version looks like to the end user first, then negotiate down."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap interiors saved dollars and cost GM its customers",
+    "meaning": "GM had shaved small sums off each car's interior, and buyers noticed every hard plastic panel. Lutz pushed to spend more on what customers touch, betting a few hundred dollars per car would lift pricing and reputation.",
+    "apply": "Find the 'touch points' in your product or service that clients see daily. Ask whether a small spend there would change perception."
+   },
+   {
+    "type": "idea",
+    "text": "Good design costs little more than bad design",
+    "meaning": "Lutz's view is that an attractive car and an ugly one often cost nearly the same to build. The difference is talent and conviction at the start, not a bigger bill of materials.",
+    "apply": "When someone says quality is too expensive, ask for the actual cost delta. It's often smaller than the assumption."
+   },
+   {
+    "type": "idea",
+    "text": "Market research can't tell you what people will love",
+    "meaning": "Customer clinics reward the safe and familiar. Lutz cites products he pushed on conviction, like the Dodge Viper at Chrysler, that research would never have green-lit but that energised the brand.",
+    "apply": "Use research to kill bad ideas, not to pick the bold one. Make one call this week on judgment and say so explicitly."
+   },
+   {
+    "type": "idea",
+    "text": "Quality improved years before the public believed it",
+    "meaning": "GM's reliability caught up with rivals, but buyers still remembered the bad old cars. Lutz calls this the perception gap: fixing the product is only half the job; you also have to change the story people tell about it.",
+    "apply": "If your work has improved, update the evidence your clients see: a fresh one-pager, metrics, or a demo. Don't assume they noticed."
+   },
+   {
+    "type": "idea",
+    "text": "Too many metrics let everyone miss the point",
+    "meaning": "Lutz describes a GM drowning in internal measures and reports, where hitting the numbers became the job. Metrics should serve the goal of great products, not replace it.",
+    "apply": "List the metrics you report weekly. Drop or demote one that nobody uses to make a decision."
+   },
+   {
+    "type": "idea",
+    "text": "A Silicon Valley startup shamed GM into building the Volt",
+    "meaning": "Lutz says Tesla's electric Roadster convinced him that if a startup could make lithium-ion cars work, GM could too. He championed the Chevy Volt as a way to leapfrog on technology and image.",
+    "apply": "Identify the small competitor doing what your firm says is impossible. Study what they're doing differently for an hour."
+   },
+   {
+    "type": "idea",
+    "text": "Legacy costs and denial pushed GM into bankruptcy",
+    "meaning": "Retiree healthcare, pensions, too many brands and dealers, and years of losing share piled up until the 2008 crisis took away GM's cushion. In 2009 it went through a government-backed bankruptcy.",
+    "apply": "When analysing a company, add up its fixed obligations to past employees and partners. They can sink a business that looks fine on product."
+   },
+   {
+    "type": "idea",
+    "text": "Lasting companies put the product at the centre",
+    "meaning": "Lutz's closing argument is that business is about making things people want. Cost control, finance and process are vital supports, but a company that forgets the product eventually has nothing to count.",
+    "apply": "Ask of your biggest project this week: does this make the thing we deliver better? If not, rethink where your hours go."
+   }
+  ]
+ }
+]
