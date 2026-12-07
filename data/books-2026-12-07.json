@@ -253,5 +253,90 @@
     "apply": "Take a 20-minute walk without headphones before your hardest thinking task one day this week."
    }
   ]
+ },
+ {
+  "id": "the-everything-war-2026120703",
+  "title": "The Everything War",
+  "author": "Dana Mattioli",
+  "color": "#3d2a14",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 391,
+  "source": "hourly",
+  "createdAt": 1796633595591,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Amazon is both the marketplace and a seller competing inside it.",
+    "meaning": "Mattioli frames Amazon's power around a conflict: it runs the store millions of independent merchants depend on while selling its own goods there. Whoever owns the shelf and the checkout can tilt the game toward itself.",
+    "apply": "List one platform your business or a portfolio company relies on that also competes with you. Write down what you'd do if it turned against you."
+   },
+   {
+    "type": "idea",
+    "text": "Seller data quietly fed Amazon's own private-label products.",
+    "meaning": "Mattioli's Wall Street Journal reporting found Amazon employees had used data on independent sellers' products to shape its own house brands, despite company assurances. Amazon said this broke its internal policies.",
+    "apply": "Check what data you hand to partners and platforms. Ask in writing how they may use it before sharing more."
+   },
+   {
+    "type": "idea",
+    "text": "Seller fees keep climbing, turning the marketplace into a toll road.",
+    "meaning": "Between referral fees, fulfilment charges and advertising that is close to mandatory for visibility, sellers report giving Amazon a large and growing share of revenue. The marketplace became a toll road.",
+    "apply": "When analysing any marketplace business, model its take rate over five years. A rising take rate can mean pricing power or a squeeze that invites rivals and regulators."
+   },
+   {
+    "type": "idea",
+    "text": "Win the price war first, then buy the rival.",
+    "meaning": "The book recounts Amazon's fight with Quidsi, the maker of Diapers.com: aggressive price cuts on diapers, then an acquisition once the startup was under pressure. Critics later held it up as a textbook example of predatory tactics.",
+    "apply": "Map who could undercut your core product at a loss for a year. Decide now what moat survives that: service, switching costs or brand."
+   },
+   {
+    "type": "idea",
+    "text": "Low prices for shoppers can hide high costs for suppliers.",
+    "meaning": "Amazon's defenders point to cheap, fast delivery for consumers. Mattioli argues that much of the cost was pushed onto sellers, warehouse workers and rivals, which a narrow consumer-price test of antitrust tends to miss.",
+    "apply": "For one supplier relationship, estimate who really bears your cost savings. Squeezed partners can become unreliable partners."
+   },
+   {
+    "type": "idea",
+    "text": "Visibility is the real product Amazon sells to merchants.",
+    "meaning": "Winning the Buy Box and appearing on the first page decide most sales. Sellers say Amazon's rules on price, fulfilment and ads steer them toward its own services if they want to be seen at all.",
+    "apply": "Audit how customers find you. If one channel controls most discovery, start building a second this week: email list, direct site or another marketplace."
+   },
+   {
+    "type": "idea",
+    "text": "Penalising lower prices elsewhere keeps prices high everywhere.",
+    "meaning": "The FTC's 2023 lawsuit, covered in the book, alleges Amazon punished sellers who offered cheaper prices on other sites by burying their listings. The effect, regulators say, was to stop competitors from undercutting it.",
+    "apply": "Review your contracts for most-favoured-nation or price-parity clauses, in either direction. Know whether they help you or lock you in."
+   },
+   {
+    "type": "idea",
+    "text": "Profitable AWS lets the rest of Amazon play a long game.",
+    "meaning": "Amazon Web Services generates much of the company's operating profit. That cash lets Amazon run retail, devices and new ventures on thin or negative margins far longer than focused competitors can.",
+    "apply": "When valuing a conglomerate, split the profit engine from the businesses it funds. Ask how each segment would look standing alone."
+   },
+   {
+    "type": "idea",
+    "text": "Bezos built a Washington machine as big as his warehouses.",
+    "meaning": "Mattioli describes Amazon's rapid growth in lobbying and political spending as scrutiny rose. The company learned to shape the rules and fight regulators, not just to compete in markets.",
+    "apply": "For a company you follow, read its latest lobbying disclosures. Regulatory risk is part of the investment case, not a footnote."
+   },
+   {
+    "type": "idea",
+    "text": "Cities bid billions for HQ2; Amazon collected the market data.",
+    "meaning": "The HQ2 contest drew proposals from well over 200 cities, giving Amazon detailed insight into incentives and local economies. New York's deal collapsed amid public backlash, showing the limits of its leverage.",
+    "apply": "Before running a competitive bidding process, think about the reputational cost if it looks like an auction for subsidies."
+   },
+   {
+    "type": "idea",
+    "text": "Antitrust law is being rethought because of companies like Amazon.",
+    "meaning": "Lina Khan, who wrote a famous student paper on Amazon's antitrust paradox, went on to chair the FTC and bring the 2023 case. The book shows how a debate about one company became a debate about the law itself.",
+    "apply": "Read the summary of one major antitrust case touching your industry. Note which business practices could become off-limits."
+   },
+   {
+    "type": "idea",
+    "text": "Dependence on a giant is a risk you should price in.",
+    "meaning": "The book's stories of merchants, rivals and partners share a lesson: building your business on someone else's platform trades growth for control. When the platform's interests change, yours do not count.",
+    "apply": "Score your top three dependencies (platform, supplier, customer) from 1 to 5 on how easily they could hurt you. Make a plan for the highest one."
+   }
+  ]
  }
 ]
