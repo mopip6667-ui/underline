@@ -1540,5 +1540,90 @@
   "source": "hourly",
   "title": "The Man Who Knew Infinity",
   "id": "the-man-who-knew-infinity-2026120717"
+ },
+ {
+  "id": "the-dhandho-investor-2026120718",
+  "title": "The Dhandho Investor",
+  "author": "Mohnish Pabrai",
+  "color": "#3a1a4a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 406,
+  "source": "hourly",
+  "createdAt": 1796687562136,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Dhandho means building wealth while risking very little",
+    "meaning": "Pabrai takes the Gujarati word dhandho, rooted in dhan or wealth, to mean business done to create wealth with minimal risk. The whole book is a toolkit for that single goal: big upside, small downside.",
+    "apply": "Write down the worst realistic outcome of your next investment or project before you write down the best one."
+   },
+   {
+    "type": "idea",
+    "text": "The Patels bought motels by risking almost nothing",
+    "meaning": "Indian immigrants from Gujarat bought cheap, distressed motels, lived on site and ran them as a family with tiny overheads. Low costs let them undercut rivals, survive downturns and repeat the formula motel after motel.",
+    "apply": "Find one fixed cost in your business or household you could cut sharply without hurting the core result."
+   },
+   {
+    "type": "quote",
+    "text": "Heads, I win; tails, I don't lose much.",
+    "meaning": "This is the asymmetry Pabrai wants in every bet. If downside is capped and upside is large, you don't need to be right often to get rich; you just need to avoid the bets that can wipe you out.",
+    "apply": "Screen your current ideas: drop any where losing would hurt far more than winning would help."
+   },
+   {
+    "type": "idea",
+    "text": "Buy existing businesses, not unproven start-ups",
+    "meaning": "An existing business has a track record, cash flows and a price you can compare to its value. Buying a stake through the stock market is cheaper and faster than building from scratch, with far less risk.",
+    "apply": "Before launching something new, check whether you could buy or partner with an operator already doing it."
+   },
+   {
+    "type": "idea",
+    "text": "Stick to simple businesses you can value on a napkin",
+    "meaning": "If you can't explain how a company makes money and what it's worth in a few lines, you can't spot when it's cheap. Pabrai favours plain businesses with predictable cash flows over complex stories.",
+    "apply": "Write a three-sentence thesis for one holding; if you can't, cut the position or do more work first."
+   },
+   {
+    "type": "idea",
+    "text": "Look for distressed businesses in distressed industries",
+    "meaning": "Markets overreact to bad news, so the best bargains often sit where everyone is fleeing. Fear pushes prices well below the value of durable businesses that will survive the slump.",
+    "apply": "Pick an out-of-favour sector this week and list two companies strong enough to outlast its downturn."
+   },
+   {
+    "type": "idea",
+    "text": "Insist on a durable moat",
+    "meaning": "Cheapness alone isn't enough; the business needs a lasting edge such as brand, low costs or scale that keeps rivals from competing away its profits. Pabrai notes most moats erode, so judge how long this one will last.",
+    "apply": "For a company you follow, name its moat in one word and estimate how many years it can hold."
+   },
+   {
+    "type": "idea",
+    "text": "Few bets, big bets, infrequent bets",
+    "meaning": "Great odds are rare, so when they appear you should bet heavily, then sit on your hands the rest of the time. Pabrai draws on the Kelly criterion to argue that concentration beats diversifying into mediocre ideas.",
+    "apply": "Rank your ideas by conviction and consider moving capital from the bottom third into the top one."
+   },
+   {
+    "type": "idea",
+    "text": "Exploit arbitrage while the gap lasts",
+    "meaning": "From the Patels' cheaper motels to Mittal buying steel plants for a fraction of replacement cost, Pabrai shows wealth built on pricing gaps others haven't closed. These edges fade, so move while they last.",
+    "apply": "Look for one price gap in your market, like assets selling below replacement cost, and size it today."
+   },
+   {
+    "type": "idea",
+    "text": "Always demand a margin of safety",
+    "meaning": "Borrowing Graham's idea, Pabrai buys only when price is far below a conservative estimate of value. The gap protects you from your own errors and bad luck, and it is also where the big returns come from.",
+    "apply": "Set a buy price at least a third below your value estimate for one stock and wait for it."
+   },
+   {
+    "type": "idea",
+    "text": "Low risk and high uncertainty are not the same",
+    "meaning": "Markets treat uncertainty as risk and dump stocks when the future is unclear. Pabrai argues an uncertain outcome can still be low risk if the downside is limited, and that confusion creates bargains.",
+    "apply": "Review a stock that fell on uncertain news and ask whether the real downside is actually large."
+   },
+   {
+    "type": "idea",
+    "text": "Be a copycat, not an innovator",
+    "meaning": "Pabrai admits much of his method is borrowed from Buffett and Munger, and he praises cloning proven ideas. Innovation is costly and risky; copying what already works, then improving it, is the cheaper route.",
+    "apply": "Study one investor or competitor you admire and adopt a single practice of theirs this week."
+   }
+  ]
  }
 ]
