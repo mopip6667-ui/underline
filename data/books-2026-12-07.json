@@ -848,5 +848,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Alchemists"
+ },
+ {
+  "id": "for-god-country-and-coca-cola-2026120710",
+  "author": "Mark Pendergrast",
+  "cards": [
+   {
+    "apply": "Ask what job your product was first hired to do, and whether customers now hire it for something else.",
+    "meaning": "John Pemberton, an Atlanta pharmacist and morphine addict after the Civil War, sold Coca-Cola in 1886 as a nerve tonic. Pendergrast shows the product began as one of countless cure-alls before marketing turned it into a refreshment.",
+    "text": "A patent medicine became the world's most famous drink",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one asset you treat as cosmetic, like a name or format, and ask whether it is actually the moat.",
+    "meaning": "Pemberton's bookkeeper Frank Robinson coined the name and wrote it in the flowing Spencerian script still used today. The brand outlived its inventor, who died in 1888 having sold off his rights for little.",
+    "text": "The name and logo mattered more than the formula",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the cheapest way to get a first trial of your idea or product into a new customer's hands this week.",
+    "meaning": "Candler bought control of the company for about $2,300 and poured money into coupons for free drinks, signs, calendars and clocks. Getting people to try it once and see it everywhere drove rapid national growth.",
+    "text": "Asa Candler built an empire by advertising relentlessly",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a company, read its oldest distribution contracts; legacy deals often decide who keeps the margin.",
+    "meaning": "In 1899 Candler let two Chattanooga lawyers bottle Coke nationwide for a token sum, thinking soda fountains were the real business. The perpetual contracts built a huge franchise network but caused decades of fights over syrup prices.",
+    "text": "Selling bottling rights for a dollar was a historic gamble",
+    "type": "idea"
+   },
+   {
+    "apply": "List how a competitor could copy your offering, and add one feature that makes yours instantly identifiable.",
+    "meaning": "Imitators like Koka-Nola and Ma Coca-Co flooded the market, and the company sued hundreds of them. The 1915 contour bottle, designed to be recognisable even in the dark or broken, gave Coke a physical trademark.",
+    "text": "A distinctive bottle defended the brand from copycats",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one touchpoint where your customer experience is inconsistent and set a simple standard for it.",
+    "meaning": "After his father's syndicate bought the company in 1919 for $25 million, Woodruff led it for decades. He obsessed over quality control, consistent taste and placing Coke wherever people paused, from offices to filling stations.",
+    "text": "Robert Woodruff made Coke a symbol, not just a soda",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite your next pitch to lead with the outcome the buyer feels, then back it up with the specs.",
+    "meaning": "Campaigns like 'The Pause That Refreshes' and Haddon Sundblom's Santa Claus paintings from 1931 tied Coke to rest, warmth and happiness. Pendergrast argues the company sold an image of the good life more than a beverage.",
+    "text": "Advertising sold a feeling, not an ingredient",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a commitment that serves customers in a crisis and would also build lasting infrastructure for you.",
+    "meaning": "Woodruff pledged that every serviceman would get a Coke for five cents wherever he was. Bottling plants followed the troops overseas, so the war effectively paid to build Coca-Cola's international footprint.",
+    "text": "World War II turned Coke into a global brand",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice which of your firm's 'secrets' are really stories, and whether you are telling them well.",
+    "meaning": "The famous Merchandise 7X recipe was guarded in a vault and treated as sacred. Pendergrast suggests the mystique mattered at least as much as the ingredients, since rivals could get close to the taste but not the legend.",
+    "text": "The secret formula was a marketing story",
+    "type": "idea"
+   },
+   {
+    "apply": "Run your own blind comparison against the leading alternative before a competitor runs it for you.",
+    "meaning": "Pepsi gained ground by targeting younger drinkers and running blind taste tests where many preferred its sweeter flavour. Coke's share slipped for years as it relied on heritage while a hungrier rival attacked.",
+    "text": "Pepsi's challenge exposed Coke's complacency",
+    "type": "idea"
+   },
+   {
+    "apply": "Before changing something customers love, ask what it means to them, not just whether they rate the new version higher.",
+    "meaning": "In 1985 the company replaced its formula after taste tests favoured a sweeter version. Public outrage forced 'Coca-Cola Classic' back within about three months. Customers had bonded with the brand's meaning, which the tests never measured.",
+    "text": "New Coke proved loyalty is emotional, not rational",
+    "type": "idea"
+   },
+   {
+    "apply": "For one business you follow, compare return on invested capital with its cost of capital over five years.",
+    "meaning": "CEO Roberto Goizueta focused on economic profit and return on capital, restructuring bottlers and expanding abroad. The stock rose enormously in his tenure, showing how a mature brand can still compound when capital is managed tightly.",
+    "text": "Goizueta ran Coke for shareholder value",
+    "type": "idea"
+   }
+  ],
+  "color": "#7a1a1a",
+  "createdAt": 1796658778080,
+  "library": "finance",
+  "order": 398,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "For God, Country, and Coca-Cola"
  }
 ]
