@@ -678,5 +678,90 @@
     "apply": "Write down three behaviors your team copies from its leader and decide which you want to strengthen."
    }
   ]
+ },
+ {
+  "id": "747-2026120808",
+  "title": "747",
+  "author": "Joe Sutter",
+  "color": "#4a1a2a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 422,
+  "source": "hourly",
+  "createdAt": 1796737956254,
+  "cards": [
+   {
+    "apply": "Ask one key customer this week what they would buy if size or price were no object. Note demand you are not serving.",
+    "meaning": "Pan Am's Juan Trippe pushed Boeing for an airliner far bigger than the 707, and Boeing's Bill Allen agreed to build it. Sutter shows the 747 was born from two leaders willing to stake their companies on a bigger market.",
+    "text": "A giant jet began as a customer's audacious bet",
+    "type": "idea"
+   },
+   {
+    "apply": "When the crowd chases the hot project, look at the unloved one next to it. Check one overlooked name or task in your pipeline.",
+    "meaning": "In the mid-1960s Boeing's top talent flocked to the supersonic transport, seen as the future. Sutter, given the less glamorous subsonic jumbo, ended up leading the project that actually defined the industry.",
+    "text": "Sutter got the job because others wanted the SST",
+    "type": "idea"
+   },
+   {
+    "apply": "Disagree with a client using a prototype, model or mockup instead of an argument. Build a one-page visual for your next pushback.",
+    "meaning": "Trippe initially favoured a stacked double-deck layout. Sutter's team argued a single wide deck with twin aisles was safer to evacuate and better for cargo, and won him over with mockups rather than memos.",
+    "text": "He rejected the double-deck design the customer wanted",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your asset is worth if your main thesis fails. Add a downside-use case to one investment memo this week.",
+    "meaning": "Many expected supersonic jets to take passengers, leaving the 747 as a freighter. So the cockpit sat above the main deck, letting the nose open for cargo. That hedge gave the plane its famous hump and a long second life.",
+    "text": "Design for the future you fear, too",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the one early design choice in your project that drives most later costs. Spend extra review time on it now.",
+    "meaning": "Making the cabin wide enough for two aisles and containerised cargo side by side shaped everything else. Sutter treats the cross-section as the decision that locked in the plane's economics for decades.",
+    "text": "Width solved problems that length could not",
+    "type": "idea"
+   },
+   {
+    "apply": "List one single point of failure in your workflow or portfolio. Put a backup in place before it breaks.",
+    "meaning": "Sutter insisted on multiple independent hydraulic systems and split structures so a single failure could not doom the aircraft. Safety for him was an engineering principle, not a feature to add later.",
+    "text": "Redundancy was built into the bones",
+    "type": "idea"
+   },
+   {
+    "apply": "If you are running steps in parallel to save time, map which delays would cascade. Flag the critical one to your team.",
+    "meaning": "Boeing had no building big enough, so it raised a vast plant at Everett while design and production ran in parallel. Compressing the schedule this way multiplied the risk of every delay.",
+    "text": "The factory was built while the plane was designed",
+    "type": "idea"
+   },
+   {
+    "apply": "Track one creeping cost or scope item weekly, not quarterly. Small, steady growth is what breaks budgets.",
+    "meaning": "As the design matured the plane kept getting heavier, threatening range and payload promises to airlines. Sutter describes relentless weight-cutting campaigns as a core part of the engineer's job.",
+    "text": "Weight is the enemy you fight every single day",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company, check its critical suppliers' health. One fragile input can stall the whole story.",
+    "meaning": "The new Pratt & Whitney JT9D engines had serious early problems, leaving finished jets parked awaiting fixes. A program depends on its weakest supplier, not its strongest team.",
+    "text": "A great airframe can be held back by its engines",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a big commitment against a demand downturn at the worst moment. Know how long you could survive it.",
+    "meaning": "Development costs, the SST's cancellation and a slump in orders pushed Boeing to deep layoffs around 1970. Seattle's famous billboard asking the last person leaving to turn out the lights captured the pain.",
+    "text": "The bet nearly broke Boeing",
+    "type": "idea"
+   },
+   {
+    "apply": "Publicly credit one person whose quiet work kept your project alive. Recognition sustains effort through hard stretches.",
+    "meaning": "Sutter credits the engineers and mechanics, later nicknamed the Incredibles, who took the plane from go-ahead to first flight in 1969 in under four years. Shared ownership carried the project through crises.",
+    "text": "Momentum came from a team that would not quit",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next decision, favour options that stay useful if conditions change. Durability often beats short-term optimisation.",
+    "meaning": "The 747 flew passengers for over half a century and kept hauling freight. Sutter's lesson is that sound basic choices on size, safety and flexibility compound long after the launch headlines fade.",
+    "text": "Getting the fundamentals right buys decades",
+    "type": "idea"
+   }
+  ]
  }
 ]
