@@ -1528,5 +1528,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "Fortune's Formula"
+ },
+ {
+  "id": "a-world-without-email-2026120818",
+  "author": "Cal Newport",
+  "cards": [
+   {
+    "apply": "Write down how work actually reaches you this week: count the threads, pings and ad-hoc asks behind one project.",
+    "meaning": "Newport names the default way teams coordinate: constant, unscheduled back-and-forth over email and chat. Nobody designed it; it spread because it was easy. He argues it is a workflow choice, not an unavoidable fact of modern work.",
+    "text": "Most offices run on an accidental workflow: the hyperactive hive mind",
+    "type": "idea"
+   },
+   {
+    "apply": "Close email and chat for two 90-minute blocks this week and compare what you finish with a normal morning.",
+    "meaning": "Drawing on research on attention residue, Newport shows that switching to check a message, even briefly, degrades focus on the main task afterwards. A day of quick checks becomes a day of half-attention.",
+    "text": "Each inbox glance leaves your attention partly behind",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice when an unread count makes you tense. Batch replies at set times instead of answering to quiet the feeling.",
+    "meaning": "Humans evolved to treat unanswered social requests as threats. An inbox full of pending conversations keeps that alarm ringing, which Newport links to the background anxiety many knowledge workers feel even when nothing is urgent.",
+    "text": "The hive mind clashes with how our social brains work",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring deliverable (a model, a memo, a report) and map its steps. Where does it stall waiting on messages?",
+    "meaning": "Newport compares today's offices to car making before Ford: skilled people working hard inside a crude process. The big productivity gains came from redesigning how work flows, not from asking craftsmen to try harder.",
+    "text": "Knowledge work hasn't had its assembly-line moment yet",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate 'how I do my work' from 'how our team passes work around'. Raise the second one with your team as a design question.",
+    "meaning": "Peter Drucker argued knowledge workers should decide how to do their own work. Newport says that was right for individual tasks but left the shared system of coordination unmanaged, so it defaulted to messaging chaos.",
+    "text": "Drucker's autonomy left workflows to chance",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of one habit on your team: does this help us think better, or only reply faster? Drop or change one that fails.",
+    "meaning": "Newport's first principle is that a knowledge firm's main resource is its people's ability to think hard. Workflows should be judged by how well they protect and use that attention, not by how responsive everyone looks.",
+    "text": "Attention capital: treat focused brains as the scarce asset",
+    "type": "idea"
+   },
+   {
+    "apply": "Move one project's tasks onto a simple board and run a 10-minute weekly review instead of status emails.",
+    "meaning": "The process principle: track tasks on shared boards (columns like to-do, doing, done) so status lives in one place. Coordination then happens in short, regular check-ins instead of endless threads asking 'where are we on this?'",
+    "text": "Make work visible with a process, not an inbox",
+    "type": "idea"
+   },
+   {
+    "apply": "Use a booking link or fixed slots for meetings this week instead of trading 'does Tuesday work?' emails.",
+    "meaning": "The protocol principle: agree once on rules for repeated coordination, like how meetings get scheduled or how clients submit requests. A little upfront structure replaces dozens of messages each time the situation recurs.",
+    "text": "Protocols decide in advance how recurring things get done",
+    "type": "idea"
+   },
+   {
+    "apply": "Announce two 30-minute office-hour slots this week and direct quick questions there.",
+    "meaning": "Newport suggests set times when colleagues know you're available for quick questions. Small asks wait for that window instead of breaking your focus whenever they arise, and people still get answers within a predictable time.",
+    "text": "Office hours turn interruptions into a schedule",
+    "type": "idea"
+   },
+   {
+    "apply": "List your recurring tasks and mark the ones outside your core skill. Hand off, automate or batch one of them.",
+    "meaning": "The specialization principle argues knowledge workers drown in small administrative tasks that dilute their core skill. Cutting the number of things each person handles, and adding support where it pays, raises real output.",
+    "text": "Specialize: do fewer things, and do them better",
+    "type": "idea"
+   },
+   {
+    "apply": "Plan a two-day sprint on your biggest analysis and tell stakeholders when you'll resurface.",
+    "meaning": "Newport describes working in focused stretches on a single project with clear expectations about slower responses. Telling people in advance keeps trust intact while you buy uninterrupted time for hard work.",
+    "text": "Sprints let you go deep without going dark",
+    "type": "idea"
+   },
+   {
+    "apply": "Propose one small team experiment, such as a no-chat morning or a shared task board, and review it after two weeks.",
+    "meaning": "Newport's core claim is that inbox overload is an organizational design problem. Tips like inbox zero help at the margins, but lasting relief comes from changing how a team coordinates, which is often easier than it looks.",
+    "text": "Fix the system, not your willpower",
+    "type": "idea"
+   }
+  ],
+  "color": "#452238",
+  "createdAt": 1796773961863,
+  "library": "work",
+  "order": 432,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "A World Without Email"
  }
 ]
