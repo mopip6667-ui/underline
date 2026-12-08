@@ -593,5 +593,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "The Now Habit"
+ },
+ {
+  "id": "the-upstarts-2026120807",
+  "title": "The Upstarts",
+  "author": "Brad Stone",
+  "color": "#4a2f14",
+  "library": "business",
+  "shelf": "operators",
+  "order": 421,
+  "source": "hourly",
+  "createdAt": 1796734364532,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Two upstarts born from the 2008 crash rewired how cities work",
+    "meaning": "Stone follows Airbnb and Uber, both founded as the financial crisis left people hunting for extra income and cheaper options. Smartphones, GPS and cheap venture capital arrived at the same moment, and the timing mattered as much as the ideas.",
+    "apply": "List one shift in how people earn or spend since 2020 and ask which company in your coverage benefits from it."
+   },
+   {
+    "type": "idea",
+    "text": "Airbnb began as air mattresses rented during a sold-out conference",
+    "meaning": "In 2007 Brian Chesky and Joe Gebbia rented air mattresses in their San Francisco flat when a design conference filled the city's hotels. A hack to cover rent revealed a huge hidden supply of spare rooms.",
+    "apply": "Look for an underused asset at work, like idle data or spare capacity, and sketch who would pay for it."
+   },
+   {
+    "type": "idea",
+    "text": "Cereal boxes kept a broke startup alive",
+    "meaning": "Short on money in 2008, the Airbnb founders sold election-themed cereal, \"Obama O's\" and \"Cap'n McCain's\", raising about $30,000. Paul Graham admitted them to Y Combinator partly because that scrappiness showed they would not die easily.",
+    "apply": "When a project stalls for lack of budget, find one small, creative way to fund the next step yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Do the things that don't scale",
+    "meaning": "At Y Combinator the founders flew to New York, met hosts in person and photographed their listings themselves. Handmade quality lifted bookings and taught them what users actually wanted before they automated anything.",
+    "apply": "Talk directly to two customers or end users this week instead of reading a dashboard about them."
+   },
+   {
+    "type": "idea",
+    "text": "Uber started as a luxury black-car app, not a taxi killer",
+    "meaning": "Garrett Camp dreamed up UberCab after struggling to find cabs in San Francisco, and Travis Kalanick joined to run it. It launched in 2010 as a premium service; the cheaper UberX with ordinary drivers came later.",
+    "apply": "Ask whether your product's first niche is a beachhead or a ceiling, and what the mass-market version would look like."
+   },
+   {
+    "type": "idea",
+    "text": "Rivals with bolder ideas forced Uber's biggest pivot",
+    "meaning": "Lyft and Sidecar first let everyday drivers use their own cars while Uber hesitated over legal risk. Once Uber saw the model working, it copied it and outspent them, showing a fast follower with capital can win.",
+    "apply": "Name one competitor experiment you dismissed and decide whether it now deserves a real test."
+   },
+   {
+    "type": "idea",
+    "text": "Regulation was treated as a battlefield, not a rulebook",
+    "meaning": "Uber often launched before getting permission and fought taxi regulators city by city, rallying riders to pressure officials. Stone shows the tactic won markets quickly but piled up enemies and legal risk.",
+    "apply": "For any company you analyze, list the regulators who could hurt it and how it handles them."
+   },
+   {
+    "type": "idea",
+    "text": "Trust is the real product of any marketplace",
+    "meaning": "Strangers will not sleep in each other's homes without trust, so Airbnb built reviews, identity checks and payments it held in escrow. After a host's home was trashed in 2011, it added a $50,000 host guarantee.",
+    "apply": "Identify the main trust gap between your company and its customers and one concrete step to close it."
+   },
+   {
+    "type": "idea",
+    "text": "A crisis handled badly can become a turning point",
+    "meaning": "Airbnb's first response to the 2011 trashed-apartment story was slow and defensive, and the backlash was fierce. Chesky then apologized publicly and changed policy, a lesson that owning mistakes quickly protects a brand.",
+    "apply": "If something went wrong recently, send a clear, prompt note owning it and stating what will change."
+   },
+   {
+    "type": "idea",
+    "text": "Network effects reward whoever moves fastest with the most money",
+    "meaning": "More riders attract more drivers, which shortens waits and attracts more riders. Both companies raised enormous sums to subsidize growth, betting that the first to reach liquidity in a city would keep it.",
+    "apply": "In a marketplace you follow, check which side is scarce and how much the company spends to attract it."
+   },
+   {
+    "type": "idea",
+    "text": "Local champions can beat global giants",
+    "meaning": "Uber burned billions fighting Didi in China before selling its Chinese business to Didi in 2016 for a stake. Deep pockets did not overcome a rival with home advantage and local backing.",
+    "apply": "Before backing an expansion story, ask who the strongest local player is and why they would lose."
+   },
+   {
+    "type": "idea",
+    "text": "Founder temperament becomes company culture",
+    "meaning": "Kalanick's relentless, rule-bending drive powered Uber's rise but also bred the cultural problems that later engulfed it. Chesky leaned into hospitality and a mission of belonging, giving Airbnb a different character.",
+    "apply": "Write down three behaviors your team copies from its leader and decide which you want to strengthen."
+   }
+  ]
  }
 ]
