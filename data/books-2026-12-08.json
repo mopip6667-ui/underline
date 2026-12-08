@@ -1443,5 +1443,90 @@
     "apply": "List what you'd regret not doing if this were your last working year, and schedule one of those things this week."
    }
   ]
+ },
+ {
+  "id": "fortunes-formula-2026120817",
+  "author": "William Poundstone",
+  "cards": [
+   {
+    "apply": "Ask of any edge you think you have: how reliable is my information, and how much noise is in it?",
+    "meaning": "Poundstone starts at Bell Labs with Claude Shannon, whose 1948 work measured information in bits. The book follows how that abstract idea about noisy telephone lines turned into a rule for how much to bet when you hold an edge.",
+    "text": "Information theory turned out to be a theory of betting.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next position, write down your edge and the odds explicitly instead of sizing by gut feel.",
+    "meaning": "Kelly, a Bell Labs physicist, showed that a gambler with inside information on a noisy wire should bet a fixed fraction of wealth. That fraction maximises the long-run growth rate of capital, and it ties directly to the information rate of the channel.",
+    "text": "John Kelly found the growth-optimal bet size in 1956.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compute a rough Kelly fraction for one live idea and compare it to the size you actually hold.",
+    "meaning": "In its simplest form the Kelly criterion says to stake your edge over the odds as a share of your bankroll. With no edge, you bet nothing. With a big edge at long odds, the bet still stays modest.",
+    "text": "Bet edge divided by odds, and nothing more.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify where your team's information is genuinely faster or better than the market's, and where it is merely the same.",
+    "meaning": "The book weaves in the bookmaking wire services that sent race results to betting parlours, a business tied to organised crime. Whoever got results first could exploit slower bookies: the real-world version of Kelly's private wire.",
+    "text": "The mob's race wire was the original information edge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Back-test one rule you use on real data before trusting it with real money or reputation.",
+    "meaning": "Mathematician Ed Thorp used computer simulations to show card counting gives the player an edge, and published it in Beat the Dealer in 1962. Crucially, he used Kelly sizing so his bankroll could survive the swings.",
+    "text": "Ed Thorp proved blackjack could be beaten.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the operational steps that could break your best analysis, and fix the weakest one this week.",
+    "meaning": "Around 1961 the two built a hidden, cigarette-pack-sized device to predict where a roulette ball would land, an early wearable computer. It worked in principle but was dogged by fragile wiring, showing that a model's edge means little without reliable execution.",
+    "text": "Shannon and Thorp built a wearable computer to beat roulette.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a relative-value trade where you can hedge out market direction and keep only the mispricing.",
+    "meaning": "Thorp moved from cards to warrants and convertible bonds, hedging mispriced securities. His fund, Princeton-Newport Partners, compounded steadily for about two decades, applying Kelly-style sizing to many small, uncorrelated edges.",
+    "text": "Thorp took the casino edge to Wall Street.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether any single position could take you out of the game, and trim it if so.",
+    "meaning": "Betting more than the Kelly fraction raises volatility while lowering long-run growth, and at about twice Kelly expected growth falls to zero. Past that you head towards ruin even with a real edge.",
+    "text": "Overbetting is worse than underbetting.",
+    "type": "idea"
+   },
+   {
+    "apply": "Assume your edge estimate is too optimistic and size as if it were half as large.",
+    "meaning": "Because edges are estimated, not known, the book shows professionals often bet a fraction of full Kelly. Half-Kelly gives up some growth in exchange for much smaller drawdowns and protection against overestimating your edge.",
+    "text": "Many practitioners bet half-Kelly to buy safety.",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide whether your goal is maximum long-run growth or a smoother ride, then size for that goal deliberately.",
+    "meaning": "Samuelson argued that maximising log wealth is not right for every investor's preferences, and even wrote a 1979 paper in words of one syllable to mock it. Poundstone presents the long feud between economists and the information theorists fairly.",
+    "text": "Economists like Paul Samuelson fought the Kelly idea.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your book for a move twice as bad as the worst one in your data.",
+    "meaning": "The book retells LTCM's 1998 collapse: brilliant people, small edges, enormous leverage. Through a Kelly lens, they overbet relative to the true uncertainty of their models, so a rare event wiped out years of gains.",
+    "text": "Long-Term Capital Management showed what leverage does to an edge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-line max-loss rule for your portfolio or project and share it with a colleague.",
+    "meaning": "The book's thread is that the right bet size matters as much as finding an edge. Compounding only works if you stay in the game, so geometric growth rewards caution about ruin far more than bold single bets.",
+    "text": "Survival is the precondition for compounding.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a2a",
+  "createdAt": 1796770356554,
+  "library": "psych",
+  "order": 431,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "Fortune's Formula"
  }
 ]
