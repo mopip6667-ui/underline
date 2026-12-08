@@ -1188,5 +1188,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-rise-of-rome-2026120814",
+  "author": "Anthony Everitt",
+  "cards": [
+   {
+    "apply": "Write down the founding story your team tells about itself. Ask whether it still drives the behaviour you want.",
+    "meaning": "Everitt treats Romulus, Remus and the she-wolf as legends Romans told to explain who they were. Archaeology points instead to hilltop villages merging around the 8th century BC. The stories mattered because Romans believed and lived by them.",
+    "text": "Rome's founding myths were political tools, not history",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where one person holds unchecked power in your process. Add a second sign-off before it becomes a problem.",
+    "meaning": "Tradition says the last king, Tarquin the Proud, was expelled around 509 BC after his son raped Lucretia. Romans vowed never again to accept a king, and that hatred of one-man rule shaped politics for centuries.",
+    "text": "Seven kings, then a revolt that made 'king' a curse",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next big decision, name a peer with the right to veto it. Shared ownership catches blind spots.",
+    "meaning": "Two consuls were elected each year, and each could block the other. The Senate advised and assemblies voted. Short terms and shared offices were Rome's guard against a new tyrant.",
+    "text": "The Republic split power so no one could seize it",
+    "type": "idea"
+   },
+   {
+    "apply": "Put one unwritten team rule in writing this week. Clear rules reduce disputes and protect newcomers.",
+    "meaning": "In the Conflict of the Orders, plebeians repeatedly withdrew from the city, refusing to fight or work. They won tribunes who could veto officials and, around 450 BC, the Twelve Tables: law written down for all to see.",
+    "text": "Ordinary Romans won rights by walking out",
+    "type": "idea"
+   },
+   {
+    "apply": "If you are given temporary authority on a project, set the end date up front and hand it back on time.",
+    "meaning": "Named dictator in 458 BC to rescue a trapped army, Cincinnatus won and resigned within about two weeks, returning to his farm. Romans held him up as the ideal: power is a duty, not a prize.",
+    "text": "Cincinnatus took power in a crisis, then gave it back",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your worst recent setback. Turn its main lesson into one permanent safeguard.",
+    "meaning": "Around 390 BC Gauls routed a Roman army at the Allia and sacked the city. The humiliation stayed in Roman memory; Rome built a stone wall and grew relentless about security and expansion.",
+    "text": "A Gallic sack taught Rome never to be weak again",
+    "type": "idea"
+   },
+   {
+    "apply": "After you win a negotiation, offer the other side something that makes them want to work with you again.",
+    "meaning": "After defeating the Latins in 338 BC, Rome gave some cities citizenship and bound others as allies who supplied troops, not tribute. This web of partners gave Rome manpower no rival could match.",
+    "text": "Rome turned beaten enemies into partners",
+    "type": "idea"
+   },
+   {
+    "apply": "Before pushing to win an argument at work, ask what the win will cost you in goodwill.",
+    "meaning": "King Pyrrhus beat Rome at Heraclea (280 BC) and Asculum (279 BC) but lost so many men he could not go on. Plutarch reports him saying another such victory would ruin him, hence a 'Pyrrhic victory'. Rome simply refused to negotiate.",
+    "text": "Pyrrhus won battles but lost the war",
+    "type": "idea"
+   },
+   {
+    "apply": "Study a competitor's best product or process this week. Copy what works and adapt it to your strengths.",
+    "meaning": "In the First Punic War (264–241 BC), land-bound Rome built a fleet, Polybius says, modelled on a captured Carthaginian warship. It added a boarding bridge, the corvus, to turn sea fights into land fights it knew how to win.",
+    "text": "Rome became a sea power by copying its enemy",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project suffers a big loss, separate the setback from the strategy. Keep going if the core plan is sound.",
+    "meaning": "Hannibal destroyed a huge Roman army at Cannae in 216 BC, yet Rome would not make peace. It avoided pitched battles under Fabius, wore Hannibal down, and Scipio finally beat him at Zama in Africa in 202 BC.",
+    "text": "After Cannae, Rome refused to give up",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your growth is quietly straining the people who made it possible. Fix one pressure point.",
+    "meaning": "Victories flooded Italy with plunder and slaves. Rich families built large estates while small farmers, the backbone of the legions, were away fighting for years. Everitt shows how success planted the seeds of later crises.",
+    "text": "Conquest brought wealth and inequality home",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down what 'done' looks like for your current goal, so you know when to stop and consolidate.",
+    "meaning": "Cato the Elder famously urged that Carthage be destroyed; the Latin slogan is a later version of his words. In 146 BC Rome razed both Carthage and Corinth and stood unchallenged across the Mediterranean.",
+    "text": "146 BC: Carthage falls and Rome rules the sea",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a4a12",
+  "createdAt": 1796759571589,
+  "library": "history",
+  "order": 428,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "The Rise of Rome"
  }
 ]
