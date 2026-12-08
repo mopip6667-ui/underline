@@ -508,5 +508,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "Amazon Unbound"
+ },
+ {
+  "id": "the-now-habit-2026120806",
+  "author": "Neil Fiore",
+  "cards": [
+   {
+    "apply": "Next time you stall on a task, write down what you fear will happen if you start it. Name the threat before judging yourself.",
+    "meaning": "Fiore argues people delay because a task threatens them: fear of failure, of judgement, of being trapped by more work. Putting it off brings quick relief from that anxiety, which is exactly why the habit sticks.",
+    "text": "Procrastination is a way of coping with fear, not laziness.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice the moment of relief after you dodge something. Replace it with a different reward you get only after 30 minutes of real work.",
+    "meaning": "Each time you avoid a scary task, your anxiety drops at once. That instant relief reinforces the avoidance, while the cost (rushed work, guilt) arrives later. The book aims to break this loop rather than shame you for it.",
+    "text": "Delay is rewarded with relief, so it becomes a habit.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big deliverable, remind yourself it is one piece of work, not a referendum on you. Ship a rough first draft today.",
+    "meaning": "Perfectionists treat every task as a verdict on who they are, so starting feels dangerous. Fiore says your worth isn't on the line each time you write a report, which lowers the stakes enough to begin.",
+    "text": "Separate your worth from the work you produce.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite your three most dreaded to-dos as choices: 'I choose to finish the model because I want the deal to close.'",
+    "meaning": "Saying you 'have to' casts you as a victim of someone else's demands and breeds resentment and resistance. Choosing, even when the options are limited, puts you back in charge and drains the urge to rebel by stalling.",
+    "text": "Swap 'I have to' for 'I choose to.'",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your calendar and book the next start time for your hardest project, not its deadline. Show up for that slot.",
+    "meaning": "Fixating on the finish line makes a project feel huge and distant. Focusing on the next start keeps attention on a small, doable step you can take now, and repeated starts are what actually finish projects.",
+    "text": "Ask 'When can I start?' instead of 'When must I finish?'",
+    "type": "idea"
+   },
+   {
+    "apply": "Block your gym time and an evening off for this week first. Then track each 30-minute focused work block you finish.",
+    "meaning": "Fiore's Unschedule fills the week with meals, commitments, exercise and leisure before any work. You then log only work sessions you actually complete, at least 30 minutes each, so you see real progress instead of a guilt list.",
+    "text": "Schedule your play first; the Unschedule.",
+    "type": "idea"
+   },
+   {
+    "apply": "Plan one fully work-free activity this weekend and protect it. Notice whether Monday's tasks feel lighter.",
+    "meaning": "When every hour feels owed to work, people escape through half-hearted avoidance that is neither restful nor productive. Committing to real, guilt-free leisure means work no longer threatens your whole life, so it is easier to face.",
+    "text": "Guilt-free play makes work less dreadful.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a 30-minute timer for the task you've been dodging. When it rings, stop, take a short break and log the win.",
+    "meaning": "Thirty minutes of quality work is short enough to start without dread and long enough to make progress. Fiore treats these blocks as the unit of success, with a small reward or break after each one.",
+    "text": "Work in short, focused 30-minute units.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one project due next month. Draft a reverse calendar from the due date and identify the step that must start this week.",
+    "meaning": "Start at the deadline and work back to today, marking each milestone and when it must begin. This shows exactly where you need to start now and turns a vague, looming project into dated steps.",
+    "text": "Plan backwards with a reverse calendar.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a decision you're avoiding, write the worst realistic outcome and your plan to recover. Then take the first action.",
+    "meaning": "Fiore compares a task to a plank: easy to walk on the ground, terrifying between two buildings. Picturing the worst case and how you'd recover acts like a net, letting you take the step without freezing.",
+    "text": "Build a safety net so the leap feels smaller.",
+    "type": "idea"
+   },
+   {
+    "apply": "Catch one self-critical thought today and rewrite it as advice you'd give a colleague in the same spot.",
+    "meaning": "Harsh inner voices ('you always mess this up') raise anxiety and make avoidance more tempting. Fiore advises replacing them with supportive, realistic messages that encourage starting rather than demand perfection.",
+    "text": "Talk to yourself as a coach, not a critic.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a task you've been polishing too long. Set a 'good enough' bar, finish it, and send it before the day ends.",
+    "meaning": "Impossible standards guarantee failure, so the safest move looks like never starting. Accepting mistakes as part of the process lets you produce, review and improve, which beats waiting for a flawless first try.",
+    "text": "Aim for being perfectly human, not perfect.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1f4a",
+  "createdAt": 1796730770523,
+  "library": "work",
+  "order": 420,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "The Now Habit"
  }
 ]
