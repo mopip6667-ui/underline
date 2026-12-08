@@ -83,5 +83,90 @@
     "apply": "In energy or materials analysis, list both the supply upside and the regulatory risks before forming a view."
    }
   ]
+ },
+ {
+  "id": "al-khwarizmi-2026120801",
+  "author": "Life and works",
+  "cards": [
+   {
+    "apply": "List the best ideas from two outside fields you read about this year. Ask which one could solve a problem on your desk.",
+    "meaning": "Muhammad ibn Musa al-Khwarizmi (c. 780–c. 850), whose name points to Khwarazm in Central Asia, worked in Baghdad under Caliph al-Ma'mun. The court gathered and translated Greek, Persian and Indian learning, and he turned that mix into new mathematics.",
+    "text": "A scholar of Baghdad's House of Wisdom",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a recurring calculation in your work and write it as one general rule with variables instead of redoing it case by case.",
+    "meaning": "His treatise on 'al-jabr wa'l-muqabala' (c. 820s) gave us the word algebra. Al-jabr, 'restoration', means moving a subtracted quantity to the other side so every term is positive. It was a general method, not a trick for one problem.",
+    "text": "Algebra is named after his book's key move",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next valuation or budget, strip out items that appear identically in both scenarios so only the real differences remain.",
+    "meaning": "Al-muqabala, 'balancing', removes equal quantities from both sides of an equation. Paired with al-jabr, it reduces a tangled statement to its simplest true form. The two operations are still the first steps any student learns.",
+    "text": "Balance both sides, then cancel what matches",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort the last ten requests you handled into three or four types and write a short standard response for each.",
+    "meaning": "He sorted linear and quadratic equations into six types, such as squares equal to roots, or squares and numbers equal to roots, each with its own recipe. Classifying problems first made solving them routine instead of inventive.",
+    "text": "Six standard forms covered every equation he met",
+    "type": "idea"
+   },
+   {
+    "apply": "When you present a number this week, add one simple picture or worked example that shows why it is right.",
+    "meaning": "The book uses no algebraic notation; even numbers are written out in words. To justify his recipes he drew squares and rectangles and literally completed the square. The proof made the method trustworthy, not just useful.",
+    "text": "He proved answers with geometry, not symbols",
+    "type": "idea"
+   },
+   {
+    "apply": "Tie the next analysis you build to a real decision someone must make, and state that decision on the first page.",
+    "meaning": "He said he wrote for what people constantly need: inheritances, legacies, lawsuits, trade, and measuring land. A large part of the treatise works through Islamic inheritance shares. Abstract method and daily usefulness were one project.",
+    "text": "Mathematics built for inheritance, trade and land",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a tool or format your team uses out of habit, like a clunky spreadsheet, and test a simpler standard against it.",
+    "meaning": "A separate book explained Indian decimal numerals with nine digits and a zero, and how to add, subtract, multiply and divide with them. It survives mainly in Latin, and it helped these 'Arabic numerals' replace Roman ones in Europe.",
+    "text": "He carried India's place-value numerals west",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your most repeated weekly task as numbered steps clear enough that a colleague could follow them without you.",
+    "meaning": "Latin translations opened with 'Algoritmi dixit', 'al-Khwarizmi said'. Over time 'algorism' came to mean calculating with the new numerals, and later 'algorithm' meant any precise step-by-step procedure. Every computer program carries his name.",
+    "text": "His name became the word 'algorithm'",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a small reference table for figures you look up repeatedly, such as cap rates or multiples, and keep it updated.",
+    "meaning": "His Zij al-Sindhind, tables for the positions of the sun, moon and planets, drew on Indian and Persian sources. Adelard of Bath translated a revised version into Latin in the 12th century, making it one of Europe's early astronomy texts.",
+    "text": "Astronomical tables that taught Europe the sky",
+    "type": "idea"
+   },
+   {
+    "apply": "Take a model or template you inherited, check two key assumptions against current data, and correct what is out of date.",
+    "meaning": "His Book of the Description of the Earth listed latitudes and longitudes for over two thousand places. It started from Ptolemy's Geography but corrected it, for example shortening the Mediterranean. He respected his source and still fixed it.",
+    "text": "He redrew Ptolemy's map with fresh coordinates",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one piece of expert knowledge on your team into a one-page explainer that a newcomer could use without asking you.",
+    "meaning": "Robert of Chester translated the algebra into Latin in 1145, and Gerard of Cremona made another version. Leonardo of Pisa's Liber Abaci (1202) built on this tradition. Ideas from Baghdad shaped European mathematics for centuries.",
+    "text": "Translation turned his books into Europe's textbooks",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next hard problem, write it in one sentence, list what is known and unknown, and name the type of problem it is.",
+    "meaning": "His lasting lesson is method: restate a problem in standard terms, simplify both sides, match it to a known type, then apply a proven recipe. That habit, more than any single result, is why he is called a father of algebra.",
+    "text": "Reduce messy problems to forms you can solve",
+    "type": "idea"
+   }
+  ],
+  "color": "#1d3b4a",
+  "createdAt": 1796712762357,
+  "library": "science",
+  "order": 415,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Al-Khwarizmi"
  }
 ]
