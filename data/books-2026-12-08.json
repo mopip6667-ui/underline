@@ -338,5 +338,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Factory Man"
+ },
+ {
+  "id": "on-liberty-2026120804",
+  "author": "John Stuart Mill",
+  "cards": [
+   {
+    "apply": "Notice one team norm you follow only because everyone does. Ask whether it still earns its place.",
+    "meaning": "Mill opens by arguing that once people govern themselves, the danger shifts: society's own opinions and customs can crush dissent more thoroughly than any despot, reaching into private life itself.",
+    "text": "The new tyranny is the majority, not the king",
+    "type": "idea"
+   },
+   {
+    "apply": "Before overriding a colleague's choice this week, ask: does it harm others, or do I just think I know better?",
+    "meaning": "This is the 'harm principle', the book's core. Your own good, physical or moral, is not enough reason for others to force you; they may argue and persuade, but compulsion is justified only to protect other people.",
+    "text": "The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+    "type": "quote"
+   },
+   {
+    "apply": "Give a capable report full ownership of one decision that is genuinely theirs, and resist second-guessing it.",
+    "meaning": "Mill draws a firm boundary around conduct that concerns only oneself. He limits it to adults in societies capable of free discussion, a caveat of his era that readers today often criticise.",
+    "text": "Over himself, over his own body and mind, the individual is sovereign.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next meeting, invite the lone dissenter to make their full case before the group decides.",
+    "meaning": "Silencing an opinion robs everyone, not just the speaker. If it is right, we lose a truth; if wrong, we lose the sharper understanding that comes from defeating error in open argument.",
+    "text": "If all mankind minus one, were of one opinion... mankind would be no more justified in silencing that one person.",
+    "type": "quote"
+   },
+   {
+    "apply": "Name one strongly held view in your current analysis and write down what evidence would change it.",
+    "meaning": "We have been confidently wrong before, as whole ages have. To suppress a view is to claim a certainty no one has; we earn the right to act on our beliefs only by leaving them open to challenge.",
+    "text": "All silencing of discussion is an assumption of infallibility.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before pitching an investment or plan, write the strongest bear case as its best advocate would put it.",
+    "meaning": "Mill says you must hear opposing arguments from people who actually believe them, at their most persuasive. Without that, even a true belief is held without understanding its grounds.",
+    "text": "He who knows only his own side of the case, knows little of that.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick a principle your team repeats and ask everyone to explain, in their own words, why it's true.",
+    "meaning": "Even correct beliefs, if never contested, become slogans repeated without meaning. Mill points to moral and religious teachings that people profess but no longer feel or act upon.",
+    "text": "Unchallenged truths decay into dead dogma",
+    "type": "idea"
+   },
+   {
+    "apply": "When two colleagues disagree, list what each side gets right before choosing between them.",
+    "meaning": "Rival opinions often each hold part of the truth. Popular views and dissenting ones correct each other, so a society needs both, even the one-sided ones, to approach a fuller picture.",
+    "text": "Truth usually lives in the clash of half-truths",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour this week on a skill your role doesn't require but you're curious about.",
+    "meaning": "Chapter III argues individuality is part of well-being itself. People who only copy custom never exercise judgment, and faculties that go unused wither like unworked muscles.",
+    "text": "Human nature is not a machine to be built after a model... but a tree, which requires to grow and develop itself on all sides.",
+    "type": "quote"
+   },
+   {
+    "apply": "Protect one unconventional idea from early dismissal: give it a small, cheap test instead of a debate.",
+    "meaning": "Original people are always a small minority, and they are the ones who discover new truths and better practices. A culture that punishes eccentricity drives them into conformity and loses what they would offer.",
+    "text": "Genius can only breathe freely in an atmosphere of freedom.",
+    "type": "quote"
+   },
+   {
+    "apply": "Let one team member try a different workflow for two weeks, then compare results honestly.",
+    "meaning": "Just as varied opinions help us find truth, varied ways of life, short of harming others, show in practice what works. Mill feared custom would make Europe stagnant, as he believed China had become.",
+    "text": "Let people run different experiments in living",
+    "type": "idea"
+   },
+   {
+    "apply": "Delegate one task you'd normally keep, explaining the goal rather than the steps.",
+    "meaning": "Mill closes by warning against concentrating all talent and initiative in government. A state that keeps citizens docile for efficiency's sake will find that with small people no great thing can be done.",
+    "text": "A state that dwarfs its people achieves nothing great",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3d5a",
+  "createdAt": 1796723568491,
+  "library": "mind",
+  "order": 418,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "On Liberty"
  }
 ]

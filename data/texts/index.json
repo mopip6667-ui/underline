@@ -30,7 +30,8 @@
   "lives-of-the-eminent-philosophers-2026120500": "lives-of-eminent-philosophers.json",
   "candide-2026120704": "candide.json",
   "on-the-happy-life-2026120713": "happy-life.json",
-  "gorgias-2026120715": "gorgias.json"
+  "gorgias-2026120715": "gorgias.json",
+  "on-liberty-2026120804": "on-liberty.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -68,7 +69,8 @@
   "livesandopinionsofeminentphilosophers": "lives-of-eminent-philosophers.json",
   "candide": "candide.json",
   "onthehappylife": "happy-life.json",
-  "gorgias": "gorgias.json"
+  "gorgias": "gorgias.json",
+  "onliberty": "on-liberty.json"
  },
  "meta": {
   "apology.json": {
@@ -245,6 +247,11 @@
    "title": "Gorgias",
    "author": "Plato",
    "chapters": 5
+  },
+  "on-liberty.json": {
+   "title": "On Liberty",
+   "author": "John Stuart Mill",
+   "chapters": 8
   }
  }
 }
