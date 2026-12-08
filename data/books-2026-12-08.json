@@ -168,5 +168,90 @@
   "shelf": "islamic-science",
   "source": "hourly",
   "title": "Al-Khwarizmi"
+ },
+ {
+  "id": "the-last-samurai-2026120802",
+  "title": "The Last Samurai",
+  "author": "Mark Ravina",
+  "color": "#5a2418",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 416,
+  "source": "hourly",
+  "createdAt": 1796716362024,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The real last samurai was a modernizer turned rebel",
+    "meaning": "Ravina's subject is Saigō Takamori, the Satsuma samurai who helped topple the shogunate in 1868, served in the new Meiji government, then died leading a revolt against it in 1877. His life holds the contradictions of Japan's leap into modernity.",
+    "apply": "Pick one person you admire and list where their record contradicts their legend. Judge them on the full record."
+   },
+   {
+    "type": "idea",
+    "text": "A low-ranking samurai rose through a patron's trust",
+    "meaning": "Saigō came from the lower ranks of Satsuma's samurai. The reforming lord Shimazu Nariakira spotted him and used him as a political agent in Edo and Kyoto, which gave him contacts and standing far above his birth.",
+    "apply": "Identify the one senior person whose trust would open the most doors for you, and do one piece of work this week that earns it."
+   },
+   {
+    "type": "idea",
+    "text": "Losing his patron nearly cost Saigō his life",
+    "meaning": "After Nariakira died in 1858, Saigō was exposed in the shogunate's political purge. He leapt into Kagoshima Bay with the monk Gesshō in a suicide pact; Gesshō drowned, Saigō was revived and then hidden in island exile.",
+    "apply": "Ask what happens to your position if your main sponsor leaves tomorrow. Build one relationship this week that doesn't depend on them."
+   },
+   {
+    "type": "idea",
+    "text": "Island exile turned a political operator into a legend",
+    "meaning": "Saigō spent years banished to Amami Ōshima and later Okinoerabu. Hardship, study and isolation became central to his story of sincerity and endurance, and he returned with prestige as the man his domain couldn't do without.",
+    "apply": "Treat a setback period as study time: choose one skill you'll deliberately build while you wait for the next opening."
+   },
+   {
+    "type": "idea",
+    "text": "He commanded the armies that ended the shogunate",
+    "meaning": "Back in favour, Saigō helped forge the Satsuma–Chōshū alliance and led imperial forces in the Boshin War of 1868–69. He was a central military figure in the Meiji Restoration that returned power to the emperor.",
+    "apply": "Look for an unlikely ally with the same goal as you. Propose one concrete joint effort instead of competing."
+   },
+   {
+    "type": "idea",
+    "text": "Edo fell without a battle through a negotiated surrender",
+    "meaning": "In 1868 Saigō met the shogunate's negotiator Katsu Kaishū and agreed to the surrender of Edo Castle, sparing a city of about a million from assault. Restraint at the decisive moment did more than a victory would have.",
+    "apply": "In your next tough negotiation, write down what the other side must save face on, and offer it if it costs you little."
+   },
+   {
+    "type": "idea",
+    "text": "He helped build the very state that dismantled his class",
+    "meaning": "As a leader of the caretaker government in 1871–73, Saigō oversaw reforms like the abolition of domains and the move to a conscript army. These changes stripped samurai of their stipends, privileges and purpose.",
+    "apply": "Ask which of your current projects might make your own role obsolete. Plan now for what you'll do once it succeeds."
+   },
+   {
+    "type": "idea",
+    "text": "The 1873 Korea debate split the Meiji leaders",
+    "meaning": "Saigō pushed to go to Korea as an envoy, a mission many expected to provoke conflict, and some accounts say he hoped to die there. Returning Iwakura Mission leaders blocked it, and Saigō resigned and went home to Kagoshima.",
+    "apply": "Before a big decision, ask whether you're pursuing the goal or a dramatic gesture. Pick the option that actually advances the goal."
+   },
+   {
+    "type": "idea",
+    "text": "His private schools became an army in waiting",
+    "meaning": "In Kagoshima Saigō's followers ran private academies that trained thousands of discontented ex-samurai. Tokyo saw them as a threat; a government move to remove arms from Kagoshima in 1877 set off the Satsuma Rebellion.",
+    "apply": "Check whether a group you lead has turned into something you no longer control. Set clear limits on what it acts on in your name."
+   },
+   {
+    "type": "idea",
+    "text": "Courage couldn't beat conscripts, rifles and steamships",
+    "meaning": "Saigō's army failed to take Kumamoto Castle and was steadily worn down by the government's conscript army, with its modern rifles, artillery, telegraph and steamship transport. Samurai valour lost to organisation and logistics.",
+    "apply": "Audit one competitor you've dismissed as unglamorous. List the systems that make them dangerous and copy one this month."
+   },
+   {
+    "type": "idea",
+    "text": "Death at Shiroyama made a rebel into a national hero",
+    "meaning": "Saigō died in the final stand at Shiroyama in September 1877. Within twelve years the emperor pardoned him posthumously, and his statue now stands in Tokyo's Ueno Park, honoured by the state he fought.",
+    "apply": "Separate how a decision will look in a week from how it will look in ten years. Optimise for the second when you can."
+   },
+   {
+    "type": "idea",
+    "text": "Saigō helped write his own heroic legend",
+    "meaning": "Ravina argues Saigō consciously cast his life in the mould of the loyal, sincere hero who chooses noble failure. His motto 'revere heaven, love people' and his style of death fed a myth that later generations reshaped for their own ends.",
+    "apply": "Notice the story you tell about yourself at work. Check whether it helps you decide well or just makes failure look noble."
+   }
+  ]
  }
 ]
