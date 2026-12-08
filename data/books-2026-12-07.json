@@ -2050,5 +2050,90 @@
     "shelf": "thinking",
     "source": "hourly",
     "title": "How to Solve It"
+  },
+  {
+    "id": "the-generalship-of-alexander-the-great-2026120722",
+    "title": "The Generalship of Alexander the Great",
+    "author": "J.F.C. Fuller",
+    "color": "#5a1f3a",
+    "library": "history",
+    "shelf": "commanders",
+    "order": 412,
+    "source": "hourly",
+    "createdAt": 1796701968535,
+    "cards": [
+      {
+        "apply": "Before redesigning your team or process, list what you inherited that already works and ask how to use it harder.",
+        "meaning": "Fuller starts with Philip II, who built the Macedonian army: a pike phalanx, heavy Companion cavalry and professional light troops. Alexander's genius lay less in inventing tools than in combining them with unmatched timing.",
+        "text": "Alexander inherited a war machine, then used it better",
+        "type": "idea"
+      },
+      {
+        "apply": "On your next project, name the steady 'anvil' work and the one high-impact 'hammer' move, and staff each deliberately.",
+        "meaning": "Alexander's battles follow a pattern: the phalanx pins the enemy line like an anvil while the Companion cavalry, often led by Alexander himself, strikes the decisive point like a hammer.",
+        "text": "The phalanx holds, the cavalry decides",
+        "type": "idea"
+      },
+      {
+        "apply": "Write one sentence on what 'won' looks like for your current fight, then cut any tactic that doesn't move toward it.",
+        "meaning": "Fuller, a theorist of grand strategy, judges Alexander by his aims, not just his victories. Conquest was a means; the goal was an empire that would hold together, so military moves had to serve political ones.",
+        "text": "Policy and war must aim at the same peace",
+        "type": "idea"
+      },
+      {
+        "apply": "Facing a stronger rival, find the base they depend on, such as key customers, suppliers or channels, and compete there instead.",
+        "meaning": "Rather than risk his weaker fleet, Alexander marched down the coast and took the ports the Persian fleet depended on, Tyre and Gaza among them. Fuller sees this as defeating sea power on land.",
+        "text": "He beat the Persian navy without winning at sea",
+        "type": "idea"
+      },
+      {
+        "apply": "Before a big expansion, list what could cut you off from behind (cash, key staff, one client) and shore up the weakest.",
+        "meaning": "Alexander did not chase Darius inland after Issus. He first took the Levant and Egypt to protect his rear and supply lines. Fuller stresses that bold advances rest on secure communications.",
+        "text": "Secure your base before you strike deep",
+        "type": "idea"
+      },
+      {
+        "apply": "Pick one decision you've been delaying for 'better conditions' and set a date this week to act on it.",
+        "meaning": "At the Granicus in 334 BC, Alexander attacked across a river against a defended bank instead of waiting. The sudden assault shattered the Persian force and set the tone for the campaign.",
+        "text": "Granicus: speed and nerve break a stronger position",
+        "type": "idea"
+      },
+      {
+        "apply": "When outmatched on resources, narrow the contest to a niche or format where scale gives your rival little edge.",
+        "meaning": "At Issus in 333 BC, Darius's much larger army fought on a narrow coastal plain where it could not use its full weight. Alexander exploited the cramped front with a decisive cavalry charge.",
+        "text": "Issus: choose ground that cancels enemy numbers",
+        "type": "idea"
+      },
+      {
+        "apply": "In a negotiation or market fight, look for the move that makes your opponent stretch, then focus on the weak point it creates.",
+        "meaning": "In 331 BC, on open ground chosen by Darius, Alexander edged his line to the right, drawing Persian troops to follow. When a gap opened in their centre, he wedged his cavalry into it and made for Darius.",
+        "text": "Gaugamela: create the gap, then drive through it",
+        "type": "idea"
+      },
+      {
+        "apply": "If competitors watch your every move, vary your signals and save your real launch for when attention drifts.",
+        "meaning": "Facing Porus across a swollen river in 326 BC, Alexander staged repeated false crossings until the enemy stopped reacting. He then crossed upstream at night in a storm and won.",
+        "text": "Hydaspes: deception buys the crossing",
+        "type": "idea"
+      },
+      {
+        "apply": "When your usual playbook stalls, ask what the situation actually rewards and adapt tactics rather than pushing harder.",
+        "meaning": "In Bactria and Sogdiana, Alexander faced guerrilla resistance rather than set battles. He split his army into mobile columns, built garrison towns and used marriage and alliances to win local leaders.",
+        "text": "Hard places need new methods, not more force",
+        "type": "idea"
+      },
+      {
+        "apply": "Identify one task only you can do, then train a deputy on it this month so the team survives your absence.",
+        "meaning": "Alexander charged at the head of his men and was badly wounded several times, most seriously in India among the Malli. Fuller admires the inspiration but notes the danger of a single point of failure.",
+        "text": "Leading from the front has a price",
+        "type": "idea"
+      },
+      {
+        "apply": "Write down who would run your key responsibilities if you stepped away tomorrow, and share it with your manager.",
+        "meaning": "Alexander died in 323 BC with no clear heir, and his generals carved up the empire in decades of war. Fuller's verdict: even supreme generalship fails if the political structure cannot outlive the man.",
+        "text": "Conquest without succession is a fragile empire",
+        "type": "idea"
+      }
+    ]
   }
 ]
