@@ -253,5 +253,90 @@
     "apply": "Notice the story you tell about yourself at work. Check whether it helps you decide well or just makes failure look noble."
    }
   ]
+ },
+ {
+  "id": "factory-man-2026120803",
+  "author": "Beth Macy",
+  "cards": [
+   {
+    "apply": "List the single customers, suppliers or sectors your income or portfolio depends on most. Note which one would hurt most if it vanished.",
+    "meaning": "Macy opens in Bassett, Virginia, where the Bassett family's furniture plants shaped jobs, schools and social order for generations. The company town gave stability, and it also concentrated risk in a single industry.",
+    "text": "A furniture town built by one family's factories",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you're overruled, write down what you'd do with full control. Look for a smaller arena where you could actually test it.",
+    "meaning": "John Bassett III lost the top job at Bassett Furniture in a family power struggle and moved to Vaughan-Bassett in Galax. Being sidelined gave him an independent platform and a grudge that fuelled his drive.",
+    "text": "The heir passed over goes and builds his own fight",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company, ask what happens if a rival can sell your product at half the price. Check whether margins would survive it.",
+    "meaning": "From the 1990s, Asian-made bedroom furniture undercut US factories on price. Retailers and many manufacturers shifted to importing, and whole plants in Virginia and North Carolina closed within a few years.",
+    "text": "Cheap imports arrived faster than anyone planned for",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one competitor this week and study it directly: product teardown, filings or customer calls. Write the three things they do better than you.",
+    "meaning": "Bassett travelled to China and toured the plant making copies of his dressers. Seeing their costs and quality first-hand convinced him he couldn't just out-cut prices and needed a different plan.",
+    "text": "Go see the competitor's factory yourself",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next cost-saving proposal, add a line on who bears the cost. Naming the second-order effects makes the decision more honest.",
+    "meaning": "Consumers and shareholders gained from lower prices and fatter margins. The costs fell on specific counties as laid-off workers struggled to find comparable pay. Macy argues both ledgers are real.",
+    "text": "Offshoring wins on the spreadsheet, losses land on towns",
+    "type": "idea"
+   },
+   {
+    "apply": "Learn the regulatory levers in your sector, such as tariffs, zoning or reimbursement rules. Note one that could move a company's earnings.",
+    "meaning": "Bassett organised domestic makers to file an anti-dumping petition against Chinese wooden bedroom furniture. In 2004 the US imposed duties, showing how trade rules can shift an industry's economics.",
+    "text": "Trade law can be a weapon if you use it",
+    "type": "idea"
+   },
+   {
+    "apply": "Before pushing an initiative, map who gains from the status quo. Prepare a specific answer for each holdout's interest.",
+    "meaning": "Many furniture makers were already importing and refused to sign on, so the petition split the industry. Bassett had to persuade, cajole and pressure competitors who now profited from the trade he opposed.",
+    "text": "Rallying rivals is harder than beating them",
+    "type": "idea"
+   },
+   {
+    "apply": "If you get a reprieve, like a deadline extension or a budget reprieve, decide now which capability you'll build with it before the pressure returns.",
+    "meaning": "The duties bought breathing room, not salvation. Vaughan-Bassett invested in faster equipment and leaner processes so its Galax plant could compete on speed, customisation and quality.",
+    "text": "Win time, then spend it on getting better",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one place where your team can be faster than a cheaper rival. Measure your current lead time and set a target to cut it.",
+    "meaning": "A domestic factory can ship custom orders in weeks while overseas goods spend months in transit. Bassett leaned on short lead times and responsiveness as an edge distance couldn't match.",
+    "text": "Speed and flexibility can beat low labour costs",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a management team, read how they handled their last downturn. Did they cut deep, invest, or exit? It predicts the next one.",
+    "meaning": "Macy contrasts Bassett with executives who closed plants and moved on. His refusal to offshore was partly stubbornness and pride, but it kept hundreds of people employed in Galax.",
+    "text": "Leaders who stay are the exception, not the rule",
+    "type": "idea"
+   },
+   {
+    "apply": "If your work touches layoffs or restructuring, find out what support actually reaches affected people, not just what's on paper.",
+    "meaning": "The book follows laid-off workers through retraining programmes, lower-paying jobs and health-insurance gaps. Macy shows that adjustment assistance often fell short of what was promised.",
+    "text": "Displaced workers need more than retraining slogans",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one problem in your field everyone calls inevitable. Write a one-page plan for what a stubborn insider could change.",
+    "meaning": "Macy's portrait isn't a hero tale; Bassett is combative and self-interested. Yet his persistence shows that individual will still matters even inside huge global forces.",
+    "text": "One stubborn person can bend an industry's story",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a4a3f",
+  "createdAt": 1796719959939,
+  "library": "finance",
+  "order": 417,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Factory Man"
  }
 ]
