@@ -933,5 +933,90 @@
     "apply": "Pick one trait from Socrates (frugality, self-control, honest questioning) and practise it deliberately for a week."
    }
   ]
+ },
+ {
+  "id": "the-book-on-rental-property-investing-2026120811",
+  "author": "Brandon Turner",
+  "cards": [
+   {
+    "apply": "Write a one-page plan for any property you own or want: target market, expected rent, costs and who handles repairs.",
+    "meaning": "Turner frames landlording as running a small company with customers, costs and systems. Treating it casually, without a plan or numbers, is how new investors lose money and burn out.",
+    "text": "Rental property is a business, not a lottery ticket.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next deal model, split projected return into cash flow, appreciation, loan paydown and tax savings.",
+    "meaning": "Returns come from monthly cash flow, appreciation, tenants paying down the loan, and tax benefits such as depreciation. Seeing all four explains why modest-looking deals can build serious wealth over time.",
+    "text": "Rentals pay you four ways at once.",
+    "type": "idea"
+   },
+   {
+    "apply": "Put a number on the passive income you want in ten years, then estimate how many average units it would take.",
+    "meaning": "Turner urges investors to set a concrete goal, such as the monthly income they want, and work backward. A clear target decides how many units, what kind and how fast you need them.",
+    "text": "Know your why before you buy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before any offer, write down the maximum price your numbers support and commit to walking away above it.",
+    "meaning": "A real estate saying Turner leans on: profit is mostly locked in by the price and terms you get. Overpaying can't be fixed later by good management or hope for appreciation.",
+    "text": "You make your money when you buy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen ten listings this week with the 1% and 50% rules, then fully underwrite only the best one.",
+    "meaning": "Shortcuts like the 1% rule (monthly rent near 1% of price) and the 50% rule (expenses eat about half of rent) help discard weak deals fast. Turner stresses they are filters, not a substitute for a line-by-line analysis.",
+    "text": "Quick rules screen deals; full analysis decides them.",
+    "type": "idea"
+   },
+   {
+    "apply": "Add vacancy, repair and capex reserves as percentages of rent to every rental model you review.",
+    "meaning": "Vacancy, repairs and capital expenses like roofs and furnaces hit irregularly, so new landlords ignore them. Setting aside a percentage of rent for each keeps a deal honest and avoids cash crunches.",
+    "text": "Budget for the costs that don't show up monthly.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a deal: would it still cash flow if rents fell 10% and a unit sat empty two months?",
+    "meaning": "Turner favours buying for steady monthly income rather than betting on price gains. Positive cash flow lets you survive downturns, while speculation on appreciation is what wiped many investors out in 2008.",
+    "text": "Cash flow keeps you alive; appreciation is a bonus.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one off-market channel, like a letter campaign or an agent who sends unlisted deals, and start it this week.",
+    "meaning": "Good properties rarely appear ready-made on the open market. Turner describes hunting through networking, direct mail, driving for dollars, wholesalers and agents, and having fast analysis ready when one appears.",
+    "text": "Deals are found, not stumbled on.",
+    "type": "idea"
+   },
+   {
+    "apply": "List three financing routes you haven't tried and have one conversation, with a lender, seller or partner, about one.",
+    "meaning": "Beyond conventional loans, the book covers partners, seller financing, private and hard money, and house hacking. Creative but sober financing lets investors grow without a mountain of their own cash.",
+    "text": "Financing is a skill, not a gatekeeper.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run the numbers on a duplex or fourplex near you assuming you live in one unit and rent the rest.",
+    "meaning": "Buying a small multifamily, living in one unit and renting the others lets tenants cover much of your mortgage. With owner-occupant loans it is one of the cheapest ways to start.",
+    "text": "House hacking turns your home into your first rental.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch a three-step path from where you are now to a larger property, with the equity each step must create.",
+    "meaning": "Turner's \"stack\" approach suggests starting with a single unit, then a duplex, a fourplex and larger buildings. Each step builds experience and equity that funds the next, bigger purchase.",
+    "text": "Grow in stacks: small, then bigger buildings.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your tenant criteria down, or ask your property manager for theirs, and check they are applied consistently.",
+    "meaning": "Most landlord nightmares start with a rushed tenant choice. Turner pushes written criteria, background and income checks, clear leases and consistent rules, whether you self-manage or hire a manager.",
+    "text": "Screen tenants hard and manage by systems.",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a3a14",
+  "createdAt": 1796748749609,
+  "library": "finance",
+  "order": 425,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Book on Rental Property Investing"
  }
 ]
