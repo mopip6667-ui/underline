@@ -1625,5 +1625,90 @@
     "apply": "Study one investor or competitor you admire and adopt a single practice of theirs this week."
    }
   ]
+ },
+ {
+  "id": "rest-2026120719",
+  "author": "Alex Soojung-Kim Pang",
+  "cards": [
+   {
+    "apply": "Block one rest activity in your calendar this week and protect it like a client meeting.",
+    "meaning": "Pang argues we treat rest as whatever is left over once work is done. He reframes it as an active practice that recharges energy and feeds creativity, so it deserves the same deliberate design as work.",
+    "text": "Rest is a skill, not the absence of work",
+    "type": "idea"
+   },
+   {
+    "apply": "Review last week: note when you did your best work and what kind of rest came right before it.",
+    "meaning": "The book's core claim is that the most productive people rest well because of their work, not in spite of it. Good rest is what makes sustained, high-quality output possible over a whole career.",
+    "text": "Work and rest are partners, not opposites",
+    "type": "idea"
+   },
+   {
+    "apply": "Find your four best hours this week and guard them for your hardest analysis or writing.",
+    "meaning": "Pang profiles figures like Darwin, Dickens and the mathematician Poincaré, whose intense work came in a few concentrated hours. The rest of the day went to walks, letters and recovery, yet their output was enormous.",
+    "text": "Many great thinkers worked about four focused hours a day",
+    "type": "idea"
+   },
+   {
+    "apply": "Work in 60–90 minute focused blocks tomorrow, each followed by a real break away from your screen.",
+    "meaning": "He draws on Ericsson's study of Berlin violin students: the best practised in focused sessions and also reported more sleep and naps. Deliberate practice and deliberate rest went together.",
+    "text": "Elite performers practise hard, then rest hard",
+    "type": "idea"
+   },
+   {
+    "apply": "Before email tomorrow, spend the first hour on the model, memo or deck that matters most.",
+    "meaning": "Many prolific writers and scientists began early, tackling demanding work while their minds were fresh. A consistent morning routine removes decisions and channels the best energy into what matters most.",
+    "text": "Start the day with your most important work",
+    "type": "idea"
+   },
+   {
+    "apply": "Take a 20-minute walk mid-afternoon with one unsolved problem in mind, and no podcast.",
+    "meaning": "Darwin paced his 'Sandwalk' thinking path daily, and Pang cites research linking walking to more creative thinking. Movement lets the mind wander productively without the pressure of the desk.",
+    "text": "Walks are where ideas surface",
+    "type": "idea"
+   },
+   {
+    "apply": "End today by writing the next three steps on your current project so tomorrow starts fast.",
+    "meaning": "Hemingway ended writing sessions mid-flow so he could restart easily the next day. Pang shows how stopping deliberately lets the subconscious keep working, and makes the next session easier to begin.",
+    "text": "Stop while you still know what comes next",
+    "type": "idea"
+   },
+   {
+    "apply": "When stuck on a valuation or decision, deliberately switch tasks for an hour, then return.",
+    "meaning": "Pang points to the brain's default mode network, which stays active during idle moments. Insights often arrive in the shower or on a walk because the mind is still processing the problem in the background.",
+    "text": "Your mind keeps working when you step away",
+    "type": "idea"
+   },
+   {
+    "apply": "On a long day, try a 20-minute nap or eyes-closed break after lunch and notice your afternoon focus.",
+    "meaning": "Short naps restore alertness and sharpen thinking, and Pang notes that figures like Churchill napped deliberately. Treating a nap as part of the working day can extend high-quality hours into the evening.",
+    "text": "Naps are a performance tool, not laziness",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a cut-off time this week after which work notifications are off, and stick to it.",
+    "meaning": "Drawing on recovery research, Pang shows that people who mentally switch off after hours return more engaged. Checking email at night keeps stress switched on and blocks real restoration.",
+    "text": "Detach fully from work to recover",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule one absorbing, non-work activity this weekend that demands skill and attention.",
+    "meaning": "Active rest such as sport, climbing or serious hobbies absorbs the mind completely. Churchill's painting is a key example: demanding play that differs from your job recharges you better than passive scrolling.",
+    "text": "Exercise and deep play restore more than idleness",
+    "type": "idea"
+   },
+   {
+    "apply": "Put your next proper vacation on the calendar now, with a real handover so you can disconnect.",
+    "meaning": "Pang describes how extended time away, from sabbaticals to long holidays, lets people reflect and return with new ideas. Big breaks are an investment in future output, not a reward for burnout.",
+    "text": "Longer breaks like sabbaticals renew a career",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f4a2c",
+  "createdAt": 1796691147594,
+  "library": "work",
+  "order": 407,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Rest"
  }
 ]
