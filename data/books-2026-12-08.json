@@ -1273,5 +1273,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "The Rise of Rome"
+ },
+ {
+  "id": "dopesick-2026120815",
+  "author": "Beth Macy",
+  "cards": [
+   {
+    "apply": "When a risk shows up first in a small market or segment, treat it as an early signal for your whole portfolio, not a local oddity.",
+    "meaning": "Macy begins in Appalachian Virginia, where mining and logging injuries made pain pills common. OxyContin abuse showed up there years before it reached the suburbs, and the early alarms were largely ignored.",
+    "text": "Opioid epidemic started in places the country wasn't watching",
+    "type": "idea"
+   },
+   {
+    "apply": "List the one safety or quality claim your product's case rests on, and ask what evidence would prove it wrong.",
+    "meaning": "Purdue launched OxyContin in 1996 and its reps told doctors the addiction risk was under 1%. The slow-release design was pitched as making abuse hard, yet users soon learned to crush the pills.",
+    "text": "OxyContin was sold on the idea it was rarely addictive",
+    "type": "idea"
+   },
+   {
+    "apply": "Before citing a statistic in a memo, trace it to the original source and check what population it actually describes.",
+    "meaning": "The low-addiction claim leaned on a short 1980 letter to a medical journal about hospital patients, not long-term home use. Repeated in marketing, it was treated like a major study.",
+    "text": "A five-sentence letter became 'proof' of safety",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one compensation or bonus metric on your team and ask what bad behaviour it would reward if pushed to the limit.",
+    "meaning": "Purdue paid large bonuses tied to sales and targeted the doctors who prescribed the most opioids. Macy shows how the pay plan steered behaviour toward volume, whatever the consequences.",
+    "text": "Incentives turned salespeople into the drug's loudest advocates",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a fast-growing drug or device, check who funds the guidelines and advocacy that drive its demand.",
+    "meaning": "Medicine in the 1990s pushed doctors to treat pain more aggressively, and Purdue funded much of that message. A real concern about undertreated pain became a commercial opening.",
+    "text": "Pain as the 'fifth vital sign' widened the market",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare a product's promised performance with real customer use data this week; the gap is where the risk hides.",
+    "meaning": "OxyContin was sold as lasting twelve hours, but for many patients it wore off sooner. The gap caused cravings and withdrawal, and the fix offered was often a higher dose.",
+    "text": "Twelve-hour dosing left patients in withdrawal",
+    "type": "idea"
+   },
+   {
+    "apply": "Make it easy for front-line staff to escalate a bad pattern, and reply to the next warning within a day.",
+    "meaning": "Dr. Art Van Zee and Sister Beth Davies in Lee County, Virginia, saw overdoses and thefts rise and petitioned to have the drug recalled. Their warnings were dismissed for years.",
+    "text": "Local doctors and nuns raised the alarm first",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a company facing litigation, weigh fines against cumulative profits and ask whether behaviour will truly change.",
+    "meaning": "In 2007 Purdue and three executives pleaded guilty to misbranding OxyContin, paying roughly $600 million. Macy argues the penalty was small next to the profits and changed little.",
+    "text": "Purdue pleaded guilty, but the business kept going",
+    "type": "idea"
+   },
+   {
+    "apply": "When you remove one option from a system, map where demand will go next before celebrating the fix.",
+    "meaning": "After OxyContin was reformulated to resist crushing in 2010 and pill mills were shut down, many dependent users turned to cheaper heroin. Supply controls without treatment moved the problem.",
+    "text": "Cutting off pills pushed many users to heroin",
+    "type": "idea"
+   },
+   {
+    "apply": "Test your assumptions about which customers or employees are 'safe' from a risk; demographics are weaker protection than they look.",
+    "meaning": "Macy follows the epidemic into Roanoke and its suburbs, where young people from stable families became addicted and died. No zip code or income level proved a shield.",
+    "text": "Addiction moved into the suburbs and middle class",
+    "type": "idea"
+   },
+   {
+    "apply": "When a hidden variable can swing outcomes wildly, cap your exposure rather than trusting a past average.",
+    "meaning": "Illicit fentanyl, far stronger than heroin, entered the drug supply and sent overdose deaths soaring. Users often had no idea what they were taking.",
+    "text": "Fentanyl made every dose a gamble",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one policy in your organisation that punishes a problem and ask whether support would solve it better.",
+    "meaning": "Macy shows medications like buprenorphine help people recover, yet stigma, cost and too few prescribers block access. She treats addiction as a disease needing care, not only punishment.",
+    "text": "Treatment exists, but stigma keeps it out of reach",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a3a",
+  "createdAt": 1796763161854,
+  "library": "finance",
+  "order": 429,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Dopesick"
  }
 ]
