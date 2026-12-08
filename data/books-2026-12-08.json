@@ -1358,5 +1358,90 @@
   "shelf": "healthcare",
   "source": "hourly",
   "title": "Dopesick"
+ },
+ {
+  "id": "the-daily-stoic-2026120816",
+  "title": "The Daily Stoic",
+  "author": "Ryan Holiday & Stephen Hanselman",
+  "color": "#2a2a4a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 430,
+  "source": "hourly",
+  "createdAt": 1796766767557,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "One page a day beats a philosophy you never practise",
+    "meaning": "The book gives 366 short readings, one per day, each pairing a line from Marcus Aurelius, Seneca or Epictetus with a brief commentary. The point is daily repetition: Stoicism was meant as a training regime, not a theory to admire.",
+    "apply": "Put a five-minute reflection slot in your calendar each morning this week and read one passage before opening email."
+   },
+   {
+    "type": "idea",
+    "text": "Stoicism rests on three disciplines: perception, action and will",
+    "meaning": "The year is split into three parts. Perception is how you see events, action is what you do about them, and will is how you handle what you cannot change. Each discipline gets four months of themed readings.",
+    "apply": "Pick a current work problem and write one line each on how you see it, what you will do, and what you must accept."
+   },
+   {
+    "type": "idea",
+    "text": "Separate what you control from what you don't",
+    "meaning": "Following Epictetus, the authors return again and again to one sorting rule: your judgements, choices and effort are yours; outcomes, other people and markets are not. Energy spent on the second group is wasted.",
+    "apply": "Before your next big meeting, list the outcomes you want, then circle only the inputs you actually control and prepare those."
+   },
+   {
+    "type": "idea",
+    "text": "Events don't upset you; your judgements about them do",
+    "meaning": "Drawn from Epictetus's Enchiridion, this idea says distress comes from the story we attach to an event. Changing the interpretation changes the feeling, which gives you a lever even when the facts are fixed.",
+    "apply": "When a deal or project slips this week, write the bare facts in one sentence, then a calmer reading of the same facts."
+   },
+   {
+    "type": "idea",
+    "text": "Strong emotions are bad advisers, so pause before acting",
+    "meaning": "The February readings on passions argue that anger, fear and envy distort judgement. The Stoic move is not to suppress feeling but to delay action until reason has caught up with the first impulse.",
+    "apply": "Adopt a rule: no reply to an irritating email or message for at least an hour. Draft it, wait, then edit."
+   },
+   {
+    "type": "idea",
+    "text": "Question your first impressions before trusting them",
+    "meaning": "In the readings on awareness and unbiased thought, the authors urge you to test impressions the way a guard checks passes at a gate. Ask what is really in front of you before you react or conclude.",
+    "apply": "On your next investment memo or analysis, write down your first conclusion, then list two facts that would prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Philosophy shows in what you do, not what you say",
+    "meaning": "The Discipline of Action section stresses that the Stoics judged people by conduct. Reading and quoting wisdom means little unless it changes how you work, treat people and keep commitments.",
+    "apply": "Choose one principle you often cite and find a specific moment this week to act on it in front of colleagues."
+   },
+   {
+    "type": "idea",
+    "text": "The obstacle in your path can become the path",
+    "meaning": "Echoing Marcus Aurelius, the problem-solving readings teach that setbacks are material to work with. A blocked plan forces creativity, patience or a better route, if you treat it as the task itself.",
+    "apply": "Take the most annoying blocker on your list and reframe it as the project: what skill would solving it build?"
+   },
+   {
+    "type": "idea",
+    "text": "Do your duty well, whatever job you have right now",
+    "meaning": "The July theme on duty, drawn heavily from Marcus Aurelius, argues that every role, however small or grand, deserves full effort. Doing the work in front of you properly is itself a form of virtue.",
+    "apply": "Pick the least glamorous task on your plate today and do it to a standard you'd be proud to show your manager."
+   },
+   {
+    "type": "idea",
+    "text": "Resilience comes from rehearsing hardship in advance",
+    "meaning": "The fortitude readings revive the Stoic practice of imagining what could go wrong, sometimes called premeditation of evils. Facing setbacks in your mind first lowers their shock and helps you prepare.",
+    "apply": "Before a key presentation or deal close, spend ten minutes writing the three worst realistic outcomes and your response to each."
+   },
+   {
+    "type": "idea",
+    "text": "Love your fate: accept what happens and use it",
+    "meaning": "The November readings cover acceptance, summed up by the later phrase amor fati, which came from Nietzsche rather than the ancient Stoics. The idea is to embrace events instead of merely enduring them, since resisting reality adds a second injury.",
+    "apply": "When an outcome goes against you this week, write down one way it could make you better, then act on that."
+   },
+   {
+    "type": "idea",
+    "text": "Remembering you will die sharpens how you live",
+    "meaning": "The book closes with December readings on mortality, the practice of memento mori. Seneca and Marcus Aurelius used awareness of death not to brood but to stop wasting time on trivial things and postponed priorities.",
+    "apply": "List what you'd regret not doing if this were your last working year, and schedule one of those things this week."
+   }
+  ]
  }
 ]
