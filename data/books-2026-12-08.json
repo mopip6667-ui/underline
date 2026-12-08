@@ -848,5 +848,90 @@
     "apply": "Identify one advantage your firm relies on that rests on a market condition. Note what would happen to it if that condition ended."
    }
   ]
+ },
+ {
+  "id": "memorabilia-2026120810",
+  "title": "Memorabilia",
+  "author": "Xenophon",
+  "color": "#1f3d2a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 424,
+  "source": "hourly",
+  "createdAt": 1796745309595,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Xenophon wrote to clear his teacher's name",
+    "meaning": "Xenophon opens by answering the charges that got Socrates executed in 399 BC: rejecting the city's gods and corrupting the young. The whole book is a defence, built from conversations he says he witnessed or heard about.",
+    "apply": "When someone's reputation is attacked unfairly, answer with specific examples of what they actually did, not general praise."
+   },
+   {
+    "type": "quote",
+    "text": "\"To have no wants at all is, to my mind, an attribute of Godhead.\"",
+    "meaning": "Socrates answers Antiphon, who mocks his poor food and single cloak. Wanting little, he argues, is a kind of freedom: the fewer things you need, the fewer things can control you.",
+    "apply": "Pick one recurring purchase or habit you could drop this week and notice whether you miss it at all."
+   },
+   {
+    "type": "idea",
+    "text": "Self-control is the foundation every other virtue stands on",
+    "meaning": "Xenophon returns to this again and again: Socrates treated self-command as the corner-stone of virtue. A person ruled by appetite cannot reliably be just, brave or wise, because something else is making their choices.",
+    "apply": "Name the one temptation that most often derails your workday and set a simple rule against it before Friday."
+   },
+   {
+    "type": "quote",
+    "text": "\"The gods sell us all good things in return for our labours.\"",
+    "meaning": "Socrates quotes the poet Epicharmus to make a blunt point: nothing worth having comes free. Ease bought now is usually paid for later, and real goods are earned through effort.",
+    "apply": "Choose the hardest valuable task on your list and do it first tomorrow, before anything easy."
+   },
+   {
+    "type": "idea",
+    "text": "Heracles chose the long road of Virtue over easy pleasure",
+    "meaning": "Socrates retells Prodicus' fable: two women meet young Heracles. One, who calls herself Happiness, offers a short easy road; Virtue offers toil that leads to lasting honour. The choice is framed as one every young person faces.",
+    "apply": "Write down one shortcut you're tempted by at work and what the harder, better path would actually require."
+   },
+   {
+    "type": "idea",
+    "text": "A good friend is worth more than any possession",
+    "meaning": "Socrates notes that people carefully count their horses and property but neglect their friends. A sincere friend, he argues, is the most valuable thing you can own, so friendships deserve the care we give our assets.",
+    "apply": "Reach out this week to one friend you've neglected, with no request attached."
+   },
+   {
+    "type": "idea",
+    "text": "Make yourself worth more to your friends",
+    "meaning": "Talking with Antisthenes, Socrates compares friends to slaves sold at different prices. His point is not cynical: we should ask how valuable we are to the people around us, and work to be worth more.",
+    "apply": "Ask yourself what a colleague would lose if you left. Do one thing this week that makes that answer bigger."
+   },
+   {
+    "type": "idea",
+    "text": "Don't seek to lead what you don't understand",
+    "meaning": "Young Glaucon wants to run Athens. Socrates gently quizzes him on revenues, spending, defence and grain supply, and he knows none of it. Ambition without knowledge, Socrates warns, leads to disgrace instead of glory.",
+    "apply": "Before pushing for a bigger role, list the five numbers that role lives by and learn them cold."
+   },
+   {
+    "type": "quote",
+    "text": "\"My good fellow, do not be ignorant of yourself!\"",
+    "meaning": "Charmides is capable but too shy to speak in public. Socrates tells him he talks well among able men, so fearing the crowd makes no sense. Underrating yourself is as much a failure of self-knowledge as overrating yourself.",
+    "apply": "Volunteer to present or speak up in one meeting you'd normally stay quiet in."
+   },
+   {
+    "type": "idea",
+    "text": "Know thyself means knowing what you can actually do",
+    "meaning": "With Euthydemus, Socrates reads Delphi's \"know thyself\" practically: knowing your own abilities and limits. People who know themselves pick tasks they can do well; those who don't stumble into failure.",
+    "apply": "Write down two things you do better than most colleagues and one you consistently overestimate."
+   },
+   {
+    "type": "idea",
+    "text": "Socrates taught by questions, not lectures",
+    "meaning": "Across the book Socrates rarely lectures. He asks questions until a person sees the gaps in their own thinking, whether a general, a cavalry commander or a proud young scholar. The learner does the discovering.",
+    "apply": "In your next coaching conversation, ask three questions before offering any advice."
+   },
+   {
+    "type": "idea",
+    "text": "Xenophon's verdict: the model of a good and happy life",
+    "meaning": "Xenophon closes by summing up Socrates as pious, just, self-controlled and wise, the very picture of human excellence and happiness. His portrait is more practical and less philosophical than Plato's.",
+    "apply": "Pick one trait from Socrates (frugality, self-control, honest questioning) and practise it deliberately for a week."
+   }
+  ]
  }
 ]
