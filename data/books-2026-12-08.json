@@ -1103,5 +1103,90 @@
     "apply": "Write down your five most valuable professional relationships. Schedule a check-in with the one you have neglected longest."
    }
   ]
+ },
+ {
+  "id": "alchemy-2026120813",
+  "title": "Alchemy",
+  "author": "Rory Sutherland",
+  "color": "#4a2a10",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 427,
+  "source": "hourly",
+  "createdAt": 1796755969906,
+  "cards": [
+   {
+    "apply": "Take one decision you are making this week and write down its exact opposite. Spend five minutes arguing for it before you commit.",
+    "meaning": "Sutherland's first rule: in human affairs, logic does not have one right answer. A high price can sell more than a low one; a slower process can feel better than a fast one. Assuming the obvious solution is the only one leaves the best ideas untested.",
+    "text": "The opposite of a good idea can also be good",
+    "type": "idea"
+   },
+   {
+    "apply": "When a client or customer does something 'irrational', ask what problem it solves for them before you try to correct it.",
+    "meaning": "Human behaviour follows its own reasoning, shaped by evolution, emotion and context. It looks irrational to an economist but usually makes sense once you see what people are really trying to achieve. Treating it as error means misreading customers.",
+    "text": "People run on psycho-logic, not logic",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one slow step in your work that annoys people. Instead of speeding it up, try making the wait clearer or more pleasant.",
+    "meaning": "Sutherland mocks spending billions to cut minutes off the London–Paris train. For a fraction of that, you could make the trip so pleasant people would want it to last longer. Perceived value can be changed far more cheaply than physical value.",
+    "text": "Spend on how a journey feels, not just its speed",
+    "type": "idea"
+   },
+   {
+    "apply": "On a project with a long delay, send stakeholders a short status update with a clear next date. Watch how complaints drop.",
+    "meaning": "Watching the car move on a map cut the anxiety of waiting for a taxi without making it arrive any faster. Uncertainty, not time, was the real pain. Many problems are psychological and can be solved with information rather than engineering.",
+    "text": "Uber's map fixed waiting, not the wait",
+    "type": "idea"
+   },
+   {
+    "apply": "List the 'flaws' of a product or company you cover. Ask which of them customers might actually read as a signal of quality.",
+    "meaning": "It comes in a small can, costs more than cola and many people say the taste is odd. Those very features signal potency and make it feel like it must work. A product's oddities can be its strongest message.",
+    "text": "Red Bull succeeds by breaking every logical rule",
+    "type": "idea"
+   },
+   {
+    "apply": "For one important relationship this week, choose the costlier signal: a call or visit instead of an email.",
+    "meaning": "Like a peacock's tail, expensive advertising, lavish packaging or a personal visit prove commitment precisely because they waste resources. Cheap messages are easy to fake, so people discount them. Efficiency can destroy the meaning of a gesture.",
+    "text": "Costly signals are believed because they are costly",
+    "type": "idea"
+   },
+   {
+    "apply": "When pitching an idea, stop over-selling it. Present it as limited or selective and see if interest rises.",
+    "meaning": "In the story Sutherland retells, Prussian peasants refused potatoes until the king planted a royal field and posted guards who were told to be lax. People reasoned anything guarded must be valuable and stole the crop. Perceived scarcity changed minds where orders failed.",
+    "text": "Frederick the Great sold potatoes by guarding them",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next survey or interview, watch what people do rather than only what they say. Compare the two.",
+    "meaning": "Sutherland calls this 'subconscious hacking'. People often don't know why they choose what they choose, and placebos, framing and context work on that hidden layer. Asking customers for their reasons gives you tidy stories, not true causes.",
+    "text": "Most of the brain's work happens below awareness",
+    "type": "idea"
+   },
+   {
+    "apply": "When selling an idea internally, explain what could go wrong and how you have limited it, not only how big the gain is.",
+    "meaning": "Most choices aim to avoid disaster, not to find the very best option. That is why trusted brands and default choices win even when 'better value' exists. Reducing the risk of regret often matters more than adding upside.",
+    "text": "People satisfice; they rarely optimise",
+    "type": "idea"
+   },
+   {
+    "apply": "Before presenting a number, decide what you will compare it to. Test two framings with a colleague and see which lands.",
+    "meaning": "The 'psychophysics' part of the book: we judge things by comparison and context, not objective measurement. The same price, wait or product can feel very different depending on what sits next to it. Changing the frame can change the experience.",
+    "text": "Perception is relative, not absolute",
+    "type": "idea"
+   },
+   {
+    "apply": "Run one tiny experiment this week that you could not fully justify on paper. Keep it cheap so failure costs nothing.",
+    "meaning": "Big organisations reward ideas that can be justified with a spreadsheet, so they never try the strange ones. Yet surprising ideas are where the cheap wins hide, because competitors avoid them too. Sutherland urges small, cheap experiments in illogical directions.",
+    "text": "Logic kills magic because it only tests the obvious",
+    "type": "idea"
+   },
+   {
+    "apply": "Talk to your heaviest and lightest user, client or reader this week. Note one need that average data never showed you.",
+    "meaning": "Averages hide the variety in what people want, and the edges of a market often reveal the best ideas. A solution that suits the mean can suit almost no one in particular. Look at extreme users to spot needs the mainstream hasn't voiced.",
+    "text": "Don't design for an average customer who doesn't exist",
+    "type": "idea"
+   }
+  ]
  }
 ]
