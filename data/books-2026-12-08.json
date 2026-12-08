@@ -1018,5 +1018,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "The Book on Rental Property Investing"
+ },
+ {
+  "id": "the-last-tycoons-2026120812",
+  "title": "The Last Tycoons",
+  "author": "William D. Cohan",
+  "color": "#4a1f1f",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 426,
+  "source": "hourly",
+  "createdAt": 1796752361114,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Lazard began as a dry-goods shop, not a bank",
+    "meaning": "The Lazard brothers opened a dry-goods business in New Orleans in 1848, moved to San Francisco and drifted into banking and gold trading. Houses in Paris, London and New York followed. The firm's DNA was trading relationships, not balance sheets.",
+    "apply": "When you study a company, trace its origin story. Write one line on how its founding business still shapes its culture today."
+   },
+   {
+    "type": "idea",
+    "text": "Sell judgment, not capital",
+    "meaning": "Unlike Goldman or Morgan Stanley, Lazard never built a huge trading or lending arm. It sold advice on mergers and restructurings, so a tiny partnership could earn outsized fees on very little capital.",
+    "apply": "List which parts of your work earn on your judgment versus on resources you control. Put more hours into the judgment side this week."
+   },
+   {
+    "type": "idea",
+    "text": "André Meyer made advice a personal franchise",
+    "meaning": "Meyer ran Lazard New York for decades after fleeing France in 1940. He advised CEOs, the Rockefellers and Jacqueline Kennedy, and the firm's power flowed from his personal access, not its size.",
+    "apply": "Pick three senior people whose trust would matter most to your career. Send one of them something genuinely useful this week, with no ask attached."
+   },
+   {
+    "type": "idea",
+    "text": "Felix Rohatyn turned dealmaking into public service",
+    "meaning": "Rohatyn built his name advising ITT's acquisition spree, then chaired the Municipal Assistance Corporation that helped pull New York City back from bankruptcy in 1975. Banking skill applied to a city earned him rare public stature.",
+    "apply": "Find one problem outside your job where your analytical skills could help, such as a nonprofit's budget. Offer an hour to it."
+   },
+   {
+    "type": "idea",
+    "text": "Prestige can hide ethical rot",
+    "meaning": "Cohan details how Lazard's role in the ITT–Hartford merger drew years of SEC scrutiny and congressional questions. Elite reputation did not protect the firm from controversy over how the deal was structured.",
+    "apply": "Before closing your next deal or project, ask: would I be comfortable if every step were reported in the press? Fix anything that fails."
+   },
+   {
+    "type": "idea",
+    "text": "One partner's misconduct can stain the whole firm",
+    "meaning": "In the 1990s a Lazard municipal-finance partner was convicted of fraud tied to undisclosed fee arrangements, and the firm paid heavy penalties. Advisory firms live on trust, so one breach costs everyone.",
+    "apply": "Review your disclosures on any current engagement. Make sure every fee, conflict or side arrangement is written down and visible to the client."
+   },
+   {
+    "type": "idea",
+    "text": "Secrecy was both a moat and a curse",
+    "meaning": "Lazard cultivated mystique: few public statements, intense discretion, partners guarding clients jealously. It drew clients who wanted confidentiality, but bred suspicion and poor internal communication.",
+    "apply": "Ask whether something you keep close to your chest is protecting value or just hoarding information. Share one piece more openly with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Brilliant partners make a combustible firm",
+    "meaning": "The book reads as a long chronicle of feuds: stars fighting over credit, pay and succession. Lazard concentrated talent but never built calm systems to settle who got what.",
+    "apply": "If your team argues about credit, propose a simple written rule for how wins are attributed. Agree it before the next deal, not after."
+   },
+   {
+    "type": "idea",
+    "text": "Family control can stall a firm's future",
+    "meaning": "Michel David-Weill, heir to the founding families, ran Lazard as a patriarch and art-collector aesthete. His grip kept the firm independent but left succession unresolved for years.",
+    "apply": "Map who would run your key projects if you vanished for a month. Start training that person now."
+   },
+   {
+    "type": "idea",
+    "text": "Bruce Wasserstein forced change from outside",
+    "meaning": "In 2002 David-Weill hired Wasserstein, a famed M&A banker, to revive the firm. Wasserstein reshaped the partnership, pushed out old guard, and clashed with the man who hired him.",
+    "apply": "When you bring in a change agent, agree in writing on what they control. Ambiguity about authority is where turnarounds blow up."
+   },
+   {
+    "type": "idea",
+    "text": "Going public ended the partnership era",
+    "meaning": "Wasserstein took Lazard public in 2005 over David-Weill's objections, cashing out partners and opening the firm to shareholders. It marked the end of one of the last great private Wall Street partnerships.",
+    "apply": "When analysing a newly listed firm, check who sold shares at IPO and why. Insider selling motives tell you a lot about the future."
+   },
+   {
+    "type": "idea",
+    "text": "Relationships outlast every owner",
+    "meaning": "Through feuds, scandals and ownership changes, Lazard survived because clients kept wanting trusted, conflict-light advice. Cohan's history shows the franchise is the network of relationships, not any single star.",
+    "apply": "Write down your five most valuable professional relationships. Schedule a check-in with the one you have neglected longest."
+   }
+  ]
  }
 ]
