@@ -423,5 +423,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "On Liberty"
+ },
+ {
+  "id": "amazon-unbound-2026120805",
+  "author": "Brad Stone",
+  "cards": [
+   {
+    "apply": "Write down the one adjacent business your company or a holding could plausibly start next. Ask what existing asset gives it an unfair head start.",
+    "meaning": "Brad Stone picks up where The Everything Store ended, around 2010, following how Amazon grew from a big online store into a company spanning devices, cloud, media, groceries and logistics. His question is how one firm kept starting new businesses as it became enormous.",
+    "text": "Amazon's second act was invention at scale, not just retail.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set one stretch target for a project this week that forces a different approach, not a slightly better version of the old one.",
+    "meaning": "Stone traces the Echo to an internal push to build a voice computer you could talk to from across a room. Bezos set extreme goals for speed and accuracy, and teams poured in engineers and data to hit them before the Echo launched in late 2014.",
+    "text": "Alexa began as Bezos's demand for a Star Trek computer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a recent failed initiative. List two lessons from it you can reuse, and share them with the team rather than burying the project.",
+    "meaning": "The Fire Phone failed in 2014 and led to a large write-down, yet many of the same people and lessons fed into Alexa. Stone shows Amazon treating expensive failures as tuition, as long as the bet was bold and the learning was real.",
+    "text": "The Fire Phone flop didn't stop Amazon from betting big again.",
+    "type": "idea"
+   },
+   {
+    "apply": "When modelling a new venture, separate 'can we build it' from 'can it earn a return at scale'. Test the second question early.",
+    "meaning": "The just-walk-out store relied on cameras and sensors that tracked what shoppers picked up. Stone describes long delays and heavy spending before the first store opened to the public in Seattle in early 2018, and doubts about whether it could ever pay off widely.",
+    "text": "Cashierless Amazon Go took years and huge cost to work.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a platform company, track its take rate and the health of the suppliers it depends on, not only total sales.",
+    "meaning": "Opening the site to outside merchants let Amazon sell far more products without owning the stock. By the late 2010s, independent sellers accounted for more than half of units sold, which also brought problems with counterfeits, fees and seller anger.",
+    "text": "Third-party sellers quietly became most of Amazon's business.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a hidden high-margin revenue stream in a business you cover. Check whether it helps or quietly erodes the customer experience.",
+    "meaning": "Sellers began paying to appear at the top of results, creating a high-margin business on top of thin retail margins. Stone notes the tension: sponsored listings earned money but could crowd out the best answer for the customer.",
+    "text": "Advertising turned Amazon's search box into a profit engine.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a sum-of-the-parts valuation, value each segment on its own economics. One profitable unit can hide or subsidise losses in the others.",
+    "meaning": "Under Andy Jassy, Amazon Web Services became Amazon's main source of operating profit, paying for experiments elsewhere. Stone shows how Amazon's early lead in renting computing power let it shape a whole industry before rivals took it seriously.",
+    "text": "AWS funded the empire while competitors underestimated it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before an acquisition or partnership, list the three habits each side will refuse to give up. That's where integration will break.",
+    "meaning": "Amazon agreed to buy Whole Foods for about $13.7 billion in 2017 after struggling to crack groceries online. Stone describes the culture clash as Amazon pushed its data-driven methods onto a chain built on store-level autonomy.",
+    "text": "Buying Whole Foods gave Amazon a physical grocery foothold.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a big employer or tenant enters a market, model both the upside to property values and the political risk of local pushback.",
+    "meaning": "Amazon invited cities to bid for a second headquarters and received over 200 proposals. It picked New York and Northern Virginia in 2018, then dropped New York in early 2019 after local opposition, a sign of growing backlash.",
+    "text": "The HQ2 contest showed Amazon's power over cities and politics.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one outside supplier your business can't serve customers without. Draft what owning or diversifying away from it would take.",
+    "meaning": "Frustrated by carrier limits during peak seasons, Amazon built planes, sort centres and a program of small contracted delivery firms. Stone shows how this cut reliance on UPS and FedEx, while raising questions about pressure on drivers.",
+    "text": "Amazon built its own delivery network to control the last mile.",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing a company's international growth, check local rules on foreign ownership and who the entrenched home player is.",
+    "meaning": "Amazon committed billions to India and fought hard against local rival Flipkart, which Walmart bought in 2018. Foreign-ownership rules and local competitors forced Amazon to adapt, showing the limits of exporting one playbook.",
+    "text": "India showed Amazon's model couldn't simply be copied everywhere.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any dominant company you own or study, write down the regulatory scenario that would hurt most and how likely it is.",
+    "meaning": "By 2020 Amazon faced investigations from US lawmakers and regulators over how it treated sellers. Bezos announced in early 2021 that he would step down as CEO, handing the job to Andy Jassy, ending the era Stone chronicles.",
+    "text": "Scale brought antitrust scrutiny and a CEO handover.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2a5a",
+  "createdAt": 1796727169315,
+  "library": "finance",
+  "order": 419,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Amazon Unbound"
  }
 ]
