@@ -19,8 +19,8 @@
        "t": "Richer, Wiser, Happier"
       },
       {
-       "t": "The Dhandho Investor",
-       "a": "Mohnish Pabrai"
+       "a": "Guy Spier",
+       "t": "The Education of a Value Investor"
       }
      ]
     },
@@ -33,12 +33,12 @@
        "t": "The Thinking Machine"
       },
       {
-       "a": "Dana Mattioli",
-       "t": "The Everything War"
-      },
-      {
        "a": "Kate Conger & Ryan Mac",
        "t": "Character Limit"
+      },
+      {
+       "a": "Brad Stone",
+       "t": "Amazon Unbound"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "Power Play"
       },
       {
-       "t": "American Steel",
-       "a": "Richard Preston"
+       "a": "Richard Preston",
+       "t": "American Steel"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "t": "747",
-       "a": "Joe Sutter"
+       "a": "Joe Sutter",
+       "t": "747"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Oil, Power, and War"
       },
       {
-       "t": "The Frackers",
-       "a": "Gregory Zuckerman"
+       "a": "Bethany McLean",
+       "t": "Saudi America"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "a": "Frank Gallinelli",
-       "t": "What Every Real Estate Investor Needs to Know About Cash Flow"
+       "a": "Brandon Turner",
+       "t": "The Book on Rental Property Investing"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "The Money Machine"
       },
       {
-       "t": "All the Devils Are Here",
-       "a": "Bethany McLean & Joe Nocera"
+       "a": "Sheila Bair",
+       "t": "Bull by the Horns"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "The Cola Wars"
       },
       {
-       "t": "For God, Country, and Coca-Cola",
-       "a": "Mark Pendergrast"
+       "a": "Sara Gay Forden",
+       "t": "The House of Gucci"
       }
      ]
     },
@@ -155,16 +155,16 @@
      "name": "Healthcare",
      "suggest": [
       {
-       "a": "David Goldhill",
-       "t": "Catastrophic Care"
-      },
-      {
        "a": "Steven Brill",
        "t": "America's Bitter Pill"
       },
       {
-       "t": "Bad Pharma",
-       "a": "Ben Goldacre"
+       "a": "Ben Goldacre",
+       "t": "Bad Pharma"
+      },
+      {
+       "a": "Beth Macy",
+       "t": "Dopesick"
       }
      ]
     },
@@ -173,16 +173,16 @@
      "name": "Macro & Markets",
      "suggest": [
       {
-       "a": "Neil Irwin",
-       "t": "The Alchemists"
-      },
-      {
        "a": "Matthew Klein & Michael Pettis",
        "t": "Trade Wars Are Class Wars"
       },
       {
-       "t": "Stress Test",
-       "a": "Timothy Geithner"
+       "a": "Timothy Geithner",
+       "t": "Stress Test"
+      },
+      {
+       "a": "Edward Fishman",
+       "t": "Chokepoints"
       }
      ]
     }
@@ -203,12 +203,12 @@
        "t": "The Code Breaker"
       },
       {
-       "a": "Robert Kanigel",
-       "t": "The Man Who Knew Infinity"
+       "a": "James Gleick",
+       "t": "Genius"
       },
       {
-       "t": "Genius",
-       "a": "James Gleick"
+       "a": "Jon Gertner",
+       "t": "The Idea Factory"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Islamic Science: An Illustrated Study"
       },
       {
-       "t": "1001 Inventions",
-       "a": "Salim T. S. Al-Hassani"
+       "a": "Salim T. S. Al-Hassani",
+       "t": "1001 Inventions"
       }
      ]
     },
@@ -239,12 +239,12 @@
        "t": "The Song of the Cell"
       },
       {
-       "a": "Ed Yong",
-       "t": "An Immense World"
+       "a": "Stephen Jay Gould",
+       "t": "Wonderful Life"
       },
       {
-       "t": "Wonderful Life",
-       "a": "Stephen Jay Gould"
+       "a": "Elizabeth Kolbert",
+       "t": "The Sixth Extinction"
       }
      ]
     }
@@ -269,9 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "The Conspiracy of Catiline",
-       "a": "Sallust",
-       "free": true
+       "a": "Anthony Everitt",
+       "t": "The Rise of Rome"
       }
      ]
     },
@@ -288,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "Muhammad: His Life Based on the Earliest Sources",
-       "a": "Martin Lings"
+       "a": "Justin Marozzi",
+       "t": "Baghdad: City of Peace, City of Blood"
       }
      ]
     },
@@ -306,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "The Generalship of Alexander the Great",
-       "a": "J. F. C. Fuller"
+       "a": "Carlo D'Este",
+       "t": "Patton: A Genius for War"
       }
      ]
     },
@@ -324,8 +323,8 @@
        "t": "The Last Samurai"
       },
       {
-       "t": "The Washing of the Spears",
-       "a": "Donald R. Morris"
+       "a": "Donald R. Morris",
+       "t": "The Washing of the Spears"
       }
      ]
     }
@@ -351,9 +350,9 @@
        "t": "The Greeks"
       },
       {
-       "t": "Gorgias",
-       "a": "Plato",
-       "free": true
+       "a": "Xenophon",
+       "free": true,
+       "t": "Memorabilia"
       }
      ]
     },
@@ -370,8 +369,8 @@
        "t": "The Practicing Stoic"
       },
       {
-       "t": "Stoicism and the Art of Happiness",
-       "a": "Donald Robertson"
+       "a": "Donald Robertson",
+       "t": "Stoicism and the Art of Happiness"
       }
      ]
     },
@@ -390,9 +389,9 @@
        "t": "The Praise of Folly"
       },
       {
-       "t": "Candide",
-       "a": "Voltaire",
-       "free": true
+       "a": "John Stuart Mill",
+       "free": true,
+       "t": "On Liberty"
       }
      ]
     }
@@ -417,8 +416,8 @@
        "t": "The Mind Is Flat"
       },
       {
-       "t": "Mistakes Were Made (But Not by Me)",
-       "a": "Carol Tavris & Elliot Aronson"
+       "a": "Ori Brafman & Rom Brafman",
+       "t": "Sway"
       }
      ]
     },
@@ -431,12 +430,12 @@
        "t": "The Failure of Risk Management"
       },
       {
-       "a": "John Kay & Mervyn King",
-       "t": "Radical Uncertainty"
+       "a": "Dylan Evans",
+       "t": "Risk Intelligence"
       },
       {
-       "t": "Risk Intelligence",
-       "a": "Dylan Evans"
+       "a": "William Poundstone",
+       "t": "Fortune's Formula"
       }
      ]
     },
@@ -453,8 +452,8 @@
        "t": "Mindware"
       },
       {
-       "t": "How to Solve It",
-       "a": "George Pólya"
+       "a": "Hans Rosling",
+       "t": "Factfulness"
       }
      ]
     }
@@ -471,16 +470,16 @@
      "name": "Strategy",
      "suggest": [
       {
-       "a": "David B. Yoffie & Michael A. Cusumano",
-       "t": "Strategy Rules"
-      },
-      {
        "a": "Michael E. Raynor",
        "t": "The Strategy Paradox"
       },
       {
-       "t": "Strategy: A History",
-       "a": "Lawrence Freedman"
+       "a": "Lawrence Freedman",
+       "t": "Strategy: A History"
+      },
+      {
+       "a": "Walter Kiechel",
+       "t": "The Lords of Strategy"
       }
      ]
     },
@@ -497,8 +496,8 @@
        "t": "Founders at Work"
       },
       {
-       "t": "Creativity, Inc.",
-       "a": "Ed Catmull"
+       "a": "Brad Stone",
+       "t": "The Upstarts"
       }
      ]
     }
@@ -523,8 +522,8 @@
        "t": "The Now Habit"
       },
       {
-       "a": "Wendy Wood",
-       "t": "Good Habits, Bad Habits"
+       "a": "Stephen Guise",
+       "t": "Mini Habits"
       }
      ]
     },
@@ -537,12 +536,12 @@
        "t": "Time Smart"
       },
       {
-       "a": "Nicholas Carr",
-       "t": "The Shallows"
+       "a": "Cal Newport",
+       "t": "A World Without Email"
       },
       {
-       "t": "Rest",
-       "a": "Alex Soojung-Kim Pang"
+       "a": "Ali Abdaal",
+       "t": "Feel-Good Productivity"
       }
      ]
     }

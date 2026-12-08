@@ -1,0 +1,87 @@
+[
+ {
+  "id": "the-frackers-2026120800",
+  "title": "The Frackers",
+  "author": "Gregory Zuckerman",
+  "color": "#2e3b1f",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 414,
+  "source": "hourly",
+  "createdAt": 1796709164041,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The shale revolution came from wildcatters, not the oil majors",
+    "meaning": "Zuckerman argues the biggest energy shift in decades was driven by small, stubborn independents. Exxon and the majors were looking overseas while outsiders kept drilling rocks the industry had written off.",
+    "apply": "List one area your firm dismisses as 'already understood.' Ask who is quietly making money there anyway."
+   },
+   {
+    "type": "idea",
+    "text": "George Mitchell spent nearly two decades cracking the Barnett Shale",
+    "meaning": "Mitchell kept funding attempts to get gas out of dense Texas shale through the 1980s and 90s, against skeptical engineers and shareholders. Persistence on a single hard problem eventually paid off.",
+    "apply": "Pick one long-running project. Write down the specific signal that would tell you to keep going or stop."
+   },
+   {
+    "type": "idea",
+    "text": "A cheap tweak, slickwater fracking, made the Barnett economic",
+    "meaning": "Mitchell engineer Nick Steinsberger found that pumping mostly water with little gel and sand worked better and cost far less than heavy gel fracks. Cutting costs, not a big invention, unlocked the field.",
+    "apply": "Find your most expensive standard process and ask: what if we used far less of the costly input?"
+   },
+   {
+    "type": "idea",
+    "text": "Horizontal drilling plus fracking turned shale into a factory",
+    "meaning": "Combining long horizontal wells with multi-stage fracks exposed far more rock per well. Once proven, operators could repeat the recipe again and again, more like manufacturing than exploration.",
+    "apply": "When analysing a company, ask whether its edge is a one-off discovery or a repeatable process it can scale."
+   },
+   {
+    "type": "idea",
+    "text": "Devon bought Mitchell Energy and spread the know-how",
+    "meaning": "Devon's 2002 purchase of Mitchell Energy, followed by its own horizontal drilling, showed the Barnett could work at scale. Techniques then spread quickly to shale basins across the US.",
+    "apply": "Look for acquirers who buy a proven technique, not just assets. They often capture more value than the inventor."
+   },
+   {
+    "type": "idea",
+    "text": "Aubrey McClendon bet Chesapeake on grabbing land first",
+    "meaning": "McClendon's Chesapeake leased vast acreage early, betting that land would soar in value once shale was proven. The strategy built a giant but relied on constant borrowing and asset sales.",
+    "apply": "Check any land-grab story for funding risk: how long can the company survive if prices or capital markets turn?"
+   },
+   {
+    "type": "idea",
+    "text": "Success flooded the market and crushed gas prices",
+    "meaning": "So many shale gas wells came online that US natural gas prices collapsed. The drillers' own output destroyed the economics that had made them rich, a classic commodity boom-and-bust.",
+    "apply": "For any commodity producer you follow, model what happens to returns if supply growth pushes prices down 40%."
+   },
+   {
+    "type": "idea",
+    "text": "Chesapeake's leverage and governance caught up with McClendon",
+    "meaning": "Heavy debt, falling gas prices and scrutiny of McClendon's personal stakes in company wells led to his exit in 2013. Brilliant dealmaking could not outrun a weak balance sheet.",
+    "apply": "Read the related-party and insider sections of a company's proxy this week before trusting management's story."
+   },
+   {
+    "type": "idea",
+    "text": "Harold Hamm saw oil, not just gas, in the Bakken",
+    "meaning": "Continental Resources founder Harold Hamm pushed into North Dakota's Bakken, applying shale techniques to oil. That shift moved the boom from gas toward far more valuable crude.",
+    "apply": "When a market is saturated, ask what adjacent, higher-value product your existing skills could serve."
+   },
+   {
+    "type": "idea",
+    "text": "EOG's Mark Papa pivoted early from gas to oil",
+    "meaning": "Papa steered EOG toward oily shale plays while rivals were still piling into gas. Reading the price signal early let EOG avoid the worst of the gas glut.",
+    "apply": "Revisit one decision based on last year's prices. Would you still make it at today's numbers?"
+   },
+   {
+    "type": "idea",
+    "text": "Cheniere flipped from importing gas to exporting it",
+    "meaning": "Charif Souki's Cheniere built terminals to import LNG, then the shale glut made imports pointless. It reversed course to export US gas, turning a near-disaster into a major business.",
+    "apply": "Ask of one struggling asset: could it serve the opposite flow or customer if the market has flipped?"
+   },
+   {
+    "type": "idea",
+    "text": "Shale reshaped geopolitics and the energy debate",
+    "meaning": "Within a decade the US went from fearing scarcity to producing record oil and gas. Zuckerman also covers the environmental backlash over water, earthquakes and methane that followed.",
+    "apply": "In energy or materials analysis, list both the supply upside and the regulatory risks before forming a view."
+   }
+  ]
+ }
+]
