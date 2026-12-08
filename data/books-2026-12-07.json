@@ -1965,5 +1965,90 @@
         "apply": "Block 30 minutes each Friday to ask: what changed, what's our biggest bet, and what should we stop?"
       }
     ]
+  },
+  {
+    "id": "how-to-solve-it-2026120721",
+    "author": "George Pólya",
+    "cards": [
+      {
+        "apply": "Before your next analysis or memo, write one line for each phase and refuse to start crunching until the first two have answers.",
+        "meaning": "Pólya splits problem solving into understanding the problem, devising a plan, carrying it out, and looking back. Most failures come from rushing to step three before the first two are done.",
+        "text": "Solving happens in four phases: understand, plan, execute, look back.",
+        "type": "idea"
+      },
+      {
+        "apply": "On your next task, write the exact deliverable, the inputs you have and the constraints in three lines before opening a spreadsheet.",
+        "meaning": "Understanding means naming the unknown, the given data and the condition linking them. Pólya says a student who answers a question he hasn't understood wastes effort; you must also want to solve it.",
+        "text": "Ask first: what is the unknown, what are the data?",
+        "type": "idea"
+      },
+      {
+        "apply": "Sketch the deal, org or cash flow you are analysing as boxes and arrows, labelling each quantity, before you model it.",
+        "meaning": "Pólya repeatedly urges drawing a diagram and introducing suitable notation. Making the problem visible and naming its parts clearly frees the mind to see relations it would miss in words alone.",
+        "text": "Draw a figure and choose good notation.",
+        "type": "idea"
+      },
+      {
+        "apply": "Facing a new valuation or project question, list two past cases with the same end question and reuse their method.",
+        "meaning": "The core move in devising a plan is asking whether you know a related problem, ideally one with the same unknown. Prior solutions are the raw material of new ones.",
+        "text": "Look at the unknown; recall a problem sharing it.",
+        "type": "idea"
+      },
+      {
+        "apply": "Stuck on a big question? Solve a stripped-down version this week, like one property or one segment, then extend it.",
+        "meaning": "Pólya advises dropping part of the condition, specializing to a simple case, or generalizing. A solved auxiliary problem often hands you the method or a stepping stone for the original.",
+        "text": "Can't solve it? Solve a related, easier problem first.",
+        "type": "idea"
+      },
+      {
+        "apply": "Test your next forecast on one concrete customer or quarter, then ask what analogous business already solved the same issue.",
+        "meaning": "Pólya treats specialization (test a particular case), generalization (widen the problem) and analogy (find a similar, simpler structure) as everyday tools, not tricks reserved for geniuses.",
+        "text": "Specialize, generalize and use analogy.",
+        "type": "idea"
+      },
+      {
+        "apply": "Plan your next project by writing the finished outcome first and listing the step just before it, back to today.",
+        "meaning": "Following Pappus, Pólya describes starting from the goal and asking what would have to come just before it, step by step, until you reach something known. Then you reverse the chain.",
+        "text": "Work backwards from what you want to reach.",
+        "type": "idea"
+      },
+      {
+        "apply": "Before finalising a recommendation, tick off each input you were given and note where it entered your reasoning.",
+        "meaning": "If your plan ignores some of the given information, Pólya suggests, something is likely missing. Unused data is a clue that your approach is incomplete or that you misread the problem.",
+        "text": "Did you use all the data and the whole condition?",
+        "type": "idea"
+      },
+      {
+        "apply": "When you build your next model, verify each formula block with a quick sanity number before moving on to the next.",
+        "meaning": "Executing a plan needs patience: Pólya asks whether you can see clearly that each step is correct, and whether you can prove it. An insight is not a solution until every step holds.",
+        "text": "Check each step as you carry out the plan.",
+        "type": "idea"
+      },
+      {
+        "apply": "After finishing a deliverable, check one key number by a completely different route, such as a rough top-down estimate.",
+        "meaning": "Pólya calls looking back the most neglected phase. Re-examining the solution, checking it another way and asking if it could be derived differently consolidates knowledge and catches errors.",
+        "text": "Look back: check the result and the argument.",
+        "type": "idea"
+      },
+      {
+        "apply": "Save this week's best solution as a short template or checklist so you can reuse the method next time.",
+        "meaning": "Every solved problem can become a tool. Pólya asks whether you can use the result or the method elsewhere, turning one-off wins into a growing toolkit.",
+        "text": "Ask if the result or method works for other problems.",
+        "type": "idea"
+      },
+      {
+        "apply": "If a narrow question keeps resisting you, try solving the general version, like a reusable model, instead of a one-off answer.",
+        "meaning": "Pólya notes that a more ambitious, general problem is sometimes easier to solve than the narrow one, because generality exposes structure and lets you use stronger tools.",
+        "text": "The inventor's paradox: the bigger plan can be easier.",
+        "type": "idea"
+      }
+    ],
+    "color": "#1f2f4f",
+    "createdAt": 1796698382456,
+    "library": "psych",
+    "order": 411,
+    "shelf": "thinking",
+    "source": "hourly",
+    "title": "How to Solve It"
   }
 ]
