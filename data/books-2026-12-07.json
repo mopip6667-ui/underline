@@ -1710,5 +1710,175 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Rest"
+ },
+ {
+  "id": "mastering-the-market-cycle-marks",
+  "title": "Mastering the Market Cycle",
+  "author": "Howard Marks",
+  "color": "#3a2a0f",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 408,
+  "source": "hourly",
+  "createdAt": 1796694446792,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Cycles are inevitable, so stop treating them as surprises",
+    "meaning": "Marks argues that economies, profits, credit and investor moods rise and fall in recurring patterns. The timing and size vary, but the up-and-down rhythm never goes away, so investors should expect it rather than extrapolate today.",
+    "apply": "List your three biggest positions and write what each would look like in a downturn."
+   },
+   {
+    "type": "idea",
+    "text": "Cycles are driven by people, not mechanics",
+    "meaning": "Markets don't move like clocks; they swing because human emotion overshoots. Greed, fear, optimism and gullibility push things too far one way, and the excess itself sets up the reversal.",
+    "apply": "In your next investment memo, add a line on what crowd emotion is currently priced in."
+   },
+   {
+    "type": "idea",
+    "text": "Excesses in one direction cause the swing back",
+    "meaning": "Each phase plants the seeds of the next: good times breed risk-taking and loose standards that produce losses, while bad times breed caution that produces bargains. Cycles are self-correcting, not random.",
+    "apply": "Ask of any trend you're betting on: what is this success encouraging people to do too much of?"
+   },
+   {
+    "type": "idea",
+    "text": "You can't predict the future, but you can read the present",
+    "meaning": "Marks is sceptical of macro forecasts, yet he thinks investors can judge whether the market is hot or cold right now. That knowledge of the present, not foresight, is what lets you tilt the odds.",
+    "apply": "Swap one forecast in your work this week for an honest read of current conditions."
+   },
+   {
+    "type": "idea",
+    "text": "Take the market's temperature",
+    "meaning": "He suggests gauging the cycle with a checklist: Are deals easy to finance? Are risky assets in demand? Is the media euphoric? Are valuations high? The pattern of answers shows whether caution or boldness is warranted.",
+    "apply": "Build a 10-question market temperature checklist and score it now; repeat it each quarter."
+   },
+   {
+    "type": "idea",
+    "text": "The pendulum of psychology rarely rests at the midpoint",
+    "meaning": "Investor sentiment swings between euphoria and depression, between greed and fear, and spends little time at the sensible middle. Recognising which extreme is closer is a key source of advantage.",
+    "apply": "Note where sentiment sits on your sector, from 1 (panic) to 10 (euphoria), and why."
+   },
+   {
+    "type": "idea",
+    "text": "The cycle in attitudes to risk matters most",
+    "meaning": "When people believe risk is low they accept skimpy returns and act riskily, which makes the market dangerous. When they fear risk, prices fall and safety rises. Perceived risk and real risk tend to move in opposite directions.",
+    "apply": "When a colleague says 'there's no risk' in a deal, treat it as a signal to dig harder."
+   },
+   {
+    "type": "idea",
+    "text": "The credit window opens wide, then slams shut",
+    "meaning": "Marks calls the credit cycle the most volatile and influential. When lenders are eager, weak borrowers get money on easy terms; after losses the window shuts and even good companies can't refinance, creating distress and bargains.",
+    "apply": "Check the debt maturity schedule of one holding and ask if it survives a closed credit market."
+   },
+   {
+    "type": "idea",
+    "text": "Real estate swings with credit and optimism",
+    "meaning": "He shows property cycles are amplified by long construction lags and cheap borrowing. Projects launched in good times arrive when demand has faded, and easy credit fuels overbuilding until the bust.",
+    "apply": "For a property deal, compare current supply pipelines against demand before trusting rent growth."
+   },
+   {
+    "type": "idea",
+    "text": "Adjust your posture: aggressive when cheap, defensive when hot",
+    "meaning": "Marks doesn't advocate market timing in the sense of all-in or all-out. He urges calibrating risk: lean in when assets are cheap and fear is widespread, and lean back when prices are high and caution is scarce.",
+    "apply": "Decide in advance how your portfolio mix would shift if your temperature score hit extremes."
+   },
+   {
+    "type": "idea",
+    "text": "Being early often looks exactly like being wrong",
+    "meaning": "Even if you read the cycle correctly, extremes can last longer than expected. Investors acting on cycle positioning need patience, staying power and the ability to look wrong for a while.",
+    "apply": "Before a contrarian move, set how long and how much pain you can tolerate before it works."
+   },
+   {
+    "type": "idea",
+    "text": "Cycle awareness is a tool, not a crystal ball",
+    "meaning": "Marks closes by stressing humility: understanding cycles improves odds but never guarantees outcomes. The aim is to be positioned sensibly for a range of futures rather than to bet on one.",
+    "apply": "Write a bull, base and bear case for your top idea and size it so the bear case is survivable."
+   }
+  ]
+ },
+ {
+  "id": "the-memos-howard-marks",
+  "title": "The Memos",
+  "author": "Howard Marks",
+  "color": "#14304a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 409,
+  "source": "hourly",
+  "createdAt": 1796694446792,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The memos began as letters to clients",
+    "meaning": "Since 1990, Howard Marks, co-founder of Oaktree Capital, has written memos explaining his thinking on markets and risk. Warren Buffett has said they are the first thing he opens in his mail, and they became the basis of his books.",
+    "apply": "Start a short monthly memo to yourself or your team summarising what you've learned about markets."
+   },
+   {
+    "type": "idea",
+    "text": "The Route to Performance: avoid the losers",
+    "meaning": "In his first memo, Marks argued that consistent, above-average results come more from avoiding big mistakes than from swinging for home runs. Steady defence compounds better than occasional brilliance.",
+    "apply": "Review your past five losing decisions and write one rule that would have avoided the worst."
+   },
+   {
+    "type": "idea",
+    "text": "bubble.com called the tech bubble's excesses",
+    "meaning": "Published at the start of 2000, this memo warned that internet stocks were priced on hype and that the logic of 'this time is different' was dangerous. The dot-com crash soon followed, cementing his reputation.",
+    "apply": "When a theme is everywhere, write down the valuation assumptions needed for today's price to work."
+   },
+   {
+    "type": "quote",
+    "text": "You can't predict. You can prepare.",
+    "meaning": "This is the title of a 2001 Marks memo. He argues no one forecasts the timing of cycles reliably, but investors can position for a range of outcomes by knowing where the cycle stands.",
+    "apply": "Replace a forecast with a plan: list what you'd do if markets fell 20% next month."
+   },
+   {
+    "type": "idea",
+    "text": "Dare to Be Great: be non-consensus and right",
+    "meaning": "Marks argues superior returns require views that differ from the crowd and turn out correct. Consensus views are already priced, so investors must accept the discomfort of standing apart.",
+    "apply": "Identify one view you hold that differs from consensus, and the evidence that would prove it."
+   },
+   {
+    "type": "idea",
+    "text": "The Race to the Bottom warned of loose lending",
+    "meaning": "Written in 2007, it described how competition to deploy capital pushed lenders and investors to accept lower returns, weaker terms and more risk. The global financial crisis followed months later.",
+    "apply": "When deal terms keep loosening in your market, ask what protections you're giving up."
+   },
+   {
+    "type": "idea",
+    "text": "Nobody Knows: admit the limits of forecasting",
+    "meaning": "During the 2008 crisis, Marks wrote that no one could know how deep the downturn would go. Acting sensibly under uncertainty, not pretending to certainty, is what separates good investors.",
+    "apply": "Mark the parts of your current analysis that are guesses, and size bets with that in mind."
+   },
+   {
+    "type": "idea",
+    "text": "Risk means the chance of permanent loss",
+    "meaning": "Across memos such as 'Risk Revisited', Marks rejects volatility as the definition of risk. Real risk is the probability of losing money permanently, and it is highest when people believe it is low.",
+    "apply": "For each position, estimate the permanent-loss scenario rather than just the price volatility."
+   },
+   {
+    "type": "idea",
+    "text": "You Can't Eat IRR",
+    "meaning": "In this memo Marks warns that a high internal rate of return on a small or short investment can mislead. What matters is the total wealth created, not an impressive percentage on little capital.",
+    "apply": "Report both IRR and multiple on money for your next deal analysis to show the full picture."
+   },
+   {
+    "type": "idea",
+    "text": "Taking the Temperature in a crisis",
+    "meaning": "In early 2020, as markets fell, Marks walked readers through how he judged whether assets had become cheap. He stressed buying gradually since nobody could know where the bottom was.",
+    "apply": "Plan to deploy cash in stages during sell-offs instead of waiting for a perfect bottom."
+   },
+   {
+    "type": "idea",
+    "text": "Sea Change: the era of easy money ended",
+    "meaning": "In late 2022 Marks argued the long period of falling interest rates was over. With higher rates, lending and credit investing could offer equity-like returns, changing how portfolios should be built.",
+    "apply": "Revisit your hurdle rates and compare equity returns against today's credit yields."
+   },
+   {
+    "type": "idea",
+    "text": "Second-level thinking runs through it all",
+    "meaning": "A recurring theme is thinking beyond the obvious: not 'is this a good company?' but 'is it better than the price implies, and what does the crowd already expect?'",
+    "apply": "For your next idea, write both the first-level view and a second-level view that challenges it."
+   }
+  ]
  }
 ]
