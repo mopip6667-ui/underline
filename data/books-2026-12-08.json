@@ -1613,5 +1613,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "A World Without Email"
+ },
+ {
+  "id": "the-sixth-extinction-2026120819",
+  "title": "The Sixth Extinction",
+  "author": "Elizabeth Kolbert",
+  "color": "#1a3446",
+  "library": "science",
+  "shelf": "life",
+  "order": 433,
+  "source": "hourly",
+  "createdAt": 1796777556514,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A sixth mass extinction is underway, and we're the cause.",
+    "meaning": "Kolbert argues that five times in Earth's history life collapsed on a massive scale. Today's extinction rate, she shows, is far above normal background levels, and this time the driver is one species reshaping the planet.",
+    "apply": "When you assess a long-run trend this week, ask whether the 'normal' baseline still holds or whether a structural break has happened."
+   },
+   {
+    "type": "idea",
+    "text": "A fungus quietly wiped out frogs across whole regions.",
+    "meaning": "The book opens in Panama, where golden frogs vanished as the chytrid fungus swept through. Spread partly by human trade and travel, it has hit hundreds of amphibian species—a sign that global connectivity carries hidden risks.",
+    "apply": "Map one dependency in your work that spreads risk fast—a supplier, a platform, a shared system—and note what would happen if it failed."
+   },
+   {
+    "type": "idea",
+    "text": "Extinction itself was once an unthinkable idea.",
+    "meaning": "Until Georges Cuvier studied mastodon and mammoth bones around 1800, many naturalists assumed species could not simply disappear. Cuvier proved they could, opening the idea that life has a history of losses.",
+    "apply": "Pick one assumption your team treats as impossible and write down the evidence that would prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "The great auk shows how fast people can erase a species.",
+    "meaning": "Huge, flightless and easy to catch, the great auk was hunted for meat, feathers and oil. The last confirmed pair was killed in Iceland in 1844. Abundance offered no protection against relentless exploitation.",
+    "apply": "Don't mistake today's abundance for safety. Identify one resource you rely on—client goodwill, cash, talent—that you may be overdrawing."
+   },
+   {
+    "type": "idea",
+    "text": "Change is usually slow, until it is catastrophic.",
+    "meaning": "Charles Lyell and Darwin saw nature changing gradually, while Cuvier saw sudden revolutions. The discovery that an asteroid killed the dinosaurs showed both are true: long calm stretches can end in abrupt disaster.",
+    "apply": "Stress-test one plan for a sudden shock, not just gradual drift. What would you do if the key variable moved 50% overnight?"
+   },
+   {
+    "type": "idea",
+    "text": "Survival in a catastrophe can be pure luck.",
+    "meaning": "After the asteroid struck 66 million years ago, survival depended less on how well a creature was adapted than on traits that happened to suit the new conditions. Fitness in normal times can mean little when the rules change.",
+    "apply": "Review a past success and separate skill from luck honestly. Keep the lessons that would survive a change in conditions."
+   },
+   {
+    "type": "idea",
+    "text": "We have become a geological force: the Anthropocene.",
+    "meaning": "Atmospheric chemist Paul Crutzen proposed that humans now shape the planet so heavily that we've created a new epoch. Kolbert details how we have transformed land, moved species and altered the chemistry of air and sea.",
+    "apply": "Ask what second-order effects your biggest project could have at scale, beyond the result you're aiming for."
+   },
+   {
+    "type": "idea",
+    "text": "The oceans are turning more acidic as they absorb carbon.",
+    "meaning": "Seawater absorbs much of the CO₂ we emit, lowering its pH. At volcanic vents off Italy's Castello Aragonese, where CO₂ bubbles naturally, many species are missing from the most acidic water—a preview of future seas.",
+    "apply": "Look for a 'natural experiment' in your field: a place or period where a future condition already exists, and study what happened."
+   },
+   {
+    "type": "idea",
+    "text": "Coral reefs may be among the first ecosystems to unravel.",
+    "meaning": "Reefs support a vast share of marine life, yet warming and acidification both stress the corals that build them. Kolbert reports scientists' fears that reefs could stop growing faster than they erode this century.",
+    "apply": "Find the 'keystone' in your system—the one person, product or process everything else depends on—and protect it first."
+   },
+   {
+    "type": "idea",
+    "text": "Species can't always move fast enough to escape warming.",
+    "meaning": "In Peru's Andes, researchers track trees shifting uphill as temperatures rise. Many move too slowly to keep pace, and mountains eventually run out of height. Adaptation has speed limits.",
+    "apply": "Measure how fast your team or business can actually adapt versus how fast your market is changing. Close the bigger gap."
+   },
+   {
+    "type": "idea",
+    "text": "By moving species around the globe, we're building a 'New Pangaea.'",
+    "meaning": "Shipping and travel carry organisms across oceans in days, undoing the separation that let unique species evolve. Invaders like the fungus behind bats' white-nose syndrome hit populations with no defences.",
+    "apply": "Treat new tools or vendors like an introduced species: pilot them in a contained setting before they spread through your whole operation."
+   },
+   {
+    "type": "idea",
+    "text": "Saving species now often depends on heroic human effort.",
+    "meaning": "From frozen cell banks to breeding programs for the Sumatran rhino, conservation increasingly relies on intensive care. Kolbert closes asking whether we will use our power to protect what remains.",
+    "apply": "Choose one thing worth preserving in your work—a relationship, a standard, a skill—and give it deliberate time this week."
+   }
+  ]
  }
 ]
