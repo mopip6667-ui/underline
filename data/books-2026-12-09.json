@@ -763,5 +763,90 @@
     "apply": "Ask yourself honestly: do you still believe in the mission of your current role? Write down what would need to change for the answer to be a clear yes."
    }
   ]
+ },
+ {
+  "id": "al-jazari-2026120909",
+  "title": "Al-Jazari",
+  "author": "Life and inventions",
+  "color": "#14404a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 447,
+  "source": "hourly",
+  "createdAt": 1796827997965,
+  "cards": [
+   {
+    "apply": "Pick one process only you know how to run. Write it up this week so a colleague could do it without asking you.",
+    "meaning": "Al-Jazari served the Artuqid rulers of Diyarbakir for about 25 years. In 1206 he finished The Book of Knowledge of Ingenious Mechanical Devices, describing 50 machines with drawings detailed enough for a craftsman to rebuild them.",
+    "text": "An engineer who wrote it down so others could build it",
+    "type": "idea"
+   },
+   {
+    "apply": "Before starting a new model or analysis, find the best existing version of it. Note what works, then improve just one weak part.",
+    "meaning": "He openly credits earlier inventors such as the Banu Musa brothers and Greek works on water devices. His aim was not to start from nothing but to improve, combine and make their ideas work reliably.",
+    "text": "Stand on the shoulders of those before you, then go further",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one assumption in your current plan and test it with real data or a small trial before presenting it as fact.",
+    "meaning": "Al-Jazari stressed that he had made and tried the devices himself. Theory alone was not enough; a machine earned its place in the book only after it worked in practice.",
+    "text": "Build it and test it before you claim it",
+    "type": "idea"
+   },
+   {
+    "apply": "When solving a problem, borrow one idea from a different industry or field. Ask how they would handle it.",
+    "meaning": "His famous water clock combined an Indian elephant, Greek water mechanics, a Persian-style carpet, Chinese-style dragons and Arab figures. It shows how the Islamic world pulled ideas from many cultures into one design.",
+    "text": "The elephant clock: one machine, many civilizations",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one number your team checks most often. Make sure it is measured accurately and shown clearly to everyone.",
+    "meaning": "Water and candle clocks fill the book's first chapter. Accurate time mattered for prayer, astronomy and court life, so clockmaking pushed engineers to solve precise problems of flow, calibration and display.",
+    "text": "Timekeeping was a serious public need",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up one simple check that warns you automatically when a key figure drifts, such as a budget alert or a weekly variance report.",
+    "meaning": "His clocks used float valves to keep water at a constant level, so the outflow stayed even. It is an early, practical example of feedback: the system corrects itself as conditions change.",
+    "text": "Steady flow comes from smart control",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for one place where effort is lost converting work from one form to another, like retyping data, and remove that step.",
+    "meaning": "His water-raising machines used gears and linkages to turn the rotary motion of an animal or water wheel into back-and-forth pumping. Historians see these as notable steps in mechanical engineering.",
+    "text": "Turning circles into strokes to lift water",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair two tasks so one runs while you wait on the other, such as drafting a memo while a long data pull finishes.",
+    "meaning": "One design drove two pistons in opposite directions, so one drew water while the other pushed it out through valves. The result was a steadier, more efficient supply for gardens and fields.",
+    "text": "A twin-cylinder pump with valves",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one small touch that makes your work pleasant to use, like a clear summary chart at the top of a report.",
+    "meaning": "Many devices were automata for the court: drinking companions, musicians and a peacock basin that offered water for washing. Entertainment pushed him to master timing and hidden mechanisms.",
+    "text": "Delight was part of the engineering",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one deliverable for its weakest detail, like a broken formula or vague label, and fix it before polishing anything else.",
+    "meaning": "The book pays close attention to calibrated holes, balanced weights, gears and careful casting. Al-Jazari knew a machine fails at its weakest, sloppiest component.",
+    "text": "Small precise parts make big machines work",
+    "type": "idea"
+   },
+   {
+    "apply": "Check access settings on one shared file or account you own this week and remove anyone who no longer needs it.",
+    "meaning": "Among his miscellaneous devices are locks and bolts, including a combination-style lock. Engineering was applied not only to wonder but to everyday protection of property.",
+    "text": "Security by design",
+    "type": "idea"
+   },
+   {
+    "apply": "End this week by writing three lines on what you built, how you tested it and what you would improve next.",
+    "meaning": "His book was copied for centuries and is now studied as a landmark of medieval engineering. What lasts is the method: clear drawings, honest testing and building on earlier work.",
+    "text": "A legacy of method, not just machines",
+    "type": "idea"
+   }
+  ]
  }
 ]
