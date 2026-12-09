@@ -1698,5 +1698,90 @@
     "apply": "Choose one thing worth preserving in your work—a relationship, a standard, a skill—and give it deliberate time this week."
    }
   ]
+ },
+ {
+  "id": "trade-wars-are-class-wars-2026120820",
+  "title": "Trade Wars Are Class Wars",
+  "author": "Matthew C. Klein & Michael Pettis",
+  "color": "#3d1f12",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 434,
+  "source": "hourly",
+  "createdAt": 1796781177945,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Trade wars are really fights over who gets national income.",
+    "meaning": "Klein and Pettis argue that clashes between countries mask conflicts inside them. When elites capture a growing share of income and workers a shrinking one, the resulting imbalances spill across borders as trade friction.",
+    "apply": "Next time you read a trade headline, ask which domestic group gains and which loses, not just which country."
+   },
+   {
+    "type": "idea",
+    "text": "Surpluses come from suppressed consumption at home.",
+    "meaning": "If households receive too little of what an economy produces, they cannot buy it all. The unsold output, and the savings behind it, must be exported. A big surplus is a sign of weak household income, not national strength.",
+    "apply": "When screening an export-heavy company, check how much its home market's consumers can actually absorb if exports slow."
+   },
+   {
+    "type": "idea",
+    "text": "Savings minus investment sets the trade balance, not tariffs.",
+    "meaning": "By accounting identity, a country's current account equals its savings minus its investment. Tariffs change little unless they shift those two flows, which is why tariff rounds often leave overall deficits stubbornly intact.",
+    "apply": "Before betting on a tariff's macro effect, sketch how it would change savings or investment. If it changes neither, expect little."
+   },
+   {
+    "type": "idea",
+    "text": "China's growth model shifted income from households to the state.",
+    "meaning": "Low deposit rates, a managed currency and limits on migrant workers quietly transferred wealth from households to state firms and local governments. Investment soared while household consumption stayed an unusually small share of GDP.",
+    "apply": "Track Chinese household consumption share, not headline GDP, when judging demand for consumer brands exposed to China."
+   },
+   {
+    "type": "idea",
+    "text": "Germany's export machine ran on wage restraint.",
+    "meaning": "Labour-market reforms and years of wage moderation in the 2000s held down German household spending. Strong exports plus weak domestic demand produced huge surpluses, and those savings had to go somewhere abroad.",
+    "apply": "When a company boasts of cost discipline, ask whether it is efficiency or simply squeezing pay, which can hurt demand later."
+   },
+   {
+    "type": "idea",
+    "text": "The euro crisis was a balance-of-payments crisis.",
+    "meaning": "Surplus savings from Germany and other core countries flowed into Spain, Ireland and Greece, inflating property and credit booms. The authors argue lenders and borrowers share responsibility, not just 'profligate' southern Europeans.",
+    "apply": "In any credit boom you analyse, trace where the funding comes from. Hot inflows can make a borrower look healthier than it is."
+   },
+   {
+    "type": "idea",
+    "text": "Capital inflows can cause US deficits, not just finance them.",
+    "meaning": "Conventional wisdom says Americans overspend and foreigners fund it. Klein and Pettis flip the arrow: foreign savers push money into US assets first, and the US economy must adjust by running a matching deficit.",
+    "apply": "This week, check foreign ownership trends in a US asset class you cover. Heavy inflows can drive prices regardless of fundamentals."
+   },
+   {
+    "type": "idea",
+    "text": "The dollar's reserve role is an exorbitant burden.",
+    "meaning": "Because US markets are deep and open, they absorb surplus savings the rest of the world won't spend. The authors argue this costs American workers and manufacturing more than the privilege benefits the country as a whole.",
+    "apply": "Pair any 'strong dollar is good' argument with a list of US exporters and workers it hurts, and weigh both."
+   },
+   {
+    "type": "idea",
+    "text": "Excess inflows end as debt or unemployment.",
+    "meaning": "When foreign money floods in and isn't matched by productive investment, the US must save less. That happens through rising household or government debt, or through job losses that cut income. The pre-2008 debt boom fits this pattern.",
+    "apply": "Watch household debt growth alongside capital inflow data; a combined surge is an early warning sign of fragility."
+   },
+   {
+    "type": "idea",
+    "text": "Rebalancing means raising workers' share of income.",
+    "meaning": "The fix in surplus countries is higher wages, stronger safety nets and spending power for households so they consume what they produce. That would cut surpluses more effectively than tariffs or currency fights.",
+    "apply": "Favour companies whose growth rides rising household income in their home market over those relying on export subsidies."
+   },
+   {
+    "type": "idea",
+    "text": "The US could limit unwanted capital inflows.",
+    "meaning": "Pettis has long argued the US should treat excess foreign capital as a problem, for example by taxing or restricting certain inflows. The book frames this as a way to stop absorbing other countries' imbalances.",
+    "apply": "Map which of your holdings depend on steady foreign buying, and stress-test them for a policy that curbs those flows."
+   },
+   {
+    "type": "idea",
+    "text": "Workers everywhere share the same side of this fight.",
+    "meaning": "Chinese and German workers who are underpaid and American workers who lose jobs are hurt by the same imbalances. Framing it as nation against nation hides that the real divide runs between capital and labour.",
+    "apply": "In your next discussion of global competition, recast one 'us versus them' point as a question of income distribution."
+   }
+  ]
  }
 ]
