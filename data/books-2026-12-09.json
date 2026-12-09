@@ -1443,5 +1443,90 @@
   "shelf": "healthcare",
   "source": "hourly",
   "title": "Bad Pharma"
+ },
+ {
+  "id": "lessons-in-stoicism-2026120917",
+  "title": "Lessons in Stoicism",
+  "author": "John Sellars",
+  "color": "#2a3550",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 455,
+  "source": "hourly",
+  "createdAt": 1796856769577,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Philosophy is a way of life, not an academic subject.",
+    "meaning": "Sellars presents Stoicism as the ancients did: a practical art of living, like medicine for the mind. The point is not to admire clever arguments but to change how you think and act day to day.",
+    "apply": "Pick one Stoic idea from this deck and test it deliberately at work for the next five days."
+   },
+   {
+    "type": "idea",
+    "text": "Learn from three teachers: a slave, a statesman, an emperor.",
+    "meaning": "Epictetus, Seneca and Marcus Aurelius lived wildly different lives, yet arrived at the same practice. Sellars uses all three to show Stoicism works whatever your station or circumstances.",
+    "apply": "Ask how each of the three would handle your toughest current problem, and note where their answers agree."
+   },
+   {
+    "type": "idea",
+    "text": "Sort everything into what is up to you and what isn't.",
+    "meaning": "Following Epictetus, Sellars puts this at the heart of Stoicism: only our judgements, choices and intentions are truly ours. Reputation, health, wealth and others' actions are not, so tying happiness to them breeds anxiety.",
+    "apply": "Before your next stressful meeting, list what you control and commit effort only to that column."
+   },
+   {
+    "type": "idea",
+    "text": "Things don't upset us; our judgements about them do.",
+    "meaning": "For the Stoics, emotions like anger and fear come from judgements we make, often hastily, about events. Because the judgement is ours, we can examine it, and change how we feel by changing how we see.",
+    "apply": "When a client email irritates you, pause and write the judgement behind the feeling. Is it actually true?"
+   },
+   {
+    "type": "idea",
+    "text": "Catch the first impression before you assent to it.",
+    "meaning": "Sellars explains that impressions arrive automatically, but we choose whether to accept them. The Stoic skill is to pause between appearance and agreement, testing whether things really are as bad as they seem.",
+    "apply": "Adopt a ten-second rule this week: no reply to a provocative message until you've questioned your first reaction."
+   },
+   {
+    "type": "idea",
+    "text": "Anger is a temporary madness worth refusing.",
+    "meaning": "Drawing on Seneca's On Anger, Sellars shows why the Stoics rejected anger outright rather than trying to moderate it. It distorts judgement and usually causes more harm than the offence that triggered it.",
+    "apply": "Next time you feel anger at work, delay any decision until the next day and see if it still looks right."
+   },
+   {
+    "type": "idea",
+    "text": "Adversity is training, not a verdict on your life.",
+    "meaning": "Seneca argued that hardship tests and strengthens character, as opponents strengthen an athlete. Sellars shows how this turns setbacks into material for practice rather than reasons for despair.",
+    "apply": "Reframe one current setback as a training exercise: write down which virtue it is asking you to build."
+   },
+   {
+    "type": "idea",
+    "text": "Rehearse misfortune in advance so it can't ambush you.",
+    "meaning": "Seneca recommended imagining losses before they happen. Sellars notes this isn't pessimism: it lessens the shock when trouble comes and makes us value what we still have.",
+    "apply": "Before a big pitch or deal, spend five minutes picturing it failing and decide calmly how you'd respond."
+   },
+   {
+    "type": "idea",
+    "text": "See yourself as a small part of a vast whole.",
+    "meaning": "Marcus Aurelius often pictured the cosmos and the sweep of time. Sellars explains how this Stoic view of nature shrinks petty worries and reminds us that change is the normal state of everything.",
+    "apply": "When a minor problem looms large, ask whether it will matter in five years, then act on that answer."
+   },
+   {
+    "type": "idea",
+    "text": "Death is natural, so stop letting it rule you.",
+    "meaning": "The Stoics argued that death is simply part of nature and not an evil in itself. Sellars shows how reflecting on mortality frees us to stop postponing life and use the time we have well.",
+    "apply": "Name one thing you keep putting off for 'someday' and schedule the first step on your calendar this week."
+   },
+   {
+    "type": "idea",
+    "text": "We are citizens of the world, not just our tribe.",
+    "meaning": "Stoics saw every human as a fellow member of one community. Sellars explains Hierocles' image of concentric circles: we should draw outer circles, from strangers to humanity, inward toward ourselves.",
+    "apply": "Treat one person outside your team, a rival firm's analyst or a junior colleague, with the care you'd give a friend."
+   },
+   {
+    "type": "idea",
+    "text": "Virtue is the only true good; everything else is extra.",
+    "meaning": "The Stoic bottom line is that wisdom, justice, courage and self-control alone make a life good. Money and status are 'preferred indifferents': fine to pursue, but never at the cost of character.",
+    "apply": "Before your next big decision, ask which option a person of good character would choose, not just the profitable one."
+   }
+  ]
  }
 ]
