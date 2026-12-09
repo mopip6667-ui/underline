@@ -593,5 +593,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Lindbergh"
+ },
+ {
+  "id": "the-compound-effect-2026120907",
+  "author": "Darren Hardy",
+  "cards": [
+   {
+    "apply": "Pick one 10-minute daily action tied to your biggest goal and do it every workday this week.",
+    "meaning": "Hardy's core formula is small, smart choices plus consistency plus time. No single action looks like it matters, which is exactly why most people skip it and why the few who don't pull far ahead.",
+    "text": "The Compound Effect: tiny choices, repeated, create radical results.",
+    "type": "idea"
+   },
+   {
+    "apply": "Chart one long-term effort, like savings or reading, and judge it on its trend line, not this week's result.",
+    "meaning": "Hardy asks whether you'd take $3 million now or a penny that doubles daily for 31 days. The penny wins with over $10 million, yet trails badly for weeks. Compounding looks like failure until the curve bends.",
+    "text": "A doubling penny overtakes a lump sum, but only late.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down three small things you do daily and ask honestly which direction each one compounds.",
+    "meaning": "In Hardy's parable, one friend reads a few pages a day, swaps a snack and learns on his commute. Another adds small indulgences. After about two and a half years, their health, careers and lives have split dramatically.",
+    "text": "Three friends, same start, different daily habits.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or project slips this week, write what you could have done differently before assigning any blame.",
+    "meaning": "Hardy argues that results come from your choices, not luck or circumstance. Even when others contribute to a problem, owning your share is the only part that gives you power to change it.",
+    "text": "Take 100% responsibility for where you are.",
+    "type": "idea"
+   },
+   {
+    "apply": "Prepare one thing in advance this week, like a pitch or analysis, so you're ready when a chance appears.",
+    "meaning": "Hardy reframes luck as a formula you can influence. Opportunities show up for many people, but only the prepared, positive ones who move on them get labelled lucky.",
+    "text": "Luck is preparation, attitude, opportunity and action combined.",
+    "type": "idea"
+   },
+   {
+    "apply": "Log every expense or every hour of deep work for seven days, then review where it actually went.",
+    "meaning": "Hardy had readers log spending, eating or any target behaviour in a small notebook. Measurement makes unconscious habits visible, and visibility alone often shifts behaviour before you try to change it.",
+    "text": "Track every action you want to change.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence on why your top goal matters to you and put it where you start each workday.",
+    "meaning": "Hardy says willpower alone runs out. A deeply felt reason, tied to your core values and goals, is what keeps you doing the dull, repeated actions that compounding requires.",
+    "text": "Find your why; it powers willpower when it fades.",
+    "type": "idea"
+   },
+   {
+    "apply": "Remove one cue this week, like a phone on your desk or snacks in view, and note the effect.",
+    "meaning": "Hardy suggests identifying what sets off each bad habit, then cleaning house: change the environment, people or routines that cue it. It is easier to avoid a trigger than to resist it repeatedly.",
+    "text": "Starve bad habits by removing their triggers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Commit to the same small action at the same time for five days straight; protect the streak.",
+    "meaning": "Hardy calls it Big Mo. Getting a new habit going takes great effort, but once rhythm and routine take hold, progress feels almost effortless. Breaking the rhythm costs far more than it seems.",
+    "text": "Momentum is hard to start and easy to keep.",
+    "type": "idea"
+   },
+   {
+    "apply": "Design a 15-minute morning and evening routine, including a review of tomorrow's top three tasks.",
+    "meaning": "Hardy describes controlling the morning and evening as the way to steer the rest of the day. A set start prepares your mind; a set close lets you reflect and plan tomorrow.",
+    "text": "Bookend your days with deliberate routines.",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap one news or social feed session for a book or podcast in your field each day this week.",
+    "meaning": "Hardy, echoing his mentor Jim Rohn, says what you read and watch, who you spend time with, and your surroundings quietly shape your choices. Garbage in, garbage out applies to your mind too.",
+    "text": "Guard your inputs, associations and environment.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next deliverable, add one unrequested extra, such as a sensitivity table or summary memo.",
+    "meaning": "In his final chapter, Hardy says the biggest gains come from going beyond the moment others quit, and from doing more or better than expected. Small extra efforts at those points compound fastest.",
+    "text": "Beat expectations to multiply your results.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f4a3a",
+  "createdAt": 1796820755565,
+  "library": "work",
+  "order": 445,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "The Compound Effect"
  }
 ]
