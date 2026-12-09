@@ -253,5 +253,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Fordlandia"
+ },
+ {
+  "id": "the-art-of-worldly-wisdom-2026120903",
+  "author": "Baltasar Gracián",
+  "cards": [
+   {
+    "apply": "Pick one workplace skill you've treated as 'soft', like reading a room, and practise it on purpose in one meeting this week.",
+    "meaning": "Gracián opens by saying everything has reached its peak, above all the art of making one's way in the world. A Jesuit writing in 1647, he packs 300 short maxims into a field manual for living among ambitious, watchful people.",
+    "text": "Worldly wisdom is now a skill you must deliberately build",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one thing you know well but haven't voiced, and raise it with the decision-maker this week.",
+    "meaning": "Maxim iv pairs knowing with daring. Knowledge without nerve stays idle, and nerve without knowledge is reckless. Gracián says the two together are what make a person lastingly great.",
+    "text": "Knowledge and Courage are the elements of Greatness.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before your next negotiation, write down which details you'll hold back until they're asked for.",
+    "meaning": "Early maxims advise not laying all your intentions open. People who reveal everything become predictable and easy to oppose, while a little reserve keeps others attentive and gives you room to adjust.",
+    "text": "Keep your plans in suspense; don't show every card",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one capability your team leans on you for, and invest an hour deepening it.",
+    "meaning": "Gracián argues that dependence, not gratitude, keeps people engaged with you: once a need is fully met, interest fades. Read kindly, it means building skills others keep relying on.",
+    "text": "Make yourself needed rather than merely thanked",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you improve your manager's idea, frame it as building on theirs, not replacing it.",
+    "meaning": "Maxim vii warns against outshining your boss. People forgive being out-lucked more easily than being out-thought, so let superiors keep the credit for good ideas you helped shape.",
+    "text": "All victories breed hate, and that over your superior is foolish or fatal.",
+    "type": "quote"
+   },
+   {
+    "apply": "If a rival or counterparty can predict your responses, change one habitual move this week.",
+    "meaning": "Maxim xiii describes social life as strategic. Shrewd people vary their moves, act sometimes on second thoughts and sometimes on first impulse, so rivals can't predict them.",
+    "text": "Man's life is a warfare against the malice of men.",
+    "type": "quote"
+   },
+   {
+    "apply": "After your next meeting, list one thing someone implied but didn't say outright, and act on it.",
+    "meaning": "Maxim xxv says the old art of talking well no longer suffices; you must also read what people leave unsaid, especially warnings that you've got something wrong.",
+    "text": "Learn to take a hint, not just to talk well",
+    "type": "idea"
+   },
+   {
+    "apply": "Drop or hand off one recurring commitment that doesn't serve your main goals.",
+    "meaning": "Maxim xxxiii says denying yourself is harder than denying others. Extra commitments quietly eat your time, so good judgment includes stepping back from tasks that aren't yours.",
+    "text": "Know how to withdraw from work that eats your time",
+    "type": "idea"
+   },
+   {
+    "apply": "Say no to one low-value request this week, and offer a smaller alternative in the same reply.",
+    "meaning": "Maxim lxx says you can't give way to everything and everybody. Gracián adds that a well-made refusal, delivered graciously and with something offered in its place, can win more goodwill than a grudging yes.",
+    "text": "To know how to refuse is therefore as important as to know how to consent.",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask one trusted colleague for your biggest blind spot, and write down their answer without arguing.",
+    "meaning": "Maxim lxxxix asks you to audit your own talents, judgment and inclinations. Without an honest picture of your strengths and blind spots, you can't steer them.",
+    "text": "You cannot master yourself unless you know yourself.",
+    "type": "quote"
+   },
+   {
+    "apply": "Send your manager a short note this week summarising one result you delivered and its impact.",
+    "meaning": "Maxim cxxx, 'Do and be seen doing', argues that things pass for what they seem, not what they are. Substance matters, but unseen merit often goes unrewarded.",
+    "text": "People judge what they see, so let good work be visible",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next tough call, check it against one question: would I be proud if this were public?",
+    "meaning": "After 299 maxims on prudence and tactics, the last one, ccc, says simply: be a saint. Gracián's shrewdness is meant to serve integrity, not replace it.",
+    "text": "In the end, be good: virtue ties all the maxims together",
+    "type": "idea"
+   }
+  ],
+  "color": "#1e3a4a",
+  "createdAt": 1796806541762,
+  "library": "mind",
+  "order": 441,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "The Art of Worldly Wisdom"
  }
 ]
