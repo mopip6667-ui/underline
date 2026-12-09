@@ -508,5 +508,90 @@
     "apply": "For your toughest current problem, ask what tool or approach would make the opponent's strength irrelevant, then test it."
    }
   ]
+ },
+ {
+  "id": "lindbergh-2026120906",
+  "author": "A. Scott Berg",
+  "cards": [
+   {
+    "apply": "List the skills you've built alone that others undervalue. Pick one and use it openly on a project this week.",
+    "meaning": "Lindbergh grew up largely in Little Falls, Minnesota, the son of a congressman, taking engines and machines apart. Berg shows how solitude and mechanical skill shaped a man who trusted his own judgement above crowds.",
+    "text": "A prairie boyhood built a self-reliant tinkerer",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the boring, repeated work behind a skill you want. Schedule three sessions of it before chasing the headline project.",
+    "meaning": "Before fame he was a stunt flier, an Army-trained cadet and an airmail pilot on the St. Louis–Chicago route, where he bailed out of failing planes more than once. Unglamorous reps made the 1927 flight possible.",
+    "text": "Barnstorming and airmail were his real flight school",
+    "type": "idea"
+   },
+   {
+    "apply": "When a problem is stuck, frame it as a precise, measurable target with a deadline. Share it and see who steps up.",
+    "meaning": "The Orteig Prize for a nonstop New York–Paris flight drew well-funded teams with big multi-engine planes, several of which crashed. A prize defines a clear goal and lets outsiders compete with incumbents.",
+    "text": "A $25,000 prize turned a stunt into an industry test",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a plan or model you own and delete one component that adds complexity without adding margin.",
+    "meaning": "Rivals added crews and engines; Lindbergh flew alone in a single-engine Ryan plane and cut weight wherever he could, choosing fuel over a radio. Fewer parts meant fewer failure points and more range.",
+    "text": "He bet on one engine and nothing extra",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a small company against giants, ask what speed or focus advantage it has, not just its funding gap.",
+    "meaning": "A group of St. Louis businessmen funded him, and little Ryan Airlines in San Diego built the Spirit of St. Louis in about two months. Focus and speed let a modest team outrun richer competitors.",
+    "text": "Small backers and a small shop beat big budgets",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice moments when public sentiment toward an industry suddenly shifts. Note which companies are positioned to benefit.",
+    "meaning": "He took off from Roosevelt Field on May 20, 1927, and landed at Le Bourget the next night, fighting sleep the whole way. The crowds that met him signalled how hungry the public was for a hero of the machine age.",
+    "text": "Thirty-three and a half hours changed the world's mood",
+    "type": "idea"
+   },
+   {
+    "apply": "When a sector rallies on one headline event, check whether earnings justify it. Write down what would prove the hype wrong.",
+    "meaning": "After the flight, interest in flying, pilot licences and aviation stocks surged in what was called the 'Lindbergh boom'. One vivid proof point can unlock capital for a whole sector, sometimes too much of it.",
+    "text": "Fame sparked a boom in aviation demand",
+    "type": "idea"
+   },
+   {
+    "apply": "Use whatever credibility you've earned to back one initiative you believe in at work, not just your own profile.",
+    "meaning": "Rather than cash in on endorsements alone, he toured the country promoting aviation and advised airlines, notably Transcontinental Air Transport and Pan American. He lent his credibility to building routes.",
+    "text": "He spent his fame selling commercial flight",
+    "type": "idea"
+   },
+   {
+    "apply": "Before committing capital to a new market, do a small, hands-on survey yourself: visit, call customers, test assumptions.",
+    "meaning": "With his wife Anne Morrow Lindbergh as radio operator and navigator, he flew survey trips over the North Pacific and Atlantic for Pan Am. Their work scouted the great-circle routes airlines would later fly.",
+    "text": "Survey flights with Anne mapped tomorrow's routes",
+    "type": "idea"
+   },
+   {
+    "apply": "Think about the downside of visibility in your career or company. Decide what information you deliberately keep private.",
+    "meaning": "The 1932 kidnapping and murder of the Lindberghs' infant son became a media frenzy, followed by the Hauptmann trial. The family moved to Europe partly to escape the crowds and reporters.",
+    "text": "Celebrity brought tragedy and a flight from the press",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate an expert's track record in their field from their views elsewhere. Weigh each claim on its own evidence.",
+    "meaning": "Lindbergh accepted a German medal in 1938 and led America First rallies; his 1941 Des Moines speech blamed Jews among others for pushing war. Berg treats this frankly: technical brilliance did not mean sound judgement.",
+    "text": "His isolationism and prejudice darkened his legacy",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for an efficiency setting in your work that others ignore, like a default process. Test one change and measure the gain.",
+    "meaning": "Barred from a commission, he went to the Pacific in 1944 as a technical adviser, flew combat missions and showed P-38 pilots engine settings that stretched their range. Later he turned to conservation causes.",
+    "text": "A civilian in combat taught pilots to fly farther",
+    "type": "idea"
+   }
+  ],
+  "color": "#1d2f4f",
+  "createdAt": 1796817173701,
+  "library": "finance",
+  "order": 444,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Lindbergh"
  }
 ]
