@@ -933,5 +933,90 @@
     "apply": "Name one decision you can make alone that would benefit from a second opinion. Ask someone this week to argue against it."
    }
   ]
+ },
+ {
+  "id": "real-estate-development-2026120911",
+  "author": "Mike E. Miles, Laurence M. Netherton & Adrienne Schmitz",
+  "cards": [
+   {
+    "apply": "On your next deal memo, describe the project as a service to a specific user, not as square footage. Note who pays and why.",
+    "meaning": "The authors define real estate development as the continual reconfiguration of the built environment to meet society's needs. The physical structure is the output; the real product is space plus services that people will pay to use.",
+    "text": "Development is a process, not just a building",
+    "type": "idea"
+   },
+   {
+    "apply": "List every outside party a current project depends on. Mark the one whose delay would hurt most and call them this week.",
+    "meaning": "Developers rarely pour concrete themselves. They assemble land, capital, design, approvals and contractors, and carry the risk of making those pieces fit. Their edge is coordination and judgment under uncertainty.",
+    "text": "The developer is an orchestrator, not a bricklayer",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one live project onto the eight stages. Write down what decision must be made before it can move to the next one.",
+    "meaning": "The book's core model runs from idea inception and refinement through feasibility, contract negotiation, formal commitment, construction, completion and asset management. Each stage commits more money and narrows the options left.",
+    "text": "Every project moves through eight stages",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a small budget cap for the early work on your next idea and a clear kill test it must pass before you spend more.",
+    "meaning": "Early stages are cheap and reversible; after formal commitment, costs balloon and walking away gets expensive. Good developers use the early phases to kill bad ideas fast, before capital is locked in.",
+    "text": "Spend little while you learn the most",
+    "type": "idea"
+   },
+   {
+    "apply": "Before running a pro forma, write down in one line what each stakeholder needs from the deal: return, timing, risk, or public benefit.",
+    "meaning": "Following the land economist James Graaskamp, the book treats feasibility as a reasonable likelihood of meeting explicit objectives within constraints. A project can pencil and still fail if it misses what the sponsors actually want.",
+    "text": "Feasibility is about objectives, not just numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull the current pipeline and absorption figures for one submarket you follow and compare them with last year's.",
+    "meaning": "Demand studies ask who will occupy the space, what they can afford and what competes for them. Supply pipelines, absorption rates and vacancies matter more than broad optimism about a city.",
+    "text": "Market research starts with the end user",
+    "type": "idea"
+   },
+   {
+    "apply": "For a site you're considering, list three non-price risks (zoning, environmental, access) and how you would check each.",
+    "meaning": "Site choice shapes everything after it: zoning, access, utilities, soil and neighbours. The book stresses due diligence on physical, legal and political constraints before price is even discussed.",
+    "text": "Land is the start of the story, not the deal",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify which public approval is on the critical path for a current project and who in the relevant office decides it.",
+    "meaning": "Governments control zoning, infrastructure, permits and often subsidies, so every project is a negotiation with the public interest. Public-private partnerships can unlock projects neither side could do alone.",
+    "text": "The public sector is always a partner",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch the capital stack for one project, with each layer's cost and what event lets it be refinanced or repaid.",
+    "meaning": "Construction loans are short, expensive and tied to risky phases; permanent loans replace them once a stabilised asset is producing income. Equity takes the first loss and so demands the highest return.",
+    "text": "Financing shifts as risk falls",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next design review, ask which feature tenants would pay extra for and which one they would never notice.",
+    "meaning": "Architects, engineers and planners shape value, but design choices must answer to what tenants want and what the numbers can carry. Value engineering is a discipline, not just cost cutting.",
+    "text": "Design should serve the market and the budget",
+    "type": "idea"
+   },
+   {
+    "apply": "Reread the change-order clause in a current contract and note who bears the cost of the most likely surprise.",
+    "meaning": "Fixed-price, cost-plus and guaranteed-maximum-price contracts shift risk between owner and builder in different ways. Clear scope, schedules and change-order rules protect both budget and relationships.",
+    "text": "Construction risk is managed by contract",
+    "type": "idea"
+   },
+   {
+    "apply": "Track one operating metric weekly for an asset you manage or cover, such as occupancy or tenant renewals.",
+    "meaning": "After completion, value depends on leasing, operations and asset management over decades. The book argues developers should think like long-term owners, because the market prices the income a property sustains.",
+    "text": "The building is just beginning at opening day",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f3a4a",
+  "createdAt": 1796835156136,
+  "library": "finance",
+  "order": 449,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "Real Estate Development: Principles and Process"
  }
 ]
