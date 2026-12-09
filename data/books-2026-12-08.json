@@ -1783,5 +1783,90 @@
     "apply": "In your next discussion of global competition, recast one 'us versus them' point as a question of income distribution."
    }
   ]
+ },
+ {
+  "id": "the-strategy-paradox-2026120821",
+  "author": "Michael E. Raynor",
+  "cards": [
+   {
+    "apply": "Pick one big bet your team made this year and write down which outside assumption it depends on most.",
+    "meaning": "Raynor's paradox: the bold, focused commitments that make big winners are the same ones that make big losers. Success and failure often come from identical behaviour; what differs is whether the future unfolded as the strategist bet.",
+    "text": "The best strategies carry the highest risk of failure",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you read a success story, ask what happened to the companies that tried the same thing and failed.",
+    "meaning": "Studies of top performers suffer from survivor bias. Firms that committed hard and lost disappear from the sample, so commitment looks like a recipe for success when it is really a recipe for extreme outcomes.",
+    "text": "Winners and losers often look exactly alike",
+    "type": "idea"
+   },
+   {
+    "apply": "List the commitments you are making now that will take over a year to pay off, and note when each becomes hard to reverse.",
+    "meaning": "Factories, brands, distribution and skills cannot be switched on overnight. To be ready when a market arrives, firms must commit resources long before they know what that market will want.",
+    "text": "Commitment is necessary because assets take years to build",
+    "type": "idea"
+   },
+   {
+    "apply": "For one product decision, name the customer value you assumed mattered most and how you would know if you were wrong.",
+    "meaning": "Raynor uses Sony's history: Betamax committed to picture quality and a closed format, while VHS won on recording time and licensing. Sony executed well; its assumptions about what customers would value proved wrong.",
+    "text": "Sony's Betamax lost by betting right on the wrong thing",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort your plan's risks into 'we can manage this' and 'nobody can know this yet'. Treat the second list differently.",
+    "meaning": "Raynor distinguishes operational uncertainty, which good management can reduce, from strategic uncertainty about technology, rivals and demand years out. Treating the second like the first is how sound plans fail.",
+    "text": "Separate what you can predict from what you can't",
+    "type": "idea"
+   },
+   {
+    "apply": "If you lead a team, block one hour this week for questions beyond the current plan's horizon only.",
+    "meaning": "Boards and CEOs should focus on long-range strategic uncertainty, while operating managers deliver on commitments within the current strategy. When leaders get dragged into this quarter's numbers, nobody is watching the far horizon.",
+    "text": "Requisite uncertainty: each level owns a different horizon",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one small, cheap position (pilot, partnership, hire) that would give you a head start if a key scenario came true.",
+    "meaning": "The top of the organisation earns its keep by building strategic flexibility: holding small positions that could become big ones if the future breaks a certain way. That frees business units to commit fully to their own strategies.",
+    "text": "Corporate leaders should manage options, not just plans",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch three short scenarios for your industry five years out and check your biggest current bet against each.",
+    "meaning": "Rather than forecasting one outcome, Raynor recommends building a few plausible, distinct scenarios. The goal is not to guess right but to see which commitments hold up in most of them and which only work in one.",
+    "text": "Use scenarios to see several futures at once",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the part of your strategy that makes sense in every scenario you sketched. Double down there first.",
+    "meaning": "Some strategies win in only one scenario; others are reasonable in all. Raynor suggests identifying the core elements that survive every scenario and committing to those, while hedging on the rest.",
+    "text": "Build strategies that are optimal across scenarios",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next large commitment, ask whether a smaller staged investment could buy the same learning first.",
+    "meaning": "Borrowing from finance, a strategic option is a limited investment that gives the right, not the obligation, to scale up later. Its value rises with uncertainty, which is exactly when full commitment is most dangerous.",
+    "text": "Real options let you pay a little to keep doors open",
+    "type": "idea"
+   },
+   {
+    "apply": "When vendors or technologies compete for your choice, ask if a cheap way exists to stay compatible with more than one.",
+    "meaning": "Raynor cites Microsoft in the 1980s and 90s keeping positions across operating systems and platforms rather than staking everything on one. Hedging across possible winners let it commit fully once the market chose.",
+    "text": "Microsoft's broad bets show flexibility in action",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a quarterly review that checks which of your scenarios is becoming more likely and adjusts your options accordingly.",
+    "meaning": "Raynor ends by urging firms to keep revisiting scenarios, pruning options that no longer matter and adding new ones. The plan is less important than the habit of watching for which future is arriving.",
+    "text": "Strategy is a continuous process, not a one-off decision",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b2350",
+  "createdAt": 1796784763487,
+  "library": "business",
+  "order": 435,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "The Strategy Paradox"
  }
 ]
