@@ -678,5 +678,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "The Compound Effect"
+ },
+ {
+  "id": "build-2026120908",
+  "title": "Build",
+  "author": "Tony Fadell",
+  "color": "#2b2a4a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 446,
+  "source": "hourly",
+  "createdAt": 1796824365626,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Your first failure can be your best education",
+    "meaning": "Before the iPod, Fadell spent years at General Magic, a brilliant team that built a pocket communicator long before the world was ready. It failed, but it taught him that great technology is worthless if it solves a problem customers don't yet feel.",
+    "apply": "List one past project that failed. Write down the single lesson it taught you and where you could use it on current work this week."
+   },
+   {
+    "type": "idea",
+    "text": "Early in your career, chase great people, not titles",
+    "meaning": "Fadell argues your twenties are for learning, so pick the team and mentors you can learn most from. Proximity to people who are better than you compounds faster than a bigger title or salary at a mediocre place.",
+    "apply": "Name the most skilled person you can reach at work. Ask them for 20 minutes this week to walk you through how they approach one hard problem."
+   },
+   {
+    "type": "idea",
+    "text": "Know if a decision is data-driven or opinion-driven",
+    "meaning": "Some choices can be settled with data; others, especially new products, have no data yet and need judgment. Fadell says leaders must admit which kind they face, gather what insight they can, then make the call and own it rather than hide behind analysis.",
+    "apply": "Before your next big decision, label it 'data' or 'opinion'. If it's opinion, set a deadline, decide, and write down why so you can review it later."
+   },
+   {
+    "type": "idea",
+    "text": "Make the intangible tangible",
+    "meaning": "People can't judge an idea they can't see or touch. Fadell's teams prototyped constantly, from cardboard mock-ups to rough models, because a physical draft exposes problems that slide decks and specs hide.",
+    "apply": "Turn one abstract idea you're pitching into something concrete: a mock-up, a one-page memo, or a sample model. Show it before you ask for feedback."
+   },
+   {
+    "type": "idea",
+    "text": "Every product needs a story, starting with why",
+    "meaning": "A product has to explain why it exists before what it does. Fadell treats that narrative as part of the design: if you can't tell a simple story about the customer's pain and how you remove it, the product itself is probably muddled.",
+    "apply": "Write three sentences on your current project: the customer's problem, why it matters now, and how you solve it. Cut anything that doesn't serve that story."
+   },
+   {
+    "type": "idea",
+    "text": "Build painkillers, not vitamins",
+    "meaning": "Fadell favours products that remove a real, recurring pain over nice-to-haves. Nest started from his frustration with ugly, confusing thermostats that wasted energy, a daily annoyance millions of homeowners shared.",
+    "apply": "For an investment or project you're assessing, ask: what pain disappears if this works? If you can't name one clearly, mark it as a vitamin and lower your conviction."
+   },
+   {
+    "type": "idea",
+    "text": "Design the whole customer journey, not just the box",
+    "meaning": "The product is everything the customer experiences: the ad, the packaging, setup, support and even disposal. Nest included a screwdriver in the box because installation was the moment most likely to go wrong.",
+    "apply": "Walk through your product or service as a new customer would, step by step. Fix the single most frustrating moment you find."
+   },
+   {
+    "type": "idea",
+    "text": "Give projects a heartbeat with hard deadlines",
+    "meaning": "Teams drift without fixed external dates. Fadell argues for regular, immovable milestones, ideally tied to a launch, event or customer commitment, so that people make trade-offs instead of polishing forever.",
+    "apply": "Pick one open-ended project and set a real deadline with an external commitment attached, like a client review or demo date. Put it on the calendar today."
+   },
+   {
+    "type": "idea",
+    "text": "Expect version one to be imperfect",
+    "meaning": "Fadell says new products often take a few generations to get right: the first proves the idea, later ones fix what you learned and finally make money. Shipping an imperfect v1 is how you get the learning that v2 needs.",
+    "apply": "Ship the 'good enough' version of something you've been holding back, and list the three things you'll improve in the next version based on feedback."
+   },
+   {
+    "type": "idea",
+    "text": "Product managers are the voice of the customer",
+    "meaning": "In Fadell's view, product management isn't project admin; it's holding the customer's perspective while balancing engineering, marketing and business needs. Great PMs translate between all of them and say no often.",
+    "apply": "In your next meeting, explicitly ask how the customer or end client would see the decision. Note whether the room had considered it."
+   },
+   {
+    "type": "idea",
+    "text": "Organisations break at predictable sizes",
+    "meaning": "As teams grow, informal ways of working stop scaling and people suddenly need managers, processes and clearer roles. Fadell warns founders to expect these breakpoints and restructure deliberately rather than be surprised by chaos.",
+    "apply": "If your team has grown recently, list three things that used to happen informally and now fall through the cracks. Assign an owner to each."
+   },
+   {
+    "type": "idea",
+    "text": "Know when to leave",
+    "meaning": "After Google bought Nest for $3.2 billion in 2014, culture clashes followed and Fadell later stepped away. He argues you should leave when you no longer believe in the mission or can't do your best work, not just when things get hard.",
+    "apply": "Ask yourself honestly: do you still believe in the mission of your current role? Write down what would need to change for the answer to be a clear yes."
+   }
+  ]
  }
 ]
