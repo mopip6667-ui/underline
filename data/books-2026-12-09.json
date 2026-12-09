@@ -848,5 +848,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "character-limit-2026120910",
+  "title": "Character Limit",
+  "author": "Kate Conger & Ryan Mac",
+  "color": "#1b1b3a",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 448,
+  "source": "hourly",
+  "createdAt": 1796831564631,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A $44 billion bid that began as an impulse",
+    "meaning": "Conger and Mac show Musk quietly built a 9% stake in early 2022, then offered $54.20 a share for all of Twitter. The book argues the deal was driven more by personal conviction about 'free speech' than by a business plan.",
+    "apply": "Before your next big commitment, write one paragraph on the business case without the emotional reason. If it falls apart, slow down."
+   },
+   {
+    "type": "idea",
+    "text": "Buyer's remorse ran straight into an ironclad contract",
+    "meaning": "When tech stocks fell, Musk tried to walk away, citing bot counts. Twitter sued in Delaware, and with a seller-friendly merger agreement and a looming trial, he closed in October 2022 at the original price.",
+    "apply": "Reread the exit terms in one contract you've signed or are negotiating. Know exactly what it would cost you to change your mind."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage moved the risk onto the company itself",
+    "meaning": "Roughly $13 billion of debt was placed on Twitter, not on Musk. The interest bill, over a billion dollars a year, turned a business that barely broke even into one under heavy pressure from day one.",
+    "apply": "When you analyze a buyout, model interest coverage under a 20% revenue drop. That stress case often matters more than the base case."
+   },
+   {
+    "type": "idea",
+    "text": "Day one: fire the top team, then ask questions",
+    "meaning": "On closing, Musk dismissed CEO Parag Agrawal, CFO Ned Segal and policy chief Vijaya Gadde. The authors show how removing the people who knew the systems left newcomers learning by breaking things.",
+    "apply": "Map who in your team holds knowledge nobody else has. Get one of those areas documented or cross-trained this week."
+   },
+   {
+    "type": "idea",
+    "text": "Half the staff cut, and the site mostly kept running",
+    "meaning": "About half of Twitter's roughly 7,500 employees were laid off within weeks, and many more left. The service stayed up more than critics predicted, which emboldened cost-cutters elsewhere, but outages and lost features followed.",
+    "apply": "List the three costs in your area you'd cut first in a downturn, and the hidden risk each carries. Decide in calm, not in panic."
+   },
+   {
+    "type": "idea",
+    "text": "'Extremely hardcore' or leave: a culture by ultimatum",
+    "meaning": "Musk emailed staff demanding long hours at high intensity, with a click-to-commit deadline; those who didn't click were treated as resigning. The book shows how ultimatums sorted people by loyalty rather than by skill.",
+    "apply": "If you set expectations for others, state the standard and the reason. Clear standards keep strong people; bare ultimatums drive them out."
+   },
+   {
+    "type": "idea",
+    "text": "Selling the blue check broke what it stood for",
+    "meaning": "Paid verification launched in November 2022, and impostors quickly bought checks, including a fake Eli Lilly account promising free insulin. Trust signals that anyone can buy stop signalling anything.",
+    "apply": "Look at one credential or metric your team relies on. Ask whether it still measures what it claims, or just who paid or gamed it."
+   },
+   {
+    "type": "idea",
+    "text": "Advertisers were the real customers, and they fled",
+    "meaning": "Most of Twitter's revenue came from ads. As content moderation loosened and chaos made headlines, big brands paused spending, and revenue fell sharply in the first year after the takeover.",
+    "apply": "Identify who actually pays in a business you follow. Check whether recent strategy choices serve that payer or push them away."
+   },
+   {
+    "type": "idea",
+    "text": "Running a company by public posts",
+    "meaning": "The authors document major decisions announced, reversed or tested in tweets and polls. Policy by post moved fast but left employees, partners and users guessing what would change next.",
+    "apply": "Before announcing a change, tell the people who must carry it out first. Surprising your own team costs more than it saves."
+   },
+   {
+    "type": "idea",
+    "text": "From Twitter to X: a brand traded for a vision",
+    "meaning": "In 2023 Musk named Linda Yaccarino CEO and renamed Twitter as X, aiming for an 'everything app.' The book weighs a globally known name and verb against a bet on a future that hadn't arrived.",
+    "apply": "Ask what your strongest asset is that a rebrand or reorg could erase. Protect it before chasing the next big idea."
+   },
+   {
+    "type": "idea",
+    "text": "Lenders and investors marked the bet down",
+    "meaning": "The banks that funded the deal were stuck holding the loans for long stretches, and investors including Fidelity marked their stakes far below the purchase price. Prices tell you what a story is worth once the noise fades.",
+    "apply": "For one holding or project, compare today's honest value to what you paid. Decide on the future, not on the sunk cost."
+   },
+   {
+    "type": "idea",
+    "text": "Concentrated power cuts both ways",
+    "meaning": "Taking Twitter private gave one person near-total control, with no board or public shareholders to slow him down. The book's lesson is that unchecked authority magnifies both bold moves and costly mistakes.",
+    "apply": "Name one decision you can make alone that would benefit from a second opinion. Ask someone this week to argue against it."
+   }
+  ]
  }
 ]
