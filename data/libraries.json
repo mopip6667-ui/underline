@@ -37,8 +37,8 @@
        "t": "Character Limit"
       },
       {
-       "a": "Brad Stone",
-       "t": "Amazon Unbound"
+       "t": "Inside Intel",
+       "a": "Tim Jackson"
       }
      ]
     },
@@ -47,16 +47,16 @@
      "name": "Industrials",
      "suggest": [
       {
-       "a": "Beth Macy",
-       "t": "Factory Man"
-      },
-      {
        "a": "Tim Higgins",
        "t": "Power Play"
       },
       {
        "a": "Richard Preston",
        "t": "American Steel"
+      },
+      {
+       "t": "Fordlandia",
+       "a": "Greg Grandin"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "a": "Joe Sutter",
-       "t": "747"
+       "t": "Lindbergh",
+       "a": "A. Scott Berg"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "a": "Brandon Turner",
-       "t": "The Book on Rental Property Investing"
+       "t": "Real Estate Development: Principles and Process",
+       "a": "Mike E. Miles et al."
       }
      ]
     },
@@ -119,16 +119,16 @@
      "name": "Banks & Financials",
      "suggest": [
       {
-       "a": "William D. Cohan",
-       "t": "The Last Tycoons"
-      },
-      {
        "a": "Philip L. Zweig",
        "t": "The Money Machine"
       },
       {
        "a": "Sheila Bair",
        "t": "Bull by the Horns"
+      },
+      {
+       "t": "Fool's Gold",
+       "a": "Gillian Tett"
       }
      ]
     },
@@ -137,16 +137,16 @@
      "name": "Consumer & Retail",
      "suggest": [
       {
-       "a": "Bernie Marcus and Arthur Blank",
-       "t": "Built from Scratch"
-      },
-      {
        "a": "J.C. Louis and Harvey Yazijian",
        "t": "The Cola Wars"
       },
       {
        "a": "Sara Gay Forden",
        "t": "The House of Gucci"
+      },
+      {
+       "t": "The Nordstrom Way",
+       "a": "Robert Spector & Patrick McCarthy"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Bad Pharma"
       },
       {
-       "a": "Beth Macy",
-       "t": "Dopesick"
+       "t": "Pharma",
+       "a": "Gerald Posner"
       }
      ]
     },
@@ -173,16 +173,16 @@
      "name": "Macro & Markets",
      "suggest": [
       {
-       "a": "Matthew Klein & Michael Pettis",
-       "t": "Trade Wars Are Class Wars"
-      },
-      {
        "a": "Timothy Geithner",
        "t": "Stress Test"
       },
       {
        "a": "Edward Fishman",
        "t": "Chokepoints"
+      },
+      {
+       "t": "Firefighting",
+       "a": "Ben Bernanke, Timothy Geithner & Henry Paulson"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "Genius"
       },
       {
-       "a": "Jon Gertner",
-       "t": "The Idea Factory"
+       "t": "Obsessive Genius",
+       "a": "Barbara Goldsmith"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Wonderful Life"
       },
       {
-       "a": "Elizabeth Kolbert",
-       "t": "The Sixth Extinction"
+       "t": "Some Assembly Required",
+       "a": "Neil Shubin"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "a": "Anthony Everitt",
-       "t": "The Rise of Rome"
+       "t": "In the Name of Rome",
+       "a": "Adrian Goldsworthy"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "a": "Carlo D'Este",
-       "t": "Patton: A Genius for War"
+       "t": "Eisenhower in War and Peace",
+       "a": "Jean Edward Smith"
       }
      ]
     },
@@ -319,12 +319,12 @@
        "t": "Musashi"
       },
       {
-       "a": "Mark Ravina",
-       "t": "The Last Samurai"
-      },
-      {
        "a": "Donald R. Morris",
        "t": "The Washing of the Spears"
+      },
+      {
+       "t": "Zen in the Martial Arts",
+       "a": "Joe Hyams"
       }
      ]
     }
@@ -350,9 +350,8 @@
        "t": "The Greeks"
       },
       {
-       "a": "Xenophon",
-       "free": true,
-       "t": "Memorabilia"
+       "t": "The Trial of Socrates",
+       "a": "I. F. Stone"
       }
      ]
     },
@@ -361,16 +360,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "Ryan Holiday and Stephen Hanselman",
-       "t": "The Daily Stoic"
-      },
-      {
        "a": "Ward Farnsworth",
        "t": "The Practicing Stoic"
       },
       {
        "a": "Donald Robertson",
        "t": "Stoicism and the Art of Happiness"
+      },
+      {
+       "t": "Lessons in Stoicism",
+       "a": "John Sellars"
       }
      ]
     },
@@ -389,9 +388,9 @@
        "t": "The Praise of Folly"
       },
       {
-       "a": "John Stuart Mill",
-       "free": true,
-       "t": "On Liberty"
+       "t": "The Art of Worldly Wisdom",
+       "a": "Baltasar Gracián",
+       "free": true
       }
      ]
     }
@@ -408,16 +407,16 @@
      "name": "Behavioral Science",
      "suggest": [
       {
-       "a": "Rory Sutherland",
-       "t": "Alchemy"
-      },
-      {
        "a": "Nick Chater",
        "t": "The Mind Is Flat"
       },
       {
        "a": "Ori Brafman & Rom Brafman",
        "t": "Sway"
+      },
+      {
+       "t": "The Paradox of Choice",
+       "a": "Barry Schwartz"
       }
      ]
     },
@@ -434,8 +433,8 @@
        "t": "Risk Intelligence"
       },
       {
-       "a": "William Poundstone",
-       "t": "Fortune's Formula"
+       "t": "The Hour Between Dog and Wolf",
+       "a": "John Coates"
       }
      ]
     },
@@ -452,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "a": "Hans Rosling",
-       "t": "Factfulness"
+       "t": "Super Thinking",
+       "a": "Gabriel Weinberg & Lauren McCann"
       }
      ]
     }
@@ -470,16 +469,16 @@
      "name": "Strategy",
      "suggest": [
       {
-       "a": "Michael E. Raynor",
-       "t": "The Strategy Paradox"
-      },
-      {
        "a": "Lawrence Freedman",
        "t": "Strategy: A History"
       },
       {
        "a": "Walter Kiechel",
        "t": "The Lords of Strategy"
+      },
+      {
+       "t": "The Art of Action",
+       "a": "Stephen Bungay"
       }
      ]
     },
@@ -496,8 +495,8 @@
        "t": "Founders at Work"
       },
       {
-       "a": "Brad Stone",
-       "t": "The Upstarts"
+       "t": "Build",
+       "a": "Tony Fadell"
       }
      ]
     }
@@ -518,12 +517,12 @@
        "t": "Discipline Is Destiny"
       },
       {
-       "a": "Neil Fiore",
-       "t": "The Now Habit"
-      },
-      {
        "a": "Stephen Guise",
        "t": "Mini Habits"
+      },
+      {
+       "t": "The Compound Effect",
+       "a": "Darren Hardy"
       }
      ]
     },
@@ -536,12 +535,12 @@
        "t": "Time Smart"
       },
       {
-       "a": "Cal Newport",
-       "t": "A World Without Email"
-      },
-      {
        "a": "Ali Abdaal",
        "t": "Feel-Good Productivity"
+      },
+      {
+       "t": "Your Brain at Work",
+       "a": "David Rock"
       }
      ]
     }
