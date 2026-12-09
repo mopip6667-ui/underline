@@ -1358,5 +1358,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "Fool's Gold"
+ },
+ {
+  "id": "bad-pharma-2026120916",
+  "author": "Ben Goldacre",
+  "cards": [
+   {
+    "apply": "When reviewing a pitch deck or a drug pipeline, ask what studies or pilots were run and not reported. Treat silence on failures as a data gap, not a clean record.",
+    "meaning": "Goldacre argues that trials with disappointing results are far less likely to be published than positive ones. When doctors see only the flattering half of the evidence, they overestimate how well drugs work and underestimate their harms.",
+    "text": "Missing trial data is the core problem of medicine",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one conclusion you rely on at work and check whether it rests on all the data or just the slice someone chose to show you.",
+    "meaning": "Published trials of the antidepressant reboxetine suggested it beat placebo. When German researchers obtained the unpublished trials, most patients' data had been hidden, and the full picture showed no benefit and more side effects.",
+    "text": "Reboxetine looked effective until all the data surfaced",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading research on a company's product, note the funder first, then look for one independent study before forming a view.",
+    "meaning": "Goldacre cites reviews showing industry-funded trials are more likely to favour the sponsor's product than independently funded ones. The bias rarely needs fraud; it comes from design choices, comparators and which results get written up.",
+    "text": "Who pays for a trial predicts what it finds",
+    "type": "idea"
+   },
+   {
+    "apply": "For any regulated holding, read the regulator's own review documents, not just company summaries. Gaps between the two are a signal worth chasing.",
+    "meaning": "Drug regulators receive far more trial data than gets published, yet for years treated much of it as commercially confidential. Doctors and researchers prescribing the drugs could not see what the regulator had seen.",
+    "text": "Regulators often know more than doctors do",
+    "type": "idea"
+   },
+   {
+    "apply": "When someone claims their product is better, ask: better than what, measured how? Insist on a comparison against the strongest real alternative.",
+    "meaning": "A new drug can be tested against a placebo instead of the best existing treatment, or against a rival at a poor dose. Each trick produces a technically true result that tells a doctor little about what to prescribe.",
+    "text": "Rigged comparisons make weak drugs look strong",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one KPI on your team: does moving it actually move revenue, retention or returns? Drop or demote metrics that are only proxies.",
+    "meaning": "Trials often measure a lab marker, like cholesterol or blood sugar, rather than outcomes patients care about, such as heart attacks or death. Improving the marker does not always improve the patient, and sometimes it does the opposite.",
+    "text": "Surrogate outcomes can mislead",
+    "type": "idea"
+   },
+   {
+    "apply": "Before scaling a pilot, list how the pilot conditions differed from the real rollout, and adjust your forecast for each difference.",
+    "meaning": "Many trials enrol younger, healthier patients without other illnesses or other drugs. Real patients are older and more complicated, so benefits seen in trials can shrink and harms grow once a drug is widely used.",
+    "text": "Ideal patients in trials, messy patients in clinics",
+    "type": "idea"
+   },
+   {
+    "apply": "Be wary of strategies judged on a short hot streak. Set the evaluation period before you start and stick to it.",
+    "meaning": "Trials halted early because results look good tend to overstate the effect, since they stop at a random high point. Goldacre warns that early stopping can turn a lucky streak into an apparent breakthrough.",
+    "text": "Stopping a trial early exaggerates benefit",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company points to a new policy as the fix, check whether anyone measures compliance. A rule without enforcement is a press release.",
+    "meaning": "Journals began requiring trial registration in 2005, and a 2007 US law required results to be posted. Goldacre shows compliance remained poor, with many trials never reporting results and little enforcement.",
+    "text": "Registries and laws were promised fixes that underdelivered",
+    "type": "idea"
+   },
+   {
+    "apply": "List where your industry knowledge comes from this month. Add one source that has no commercial interest in what you conclude.",
+    "meaning": "Goldacre describes drug reps, ghostwritten papers, paid key opinion leaders and industry-sponsored education. Together they steer prescribing in ways that busy doctors often fail to notice.",
+    "text": "Marketing shapes what doctors believe",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big commitment based on someone else's analysis, ask to see the underlying data. If they refuse, price that refusal into your decision.",
+    "meaning": "Cochrane researchers reviewing the flu drug Tamiflu spent years trying to obtain Roche's full trial reports. Governments had stockpiled the drug on the basis of evidence independent experts could not fully check.",
+    "text": "Tamiflu shows how hard it is to get the data",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring decision your team makes and require the full data set behind it, failures included, as standard practice.",
+    "meaning": "Goldacre's point is that the failures are structural: incentives, weak rules and poor transparency, not just bad actors. He calls on doctors, patients and regulators to demand that all trial results be published.",
+    "text": "Fix the system, not just the villains",
+    "type": "idea"
+   }
+  ],
+  "color": "#36203f",
+  "createdAt": 1796853169270,
+  "library": "finance",
+  "order": 454,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Bad Pharma"
  }
 ]
