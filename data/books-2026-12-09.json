@@ -1528,5 +1528,90 @@
     "apply": "Before your next big decision, ask which option a person of good character would choose, not just the profitable one."
    }
   ]
+ },
+ {
+  "id": "the-failure-of-risk-management-2026120918",
+  "title": "The Failure of Risk Management",
+  "author": "Douglas W. Hubbard",
+  "color": "#1f3a3a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 456,
+  "source": "hourly",
+  "createdAt": 1796860358827,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Your biggest risk may be your risk management method.",
+    "meaning": "Hubbard argues that many organisations use risk methods that have never been tested. A broken method is dangerous because it gives false comfort and steers money and attention to the wrong threats.",
+    "apply": "Ask how your team's risk process has ever been checked against outcomes. If nobody knows, note it as a risk itself."
+   },
+   {
+    "type": "idea",
+    "text": "Feeling safer is not the same as being safer.",
+    "meaning": "He calls this the placebo effect of risk management: workshops and colourful reports make people feel in control. Without evidence that decisions improved, that feeling proves nothing.",
+    "apply": "For one risk review this week, write down which decision it actually changed. If none, rethink the review."
+   },
+   {
+    "type": "idea",
+    "text": "Red-amber-green heat maps can do more harm than good.",
+    "meaning": "Hubbard, drawing on research by risk analyst Tony Cox, shows that risk matrices compress very different risks into the same box and can rank them in the wrong order. Small rating choices swing the result.",
+    "apply": "Take one 'high' and one 'medium' risk from a matrix and estimate each in odds and dollars. See if the ranking holds."
+   },
+   {
+    "type": "idea",
+    "text": "Ordinal scores like 1-to-5 are not real numbers.",
+    "meaning": "Multiplying a 'likelihood 3' by an 'impact 4' treats labels as if they were measurements. The arithmetic hides huge differences and invents precision that isn't there.",
+    "apply": "Replace one 1-to-5 score in your model with a probability and a range of loss, even a rough one."
+   },
+   {
+    "type": "idea",
+    "text": "Vague words like 'likely' mean wildly different things.",
+    "meaning": "People read the same verbal label as anything from a small to a large chance. Teams then think they agree while holding very different numbers in their heads.",
+    "apply": "In your next meeting, ask each person to put a percentage on a 'likely' event. Compare the spread."
+   },
+   {
+    "type": "idea",
+    "text": "Experts are overconfident, but calibration can be trained.",
+    "meaning": "Most people's 90% confidence ranges contain the truth far less than 90% of the time. Hubbard shows that practice with feedback brings estimators much closer to their stated confidence.",
+    "apply": "Give 10 ranges you're 90% sure about on facts you can check. Score yourself and widen ranges if you miss many."
+   },
+   {
+    "type": "idea",
+    "text": "Model risk with simulations, not single-point guesses.",
+    "meaning": "Hubbard recommends Monte Carlo simulation: give each uncertain input a range, run thousands of scenarios, and read off the chance of loss. Even a simple spreadsheet version beats a heat map.",
+    "apply": "Rebuild one forecast or valuation with ranges for its three key inputs and simulate the spread of outcomes."
+   },
+   {
+    "type": "idea",
+    "text": "Correlated risks are where disasters hide.",
+    "meaning": "Treating risks as independent misses common-mode failures, where one event knocks out several safeguards at once. He cites the 1989 United Flight 232 crash, where one engine failure severed all three hydraulic systems.",
+    "apply": "List your top risks and mark which share a single cause, like one supplier, client or market. Stress-test that link."
+   },
+   {
+    "type": "idea",
+    "text": "Four camps of risk experts each have blind spots.",
+    "meaning": "He describes actuaries, 'war quants' from operations research, economists and management consultants. Each brings tools, but none alone covers measurement, modelling and real-world testing.",
+    "apply": "Next time you review a risk model, ask which of these perspectives built it and what the others would challenge."
+   },
+   {
+    "type": "idea",
+    "text": "Fat tails make 'normal' models dangerously optimistic.",
+    "meaning": "Hubbard warns that many financial models assume bell-curve outcomes, which badly understate extreme events. Real losses often come from the tails these models dismiss.",
+    "apply": "Check one model you rely on: what does it say is the worst case, and has history ever exceeded it?"
+   },
+   {
+    "type": "idea",
+    "text": "Decide your risk tolerance before you score any risk.",
+    "meaning": "Management should state how much loss, at what probability, it can accept. With that line drawn, a quantified risk tells you clearly whether to act or accept it.",
+    "apply": "Write one sentence for your team or portfolio: the loss you won't accept, and the odds that would trigger action."
+   },
+   {
+    "type": "idea",
+    "text": "Measure whether your risk management actually works.",
+    "meaning": "Hubbard's fix is to treat risk analysis like any other method: track forecasts against outcomes and improve it. A method that learns from feedback earns trust; one that never checks does not.",
+    "apply": "Start a simple log of risk forecasts with dates and probabilities, then review hits and misses each quarter."
+   }
+  ]
  }
 ]
