@@ -1188,5 +1188,90 @@
   "source": "hourly",
   "title": "The Paradox of Choice",
   "id": "the-paradox-of-choice-2026120913"
+ },
+ {
+  "id": "in-the-name-of-rome-2026120914",
+  "title": "In the Name of Rome",
+  "author": "Adrian Goldsworthy",
+  "color": "#5a2a1a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 452,
+  "source": "hourly",
+  "createdAt": 1796845981474,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rome's generals were politicians, not professional soldiers.",
+    "meaning": "Goldsworthy stresses that Roman commanders were elected aristocrats who alternated between civil office and command. They learned war on the job, driven by fierce competition for glory, triumphs and the consulship.",
+    "apply": "Notice where your team rewards visible wins over quiet competence, and name one quiet contributor in this week's update."
+   },
+   {
+    "type": "idea",
+    "text": "The general's place was just behind the fighting line.",
+    "meaning": "Roman commanders rarely fought hand to hand. They rode close behind the line to watch, encourage, and commit reserves at the right moment, staying near enough to read the battle but alive to direct it.",
+    "apply": "On your current project, step back from doing the work for one day and spend it spotting where help or resources are needed."
+   },
+   {
+    "type": "idea",
+    "text": "Fabius won by refusing the battle Hannibal wanted.",
+    "meaning": "After disasters at Trebia and Trasimene, Fabius Maximus shadowed Hannibal and avoided pitched battle. He was mocked as 'the Delayer', but after Cannae his patience was seen as what kept Rome alive.",
+    "apply": "When a competitor sets the terms, ask whether you must fight there at all. Write down the arena where you are strongest."
+   },
+   {
+    "type": "idea",
+    "text": "Marcellus's daring ended in a fatal reconnaissance.",
+    "meaning": "Marcellus was Rome's aggressive 'Sword' against Hannibal, but in 208 BC he rode out to scout with a small party and was killed in an ambush. Goldsworthy uses it to show the cost of a commander taking needless personal risks.",
+    "apply": "Identify one decision you're making on instinct alone and spend 30 minutes testing it with data before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Scipio beat Hannibal by learning from him.",
+    "meaning": "Scipio Africanus trained his legions to manoeuvre more flexibly, outflanking enemies at Ilipa in Spain and later defeating Hannibal at Zama in 202 BC. He adapted the enemy's best ideas rather than repeating old methods.",
+    "apply": "Study the best competitor in your field this week and list one tactic of theirs you could adapt."
+   },
+   {
+    "type": "idea",
+    "text": "At Pydna, the legion beat the phalanx on rough ground.",
+    "meaning": "In 168 BC Aemilius Paullus faced Macedon's phalanx. Once uneven terrain opened gaps in its wall of pikes, small Roman units pushed in where the long spears were useless. A rigid system fails where conditions change.",
+    "apply": "Pick one process your team runs rigidly and ask what would break it if conditions shifted."
+   },
+   {
+    "type": "idea",
+    "text": "Scipio Aemilianus restored discipline before he fought.",
+    "meaning": "At Numantia in Spain, Scipio Aemilianus found a demoralised army. He expelled camp followers, drilled the troops hard and enclosed the city with siege works, starving it into surrender in 133 BC instead of risking more defeats.",
+    "apply": "Before launching something new, fix one basic habit your team has let slip, like deadlines or reviews."
+   },
+   {
+    "type": "idea",
+    "text": "Marius rebuilt the army to meet a crisis.",
+    "meaning": "Facing the Cimbri and Teutones after heavy Roman defeats, Marius recruited poorer citizens and hardened them with long marches and labour. He crushed the invaders at Aquae Sextiae and Vercellae, but armies grew loyal to their generals.",
+    "apply": "When you fix an urgent problem, note one side effect your solution might create a year from now."
+   },
+   {
+    "type": "idea",
+    "text": "Pompey cleared the seas of pirates in one season.",
+    "meaning": "In 67 BC Pompey received sweeping command over the whole Mediterranean. He divided it into zones with a commander for each, swept them together, and settled surrendering pirates on land, finishing in about three months.",
+    "apply": "Break your biggest backlog into zones with one owner each, and set a single deadline for all of them."
+   },
+   {
+    "type": "idea",
+    "text": "Caesar's speed and nerve won Gaul, and Rome.",
+    "meaning": "Caesar moved fast, took risks and wrote his own commentaries to shape opinion back home. At Alesia in 52 BC he besieged Vercingetorix while holding off a relief army, then used his loyal legions to seize power.",
+    "apply": "Write a short, plain account of your recent results for your stakeholders before others tell the story for you."
+   },
+   {
+    "type": "idea",
+    "text": "Corbulo shows a great general's danger under a jealous ruler.",
+    "meaning": "Corbulo won in Armenia through discipline and careful diplomacy, but his fame worried Nero, who ordered him to kill himself in AD 67. Goldsworthy shows emperors came to fear any general popular enough to rival them.",
+    "apply": "If your success could threaten your boss, share the credit openly and make sure they win alongside you."
+   },
+   {
+    "type": "idea",
+    "text": "Late Rome still produced fine generals, like Julian and Belisarius.",
+    "meaning": "Julian routed the Alamanni at Strasbourg in AD 357, and Belisarius won at Dara in 530 for the Eastern empire. Skill endured, but commanders now fought with fewer resources and constant political suspicion.",
+    "apply": "List the resources you lack on a key goal, then plan how to win with what you already have."
+   }
+  ]
  }
 ]
