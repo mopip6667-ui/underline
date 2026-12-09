@@ -338,5 +338,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "The Art of Worldly Wisdom"
+ },
+ {
+  "id": "volt-rush-2026120904",
+  "title": "Volt Rush",
+  "author": "Henry Sanderson",
+  "color": "#4a1238",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 442,
+  "source": "hourly",
+  "createdAt": 1796809967531,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Going green swaps an oil problem for a metals problem.",
+    "meaning": "Sanderson's core argument: electric cars and grid batteries cut oil demand but create huge new demand for lithium, cobalt, nickel and graphite. Whoever controls those metals and their processing holds the new energy leverage.",
+    "apply": "When you model an EV or clean-energy name this week, list its key raw inputs and who supplies each one."
+   },
+   {
+    "type": "idea",
+    "text": "China built the battery supply chain on purpose, years early.",
+    "meaning": "While Western carmakers hesitated, Chinese policy and subsidies backed miners, refiners and cell makers together. The result is dominance in the middle of the chain: refining and cell production, not just mining.",
+    "apply": "Map one supply chain you cover by stage and mark which country controls each step; the chokepoint is rarely the mine."
+   },
+   {
+    "type": "idea",
+    "text": "CATL turned a small battery maker into a global giant.",
+    "meaning": "Robin Zeng's CATL rose from supplying phone batteries to becoming the world's largest EV battery maker, helped by China's rules favouring local cells. Scale and cost let it win foreign carmakers as customers.",
+    "apply": "Look for the supplier your industry quietly depends on; ask how much pricing power it has over its customers."
+   },
+   {
+    "type": "idea",
+    "text": "Lithium is plentiful; refined lithium is scarce.",
+    "meaning": "The metal sits in Chilean and Argentine salt flats and Australian hard rock, but much Australian ore was shipped to China for processing. Refining capacity, not geology, sets who captures the value.",
+    "apply": "In any commodity thesis, separate resource size from processing capacity, and value each stage on its own margins."
+   },
+   {
+    "type": "idea",
+    "text": "Cobalt's clean-tech promise rests on Congo's mines.",
+    "meaning": "Most of the world's cobalt comes from the Democratic Republic of Congo, including artisanal mines with child labour and unsafe pits. Sanderson shows how hard it is for carmakers to prove clean sourcing.",
+    "apply": "Ask one supplier this week how they trace a critical input back to its origin, and what audit backs that claim."
+   },
+   {
+    "type": "idea",
+    "text": "Chinese firms bought into Congo while the West hesitated.",
+    "meaning": "Chinese companies acquired major Congolese copper-cobalt assets, such as Tenke Fungurume, as Western owners sold. Owning the mine early secured feedstock for Chinese refineries for decades.",
+    "apply": "When a strategic asset is being sold cheaply, note who is buying and why; long-horizon buyers often see what the market misses."
+   },
+   {
+    "type": "idea",
+    "text": "Indonesia used an export ban to capture nickel processing.",
+    "meaning": "By banning raw nickel ore exports, Indonesia pushed buyers to build smelters at home, much of it financed by Chinese firms like Tsingshan. Resource nationalism can move an industry's value chain within a few years.",
+    "apply": "Track policy risk in your commodity exposures: list which producing countries could restrict exports and how prices would react."
+   },
+   {
+    "type": "idea",
+    "text": "Battery metals have a dirty side too.",
+    "meaning": "Nickel processing powered by coal, brine extraction in water-scarce deserts and mining waste all carry real environmental costs. A green product can sit on a far-from-green supply chain.",
+    "apply": "Before citing a company's ESG claims, check the emissions and water use of its upstream suppliers, not just its own operations."
+   },
+   {
+    "type": "idea",
+    "text": "Commodity booms in new metals swing violently.",
+    "meaning": "Lithium and cobalt prices have spiked and crashed as supply raced to catch up with hype about demand. Small, opaque markets amplify every shift, punishing late investors.",
+    "apply": "Stress-test any commodity-linked model at a price well below today's; if the thesis breaks, size the position accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "The West woke up late to minerals security.",
+    "meaning": "Sanderson describes the US and Europe scrambling to fund mines, refineries and gigafactories after realising their dependence. Catching up takes years because permits, skills and capital are slow to assemble.",
+    "apply": "Identify one area where your company or portfolio relies on a single foreign source, and sketch a backup option."
+   },
+   {
+    "type": "idea",
+    "text": "Recycling could become the next mine.",
+    "meaning": "As batteries reach end of life, recovering lithium, nickel and cobalt from old packs offers a domestic source; founders like Tesla's JB Straubel started Redwood Materials for this. Scale is still years away.",
+    "apply": "Look for value in your industry's waste stream: what discarded output could become someone else's raw material?"
+   },
+   {
+    "type": "idea",
+    "text": "Control of materials shapes who wins the energy transition.",
+    "meaning": "The book closes on the idea that the clean-energy shift is also a contest of industrial policy and geopolitics. Countries and firms that secure inputs and processing will capture the profits, not just those who sell the cars.",
+    "apply": "Add a 'materials and supply chain' section to your next investment memo or project plan, with named risks and owners."
+   }
+  ]
  }
 ]
