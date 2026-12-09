@@ -1868,5 +1868,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "The Strategy Paradox"
+ },
+ {
+  "title": "Factfulness",
+  "author": "Hans Rosling",
+  "color": "#3a2a14",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 436,
+  "source": "hourly",
+  "createdAt": 1796788359033,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most people score worse than chimps on basic world facts.",
+    "meaning": "Rosling quizzed thousands of educated people on trends like poverty, vaccination and girls' schooling. Most picked the gloomiest answer and did worse than random guessing, because their picture of the world was outdated and systematically too dark.",
+    "apply": "Before your next big call, write down three facts you assume about the market, then check each against current data."
+   },
+   {
+    "type": "idea",
+    "text": "The gap instinct: stop splitting the world into 'us' and 'them'.",
+    "meaning": "Talk of 'developed' versus 'developing' countries hides that most people now live in the middle. Comparing averages, extremes and gaps creates a false divide that rarely matches the real distribution.",
+    "apply": "When a deck shows two neat groups, ask for the full distribution and see where most of the data actually sits."
+   },
+   {
+    "type": "idea",
+    "text": "Four income levels describe the world better than rich and poor.",
+    "meaning": "Rosling sorts humanity into four levels by daily income, from about $2 to over $32. Most people live on levels 2 and 3, and families on the same level live similarly across countries, so income explains more than geography.",
+    "apply": "Segment your customers or markets by spending level rather than by region, and compare what changes."
+   },
+   {
+    "type": "idea",
+    "text": "The negativity instinct: things can be both bad and better.",
+    "meaning": "Bad news gets reported while slow improvements rarely do, so we feel the world is getting worse. Rosling insists we can hold two thoughts at once: a situation can still be awful and also be steadily improving.",
+    "apply": "In your next review, list one metric that is bad but improving and one that looks fine but is slipping."
+   },
+   {
+    "type": "idea",
+    "text": "The straight line instinct: trends rarely continue forever.",
+    "meaning": "People extend lines on a chart and panic, as with fears about world population. But many curves bend: population growth is slowing as child mortality falls and families shrink, and growth can be S-shaped or humped.",
+    "apply": "Before projecting a growth rate five years out, ask what would make the curve flatten and model that case."
+   },
+   {
+    "type": "idea",
+    "text": "The fear instinct: frightening is not the same as dangerous.",
+    "meaning": "Our attention goes to vivid threats like plane crashes, terrorism and chemicals while bigger, quieter risks get ignored. Rosling asks us to calculate real risk, which is danger multiplied by exposure, before reacting.",
+    "apply": "When a scary headline hits a holding or project, estimate the actual probability and size of loss before acting."
+   },
+   {
+    "type": "idea",
+    "text": "The size instinct: never leave a lonely number alone.",
+    "meaning": "A single figure looks huge or tiny until you compare it to something or divide it per person. Rosling uses the 80/20 rule to find which few items matter most, and rates per capita to compare fairly.",
+    "apply": "Put every big number in your next report beside a benchmark: last year, a peer, or a per-unit rate."
+   },
+   {
+    "type": "idea",
+    "text": "The generalization instinct: question your categories.",
+    "meaning": "Categories help us think, but they mislead when we assume everyone in a group is alike or project one example onto all. Rosling urges looking for differences within groups and similarities across them.",
+    "apply": "Pick one customer or sector label you use often and find two examples inside it that behave very differently."
+   },
+   {
+    "type": "idea",
+    "text": "The destiny instinct: slow change is still change.",
+    "meaning": "People assume countries, religions or cultures are fixed by nature. Rosling shows values and conditions shift steadily, often too slowly to notice year to year but dramatically over a few decades.",
+    "apply": "Revisit an assumption you formed about a company or market more than five years ago and test whether it still holds."
+   },
+   {
+    "type": "idea",
+    "text": "The single perspective instinct: one tool cannot fix everything.",
+    "meaning": "Experts and activists tend to see every problem through their own lens or one big idea. Rosling, a doctor, admits medicine alone did not lift countries; he recommends testing ideas and seeking people who disagree.",
+    "apply": "Ask a colleague from a different function to critique your current plan before you finalize it."
+   },
+   {
+    "type": "idea",
+    "text": "The blame instinct: look for systems, not villains.",
+    "meaning": "When something goes wrong we hunt for a bad guy, and when it goes right we credit a hero. Rosling argues outcomes usually come from many causes and systems, and blaming stops us from understanding them.",
+    "apply": "After the next mistake on your team, map the process that allowed it instead of naming who caused it."
+   },
+   {
+    "type": "idea",
+    "text": "The urgency instinct: take small steps when told 'now or never'.",
+    "meaning": "Pressure to act immediately makes us skip analysis and accept drastic measures. Rosling says real emergencies are rare; insist on data, beware fortune-tellers, and prefer step-by-step action you can evaluate.",
+    "apply": "When someone demands an instant decision, ask for one day and one key piece of data before committing."
+   }
+  ],
+  "id": "factfulness-2026120822"
  }
 ]
