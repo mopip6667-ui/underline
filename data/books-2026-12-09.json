@@ -83,5 +83,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "Built from Scratch"
+ },
+ {
+  "id": "baghdad-2026120901",
+  "author": "Justin Marozzi",
+  "cards": [
+   {
+    "apply": "When you launch something new, ask what its form signals before anyone reads a word. Make the design state the ambition.",
+    "meaning": "In 762 the Abbasid caliph al-Mansur chose a site on the Tigris and laid out a perfectly round walled city. He named it Madinat al-Salam, the City of Peace, a capital meant to announce a new dynasty's power.",
+    "text": "Baghdad was built from scratch as an imperial statement",
+    "type": "idea"
+   },
+   {
+    "apply": "For any asset you're studying this week, write one line on what its location or network position gives it that rivals can't copy.",
+    "meaning": "Marozzi stresses that the site sat where the Tigris and Euphrates run close, linking Persia, Syria and the Gulf. Location fed Baghdad's commerce and wealth for centuries.",
+    "text": "Geography made the city: rivers, trade routes and canals",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate the myth from the record on one company you admire: list three claims about it and check which ones have evidence.",
+    "meaning": "By the late 700s Baghdad was among the largest cities on earth, rich from trade and tribute. Harun's court later became the backdrop for The Thousand and One Nights, blurring history and legend.",
+    "text": "Under Harun al-Rashid, Baghdad became the world's great city",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one key role on your team: if its owner left tomorrow, is there a clear successor? Write the handover plan now.",
+    "meaning": "After Harun died, his sons al-Amin and al-Ma'mun fought for the throne, and Baghdad endured a long siege that ended in 813. Succession, not foreign enemies, was the first great threat.",
+    "text": "Civil war between brothers nearly wrecked the young capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one strong idea from outside your field and translate it into a practical memo for your team.",
+    "meaning": "Under al-Ma'mun and his successors, scholars translated Greek, Persian and Indian works into Arabic and pushed beyond them in mathematics, astronomy and medicine. Cheap paper made the boom possible.",
+    "text": "Ideas were the city's richest export",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at who actually makes the decisions in your organisation versus who holds the title. Build relationships with both.",
+    "meaning": "From the 800s caliphs leaned on Turkish soldiers, briefly moved the court to Samarra, and later became figureheads under Buyid and then Seljuk rulers. The title survived while real authority went elsewhere.",
+    "text": "Power drained away long before the walls fell",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one assumption your plan depends on staying true forever. Note what you would do if it broke suddenly.",
+    "meaning": "Hulagu's army stormed Baghdad, killed the last caliph al-Mustasim and massacred much of the population. Later chroniclers said the Tigris ran black with ink from drowned books, an image that may be legend.",
+    "text": "1258: the Mongols ended the Abbasid caliphate in days",
+    "type": "idea"
+   },
+   {
+    "apply": "Recovery is not guaranteed after a shock. For a struggling holding or project, set a dated test for whether it is truly recovering.",
+    "meaning": "Timur sacked Baghdad again, reportedly raising towers of skulls. For centuries afterwards it was a frontier prize, fought over by Persian and Turkic powers rather than ruling an empire itself.",
+    "text": "Timur returned in 1401 and the city sank further",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a market caught between two big players, map how each one's moves would hit the smaller firms in the middle.",
+    "meaning": "Suleiman the Magnificent took Baghdad in 1534, the Safavids seized it in 1623, and Murad IV won it back in 1638. Each change of hand brought bloodshed for its people.",
+    "text": "A border city traded between Ottomans and Persians",
+    "type": "idea"
+   },
+   {
+    "apply": "Talk this week to someone at work whose background differs from yours, and ask how they see a problem you're both facing.",
+    "meaning": "Marozzi highlights Baghdad's mixed population of Muslims, Christians and Jews. In the early 1900s Jews were a large share of the city before violence in 1941 and mass emigration around 1950–51.",
+    "text": "Baghdad was long a city of many faiths",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a promise of change, look at the track record. Judge one current proposal by what similar ones delivered.",
+    "meaning": "British troops entered in 1917 promising liberation, a monarchy fell in the bloody 1958 revolution, and Saddam Hussein ruled through fear. The 2003 invasion opened a fresh round of chaos.",
+    "text": "Modern rulers repeated old patterns of conquest and terror",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the conditions that made your best year of work possible, and protect one of them deliberately this month.",
+    "meaning": "The title captures Marozzi's theme: the City of Peace has also been a city of blood. Its golden ages came with openness, trade and learning, and its collapses with division and invasion.",
+    "text": "Baghdad's story swings between brilliance and bloodshed",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a1f3a",
+  "createdAt": 1796799169406,
+  "library": "history",
+  "order": 439,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Baghdad: City of Peace, City of Blood"
  }
 ]
