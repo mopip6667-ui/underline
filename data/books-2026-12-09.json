@@ -168,5 +168,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "Baghdad: City of Peace, City of Blood"
+ },
+ {
+  "id": "fordlandia-2026120902",
+  "author": "Greg Grandin",
+  "cards": [
+   {
+    "apply": "List one input your business or a company you cover depends on from a single concentrated supplier.",
+    "meaning": "In 1927–28 Ford took a vast concession on Brazil's Tapajós River to supply tyres and break the British-backed Asian rubber cartel. Grandin shows it was as much a social experiment as a supply-chain bet.",
+    "text": "Ford tried to grow his own rubber in the Amazon.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing an expansion into an adjacent business, ask who on the team has actually run that operation.",
+    "meaning": "Ford owned mines, forests, ships and the River Rouge plant, and assumed the same playbook would conquer tropical agriculture. Rubber growing was a biological problem his engineers had no feel for.",
+    "text": "Vertical integration only works where you understand the craft.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the domain expert your current project is missing and book 30 minutes with them this week.",
+    "meaning": "Managers chose land and planted seedlings with little expert advice, often on poor soil. Rubber trees packed closely in neat rows became an easy target for leaf blight and pests that scattered wild trees escape.",
+    "text": "Nobody asked the botanists early enough.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a portfolio or project plan for hidden concentration: one customer, one tenant, one supplier, one bet.",
+    "meaning": "The wild rubber tree survives in the Amazon by being spread out. Ford's orderly plantations removed that natural diversification, so one disease could sweep through everything.",
+    "text": "Monoculture concentrates risk.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where you impose your own habits on a team or market that never asked for them; pick one to drop.",
+    "meaning": "Fordlandia got clapboard houses, sidewalks, a hospital, golf, square dances and alcohol bans. Grandin argues Ford wanted to remake workers' lives, as his Sociological Department had tried in Detroit.",
+    "text": "Ford exported Michigan, not just a factory.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one colleague whether a process rule you set actually fits how their work gets done.",
+    "meaning": "Workers used to tapping rubber at dawn and resting in the heat were put on fixed shifts set by whistles and clocks. The industrial rhythm that suited Detroit ignored local conditions and fed resentment.",
+    "text": "The time clock fought the climate.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before changing a routine people rely on, explain why and ask what it will cost them.",
+    "meaning": "In 1930 a switch to cafeteria-style service and unfamiliar food helped set off a revolt; workers smashed equipment and managers fled to boats on the river. Small dignity issues carried big grievances.",
+    "text": "Changing the canteen sparked a riot.",
+    "type": "idea"
+   },
+   {
+    "apply": "Go see one operation, site or customer in person instead of relying on the summary report.",
+    "meaning": "Henry Ford never visited Fordlandia. Managers rotated through, sent hopeful reports to Dearborn, and the gap between the plan on paper and the jungle reality kept growing.",
+    "text": "Distance from the founder distorted decisions.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project fails, write down whether the cause was execution or the core assumption before relaunching.",
+    "meaning": "In the mid-1930s Ford opened a second plantation at Belterra with better land and grafted trees. Results improved but never came close to the volumes promised.",
+    "text": "Starting over doesn't fix a flawed premise.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any long-term bet, name the substitute technology that could make it pointless and track its progress.",
+    "meaning": "Synthetic rubber, scaled up during World War II, removed the strategic reason for the venture. Henry Ford II sold the land back to Brazil in 1945 at a heavy loss.",
+    "text": "Technology can make a whole strategy obsolete.",
+    "type": "idea"
+   },
+   {
+    "apply": "Reflect on whether a value you prize at work is one your own strategy is quietly undermining.",
+    "meaning": "Grandin's deeper point: Ford longed for the small-town America that his assembly line and cars were dismantling, and tried to rebuild it in the rainforest.",
+    "text": "Ford built utopias while his factories erased them.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next big decision, list two ways your past success might be misleading you.",
+    "meaning": "Ford's triumph with the Model T convinced him his methods were universal. Fordlandia shows how confidence earned in one arena can blind a leader in another.",
+    "text": "Hubris is most dangerous after huge success.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e3b1a",
+  "createdAt": 1796802772065,
+  "library": "finance",
+  "order": 440,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Fordlandia"
  }
 ]
