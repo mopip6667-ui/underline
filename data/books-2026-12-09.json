@@ -1273,5 +1273,90 @@
     "apply": "List the resources you lack on a key goal, then plan how to win with what you already have."
    }
   ]
+ },
+ {
+  "id": "fools-gold-2026120915",
+  "author": "Gillian Tett",
+  "cards": [
+   {
+    "apply": "Pick one jargon-heavy corner of your work and explain it in plain words to a colleague. Note where you can't.",
+    "meaning": "Gillian Tett trained as a social anthropologist before joining the Financial Times. She reads finance as a culture with its own language, rituals and silos, arguing the crisis grew in corners that outsiders, and even insiders, rarely examined.",
+    "text": "Bankers are a tribe, and tribes have blind spots",
+    "type": "idea"
+   },
+   {
+    "apply": "List the biggest single risk in your portfolio or project and ask: could it be measured, priced or passed on?",
+    "meaning": "In the early 1990s, J.P. Morgan's swaps group, including Peter Hancock, Bill Demchak and Blythe Masters, asked whether default risk could be split from loans and traded like interest-rate risk. The aim was safer banks, not bigger bets.",
+    "text": "A small J.P. Morgan team set out to tame credit risk",
+    "type": "idea"
+   },
+   {
+    "apply": "Book an hour away from email with your team to ask one big question: what would we build if we started today?",
+    "meaning": "Tett describes a weekend gathering of the swaps team in Florida where ideas for credit derivatives were thrashed out. Ambitious young bankers saw a chance to rethink how a bank holds the loans it makes.",
+    "text": "A 1994 offsite in Boca Raton sparked the credit-derivatives idea",
+    "type": "idea"
+   },
+   {
+    "apply": "For a concentrated position you hold, sketch how you could hedge the downside without exiting the relationship or thesis.",
+    "meaning": "When Exxon drew a huge credit line after the Valdez oil spill, J.P. Morgan paid the European Bank for Reconstruction and Development to take on the default risk. The bank kept its client relationship without carrying all the exposure.",
+    "text": "The Exxon deal showed loan risk could be sold off",
+    "type": "idea"
+   },
+   {
+    "apply": "When you read about a structured product, map each tranche: who takes the first loss, and who is paid to wait?",
+    "meaning": "In 1997 the team created BISTRO, a synthetic deal that pooled the credit risk of hundreds of corporate loans and sold it in slices. It freed up regulatory capital, and the template spread across Wall Street.",
+    "text": "BISTRO bundled loan risk into tranches investors could buy",
+    "type": "idea"
+   },
+   {
+    "apply": "Find an assumption in your model labelled 'can't happen'. Stress it anyway and see what breaks.",
+    "meaning": "The safest top tranche paid so little that it was hard to sell. Banks kept it, judging it almost free of risk. That assumption later turned into enormous losses on bank balance sheets.",
+    "text": "The 'super-senior' slice looked riskless, so no one sold it",
+    "type": "idea"
+   },
+   {
+    "apply": "When a rule or covenant changes, ask what behaviour it now rewards, not just what it permits.",
+    "meaning": "Supervisors accepted that credit derivatives reduced risk, which let banks hold less capital against loans. Tett shows how sensible-sounding rules invited banks to engineer their way around them.",
+    "text": "Regulators let models decide how much capital banks needed",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a forecast, check how many past cycles its data covers. Fewer than two? Widen your error bands.",
+    "meaning": "Corporate defaults had decades of history; US subprime mortgages did not. Tett reports that J.P. Morgan's team struggled to model how mortgage defaults would cluster, and largely stayed away from mortgage super-senior risk.",
+    "text": "Mortgages broke the model because the data was thin",
+    "type": "idea"
+   },
+   {
+    "apply": "When you borrow a playbook from a peer, write down the conditions it was built for and check yours match.",
+    "meaning": "Other banks took the J.P. Morgan template and applied it to riskier assets with heavier leverage. The tools spread faster than the understanding of their limits.",
+    "text": "Innovation was copied without its original caution",
+    "type": "idea"
+   },
+   {
+    "apply": "Document the three key risks of a process you own, so the knowledge survives if you or a teammate moves on.",
+    "meaning": "After the Chase merger, much of the original swaps team left for other firms. Tett suggests knowledge of a product's dangers can walk out the door with the people who designed it.",
+    "text": "Mergers scattered the tribe that knew the risks",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask someone from another team to review one of your positions or plans. Fresh eyes catch what a silo misses.",
+    "meaning": "Trading desks, risk managers, executives and regulators each saw only part of the picture. Few people at the top understood the instruments piling up below them.",
+    "text": "Silos let risk hide in plain sight",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one opportunity you've passed on because you couldn't understand the risk. Revisit it in a year.",
+    "meaning": "Because the bank avoided the worst mortgage exposures, it was strong enough in 2008 to take over Bear Stearns and later Washington Mutual. Restraint during the boom became an edge in the bust.",
+    "text": "J.P. Morgan's caution helped it come through 2008 stronger",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f2a12",
+  "createdAt": 1796849563852,
+  "library": "finance",
+  "order": 453,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "Fool's Gold"
  }
 ]
