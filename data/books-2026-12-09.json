@@ -423,5 +423,90 @@
     "apply": "Add a 'materials and supply chain' section to your next investment memo or project plan, with named risks and owners."
    }
   ]
+ },
+ {
+  "id": "musashi-2026120905",
+  "title": "Musashi",
+  "author": "Eiji Yoshikawa",
+  "color": "#3a1a14",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 443,
+  "source": "hourly",
+  "createdAt": 1796813562679,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Losing at Sekigahara is where the real story begins",
+    "meaning": "The novel opens with Takezo, a wild teenager, lying among the dead after the losing side's defeat at Sekigahara in 1600. Yoshikawa makes defeat the starting point: the boy has strength but no direction, and the book is about what he builds from there.",
+    "apply": "Write down your last real setback and one skill it exposed. Pick one small step this week to start building that skill."
+   },
+   {
+    "type": "idea",
+    "text": "Raw talent without discipline makes you a danger",
+    "meaning": "Takezo fights anyone, terrifies his village and becomes a hunted outlaw. Yoshikawa shows that ferocity alone is a liability: strength that nobody, including its owner, can steer ends up hurting everyone around it.",
+    "apply": "Name one strength you overuse, like speed or bluntness. In one meeting this week, deliberately hold it back and notice the result."
+   },
+   {
+    "type": "idea",
+    "text": "The monk Takuan ties him to a tree to save him",
+    "meaning": "Instead of handing Takezo over to be killed, the priest Takuan captures him and leaves him hanging from a cryptomeria tree. It looks cruel, but it is the first real lesson: someone who cares enough to stop you is rarer than someone who flatters you.",
+    "apply": "Ask one blunt colleague or mentor what you most need to hear about your work. Thank them, then act on one point."
+   },
+   {
+    "type": "idea",
+    "text": "Three years locked away with books remakes the man",
+    "meaning": "Takuan arranges for Takezo to be confined in a dark room of Himeji Castle with nothing but books. He emerges with a new name, Miyamoto Musashi. The swordsman's turn begins with study and solitude, not with more fighting.",
+    "apply": "Block one distraction-free hour this week to read deeply in your field, with your phone in another room."
+   },
+   {
+    "type": "idea",
+    "text": "He chooses the lonely road of the warrior-pilgrim",
+    "meaning": "Musashi refuses a comfortable post and wanders Japan to perfect himself through training and duels. Yoshikawa frames the path as self-cultivation: the opponent is a test, but the real target is his own weakness.",
+    "apply": "Set one personal standard for your craft that nobody is grading you on, and hold yourself to it for the week."
+   },
+   {
+    "type": "idea",
+    "text": "Matahachi shows what drifting does to a life",
+    "meaning": "Musashi's childhood friend Matahachi makes the opposite choices: he runs off with a widow, lies about himself and keeps waiting for luck. The two friends start in the same place, and the gap between them grows from small daily decisions.",
+    "apply": "Look at your calendar from last week. Count how many hours went to choices you made versus things that just happened to you."
+   },
+   {
+    "type": "idea",
+    "text": "Grudges consume the person who carries them",
+    "meaning": "Matahachi's mother, Osugi, spends years hunting Musashi over imagined insults to her family's honour. Yoshikawa plays her partly for comedy and partly for pity: her vendetta keeps her from living, until she finally lets it go.",
+    "apply": "Pick one work grudge you still carry. Decide what action, if any, it calls for, then drop the rest."
+   },
+   {
+    "type": "idea",
+    "text": "Love and the sword pull him in opposite directions",
+    "meaning": "Otsu, who freed Takezo from the tree, devotes years to following Musashi, and he keeps pushing her away for the sake of his training. The novel treats this as a real cost rather than a triumph, a reminder that single-minded pursuit sacrifices people too.",
+    "apply": "Ask one person close to you how your work has affected them lately. Listen without defending yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Beating the Yoshioka school takes nerve and cunning",
+    "meaning": "Musashi defeats the heads of the famous Yoshioka sword school in Kyoto, then faces dozens of their men at the spreading pine of Ichijoji. He wins by arriving early, studying the ground and striking their figurehead first, not by sheer strength.",
+    "apply": "Before your next big negotiation or pitch, spend time preparing the setting: who attends, the agenda, and the first move."
+   },
+   {
+    "type": "idea",
+    "text": "A master's skill shows in ordinary things",
+    "meaning": "In one scene Musashi studies a cut peony stem and recognises the hand of a great swordsman in its clean slice. Throughout the book, mastery appears in how someone trims a flower, carves a statue or holds a brush, not only in combat.",
+    "apply": "Pick a routine task you usually rush, like an email or a model, and do it with full attention as a sample of your best work."
+   },
+   {
+    "type": "idea",
+    "text": "Sasaki Kojiro is talent without humility",
+    "meaning": "Kojiro, brilliant and vain, carries a very long sword nicknamed the Drying Pole and is Musashi's great rival. Yoshikawa contrasts them: Kojiro relies on a gift he has always had, while Musashi keeps questioning and refining himself.",
+    "apply": "List one area where early success may have made you stop learning. Find one expert source to challenge your view this week."
+   },
+   {
+    "type": "idea",
+    "text": "At Ganryu Island he wins with a wooden oar",
+    "meaning": "In the final duel Musashi arrives late, carves a long wooden sword from a boat oar to outreach Kojiro's blade, and wins. The novel ends with victory but also with the sense that the pursuit of the Way never really finishes.",
+    "apply": "For your toughest current problem, ask what tool or approach would make the opponent's strength irrelevant, then test it."
+   }
+  ]
  }
 ]
