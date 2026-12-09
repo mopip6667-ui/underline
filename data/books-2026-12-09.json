@@ -1103,5 +1103,90 @@
     "apply": "Spend 30 minutes this week learning how biotech could affect an industry or company you follow."
    }
   ]
+ },
+ {
+  "author": "Barry Schwartz",
+  "cards": [
+   {
+    "apply": "Pick one recurring decision this week, like lunch or a software tool, and cut the menu to three options before choosing.",
+    "meaning": "Schwartz argues that past a certain point, adding choices stops raising wellbeing and starts lowering it. Every extra option adds search effort, doubt and the feeling that something better was missed.",
+    "text": "More options can leave us worse off, not freer.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you present options to a client or boss, test whether a shortlist of two or three gets a faster, firmer decision.",
+    "meaning": "He cites Iyengar and Lepper's tasting booth: shoppers shown 24 jams bought far less often than those shown 6. Later meta-analyses found the effect varies widely and often vanishes, so treat it as a tendency, not a law.",
+    "text": "The jam study made choice overload famous, but it is contested.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down your must-haves before your next purchase or hire, and commit to the first option that clears them all.",
+    "meaning": "Maximizers must examine every option to be sure they chose the best. Satisficers set criteria and stop at the first option that meets them. Schwartz reports maximizers often achieve slightly better outcomes yet feel less satisfied.",
+    "text": "Maximizers chase the best; satisficers settle for good enough.",
+    "type": "idea"
+   },
+   {
+    "apply": "Define what 'good enough' means for a current project deliverable, in writing, so you know when to stop polishing.",
+    "meaning": "A satisficer can have very high standards. The difference is that they stop once those standards are met instead of hunting for an unknowable best. That saves time and protects satisfaction with the choice.",
+    "text": "Satisficing is not lowering your standards.",
+    "type": "idea"
+   },
+   {
+    "apply": "After a decision, stop reviewing the alternatives' best features. Note one reason your choice fits and move on.",
+    "meaning": "Opportunity costs mount as choices multiply. Thinking about the attractive features of rejected options makes the chosen one feel less appealing, even when it was the right call.",
+    "text": "Every option you pass up quietly taxes the one you pick.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big call, write the reasoning you used. If it disappoints later, judge the process, not the outcome.",
+    "meaning": "Schwartz separates anticipated regret, which can freeze us before deciding, from post-decision regret, which sours what we chose. More options mean more ways to imagine we got it wrong, and more self-blame when we do.",
+    "text": "Regret grows with the number of options you had.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before an upgrade purchase, ask how much you will enjoy it six months in, not on day one.",
+    "meaning": "Hedonic adaptation means the thrill of a new car, house or raise wears off. Because we spent so much effort choosing, the fading feels like a let-down, and we blame the choice rather than adaptation.",
+    "text": "Delight fades: we adapt to almost everything.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set expectations explicitly with your team for a deliverable: what success looks like, so a solid result is seen as one.",
+    "meaning": "With abundant choice we expect a perfect fit. Satisfaction depends on outcomes relative to expectations, so the same result feels worse when we expected more. Abundance can raise the bar faster than it raises quality.",
+    "text": "Rising expectations turn good results into disappointments.",
+    "type": "idea"
+   },
+   {
+    "apply": "Benchmark a portfolio or career move against your own goals and plan, not a peer's best quarter.",
+    "meaning": "Social comparison supplies a benchmark when choices are hard to judge, but comparing with people doing better erodes satisfaction. Schwartz notes satisficers are less driven by these comparisons.",
+    "text": "Comparing upward makes us feel poorer, whatever we have.",
+    "type": "idea"
+   },
+   {
+    "apply": "When something goes wrong this week, list the factors outside your control before you assign blame to yourself.",
+    "meaning": "Schwartz links the explosion of choice to rising expectations and self-blame: when everything was available, a bad outcome feels like your fault. He suggests this may contribute to dissatisfaction and depression, while noting it is one factor among many.",
+    "text": "Too much choice and self-blame may feed unhappiness.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one routine choice into a standing rule, like a fixed weekly review slot or a default investment allocation.",
+    "meaning": "Schwartz advises reserving careful deliberation for choices that truly matter and using rules or habits for the rest. Treating decisions as final, rather than reversible, also tends to raise satisfaction with them.",
+    "text": "Choose when to choose; make some decisions once.",
+    "type": "idea"
+   },
+   {
+    "apply": "Each evening this week, write one thing about a recent decision that turned out well.",
+    "meaning": "His closing advice: limit options deliberately, practice gratitude for what goes well, regret less and expect adaptation. Rules and constraints free attention for the decisions that deserve it.",
+    "text": "Constraints and gratitude can be freeing.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3f1f",
+  "createdAt": 1796842352498,
+  "library": "psych",
+  "order": 451,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "The Paradox of Choice",
+  "id": "the-paradox-of-choice-2026120913"
  }
 ]
