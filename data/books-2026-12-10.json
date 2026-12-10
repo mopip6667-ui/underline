@@ -423,5 +423,96 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Pensées"
+ },
+ {
+  "id": "elon-musk-2026121005",
+  "author": "Walter Isaacson",
+  "cards": [
+   {
+    "apply": "Think about which of your strengths grew from a hard stretch. Ask whether it still serves you or has become a reflex you should manage.",
+    "meaning": "Isaacson opens in Pretoria: bullying at school, a brutal wilderness camp and a volatile father, Errol. He argues these scars fed Musk's drive, his comfort with drama and his tendency to treat everything as a fight.",
+    "text": "A harsh childhood forged a huge appetite for risk",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring report or approval step in your workflow. Find the person who asked for it and ask whether it is still needed.",
+    "meaning": "Musk's five-step 'algorithm' starts by doubting every rule. Each requirement must come with the name of a person who owns it, not a department, because rules from smart people are the most dangerous to leave unquestioned.",
+    "text": "The algorithm, step one: question every requirement",
+    "type": "idea"
+   },
+   {
+    "apply": "Before refining a model or deck this week, strip out every tab or slide nobody uses. Add back only what someone misses.",
+    "meaning": "Step two is deletion. Musk says that if you don't end up adding back at least 10% of what you cut, you didn't cut enough. Steps three to five, simplify, speed up, automate, only come after.",
+    "text": "Delete parts and steps before improving them",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you build a macro or template, write one line on why the underlying task must exist at all.",
+    "meaning": "The order matters. Musk admits his biggest mistakes came from automating and speeding up processes that should have been deleted first. Efficiency applied to waste just produces waste faster.",
+    "text": "Never optimise or automate what shouldn't exist",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one cost line in a company you cover. Compare price paid to the underlying input cost and ask who captures the gap.",
+    "meaning": "Musk compares the cost of a finished part with the cost of its raw materials. A high ratio signals poor design or a fat supplier margin, so SpaceX made many parts in-house for a fraction of the quoted price.",
+    "text": "The idiot index exposes hidden waste",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one 'that's just what it costs' assumption in your work. Rebuild it from basic inputs and see if the answer holds.",
+    "meaning": "When rockets looked too expensive to buy, Musk broke them down into materials and found they cost a small share of the sale price. Thinking from first principles, not industry norms, set SpaceX's strategy.",
+    "text": "Reason from physics, not from precedent",
+    "type": "idea"
+   },
+   {
+    "apply": "When you size a position or project, write down what happens if it fails three times. Make sure you can survive to try a fourth.",
+    "meaning": "SpaceX's first three Falcon 1 launches failed and Tesla was nearly out of cash. Musk put his remaining money into both. The fourth launch reached orbit that September and a NASA contract followed in December.",
+    "text": "2008: betting everything on two failing companies",
+    "type": "idea"
+   },
+   {
+    "apply": "Set one deliberately tight deadline on a stalled task this week, and be honest with others about how sure you are of it.",
+    "meaning": "Musk sets deadlines that seem impossible and runs 'surges' to hit them. Isaacson shows it produces startling speed, but also burnout, broken promises and dates that are routinely missed.",
+    "text": "Maniacal urgency as an operating system",
+    "type": "idea"
+   },
+   {
+    "apply": "If a process is failing, go see it in person. Look for where a machine or system was added that a person did better.",
+    "meaning": "During the Model 3 ramp in 2018 Musk slept at the Fremont factory. Over-automation stalled the line; he admitted the mistake publicly and Tesla built an extra assembly line under a tent to catch up.",
+    "text": "Production hell: humans were underrated",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour with the team that executes your work: ops, trading or property management. Note one design change they'd make.",
+    "meaning": "Musk insists engineers sit near manufacturing so design choices meet reality fast. He treats the factory itself, 'the machine that builds the machine', as the real product and the source of advantage.",
+    "text": "Put the designers on the factory floor",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice when stress pushes you toward a snap decision. Sleep on any irreversible call made in that state.",
+    "meaning": "Grimes, his former partner, called his dark, intense moods 'demon mode'. Isaacson shows these moods drive breakthroughs but also impulsive decisions, harsh firings and fights he didn't need.",
+    "text": "'Demon mode' powers him and hurts him",
+    "type": "idea"
+   },
+   {
+    "apply": "Before reusing a winning playbook in a new market or deal, list two ways the new setting differs from the old one.",
+    "meaning": "After buying Twitter for $44 billion in 2022, Musk cut most of its staff and demanded a 'hardcore' culture. Isaacson suggests tactics built for rockets and cars fit less neatly in a social, advertiser-funded business.",
+    "text": "Twitter: the same playbook, a harder arena",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one trait colleagues find hard about you. Decide on one way to keep its upside while softening its cost to others.",
+    "meaning": "Isaacson ends asking whether Musk's recklessness and brilliance can be separated, noting that a more restrained person might not have built SpaceX or Tesla. He leaves the trade-off open.",
+    "text": "Can you keep the drive without the damage?",
+    "type": "idea"
+   }
+  ],
+  "color": "#123c3f",
+  "createdAt": 1796899981950,
+  "library": "finance",
+  "order": 467,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Elon Musk"
  }
 ]
