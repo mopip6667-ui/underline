@@ -1449,5 +1449,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Sway"
+ },
+ {
+  "id": "house-of-cards-2026121017",
+  "title": "House of Cards",
+  "author": "William D. Cohan",
+  "color": "#1a3d2e",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 479,
+  "source": "hourly",
+  "createdAt": 1796943175562,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Wall Street giant died in about ten days",
+    "meaning": "Cohan opens with Bear Stearns' final days in March 2008. Clients and lenders pulled cash so fast that an 85-year-old firm went from reassuring the market to near-bankruptcy within days. Confidence, not accounting, decided its fate.",
+    "apply": "List the three funding sources your firm or portfolio relies on most and ask what happens if one vanishes in a week."
+   },
+   {
+    "type": "idea",
+    "text": "Short-term funding makes long-term assets fragile",
+    "meaning": "Bear financed huge mortgage holdings with overnight repo loans that had to be rolled every day. When lenders stopped rolling, the firm couldn't sell illiquid assets fast enough. A maturity mismatch turns a rumour into a run.",
+    "apply": "For one holding or deal, compare how quickly its funding can be pulled with how quickly its assets can be sold."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage of 30-plus to one leaves no room for error",
+    "meaning": "Bear ran with roughly 35 dollars of assets for every dollar of equity. At that level a small drop in asset values wipes out capital. Cohan shows how leverage that looked efficient in good years became fatal.",
+    "apply": "Compute the leverage of a company you follow and work out what percentage asset decline would erase its equity."
+   },
+   {
+    "type": "idea",
+    "text": "Two hedge funds were the first crack",
+    "meaning": "In June 2007 two Bear Stearns Asset Management funds heavy in subprime securities collapsed. Bear injected money into one, tying its own reputation to the losses. The episode was an early warning the firm and markets underestimated.",
+    "apply": "When a small part of your business fails, ask whether it reveals a risk that runs through the whole operation."
+   },
+   {
+    "type": "idea",
+    "text": "A scrappy outsider culture built the firm",
+    "meaning": "Bear prided itself on hiring hungry traders over polished pedigrees, a culture shaped by Ace Greenberg. That grit made it profitable and independent. Cohan shows the same swagger also bred risk-taking and few checks.",
+    "apply": "Name one strength of your team's culture and write down how that same trait could become a blind spot."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders were away while the firm burned",
+    "meaning": "Cohan details how CEO Jimmy Cayne spent time at bridge tournaments and golf during the 2007 crisis. Whatever the full story, the picture of absent leadership hurt confidence inside and outside the firm. Visibility matters in a crisis.",
+    "apply": "If a problem hits your area this week, decide in advance how and when you'll show up and communicate."
+   },
+   {
+    "type": "idea",
+    "text": "Old grudges came back to haunt Bear",
+    "meaning": "In 1998 Bear refused to join the Fed-organised rescue of Long-Term Capital Management, angering rivals. Cohan suggests that history cost Bear goodwill on the Street when it needed help. Reputation is a balance you draw on later.",
+    "apply": "Think of a peer or partner you've been uncooperative with and find one small way to rebuild goodwill now."
+   },
+   {
+    "type": "idea",
+    "text": "Reassurance can accelerate a panic",
+    "meaning": "Days before the collapse, Bear's leaders said publicly that liquidity was fine. Markets read the denial as a sign of trouble, and withdrawals sped up. In a confidence crisis, words without visible action rarely calm people.",
+    "apply": "When you need to reassure stakeholders, pair the message with one concrete action or number they can verify."
+   },
+   {
+    "type": "idea",
+    "text": "A $2 offer shocked the market",
+    "meaning": "JPMorgan agreed to buy Bear for $2 a share, after trading near $170 in early 2007. Shareholder anger led to a revised deal at $10. The gap shows how fast equity value can evaporate when a firm can't fund itself.",
+    "apply": "Stress-test one stock you own: what would it be worth if the company had to raise capital in a panic?"
+   },
+   {
+    "type": "idea",
+    "text": "The Fed stepped in to avoid a chain reaction",
+    "meaning": "To get the deal done, the New York Fed agreed to finance about $29 billion of Bear's assets. Officials feared Bear's failure would spread through its many trading counterparties. The rescue set a precedent that shaped the 2008 debates.",
+    "apply": "Map who your biggest counterparties are and which of them would be hurt most if you defaulted."
+   },
+   {
+    "type": "idea",
+    "text": "Risk management lost to the profit machine",
+    "meaning": "Mortgage securities had been Bear's big earner, so warnings about them carried little weight. Cohan shows how a firm's biggest profit centre often escapes hard questions. Concentration in what's working is a classic path to ruin.",
+    "apply": "Pick the biggest profit driver in your work and ask a sceptic to argue how it could fail."
+   },
+   {
+    "type": "idea",
+    "text": "Bear was a preview of the wider crisis",
+    "meaning": "Bear's fall in March 2008 foreshadowed Lehman's collapse in September. The same ingredients reappeared: high leverage, short-term funding and opaque mortgage assets. Cohan's account is a case study in how financial firms really die.",
+    "apply": "Read one recent bank's funding disclosures and note any sign of the leverage and funding patterns that sank Bear."
+   }
+  ]
  }
 ]
