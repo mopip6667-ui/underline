@@ -1613,5 +1613,90 @@
     "apply": "Start a simple log of risk forecasts with dates and probabilities, then review hits and misses each quarter."
    }
   ]
+ },
+ {
+  "id": "phaedo-2026120919",
+  "author": "Plato",
+  "cards": [
+   {
+    "apply": "Pick one principle you claim to work by. This week, note one moment when it was costly to keep, and whether you kept it.",
+    "meaning": "Phaedo tells Echecrates how Socrates spent the day of his execution in prison, around 399 BC, debating friends about the soul. The calm is the point: Plato shows a life's philosophy holding up at the moment it is tested most.",
+    "text": "Socrates spends his last day doing what he always did: arguing",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project finally ships, write down which hard stretch made the relief possible. Use it to frame the next hard stretch.",
+    "meaning": "Freed from his chains, Socrates rubs his leg and notices that relief only exists because of the ache before it. The two, he says, are joined at the head. It sets up the dialogue's later argument that opposites come from opposites.",
+    "text": "How singular is the thing called pleasure, and how curiously related to pain.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before a big decision, spend ten minutes away from screens and ask what you would choose if status and comfort didn't count.",
+    "meaning": "Socrates argues that philosophy trains the mind to step back from bodily wants and see clearly. Death, as he sees it, completes that separation, so a real philosopher should not fear it. Plato's claim is about attention as much as mortality.",
+    "text": "The true philosophers, Simmias, are always occupied in the practice of dying.",
+    "type": "quote"
+   },
+   {
+    "apply": "Find the one recurring want (snacking, scrolling, shopping) that eats your best hour. Block it for that hour every day this week.",
+    "meaning": "Socrates says the body fills us with loves, lusts, fears and fancies, and that wars are fought for money spent serving it. Whatever you make of his dualism, his complaint about distraction stealing time from real thought sounds strikingly modern.",
+    "text": "Bodily cravings crowd out clear thinking",
+    "type": "idea"
+   },
+   {
+    "apply": "When an argument seems airtight, test whether its key analogy actually holds. Write down where it might break.",
+    "meaning": "The first argument: the greater comes from the less, waking from sleep, so the living must come from the dead and back again. Otherwise everything would end up dead. Modern readers find the step weak, and Plato lets the characters keep pressing.",
+    "text": "All change runs between opposites, so life and death cycle",
+    "type": "idea"
+   },
+   {
+    "apply": "When training someone, ask questions that draw out what they already sense before you explain. Note what they reach on their own.",
+    "meaning": "Socrates notes we judge two sticks 'nearly equal' by an idea of perfect equality no stick has. So, he reasons, we knew Equality before birth and recall it. It is Plato's theory of Forms and of innate knowledge in compact form.",
+    "text": "Those who are said to learn only remember, and learning is simply recollection.",
+    "type": "quote"
+   },
+   {
+    "apply": "Separate the parts of your work that change monthly from those that last a career. Put one hour this week into the lasting part.",
+    "meaning": "The affinity argument sorts things into the visible and changing and the invisible and constant. The soul, which grasps unchanging truths, belongs with the second kind, so it is likely to last. It is a probable case, not a proof, and Socrates admits gaps remain.",
+    "text": "The soul resembles the unseen and unchanging, the body the visible",
+    "type": "idea"
+   },
+   {
+    "apply": "Share a plan with the colleague most likely to attack it. Thank them for the strongest objection and log it.",
+    "meaning": "Simmias says the soul may be like a lyre's harmony, which dies with the instrument. Cebes says it may outlast many bodies yet still wear out, like a weaver who dies after his last cloak. The room falls into gloom, and Socrates treats the objections as gifts.",
+    "text": "Simmias and Cebes push back hard, and Socrates welcomes it",
+    "type": "idea"
+   },
+   {
+    "apply": "When a model or forecast fails you, fix your method rather than dropping analysis altogether. Write one change you'll make.",
+    "meaning": "After the objections land, Socrates warns of the worst danger: being let down by a few bad arguments and deciding reasoning itself is worthless. Just as trusting people naively breeds cynicism, he says the fault lies in our lack of skill, not in argument.",
+    "text": "There are misanthropists or haters of men, there are also misologists or haters of ideas.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next review, ask the team to challenge your idea on its merits and not to defer to your seniority.",
+    "meaning": "Facing death, Socrates asks his friends not to agree out of affection. If he is wrong, they should fight him hard, so he doesn't, like a bee, leave his sting in them before he dies. Loyalty to the argument, not the person.",
+    "text": "I would ask you to be thinking of the truth and not of Socrates.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next post-mortem, ask why the decision was made, not only what mechanically happened. Record the reason.",
+    "meaning": "He recalls being thrilled that Anaxagoras made Mind the cause of all, then let down when Anaxagoras explained only with air and water. Saying bones and sinews explain why he sits in prison misses the real cause: he chose to stay. He then turns to his 'second best' method, the Forms.",
+    "text": "Socrates wanted causes that explain why things are best",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one bet on your own growth whose payoff is uncertain but worthwhile. Take the first step on it this week.",
+    "meaning": "Socrates ends with a myth of the earth and the soul's journey, but says a sensible man won't insist the details are exactly true. The belief is a worthy risk to take, he argues, so we should pursue virtue and wisdom now. Then he drinks the hemlock calmly.",
+    "text": "Fair is the prize, and the hope great!",
+    "type": "quote"
+   }
+  ],
+  "color": "#3a2440",
+  "createdAt": 1796864029582,
+  "library": "mind",
+  "order": 457,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Phaedo"
  }
 ]

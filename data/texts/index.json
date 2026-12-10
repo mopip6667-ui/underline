@@ -31,7 +31,8 @@
   "candide-2026120704": "candide.json",
   "on-the-happy-life-2026120713": "happy-life.json",
   "gorgias-2026120715": "gorgias.json",
-  "on-liberty-2026120804": "on-liberty.json"
+  "on-liberty-2026120804": "on-liberty.json",
+  "phaedo-2026120919": "phaedo.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -70,7 +71,8 @@
   "candide": "candide.json",
   "onthehappylife": "happy-life.json",
   "gorgias": "gorgias.json",
-  "onliberty": "on-liberty.json"
+  "onliberty": "on-liberty.json",
+  "phaedo": "phaedo.json"
  },
  "meta": {
   "apology.json": {
@@ -252,6 +254,11 @@
    "title": "On Liberty",
    "author": "John Stuart Mill",
    "chapters": 8
+  },
+  "phaedo.json": {
+   "title": "Phaedo",
+   "author": "Plato",
+   "chapters": 10
   }
  }
 }
