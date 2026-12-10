@@ -1364,5 +1364,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "sway-2026121016",
+  "author": "Ori Brafman & Rom Brafman",
+  "cards": [
+   {
+    "apply": "Pick one big decision on your plate this week and list the forces besides the facts that are pulling you toward an answer.",
+    "meaning": "The Brafmans argue that smart, experienced people are pushed into irrational choices by predictable psychological undercurrents. The danger is that these forces feel like sound judgment from the inside, so we rarely notice them working.",
+    "text": "Hidden forces quietly hijack even expert decisions",
+    "type": "idea"
+   },
+   {
+    "apply": "When you feel pressure to 'just get it done', pause and ask what you are trying not to lose. Then check whether that loss really justifies the risk.",
+    "meaning": "At Tenerife in 1977, KLM's veteran captain Jacob van Zanten began his takeoff without clearance, causing the deadliest accident in aviation history. The authors argue that fear of losing more time, under duty-hour limits and worsening weather, overrode his judgment.",
+    "text": "A safety chief's rushed takeoff shows loss aversion at work",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one losing position or failing project. Ask whether you would start it today; if not, plan an exit instead of waiting to break even.",
+    "meaning": "Drawing on Kahneman and Tversky, the book shows that the pain of a loss outweighs the pleasure of a same-sized gain. That asymmetry makes people cling to bad bets, overpay to avoid small risks and refuse to cut their losses.",
+    "text": "We feel losses far more sharply than equal gains",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a clear kill criterion for one current project now, before you are more invested, and write it down where your team can see it.",
+    "meaning": "The more we have invested in a plan, the harder it becomes to abandon it, even as evidence piles up against it. The authors show leaders throwing good money after bad simply because walking away would admit a loss.",
+    "text": "Commitment makes us double down on a failing course",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next valuation or vendor choice, strip out the brand and price and compare the raw specs or numbers first.",
+    "meaning": "Value attribution means we judge people and things by their perceived value rather than their objective qualities. A price tag, a brand or a setting can make the same item feel premium or worthless.",
+    "text": "The label on something changes what we think it's worth",
+    "type": "idea"
+   },
+   {
+    "apply": "Look again at one idea from a junior colleague you may have dismissed because of who said it or where it came from.",
+    "meaning": "In a Washington Post experiment, violinist Joshua Bell played in a Washington metro station and few commuters stopped. Out of context, without a concert hall and ticket price, world-class playing went largely unrecognised.",
+    "text": "A virtuoso in the subway was largely ignored",
+    "type": "idea"
+   },
+   {
+    "apply": "Before finalising a judgment on a hire, deal or analyst call, write down one piece of evidence that would prove your first impression wrong.",
+    "meaning": "Diagnosis bias is our tendency to label people and situations early and then ignore evidence that contradicts the label. Once we have decided what something is, we filter everything new through that first call.",
+    "text": "First impressions become labels we struggle to shake",
+    "type": "idea"
+   },
+   {
+    "apply": "Be careful how you introduce people before meetings. Offer facts about their work rather than personality labels that colour how they're heard.",
+    "meaning": "In a classic study, students told a guest lecturer was 'rather cold' rated him far less favourably than those told he was 'very warm', though all saw the same lecture. A single descriptor shaped the whole experience.",
+    "text": "One word, 'cold' or 'warm', changed how students saw a teacher",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding a bonus or fee to get help, consider whether people would do it out of pride or duty. Recognition may work better than money.",
+    "meaning": "When Swiss villagers were asked to accept a nuclear waste site, about half agreed out of civic duty. Offering cash compensation cut support to roughly a quarter, because money turned a civic act into a transaction.",
+    "text": "Paying people can crowd out their willingness to help",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next negotiation or pay discussion, explain how you arrived at your offer. A transparent rationale often matters more than the number.",
+    "meaning": "In the ultimatum game, people routinely reject free money when the split feels unfair, punishing the other side at their own cost. Perceived fairness drives behaviour as powerfully as self-interest.",
+    "text": "We'll walk away from gains that feel unfair",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team decision, assign someone to argue the opposite case, or be that voice yourself before the group settles.",
+    "meaning": "Building on Solomon Asch's conformity experiments, the authors show that people go along with an obviously wrong majority, but one dissenting voice frees others to speak. Groups need someone willing to break the spell.",
+    "text": "A single dissenter breaks the pull of the group",
+    "type": "idea"
+   },
+   {
+    "apply": "Tell one team member specifically what strengths you see in them and what you expect they can achieve this quarter.",
+    "meaning": "The Pygmalion effect describes how others' expectations become self-fulfilling: students and trainees labelled as high-potential tended to outperform. How we see people changes how we treat them, and they rise or sink to match.",
+    "text": "Expectations we set for people shape how they perform",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3a4a",
+  "createdAt": 1796939565641,
+  "library": "psych",
+  "order": 478,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Sway"
  }
 ]
