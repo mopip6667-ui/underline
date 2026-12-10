@@ -1868,5 +1868,90 @@
    }
   ],
   "id": "the-art-of-action-2026120921"
+ },
+ {
+  "id": "super-thinking-2026120922",
+  "title": "Super Thinking",
+  "author": "Gabriel Weinberg & Lauren McCann",
+  "color": "#4a2a10",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 460,
+  "source": "hourly",
+  "createdAt": 1796874766182,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Collect mental models to be wrong less often",
+    "meaning": "Weinberg and McCann borrow Charlie Munger's idea of a latticework of mental models: reusable concepts from many fields. The goal isn't being right every time but making fewer avoidable errors.",
+    "apply": "Pick one recurring decision at work and list three models from different fields that could apply to it."
+   },
+   {
+    "type": "idea",
+    "text": "Argue from first principles, not by analogy",
+    "meaning": "Strip a problem down to what you know is true, then rebuild. Reasoning by analogy copies others' assumptions, including their mistakes and outdated constraints.",
+    "apply": "Take one 'that's how it's always done' process and write down which parts are facts and which are habits."
+   },
+   {
+    "type": "idea",
+    "text": "Use inversion: ask what would guarantee failure",
+    "meaning": "Instead of only asking how to succeed, flip the problem and ask what would make things go badly. Avoiding the obvious ways to fail is often easier than finding brilliance.",
+    "apply": "Before your next project kickoff, list five ways it could fail and add one safeguard for each."
+   },
+   {
+    "type": "idea",
+    "text": "Assume the most respectful interpretation first",
+    "meaning": "Hanlon's razor says don't attribute to malice what is adequately explained by carelessness. The authors pair it with the fundamental attribution error: we blame character when context explains more.",
+    "apply": "Next time a colleague drops the ball, ask what got in their way before deciding why they did it."
+   },
+   {
+    "type": "idea",
+    "text": "When a measure becomes a target, it stops working",
+    "meaning": "Goodhart's law: people optimise the number rather than the goal behind it. The authors link it to perverse incentives like the cobra effect, where a bounty on cobras reportedly led people to breed them.",
+    "apply": "Review one KPI you own and ask how someone could hit it while making the business worse."
+   },
+   {
+    "type": "idea",
+    "text": "Short-term fixes pile up as technical debt",
+    "meaning": "Quick shortcuts save time today but accrue interest later, in code or anywhere else. The authors extend the idea to any area where deferred maintenance compounds into bigger costs.",
+    "apply": "List the top three shortcuts your team is living with and schedule time to repay the costliest one."
+   },
+   {
+    "type": "idea",
+    "text": "Every yes has an opportunity cost",
+    "meaning": "Time and money spent on one thing can't go to the next best alternative. Weighing options against that alternative, not against doing nothing, sharpens decisions.",
+    "apply": "For your next meeting request, ask what you'd do with that hour instead before you accept."
+   },
+   {
+    "type": "idea",
+    "text": "Find leverage: small inputs, outsized outputs",
+    "meaning": "The Pareto principle suggests a minority of activities drive most results. The authors urge hunting for high-leverage work and watching for diminishing returns once you've captured the easy gains.",
+    "apply": "Rank this week's tasks by expected impact per hour and push the bottom fifth to later or delegate it."
+   },
+   {
+    "type": "idea",
+    "text": "Use forcing functions to beat inertia",
+    "meaning": "Organisations and people resist change, borrowing the physics idea of inertia. A forcing function, like a deadline or a recurring review, creates the activation energy needed to get moving.",
+    "apply": "Put a fixed date on one decision you've been postponing and tell someone who will hold you to it."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation isn't causation; check for confounders",
+    "meaning": "Anecdotes and correlations mislead when a hidden third factor drives both. The authors explain why randomised experiments and base rates matter before trusting a striking result.",
+    "apply": "When a dashboard trend looks causal, name one confounding factor that could explain it before you act."
+   },
+   {
+    "type": "idea",
+    "text": "Map unknowns and run scenarios before deciding",
+    "meaning": "Expected value, decision trees and scenario analysis turn vague choices into structured ones. They also warn about black swans: rare, high-impact events models tend to miss.",
+    "apply": "For a pending investment or hire, sketch best, base and worst cases with rough probabilities for each."
+   },
+   {
+    "type": "idea",
+    "text": "Be right and contrarian to win markets",
+    "meaning": "Big wins come from bets most people think are wrong but turn out right. Combined with product/market fit and a defensible moat, that's how the authors frame lasting market power.",
+    "apply": "Write one belief about your industry most peers would disagree with, and the evidence that would prove you right."
+   }
+  ]
  }
 ]
