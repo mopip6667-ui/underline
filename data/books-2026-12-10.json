@@ -83,5 +83,90 @@
     "apply": "Treat your plans as bets on a branching path. Write two alternative scenarios for your next big decision."
    }
   ]
+ },
+ {
+  "id": "the-house-of-gucci-2026121001",
+  "title": "The House of Gucci",
+  "author": "Sara Gay Forden",
+  "color": "#3d2a12",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 463,
+  "source": "hourly",
+  "createdAt": 1796885518459,
+  "cards": [
+   {
+    "apply": "Spend an hour this week watching how your best customers actually use a product, not what surveys say. Note one detail competitors ignore.",
+    "meaning": "Guccio Gucci worked at London's Savoy Hotel and studied the luggage of wealthy guests. Back in Florence he opened a leather shop in 1921, selling craftsmanship plus an aura of aristocratic travel.",
+    "text": "A luxury empire began with a porter's eye at the Savoy",
+    "type": "idea"
+   },
+   {
+    "apply": "For any family-controlled company you follow, map who owns what and who decides. Flag succession and voting rules as a core risk.",
+    "meaning": "Guccio's sons Aldo and Rodolfo grew the shop into a global name, but ownership was split across branches of the family. Each generation inherited both shares and grudges, and governance never caught up with the size of the business.",
+    "text": "Family brands win on craft, then fight over control",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask which market could be ten times your current one. Write the one move that would test it cheaply this quarter.",
+    "meaning": "Aldo opened New York in 1953 and saw that the US could be Gucci's biggest market. Celebrity customers and the double-G logo made the brand a status symbol, shifting value from the bag to the name.",
+    "text": "Aldo's American push turned a workshop into a global icon",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a brand, check licensing and discount-channel revenue trends. Growth that erodes pricing power is a warning, not a win.",
+    "meaning": "Through the 1970s and 1980s Gucci's logo appeared on a sprawl of licensed and lower-priced goods. Short-term income rose, but exclusivity, the asset that justified premium prices, was steadily diluted.",
+    "text": "Overlicensing quietly cheapened the name",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat unresolved internal conflict as a business risk. Raise one simmering disagreement on your team directly this week before it spreads.",
+    "meaning": "Aldo's son Paolo battled his father and relatives, and evidence surfaced in the disputes fed a US tax case. In 1986 Aldo, then in his eighties, was sentenced to prison for tax evasion, a public blow to the brand.",
+    "text": "Feuds spilled into courts, tax cases and the press",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair every vision with numbers: cost, timeline, and the metric that proves it is working. Present both together at your next pitch.",
+    "meaning": "Rodolfo's son Maurizio consolidated power with outside backing from Investcorp. He had a vision of restoring Gucci's elegance but spent heavily while sales and margins suffered, straining his partners.",
+    "text": "Maurizio won control but lacked a business plan",
+    "type": "idea"
+   },
+   {
+    "apply": "In any deal you study, ask what control rights the financial sponsor holds and when it can force an exit.",
+    "meaning": "Investcorp bought out the other family shareholders and, in 1993, Maurizio's own stake. For the first time since 1921 no Gucci ran Gucci, and professional managers took charge.",
+    "text": "Outside capital ended the family's era",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the missing half on your team: if you have ideas without execution, or execution without taste, recruit the opposite profile.",
+    "meaning": "Lawyer Domenico De Sole cut licences, reined in distribution and rebuilt operations. Designer Tom Ford, creative director from 1994, made Gucci sexy and modern again. The pairing of operator and creative drove a dramatic turnaround.",
+    "text": "De Sole fixed the business; Tom Ford fixed the desire",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a consumer company, link the multiple to brand health signals like full-price sell-through and pricing power.",
+    "meaning": "The turnaround let Investcorp take Gucci public in 1995 in New York and Amsterdam, realising a large gain. Restored brand heat translated directly into valuation.",
+    "text": "A stronger brand unlocked public markets",
+    "type": "idea"
+   },
+   {
+    "apply": "Remember that incentives and emotions drive behaviour in negotiations. Before your next tough discussion, list what the other side fears losing.",
+    "meaning": "Maurizio was shot outside his Milan office in 1995. His former wife Patrizia Reggiani was convicted in 1998 of arranging the killing. Forden shows how money, status and resentment poisoned the family.",
+    "text": "Personal betrayal ended in murder",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the defence provisions in the proxy of a company you cover. Know which tools management could use against a hostile bid.",
+    "meaning": "In 1999 Bernard Arnault's LVMH built a large stake. Gucci issued new shares to an employee trust and then to François Pinault's PPR, diluting LVMH and bringing in a friendly owner. Courts and investors debated the tactic for years.",
+    "text": "Gucci's defence against LVMH became a takeover classic",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate the asset from the people in your analysis. Ask whether the business would be worth more under a different owner.",
+    "meaning": "Forden's lesson is that the Gucci name survived and thrived only after the family lost it. Durable value lay in the brand and its craft, not in any owner, once disciplined management and design took over.",
+    "text": "Brands outlive the families that build them",
+    "type": "idea"
+   }
+  ]
  }
 ]
