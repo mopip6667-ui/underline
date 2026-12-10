@@ -599,5 +599,90 @@
     "apply": "Lead your next feedback conversation by stating what you want the other person to succeed at, then name the gap."
    }
   ]
+ },
+ {
+  "id": "eisenhower-in-war-and-peace-2026121007",
+  "title": "Eisenhower in War and Peace",
+  "author": "Jean Edward Smith",
+  "color": "#4a2a38",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 469,
+  "source": "hourly",
+  "createdAt": 1796907179921,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Kansas boy who never expected to command anything",
+    "meaning": "Smith traces Eisenhower from modest Abilene roots through West Point's class of 1915, where he was an average cadet. He missed combat in WWI, a disappointment that fed his relentless focus on preparation.",
+    "apply": "List one setback in your career that redirected you. Ask what skill it forced you to build, and use that skill deliberately this week."
+   },
+   {
+    "type": "idea",
+    "text": "Find the mentor who will make you study",
+    "meaning": "In Panama, General Fox Conner had Eisenhower read military history and debate it nightly. Ike later called Conner the greatest influence on his life; the tutoring set up his top finish at Command and General Staff School.",
+    "apply": "Pick one senior person you respect and ask them for a reading list. Read the first book and send them three questions about it."
+   },
+   {
+    "type": "idea",
+    "text": "Years as a staff officer were his real training",
+    "meaning": "Ike spent long years under MacArthur and in staff roles, mastering logistics, budgets and difficult bosses. Smith shows that this unglamorous work, not battlefield heroics, prepared him to run a coalition war.",
+    "apply": "Volunteer for one behind-the-scenes task most people avoid, like a budget or process map. Learn how the machine really works."
+   },
+   {
+    "type": "idea",
+    "text": "Marshall picked him for clear answers under pressure",
+    "meaning": "Days after Pearl Harbor, George Marshall asked Eisenhower for a Pacific strategy. Ike returned within hours with a concise, decisive plan. That clarity earned Marshall's trust and a rapid rise to command in Europe.",
+    "apply": "When your boss asks for a view this week, give a one-page answer with a clear recommendation first, then the reasoning."
+   },
+   {
+    "type": "idea",
+    "text": "Kasserine taught him to fire and fix fast",
+    "meaning": "In North Africa, American forces were badly beaten at Kasserine Pass in 1943. Eisenhower absorbed the lesson, replaced the failing corps commander with Patton, and tightened training and command.",
+    "apply": "Review one project that is underperforming. Name the root cause plainly and make one personnel or process change within the week."
+   },
+   {
+    "type": "idea",
+    "text": "Coalition command is managing egos, not just armies",
+    "meaning": "As Supreme Commander, Ike held together prickly allies like Montgomery, Patton, Churchill and de Gaulle. Smith argues his real genius was making a fractious alliance pull in one direction.",
+    "apply": "Before your next cross-team meeting, write down what each stakeholder needs to win. Frame your proposal around shared goals."
+   },
+   {
+    "type": "idea",
+    "text": "He made the D-Day call on a weather gap",
+    "meaning": "With storms over the Channel, Eisenhower weighed a forecast of a brief break and on June 5, 1944, ordered the invasion for the next day. The decision rested on him alone, made with incomplete information.",
+    "apply": "For one pending decision, set a deadline. Gather what you can by then, decide, and stop waiting for certainty that will not come."
+   },
+   {
+    "type": "idea",
+    "text": "He wrote the failure note before the landing",
+    "meaning": "Ike drafted a short statement accepting full blame if the Normandy landings failed. Smith uses it to show his character: owning the outcome in advance, with no plan to shift responsibility onto others.",
+    "apply": "Before launching your next initiative, write one sentence stating what you will own if it fails. Share the risks openly with your team."
+   },
+   {
+    "type": "idea",
+    "text": "The broad front strategy traded flash for safety",
+    "meaning": "Eisenhower advanced across a wide front rather than backing one narrow thrust, frustrating Montgomery and Patton. Smith defends it as the steady approach that kept supply lines and the alliance intact.",
+    "apply": "When choosing between a bold bet and a steadier path, write what each does to your downside. Pick the one you can survive being wrong on."
+   },
+   {
+    "type": "idea",
+    "text": "A hidden-hand president who looked passive but wasn't",
+    "meaning": "Critics thought Ike a golf-playing caretaker. Smith shows a deliberate leader who ended the Korean War, avoided new wars, and worked through others while keeping his own fingerprints faint.",
+    "apply": "Try leading one effort this week by framing the problem and letting a colleague own the visible solution. Track whether it moves faster."
+   },
+   {
+    "type": "idea",
+    "text": "He built roads and enforced the law at Little Rock",
+    "meaning": "Ike signed the 1956 act creating the Interstate Highway System and in 1957 sent federal troops to protect Black students integrating Little Rock Central High. Smith notes he was cautious on civil rights but acted when defied.",
+    "apply": "Identify one long-term investment your team keeps deferring. Draft the case for it with its cost and payoff, and put it on the agenda."
+   },
+   {
+    "type": "quote",
+    "text": "The potential for the disastrous rise of misplaced power exists and will persist.",
+    "meaning": "From his 1961 farewell address warning about the military-industrial complex. A five-star general cautioning against defense interests capturing policy gave the warning unusual weight.",
+    "apply": "Ask who benefits from the biggest spending line you oversee. Check whether the decision is driven by value or by whoever lobbies hardest."
+   }
+  ]
  }
 ]
