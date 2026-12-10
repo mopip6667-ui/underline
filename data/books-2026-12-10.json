@@ -1279,5 +1279,90 @@
     "apply": "Write down which assumptions in your plan depend on global supply chains staying open, and note one hedge for each."
    }
   ]
+ },
+ {
+  "id": "american-prometheus-2026121015",
+  "title": "American Prometheus",
+  "author": "Kai Bird & Martin J. Sherwin",
+  "color": "#4a1f12",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 477,
+  "source": "hourly",
+  "createdAt": 1796935970828,
+  "cards": [
+   {
+    "apply": "Notice where a struggling colleague might thrive in a different setting. Suggest one change of environment rather than judging them on their worst fit.",
+    "meaning": "Raised in a wealthy New York family and schooled in Ethical Culture ideals, Oppenheimer was gifted but socially awkward. A rocky stretch at Cambridge nearly broke him before he found his footing in theoretical physics at Göttingen.",
+    "text": "A brilliant, restless boy who struggled to find his place",
+    "type": "idea"
+   },
+   {
+    "apply": "Share what you know generously this week: run one short teach-in on a topic you've mastered. Building others' skill compounds your own influence.",
+    "meaning": "Teaching at Berkeley and Caltech in the 1930s, Oppenheimer drew a devoted circle of students. He turned the US from a physics backwater into a world centre, largely through charisma and breadth of curiosity.",
+    "text": "He built America's theoretical physics school from scratch",
+    "type": "idea"
+   },
+   {
+    "apply": "Assume today's associations and messages may be reread years from now in a different climate. Write emails you'd be comfortable seeing quoted.",
+    "meaning": "Like many intellectuals of the Depression, he gave money to left-wing causes and had friends, relatives and a lover tied to the Communist Party. The authors argue he never joined, but those links became ammunition a decade later.",
+    "text": "1930s politics left a trail that later haunted him",
+    "type": "idea"
+   },
+   {
+    "apply": "When hiring or staffing, weigh demonstrated range and judgement, not just credentials. Ask what problem the person can see whole that others can't.",
+    "meaning": "General Leslie Groves picked Oppenheimer despite his lack of a Nobel Prize, management experience or clean security file. Groves bet on his speed of mind and ability to grasp every part of the project.",
+    "text": "An unlikely choice to lead Los Alamos",
+    "type": "idea"
+   },
+   {
+    "apply": "Hold one cross-team session where people bring their stuck problems. Fresh eyes from adjacent groups often unlock what a single team can't.",
+    "meaning": "Against Groves's instinct for strict compartmentalisation, Oppenheimer pushed for weekly colloquia where scientists shared problems freely. The authors credit this openness with solving hard design problems, like implosion, in time.",
+    "text": "Open discussion across silos sped up the bomb",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one area you've avoided because it 'isn't your thing'. Spend an hour this week learning its details; competence there may surprise you.",
+    "meaning": "Colleagues were stunned at how Oppenheimer mastered logistics, people and detail. He knew nearly everyone's work and could summarise any debate, earning near-universal loyalty at the lab.",
+    "text": "Running the lab transformed the dreamy theorist into a manager",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching anything big, pause to name its worst plausible consequence. Write it down and decide what you'll do if it happens.",
+    "meaning": "Oppenheimer later said this line from the Bhagavad Gita came to mind at the Trinity test in July 1945. He recalled it in a 1965 television interview, so it is his memory of the moment rather than words spoken on the spot.",
+    "text": "\"Now I am become Death, the destroyer of worlds.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "If you have doubts about a project's direction, voice them early and through the right channels. Late regret carries far less weight than timely dissent.",
+    "meaning": "After Hiroshima and Nagasaki he became a national hero, yet told President Truman he felt he had blood on his hands. Truman was reportedly disgusted and dismissed him as a 'cry-baby scientist'.",
+    "text": "Success brought fame, then a crisis of conscience",
+    "type": "idea"
+   },
+   {
+    "apply": "When competitors face a shared risk, explore whether a common standard or rule would protect everyone better than racing each other.",
+    "meaning": "Oppenheimer helped shape the Acheson-Lilienthal Report, which proposed placing atomic energy under an international authority. He hoped openness could prevent an arms race, but Cold War suspicion sank the plan.",
+    "text": "He argued for international control of atomic energy",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who loses if your recommendation wins. Take time to understand their concerns before the decision, not after.",
+    "meaning": "As chair of the AEC's General Advisory Committee, he advised against a crash programme for the 'Super'. Edward Teller and AEC chairman Lewis Strauss came to see him as an obstacle, and Strauss nursed a lasting grudge.",
+    "text": "Opposing the hydrogen bomb made him powerful enemies",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep careful records of key decisions and your reasons. If your judgement is ever questioned, a clear paper trail is your best defence.",
+    "meaning": "Strauss orchestrated an AEC hearing that used illegal FBI wiretaps and old associations to revoke Oppenheimer's clearance. The authors call it a show trial meant to silence a critic of nuclear policy.",
+    "text": "The 1954 security hearing was a political execution",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your team punishes people who raise inconvenient truths. Thank someone publicly this week for a dissent that improved a decision.",
+    "meaning": "Like the Titan punished for giving fire to humans, Oppenheimer was honoured then humiliated. The book won the 2006 Pulitzer Prize and argues his fall showed how McCarthy-era fear narrowed debate about nuclear weapons.",
+    "text": "The American Prometheus paid for the fire he brought",
+    "type": "idea"
+   }
+  ]
  }
 ]
