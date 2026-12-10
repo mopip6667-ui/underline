@@ -939,5 +939,90 @@
     "apply": "Share one internal tool or template with peers. Your edge is the next thing you build, not the last."
    }
   ]
+ },
+ {
+  "id": "al-razi-rhazes-2026121011",
+  "author": "Life and work",
+  "cards": [
+   {
+    "apply": "This week, before acting on a report or model, go see the underlying thing yourself: the site, the customer, the raw data.",
+    "meaning": "Al-Razi (c. 854–925), born in Rayy near modern Tehran, ran hospitals in Rayy and Baghdad. He built his reputation on bedside observation, recording what he actually saw in patients rather than repeating authorities.",
+    "text": "Start with the patient in front of you, not the textbook.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one open decision and design a cheap test that lets the evidence choose for you before you commit.",
+    "meaning": "A famous story says he picked the site for a Baghdad hospital by hanging meat around the city and choosing where it spoiled slowest. Historians treat the tale as possibly legendary, but it captures his habit of letting evidence decide.",
+    "text": "Choose the site by testing, not by guessing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for two things your team treats as one, like two customer types or two kinds of risk, and write down how they differ.",
+    "meaning": "His treatise on smallpox and measles is the earliest known clear clinical account separating the two. He described how each begins and progresses, so physicians could recognise them and give a sounder prognosis.",
+    "text": "Tell apart two diseases everyone lumps together.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a running log of decisions and outcomes in your work. Review it monthly for patterns you would otherwise forget.",
+    "meaning": "His enormous clinical notebook, al-Hawi (Latin: Continens), gathered his reading and case notes. Students compiled it after his death, and it was translated into Latin in 1279, influencing European medicine for centuries.",
+    "text": "Log every case, and let the log become a library.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one 'industry truth' you rely on. Write down the evidence for and against it, and test the weakest assumption.",
+    "meaning": "In Doubts about Galen, he praised the great Greek physician yet listed points where Galen's claims clashed with his own clinical experience. He argued that science advances when students correct their teachers.",
+    "text": "Respect Galen, but write down your doubts.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before rolling out a change everywhere, try it with one group and keep a similar group as a baseline, then compare.",
+    "meaning": "In al-Hawi he describes bleeding some patients with a brain inflammation while deliberately withholding it from others, then comparing outcomes. It is an early example of comparing treated and untreated groups to judge a remedy.",
+    "text": "Compare a treated group with an untreated one.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn your expertise into a one-page guide a busy decision-maker can use. Clarity spreads knowledge further than volume.",
+    "meaning": "Kitab al-Mansuri, dedicated to the governor Mansur ibn Ishaq, organised medicine into a clear, compact handbook. Translated into Latin by Gerard of Cremona, it became a standard text in European universities.",
+    "text": "Write the textbook your patron can actually use.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask who is shut out of your product or advice by cost or access, and sketch a simpler version that serves them.",
+    "meaning": "He wrote a guide for those without a physician, describing remedies people could manage at home with common ingredients. It reflected his concern that good care should reach the poor, not just the court.",
+    "text": "Medicine for people who can't reach a doctor.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify a segment you serve with a shrunken version of your main offer, and design one feature built just for them.",
+    "meaning": "He wrote a treatise devoted to diseases of children, one reason some historians call him a pioneer of paediatrics. Treating a group on its own terms, rather than as a scaled-down version of another, improves care.",
+    "text": "Children are not small adults.",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one fuzzy process at work as a step-by-step procedure with inputs, tools and outputs that anyone could repeat.",
+    "meaning": "In his Book of Secrets on alchemy, he catalogued substances into mineral, plant and animal groups and described apparatus and procedures such as distillation in practical detail, steering the field toward hands-on chemistry.",
+    "text": "Run the lab like a craftsman, not a mystic.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a strong emotion drives a decision this week, pause and write the reasoning for and against before you act.",
+    "meaning": "His Spiritual Physick treats ethics as medicine for the soul: identify a harmful passion like envy or excess, and correct it through reasoned self-examination. He saw mental discipline as part of a healthy life.",
+    "text": "Heal the mind's passions with reason.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before hiring an adviser or buying a pitch, ask for their track record and how they measure results, not just their story.",
+    "meaning": "He wrote critically about charlatans and about why polished pretenders often win public trust over careful physicians. He urged patients to judge practitioners by their knowledge and results, not their showmanship.",
+    "text": "Beware the confident quack.",
+    "type": "idea"
+   }
+  ],
+  "color": "#14403d",
+  "createdAt": 1796921578145,
+  "library": "science",
+  "order": 473,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Al-Razi (Rhazes)"
  }
 ]
