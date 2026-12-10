@@ -1534,5 +1534,90 @@
     "apply": "Read one recent bank's funding disclosures and note any sign of the leverage and funding patterns that sank Bear."
    }
   ]
+ },
+ {
+  "id": "the-hour-between-dog-and-wolf-2026121018",
+  "author": "John Coates",
+  "cards": [
+   {
+    "apply": "Name your own 'dusk' signals, like overtrading after wins or freezing after losses, and write them on a card by your screen.",
+    "meaning": "The title comes from a French phrase for twilight, when you can't tell a dog from a wolf. Coates, a former Wall Street trader turned Cambridge neuroscientist, uses it for the moment a confident risk-taker turns reckless or fearful without noticing.",
+    "text": "Dusk is when traders can't tell a friend from a foe",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big call this week, notice your body first: heart rate, breathing, tension. Treat it as data about how you're judging the risk.",
+    "meaning": "Coates argues thought evolved to plan and drive physical action. When we assess risk, the brain is already readying the body to act, so financial decisions are physical events, not purely abstract calculations.",
+    "text": "The brain exists to move the body, not just to think",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal 'feels off', write down why in one line before overriding it. Check later whether your gut was spotting something real.",
+    "meaning": "Drawing on work like Antonio Damasio's, Coates shows that bodily signals feed into decisions. Experienced traders' hunches often carry real pattern recognition built up in the body, not just random emotion.",
+    "text": "Gut feelings are real signals from the body",
+    "type": "idea"
+   },
+   {
+    "apply": "After a sharp market move, wait ten minutes and take a short walk before trading, letting the adrenaline spike fade first.",
+    "meaning": "A sudden price move sets off the fight-or-flight response: adrenaline, a faster heart, glucose released for action. On a trading floor there's nothing to fight or flee, but the body still mobilises as if there were.",
+    "text": "Markets trigger the same stress response as a predator",
+    "type": "idea"
+   },
+   {
+    "apply": "After a strong run, cut your position sizes slightly rather than raising them. Let the record, not the feeling, justify any increase.",
+    "meaning": "Coates calls this the winner effect, seen in athletes and animals. A win lifts testosterone, which boosts confidence and appetite for risk, which makes the next win more likely, up to a point.",
+    "text": "Winning raises testosterone, and testosterone breeds more risk",
+    "type": "idea"
+   },
+   {
+    "apply": "Track your sleep, exercise and P&L or decision quality together for two weeks. Look for patterns between how you feel and how you perform.",
+    "meaning": "Coates measured hormones in City of London traders. On days their morning testosterone was higher than usual, they tended to make above-average profits, suggesting biology plays a real role in performance.",
+    "text": "His trading-floor study tied hormones to daily profits",
+    "type": "idea"
+   },
+   {
+    "apply": "When your team is euphoric about a sector, assign someone to argue the bear case on your best-performing positions.",
+    "meaning": "Past a point, high testosterone tips into overconfidence: traders take bigger, worse bets and ignore danger. Coates suggests this shared chemistry can feed the irrational exuberance seen at market peaks.",
+    "text": "Too much winner effect turns confidence into a bubble",
+    "type": "idea"
+   },
+   {
+    "apply": "List what's uncertain in your biggest current project and turn one unknown into a known this week with a call or a test.",
+    "meaning": "In his studies, traders' cortisol rose with the volatility of their results and of the market. The body reacts most strongly to situations that are novel, uncertain and outside our control.",
+    "text": "Uncertainty, not loss, drives the stress hormone cortisol",
+    "type": "idea"
+   },
+   {
+    "apply": "In a downturn, use a written checklist for buying decisions so a stressed brain can't veto good opportunities on feel alone.",
+    "meaning": "Short bursts of cortisol sharpen focus, but prolonged high levels make people anxious, risk-averse and quick to see threats. In a crash, traders may freeze just when prices offer the best value.",
+    "text": "Chronic stress makes people see danger everywhere",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading market sentiment, ask whether a move reflects new information or a crowd's mood. Write your answer in your notes.",
+    "meaning": "Coates argues markets aren't just rational machines. If many traders share the same hormonal swings, euphoria and fear can spread and magnify price moves, which helps explain bubbles and panics.",
+    "text": "Hormones may amplify booms and crashes across a market",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule three hard workouts this week, plus one real recovery block with no screens, and protect both like client meetings.",
+    "meaning": "Intermittent challenges with real rest in between, like exercise, build resilience so the stress response stays useful instead of overwhelming. Constant stress without recovery wears the system down.",
+    "text": "Toughen the body with stress followed by recovery",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next investment committee or hiring panel, push for at least one perspective that differs in age, gender or background.",
+    "meaning": "Because young men may be most prone to the testosterone-driven winner effect, Coates suggests hiring more women and older traders. A mix of biologies could dampen swings in collective risk-taking.",
+    "text": "More varied trading floors could steady the market",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2a14",
+  "createdAt": 1796946770250,
+  "library": "psych",
+  "order": 480,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "The Hour Between Dog and Wolf"
  }
 ]
