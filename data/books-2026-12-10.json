@@ -1109,5 +1109,90 @@
   "shelf": "materials",
   "source": "hourly",
   "title": "Saudi America"
+ },
+ {
+  "id": "palaces-for-the-people-2026121013",
+  "author": "Eric Klinenberg",
+  "cards": [
+   {
+    "apply": "Walk the blocks around one property you own or are studying and list every place people can linger for free.",
+    "meaning": "Klinenberg's core claim is that the physical settings we share shape how much we connect. Libraries, parks, schools and corner shops either invite repeated contact or make it rare, and that contact is what turns neighbours into a community.",
+    "text": "Places, not just people, decide whether communities hold together",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next market note, add one line on the area's shared spaces alongside the usual demographic stats.",
+    "meaning": "He separates his idea from 'social capital', the trust and networks between people. Social infrastructure is the concrete stuff underneath: the buildings and spaces that make those relationships possible or impossible to form.",
+    "text": "Social infrastructure is the ground social capital grows on",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a local broker which nearby streets have the most foot traffic, then compare vacancy and turnover there.",
+    "meaning": "Studying the deadly Chicago heat wave, Klinenberg found that some poor areas lost far fewer people than similar ones nearby. The difference was busy streets, shops and active block groups, where neighbours noticed who hadn't been seen.",
+    "text": "The 1995 heat wave revealed which neighbourhoods were really strong",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour working from a local library this week and note who uses it and what for.",
+    "meaning": "The book celebrates the public library as a place anyone can enter without paying or explaining themselves. Libraries serve as daycare, job centre, senior hangout and refuge, often on shrinking budgets as demand grows.",
+    "text": "Libraries are the model of social infrastructure done right",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a mixed-use deal, check whether its public spaces are designed to be used or just to satisfy zoning.",
+    "meaning": "'Palaces for the people' recalls the grand public libraries Carnegie funded across America in the late 1800s and early 1900s. Klinenberg uses it to argue shared spaces deserve the same ambition we give private ones.",
+    "text": "The title echoes the library-building era of Andrew Carnegie",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at blight near a target asset as a fixable input, not a fixed fact, and price in any local greening programs.",
+    "meaning": "He cites Philadelphia research where greening abandoned lots was linked to drops in gun violence around them. Cheap fixes to the physical environment can change behaviour more than policing alone.",
+    "text": "Cleaning up vacant lots can reduce violence nearby",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how a nearby school or campus treats its edges: open grounds and shared fields usually lift surrounding demand.",
+    "meaning": "Klinenberg looks at how school design and university campuses either connect with their neighbourhoods or turn inward behind fences. Institutions that open their spaces strengthen the area around them.",
+    "text": "Schools and campuses can build community or wall it off",
+    "type": "idea"
+   },
+   {
+    "apply": "When leasing retail space, weigh tenants that draw daily regulars, not just the highest rent per square foot.",
+    "meaning": "Not all social infrastructure is public. Barbershops, cafes and fast-food restaurants where regulars gather play the same role, giving people a cheap, low-pressure reason to show up and see familiar faces.",
+    "text": "Commercial spaces like barbershops and diners count too",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap one routine video call this week for an in-person meeting in a shared space.",
+    "meaning": "He argues digital platforms tend to sort people into like-minded groups, while physical places put different kinds of people side by side. That everyday mixing is part of what keeps divided societies from splintering.",
+    "text": "Online networks can't replace shared physical places",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a resilience line to your next underwriting: flood exposure, plus whether the community has places to organise.",
+    "meaning": "Drawing on Hurricane Sandy and other storms, Klinenberg shows that neighbours who know each other check on the vulnerable and recover faster. Hard defences work best when designed alongside places people actually use.",
+    "text": "Disaster resilience depends on social ties, not only seawalls",
+    "type": "idea"
+   },
+   {
+    "apply": "If you assess coastal assets, track whether planned protections include public amenities that could lift values.",
+    "meaning": "He highlights projects that combine climate protection with public space, such as Manhattan's planned 'Big U' berms and plazas in Rotterdam that hold stormwater. Infrastructure that people enjoy gets maintained and defended.",
+    "text": "Build flood defences that double as parks",
+    "type": "idea"
+   },
+   {
+    "apply": "Find out what your city spends on libraries and parks per resident and compare it with a peer city you invest in.",
+    "meaning": "Because its benefits are spread out and hard to measure, shared space loses budget fights to roads and pipes. Klinenberg argues it should be treated as critical infrastructure, planned and financed with the same seriousness.",
+    "text": "Social infrastructure is chronically underfunded",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3350",
+  "createdAt": 1796928787761,
+  "library": "finance",
+  "order": 475,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "Palaces for the People"
  }
 ]
