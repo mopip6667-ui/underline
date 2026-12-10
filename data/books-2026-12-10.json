@@ -514,5 +514,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Elon Musk"
+ },
+ {
+  "id": "the-art-of-peace-2026121006",
+  "title": "The Art of Peace",
+  "author": "Morihei Ueshiba (comp. John Stevens)",
+  "color": "#2b3a1e",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 468,
+  "source": "hourly",
+  "createdAt": 1796903562787,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The goal is harmony, not defeating an opponent",
+    "meaning": "Morihei Ueshiba, founder of aikido, taught that real martial skill ends conflict rather than winning it. John Stevens compiled these short teachings to show that the art is a way of living, not just a fighting system.",
+    "apply": "In your next tense meeting, define success as a workable outcome for both sides, not as winning the argument."
+   },
+   {
+    "type": "idea",
+    "text": "True victory is victory over yourself",
+    "meaning": "Ueshiba's motto masakatsu agatsu means roughly 'true victory is self-victory.' The real opponent is your own fear, ego and anger; master those and outside conflicts lose most of their power.",
+    "apply": "When you feel the urge to snap back at someone this week, pause for one breath and name the emotion before you reply."
+   },
+   {
+    "type": "idea",
+    "text": "The Art of Peace begins with you",
+    "meaning": "Ueshiba insists that peace is not something you demand from others. You cultivate calm, sincerity and kindness in yourself first, and that inner state shapes how others respond to you.",
+    "apply": "Pick one habit that sours your team's mood, like a curt reply or a late update, and fix it in yourself before asking others to change."
+   },
+   {
+    "type": "idea",
+    "text": "Blend with force instead of meeting it head-on",
+    "meaning": "Aikido redirects an attack by moving with it rather than blocking it. Ueshiba saw this as a model for all conflict: resisting force with force wastes energy, while joining its direction lets you guide it.",
+    "apply": "When a client pushes back hard, restate their concern in your own words first, then steer toward your proposal from there."
+   },
+   {
+    "type": "idea",
+    "text": "Keep your center, and nothing can topple you",
+    "meaning": "Ueshiba describes a settled physical and mental center as the source of power. A centered person stays balanced under pressure; one who loses their center is easy to unsettle and push around.",
+    "apply": "Before a high-stakes call, take two minutes to slow your breathing and decide the one point you will not concede."
+   },
+   {
+    "type": "idea",
+    "text": "Breath links body, mind and universal energy",
+    "meaning": "Ueshiba linked breathing to ki, the life energy he believed connects everything. Calm, deep breathing was for him the bridge between a relaxed body and a clear, responsive mind.",
+    "apply": "Set a reminder to take five slow breaths before starting each deep-work block this week."
+   },
+   {
+    "type": "idea",
+    "text": "Nature is the best teacher of the art",
+    "meaning": "Ueshiba urged students to learn from mountains, rivers, wind and plants. Water yields yet wears down stone; trees bend in storms and survive. Natural patterns show how softness and persistence beat rigid strength.",
+    "apply": "Take one walk without your phone this week and use it to think through a problem you have been forcing."
+   },
+   {
+    "type": "idea",
+    "text": "Protect the attacker as well as yourself",
+    "meaning": "Ueshiba's ideal was to neutralise aggression without injuring the aggressor. Harming an attacker, he felt, only continues the cycle of conflict; restraining them with care can end it.",
+    "apply": "When a colleague makes a costly mistake, address it privately and leave them a way to save face while fixing it."
+   },
+   {
+    "type": "idea",
+    "text": "Enter boldly, then turn with the flow",
+    "meaning": "Aikido pairs entering directly into an attack (irimi) with turning to blend with it (tenkan). Commitment and flexibility work together: you step into the problem, then adapt as it unfolds.",
+    "apply": "Tackle the task you have been avoiding first thing tomorrow, then adjust your plan once you see what it really involves."
+   },
+   {
+    "type": "idea",
+    "text": "Train every day with a beginner's mind",
+    "meaning": "Ueshiba kept training into old age and treated each session as a chance to learn. Mastery, in his view, is never finished; complacency is the real defeat.",
+    "apply": "Ask a junior colleague how they would approach a task you think you already know how to do well."
+   },
+   {
+    "type": "idea",
+    "text": "Opponents are mirrors that show your weaknesses",
+    "meaning": "Ueshiba saw an attacker as a partner who reveals where you are stiff, fearful or off balance. Difficult people and setbacks become useful feedback rather than enemies.",
+    "apply": "Write down what your most frustrating work relationship reveals about your own blind spots, and pick one to work on."
+   },
+   {
+    "type": "idea",
+    "text": "Strength comes from love, not aggression",
+    "meaning": "Late in life Ueshiba described aikido as an expression of love and protection for all things. He believed real power grows from compassion, while aggression is a sign of weakness and fear.",
+    "apply": "Lead your next feedback conversation by stating what you want the other person to succeed at, then name the gap."
+   }
+  ]
  }
 ]
