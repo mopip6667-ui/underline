@@ -1953,5 +1953,90 @@
     "apply": "Write one belief about your industry most peers would disagree with, and the evidence that would prove you right."
    }
   ]
+ },
+ {
+  "id": "your-brain-at-work-2026120923",
+  "title": "Your Brain at Work",
+  "author": "David Rock",
+  "color": "#3a2a4f",
+  "library": "work",
+  "shelf": "focus",
+  "order": 461,
+  "source": "hourly",
+  "createdAt": 1796878370855,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Your prefrontal cortex is a small stage with limited seats.",
+    "meaning": "Rock likens conscious thinking to a stage: only a few actors (ideas) fit at once, and holding them there burns energy fast. Understanding, deciding, recalling and inhibiting all compete for the same scarce resource.",
+    "apply": "Before your next big decision, write the options down so the page holds them instead of your working memory."
+   },
+   {
+    "type": "idea",
+    "text": "Prioritizing is itself one of the most draining mental tasks.",
+    "meaning": "Ranking tasks requires imagining things that haven't happened yet, which loads the stage heavily. That's why Rock argues you should prioritize when you're fresh, not at the end of a tiring day.",
+    "apply": "Plan tomorrow's top three tasks first thing in the morning, before opening email."
+   },
+   {
+    "type": "idea",
+    "text": "Schedule your hardest thinking for when your brain is freshest.",
+    "meaning": "Mental energy is a depleting resource across the day. Rock suggests protecting peak hours for creative or complex work and pushing routine, automatic tasks to lower-energy times.",
+    "apply": "Block your sharpest 90 minutes this week for the model, memo or analysis that needs deep thought."
+   },
+   {
+    "type": "idea",
+    "text": "Chunk information so the stage can hold more.",
+    "meaning": "The brain copes with limits by grouping details into larger units. Simplifying and chunking a problem lets you hold its essence in mind instead of drowning in parts.",
+    "apply": "Reduce your current project to three headline points before diving into the details."
+   },
+   {
+    "type": "idea",
+    "text": "Multitasking quietly taxes accuracy and speed.",
+    "meaning": "Rock describes how switching between conscious tasks degrades performance, because the stage can really focus on only one demanding thing at a time. The more you juggle, the more mistakes creep in.",
+    "apply": "Do one demanding task at a time this week, with notifications off until it's done."
+   },
+   {
+    "type": "idea",
+    "text": "Distraction is the default; focus means braking the urge.",
+    "meaning": "The brain is wired to notice novelty, so interruptions constantly pull attention away. Rock stresses that inhibiting distractions takes energy, so removing them beats resisting them.",
+    "apply": "Close chat apps and put your phone in another room during your next focus block."
+   },
+   {
+    "type": "idea",
+    "text": "When stuck, step back and let insight arrive.",
+    "meaning": "Rock says that pushing harder on a blocked problem keeps you locked in the same thinking. Quieting the mind, shifting attention elsewhere and noticing faint signals makes room for insight.",
+    "apply": "Next time you hit a wall, take a short walk and come back with fresh eyes."
+   },
+   {
+    "type": "idea",
+    "text": "Name an emotion to take some heat out of it.",
+    "meaning": "Rock draws on research suggesting that labeling a feeling in a few words can reduce the emotional brain's arousal. Long descriptions tend to backfire; a short, accurate label helps.",
+    "apply": "When a meeting rattles you, silently name the feeling in one or two words before responding."
+   },
+   {
+    "type": "idea",
+    "text": "Reappraise the situation instead of suppressing the feeling.",
+    "meaning": "Pushing emotions down tends to impair memory and leave the feeling intact. Reinterpreting events, such as seeing a setback as feedback, changes the emotional response itself.",
+    "apply": "Reframe one frustrating work event this week as information you can use."
+   },
+   {
+    "type": "idea",
+    "text": "Expectations shape how rewards feel.",
+    "meaning": "Rock explains that meeting or beating expectations gives the brain a lift, while falling short feels like a threat. Managing expectations, yours and others', changes how outcomes land.",
+    "apply": "Set realistic expectations with your team on one deliverable, then aim to slightly exceed them."
+   },
+   {
+    "type": "idea",
+    "text": "SCARF: five social needs the brain treats like survival.",
+    "meaning": "Rock's SCARF model names Status, Certainty, Autonomy, Relatedness and Fairness. Threats to any of them trigger a threat response that narrows thinking; boosting them invites engagement.",
+    "apply": "Before giving tough feedback, check which SCARF need it threatens and soften that part."
+   },
+   {
+    "type": "idea",
+    "text": "Help people find their own insights instead of lecturing.",
+    "meaning": "People change more when they reach a realization themselves. Rock urges leaders to ask questions that focus on solutions, rather than dissecting problems or handing down answers.",
+    "apply": "In your next one-on-one, ask 'What do you think would work?' before offering your view."
+   }
+  ]
  }
 ]
