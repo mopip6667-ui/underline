@@ -684,5 +684,90 @@
     "apply": "Ask who benefits from the biggest spending line you oversee. Check whether the decision is driven by value or by whoever lobbies hardest."
    }
   ]
+ },
+ {
+  "id": "highest-duty-2026121008",
+  "title": "Highest Duty",
+  "author": "Chesley Sullenberger",
+  "color": "#1d2f5c",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 470,
+  "source": "hourly",
+  "createdAt": 1796910798788,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Learn your craft from people who demand precision",
+    "meaning": "Sullenberger learned to fly as a teenager in rural Texas, taught by a local crop duster on a grass strip. Those early lessons stressed exact control and respect for the aircraft, habits he carried for the rest of his career.",
+    "apply": "Find one person in your field known for exacting standards and ask them to review a piece of your work this week."
+   },
+   {
+    "type": "idea",
+    "text": "Military flying taught him to plan for failure first",
+    "meaning": "After the U.S. Air Force Academy he flew F-4 Phantom jets, where every flight meant rehearsing what to do when things broke. He came away believing that the time to think through an emergency is long before it happens.",
+    "apply": "Pick your biggest current deal or project and write down the three things most likely to go wrong, plus your first move for each."
+   },
+   {
+    "type": "idea",
+    "text": "Safety is a culture you build, not a rule you follow",
+    "meaning": "Alongside airline flying, he worked on accident investigation and safety consulting. He argues that safety comes from how a team talks, checks each other and reports problems, not from a manual on a shelf.",
+    "apply": "In your next team meeting, invite one person to name a risk everyone has been quietly ignoring, and thank them for it."
+   },
+   {
+    "type": "idea",
+    "text": "Study other people's disasters so you don't repeat them",
+    "meaning": "He read accident reports closely, treating each crash as a lesson paid for at terrible cost. Learning from others' mistakes is far cheaper than learning from your own.",
+    "apply": "Read one post-mortem this week: a failed deal, a blown-up fund or a bankruptcy filing in your sector. Note the one warning sign you'd have missed."
+   },
+   {
+    "type": "idea",
+    "text": "Keep your professional pride when the industry lets you down",
+    "meaning": "After 2001 the airline industry went through deep turmoil, and he describes painful pay cuts and losing his pension. He stayed committed to flying well because his standards were his own, not his employer's.",
+    "apply": "Separate your standards from your circumstances: name one thing you'll do excellently this week even if no one rewards it."
+   },
+   {
+    "type": "idea",
+    "text": "Minutes after takeoff, geese took out both engines",
+    "meaning": "On January 15, 2009, US Airways Flight 1549 left LaGuardia and struck a flock of Canada geese while still climbing. Both engines lost thrust over New York City, with 155 people aboard and very little altitude to work with.",
+    "apply": "Ask yourself which single event could knock out two of your income sources or holdings at once, then reduce that overlap."
+   },
+   {
+    "type": "idea",
+    "text": "Under pressure, narrow your options fast",
+    "meaning": "He weighed returning to LaGuardia and diverting to Teterboro, judged he couldn't reliably reach either, and chose the Hudson River. Clear thinking meant ruling out the options he couldn't execute, not hoping for the best one.",
+    "apply": "On your next hard call, list the options and cross off any you can't realistically pull off before comparing the rest."
+   },
+   {
+    "type": "idea",
+    "text": "Split the work: one flies, one runs the checklist",
+    "meaning": "First Officer Jeff Skiles worked through the engine-restart checklist while Sullenberger flew the glide. They barely needed to speak because their training had already defined who does what.",
+    "apply": "Before your next high-stakes meeting or closing, agree who leads and who tracks the details so nobody does both badly."
+   },
+   {
+    "type": "idea",
+    "text": "Fly the airplane all the way to the end",
+    "meaning": "He focused on the core task, keeping the wings level and the speed right for a controlled touchdown on the water. In a crisis, the basics done well matter more than anything clever.",
+    "apply": "When a week gets chaotic, write down the one task that must go right and protect time for it before anything else."
+   },
+   {
+    "type": "idea",
+    "text": "The leader is the last one out",
+    "meaning": "After the landing he walked the cabin, checking that no passenger was left behind before he left the sinking plane himself. Responsibility does not end when the hardest moment is over.",
+    "apply": "After your next project wraps, personally check every loose end and handoff instead of assuming someone else did."
+   },
+   {
+    "type": "idea",
+    "text": "A miracle is really many people doing their jobs",
+    "meaning": "Everyone aboard survived, and he credits his crew, the flight attendants who got passengers out, and the ferry crews and first responders who reached them in freezing water. The outcome belonged to a whole system.",
+    "apply": "Send a specific thank-you to someone whose quiet work made a recent win of yours possible."
+   },
+   {
+    "type": "idea",
+    "text": "Years of small deposits pay off in one moment",
+    "meaning": "His central message is that the landing drew on decades of training, study and experience. Readiness for a rare moment is built in ordinary days when nobody is watching.",
+    "apply": "Choose one skill central to your role, such as modeling or valuation, and schedule 30 minutes of deliberate practice this week."
+   }
+  ]
  }
 ]
