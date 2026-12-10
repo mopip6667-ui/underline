@@ -33,12 +33,12 @@
        "t": "The Thinking Machine"
       },
       {
-       "a": "Kate Conger & Ryan Mac",
-       "t": "Character Limit"
+       "a": "Tim Jackson",
+       "t": "Inside Intel"
       },
       {
-       "t": "Inside Intel",
-       "a": "Tim Jackson"
+       "t": "No Rules Rules",
+       "a": "Reed Hastings & Erin Meyer"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Fordlandia",
-       "a": "Greg Grandin"
+       "t": "Elon Musk",
+       "a": "Walter Isaacson"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "t": "Lindbergh",
-       "a": "A. Scott Berg"
+       "t": "Highest Duty",
+       "a": "Chesley Sullenberger"
       }
      ]
     },
@@ -83,16 +83,16 @@
      "name": "Materials & Energy",
      "suggest": [
       {
-       "a": "Henry Sanderson",
-       "t": "Volt Rush"
-      },
-      {
        "a": "Matthieu Auzanneau",
        "t": "Oil, Power, and War"
       },
       {
        "a": "Bethany McLean",
        "t": "Saudi America"
+      },
+      {
+       "t": "Blood and Oil",
+       "a": "Bradley Hope & Justin Scheck"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Real Estate Development: Principles and Process",
-       "a": "Mike E. Miles et al."
+       "t": "Palaces for the People",
+       "a": "Eric Klinenberg"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "Bull by the Horns"
       },
       {
-       "t": "Fool's Gold",
-       "a": "Gillian Tett"
+       "t": "House of Cards",
+       "a": "William D. Cohan"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "The House of Gucci"
       },
       {
-       "t": "The Nordstrom Way",
-       "a": "Robert Spector & Patrick McCarthy"
+       "a": "Robert Spector & Patrick McCarthy",
+       "t": "The Nordstrom Way"
       }
      ]
     },
@@ -159,12 +159,12 @@
        "t": "America's Bitter Pill"
       },
       {
-       "a": "Ben Goldacre",
-       "t": "Bad Pharma"
+       "a": "Gerald Posner",
+       "t": "Pharma"
       },
       {
-       "t": "Pharma",
-       "a": "Gerald Posner"
+       "t": "Empire of Pain",
+       "a": "Patrick Radden Keefe"
       }
      ]
     },
@@ -173,16 +173,16 @@
      "name": "Macro & Markets",
      "suggest": [
       {
-       "a": "Timothy Geithner",
-       "t": "Stress Test"
-      },
-      {
        "a": "Edward Fishman",
        "t": "Chokepoints"
       },
       {
-       "t": "Firefighting",
-       "a": "Ben Bernanke, Timothy Geithner & Henry Paulson"
+       "a": "Ben Bernanke, Timothy Geithner & Henry Paulson",
+       "t": "Firefighting"
+      },
+      {
+       "t": "Unelected Power",
+       "a": "Paul Tucker"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Walter Isaacson",
-       "t": "The Code Breaker"
-      },
-      {
        "a": "James Gleick",
        "t": "Genius"
       },
       {
-       "t": "Obsessive Genius",
-       "a": "Barbara Goldsmith"
+       "a": "Barbara Goldsmith",
+       "t": "Obsessive Genius"
+      },
+      {
+       "t": "American Prometheus",
+       "a": "Kai Bird & Martin J. Sherwin"
       }
      ]
     },
@@ -239,12 +239,12 @@
        "t": "The Song of the Cell"
       },
       {
-       "a": "Stephen Jay Gould",
-       "t": "Wonderful Life"
+       "a": "Neil Shubin",
+       "t": "Some Assembly Required"
       },
       {
-       "t": "Some Assembly Required",
-       "a": "Neil Shubin"
+       "t": "Endless Forms Most Beautiful",
+       "a": "Sean B. Carroll"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "In the Name of Rome",
-       "a": "Adrian Goldsworthy"
+       "t": "The Fall of Rome and the End of Civilization",
+       "a": "Bryan Ward-Perkins"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "a": "Justin Marozzi",
-       "t": "Baghdad: City of Peace, City of Blood"
+       "t": "Islamic Empires",
+       "a": "Justin Marozzi"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "Eisenhower in War and Peace",
-       "a": "Jean Edward Smith"
+       "a": "Jean Edward Smith",
+       "t": "Eisenhower in War and Peace"
       }
      ]
     },
@@ -315,16 +315,16 @@
      "name": "The Warrior's Way",
      "suggest": [
       {
-       "a": "Eiji Yoshikawa",
-       "t": "Musashi"
-      },
-      {
        "a": "Donald R. Morris",
        "t": "The Washing of the Spears"
       },
       {
-       "t": "Zen in the Martial Arts",
-       "a": "Joe Hyams"
+       "a": "Joe Hyams",
+       "t": "Zen in the Martial Arts"
+      },
+      {
+       "t": "The Art of Peace",
+       "a": "Morihei Ueshiba"
       }
      ]
     }
@@ -350,8 +350,8 @@
        "t": "The Greeks"
       },
       {
-       "t": "The Trial of Socrates",
-       "a": "I. F. Stone"
+       "a": "I. F. Stone",
+       "t": "The Trial of Socrates"
       }
      ]
     },
@@ -368,8 +368,8 @@
        "t": "Stoicism and the Art of Happiness"
       },
       {
-       "t": "Lessons in Stoicism",
-       "a": "John Sellars"
+       "t": "The Stoic Challenge",
+       "a": "William B. Irvine"
       }
      ]
     },
@@ -388,8 +388,8 @@
        "t": "The Praise of Folly"
       },
       {
-       "t": "The Art of Worldly Wisdom",
-       "a": "Baltasar Gracián",
+       "t": "Discourses on Livy",
+       "a": "Niccolò Machiavelli",
        "free": true
       }
      ]
@@ -415,8 +415,8 @@
        "t": "Sway"
       },
       {
-       "t": "The Paradox of Choice",
-       "a": "Barry Schwartz"
+       "t": "Irrationality",
+       "a": "Stuart Sutherland"
       }
      ]
     },
@@ -425,16 +425,16 @@
      "name": "Risk & Uncertainty",
      "suggest": [
       {
-       "a": "Douglas W. Hubbard",
-       "t": "The Failure of Risk Management"
-      },
-      {
        "a": "Dylan Evans",
        "t": "Risk Intelligence"
       },
       {
-       "t": "The Hour Between Dog and Wolf",
-       "a": "John Coates"
+       "a": "John Coates",
+       "t": "The Hour Between Dog and Wolf"
+      },
+      {
+       "t": "Risk: A User's Guide",
+       "a": "Stanley McChrystal"
       }
      ]
     },
@@ -451,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Super Thinking",
-       "a": "Gabriel Weinberg & Lauren McCann"
+       "t": "Seeing What Others Don't",
+       "a": "Gary Klein"
       }
      ]
     }
@@ -477,8 +477,8 @@
        "t": "The Lords of Strategy"
       },
       {
-       "t": "The Art of Action",
-       "a": "Stephen Bungay"
+       "t": "Competing Against Luck",
+       "a": "Clayton M. Christensen"
       }
      ]
     },
@@ -495,8 +495,8 @@
        "t": "Founders at Work"
       },
       {
-       "t": "Build",
-       "a": "Tony Fadell"
+       "t": "Masters of Doom",
+       "a": "David Kushner"
       }
      ]
     }
@@ -521,8 +521,8 @@
        "t": "Mini Habits"
       },
       {
-       "t": "The Compound Effect",
-       "a": "Darren Hardy"
+       "t": "The Power of Less",
+       "a": "Leo Babauta"
       }
      ]
     },
@@ -539,8 +539,8 @@
        "t": "Feel-Good Productivity"
       },
       {
-       "t": "Your Brain at Work",
-       "a": "David Rock"
+       "t": "Eat That Frog!",
+       "a": "Brian Tracy"
       }
      ]
     }
