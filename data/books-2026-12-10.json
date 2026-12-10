@@ -253,5 +253,90 @@
     "apply": "In your next review of a city, firm or team, score openness to outside talent alongside the financials."
    }
   ]
+ },
+ {
+  "id": "no-rules-rules-2026121003",
+  "author": "Reed Hastings & Erin Meyer",
+  "cards": [
+   {
+    "apply": "Look at your team or coverage list and name the one weak link that costs the most attention. Decide this week what you will do about it.",
+    "meaning": "Hastings argues Netflix's freedom only works because it first filled teams with exceptional people. In a dense team, high performers learn from each other and need fewer rules; one mediocre hire drags everyone down and invites more controls.",
+    "text": "First build talent density",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a people-heavy business, check whether compensation tracks market rates for its key talent. Under-paying stars is a hidden risk to the moat.",
+    "meaning": "Netflix pays each person roughly the most they could earn elsewhere, rather than using bonuses. Hastings argues one great 'rock-star' employee can be worth many average ones in creative work, so overpaying a few beats underpaying many.",
+    "text": "Pay top of market to keep the best",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask your manager or a peer one direct question this week: 'What is one thing I could do differently to be more effective?'",
+    "meaning": "Netflix asks people to say what they really think, with positive intent, to colleagues and bosses alike. Candor raises performance because problems surface early instead of festering behind polite silence.",
+    "text": "Feedback is a gift, given constantly",
+    "type": "idea"
+   },
+   {
+    "apply": "Before giving your next piece of critical feedback, check it against two tests: does it aim to assist, and is it something they can act on?",
+    "meaning": "Givers should aim to assist and make feedback actionable; receivers should appreciate it, then accept or discard it. The rules keep candor from turning into cruelty and remind everyone the point is to help.",
+    "text": "Follow the 4A feedback rules",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one approval step on your team that adds delay but rarely catches anything. Propose dropping it for a trial period.",
+    "meaning": "The book's sequence matters: density, then candor, then fewer rules. Once trust and feedback are in place, Netflix dropped vacation tracking and travel and expense approvals because people could police themselves.",
+    "text": "Remove controls only after candor",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you face a gray-area spend or trade-off, ask: 'Would I be comfortable explaining this to the CEO or a client?' Then decide.",
+    "meaning": "Netflix replaced its expense policy with five words: act in Netflix's best interest. Abuse is handled by audits and firing the rare violator publicly, not by rules that slow everyone down.",
+    "text": "Act in the company's best interest",
+    "type": "idea"
+   },
+   {
+    "apply": "Apply the keeper test to yourself: would your boss fight to keep you? Write down one skill that would make the answer an obvious yes.",
+    "meaning": "Managers ask: if this person said they were leaving, would I fight hard to keep them? If not, Netflix gives a generous severance now, so the slot can go to someone the manager would fight for.",
+    "text": "Use the keeper test",
+    "type": "idea"
+   },
+   {
+    "apply": "Share the full reasoning and numbers behind your next request to a colleague, not just the ask. See if their response improves.",
+    "meaning": "Netflix shares sensitive information, even quarterly results before release, with large groups of employees. Hastings argues people make better decisions with full context, and the trust it signals outweighs the leak risk.",
+    "text": "Open the books to everyone",
+    "type": "idea"
+   },
+   {
+    "apply": "When a teammate misses, ask yourself what context you didn't give before you blame execution. Write the missing context down and share it.",
+    "meaning": "Instead of approving decisions, Netflix leaders set context: the goal, the stakes, the metrics. If an employee does something dumb, the leader first asks what context they failed to give.",
+    "text": "Lead with context, not control",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next decision, ask three people to argue against it before you commit, then decide and own the result in writing.",
+    "meaning": "Each big decision has one 'informed captain' who gathers dissent, then decides without needing the boss's sign-off. Employees are told to 'farm for dissent' and 'socialize' ideas, but the call is theirs.",
+    "text": "The informed captain makes the call",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team meeting, share one call you got wrong recently and what you learned. Keep it short and specific.",
+    "meaning": "Netflix asks people, especially leaders, to talk openly about bets that failed. Admitting mistakes builds trust and makes others willing to take risks; hiding them breeds caution and politics.",
+    "text": "Sunshine your mistakes",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your team's top goal is written somewhere everyone sees. If not, write one sentence on it and share it this week.",
+    "meaning": "Netflix wants teams aligned on the North Star but free to act without constant cross-checking. Erin Meyer adds that culture must flex across countries, since direct feedback lands differently in Tokyo than in Amsterdam.",
+    "text": "Highly aligned, loosely coupled",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1418",
+  "createdAt": 1796892763701,
+  "library": "finance",
+  "order": 465,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "No Rules Rules"
  }
 ]
