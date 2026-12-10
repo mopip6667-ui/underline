@@ -1698,5 +1698,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "Phaedo"
+ },
+ {
+  "id": "stress-test-2026120920",
+  "title": "Stress Test",
+  "author": "Timothy F. Geithner",
+  "color": "#2a1f3d",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 458,
+  "source": "hourly",
+  "createdAt": 1796867568420,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Crises are panics: runs on institutions that borrow short",
+    "meaning": "Geithner frames 2008 as a classic bank run, just on a new kind of bank. Investment banks, money funds and other 'shadow banks' funded long assets with overnight money, and when confidence cracked, that money fled all at once.",
+    "apply": "List the short-term funding behind one company you follow. Ask what happens if it vanishes for a month."
+   },
+   {
+    "type": "idea",
+    "text": "The danger grew outside the safety net",
+    "meaning": "Much of the borrowing had moved to firms with no deposit insurance, no Fed lending window and lighter capital rules. Regulators could see risk building but lacked clear authority over where it sat.",
+    "apply": "When you assess a risk, ask who actually has the power to act if it blows up, not just who is watching it."
+   },
+   {
+    "type": "idea",
+    "text": "Earlier emerging-market crises were his training ground",
+    "meaning": "At Treasury in the 1990s, Geithner worked on the Mexican, Asian and other crises. He learned that half-measures invite more panic and that rescues work best when they are big enough to end doubt.",
+    "apply": "Recall one past crisis in your industry. Write down the single lesson you would apply to the next one."
+   },
+   {
+    "type": "idea",
+    "text": "Use overwhelming force, not a cautious drip",
+    "meaning": "He argues policymakers should err toward doing too much, too early. Piecemeal help lets fear compound, while a show of overwhelming force can calm markets and may end up costing less.",
+    "apply": "If a problem in your work is spreading, respond with a decisive fix this week instead of a series of small patches."
+   },
+   {
+    "type": "idea",
+    "text": "Old Testament justice can burn down the town",
+    "meaning": "Geithner contrasts the urge to punish reckless firms with the need to stop the panic. Letting big firms fail in a run can hurt innocent savers and workers far more than it teaches the guilty a lesson.",
+    "apply": "Before punishing a failure on your team, ask whether the punishment fixes the system or just feels satisfying."
+   },
+   {
+    "type": "idea",
+    "text": "Lehman failed for lack of a buyer and legal authority",
+    "meaning": "He insists officials did not choose to let Lehman go. With no buyer willing to take it and no power to guarantee an insolvent firm, the Fed believed it could not save it. The chaos that followed proved how costly failure was.",
+    "apply": "Map which decisions in your role you have authority to make in an emergency. Fix any gaps before you need them."
+   },
+   {
+    "type": "idea",
+    "text": "AIG showed how one firm can infect everything",
+    "meaning": "Days after Lehman, AIG neared collapse from credit default swaps written to many banks. Officials lent to it because its failure would have spread losses across the system.",
+    "apply": "Identify one counterparty your business depends on heavily. Estimate the damage if it failed tomorrow."
+   },
+   {
+    "type": "quote",
+    "text": "“Plan beats no plan.”",
+    "meaning": "Geithner's mantra for crisis management. In a panic, markets fear uncertainty more than imperfect policy, so a credible plan announced now beats a perfect one that never arrives.",
+    "apply": "Facing a stalled decision this week, commit to a workable plan and set a date to revise it."
+   },
+   {
+    "type": "idea",
+    "text": "Stress tests restored trust by showing the hole",
+    "meaning": "In 2009 regulators tested the 19 largest US banks against a severe downturn, published results and required firms to raise capital, backed by government money if needed. Transparency plus a backstop calmed markets.",
+    "apply": "Run a downside scenario on one holding or project. Share the results openly with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Capital, capital, capital",
+    "meaning": "His main reform lesson is that banks need far thicker cushions of equity and liquidity. Rules alone cannot foresee every crisis, but more capital lets firms absorb losses without a run.",
+    "apply": "Check the leverage of a company you analyse against peers. Note how much loss it could absorb before equity is gone."
+   },
+   {
+    "type": "idea",
+    "text": "Saving banks was unpopular but repaid taxpayers",
+    "meaning": "Geithner admits the rescues felt unfair and that housing relief fell short of hopes. He notes that the financial rescue programs as a whole returned their money with a profit and helped avoid a deeper depression.",
+    "apply": "When judging a policy, separate how it felt from what it cost and what it prevented. Write both down."
+   },
+   {
+    "type": "idea",
+    "text": "Crises will return, so keep the fire hoses ready",
+    "meaning": "Manias and panics are built into finance. Geithner argues the goal is not to abolish crises but to give future firefighters the tools and authority to act fast when they come.",
+    "apply": "Write a one-page playbook for the worst plausible shock to your portfolio or business, and file it."
+   }
+  ]
  }
 ]
