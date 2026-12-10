@@ -854,5 +854,90 @@
     "apply": "Review your habit list on Friday. Mark any that now run without thought, and add one new mini habit."
    }
   ]
+ },
+ {
+  "id": "masters-of-doom-2026121010",
+  "title": "Masters of Doom",
+  "author": "David Kushner",
+  "color": "#3d1418",
+  "library": "business",
+  "shelf": "operators",
+  "order": 472,
+  "source": "hourly",
+  "createdAt": 1796917975689,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Two Johns: one built the engine, one sold the dream.",
+    "meaning": "John Carmack was the reclusive coding prodigy; John Romero was the fast, flamboyant designer and evangelist. Kushner shows how their complementary talents built id Software, and how their drift apart later split it.",
+    "apply": "Name the 'builder' and the 'evangelist' on your team. Make sure each project has both roles covered."
+   },
+   {
+    "type": "idea",
+    "text": "An overnight hack proved the PC could scroll like a console.",
+    "meaning": "At Softdisk in 1990, Carmack worked out smooth side-scrolling on ordinary PCs, and the team cloned a level of Super Mario Bros. 3 to show it off. Nintendo passed, so they used the trick for their own games.",
+    "apply": "Build a rough demo of your best idea this week. A working prototype persuades faster than any slide."
+   },
+   {
+    "type": "idea",
+    "text": "Give away the first episode, sell the rest.",
+    "meaning": "Scott Miller of Apogee pushed shareware: release part of a game free and charge for the rest. Commander Keen, built on that model in 1990, quickly earned more than the team's day-job salaries.",
+    "apply": "Find one piece of your work you could give away to prove value, then define what the paid next step is."
+   },
+   {
+    "type": "idea",
+    "text": "When the side project out-earns the job, go all in.",
+    "meaning": "The team had been building games on nights and weekends while still at Softdisk. Once Keen royalties showed real demand, they left in 1991 and founded id Software to own their work outright.",
+    "apply": "Track what your side bets actually earn or save. Set a clear threshold that would justify backing one fully."
+   },
+   {
+    "type": "idea",
+    "text": "Technical leaps can create whole new genres.",
+    "meaning": "Carmack's fast 3D rendering powered Wolfenstein 3D in 1992 and Doom in 1993. Speed and immersion that rivals couldn't match turned the first-person shooter into a defining genre of PC gaming.",
+    "apply": "Ask what one capability, ten times better, would change your market. Spend an hour scoping it."
+   },
+   {
+    "type": "idea",
+    "text": "Doom spread through free downloads, not store shelves.",
+    "meaning": "id released the shareware episode of Doom online in December 1993, and the rush of downloads swamped the university server hosting it. Owning distribution let id keep far more of each sale than a publisher deal would.",
+    "apply": "List every middleman between you and your customer. Pick one you could cut out or bypass."
+   },
+   {
+    "type": "idea",
+    "text": "Let users modify your product and they'll build your community.",
+    "meaning": "Doom kept its levels and art in separate data files, so fans could build their own maps and mods. That openness spawned a creative scene that kept the game alive for years and trained future developers.",
+    "apply": "Find one way customers could customise or extend what you offer, and test it with your most engaged users."
+   },
+   {
+    "type": "idea",
+    "text": "Deathmatch turned a game into a social event.",
+    "meaning": "Doom let players battle each other over networks, and office and campus networks filled with matches. Head-to-head play made the game something people did together, which drove word of mouth.",
+    "apply": "Add a shared or competitive element to a routine process, like a team leaderboard, and see if engagement rises."
+   },
+   {
+    "type": "idea",
+    "text": "At id, technology and speed beat story.",
+    "meaning": "Tom Hall wrote a detailed design document for Doom, but Carmack wanted fast, visceral action over plot, and most of it was dropped. Hall left during development, an early sign of tension over who set the vision.",
+    "apply": "Write down what your product is NOT trying to be. Share it so the team stops arguing over scope."
+   },
+   {
+    "type": "idea",
+    "text": "A partnership breaks when one partner stops shipping.",
+    "meaning": "During Quake, Carmack ground away while Romero, now a celebrity, was seen as distracted. The gap in output and priorities grew so wide that Romero was pushed out after Quake shipped in 1996.",
+    "apply": "Hold a frank check-in with a key partner on priorities and output before small gaps harden into resentment."
+   },
+   {
+    "type": "idea",
+    "text": "Hype without delivery burns reputations fast.",
+    "meaning": "Romero's new studio, Ion Storm, promoted Daikatana with brash marketing, then missed deadline after deadline. When it finally shipped in 2000, it disappointed, and the swagger became the story.",
+    "apply": "Audit one public promise you've made. Cut the claim or bring in the date until it matches what you can deliver."
+   },
+   {
+    "type": "idea",
+    "text": "Carmack shared old code; his edge was the next engine.",
+    "meaning": "id licensed its engines to other studios, and Carmack later released the source code of older games like Doom. He believed sharing cost little, since his advantage lay in building what came next.",
+    "apply": "Share one internal tool or template with peers. Your edge is the next thing you build, not the last."
+   }
+  ]
  }
 ]
