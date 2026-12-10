@@ -168,5 +168,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "islamic-empires-2026121002",
+  "title": "Islamic Empires",
+  "author": "Justin Marozzi",
+  "color": "#2a1a4a",
+  "library": "history",
+  "shelf": "islamic-empire",
+  "order": 464,
+  "source": "hourly",
+  "createdAt": 1796889178248,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "History told through fifteen cities, one per century",
+    "meaning": "Marozzi traces Islamic civilisation from the 7th century to the 21st by stopping in a different city for each century, from Mecca to Doha. Cities, he argues, show where power, money and ideas actually gathered at each moment.",
+    "apply": "Pick one market you follow and list where its talent and capital sat ten years ago versus today."
+   },
+   {
+    "type": "idea",
+    "text": "Mecca: a trading town became a faith's centre",
+    "meaning": "Before Islam, Mecca was a caravan and pilgrimage town built around the Ka'ba. The Prophet Muhammad's mission turned it into the spiritual heart of a new religion and the direction of prayer for believers everywhere.",
+    "apply": "Ask what the 'Ka'ba' of your field is: the one place or idea everything else orients around."
+   },
+   {
+    "type": "idea",
+    "text": "Damascus: the Umayyads built the first great capital",
+    "meaning": "From 661 the Umayyad caliphs ruled a vast empire from Damascus. Their Great Mosque, built under al-Walid I, borrowed Byzantine skill and announced that the new power meant to last.",
+    "apply": "When you take over a team or project, make one visible early move that signals permanence and intent."
+   },
+   {
+    "type": "idea",
+    "text": "Baghdad: a planned city that drew the world's scholars",
+    "meaning": "Caliph al-Mansur founded his Round City in 762 at a crossroads of trade. Under the Abbasids it became a magnet for translators, scientists and merchants, a peak of learning the book returns to often.",
+    "apply": "Locate your work where the flows are: join the channel, desk or forum where most information passes."
+   },
+   {
+    "type": "idea",
+    "text": "Cordoba: Andalusia's caliphate rivalled Baghdad",
+    "meaning": "Abd al-Rahman III declared a caliphate in Cordoba in 929. The city became famous for its Great Mosque, its libraries and a mixed society of Muslims, Christians and Jews.",
+    "apply": "Look at a rival you admire and name one thing they do better that you could copy this month."
+   },
+   {
+    "type": "idea",
+    "text": "Jerusalem: the crusader sack of 1099",
+    "meaning": "The 11th-century chapter centres on the First Crusade's capture of Jerusalem and the slaughter that followed. Marozzi shows how a city holy to three faiths became a lasting symbol of conflict.",
+    "apply": "Before a hard negotiation, write down what the place or deal means to the other side, not just to you."
+   },
+   {
+    "type": "idea",
+    "text": "Cairo: a Fatimid foundation became a power centre",
+    "meaning": "The Fatimids founded Cairo in 969, and later Salahuddin ruled from it. The city grew into one of the great capitals of the Muslim world, a hub of scholarship and trade.",
+    "apply": "Note which of your projects began as a side venture and now carries the most weight. Fund it properly."
+   },
+   {
+    "type": "idea",
+    "text": "Fez: learning anchored in a university mosque",
+    "meaning": "Fez is home to the Qarawiyyin, founded in 859 by Fatima al-Fihri and often cited as one of the oldest continuously operating places of learning. The city's medina still shows a medieval urban fabric.",
+    "apply": "Invest in one durable institution in your life, a course, a mentor or a library, rather than another quick fix."
+   },
+   {
+    "type": "idea",
+    "text": "Samarkand: Timur's capital of conquest and beauty",
+    "meaning": "In the 14th century Timur ruled from Samarkand, pouring the spoils of brutal campaigns into monuments and gathering craftsmen from conquered lands. Splendour and violence sat side by side.",
+    "apply": "When judging a company's shiny assets, ask how they were paid for and whether that source can last."
+   },
+   {
+    "type": "idea",
+    "text": "Constantinople: 1453 opened the Ottoman era",
+    "meaning": "Mehmed II's conquest of Constantinople in 1453 ended the Byzantine Empire and gave the Ottomans an imperial capital. As Istanbul it became the seat of one of history's longest-lasting dynasties.",
+    "apply": "Identify the one strategic asset in your market that would change everything if captured. Track who is closest."
+   },
+   {
+    "type": "idea",
+    "text": "Isfahan: Shah Abbas built 'half the world'",
+    "meaning": "In the 17th century Shah Abbas I made Isfahan the Safavid capital and filled it with grand squares, mosques and bazaars. A Persian saying called the city 'half the world'.",
+    "apply": "Design one shared space, physical or digital, where your team's work is visible to everyone."
+   },
+   {
+    "type": "idea",
+    "text": "Openness and trade, not conquest alone, made cities thrive",
+    "meaning": "Across the centuries, from Beirut to Dubai and Doha, Marozzi's cities flourish when they welcome trade, newcomers and ideas, and decline when closed or misruled. The pattern is the book's quiet thesis.",
+    "apply": "In your next review of a city, firm or team, score openness to outside talent alongside the financials."
+   }
+  ]
  }
 ]
