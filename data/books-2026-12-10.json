@@ -769,5 +769,90 @@
     "apply": "Choose one skill central to your role, such as modeling or valuation, and schedule 30 minutes of deliberate practice this week."
    }
   ]
+ },
+ {
+  "id": "mini-habits-2026121009",
+  "title": "Mini Habits",
+  "author": "Stephen Guise",
+  "color": "#5a2e14",
+  "library": "work",
+  "shelf": "habits",
+  "order": 471,
+  "source": "hourly",
+  "createdAt": 1796914488022,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "One push-up beat a year of failed fitness goals.",
+    "meaning": "Guise kept failing at workout resolutions. Late in 2012 he challenged himself to do just one push-up; once on the floor he kept going and finished a full workout. The tiny commitment removed the resistance that big goals created.",
+    "apply": "Pick one habit you keep abandoning and shrink it to a 60-second version. Do only that tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "Make the habit stupid small, too small to fail.",
+    "meaning": "A mini habit is a positive behaviour so small you would feel silly skipping it: one push-up, two pages, fifty words. Because the bar is almost zero, you can hit it on your worst day, and consistency is what builds the habit.",
+    "apply": "Rewrite one goal as a daily minimum you could do while exhausted, e.g. read 2 pages of an annual report."
+   },
+   {
+    "type": "idea",
+    "text": "Motivation is unreliable; lean on willpower instead.",
+    "meaning": "Guise argues motivation rises and falls with mood and energy, so a plan that needs it breaks on bad days. Willpower can be deliberately applied, and a mini habit asks for so little of it that you can always afford the cost.",
+    "apply": "Notice when you wait to feel like working this week. Start the tiny version anyway, without the feeling."
+   },
+   {
+    "type": "idea",
+    "text": "Big goals drain willpower before you even start.",
+    "meaning": "He cites research on willpower depletion, listing effort, perceived difficulty, negative mood, fatigue and blood sugar as drains. Note that ego-depletion findings have struggled to replicate, but the practical point holds: daunting tasks invite avoidance.",
+    "apply": "Before a hard task, name the smallest first step and do only that. Let starting be the whole win."
+   },
+   {
+    "type": "idea",
+    "text": "Repetition moves a behaviour from effort to autopilot.",
+    "meaning": "Habits form as repeated actions shift control from the deliberate prefrontal cortex to the automatic basal ganglia. Small daily repetitions count; the size of each rep matters far less than the streak of showing up.",
+    "apply": "Track one mini habit on a calendar for 30 days. Judge success only by unbroken days, not output."
+   },
+   {
+    "type": "idea",
+    "text": "Bonus reps are welcome, but never raise the bar.",
+    "meaning": "Once started you will often do more, which Guise calls bonus reps. The trick is to keep the official requirement tiny, so an extra-good day never becomes tomorrow's mandatory standard and resistance stays low.",
+    "apply": "When you exceed your mini goal, log it as a bonus. Leave tomorrow's requirement exactly as small."
+   },
+   {
+    "type": "idea",
+    "text": "Run a few mini habits at once, not a dozen.",
+    "meaning": "Because each is cheap, you can stack several, but Guise advises keeping to a handful, around four at most. Too many small demands add up and reintroduce the willpower strain the method is meant to avoid.",
+    "apply": "Choose at most three mini habits for work, such as one cold email, one page of notes, one model check."
+   },
+   {
+    "type": "idea",
+    "text": "Dig into your why before you commit.",
+    "meaning": "His steps start by choosing habits and asking why you want each one, repeatedly, until you hit a root reason. A habit tied to something you value survives longer than one adopted because it sounds productive.",
+    "apply": "For one habit, ask why five times in writing. Drop it if the root reason feels borrowed."
+   },
+   {
+    "type": "idea",
+    "text": "Anchor each habit to a time or an existing routine.",
+    "meaning": "A habit needs a cue. Guise offers two kinds: a fixed time of day, or an activity you already do, like after morning coffee. The cue removes the daily decision about when, which is where many plans quietly die.",
+    "apply": "Attach one mini habit to something you never skip: after opening your laptop, read one filing page."
+   },
+   {
+    "type": "idea",
+    "text": "Reward yourself, and write it all down.",
+    "meaning": "Rewards reinforce the loop, and completing a habit can become its own reward. Writing habits down and checking them off daily keeps them visible and turns progress into something you can see.",
+    "apply": "Put your mini habits on a sticky note by your desk and tick them daily. Treat the tick as the reward."
+   },
+   {
+    "type": "idea",
+    "text": "Expect nothing big, and stay free of pressure.",
+    "meaning": "Guise warns against secretly hoping a mini habit will produce huge results fast. High expectations recreate the pressure that killed past attempts. Meet the small requirement, enjoy any extra, and let results compound.",
+    "apply": "Each evening this week, count the mini habit done as a full success, regardless of how much you did."
+   },
+   {
+    "type": "idea",
+    "text": "You know it's a habit when it gets boring.",
+    "meaning": "Signs a habit has formed: no resistance, it feels like part of who you are, you do it without deciding, and it seems normal or even dull. Only then consider adding a new mini habit.",
+    "apply": "Review your habit list on Friday. Mark any that now run without thought, and add one new mini habit."
+   }
+  ]
  }
 ]
