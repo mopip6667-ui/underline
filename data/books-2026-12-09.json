@@ -1783,5 +1783,90 @@
     "apply": "Write a one-page playbook for the worst plausible shock to your portfolio or business, and file it."
    }
   ]
+ },
+ {
+  "title": "The Art of Action",
+  "author": "Stephen Bungay",
+  "color": "#3a1f2e",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 459,
+  "source": "hourly",
+  "createdAt": 1796871184870,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Three gaps sit between every plan, action and outcome.",
+    "meaning": "Bungay names them: the knowledge gap (what we'd like to know vs. what we know), the alignment gap (what we want people to do vs. what they do) and the effects gap (what we expect our actions to achieve vs. what they actually achieve).",
+    "apply": "Pick one project that slipped this quarter and label which of the three gaps caused it."
+   },
+   {
+    "type": "idea",
+    "text": "Friction, not incompetence, is why plans go wrong.",
+    "meaning": "Borrowing from Clausewitz, Bungay argues friction is built in: information is always incomplete, people are independent agents and the environment reacts. Blaming individuals misses that the gaps would appear with any team.",
+    "apply": "In your next post-mortem, ask what friction the plan ignored before asking who made a mistake."
+   },
+   {
+    "type": "idea",
+    "text": "The instinctive fixes make each gap wider.",
+    "meaning": "Faced with friction, managers demand more information, write more detailed instructions and tighten controls. Bungay shows each response backfires: more data slows decisions, more detail leaves no room to adapt, more control stops people thinking.",
+    "apply": "Spot one report, approval or instruction you added after a setback and test whether it actually helped."
+   },
+   {
+    "type": "idea",
+    "text": "The cure came from the Prussian army after Napoleon.",
+    "meaning": "After its crushing defeat at Jena in 1806, the Prussian army rethought command. Under Helmuth von Moltke the Elder this matured into mission command: officers were told the intent behind orders and trusted to act on it.",
+    "apply": "Read your last instruction to your team. Does it say why, or only what?"
+   },
+   {
+    "type": "idea",
+    "text": "Close the knowledge gap: plan less, define intent.",
+    "meaning": "Since you can never know enough, don't try to plan everything in detail. Work out what really matters and state clearly what you are trying to achieve and why, so others can fill the gaps sensibly.",
+    "apply": "Before your next assignment, write the outcome and its purpose in two sentences before listing any tasks."
+   },
+   {
+    "type": "idea",
+    "text": "Close the alignment gap: let each level decide how.",
+    "meaning": "Instead of dictating actions, pass down the what and the why and let each level work out how. People closest to the work then translate intent into their own tasks, which builds ownership.",
+    "apply": "Hand a team member a goal with its purpose and ask them to propose the method."
+   },
+   {
+    "type": "idea",
+    "text": "Close the effects gap: give freedom to adjust.",
+    "meaning": "When results differ from expectations, people should be free to change their actions within agreed boundaries, guided by the intent rather than the original plan. Rigid plans fail the moment reality moves.",
+    "apply": "Agree explicit boundaries (budget, time, risk) on one project, then let the owner adapt freely inside them."
+   },
+   {
+    "type": "idea",
+    "text": "Directed opportunism: aligned and autonomous at once.",
+    "meaning": "Bungay's term for the goal. Most firms assume a trade-off between control and freedom. Mission command gets both: high alignment around intent and high autonomy in execution, so people seize opportunities that serve the strategy.",
+    "apply": "Ask your team which recent opportunity they spotted but didn't act on, and why not."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is a direction, not a detailed plan.",
+    "meaning": "Bungay treats strategy as a framework for decisions: a clear intent about where to go and why. It should help people choose when the unexpected happens, not prescribe a timetable that breaks on contact.",
+    "apply": "Rewrite your team's strategy as one sentence starting 'We will... in order to...'."
+   },
+   {
+    "type": "idea",
+    "text": "Briefing and backbriefing build shared understanding.",
+    "meaning": "After receiving a brief, subordinates work out their own tasks and then report back what they plan to do and why. The backbrief exposes misunderstandings before execution, while they are still cheap to fix.",
+    "apply": "After delegating something important this week, ask for a five-minute backbrief of their plan."
+   },
+   {
+    "type": "idea",
+    "text": "Keep the main thing simple enough to remember.",
+    "meaning": "Intent only guides decisions if people can recall it under pressure. Bungay urges leaders to strip messages to the essentials, separating what matters most from everything else and repeating it.",
+    "apply": "Ask three colleagues to state your team's top priority. If the answers differ, simplify it."
+   },
+   {
+    "type": "idea",
+    "text": "Autonomy only works on trust and shared training.",
+    "meaning": "Mission command is not a free-for-all. The Prussians relied on rigorous training, a common way of thinking and leaders who tolerated honest mistakes. Without that foundation, delegation produces confusion.",
+    "apply": "When someone errs while acting on clear intent, discuss the reasoning before the result."
+   }
+  ],
+  "id": "the-art-of-action-2026120921"
  }
 ]
