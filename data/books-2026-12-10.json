@@ -338,5 +338,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "No Rules Rules"
+ },
+ {
+  "id": "pensees-2026121004",
+  "author": "Blaise Pascal",
+  "cards": [
+   {
+    "apply": "Before your next decision, ask which mind it needs: a careful model or seasoned judgment. Then bring in someone strong in the other.",
+    "meaning": "Pascal opens by contrasting the geometric mind, which reasons step by step from a few clear principles, with the intuitive mind, which grasps many subtle principles at a glance. Each fails where the other excels.",
+    "text": "Two minds: the mathematical and the intuitive",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next pitch or review, ask questions that lead the other person to the key point instead of stating it outright.",
+    "meaning": "Fragment 10 continues: than by those which have come into the mind of others. Pascal saw that people defend conclusions they reach themselves and resist ones handed to them.",
+    "text": "People are generally better persuaded by the reasons which they have themselves discovered",
+    "type": "quote"
+   },
+   {
+    "apply": "Block 20 minutes this week with no phone or inbox and just think about one problem. Notice the urge to escape.",
+    "meaning": "From fragment 139 on diversion. Pascal argues we chase hunting, gambling and busyness not for the prize but to avoid sitting alone with our thoughts about our condition.",
+    "text": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+    "type": "quote"
+   },
+   {
+    "apply": "List the three distractions you reach for most when work gets hard, and pick one to remove during deep-work hours.",
+    "meaning": "Fragment 171 (the odd 'this it' is in the printed translation). Distraction numbs discomfort, but it also stops us from reflecting on what matters and changing course.",
+    "text": "The only thing which consoles us for our miseries is diversion, and yet this it the greatest of our miseries.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one routine task today and give it full attention instead of rehearsing tomorrow's meetings.",
+    "meaning": "In fragment 172 Pascal notes we fret over the past and plan the future, treating the present only as a means. 'So we never live, but we hope to live,' always preparing to be happy.",
+    "text": "We never live in the present; we only hope to live",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next forecast or investment memo, name one small trigger that could swing the outcome and how you'd spot it early.",
+    "meaning": "Fragment 162 is Pascal's famous point about contingency: huge outcomes can hinge on tiny, arbitrary causes, here the beauty that drew Roman leaders to Cleopatra.",
+    "text": "Cleopatra's nose: had it been shorter, the whole aspect of the world would have been altered.",
+    "type": "quote"
+   },
+   {
+    "apply": "When you feel sure about a complex market or project, write down what you can't see at both the big-picture and detail level.",
+    "meaning": "Pascal pictures humans suspended between the infinitely large cosmos and the infinitely small, unable to grasp either end. That middle position should humble our claims to certainty.",
+    "text": "Man sits between two infinities, the vast and the tiny",
+    "type": "idea"
+   },
+   {
+    "apply": "Set aside time this week to write down what you actually want your work to add up to, beyond the next quarter.",
+    "meaning": "Fragment 206 captures the unease of the new scientific cosmos: a universe vast and indifferent, offering no answers on its own. For Pascal this dread pushes us to take the big questions seriously.",
+    "text": "The eternal silence of these infinite spaces frightens me.",
+    "type": "quote"
+   },
+   {
+    "apply": "Treat your thinking time as your real asset: protect one block each day for reading or reflection, not reactive work.",
+    "meaning": "Pascal says a drop of water could kill a person, yet humans are nobler than the universe because they know they die and it knows nothing. Our dignity lies in thought, so we should think well.",
+    "text": "Man is a fragile reed, but a thinking reed",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or hire looks perfect on paper but feels wrong, write down the unease and investigate it before you sign.",
+    "meaning": "Pascal holds that we know first principles and many truths by intuition, the 'heart', not by proof. Reason alone can't justify everything it depends on, so pure logic has limits.",
+    "text": "The heart has its reasons that reason cannot know",
+    "type": "idea"
+   },
+   {
+    "apply": "For a decision you're stuck on, sketch the payoffs: what you lose if wrong vs. what you gain if right, not just the odds.",
+    "meaning": "Fragment 233, the Wager. Pascal argues you cannot avoid betting, so compare outcomes: the stakes are lopsided, a finite cost against an infinite possible reward. It's an early use of expected-value reasoning.",
+    "text": "Let us weigh the gain and the loss in wagering that God is.",
+    "type": "quote"
+   },
+   {
+    "apply": "Look for one low-cost, high-upside bet at work this week, like a small pilot or a cold email, and take it.",
+    "meaning": "Also from the Wager. Pascal stresses asymmetry: when the downside is bounded and the upside unbounded, even a modest probability justifies the bet. Critics question his assumptions, but the logic of asymmetric payoffs endures.",
+    "text": "If you gain, you gain all; if you lose, you lose nothing.",
+    "type": "quote"
+   }
+  ],
+  "color": "#1e2f4a",
+  "createdAt": 1796896487474,
+  "library": "mind",
+  "order": 466,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Pensées"
  }
 ]
