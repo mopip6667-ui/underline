@@ -429,5 +429,90 @@
     "apply": "Block a real break this week, such as a walk outside or an evening with friends, and protect it like a meeting."
    }
   ]
+ },
+ {
+  "id": "discipline-is-destiny-2026121110",
+  "title": "Discipline Is Destiny",
+  "author": "Ryan Holiday",
+  "color": "#3a2a10",
+  "library": "work",
+  "shelf": "habits",
+  "order": 491,
+  "source": "hourly",
+  "createdAt": 1797004374270,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Self-discipline is the virtue that makes every other virtue possible.",
+    "meaning": "Holiday frames temperance as one of the four Stoic virtues and argues that courage, justice and wisdom all collapse without it. Talent and ambition only compound when you can govern your impulses.",
+    "apply": "Name one area where your results lag your ability. Write the single habit that would close the gap and start it tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "Start with the body: master the small physical things first.",
+    "meaning": "The book opens with the exterior self: sleep, exercise, diet, dress, possessions. These are daily, visible tests of restraint, and winning them builds the muscle you need for harder choices.",
+    "apply": "Pick one physical standard for this week, like a fixed bedtime or a daily walk, and track it with a simple check mark."
+   },
+   {
+    "type": "idea",
+    "text": "Lou Gehrig's real strength was showing up, every single day.",
+    "meaning": "Gehrig played 2,130 consecutive games, often through injury, without self-promotion. Holiday uses him to show that discipline looks less like heroics and more like quiet, unglamorous consistency.",
+    "apply": "Identify the boring recurring task your work depends on, such as updating a model or pipeline, and do it on schedule every day."
+   },
+   {
+    "type": "idea",
+    "text": "Win the morning: the first battle of the day matters most.",
+    "meaning": "Holiday leans on Marcus Aurelius urging himself out of bed to do the work of a human being. Rising early isn't the point; choosing duty over comfort at the first decision of the day is.",
+    "apply": "Protect the first 60 minutes of your workday for your most important task before opening email or chat."
+   },
+   {
+    "type": "idea",
+    "text": "Sweat on purpose: voluntary hardship makes you harder to break.",
+    "meaning": "Training, cold, fasting and other chosen discomforts prepare you for the hardship you don't choose. Seneca recommended practising poverty for a few days so it loses its power to frighten.",
+    "apply": "Schedule one deliberately hard workout or uncomfortable task this week and finish it without negotiating with yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Own fewer things so fewer things own you.",
+    "meaning": "Possessions and luxuries create dependence and worry. Holiday argues that wanting less is a form of freedom, because every desire is a lever someone else can pull.",
+    "apply": "Before your next non-essential purchase, wait 72 hours. Note how often the urge simply disappears."
+   },
+   {
+    "type": "idea",
+    "text": "Slow down: patience is discipline applied to time.",
+    "meaning": "In the section on temperament Holiday argues that hurry produces mistakes and that real masters move deliberately. Rushing is often impulse dressed up as productivity.",
+    "apply": "On your next big decision or analysis, add one deliberate review pass the day after you think you're done."
+   },
+   {
+    "type": "idea",
+    "text": "Mastering your temper is a lifelong, daily practice.",
+    "meaning": "Holiday draws on figures like George Washington, who was known for a fierce temper that he worked hard to keep in check. Self-control isn't the absence of strong feelings but governing them.",
+    "apply": "When a message angers you this week, draft your reply, then wait an hour before sending or rewriting it."
+   },
+   {
+    "type": "idea",
+    "text": "Do the work daily, whether or not it feels inspiring.",
+    "meaning": "Writers and artists Holiday profiles kept routines whether or not inspiration arrived. Professionals rely on systems, not moods, to produce.",
+    "apply": "Set a fixed daily output target for your core craft, such as pages, pitches or calls, and hit it regardless of how you feel."
+   },
+   {
+    "type": "idea",
+    "text": "Moderation is strength: knowing when enough is enough.",
+    "meaning": "Excess in work, ambition or pleasure is a lack of control just as laziness is. Holiday praises people who could stop: rest, say no and decline the extra round.",
+    "apply": "Define a hard stop time for work on two days this week and keep it, even if more could be done."
+   },
+   {
+    "type": "idea",
+    "text": "Be strict with yourself and tolerant with others.",
+    "meaning": "The final part turns to the soul. Holiday argues self-discipline should never curdle into judging others; the disciplined person holds the high standard for themselves and extends grace outward.",
+    "apply": "Next time a colleague misses a standard, ask what got in their way before critiquing. Save the rigour for your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline compounds into character, and character is destiny.",
+    "meaning": "The title echoes Heraclitus' idea that character is fate. Small acts of restraint, repeated, become who you are, and who you are decides what happens to you.",
+    "apply": "Write down the person you want to be in five years and one daily behaviour they'd have. Start that behaviour today."
+   }
+  ]
  }
 ]
