@@ -83,5 +83,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "The Education of a Value Investor"
+ },
+ {
+  "author": "Gary Klein",
+  "cards": [
+   {
+    "apply": "This week, when a project surprises you, write down the old explanation you held and the new one that replaced it.",
+    "meaning": "Klein defines an insight as an unexpected change in how we understand something: the story we use to explain events jumps to a better one. He studied 120 real cases, from cops to scientists, to see how these shifts actually happen.",
+    "text": "Insights are unexpected shifts to a better story",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next review of a deal or report, list three details that don't fit the main narrative and chase one down.",
+    "meaning": "A police officer saw the driver of an expensive new car flick cigarette ash onto its upholstery. Nobody treats their own new car that way, so he suspected it was stolen, and it was. Small anomalies can unlock a whole new story.",
+    "text": "Notice the detail that doesn't fit",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a stuck problem and ask which path fits: do you need a new input, a hard contradiction, or a forced rethink?",
+    "meaning": "Klein's cases sorted into three routes: connections (linking ideas, coincidences and curiosity), contradictions (something clashes with what we believe), and creative desperation (being trapped and forced to rethink). Each works differently.",
+    "text": "Three paths lead to insight",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes this week reading outside your sector, and note one idea that might transfer to your work.",
+    "meaning": "On the connection path, a fresh piece of information joins what we already know and suggests a new pattern. Exposure matters: reading widely and talking with people outside your field gives you more pieces to connect.",
+    "text": "Connections: new inputs combine with old knowledge",
+    "type": "idea"
+   },
+   {
+    "apply": "When numbers look too good or too smooth, write the question they raise and refuse to close it until it is answered.",
+    "meaning": "Harry Markopolos saw that Bernie Madoff's smooth, steady returns were inconsistent with his stated strategy. Instead of rationalising the mismatch, he took it seriously and kept warning regulators that it pointed to fraud.",
+    "text": "Contradictions: trust the clash, don't explain it away",
+    "type": "idea"
+   },
+   {
+    "apply": "When stuck, list the assumptions behind your plan and ask which one, if dropped, would open a way out.",
+    "meaning": "At Mann Gulch in 1949, foreman Wagner Dodge, cornered by a racing fire, lit an escape fire and lay in the burned patch while it passed. The insight came from discarding the belief that fire is always the enemy.",
+    "text": "Desperation: drop the assumption that traps you",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't wait for a eureka moment. Actively hunt for clues and contradictions on a problem today.",
+    "meaning": "The classic model says insight follows preparation, then an incubation period, then a flash. Klein found many of his cases skipped incubation entirely: the shift came quickly once the right clue or contradiction appeared.",
+    "text": "Incubation isn't always needed",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one belief about your market or team you'd be most upset to lose, and test it against fresh evidence.",
+    "meaning": "Klein lists the common blockers: holding a flawed belief too tightly, lacking relevant experience, taking a passive stance, and reasoning only in concrete terms. The flawed belief is often the hardest to see because it feels like fact.",
+    "text": "What blocks insight",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your team's goals. If they're all about avoiding mistakes, add one goal about discovering something new.",
+    "meaning": "Klein draws two arrows: a down arrow for cutting errors and uncertainty, an up arrow for gaining insights. Real performance gains need both, but checklists and controls only push the down arrow.",
+    "text": "Performance = fewer errors + more insights",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask someone junior what they think the team is getting wrong, and commit to testing one point they raise.",
+    "meaning": "Firms prize predictability and perfection, so they filter out disruptive ideas that create uncertainty. Insights often surface from junior or unexpected people and get dismissed before anyone tests them.",
+    "text": "Organisations quietly suppress insight",
+    "type": "idea"
+   },
+   {
+    "apply": "When coaching a colleague this week, ask what they believed would happen before correcting what they did.",
+    "meaning": "To help someone gain an insight, Klein suggests diagnosing the specific mistaken belief behind their errors rather than just correcting the behaviour. Change the story and better actions follow.",
+    "text": "Help others by finding their flawed belief",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short 'that's odd' log for a week and review it Friday for patterns worth investigating.",
+    "meaning": "Klein closes by urging an active, curious stance: notice coincidences, take anomalies seriously, and question your stories. Insight is less a lucky flash than the result of being ready to see what others overlook.",
+    "text": "Stay curious and actively look",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1f4a",
+  "createdAt": 1796971986009,
+  "library": "psych",
+  "order": 487,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Seeing What Others Don't",
+  "id": "seeing-what-others-dont-2026121101"
  }
 ]
