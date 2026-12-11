@@ -769,5 +769,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "The Chip"
+ },
+ {
+  "id": "hatching-twitter-2026121114",
+  "title": "Hatching Twitter",
+  "author": "Nick Bilton",
+  "color": "#0f3a4a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 495,
+  "source": "hourly",
+  "createdAt": 1797018769280,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Twitter was born inside a dying podcast startup.",
+    "meaning": "Twitter began as a side project at Odeo, a podcasting company co-founded by Noah Glass and Evan Williams. When Apple built podcasts into iTunes in 2005, Odeo's core business was suddenly doomed and the team went looking for something new.",
+    "apply": "When your core product is threatened, run a short sprint on side ideas from the team before cutting costs."
+   },
+   {
+    "type": "idea",
+    "text": "The best idea came from an engineer's pet obsession.",
+    "meaning": "Jack Dorsey had long been fascinated by dispatch systems and wanted a way to share your current status. In a 2006 brainstorm he pitched it; Noah Glass championed it, and the name 'twttr' followed. Big products often start as someone's niche fixation.",
+    "apply": "Ask each person on your team what small problem they can't stop thinking about, and write the answers down."
+   },
+   {
+    "type": "idea",
+    "text": "Founders get written out when they lose the room.",
+    "meaning": "Noah Glass named and pushed the early product, yet Evan Williams forced him out in 2006 and he was largely erased from the official story. Bilton's reporting restores his role and shows how credit follows power, not contribution.",
+    "apply": "Keep a dated record of your contributions on major projects; memory and credit fade fast inside fast-moving teams."
+   },
+   {
+    "type": "idea",
+    "text": "Buying back the company reset who owned the upside.",
+    "meaning": "Williams bought Odeo back from its investors in 2006, folding it into a new firm, Obvious Corp., which kept Twitter. Early backers who sold out missed one of the decade's big wins, a lesson in how cheap exits can hide real option value.",
+    "apply": "Before selling or writing off a small position, list any hidden options it carries that the price ignores."
+   },
+   {
+    "type": "idea",
+    "text": "A single conference turned a toy into a movement.",
+    "meaning": "At South by Southwest in 2007 Twitter put screens of live tweets in the hallways, and attendees used it to find each other and swap news. Usage jumped and the tech press took notice. A product built for broadcasting found its fit in a crowd.",
+    "apply": "Pick one live event or meeting this week where your product or idea can be used in real time, not just shown."
+   },
+   {
+    "type": "idea",
+    "text": "Growth without infrastructure becomes a public outage.",
+    "meaning": "Twitter's servers buckled as usage soared, and the 'fail whale' error page became a running joke. Bilton shows how unglamorous engineering debt threatened a product people loved. Demand you can't serve damages trust faster than slow growth.",
+    "apply": "Identify the one system in your work that would break first if volume doubled, and schedule time to shore it up."
+   },
+   {
+    "type": "idea",
+    "text": "A visionary is not automatically a manager.",
+    "meaning": "Jack Dorsey was the first CEO, but the book describes a chaotic operation, missed fixes and a habit of leaving early for outside pursuits. In 2008 the board, with Williams, removed him as CEO. Inventing a product and running a company are different jobs.",
+    "apply": "Write down which part of your role is invention and which is operation, and find help for the part you do worse."
+   },
+   {
+    "type": "idea",
+    "text": "Exile can be the start of a reinvention.",
+    "meaning": "After his ouster Dorsey co-founded Square and recast himself in public as Twitter's sole inventor, with a carefully styled persona. He later returned to Twitter as executive chairman. Losing a title did not end his ambitions; it sharpened them.",
+    "apply": "After a setback, spend an hour mapping what you still control: skills, network, reputation, and one next project."
+   },
+   {
+    "type": "idea",
+    "text": "The product's purpose was fought over for years.",
+    "meaning": "Dorsey saw Twitter as a way to share status, 'what are you doing?' Williams saw it as a way to share news and events. In 2009 the prompt became 'What's happening?', a sign of whose view had won. Disputes over purpose drive every later decision.",
+    "apply": "Write one sentence stating what your product or team is for, and ask two colleagues if they would write the same one."
+   },
+   {
+    "type": "idea",
+    "text": "Real-world events proved what Twitter really was.",
+    "meaning": "During the 2009 protests in Iran, Twitter became a channel for news from the streets, and the U.S. State Department asked the company to delay planned maintenance. Users, not founders, showed the product was a real-time news network.",
+    "apply": "Look at how customers actually use what you sell, not how you pitched it, and adjust your positioning to match."
+   },
+   {
+    "type": "idea",
+    "text": "The palace coup comes around again.",
+    "meaning": "In 2010 Williams was himself pushed out as CEO, with Dorsey among those working behind the scenes, and Dick Costolo took over. Bilton's point is that each founder used the board against another, and none was safe for long.",
+    "apply": "Know who sits on the board or committee that decides your role, and what each of them thinks of your results."
+   },
+   {
+    "type": "idea",
+    "text": "Friendship breaks when money and ego grow.",
+    "meaning": "Hatching Twitter is less about technology than about four friends whose trust collapsed as the stakes rose. Clear roles, honest feedback and fair credit might have spared them years of betrayal.",
+    "apply": "Agree on roles, decision rights and how credit is shared in writing with any partner before the stakes rise."
+   }
+  ]
  }
 ]
