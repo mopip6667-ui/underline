@@ -1619,5 +1619,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "The Hour Between Dog and Wolf"
+ },
+ {
+  "id": "empire-of-pain-2026121019",
+  "title": "Empire of Pain",
+  "author": "Patrick Radden Keefe",
+  "color": "#4a1830",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 481,
+  "source": "hourly",
+  "createdAt": 1796950381086,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The Sacklers built a fortune by marketing medicine like soap",
+    "meaning": "Keefe opens with Arthur Sackler, a psychiatrist who became a pioneer of pharmaceutical advertising, famously helping sell Valium for Roche. His playbook of courting doctors, funding 'education' and blurring ads with science shaped the industry Purdue later exploited.",
+    "apply": "Next time you read a glowing industry report, check who paid for it and whether that changes how you weigh it."
+   },
+   {
+    "type": "idea",
+    "text": "Philanthropy can launder a reputation as well as a fortune",
+    "meaning": "The Sackler name went on wings of the Met, the Louvre and top universities, while the source of the money stayed in the background. Keefe shows how giving bought prestige and deflected scrutiny for decades.",
+    "apply": "When a company leans on its charity or ESG story, compare it with what its core product actually does to customers."
+   },
+   {
+    "type": "idea",
+    "text": "OxyContin was born from a patent cliff",
+    "meaning": "Purdue's MS Contin morphine pill was losing patent protection, so the family needed a successor. Putting oxycodone into the same timed-release coating gave them OxyContin in 1996, a new branded product with a long runway.",
+    "apply": "For any drug company you look at, map when its top products lose exclusivity and what management plans to replace them with."
+   },
+   {
+    "type": "quote",
+    "text": "\"A blizzard of prescriptions that will bury the competition.\"",
+    "meaning": "Richard Sackler's line at the OxyContin launch, as quoted in the book. Keefe uses it to show the family saw the drug as a market-share weapon, with volume as the overriding goal.",
+    "apply": "Listen for how leaders describe their goals; if it's only volume, ask what checks exist on how that volume is won."
+   },
+   {
+    "type": "idea",
+    "text": "One wobbly label sentence opened the floodgates",
+    "meaning": "The FDA allowed Purdue to say the delayed absorption was 'believed to reduce' abuse potential, a claim with little evidence behind it. The examiner who approved it later took a job at Purdue, a revolving door Keefe highlights.",
+    "apply": "When a thesis rests on a regulator's approval, read the actual label or ruling yourself, not the company's summary of it."
+   },
+   {
+    "type": "idea",
+    "text": "A five-sentence letter became 'less than 1% addiction'",
+    "meaning": "Sales pitches leaned on a short 1980 letter to a medical journal about hospital patients, stretching it into a claim that addiction risk was tiny for everyone. It was never a study of long-term outpatient use.",
+    "apply": "Trace one statistic in a pitch deck this week back to its original source and check it says what's claimed."
+   },
+   {
+    "type": "idea",
+    "text": "'Pseudoaddiction' turned warning signs into sales",
+    "meaning": "Purdue promoted the idea that patients seeking more pills were undertreated, not addicted, so the answer was a higher dose. Bigger doses meant more revenue, so the theory aligned perfectly with the incentive.",
+    "apply": "Be suspicious of any framework where every bad signal conveniently argues for buying more of the product."
+   },
+   {
+    "type": "idea",
+    "text": "Sales bonuses pointed reps at the heaviest prescribers",
+    "meaning": "Reps were rewarded for pushing higher doses and targeted doctors who wrote the most opioid prescriptions, some running pill mills. Keefe shows incentives steering behaviour long after harm was visible.",
+    "apply": "Look at how a company pays its salesforce; incentive design often predicts conduct better than its code of ethics."
+   },
+   {
+    "type": "idea",
+    "text": "A 2007 guilty plea cost the company, not the family",
+    "meaning": "Purdue's affiliate and three executives pleaded guilty to misbranding OxyContin and paid hundreds of millions of dollars. No Sackler was charged, and sales kept growing afterwards, which Keefe calls a missed turning point.",
+    "apply": "When a company settles, ask whether the penalty changed the economics of the behaviour or was just a cost of doing business."
+   },
+   {
+    "type": "idea",
+    "text": "Reformulation shifted the crisis rather than ending it",
+    "meaning": "In 2010 Purdue released a harder-to-crush OxyContin, which helped protect its franchise. Many people already dependent turned to heroin and later fentanyl, so the epidemic changed shape instead of fading.",
+    "apply": "When a fix is announced for a big problem, ask where the demand goes next and who absorbs the second-order effects."
+   },
+   {
+    "type": "idea",
+    "text": "Billions left the company before the bill came due",
+    "meaning": "As lawsuits mounted, the family withdrew more than $10 billion from Purdue, then put it into bankruptcy in 2019. Keefe argues the structure let them keep much of the fortune while the company absorbed the claims.",
+    "apply": "In any distressed credit you study, check the cash paid out to owners in the years before trouble; it can matter for recoveries."
+   },
+   {
+    "type": "idea",
+    "text": "Public shame achieved what courts struggled to",
+    "meaning": "Artist Nan Goldin's protests in museum galleries pushed institutions to drop the Sackler name, with the Louvre and the Met among them. Keefe shows reputation can move faster than litigation.",
+    "apply": "Add reputational risk to one investment memo this week: who could turn public opinion against this business, and how fast?"
+   }
+  ]
  }
 ]
