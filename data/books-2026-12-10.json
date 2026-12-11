@@ -1874,5 +1874,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "Firefighting"
+ },
+ {
+  "id": "competing-against-luck-2026121022",
+  "title": "Competing Against Luck",
+  "author": "Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan",
+  "color": "#4a1f3a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 484,
+  "source": "hourly",
+  "createdAt": 1796961162062,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Too much innovation is left to luck, not understanding",
+    "meaning": "Christensen argues most new products fail because firms study correlations in customer data rather than causes. Knowing that buyers are 35 and suburban doesn't explain why they buy. Without a causal theory, success is a gamble.",
+    "apply": "Pick one product decision this week and write down the causal story behind it, not just the data pattern that supports it."
+   },
+   {
+    "type": "idea",
+    "text": "Customers don't buy products; they hire them for a job",
+    "meaning": "The book's core idea: people pull a product into their lives to make progress. When something does the job well they keep hiring it; when it doesn't they fire it and hire something else.",
+    "apply": "Ask three recent customers: what were you trying to get done when you chose us, and what did you use before?"
+   },
+   {
+    "type": "idea",
+    "text": "A job is progress in a specific circumstance",
+    "meaning": "A job is not a task or a need in the abstract. It is the progress someone seeks in a particular situation: where they are, when, and with what constraints. The circumstance defines what good looks like.",
+    "apply": "Rewrite one customer persona as a circumstance: 'When I'm ___, I want to ___, so I can ___.'"
+   },
+   {
+    "type": "idea",
+    "text": "The milkshake was hired to fill a boring commute",
+    "meaning": "A fast-food chain found many shakes sold early in the morning to solo drivers. They hired it to make a long drive less dull and keep them full till lunch. Competitors were bagels and bananas, not other shakes.",
+    "apply": "For one product you cover or sell, list the non-obvious rivals customers really compare it with for the same job."
+   },
+   {
+    "type": "idea",
+    "text": "Jobs have functional, social and emotional sides",
+    "meaning": "Getting the practical task done is only part of it. People also care how a choice makes them feel and how it makes them look to others. Ignoring those layers leaves products that work but aren't chosen.",
+    "apply": "In your next pitch or memo, name the emotional and social stakes for the reader, not only the functional benefit."
+   },
+   {
+    "type": "idea",
+    "text": "Circumstances matter more than demographics",
+    "meaning": "Two very different people in the same situation often hire the same solution, while one person hires different things in different moments. Segmenting by attributes hides the job; segmenting by circumstance reveals it.",
+    "apply": "Re-cut one customer or market segment by situation of use instead of age, income or industry, and compare what you see."
+   },
+   {
+    "type": "idea",
+    "text": "Your biggest competitor is often doing nothing at all",
+    "meaning": "Nonconsumption, people who would like progress but find every option too costly or awkward, is frequently the largest market. Winning it means making the job easier, not beating rivals on features.",
+    "apply": "Identify one group who should use your product or service but doesn't, and list the barriers that stop them."
+   },
+   {
+    "type": "idea",
+    "text": "Look for workarounds: they signal an unmet job",
+    "meaning": "When people cobble together clumsy fixes, spreadsheets, extra steps, odd combinations of products, they are telling you a job is badly served. Things people avoid doing can reveal jobs too.",
+    "apply": "Watch one colleague or client complete a routine task and note every workaround they use; each is a product idea."
+   },
+   {
+    "type": "idea",
+    "text": "Habit and anxiety hold customers back from switching",
+    "meaning": "A new solution must overcome more than its rivals. The comfort of the current way and fear of the unknown resist change, even when the new option is better. Reducing those forces can matter as much as adding features.",
+    "apply": "For one change you're proposing, list what makes people anxious about it and remove one of those worries first."
+   },
+   {
+    "type": "idea",
+    "text": "Design the whole experience around the job",
+    "meaning": "Southern New Hampshire University saw that adult online learners hired it to get ahead while juggling work and family. It rebuilt enrolment around fast, personal responses and simpler aid, and online enrolment soared.",
+    "apply": "Map every step a client takes with you, from first contact to result, and fix the slowest step this week."
+   },
+   {
+    "type": "idea",
+    "text": "QuickBooks won by doing the small-business job",
+    "meaning": "Intuit noticed many small firms didn't want accounting software; they wanted to know they had enough cash and get paid. A simpler product built for that job took much of the market from more complete rivals.",
+    "apply": "Strip one deliverable down to what the user actually needs to decide or act, and drop the rest."
+   },
+   {
+    "type": "idea",
+    "text": "Data can lead you away from the job",
+    "meaning": "As firms grow, they measure what is easy to count and start managing the numbers. The authors warn that this 'active' data can crowd out the messy human story of the job, which no spreadsheet captures well.",
+    "apply": "Pair your next metrics review with one real customer conversation, and check if the numbers still tell the same story."
+   }
+  ]
  }
 ]
