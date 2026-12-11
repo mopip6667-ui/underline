@@ -854,5 +854,90 @@
     "apply": "Agree on roles, decision rights and how credit is shared in writing with any partner before the stakes rise."
    }
   ]
+ },
+ {
+  "id": "railroaded-2026121115",
+  "author": "Richard White",
+  "cards": [
+   {
+    "apply": "Take one growth project you're modelling and write down when demand actually shows up. Discount the cash flows for that delay.",
+    "meaning": "Richard White argues the transcontinentals crossed empty country to reach markets that barely existed. They were bets on future traffic, made with other people's money, and the traffic often arrived decades late.",
+    "text": "Railroads were built far ahead of any real demand",
+    "type": "idea"
+   },
+   {
+    "apply": "When you analyse a subsidised company, map who bears the downside and who captures the gains before you value the equity.",
+    "meaning": "Congress handed the railroads huge land grants and government bonds. The public carried much of the risk while insiders kept the upside and the control, a pattern White sees as central to the story.",
+    "text": "Public subsidy, private control",
+    "type": "idea"
+   },
+   {
+    "apply": "Scan a company's related-party transactions this week. Ask whether management earns more from the firm or from deals with it.",
+    "meaning": "Insiders set up construction companies, like Crédit Mobilier at the Union Pacific, and paid themselves inflated contracts. The railroad took on debt while the builders took the cash.",
+    "text": "The real profit was in building, not running, the line",
+    "type": "idea"
+   },
+   {
+    "apply": "List the regulatory decisions your biggest holding depends on. Treat that dependence as a risk, not a moat.",
+    "meaning": "White draws on letters from men like Collis Huntington showing how the railroads bought influence in Washington and state capitals. Lobbying and favours mattered more to survival than operating skill.",
+    "text": "Political 'friends' were a core business asset",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the debt maturities of a leveraged company you follow. Ask what happens if refinancing markets close for a year.",
+    "meaning": "The lines lived on selling bonds in New York and Europe. When investor appetite dried up, construction stopped, and the companies' fate turned on financial confidence rather than track laid.",
+    "text": "Bond markets, not engineers, set the pace",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one sector in today's market where heavy borrowing funds speculative capacity. Note who lends to it.",
+    "meaning": "Jay Cooke's firm failed in 1873 over Northern Pacific bonds and set off a long depression. Overbuilt, overleveraged railroads spread their failures through banks and the whole economy.",
+    "text": "One railroad's collapse could trigger a national panic",
+    "type": "idea"
+   },
+   {
+    "apply": "Before admiring a company's scale, look at its record across a full cycle, including any restructurings and who lost money.",
+    "meaning": "Many transcontinentals went through receivership, some more than once, including in the 1890s panic. White uses this to challenge the idea that these were triumphs of efficient management.",
+    "text": "Bankruptcy was routine, not exceptional",
+    "type": "idea"
+   },
+   {
+    "apply": "When a weak competitor won't die, find what is keeping it alive. Price that support into your view of the whole industry.",
+    "meaning": "White calls the railroad corporations poorly run, yet they kept going. Federal aid, court protection and political ties shielded them from the discipline markets usually impose on failure.",
+    "text": "Bad management survived because the state propped it up",
+    "type": "idea"
+   },
+   {
+    "apply": "Review how your firm or a holding prices different customers. Ask whether any group feels exploited enough to push for rules.",
+    "meaning": "Railroads charged some towns and shippers far more than others, depending on competition. Farmers and merchants felt cheated, fuelling the anti-monopoly and Granger movements and, later, regulation.",
+    "text": "Rate discrimination turned customers into enemies",
+    "type": "idea"
+   },
+   {
+    "apply": "In real estate or infrastructure deals, test whether the location can sustain demand on its own once the initial push fades.",
+    "meaning": "Lines pulled settlers onto land that often couldn't support the farming promised. White links premature railroads to failed farms, wasted capital and environmental damage across the plains.",
+    "text": "Overbuilding created 'dumb growth' in the West",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging a business model, list the costs it pushes onto workers, communities or nature. Ask what happens if they're charged back.",
+    "meaning": "Chinese and Irish labourers did dangerous work for low pay, and the lines helped destroy the bison and dispossess Native nations. These costs never appeared in the companies' accounts.",
+    "text": "The human costs were pushed onto others",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one celebrated success story in your field and read a sceptical account of it. Note what the heroic version leaves out.",
+    "meaning": "White's provocative claim is that the country might have done better building these lines later and more slowly. The transcontinentals shaped modern corporations, politics and finance, but not as heroes.",
+    "text": "Modern America was built by failure as much as genius",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2418",
+  "createdAt": 1797022368570,
+  "library": "finance",
+  "order": 496,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Railroaded"
  }
 ]
