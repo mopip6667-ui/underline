@@ -1789,5 +1789,90 @@
     "apply": "Separate your lucky wins from your skilled ones. Study the skilled ones; don't build strategy on the lucky."
    }
   ]
+ },
+ {
+  "id": "firefighting-2026121021",
+  "author": "Ben S. Bernanke, Timothy F. Geithner & Henry M. Paulson Jr.",
+  "cards": [
+   {
+    "apply": "List the three things that would hurt your portfolio or business most in a sudden credit freeze.",
+    "meaning": "Bernanke, Geithner and Paulson argue that panics are a recurring feature of financial systems, not freak events. Confidence-based lending can always unravel, so the question is not if a crisis comes but how ready you are.",
+    "text": "Crises are as old as finance itself",
+    "type": "idea"
+   },
+   {
+    "apply": "For one company you follow, check how much of its funding matures within a year and who provides it.",
+    "meaning": "Trillions in short-term funding sat in repo, commercial paper and money funds, with no deposit insurance or Fed access. When doubts about mortgages spread, that money ran, exactly like depositors in 1907 or 1933.",
+    "text": "2008 was a classic bank run, just outside the banks",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare a lender's tangible equity to its assets and note how much of its funding could vanish overnight.",
+    "meaning": "Firms financed long-term, illiquid mortgage assets with overnight borrowing. Thin capital meant small losses could wipe out equity, and short funding meant lenders could leave at once.",
+    "text": "Leverage plus runnable funding is the dangerous mix",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing risk, ask where activity is moving because rules elsewhere got tighter.",
+    "meaning": "Oversight was fragmented: investment banks, AIG's derivatives unit and mortgage brokers fell between agencies. Risk migrated to the places with the weakest supervision.",
+    "text": "No regulator could see the whole system",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your team has a written plan and clear decision rights for your worst plausible scenario.",
+    "meaning": "The authors stress they had no clear legal power to wind down a failing non-bank like Lehman or AIG in an orderly way. Much of the crisis was improvising with authorities written for another era.",
+    "text": "Firefighters lacked the tools for the fire",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal fails, separate what was truly impossible from what was merely unpopular.",
+    "meaning": "They argue the Fed could not lend to an insolvent Lehman without a buyer or adequate collateral, and Barclays' deal collapsed. Critics dispute this, but the authors insist it was inability, not a choice to teach a lesson.",
+    "text": "Lehman fell because no legal rescue existed",
+    "type": "idea"
+   },
+   {
+    "apply": "If you must fix a crisis at work, size the response for the bad case, not the hopeful one.",
+    "meaning": "Small, hesitant steps invite markets to test your resolve. The authors' key lesson is to act early and big enough to convince everyone the system will not be allowed to collapse.",
+    "text": "In a panic, overwhelming force beats half measures",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your bank exposures and know which deposits or holdings carry a government guarantee.",
+    "meaning": "The playbook moved from Fed lending to guarantees for money funds and bank debt, then TARP capital injections. Each step aimed to stop the run by removing the reason to flee.",
+    "text": "Lend freely, guarantee broadly, then add capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Run your own downside case on one holding: assume a deep recession and see if equity survives.",
+    "meaning": "The 2009 tests examined the largest banks, published results and required capital to fill gaps, with government money as backstop. Transparency about losses, paired with a credible backstop, restored confidence.",
+    "text": "Stress tests turned uncertainty into numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "In a hard decision, weigh the outcome for bystanders, not just whether the culprits get off lightly.",
+    "meaning": "Rescues inevitably helped reckless firms, which made them politically toxic. The authors argue that letting the system burn to punish culprits would have hurt innocent workers and savers far more.",
+    "text": "Saving the system means helping people you'd rather punish",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a distressed asset, model both the cost of support and the value it protects.",
+    "meaning": "Much of the emergency lending and capital was repaid with interest, and the authors note the bank and AIG rescues returned more than they cost. Done well, firefighting is cheaper than letting the panic run.",
+    "text": "Rescue spending can come back with a profit",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep extra liquidity in your own plans: assume official rescues will be slower next time.",
+    "meaning": "Dodd-Frank raised capital and liquidity and added resolution authority, which the authors praise. But they warn Congress also curbed key emergency powers, leaving the next firefighters with fewer tools.",
+    "text": "Post-crisis reforms made fires rarer but harder to fight",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b2a5c",
+  "createdAt": 1796957563978,
+  "library": "finance",
+  "order": 483,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Firefighting"
  }
 ]
