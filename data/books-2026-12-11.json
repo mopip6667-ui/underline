@@ -939,5 +939,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Railroaded"
+ },
+ {
+  "id": "wellington-the-years-of-the-sword-2026121116",
+  "title": "Wellington: The Years of the Sword",
+  "author": "Elizabeth Longford",
+  "color": "#1c2a4a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 497,
+  "source": "hourly",
+  "createdAt": 1797025997537,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "An unpromising boy became the age's great commander",
+    "meaning": "Arthur Wesley was the overlooked son of an Irish noble family; his own mother reportedly thought him fit only as 'food for powder'. Longford shows that his rise came from slow, deliberate self-making rather than early brilliance.",
+    "apply": "Don't let an early label define you. Pick one skill your team undervalues in you and build visible proof of it this month."
+   },
+   {
+    "type": "idea",
+    "text": "He burned his violin to commit to soldiering",
+    "meaning": "In his twenties Wellesley gave up the violin he loved and threw himself into his profession. Longford treats it as the moment a drifting officer chose seriousness over pleasant distractions.",
+    "apply": "Name one hobby or habit that quietly eats your best hours. Pause it for 30 days and redirect that time to your core craft."
+   },
+   {
+    "type": "idea",
+    "text": "India taught him that armies march on supply",
+    "meaning": "In Mysore and the Maratha wars he obsessed over bullocks, rice and river crossings. That logistical grip let him move faster and farther than enemies who lived off the land.",
+    "apply": "Before your next big project, map the 'supply chain': data, approvals, people. Fix the slowest input before you start."
+   },
+   {
+    "type": "idea",
+    "text": "Assaye: daring when the odds look worst",
+    "meaning": "In 1803 he attacked a far larger Maratha army at Assaye after spotting a river crossing others missed. He later called it the best thing he ever did in the way of fighting, though losses were heavy.",
+    "apply": "When a situation looks lost, look for the overlooked 'ford': a contract clause, a data point, a stakeholder. Ask your team where it is."
+   },
+   {
+    "type": "idea",
+    "text": "Back home, the 'Sepoy general' had to prove himself again",
+    "meaning": "Victories in India counted for little in London, where he was dismissed as a mere 'Sepoy general'. After early wins in Portugal in 1808 he was even caught up in the inquiry over the Convention of Cintra.",
+    "apply": "Track record rarely transfers automatically to a new arena. In a new role, secure one clear, visible win in your first 90 days."
+   },
+   {
+    "type": "idea",
+    "text": "The Lines of Torres Vedras: win by refusing battle",
+    "meaning": "In 1810 he built a vast chain of forts north of Lisbon and stripped the land ahead of them. Masséna's French army arrived, could not break through, and starved through the winter before retreating.",
+    "apply": "Sometimes the best move is a strong defensive position. Build a cash or time buffer so a competitor's push exhausts them, not you."
+   },
+   {
+    "type": "idea",
+    "text": "Hide your line, then strike at the right moment",
+    "meaning": "Wellington often kept infantry behind the crest of a ridge, sheltered from artillery and out of view. Attacking columns crested the slope to meet sudden, disciplined volleys at close range.",
+    "apply": "Don't show every card early in a negotiation. Hold your strongest evidence until the other side has committed to its position."
+   },
+   {
+    "type": "idea",
+    "text": "He saw for himself rather than trust reports",
+    "meaning": "He rode constantly along the front, often exposed to fire, to read the ground and the battle with his own eyes. Longford shows how much of his judgment rested on that first-hand look.",
+    "apply": "Go to the source this week: visit the site, sit with the customer or read the raw data instead of the summary deck."
+   },
+   {
+    "type": "idea",
+    "text": "Respect for men, without sentimentality",
+    "meaning": "Wellington could be cold, and he once called his soldiers 'the scum of the earth'. Yet he husbanded their lives, fed and paid them carefully, and punished plunder because it turned civilians against the army.",
+    "apply": "Care is shown in systems, not speeches. Fix one practical frustration for your team, such as tools, pay timing or workload, this week."
+   },
+   {
+    "type": "idea",
+    "text": "Salamanca and Vitoria: patience, then a sudden blow",
+    "meaning": "After years of cautious campaigning, he punished a French overextension at Salamanca in 1812 and routed Joseph Bonaparte at Vitoria in 1813. Patient preparation let him strike hard when the chance came.",
+    "apply": "Keep dry powder: cash, capacity or attention. Write down the trigger that would make you act fast, so you're ready when it appears."
+   },
+   {
+    "type": "idea",
+    "text": "Waterloo was a narrow win built on alliance",
+    "meaning": "On 18 June 1815 his mixed army held against Napoleon all day until Blücher's Prussians arrived on the French flank. He himself admitted it was a very close-run thing. The famous Eton 'playing fields' line is almost certainly apocryphal.",
+    "apply": "Big wins usually rest on partners. Thank one ally who made your last success possible and agree how you'll support each other next."
+   },
+   {
+    "type": "quote",
+    "text": "Nothing except a battle lost can be half so melancholy as a battle won.",
+    "meaning": "Wellington wrote this in 1815 amid the casualty lists after Waterloo, where many friends and staff fell. Longford's portrait closes on the cost of victory, not only its glory.",
+    "apply": "After your next win, take stock of the cost: burnout, broken relationships, debt. Repair one before chasing the next target."
+   }
+  ]
  }
 ]
