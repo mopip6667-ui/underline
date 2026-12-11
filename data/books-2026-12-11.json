@@ -1109,5 +1109,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-nordstrom-way-2026121118",
+  "title": "The Nordstrom Way",
+  "author": "Robert Spector & Patrick McCarthy",
+  "color": "#3a1f2e",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 499,
+  "source": "hourly",
+  "createdAt": 1797033159458,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A shoe store built on one stubborn idea: serve the customer",
+    "meaning": "John W. Nordstrom, a Swedish immigrant who made money in the Klondike gold rush, opened a Seattle shoe store with Carl Wallin in 1901. The authors trace the company's later success back to that early, almost obsessive focus on fitting and pleasing each customer.",
+    "apply": "Pick one customer interaction your team handles this week and ask: what would 'obsessive' service look like here?"
+   },
+   {
+    "type": "idea",
+    "text": "Flip the org chart: customers on top, executives at the bottom",
+    "meaning": "Nordstrom drew its organisation as an inverted pyramid, with customers first, then salespeople, and management underneath supporting them. The point is that leaders exist to remove obstacles for the people who actually face the customer.",
+    "apply": "Ask the front-line person on your team what one obstacle you could remove for them, then remove it."
+   },
+   {
+    "type": "idea",
+    "text": "One rule: use your best judgment in all situations",
+    "meaning": "The famous employee handbook was essentially a single card telling staff to use their best judgment, with no additional rules. Trusting people with judgment, rather than scripts, let salespeople solve problems on the spot instead of escalating them.",
+    "apply": "Replace one rigid checklist step with a clear goal and let a colleague decide how to reach it."
+   },
+   {
+    "type": "idea",
+    "text": "Hire nice people; you can teach them to sell",
+    "meaning": "Nordstrom looked for warm, self-motivated people and taught product knowledge later. The authors argue attitude is hard to train while skills are not, so the hiring filter matters more than the training manual.",
+    "apply": "In your next interview or hiring review, add one question that tests attitude, not just skill."
+   },
+   {
+    "type": "idea",
+    "text": "Pay on commission and let ambition drive service",
+    "meaning": "Salespeople earned commission on what they sold, so the best ones built their own client books and earned well. Critics say this created pressure and disputes, but the book shows how it tied each person's income directly to customer loyalty.",
+    "apply": "Look at how your own pay or your team's goals reward the customer outcome you care about most."
+   },
+   {
+    "type": "idea",
+    "text": "Salespeople run their own business inside the store",
+    "meaning": "Top Nordstrom staff kept personal books of client names, sizes and preferences, called customers when new stock arrived, and followed them across departments. Each acted like an entrepreneur with a personal clientele, not a clerk waiting behind a till.",
+    "apply": "Start a simple log of your key clients or stakeholders: their priorities, last contact, and next follow-up."
+   },
+   {
+    "type": "idea",
+    "text": "The tyre story: legends teach culture faster than manuals",
+    "meaning": "The best-known tale has a Nordstrom store in Alaska refunding tyres, which it never sold; the shop had previously belonged to a firm that did. True or embellished, the company let such stories spread because they told employees how far to go for a customer.",
+    "apply": "Share one real story this week of a colleague going beyond the call for a client. Stories set norms."
+   },
+   {
+    "type": "idea",
+    "text": "Generous returns build trust that outlasts the cost",
+    "meaning": "Nordstrom accepted returns with very few questions. A few customers abused it, but the authors argue the trust it bought from everyone else was worth far more than the losses.",
+    "apply": "Find one policy that treats every customer as a suspect because of a few, and test a looser version."
+   },
+   {
+    "type": "idea",
+    "text": "Deep inventory: never send a customer away empty-handed",
+    "meaning": "Nordstrom stocked unusually wide ranges of sizes and styles, especially in shoes, its original business. Carrying more costs money, but missing the sale and the customer's goodwill costs more.",
+    "apply": "Analysing a retailer? Compare inventory depth with sales per square foot before calling its stock bloated."
+   },
+   {
+    "type": "idea",
+    "text": "Decentralise buying so stores match their own customers",
+    "meaning": "Buyers and managers close to each region chose much of what their stores carried rather than following one head-office plan. Local decisions let the store reflect local taste and weather, and gave managers ownership of results.",
+    "apply": "Push one decision you usually make down to the person closest to the customer or data."
+   },
+   {
+    "type": "idea",
+    "text": "Family stewards who stay out of the spotlight",
+    "meaning": "Successive generations of Nordstroms ran the company together, often sharing the top job and working the sales floor themselves. The book credits their modesty and presence in stores for keeping the culture intact as the chain grew nationally.",
+    "apply": "Spend an hour this week where the work actually happens: the floor, the site, the client call."
+   },
+   {
+    "type": "idea",
+    "text": "Service is a system, not a slogan",
+    "meaning": "The book's closing lesson is that great service came from aligned parts: hiring, pay, trust, inventory and leadership all pointing the same way. Copying one piece, like a returns policy, without the rest rarely works.",
+    "apply": "Map how hiring, incentives and rules in your team either support or undercut the service you promise."
+   }
+  ]
  }
 ]
