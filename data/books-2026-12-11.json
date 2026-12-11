@@ -514,5 +514,90 @@
     "apply": "Write down the person you want to be in five years and one daily behaviour they'd have. Start that behaviour today."
    }
   ]
+ },
+ {
+  "id": "how-the-world-really-works-2026121111",
+  "title": "How the World Really Works",
+  "author": "Vaclav Smil",
+  "color": "#2a3440",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 492,
+  "source": "hourly",
+  "createdAt": 1797007975556,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Modern life runs on things most people never think about.",
+    "meaning": "Smil argues that few educated people understand how food, materials and energy actually reach them. Without that grasp, debates about the future drift into wishful thinking or doom.",
+    "apply": "Pick one product your work depends on and trace its physical inputs back three steps."
+   },
+   {
+    "type": "idea",
+    "text": "Fossil fuels still supply most of the world's primary energy.",
+    "meaning": "Despite decades of renewable growth, coal, oil and gas still provide the large majority of global energy. Smil stresses that replacing a system this big takes generations, not a few election cycles.",
+    "apply": "When a pitch promises rapid energy change, check its timeline against how long past transitions actually took."
+   },
+   {
+    "type": "idea",
+    "text": "Electricity is only a slice of final energy use.",
+    "meaning": "Clean power gets the headlines, but electricity covers well under a quarter of the energy the world finally uses. Heat for industry, shipping, flying and farming are much harder to electrify.",
+    "apply": "Separate 'cleaner electricity' from 'cleaner energy' in the next climate or utilities analysis you read."
+   },
+   {
+    "type": "idea",
+    "text": "We are, in effect, eating fossil fuels.",
+    "meaning": "Tractors, fertilisers, pesticides, irrigation, transport and refrigeration all burn fossil energy. Smil shows that modern food abundance rests on large, mostly invisible energy subsidies.",
+    "apply": "Look at a food or agri company's input costs and note how much moves with diesel and natural gas prices."
+   },
+   {
+    "type": "idea",
+    "text": "Synthetic ammonia keeps billions of people alive.",
+    "meaning": "The Haber-Bosch process turns air and natural gas into nitrogen fertiliser. Smil estimates that without it, roughly half of today's population could not be fed at current diets.",
+    "apply": "Add fertiliser and natural gas prices to the watchlist for any food, farmland or emerging-market exposure."
+   },
+   {
+    "type": "idea",
+    "text": "Four materials hold up modern civilisation.",
+    "meaning": "Smil names ammonia, steel, cement and plastics as the pillars of the material world. All are made in huge volumes, and all depend heavily on fossil fuels for heat or feedstock.",
+    "apply": "For any 'green' project, ask how much steel and cement it needs and where the emissions from those land."
+   },
+   {
+    "type": "idea",
+    "text": "Steel and concrete are everywhere, and hard to clean up.",
+    "meaning": "Making steel and cement needs intense heat and releases carbon from chemistry itself, not just fuel. Smil argues there are no cheap, proven substitutes yet at the scale the world uses them.",
+    "apply": "Read one industrials or materials filing this week and find how the firm plans to cut process emissions."
+   },
+   {
+    "type": "idea",
+    "text": "Globalisation rode on engines, not just trade deals.",
+    "meaning": "Smil traces global trade to diesel engines, gas turbines, container ships and telecoms. Policy shaped it, but energy-dense machines made it cheap, and it can reverse when conditions change.",
+    "apply": "Map your portfolio's or employer's key supply routes and note which depend on one chokepoint or fuel."
+   },
+   {
+    "type": "idea",
+    "text": "Judge risks by exposure, not by fear.",
+    "meaning": "Smil compares hazards by deaths per hour of exposure. Familiar activities like driving can be riskier than dramatic ones people dread, so gut feelings make poor risk rankings.",
+    "apply": "Restate one risk you worry about at work as a rate per unit of exposure before deciding how much to act."
+   },
+   {
+    "type": "idea",
+    "text": "The environment sets limits we cannot negotiate away.",
+    "meaning": "Oxygen, water and soil are the base of everything else. Smil treats climate change as serious but warns that targets set without engineering realism tend to be missed.",
+    "apply": "When a company sets a climate target, look for the capital plan behind it, not just the date."
+   },
+   {
+    "type": "idea",
+    "text": "Neither doom nor techno-salvation: be an agnostic.",
+    "meaning": "Smil rejects both catastrophists and boosters. The future will be shaped by slow, physical constraints and by human choices, so humility beats confident forecasts.",
+    "apply": "Write a base, bull and bear case for one long-range assumption you rely on, then size bets accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Numbers, not narratives, should anchor big decisions.",
+    "meaning": "The book's core habit is quantitative: how much, how fast, at what cost in energy and materials. Smil believes clear numbers are the best defence against hype from any side.",
+    "apply": "Before your next big recommendation, add one table showing the physical quantities involved."
+   }
+  ]
  }
 ]
