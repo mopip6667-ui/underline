@@ -599,5 +599,90 @@
     "apply": "Before your next big recommendation, add one table showing the physical quantities involved."
    }
   ]
+ },
+ {
+  "id": "a-history-of-the-arab-peoples-2026121112",
+  "title": "A History of the Arab Peoples",
+  "author": "Albert Hourani",
+  "color": "#3d1a1a",
+  "library": "history",
+  "shelf": "islamic-empire",
+  "order": 493,
+  "source": "hourly",
+  "createdAt": 1797011575126,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Read Arab history through Ibn Khaldun's lens of rise and decline.",
+    "meaning": "Hourani opens with Ibn Khaldun, the 14th-century historian who saw dynasties rise on tribal solidarity, settle into cities, and lose their edge within a few generations. It frames the whole book: power is built, used up and replaced.",
+    "apply": "Map one organisation you know through founding energy, maturity and drift. Note which stage it is in now."
+   },
+   {
+    "type": "idea",
+    "text": "Islam rose at the edge of two exhausted empires.",
+    "meaning": "The Byzantine and Sasanian empires had worn each other down in long wars by the early 600s. A new faith from western Arabia stepped into that vacuum, and its armies met weakened, divided opponents.",
+    "apply": "When sizing up a market, ask which incumbents are drained by fighting each other. That gap is often the opening."
+   },
+   {
+    "type": "idea",
+    "text": "Conquest was fast; conversion and Arabic took centuries.",
+    "meaning": "The armies took Syria, Iraq, Egypt and Iran within decades, but Muslims stayed a ruling minority for a long time. Arabic spread first as the language of government and coinage, then slowly as the everyday tongue.",
+    "apply": "Don't mistake a fast acquisition for real integration. Plan the slow work of shared language and systems separately."
+   },
+   {
+    "type": "idea",
+    "text": "The Abbasids turned an Arab kingdom into a cosmopolitan empire.",
+    "meaning": "From 750 the Abbasids moved the centre east to Baghdad, drew on Persian traditions of administration and opened high office to non-Arab Muslims. The empire became less tribal and more bureaucratic.",
+    "apply": "Look at who can reach senior roles on your team. Widening that pool is often how an organisation scales."
+   },
+   {
+    "type": "idea",
+    "text": "Law, not the caliph, became the thread that held society together.",
+    "meaning": "Religious scholars, the ulama, built up the Sharia and its schools of law over the early centuries. Because law rested on scholars rather than rulers, it outlasted the dynasties that came and went.",
+    "apply": "Write down the rules your team truly runs on. Durable norms survive changes of leadership better than any single boss."
+   },
+   {
+    "type": "idea",
+    "text": "Political unity broke early; a shared culture outlived it.",
+    "meaning": "By the 10th century the caliphate had splintered into rival dynasties. Yet a common faith, law, Arabic learning and the pilgrimage kept a world from Spain to Iraq connected, so travellers and scholars moved freely within it.",
+    "apply": "If your company is spread across units, invest in shared standards and language. They bind people when org charts don't."
+   },
+   {
+    "type": "idea",
+    "text": "Cities ran on a bargain between rulers and local notables.",
+    "meaning": "Rulers, often soldiers from outside, needed taxes and order; scholars, merchants and leading families needed security. The notables mediated between government and people, a theme Hourani made famous as 'the politics of notables'.",
+    "apply": "Identify the informal brokers in your firm or deal. Win them early; they often decide whether a plan actually lands."
+   },
+   {
+    "type": "idea",
+    "text": "The Ottomans gave the Arab lands three centuries of order.",
+    "meaning": "After taking Syria and Egypt in 1516-17, the Ottomans governed through a mix of imperial officials and local elites. Hourani shows a long era of relative stability, trade and shared institutions, not simple stagnation.",
+    "apply": "Question the 'stagnant era' story in any history you inherit. Check what actually worked before rejecting it."
+   },
+   {
+    "type": "idea",
+    "text": "Europe's advance came through trade and debt before rule.",
+    "meaning": "In the 1800s European trade reshaped local economies, and rulers borrowed heavily to modernise. Debt gave Europe leverage: France took Algeria in 1830, and Britain occupied Egypt in 1882 after its finances collapsed.",
+    "apply": "Review any borrowing that funds ambitious plans. Ask who gains control if the cash flows disappoint."
+   },
+   {
+    "type": "idea",
+    "text": "Reformers asked how to be modern without ceasing to be themselves.",
+    "meaning": "Thinkers of the Nahda, or 'awakening', such as Muhammad Abduh, tried to show Islam and Arab culture could absorb modern science and institutions. Their question shaped Arab politics and thought for a century.",
+    "apply": "When adopting a new method, name what you must keep. Change sticks better when people see their identity protected."
+   },
+   {
+    "type": "idea",
+    "text": "Independence brought new states but old questions of legitimacy.",
+    "meaning": "After the Second World War Arab nation-states won independence, and many hoped for Arab unity. The 1967 defeat by Israel shook confidence in ruling ideas and opened a long period of doubt and searching.",
+    "apply": "After a big setback, don't just patch tactics. Revisit the core assumptions the failure has exposed."
+   },
+   {
+    "type": "idea",
+    "text": "Look for long continuities beneath the headlines.",
+    "meaning": "Hourani writes social history over 13 centuries: families, cities, law and ideas that persist while rulers change. Reading at that scale helps explain why the present looks as it does.",
+    "apply": "Before judging a region, sector or company, read one long history of it. Trace what has stayed constant for decades."
+   }
+  ]
  }
 ]
