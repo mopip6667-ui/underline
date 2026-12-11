@@ -338,5 +338,96 @@
   "shelf": "life",
   "source": "hourly",
   "title": "The Song of the Cell"
+ },
+ {
+  "id": "on-peace-of-mind-2026121109",
+  "title": "On Peace of Mind",
+  "author": "Seneca",
+  "color": "#4a1a24",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 490,
+  "source": "hourly",
+  "createdAt": 1797000816039,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Restlessness is a sickness, not a scheduling problem",
+    "meaning": "Serenus admits he swings between frugality and luxury, public life and retreat. Seneca diagnoses a mind dissatisfied with itself that keeps switching positions, like a patient turning in bed, mistaking change for cure.",
+    "apply": "Before you switch projects or tools this week, write one line on what you hope the change fixes. If it's boredom, stay put."
+   },
+   {
+    "type": "quote",
+    "text": "“Thus every mortal from himself doth flee;” but what does he gain by so doing if he does not escape from himself?",
+    "meaning": "Seneca borrows a line from Lucretius to puncture the fantasy of escape. Trips, moves and new scenery change your surroundings, but you pack the same mind and carry it with you.",
+    "apply": "Next time you crave a getaway, name the feeling you're escaping and spend 15 minutes addressing it directly first."
+   },
+   {
+    "type": "idea",
+    "text": "Useful work is the steadiest cure for a wandering mind",
+    "meaning": "Seneca reports the advice of the Stoic Athenodorus: the best remedy is to be busy with useful work, in public affairs and civic duties. Purpose aimed at helping others gives restless energy somewhere to go.",
+    "apply": "Attach one task this week to a specific person it helps, such as a colleague, client or reader, and finish it for them."
+   },
+   {
+    "type": "quote",
+    "text": "The services of a good citizen are never thrown away.",
+    "meaning": "If you are pushed out of the front rank, Seneca says, keep serving from wherever you stand: as a friend, a guest, an example. Blocked ambition is no excuse for doing no good at all.",
+    "apply": "If a project or role was taken from you, list three ways you can still contribute from your current seat, and do one."
+   },
+   {
+    "type": "idea",
+    "text": "Choose work that fits your temperament, not your vanity",
+    "meaning": "Seneca urges you to judge whether your nature suits vigorous action or quiet contemplation, and to pick tasks within your strength. Peace comes from work you can finish, not burdens taken on to impress.",
+    "apply": "Look at your commitments and drop or delegate one you took on mainly because it looked impressive."
+   },
+   {
+    "type": "quote",
+    "text": "Vices are contagious, and pass from a man to his neighbour, and injure those who touch them.",
+    "meaning": "Pick friends who are as free as possible from strong desires, Seneca says. Even a loyal companion who groans at every incident will slowly erode your calm.",
+    "apply": "Notice who leaves you more anxious after a conversation this week, and spend a little more time with someone who steadies you."
+   },
+   {
+    "type": "idea",
+    "text": "Own little, and Fortune has little to take",
+    "meaning": "When Diogenes's only slave ran away, he refused to chase him: a shame, he said, if Manes could live without Diogenes but not Diogenes without Manes. Seneca's point is that every possession is also a hostage.",
+    "apply": "Pick one subscription, gadget or obligation you keep only out of habit and cancel it before Friday."
+   },
+   {
+    "type": "quote",
+    "text": "Let a man, then, obtain as many books as he wants, but none for show.",
+    "meaning": "Seneca mocks collectors who sit yawning among thousands of unread volumes, prized for their spines. Excess is wrong even in respectable things, because display, not use, becomes the point.",
+    "apply": "Choose one book from your shelf or reading list and actually finish it before buying another."
+   },
+   {
+    "type": "quote",
+    "text": "We are all chained to fortune: some men’s chain is loose and made of gold, that of others is tight and of meaner metal.",
+    "meaning": "Wealth and rank don't free you from fortune; they only change the chain. Seneca adds that habit softens any hardship, so we should make peace with our lot and grasp whatever good is within reach.",
+    "apply": "Name one constraint at work you keep resenting, accept it as a given, and plan your week around it instead of against it."
+   },
+   {
+    "type": "idea",
+    "text": "Expect anything that can happen, and it loses its power",
+    "meaning": "Seneca argues that adversity strikes hardest when unforeseen; whoever looks at it beforehand takes away its force. He also advises setting your own limits on success rather than letting fortune decide when you stop.",
+    "apply": "Before your next big decision or deal, spend five minutes writing what could go wrong and how you'd respond."
+   },
+   {
+    "type": "idea",
+    "text": "Do fewer things, and fewer hostages to chance",
+    "meaning": "Seneca describes men who rush from door to door all day with nothing to do and find the hardest person to find at home is themselves. Whoever does many things puts himself often in fortune's power.",
+    "apply": "Cancel or decline one meeting this week that has no clear purpose, and use the time for focused work."
+   },
+   {
+    "type": "idea",
+    "text": "Treat losses as an order to travel lighter",
+    "meaning": "When Zeno heard his property was lost in a shipwreck, he said fortune bid him follow philosophy in lighter marching order. Seneca also praises Julius Canus, who was calmly playing draughts when summoned to his execution.",
+    "apply": "When a setback hits this week, write one sentence on what it frees you from before deciding how to respond."
+   },
+   {
+    "type": "quote",
+    "text": "Men’s minds ought to have relaxation: they rise up better and more vigorous after rest.",
+    "meaning": "Seneca closes by warning against keeping the mind strained at one pitch. Walks, amusement, good company and a little wine in moderation restore it. He also cites a saying he credits to Aristotle: no great genius without a touch of madness.",
+    "apply": "Block a real break this week, such as a walk outside or an evening with friends, and protect it like a meeting."
+   }
+  ]
  }
 ]
