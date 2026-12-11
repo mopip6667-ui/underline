@@ -19,8 +19,8 @@
        "t": "Richer, Wiser, Happier"
       },
       {
-       "a": "Guy Spier",
-       "t": "The Education of a Value Investor"
+       "t": "The Little Book That Still Beats the Market",
+       "a": "Joel Greenblatt"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Inside Intel"
       },
       {
-       "t": "No Rules Rules",
-       "a": "Reed Hastings & Erin Meyer"
+       "t": "The Chip",
+       "a": "T.R. Reid"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Elon Musk",
-       "a": "Walter Isaacson"
+       "t": "Railroaded",
+       "a": "Richard White"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "t": "Highest Duty",
-       "a": "Chesley Sullenberger"
+       "t": "An American Saga: Juan Trippe and His Pan Am Empire",
+       "a": "Marylin Bender & Selig Altschul"
       }
      ]
     },
@@ -87,12 +87,12 @@
        "t": "Oil, Power, and War"
       },
       {
-       "a": "Bethany McLean",
-       "t": "Saudi America"
+       "a": "Bradley Hope & Justin Scheck",
+       "t": "Blood and Oil"
       },
       {
-       "t": "Blood and Oil",
-       "a": "Bradley Hope & Justin Scheck"
+       "t": "How the World Really Works",
+       "a": "Vaclav Smil"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Palaces for the People",
-       "a": "Eric Klinenberg"
+       "t": "The ABCs of Real Estate Investing",
+       "a": "Ken McElroy"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "Bull by the Horns"
       },
       {
-       "t": "House of Cards",
-       "a": "William D. Cohan"
+       "t": "Last Man Standing",
+       "a": "Duff McDonald"
       }
      ]
     },
@@ -141,12 +141,12 @@
        "t": "The Cola Wars"
       },
       {
-       "a": "Sara Gay Forden",
-       "t": "The House of Gucci"
-      },
-      {
        "a": "Robert Spector & Patrick McCarthy",
        "t": "The Nordstrom Way"
+      },
+      {
+       "t": "Grocery",
+       "a": "Michael Ruhlman"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Pharma"
       },
       {
-       "t": "Empire of Pain",
-       "a": "Patrick Radden Keefe"
+       "t": "Never Pay the First Bill",
+       "a": "Marshall Allen"
       }
      ]
     },
@@ -177,12 +177,12 @@
        "t": "Chokepoints"
       },
       {
-       "a": "Ben Bernanke, Timothy Geithner & Henry Paulson",
-       "t": "Firefighting"
+       "a": "Paul Tucker",
+       "t": "Unelected Power"
       },
       {
-       "t": "Unelected Power",
-       "a": "Paul Tucker"
+       "t": "The Deficit Myth",
+       "a": "Stephanie Kelton"
       }
      ]
     }
@@ -205,10 +205,6 @@
       {
        "a": "Barbara Goldsmith",
        "t": "Obsessive Genius"
-      },
-      {
-       "t": "American Prometheus",
-       "a": "Kai Bird & Martin J. Sherwin"
       }
      ]
     },
@@ -243,8 +239,8 @@
        "t": "Some Assembly Required"
       },
       {
-       "t": "Endless Forms Most Beautiful",
-       "a": "Sean B. Carroll"
+       "a": "Sean B. Carroll",
+       "t": "Endless Forms Most Beautiful"
       }
      ]
     }
@@ -269,8 +265,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "The Fall of Rome and the End of Civilization",
-       "a": "Bryan Ward-Perkins"
+       "t": "Mortal Republic",
+       "a": "Edward J. Watts"
       }
      ]
     },
@@ -287,8 +283,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "Islamic Empires",
-       "a": "Justin Marozzi"
+       "t": "A History of the Arab Peoples",
+       "a": "Albert Hourani"
       }
      ]
     },
@@ -305,8 +301,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "a": "Jean Edward Smith",
-       "t": "Eisenhower in War and Peace"
+       "t": "Wellington: The Years of the Sword",
+       "a": "Elizabeth Longford"
       }
      ]
     },
@@ -323,8 +319,8 @@
        "t": "Zen in the Martial Arts"
       },
       {
-       "t": "The Art of Peace",
-       "a": "Morihei Ueshiba"
+       "t": "Samurai: The World of the Warrior",
+       "a": "Stephen Turnbull"
       }
      ]
     }
@@ -368,8 +364,8 @@
        "t": "Stoicism and the Art of Happiness"
       },
       {
-       "t": "The Stoic Challenge",
-       "a": "William B. Irvine"
+       "a": "William B. Irvine",
+       "t": "The Stoic Challenge"
       }
      ]
     },
@@ -378,18 +374,18 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "a": "Blaise Pascal",
-       "free": true,
-       "t": "Pensées"
-      },
-      {
        "a": "Erasmus",
        "free": true,
        "t": "The Praise of Folly"
       },
       {
-       "t": "Discourses on Livy",
        "a": "Niccolò Machiavelli",
+       "free": true,
+       "t": "Discourses on Livy"
+      },
+      {
+       "t": "On Duties",
+       "a": "Cicero",
        "free": true
       }
      ]
@@ -411,12 +407,12 @@
        "t": "The Mind Is Flat"
       },
       {
-       "a": "Ori Brafman & Rom Brafman",
-       "t": "Sway"
+       "a": "Stuart Sutherland",
+       "t": "Irrationality"
       },
       {
-       "t": "Irrationality",
-       "a": "Stuart Sutherland"
+       "t": "Stumbling on Happiness",
+       "a": "Daniel Gilbert"
       }
      ]
     },
@@ -429,12 +425,12 @@
        "t": "Risk Intelligence"
       },
       {
-       "a": "John Coates",
-       "t": "The Hour Between Dog and Wolf"
+       "a": "Stanley McChrystal",
+       "t": "Risk: A User's Guide"
       },
       {
-       "t": "Risk: A User's Guide",
-       "a": "Stanley McChrystal"
+       "t": "Calculated Risks",
+       "a": "Gerd Gigerenzer"
       }
      ]
     },
@@ -451,8 +447,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Seeing What Others Don't",
-       "a": "Gary Klein"
+       "a": "Gary Klein",
+       "t": "Seeing What Others Don't"
       }
      ]
     }
@@ -477,8 +473,8 @@
        "t": "The Lords of Strategy"
       },
       {
-       "t": "Competing Against Luck",
-       "a": "Clayton M. Christensen"
+       "t": "The Profit Zone",
+       "a": "Adrian Slywotzky"
       }
      ]
     },
@@ -495,8 +491,8 @@
        "t": "Founders at Work"
       },
       {
-       "t": "Masters of Doom",
-       "a": "David Kushner"
+       "t": "Losing My Virginity",
+       "a": "Richard Branson"
       }
      ]
     }
@@ -517,12 +513,12 @@
        "t": "Discipline Is Destiny"
       },
       {
-       "a": "Stephen Guise",
-       "t": "Mini Habits"
+       "a": "Leo Babauta",
+       "t": "The Power of Less"
       },
       {
-       "t": "The Power of Less",
-       "a": "Leo Babauta"
+       "t": "The Slight Edge",
+       "a": "Jeff Olson"
       }
      ]
     },
@@ -539,8 +535,8 @@
        "t": "Feel-Good Productivity"
       },
       {
-       "t": "Eat That Frog!",
-       "a": "Brian Tracy"
+       "t": "The Organized Mind",
+       "a": "Daniel Levitin"
       }
      ]
     }
