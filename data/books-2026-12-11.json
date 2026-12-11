@@ -684,5 +684,90 @@
     "apply": "Before judging a region, sector or company, read one long history of it. Trace what has stayed constant for decades."
    }
   ]
+ },
+ {
+  "id": "the-chip-2026121113",
+  "author": "T. R. Reid",
+  "cards": [
+   {
+    "apply": "Find the 'tyranny of numbers' in your process: the step that breaks as volume grows. Write down what fails first at 10x scale.",
+    "meaning": "By the late 1950s, complex circuits needed thousands of hand-wired parts, and every extra solder joint was another chance to fail. Engineers called this wall the 'tyranny of numbers'; Reid frames the chip as the answer to it.",
+    "text": "The tyranny of numbers threatened to stall electronics",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what in your work could be made 'from one material': one system, one data source, one template. Consolidate one duplicate this week.",
+    "meaning": "Jack Kilby, new at Texas Instruments in summer 1958, reasoned that resistors, capacitors and transistors could all be made from the same material. On 12 September 1958 he demonstrated a working circuit on a single germanium chip.",
+    "text": "Kilby's idea: build every part from one block of semiconductor",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging an invention or company, ask who solved the production problem, not just who had the idea first. Margins usually sit there.",
+    "meaning": "Months later at Fairchild, Robert Noyce proposed building the circuit in silicon with metal connections laid on top, using Jean Hoerni's planar process. Kilby's chip proved the concept; Noyce's design was the one factories could mass-produce.",
+    "text": "Noyce solved it separately, and made it manufacturable",
+    "type": "idea"
+   },
+   {
+    "apply": "Before betting on a 'unique' idea, search for others pursuing it now. Assume competitors exist and plan how you win anyway.",
+    "meaning": "Kilby and Noyce worked independently and reached the same answer within months. Reid shows the problem was ripe: the materials, techniques and need had all converged, so someone was bound to crack it.",
+    "text": "Great inventions often arrive twice, almost at once",
+    "type": "idea"
+   },
+   {
+    "apply": "In a costly dispute, price out a licence or partnership against years of litigation. Run the numbers on one open conflict.",
+    "meaning": "TI and Fairchild fought for years over who owned the integrated circuit. The companies eventually agreed to cross-license, and the two men came to be recognised as co-inventors.",
+    "text": "The patent war ended in a truce, not a winner",
+    "type": "idea"
+   },
+   {
+    "apply": "For a new technology, identify the customer who values it most, not the biggest market. Start your analysis with who pays first.",
+    "meaning": "Early chips were too expensive for consumers. The US Air Force's Minuteman missile and NASA's Apollo guidance computer needed small, light, reliable electronics and would pay a premium, funding the climb down the cost curve.",
+    "text": "Military and space buyers paid for the early chips",
+    "type": "idea"
+   },
+   {
+    "apply": "When modelling a tech company, chart unit cost against cumulative volume. Ask whether lower prices are expanding the market or just cutting margins.",
+    "meaning": "Each jump in production made chips cheaper, and each price cut opened new uses. Reid describes this loop turning a lab curiosity costing tens of dollars into a commodity found in everyday goods.",
+    "text": "Volume drove prices down, and falling prices created volume",
+    "type": "idea"
+   },
+   {
+    "apply": "If customers can't picture your product's value, build the demo that shows it. Sketch one concrete use case for an idea you're pitching.",
+    "meaning": "TI leadership pushed Kilby's team to design a handheld calculator, showing a mass-market use for integrated circuits. The resulting 'Cal Tech' prototype helped launch the electronic calculator industry.",
+    "text": "The pocket calculator was a product built to sell chips",
+    "type": "idea"
+   },
+   {
+    "apply": "Break one complex decision into simple yes/no tests. Clear rules applied consistently beat vague judgment repeated badly.",
+    "meaning": "Reid steps back to explain how chips compute: switches that are on or off, combined using the logic George Boole described in the 1800s. Complex machines rest on very simple rules repeated at enormous scale.",
+    "text": "Under the hardware sits simple binary logic",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide whether your edge is building or leading others to build. Spend an hour this week on the one you've been neglecting.",
+    "meaning": "Kilby was a quiet engineer who kept inventing at TI and later on his own. Noyce co-founded Fairchild Semiconductor and then Intel, becoming a leader of Silicon Valley. Same breakthrough, very different careers.",
+    "text": "Two inventors, two very different paths",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge long projects on the work itself, not on quick applause. Note one effort worth continuing even if credit is years away.",
+    "meaning": "Kilby received the Nobel Prize in Physics in 2000, more than 40 years after his demonstration. Noyce had died in 1990, and the Nobel is not awarded posthumously.",
+    "text": "Recognition can take decades to arrive",
+    "type": "idea"
+   },
+   {
+    "apply": "List the 'invisible' inputs your business or portfolio depends on. Check who supplies them and how concentrated that supply is.",
+    "meaning": "Reid's core argument is that few people know Kilby or Noyce, yet their invention runs nearly everything. The most important technologies often become invisible once they work.",
+    "text": "The chip quietly became the foundation of modern life",
+    "type": "idea"
+   }
+  ],
+  "color": "#34340f",
+  "createdAt": 1797015160591,
+  "library": "finance",
+  "order": 494,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "The Chip"
  }
 ]
