@@ -1024,5 +1024,90 @@
     "apply": "After your next win, take stock of the cost: burnout, broken relationships, debt. Repair one before chasing the next target."
    }
   ]
+ },
+ {
+  "id": "1001-inventions-2026121117",
+  "title": "1001 Inventions",
+  "author": "Salim T. S. Al-Hassani (ed.)",
+  "color": "#0f2a4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 498,
+  "source": "hourly",
+  "createdAt": 1797029591693,
+  "cards": [
+   {
+    "apply": "When you study an industry's history, look for the period everyone skips. Ask what was being built quietly while attention was elsewhere.",
+    "meaning": "The book's core argument is that Europe's so-called Dark Ages, roughly the 7th to 17th centuries, were a period of intense science and invention across the Muslim world, from Spain to Central Asia. Much of modern life rests on work done in that gap.",
+    "text": "A thousand 'dark' years were golden somewhere else",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one tool you use daily at work and trace where it came from. Understanding origins sharpens your sense of what might come next.",
+    "meaning": "The book is organised around everyday places: home, school, hospital, market, town, world and universe. It shows how ordinary things, from coffee to soap to the three-course meal, travelled through Muslim lands before reaching Europe.",
+    "text": "Every home holds a borrowed invention",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice which habits in your team began for one purpose and now serve another. Keep the ones that still earn their place.",
+    "meaning": "Coffee drinking took hold among Sufis in Yemen, who used it to stay alert through night devotions, before spreading to Mecca, Cairo and Istanbul's coffee houses. The story of an Ethiopian goatherd discovering it is a legend, not history.",
+    "text": "Coffee began as a drink to stay awake for prayer",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one process you run so clearly that a colleague could repeat it without you. That is how know-how outlives its maker.",
+    "meaning": "In 1206 the engineer al-Jazari described about fifty devices, including water clocks, pumps and automata, with instructions detailed enough to rebuild them. His work used crank and camshaft ideas later central to mechanical engineering.",
+    "text": "Al-Jazari built machines that ran themselves",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next setback, write down the one missing piece that caused it. A precise diagnosis turns a failure into a design note.",
+    "meaning": "In 9th-century Córdoba, Abbas ibn Firnas reportedly glided from a height wearing a feathered frame, then landed badly and hurt his back. Accounts say he blamed the missing tail, a lesson about stability that later flyers relearned.",
+    "text": "Abbas ibn Firnas tried to fly, and learned from the fall",
+    "type": "idea"
+   },
+   {
+    "apply": "Consider what lasting institution your resources could seed, even at small scale: a mentoring habit, a reading group, a shared knowledge base.",
+    "meaning": "Fatima al-Fihri used her inheritance to found the al-Qarawiyyin mosque in Fez in 859, which grew into a centre of learning. It is often cited as the oldest continuously operating university, though historians debate when it became one.",
+    "text": "A woman founded one of the world's oldest universities",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a healthcare business, ask how its funding model shapes who gets served. Incentives decide access more than intentions do.",
+    "meaning": "Bimaristans in cities like Baghdad, Damascus and Cairo had wards by illness, pharmacies and trained staff. Cairo's al-Mansuri hospital, opened in 1284, treated patients free regardless of wealth, funded by charitable endowments.",
+    "text": "Hospitals treated everyone, whether they could pay or not",
+    "type": "idea"
+   },
+   {
+    "apply": "Make a visual reference for your work: a one-page diagram of a model, deal structure or workflow. Pictures travel further than prose.",
+    "meaning": "The Córdoba surgeon al-Zahrawi wrote the Kitab al-Tasrif, a medical encyclopaedia whose surgery section illustrated some 200 instruments. Translated into Latin, it was used in European medical teaching for centuries.",
+    "text": "Al-Zahrawi drew the surgeon's toolkit",
+    "type": "idea"
+   },
+   {
+    "apply": "Before defending a belief about a market or client, design a small test that could prove you wrong, and run it this week.",
+    "meaning": "Around 1011–1021, Ibn al-Haytham wrote his Book of Optics, showing that we see because light enters the eye. He relied on controlled experiments, including the camera obscura, an approach the book presents as an early scientific method.",
+    "text": "Ibn al-Haytham insisted on testing ideas",
+    "type": "idea"
+   },
+   {
+    "apply": "Simplify one messy calculation you repeat often into a clean, reusable formula or template. Good notation saves hours.",
+    "meaning": "Al-Khwarizmi's 9th-century book on balancing equations gave us the word algebra, and his name gave us algorithm. Through works like his, Hindu numerals with zero spread west, making calculation far easier than Roman numerals allowed.",
+    "text": "Algebra and our numbers came through Baghdad",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your own network: who connects you to other teams, firms or markets? Strengthen one bridge you rely on but rarely tend.",
+    "meaning": "Al-Idrisi made a celebrated world map for King Roger II of Sicily in 1154, and Ibn Battuta's 14th-century travels spanned Africa to China. Trade, pilgrimage and scholarship moved goods and ideas across vast networks.",
+    "text": "Maps and travel stitched the known world together",
+    "type": "idea"
+   },
+   {
+    "apply": "When a pitch or report claims 'the first' or 'the only', ask for the source. Admire the story, then verify it before you repeat it.",
+    "meaning": "The book's aim is to restore credit to a forgotten era, and many of its examples are well documented. Some historians have criticised it for overstating firsts and simplifying debated origins, so treat bold claims as starting points.",
+    "text": "Celebrate the legacy, but check the claims",
+    "type": "idea"
+   }
+  ]
  }
 ]
