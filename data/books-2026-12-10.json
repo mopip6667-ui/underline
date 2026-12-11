@@ -1959,5 +1959,90 @@
     "apply": "Pair your next metrics review with one real customer conversation, and check if the numbers still tell the same story."
    }
   ]
+ },
+ {
+  "id": "eat-that-frog-2026121023",
+  "author": "Brian Tracy",
+  "cards": [
+   {
+    "apply": "Tonight, name tomorrow's frog in one line. Make it the first thing you work on before opening email.",
+    "meaning": "Tracy borrows an old saying, often credited to Mark Twain though its origin is uncertain: eat a live frog first thing and nothing worse will happen all day. Your 'frog' is the important, unpleasant task that would make the biggest difference if done.",
+    "text": "Your frog is the biggest task you're most likely to dodge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rank your two hardest open items by impact. Start the higher-impact one first, even if the other feels easier.",
+    "meaning": "When two hard tasks compete, start with the bigger, more important one. Momentum and self-respect from finishing the worst job carry you through the rest of the day.",
+    "text": "If you have to eat two frogs, eat the ugliest one first.",
+    "type": "quote"
+   },
+   {
+    "apply": "Write one goal for this quarter with a deadline and the next three steps. Do the first step today.",
+    "meaning": "Tracy calls clarity the most important productivity concept. Decide exactly what you want, write it down, set a deadline, list the steps and act on it daily. Vague goals produce scattered days.",
+    "text": "Write your goals down; clarity beats effort.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 10 minutes before you leave work listing tomorrow's tasks in order of importance.",
+    "meaning": "Tracy argues a written list made the night before, broken into monthly, weekly and daily lists, sharply reduces wasted effort. Planning is how you make your time multiply.",
+    "text": "Every minute of planning saves about ten in execution.",
+    "type": "idea"
+   },
+   {
+    "apply": "Circle the two items on today's list that matter most. Refuse to touch the rest until one is done.",
+    "meaning": "Applying the Pareto principle, Tracy notes that in a list of ten items, one or two are worth more than the rest combined. The trap is clearing the easy eight to feel busy.",
+    "text": "Twenty percent of your tasks produce eighty percent of results.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before starting any task today, ask: what happens in a year if I do this, versus if I don't?",
+    "meaning": "Tracy cites research that successful people think in long time horizons. A task matters if doing it, or not doing it, has big future consequences. Ask what is the most valuable use of your time right now.",
+    "text": "Judge a task by its long-term consequences.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick three recurring low-value tasks. Delete, delegate or postpone each one this week.",
+    "meaning": "Since you can't do everything, you will always be putting something off. Creative procrastination means deliberately choosing to delay or drop low-value activities so time is left for high-value ones.",
+    "text": "Procrastinate on purpose — on the low-value things.",
+    "type": "idea"
+   },
+   {
+    "apply": "Mark today's list with A–E letters. Number your A tasks A-1, A-2, and begin with A-1.",
+    "meaning": "In Tracy's ABCDE method, A tasks carry serious consequences, B mild ones, C none, D you delegate, E you eliminate. Never do a B task while an A task is left undone.",
+    "text": "Label every task A to E before you start.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the 5–7 results your role exists to deliver. Score each 1–10 and pick the lowest to improve.",
+    "meaning": "Every job has a handful of results you're fully responsible for. Tracy suggests rating yourself on each; your weakest key area sets the ceiling on your performance and income.",
+    "text": "Know the key result areas you're paid for.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your main goal, write down the single bottleneck slowing it most. Spend an hour today on it alone.",
+    "meaning": "Between you and any goal sits a limiting factor that sets the speed of progress. Tracy notes that most constraints are internal, such as a missing skill or habit, rather than external.",
+    "text": "Find the constraint that's holding everything back.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take the task you've avoided longest and work on it for just 10 minutes on a timer today.",
+    "meaning": "Tracy's 'salami slice' means doing one small piece of a big job; the 'Swiss cheese' method means working on it for a set five or ten minutes. Starting creates the urge to finish.",
+    "text": "Slice big tasks thin, or punch holes in them.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block 90 minutes, close messaging apps, and finish one A task completely before switching.",
+    "meaning": "Tracy's last rule is single-handling: start your most important task and stay with it until it's 100 percent complete. Stopping and restarting can multiply the time a job takes.",
+    "text": "Once you start, finish without stopping.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a24",
+  "createdAt": 1796964762518,
+  "library": "work",
+  "order": 485,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Eat That Frog!"
  }
 ]
