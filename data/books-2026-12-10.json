@@ -1704,5 +1704,90 @@
     "apply": "Add reputational risk to one investment memo this week: who could turn public opinion against this business, and how fast?"
    }
   ]
+ },
+ {
+  "id": "meno-2026121020",
+  "title": "Meno",
+  "author": "Plato",
+  "color": "#2f3d4a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 482,
+  "source": "hourly",
+  "createdAt": 1796954026618,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Can virtue be taught? Start by asking what it is.",
+    "meaning": "Meno opens by asking whether virtue comes from teaching, practice or nature. Socrates refuses to answer until they define virtue itself, arguing you can't know what a thing is like before knowing what it is.",
+    "apply": "Before debating how to fix a problem this week, write one sentence defining what the problem actually is."
+   },
+   {
+    "type": "quote",
+    "text": "“When I ask you for one virtue, you present me with a swarm of them…”",
+    "meaning": "Meno lists the virtue of a man, a woman, a child, a slave. Socrates wants the common nature that makes them all virtue, just as all bees share what makes them bees. Examples are not a definition.",
+    "apply": "When someone gives you a list of examples, ask: what do these all have in common? Name the underlying principle."
+   },
+   {
+    "type": "idea",
+    "text": "Defining a word with itself goes nowhere.",
+    "meaning": "Meno tries 'virtue is the power to get good things justly'. Socrates points out that justice is itself a part of virtue, so the definition quietly assumes what it set out to explain.",
+    "apply": "Check a key metric or term in your work: is it defined in terms of something still undefined? Tighten it."
+   },
+   {
+    "type": "quote",
+    "text": "“I perplex others, not because I am clear, but because I am utterly perplexed myself.”",
+    "meaning": "Meno compares Socrates to a torpedo fish that numbs whoever touches it. Socrates accepts the comparison only if the fish numbs itself too: his questions come from honest confusion, not hidden answers.",
+    "apply": "In your next meeting, admit one thing you genuinely don't understand. It invites better thinking than pretending."
+   },
+   {
+    "type": "idea",
+    "text": "Meno's paradox: how can you seek what you don't know?",
+    "meaning": "Meno argues that if you know a thing you needn't search, and if you don't, you wouldn't recognise it when found. Socrates calls this a 'tiresome dispute' and sets out to show that inquiry is still possible.",
+    "apply": "Pick one question you've avoided because you don't know where to start. Write down three partial clues you already have."
+   },
+   {
+    "type": "quote",
+    "text": "“There is no teaching, but only recollection.”",
+    "meaning": "Socrates offers a myth from priests and poets: the soul is immortal and has already learned everything, so learning means recovering what it once knew. It's Plato's famous, and still debated, theory of recollection.",
+    "apply": "When learning something new, try to work out the answer yourself before reading it; you'll retain far more."
+   },
+   {
+    "type": "idea",
+    "text": "A slave boy finds geometry through questions alone.",
+    "meaning": "Socrates asks an untaught boy how to double a square's area. The boy first says double the side, gets stuck, and finally sees that the square on the diagonal works, without being told the answer.",
+    "apply": "Coach a colleague this week with questions only: no answers, just prompts that let them reach the solution."
+   },
+   {
+    "type": "idea",
+    "text": "Knowing you don't know is real progress.",
+    "meaning": "Before, the boy answered confidently and wrongly; after the 'torpedo's shock' he knows he is stuck. Socrates argues this did him no harm: now he will want to search, which he never would while falsely sure.",
+    "apply": "List one belief about your market or project you're confident in. Ask what evidence would prove it wrong."
+   },
+   {
+    "type": "quote",
+    "text": "“We shall be better and braver and less helpless if we think that we ought to enquire.”",
+    "meaning": "Socrates admits he isn't confident about every detail of his myth. What he will fight for is the practical point: believing inquiry is worthwhile makes us more capable than believing knowledge is impossible.",
+    "apply": "Treat one hard problem as solvable this week. Block an hour to investigate instead of assuming it's unknowable."
+   },
+   {
+    "type": "idea",
+    "text": "If virtue were teachable, good fathers would make good sons.",
+    "meaning": "Anytus insists any decent Athenian can teach virtue. Socrates notes that great men like Themistocles and Pericles gave their sons the best teachers in riding and music, yet could not pass on their own excellence.",
+    "apply": "Look at a skill you excel at but have never passed on. Write down how you actually do it, so others can learn."
+   },
+   {
+    "type": "quote",
+    "text": "“They are not of much value until they are fastened by the tie of the cause.”",
+    "meaning": "True opinion guides as well as knowledge, like a right guess about the road to Larisa. But beliefs wander off like Daedalus' statues unless tied down by understanding why they are true. That tie turns opinion into knowledge.",
+    "apply": "For one decision you got right recently, write down why it worked. Understanding the cause makes it repeatable."
+   },
+   {
+    "type": "idea",
+    "text": "Perhaps virtue is a divine gift, for now.",
+    "meaning": "Since no one seems to teach it, Socrates concludes that good statesmen led by right opinion, like inspired prophets, as a 'gift of God'. He adds that certainty must wait until they learn what virtue actually is.",
+    "apply": "Separate your lucky wins from your skilled ones. Study the skilled ones; don't build strategy on the lucky."
+   }
+  ]
  }
 ]
