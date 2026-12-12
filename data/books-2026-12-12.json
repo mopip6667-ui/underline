@@ -1358,5 +1358,90 @@
     "apply": "After winning a hard argument this week, give the other side something that helps them move on."
    }
   ]
+ },
+ {
+  "id": "stoicism-and-the-art-of-happiness-2026121216",
+  "author": "Donald Robertson",
+  "cards": [
+   {
+    "apply": "Pick one Stoic exercise from this book and schedule it for five minutes each morning this week.",
+    "meaning": "Robertson presents Stoicism as an ancient psychological discipline: exercises meant to be practised daily, not just admired. He links it to modern cognitive behavioural therapy, whose founders Albert Ellis and Aaron Beck credited the Stoics.",
+    "text": "Stoicism is a practical therapy for the mind, not a mood.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big work decision, ask: would I be proud of how I got this result, regardless of the outcome?",
+    "meaning": "For the Stoics, wisdom, justice, courage and moderation are the only real goods. Health, money and reputation are 'preferred indifferents': worth pursuing sensibly, but never worth trading your character for.",
+    "text": "Only virtue is truly good; everything else is 'indifferent'.",
+    "type": "idea"
+   },
+   {
+    "apply": "List one current worry in two columns: what you control and what you don't. Act only on the first column today.",
+    "meaning": "Following Epictetus, Robertson makes the dichotomy of control the core skill. Your judgements, intentions and actions are yours; other people, markets and outcomes are not. Distress mostly comes from confusing the two.",
+    "text": "Separate what is up to you from what is not.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one deal or project, define 'success' as the quality of your process, then judge yourself on that this week.",
+    "meaning": "Cicero's analogy says the archer controls the aiming and release but not the wind. Success means shooting well, not necessarily hitting. This frees you to commit fully without being crushed by results.",
+    "text": "Aim like an archer: do your best, accept the shot.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you set this week's top three goals, add 'if nothing prevents me' to each and note one likely obstacle.",
+    "meaning": "Stoics pursued goals 'with a reservation', mentally adding 'fate permitting'. You keep full effort while expecting obstacles, so setbacks register as part of the plan rather than as personal disasters.",
+    "text": "Add a reserve clause: 'if nothing prevents me'.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you feel irritated at work, write down the exact thought behind it and ask if it is fully true.",
+    "meaning": "Epictetus taught that things themselves do not upset us; our opinions about them do. Robertson treats this as the root of Stoic and cognitive therapy: change the judgement and the emotion changes with it.",
+    "text": "It is our judgements about events that disturb us.",
+    "type": "idea"
+   },
+   {
+    "apply": "When an email angers you, wait ten minutes and label the thought 'just an impression' before replying.",
+    "meaning": "Stoics distinguished an automatic first reaction from the assent you give it. Robertson calls the gap 'cognitive distancing': noticing an impression as just an impression, then deciding whether to accept it.",
+    "text": "Pause before reacting to first impressions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend three minutes imagining a key client or position going wrong, then write one calm response plan.",
+    "meaning": "The premeditation of adversity means calmly picturing losses before they happen. Done well, it reduces shock and builds resilience; Robertson stresses doing it with detachment, not rumination.",
+    "text": "Rehearse setbacks in advance to blunt their sting.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a meeting feels high-stakes, picture it from a year away and ask how much it will matter then.",
+    "meaning": "The 'view from above', found in Marcus Aurelius, imagines looking down on your life from a great height across space and time. Petty worries shrink and your place in a larger whole becomes clearer.",
+    "text": "Zoom out and see your problems from above.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose a real role model and, in one tough moment this week, ask what they would do and do that.",
+    "meaning": "The sage is a perfectly wise person the Stoics admitted was almost never found. Robertson uses the figure as a practical role model: ask what a wise, calm person would do in your exact situation.",
+    "text": "Model yourself on the ideal sage.",
+    "type": "idea"
+   },
+   {
+    "apply": "Tonight, write three lines: one thing done well, one done badly, one thing to try tomorrow.",
+    "meaning": "Seneca describes examining his day each night: what he did well, what badly, and what to improve. Robertson recommends this calm, non-punishing review as the habit that ties the other exercises together.",
+    "text": "Review your day each evening like a fair judge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one useful thing this week for a colleague outside your team, with no expectation of a return.",
+    "meaning": "The Stoic idea of oikeiosis describes widening circles of care, from self to family to city to all people. Robertson shows that Stoicism was social: inner calm is meant to serve justice and kindness to others.",
+    "text": "Extend your concern outward to all of humanity.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1a40",
+  "createdAt": 1797112363556,
+  "library": "mind",
+  "order": 521,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "Stoicism and the Art of Happiness"
  }
 ]
