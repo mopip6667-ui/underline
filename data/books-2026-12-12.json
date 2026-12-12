@@ -168,5 +168,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "Losing My Virginity"
+ },
+ {
+  "id": "calculated-risks-2026121202",
+  "title": "Calculated Risks",
+  "author": "Gerd Gigerenzer",
+  "color": "#1d3a3a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 507,
+  "source": "hourly",
+  "createdAt": 1797061973166,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Certainty is an illusion we pay for",
+    "meaning": "Gigerenzer argues people crave certainty from tests, experts and forecasts, and that this craving makes them easy to mislead. Almost every real decision involves uncertainty; pretending otherwise leads to bad choices.",
+    "apply": "In your next forecast or model, replace one point estimate with a range and state what would push it to either end."
+   },
+   {
+    "type": "idea",
+    "text": "Franklin's law: nothing is certain but death and taxes",
+    "meaning": "He borrows Benjamin Franklin's famous line as a rule of thumb. Being able to live with uncertainty, rather than demanding guarantees, is where clear thinking about risk begins.",
+    "apply": "When someone tells you an outcome is 'guaranteed', ask what could make it fail and how often that has happened."
+   },
+   {
+    "type": "idea",
+    "text": "Innumeracy is rarely about math, mostly about framing",
+    "meaning": "Doctors, lawyers and patients misread risks not because they can't calculate, but because numbers are presented in confusing forms. The fix is better representation, not more training in formulas.",
+    "apply": "Rewrite one risk metric in your next memo so a non-specialist could explain it back to you in a sentence."
+   },
+   {
+    "type": "idea",
+    "text": "Natural frequencies beat conditional probabilities",
+    "meaning": "Saying '8 in 1,000 have the disease, 7 of them test positive' is far easier to reason with than 'sensitivity is 90%'. Counting real cases makes Bayes' rule nearly intuitive.",
+    "apply": "Translate a percentage you rely on into 'out of 100 or 1,000 cases' and see if your conclusion still holds."
+   },
+   {
+    "type": "idea",
+    "text": "A positive test often means less than you think",
+    "meaning": "In his mammography example, of roughly 77 women who test positive, only about 7 actually have cancer. Most doctors he surveyed guessed far higher, because they ignored how rare the disease is.",
+    "apply": "Before reacting to a red flag in data, ask how common the problem is to begin with and how many false alarms the screen throws."
+   },
+   {
+    "type": "idea",
+    "text": "Base rates are the number everyone forgets",
+    "meaning": "How often something happens in the population sets the stage for every test or signal. Ignoring that starting point is the core error behind many medical, legal and business misjudgments.",
+    "apply": "For any screen you use, whether a hiring filter or a stock screen, write down its base rate before reading the results."
+   },
+   {
+    "type": "idea",
+    "text": "Relative risk headlines hide absolute reality",
+    "meaning": "A drop from 4 to 3 deaths per 1,000 can be sold as a '25% reduction'. That framing sounds huge, while the absolute benefit is one person in a thousand.",
+    "apply": "When a pitch claims a percentage improvement, ask for the before and after numbers in absolute terms."
+   },
+   {
+    "type": "idea",
+    "text": "'30% chance of rain' means what, exactly?",
+    "meaning": "Single-event probabilities are ambiguous until you name the reference class: 30% of days like this, of the area, or of the hours? Many misunderstandings come from never asking 'percent of what?'.",
+    "apply": "Whenever you quote a probability this week, state the reference class out loud: '30% of deals like this one close.'"
+   },
+   {
+    "type": "idea",
+    "text": "DNA matches can mislead juries",
+    "meaning": "A tiny random-match probability is not the chance the suspect is innocent. Confusing the two, known as the prosecutor's fallacy, can turn weak evidence into what looks like near proof.",
+    "apply": "When evidence 'rarely happens by chance', ask how many people or cases were searched to find the match."
+   },
+   {
+    "type": "idea",
+    "text": "Ask the right question about abusers",
+    "meaning": "He discusses the O.J. Simpson trial, where the defence noted few wife-batterers go on to murder. The relevant question was different: among battered women who were murdered, how often was the batterer the killer? The answer is high.",
+    "apply": "Check that the statistic in an argument conditions on what actually happened, not on a broader group."
+   },
+   {
+    "type": "idea",
+    "text": "Paternalism thrives on confusing numbers",
+    "meaning": "When risks are communicated badly, people defer to authorities who may have their own incentives. Transparent numbers shift power back to patients, clients and voters.",
+    "apply": "Give your client or manager the raw frequencies behind a recommendation, not just your conclusion."
+   },
+   {
+    "type": "idea",
+    "text": "Teach risk literacy, not blind trust",
+    "meaning": "Gigerenzer's closing message is that ordinary people can reason well about uncertainty if information is presented transparently. Risk literacy is a skill schools and institutions should build.",
+    "apply": "Pick one recurring report your team reads and redesign one chart or number to show counts instead of percentages."
+   }
+  ]
  }
 ]
