@@ -1534,5 +1534,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Discourses on Livy"
+ },
+ {
+  "id": "bull-by-the-horns-2026121123",
+  "author": "Sheila Bair",
+  "cards": [
+   {
+    "apply": "Pull the leverage ratio for one bank or lender you rely on this week and compare it with peers, not just its risk-weighted capital.",
+    "meaning": "Before the crash, the biggest banks pushed the Basel II framework so their own risk models could set lower capital. Bair fought to keep a simple U.S. leverage ratio, arguing that banks grading their own homework would leave them too thin to absorb losses.",
+    "text": "Cheap capital rules were the warning nobody heeded",
+    "type": "idea"
+   },
+   {
+    "apply": "In any deal you review, ask who keeps the risk after closing. If nobody does, underwrite it twice as hard.",
+    "meaning": "Bair traces the mess to subprime and no-documentation mortgages with teaser rates that reset into payments borrowers could never afford. Lenders earned fees up front and sold the risk on, so nobody in the chain cared whether the loan was repaid.",
+    "text": "The crisis started with loans that were built to fail",
+    "type": "idea"
+   },
+   {
+    "apply": "When you rely on a rating, audit or appraisal, check who pays for it and whether they can be swapped out.",
+    "meaning": "Banks could pick their federal regulator, and some, like Countrywide, moved to the Office of Thrift Supervision, seen as lighter touch. Bair shows how agencies funded by the institutions they oversee can drift toward going easy on them.",
+    "text": "Regulators competed for clients instead of policing them",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down how your cash is spread across banks and confirm each balance sits within insured limits.",
+    "meaning": "When IndyMac failed in July 2008, depositors queued outside branches even though most balances were insured. Bair learned that panic spreads faster than facts, which is why the FDIC pushed to raise the insurance limit to $250,000 that October.",
+    "text": "A run starts the moment people doubt they'll be paid",
+    "type": "idea"
+   },
+   {
+    "apply": "On a struggling loan or tenant, model the value of a workout against repossession before choosing either.",
+    "meaning": "After taking over IndyMac, the FDIC rewrote troubled mortgages to affordable payments on a set formula. Bair's point was hard-nosed: a modified loan that keeps paying usually returns more than a foreclosed house sold at a loss.",
+    "text": "Fixing a loan often beats foreclosing on it",
+    "type": "idea"
+   },
+   {
+    "apply": "When you own a company's bonds or stock, read where you sit in the capital structure if it fails.",
+    "meaning": "Washington Mutual, the largest bank failure in U.S. history, was seized in September 2008 and sold to JPMorgan Chase. Depositors were protected and the insurance fund lost nothing, while shareholders and unsecured creditors took the losses.",
+    "text": "Even a giant bank can fail without a taxpayer bailout",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company you follow needs repeated rescues, treat that as evidence about management, not bad luck.",
+    "meaning": "Bair is sharply critical of the repeated rescues of Citigroup, which she saw as badly managed and kept alive mainly because officials feared its size. She argues the help was too generous to its creditors and management.",
+    "text": "Bailouts flowed to the banks that least deserved them",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of any safety net in your business: what behavior does it reward if people assume it will always be there?",
+    "meaning": "To unfreeze lending, the FDIC guaranteed new debt issued by banks in late 2008. Bair supported it as an emergency tool, but warns that every guarantee teaches investors to expect the next one and weakens market discipline.",
+    "text": "Guarantees can stop a panic but invite moral hazard",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next crisis plan, list who gets helped first and whether that order actually fixes the underlying problem.",
+    "meaning": "Bair argues the crisis response moved quickly to protect large institutions and their bondholders, while help for homeowners stayed slow and timid. She saw weak mortgage relief as both unfair and a drag on the recovery.",
+    "text": "Wall Street got rescued faster than Main Street",
+    "type": "idea"
+   },
+   {
+    "apply": "For any key vendor or counterparty, sketch what you would do the week after it collapsed.",
+    "meaning": "Bair pushed for powers, later in Dodd-Frank, letting the FDIC wind down a failing giant firm and impose losses on its investors, plus 'living wills' showing how each firm could be taken apart. Without a credible exit, size becomes a subsidy.",
+    "text": "Ending too big to fail needs a real way to fail",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one complicated metric in your reporting with a simple ratio that a newcomer could check by hand.",
+    "meaning": "Throughout the book, Bair prefers blunt tools like leverage limits and plain mortgage standards over complex models. Complexity, she argues, mainly helps sophisticated firms find loopholes and makes it harder for supervisors to see risk.",
+    "text": "Simple rules are harder to game than clever ones",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how your team is rewarded and check whether any incentive pays out before the results are known.",
+    "meaning": "Bair links the crisis to bonuses earned on fees and booked profits before risks came due. She backed rules letting regulators claw back pay from executives responsible for a firm's failure.",
+    "text": "Pay that rewards short-term bets breeds long-term losses",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1030",
+  "createdAt": 1797051181713,
+  "library": "finance",
+  "order": 504,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "Bull by the Horns"
  }
 ]
