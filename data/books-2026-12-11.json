@@ -1364,5 +1364,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Empires of the Sky"
+ },
+ {
+  "id": "the-abcs-of-real-estate-investing-2026121121",
+  "author": "Ken McElroy",
+  "cards": [
+   {
+    "apply": "Pick one property you own or are studying and write its one-page P&L: rents, every expense, debt service.",
+    "meaning": "McElroy treats every property as a small company with revenue, expenses and customers. Returns come from running it well, not from hoping prices rise.",
+    "text": "Real estate is a business, not a lottery ticket",
+    "type": "idea"
+   },
+   {
+    "apply": "List the one reason you haven't made your next investment and write one way around it.",
+    "meaning": "He tackles the beliefs that you need lots of cash, perfect timing or spare time to invest. Financing, partners and good management can stand in for each.",
+    "text": "The myths that keep people out are mostly excuses",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a three-line investing plan this week: target cash flow, property type and maximum price.",
+    "meaning": "Without a target for income, timeline and risk, every listing looks tempting. A clear plan tells you which deals to ignore.",
+    "text": "Set a goal and a plan before you look at deals",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen ten listings or comps this week using the same quick criteria, and log why each one fails.",
+    "meaning": "McElroy's rule of thumb: review about 100 properties, make offers on 10, get 3 accepted and buy 1. Good deals are found by volume and filtering.",
+    "text": "Look at 100 deals to buy one good one",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull job and population growth for two markets you follow and compare them side by side.",
+    "meaning": "Job growth, population trends and landlord-friendly rules drive long-term rents. A cheap building in a shrinking town stays cheap.",
+    "text": "Pick a market by its fundamentals, not its hype",
+    "type": "idea"
+   },
+   {
+    "apply": "Recompute NOI on a deal from the seller's numbers, adding back any expense they left out.",
+    "meaning": "Value comes from income after operating costs, before debt. Learn NOI, cap rate and cash-on-cash return, and you can price any deal yourself.",
+    "text": "Net operating income is the number that matters",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next model, replace every seller figure with a sourced actual and flag the gaps.",
+    "meaning": "Sellers show the best case: full occupancy and low expenses. Rebuild the numbers from actual rent rolls, bills and your own estimates.",
+    "text": "Never trust the seller's pro forma",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a due-diligence checklist for your asset type and reuse it on every deal.",
+    "meaning": "Inspect the units, read the leases, check the books and the physical condition before closing. Surprises found later come out of your return.",
+    "text": "Due diligence is where deals are won or lost",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the debt-service coverage on one holding; if it's thin, model a lower loan amount.",
+    "meaning": "Borrowing makes sense when the property's income covers the payments with room to spare. Debt that depends on your salary is a liability.",
+    "text": "Good debt is paid by the property, not by you",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your vacancy, turnover and repair costs for the last quarter and pick one to improve.",
+    "meaning": "Tenant screening, maintenance and cost control decide whether projected cash flow shows up. Many deals fail from neglect, not bad buys.",
+    "text": "Management makes or breaks the investment",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one change that adds $50 a month per unit and calculate the value it creates at your cap rate.",
+    "meaning": "Because value is income divided by cap rate, a small rise in NOI lifts the price a lot. Upgrades, fees and lower expenses all create equity.",
+    "text": "Raise value by raising income or cutting costs",
+    "type": "idea"
+   },
+   {
+    "apply": "Write the hold period and sell triggers for one current position and file them with the deal.",
+    "meaning": "Decide upfront whether you will hold, refinance or sell, and under what conditions. An exit plan keeps emotion out of later decisions.",
+    "text": "Know your exit before you buy",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b3a1e",
+  "createdAt": 1797043974969,
+  "library": "finance",
+  "order": 502,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The ABCs of Real Estate Investing"
  }
 ]
