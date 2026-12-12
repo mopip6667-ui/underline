@@ -253,5 +253,90 @@
     "apply": "Pick one recurring report your team reads and redesign one chart or number to show counts instead of percentages."
    }
   ]
+ },
+ {
+  "id": "the-little-book-that-still-beats-the-market-2026121203",
+  "author": "Joel Greenblatt",
+  "cards": [
+   {
+    "apply": "Pick one stock you hold and write down what the whole company earns per year versus what the market says it's worth.",
+    "meaning": "Greenblatt starts with a kid's gum business: what you own is a slice of future earnings. Price only matters relative to what the business will earn for you.",
+    "text": "A stock is a share of a business, not a ticker",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a holding drops 10% in a week, check whether anything about its earnings actually changed before acting.",
+    "meaning": "Borrowing Benjamin Graham's parable, he argues prices swing far more than business values do. That gap between emotional price and sober value is the investor's opportunity.",
+    "text": "Mr. Market offers wild prices daily; you can ignore him",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen your watchlist and tag each name 'good', 'cheap', both or neither. Focus your research on 'both'.",
+    "meaning": "The whole book reduces to two questions: is this a good company, and is it cheap? Most investors chase one and forget the other; the formula insists on both at once.",
+    "text": "Buy good businesses at bargain prices",
+    "type": "idea"
+   },
+   {
+    "apply": "For one company you follow, compute EBIT ÷ (net working capital + net PP&E) and compare it with two peers.",
+    "meaning": "He measures quality as operating earnings (EBIT) divided by the tangible capital needed to produce them: net working capital plus net fixed assets. High returns mean the business converts little capital into lots of profit.",
+    "text": "Good means a high return on capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Swap P/E for EBIT/EV on your next valuation comp and see whether the ranking of cheap names changes.",
+    "meaning": "Earnings yield here is EBIT divided by enterprise value (market cap plus net debt). Using EV and pre-tax operating profit lets you compare firms with different debt levels and tax rates fairly.",
+    "text": "Cheap means a high earnings yield",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a quick spreadsheet ranking 20 stocks on both metrics and sort by the sum of the two ranks.",
+    "meaning": "The 'magic formula' ranks a large universe of companies on return on capital and on earnings yield separately, then combines the two ranks. The top of the combined list are good businesses at bargain prices.",
+    "text": "Rank on both, then add the ranks together",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting any strategy, ask for its record across many years and many stocks, not one great call.",
+    "meaning": "His study of large U.S. stocks over roughly 17 years showed the top-ranked group returning far more than the S&P 500. He stresses this was a test of a simple, repeatable rule, not stock picking skill.",
+    "text": "Backtests beat the market by a wide margin",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down in advance how many years of underperformance you'd tolerate from your strategy, and keep the note.",
+    "meaning": "In his tests the formula underperformed in some years and even multi-year stretches. Greenblatt argues that painful lag is exactly why it keeps working: most people give up before it pays.",
+    "text": "The formula can lag the market for years",
+    "type": "idea"
+   },
+   {
+    "apply": "When a sound process disappoints this quarter, review the process rather than the result before changing course.",
+    "meaning": "A strategy that beat the market every month would be arbitraged away instantly. Periods of doubt keep the crowd out and leave the excess return for patient holders.",
+    "text": "If it always worked, everyone would use it",
+    "type": "idea"
+   },
+   {
+    "apply": "If you run a concentrated book, list which positions would be fatal if wrong, and size those down.",
+    "meaning": "Any single cheap, high-return stock can be cheap for a good reason. Holding a basket lets the statistical edge show up while individual mistakes average out.",
+    "text": "Diversify across 20 to 30 formula stocks",
+    "type": "idea"
+   },
+   {
+    "apply": "Set calendar reminders for each position's one-year anniversary so reviews happen on schedule, not on mood.",
+    "meaning": "He suggests building the portfolio gradually over a year, holding each stock roughly twelve months, then replacing it with current top-ranked names. Timing sells around the one-year mark can improve after-tax returns.",
+    "text": "Buy in batches, hold about a year, repeat",
+    "type": "idea"
+   },
+   {
+    "apply": "Honestly rate your own discipline from 1–10; if under 7, move part of your active money into a cheap index fund.",
+    "meaning": "Greenblatt is blunt: the formula only helps those who follow it through bad stretches. For anyone who can't, a low-cost index fund beats chasing hot managers or tips.",
+    "text": "Can't stick with it? Buy an index fund instead",
+    "type": "idea"
+   }
+  ],
+  "color": "#1e3d24",
+  "createdAt": 1797065575299,
+  "library": "finance",
+  "order": 508,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "The Little Book That Still Beats the Market"
  }
 ]
