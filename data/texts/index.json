@@ -34,7 +34,8 @@
   "on-liberty-2026120804": "on-liberty.json",
   "phaedo-2026120919": "phaedo.json",
   "meno-2026121020": "meno.json",
-  "on-peace-of-mind-2026121109": "peace-of-mind.json"
+  "on-peace-of-mind-2026121109": "peace-of-mind.json",
+  "discourses-on-livy-2026121122": "discourses-on-livy.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -76,7 +77,8 @@
   "onliberty": "on-liberty.json",
   "phaedo": "phaedo.json",
   "meno": "meno.json",
-  "onpeaceofmind": "peace-of-mind.json"
+  "onpeaceofmind": "peace-of-mind.json",
+  "discoursesonlivy": "discourses-on-livy.json"
  },
  "meta": {
   "apology.json": {
@@ -273,6 +275,11 @@
    "title": "On Peace of Mind",
    "author": "Seneca",
    "chapters": 17
+  },
+  "discourses-on-livy.json": {
+   "title": "Discourses on Livy",
+   "author": "Niccolò Machiavelli",
+   "chapters": 144
   }
  }
 }

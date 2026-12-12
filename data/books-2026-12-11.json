@@ -1449,5 +1449,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "The ABCs of Real Estate Investing"
+ },
+ {
+  "id": "discourses-on-livy-2026121122",
+  "author": "Niccolò Machiavelli",
+  "cards": [
+   {
+    "apply": "Pick one past deal or project that went well in your field and write down the three moves that made it work. Reuse one this week.",
+    "meaning": "Machiavelli complains that people pay fortunes for ancient statues yet ignore the deeds of ancient statesmen. Doctors and judges borrow from the ancients; politicians don't. The Discourses use Livy's history of Rome as a working casebook.",
+    "text": "Don't just admire the past; copy what worked",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one process you own and ask: what happens if someone acts purely in their own interest here? Add one check.",
+    "meaning": "Book I, chapter 3. This isn't a claim that everyone is wicked. It's a design rule: whoever writes laws should build for the worst case, because good behaviour that depends on good people won't last.",
+    "text": "assume that all men are bad, and will always, when they have free field, give loose to their evil inclinations",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next team decision, invite the strongest objection openly instead of smoothing it over. Push it into a clear rule.",
+    "meaning": "Book I, chapter 4. Most writers blamed Rome's fights between nobles and commons for its troubles. Machiavelli argues the opposite: that friction, kept within the law, produced the tribunes and the laws that kept Rome free.",
+    "text": "virtuous actions have their origin in right training, right training in wise laws, and wise laws in these very tumults",
+    "type": "quote"
+   },
+   {
+    "apply": "Set up one clear channel for complaints on your team, and when you hear a rumour about someone, ask for the evidence.",
+    "meaning": "Rome let citizens formally accuse anyone who threatened the republic. Machiavelli says this let resentment vent through courts instead of factions or foreign armies. But baseless smears, which he calls calumny, must be forced to become proven charges or be punished.",
+    "text": "Give anger a legal outlet, or it finds an illegal one",
+    "type": "idea"
+   },
+   {
+    "apply": "When you launch something new, name one owner with full authority for the setup phase, then hand it to a group to run.",
+    "meaning": "Book I, chapter 9, on Romulus killing Remus. Machiavelli means the founder of a state must act alone and may be excused for violence aimed at the common good. He never wrote the slogan \"the ends justify the means.\"",
+    "text": "For although the act condemn the doer, the end may justify him",
+    "type": "quote"
+   },
+   {
+    "apply": "Write down which parts of your work only you understand. Document one and train a colleague on it this month.",
+    "meaning": "In the same chapter he adds that what one man builds won't last if it rests on him alone. A state endures when it passes into the care of many. A successor may also turn one man's power to selfish ends.",
+    "text": "Founding takes one hand; keeping takes many",
+    "type": "idea"
+   },
+   {
+    "apply": "When you change a process, keep the meeting name, template or report people know, and change what goes into it.",
+    "meaning": "Book I, chapter 25. People cling to the look of old institutions. When Rome expelled its kings it named a priest \"Rex sacrificulus\" to perform the king's yearly rite. A reformer should change what matters while keeping the names and rituals people expect.",
+    "text": "Reform the substance, but keep the familiar forms",
+    "type": "idea"
+   },
+   {
+    "apply": "If you hand someone emergency authority for a crisis, put an end date and a single goal on it in writing.",
+    "meaning": "Rome's dictator held near-total power, but only for a fixed term, for a set task, and under existing laws. Machiavelli argues harm comes from authority that ambitious men take for themselves or hold for years, not from power freely given.",
+    "text": "Emergency power is safe when granted, not when seized",
+    "type": "idea"
+   },
+   {
+    "apply": "For a big call, gather independent views from several people before the meeting, so the boss's opinion doesn't steer them.",
+    "meaning": "Book I, chapter 58. Against the common view that crowds are fickle, Machiavelli says a people held in check by laws judges better than one ruler, and is less ungrateful. Both are dangerous when nothing restrains them.",
+    "text": "a people is more prudent, more stable, and of better judgment than a prince",
+    "type": "quote"
+   },
+   {
+    "apply": "When you analyse a company, weigh its people and capabilities next to its balance sheet. Cash without talent can be burned fast.",
+    "meaning": "Book II, chapter 10. Treasure alone won't defend you, and it may tempt attackers. Good soldiers can always get gold, but gold can't always buy good soldiers. The lasting asset is capable people, not cash.",
+    "text": "not gold but good soldiers constitute the sinews of war",
+    "type": "quote"
+   },
+   {
+    "apply": "Reread your team's or firm's original mission or investment rules. Find one habit that has drifted from it and fix it.",
+    "meaning": "Book III, chapter 1. Every state or religion starts with some excellence that wears away over time. It survives only if it's renewed, by new laws, a shock, or leaders whose example recalls the original spirit.",
+    "text": "Institutions decay unless brought back to their founding",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your default style, cautious or aggressive, fits today's market. If not, hand the lead to someone who fits it.",
+    "meaning": "Book III, chapter 9. Fabius Maximus's caution saved Rome against Hannibal because it suited the moment, but Rome then needed Scipio's boldness. People rarely change their nature, so republics, which can switch leaders, adapt better than one ruler.",
+    "text": "That to enjoy constant good fortune we must change with the times.",
+    "type": "quote"
+   }
+  ],
+  "color": "#4a1c1c",
+  "createdAt": 1797047635264,
+  "library": "mind",
+  "order": 503,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Discourses on Livy"
  }
 ]
