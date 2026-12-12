@@ -19,8 +19,8 @@
        "t": "Richer, Wiser, Happier"
       },
       {
-       "t": "The Little Book That Still Beats the Market",
-       "a": "Joel Greenblatt"
+       "a": "Joel Greenblatt",
+       "t": "The Little Book That Still Beats the Market"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Inside Intel"
       },
       {
-       "t": "The Chip",
-       "a": "T.R. Reid"
+       "t": "Valley of Genius",
+       "a": "Adam Fisher"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Railroaded",
-       "a": "Richard White"
+       "t": "Andrew Carnegie",
+       "a": "David Nasaw"
       }
      ]
     },
@@ -65,16 +65,16 @@
      "name": "Aviation",
      "suggest": [
       {
-       "a": "Alastair Gordon",
-       "t": "Empires of the Sky"
-      },
-      {
        "a": "Barnaby Conrad",
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "t": "An American Saga: Juan Trippe and His Pan Am Empire",
-       "a": "Marylin Bender & Selig Altschul"
+       "a": "Marylin Bender & Selig Altschul",
+       "t": "An American Saga: Juan Trippe and His Pan Am Empire"
+      },
+      {
+       "t": "Flying Off Course",
+       "a": "Rigas Doganis"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "How the World Really Works",
-       "a": "Vaclav Smil"
+       "t": "Seven Elements That Have Changed the World",
+       "a": "John Browne"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "The ABCs of Real Estate Investing",
-       "a": "Ken McElroy"
+       "t": "The Book on Investing in Real Estate with No (and Low) Money Down",
+       "a": "Brandon Turner"
       }
      ]
     },
@@ -123,12 +123,12 @@
        "t": "The Money Machine"
       },
       {
-       "a": "Sheila Bair",
-       "t": "Bull by the Horns"
+       "a": "Duff McDonald",
+       "t": "Last Man Standing"
       },
       {
-       "t": "Last Man Standing",
-       "a": "Duff McDonald"
+       "t": "Crashed",
+       "a": "Adam Tooze"
       }
      ]
     },
@@ -141,12 +141,12 @@
        "t": "The Cola Wars"
       },
       {
-       "a": "Robert Spector & Patrick McCarthy",
-       "t": "The Nordstrom Way"
+       "a": "Michael Ruhlman",
+       "t": "Grocery"
       },
       {
-       "t": "Grocery",
-       "a": "Michael Ruhlman"
+       "t": "Why We Buy",
+       "a": "Paco Underhill"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Pharma"
       },
       {
-       "t": "Never Pay the First Bill",
-       "a": "Marshall Allen"
+       "a": "Marshall Allen",
+       "t": "Never Pay the First Bill"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "The Deficit Myth",
-       "a": "Stephanie Kelton"
+       "a": "Stephanie Kelton",
+       "t": "The Deficit Myth"
       }
      ]
     }
@@ -205,6 +205,10 @@
       {
        "a": "Barbara Goldsmith",
        "t": "Obsessive Genius"
+      },
+      {
+       "t": "Longitude",
+       "a": "Dava Sobel"
       }
      ]
     },
@@ -221,8 +225,8 @@
        "t": "Islamic Science: An Illustrated Study"
       },
       {
-       "a": "Salim T. S. Al-Hassani",
-       "t": "1001 Inventions"
+       "t": "Lost History",
+       "a": "Michael Hamilton Morgan"
       }
      ]
     },
@@ -231,16 +235,16 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "a": "Siddhartha Mukherjee",
-       "t": "The Song of the Cell"
-      },
-      {
        "a": "Neil Shubin",
        "t": "Some Assembly Required"
       },
       {
        "a": "Sean B. Carroll",
        "t": "Endless Forms Most Beautiful"
+      },
+      {
+       "t": "The Beak of the Finch",
+       "a": "Jonathan Weiner"
       }
      ]
     }
@@ -265,8 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "Mortal Republic",
-       "a": "Edward J. Watts"
+       "a": "Edward J. Watts",
+       "t": "Mortal Republic"
       }
      ]
     },
@@ -283,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "A History of the Arab Peoples",
-       "a": "Albert Hourani"
+       "t": "Lost Islamic History",
+       "a": "Firas Alkhateeb"
       }
      ]
     },
@@ -301,8 +305,8 @@
        "t": "Napoleon's Wars"
       },
       {
-       "t": "Wellington: The Years of the Sword",
-       "a": "Elizabeth Longford"
+       "t": "Marlborough: His Life and Times",
+       "a": "Winston S. Churchill"
       }
      ]
     },
@@ -311,16 +315,16 @@
      "name": "The Warrior's Way",
      "suggest": [
       {
-       "a": "Donald R. Morris",
-       "t": "The Washing of the Spears"
-      },
-      {
        "a": "Joe Hyams",
        "t": "Zen in the Martial Arts"
       },
       {
-       "t": "Samurai: The World of the Warrior",
-       "a": "Stephen Turnbull"
+       "a": "Stephen Turnbull",
+       "t": "Samurai: The World of the Warrior"
+      },
+      {
+       "t": "The Knight in History",
+       "a": "Frances Gies"
       }
      ]
     }
@@ -379,13 +383,13 @@
        "t": "The Praise of Folly"
       },
       {
-       "a": "Niccolò Machiavelli",
+       "a": "Cicero",
        "free": true,
-       "t": "Discourses on Livy"
+       "t": "On Duties"
       },
       {
-       "t": "On Duties",
-       "a": "Cicero",
+       "t": "The Social Contract",
+       "a": "Jean-Jacques Rousseau",
        "free": true
       }
      ]
@@ -411,8 +415,8 @@
        "t": "Irrationality"
       },
       {
-       "t": "Stumbling on Happiness",
-       "a": "Daniel Gilbert"
+       "t": "The Winner's Curse",
+       "a": "Richard H. Thaler"
       }
      ]
     },
@@ -429,8 +433,8 @@
        "t": "Risk: A User's Guide"
       },
       {
-       "t": "Calculated Risks",
-       "a": "Gerd Gigerenzer"
+       "a": "Gerd Gigerenzer",
+       "t": "Calculated Risks"
       }
      ]
     },
@@ -447,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "a": "Gary Klein",
-       "t": "Seeing What Others Don't"
+       "t": "Mindset",
+       "a": "Carol S. Dweck"
       }
      ]
     }
@@ -473,8 +477,8 @@
        "t": "The Lords of Strategy"
       },
       {
-       "t": "The Profit Zone",
-       "a": "Adrian Slywotzky"
+       "a": "Adrian Slywotzky",
+       "t": "The Profit Zone"
       }
      ]
     },
@@ -483,16 +487,16 @@
      "name": "Founders & Operators",
      "suggest": [
       {
-       "a": "Nick Bilton",
-       "t": "Hatching Twitter"
-      },
-      {
        "a": "Jessica Livingston",
        "t": "Founders at Work"
       },
       {
-       "t": "Losing My Virginity",
-       "a": "Richard Branson"
+       "a": "Richard Branson",
+       "t": "Losing My Virginity"
+      },
+      {
+       "t": "Principles: Life and Work",
+       "a": "Ray Dalio"
       }
      ]
     }
@@ -509,16 +513,16 @@
      "name": "Habits & Discipline",
      "suggest": [
       {
-       "a": "Ryan Holiday",
-       "t": "Discipline Is Destiny"
-      },
-      {
        "a": "Leo Babauta",
        "t": "The Power of Less"
       },
       {
-       "t": "The Slight Edge",
-       "a": "Jeff Olson"
+       "a": "Jeff Olson",
+       "t": "The Slight Edge"
+      },
+      {
+       "t": "Switch",
+       "a": "Chip Heath and Dan Heath"
       }
      ]
     },
@@ -535,8 +539,8 @@
        "t": "Feel-Good Productivity"
       },
       {
-       "t": "The Organized Mind",
-       "a": "Daniel Levitin"
+       "t": "Attention Span",
+       "a": "Gloria Mark"
       }
      ]
     }

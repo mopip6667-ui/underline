@@ -1,0 +1,87 @@
+[
+ {
+  "id": "the-organized-mind-2026121200",
+  "title": "The Organized Mind",
+  "author": "Daniel J. Levitin",
+  "color": "#3b2a10",
+  "library": "work",
+  "shelf": "focus",
+  "order": 505,
+  "source": "hourly",
+  "createdAt": 1797054788283,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "We take in far more information than our brains evolved for",
+    "meaning": "Levitin opens with the scale of overload: by one estimate, Americans took in about five times as much information a day in 2011 as in 1986. Our attention and memory haven't grown to match, so we need deliberate systems to cope.",
+    "apply": "List every inbox, feed and channel you check this week. Cut or batch the two that give you the least."
+   },
+   {
+    "type": "idea",
+    "text": "Attention has two modes, and a switch between them",
+    "meaning": "The brain toggles between a focused 'central executive' mode and a mind-wandering mode, with the insula acting as the switch. Each switch costs energy, so constant toggling leaves you tired without having done much.",
+    "apply": "Block two 60-minute stretches this week for one task each, with chat and email closed."
+   },
+   {
+    "type": "idea",
+    "text": "Multitasking is really rapid switching, and it costs you",
+    "meaning": "Levitin argues we don't do two things at once; we flick between them. Each switch burns metabolic resources and raises stress hormones, and the novelty of a new alert rewards the brain in a way that makes switching habit-forming.",
+    "apply": "Turn off notifications on your phone for one workday and note how many fewer switches you make."
+   },
+   {
+    "type": "idea",
+    "text": "Get it out of your head and onto paper",
+    "meaning": "Working memory holds only a handful of items, and keeping open loops in mind drains attention. Writing them down, Levitin's favourite tool being 3x5 index cards, frees the brain to think rather than to remember.",
+    "apply": "Before you finish work today, write every open task on a card or list so nothing is held in your head overnight."
+   },
+   {
+    "type": "idea",
+    "text": "Give everything a designated place",
+    "meaning": "Our brains evolved to remember where things are in space. A fixed spot for keys, glasses or a passport, like a hook by the door, turns a memory task into a habit and stops the daily hunt for lost items.",
+    "apply": "Pick one item you misplace often and give it a permanent home today."
+   },
+   {
+    "type": "idea",
+    "text": "Categories are how the brain tames complexity",
+    "meaning": "We organise the world by sorting it into categories, and good categories cut the number of things we must track. Levitin defends the 'junk drawer': a catch-all for items too small or rare to deserve their own system.",
+    "apply": "Re-file your documents or email into a few broad folders plus one 'miscellaneous' folder, and stop over-sorting."
+   },
+   {
+    "type": "idea",
+    "text": "Every decision draws on the same limited fuel",
+    "meaning": "Trivial and important decisions tap the same neural resources, so dozens of small choices can leave you depleted for the big ones. Levitin's advice is to cut, batch or delegate the minor decisions.",
+    "apply": "Batch your small admin choices, like approvals and scheduling, into one 20-minute slot instead of all day."
+   },
+   {
+    "type": "idea",
+    "text": "For most choices, good enough beats perfect",
+    "meaning": "Borrowing Herbert Simon's idea of satisficing, Levitin says that for most decisions you should take the first option that meets your standard. Save optimising for the few decisions where the stakes justify it.",
+    "apply": "Set a 'good enough' bar before your next low-stakes purchase or vendor choice, then stop at the first option that clears it."
+   },
+   {
+    "type": "idea",
+    "text": "Daydreaming is a reset, not wasted time",
+    "meaning": "The mind-wandering mode helps consolidate ideas and restore attention. Short breaks such as a walk, music or simply looking out a window can make later focused work sharper and more creative.",
+    "apply": "Take a 15-minute screen-free break after every 90 minutes of focused work this week."
+   },
+   {
+    "type": "idea",
+    "text": "Sleep is when the brain files the day",
+    "meaning": "Levitin stresses that sleep consolidates memory and learning, and that losing it erodes judgement in ways we notice poorly. Organising your time starts with protecting sleep, not squeezing more hours out of the day.",
+    "apply": "Set a fixed cut-off for work messages tonight and keep it for the rest of the week."
+   },
+   {
+    "type": "idea",
+    "text": "Hard decisions need the numbers laid out",
+    "meaning": "For medical and other high-stakes choices, Levitin shows how a simple fourfold table and Bayesian reasoning reveal what a test result or treatment really means. Gut feel about probabilities is often badly wrong.",
+    "apply": "For your next big call, write down base rates and the actual odds of each outcome before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Learn to judge information, not just collect it",
+    "meaning": "With so much information available, the key skill is evaluating it: who produced it, how they know, and what evidence backs it. Levitin argues this kind of critical thinking should be taught as a core skill.",
+    "apply": "Before sharing a statistic this week, trace it to its original source and check who measured it and how."
+   }
+  ]
+ }
+]
