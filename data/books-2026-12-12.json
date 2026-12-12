@@ -1273,5 +1273,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "Why We Buy"
+ },
+ {
+  "id": "personal-memoirs-of-u-s-grant-2026121215",
+  "title": "Personal Memoirs of U. S. Grant",
+  "author": "Ulysses S. Grant",
+  "color": "#1c2a4a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 520,
+  "source": "hourly",
+  "createdAt": 1797108800913,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A broke, dying man wrote his way out of debt",
+    "meaning": "Grant began the memoirs in 1884 after a fall and after a partner's fraud wiped out his savings. He finished them while dying of throat cancer in 1885, and the book, published by Mark Twain's firm, provided for his widow.",
+    "apply": "Write one page this week on the hardest lesson of your career, as if it had to support someone you love."
+   },
+   {
+    "type": "quote",
+    "text": "One of my superstitions had always been when I started to go anywhere, or to do anything, not to turn back",
+    "meaning": "He tells this while crossing a flooded creek on the way to propose to Julia Dent. He would rather find a new road forward than retrace his steps, a habit that later defined him as a general.",
+    "apply": "Pick one stalled project and decide its next forward step today instead of reopening the original plan."
+   },
+   {
+    "type": "quote",
+    "text": "to this day regard the war, which resulted, as one of the most unjust ever waged by a stronger against a weaker nation",
+    "meaning": "Grant fought bravely in the Mexican War yet judged it wrong: Texas annexation was used to provoke a fight for territory. Doing your duty did not stop him from calling a policy unjust.",
+    "apply": "In your next deal review, separate 'can we win this?' from 'should we be doing this?' and answer both in writing."
+   },
+   {
+    "type": "quote",
+    "text": "Nations, like individuals, are punished for their transgressions.",
+    "meaning": "He links the Mexican War to the Civil War: the land it won reopened the fight over slavery's spread. Bad decisions compound, and the bill often arrives a generation later.",
+    "apply": "List one shortcut your team took this year and estimate what it will cost if left unfixed for five years."
+   },
+   {
+    "type": "idea",
+    "text": "Study two opposite bosses and keep what works",
+    "meaning": "As a young officer Grant served under Zachary Taylor, plain-dressed and calm, and Winfield Scott, formal and precise. He saw both win and admired each, learning that results matter more than style.",
+    "apply": "Write down one habit from each of your last two managers that you want to copy, and one you will avoid."
+   },
+   {
+    "type": "idea",
+    "text": "Years of failure came just before the big command",
+    "meaning": "After resigning from the army in 1854, Grant struggled at farming near St. Louis and ended up a clerk in his family's leather store in Galena. Seven years later he was a general.",
+    "apply": "If you're in a slow stretch, name one skill you can build now that a bigger role will need later."
+   },
+   {
+    "type": "quote",
+    "text": "It occurred to me at once that Harris had been as much afraid of me as I had been of him.",
+    "meaning": "Leading his first regiment toward Thomas Harris in Missouri, Grant was terrified, then found the enemy camp abandoned. He writes that he never again felt trepidation facing an enemy, though always some anxiety.",
+    "apply": "Before a tense negotiation this week, write down what the other side is likely worried about."
+   },
+   {
+    "type": "quote",
+    "text": "No terms except an unconditional and immediate surrender can be accepted. I propose to move immediately upon your works.",
+    "meaning": "His reply to General Buckner at Fort Donelson in 1862 won the first big Union victory and the nickname 'Unconditional Surrender' Grant. Clear terms, backed by readiness to act, ended the haggling.",
+    "apply": "Write your next tough request in two sentences: exactly what you need, and what you will do next."
+   },
+   {
+    "type": "idea",
+    "text": "Shiloh ended his hope of a quick, easy war",
+    "meaning": "Before Shiloh Grant expected the rebellion to collapse after one decisive win. When the Confederates kept fighting hard, he 'gave up all idea of saving the Union except by complete conquest.'",
+    "apply": "Check one plan built on a best-case assumption and write the version that works if the other side doesn't fold."
+   },
+   {
+    "type": "idea",
+    "text": "Losing his supply depot taught him to live off the land",
+    "meaning": "When raiders destroyed his stores at Holly Springs, his troops fed themselves from the countryside. The lesson freed him later to cut loose from his base and win at Vicksburg.",
+    "apply": "When a key resource vanishes, spend a day testing what you can do without it before rushing to replace it."
+   },
+   {
+    "type": "idea",
+    "text": "Move every army at once so the enemy can't shift",
+    "meaning": "As general-in-chief in 1864 Grant ordered all Union armies to advance together. Pressed everywhere, the Confederacy could no longer rush reserves from a quiet front to a threatened one.",
+    "apply": "Align your team's top priorities to launch in the same week so effort reinforces instead of competing."
+   },
+   {
+    "type": "quote",
+    "text": "I felt like anything rather than rejoicing at the downfall of a foe who had fought so long and valiantly",
+    "meaning": "At Appomattox he let Confederates keep their horses to plant crops and stopped victory salutes. He still called their cause one of the worst ever fought for, but he chose a peace without humiliation.",
+    "apply": "After winning a hard argument this week, give the other side something that helps them move on."
+   }
+  ]
  }
 ]

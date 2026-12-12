@@ -35,7 +35,8 @@
   "phaedo-2026120919": "phaedo.json",
   "meno-2026121020": "meno.json",
   "on-peace-of-mind-2026121109": "peace-of-mind.json",
-  "discourses-on-livy-2026121122": "discourses-on-livy.json"
+  "discourses-on-livy-2026121122": "discourses-on-livy.json",
+  "personal-memoirs-of-u-s-grant-2026121215": "personal-memoirs-of-u-s-grant.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -78,7 +79,8 @@
   "phaedo": "phaedo.json",
   "meno": "meno.json",
   "onpeaceofmind": "peace-of-mind.json",
-  "discoursesonlivy": "discourses-on-livy.json"
+  "discoursesonlivy": "discourses-on-livy.json",
+  "personalmemoirsofusgrant": "personal-memoirs-of-u-s-grant.json"
  },
  "meta": {
   "apology.json": {
@@ -280,6 +282,11 @@
    "title": "Discourses on Livy",
    "author": "Niccolò Machiavelli",
    "chapters": 144
+  },
+  "personal-memoirs-of-u-s-grant.json": {
+   "title": "Personal Memoirs of U. S. Grant",
+   "author": "Ulysses S. Grant",
+   "chapters": 75
   }
  }
 }
