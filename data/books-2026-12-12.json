@@ -1528,5 +1528,90 @@
   "shelf": "islamic-science",
   "source": "hourly",
   "title": "Islamic Technology"
+ },
+ {
+  "author": "David Nasaw",
+  "cards": [
+   {
+    "apply": "Pick one role or channel this week where information reaches you early, and spend an hour there learning who talks to whom.",
+    "meaning": "Carnegie arrived in Pittsburgh in 1848 aged 12, worked as a bobbin boy, then a telegraph messenger. Nasaw shows how learning to take messages by ear put him in rooms where railroad and business news moved first.",
+    "text": "A bobbin boy's climb began with a telegraph key",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a senior colleague one specific question about how they make decisions, and note what you would do differently.",
+    "meaning": "Thomas Scott of the Pennsylvania Railroad hired Carnegie as his telegrapher and secretary and later brought him into early investments. Carnegie learned railroad management under Scott before leaving to build his own empire.",
+    "text": "Find a patron, then outgrow him",
+    "type": "idea"
+   },
+   {
+    "apply": "List your three largest positions or projects and write down where your edge truly comes from: skill, access or luck.",
+    "meaning": "Stakes in sleeping cars, bridges, oil and iron made Carnegie rich in his early thirties, before he focused on steel. Nasaw stresses that insider access and railroad connections did much of the work.",
+    "text": "His first fortune came from investing, not steel",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one holding or project you only half follow; either commit to tracking it properly or cut it.",
+    "meaning": "After years of scattered ventures, Carnegie concentrated on steel in the 1870s. He argued for deep focus on one business you understand, watched closely, rather than diversified dabbling.",
+    "text": "Put all your eggs in one basket, then watch it",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one process in your sector that a downturn makes cheaper to adopt, and estimate its payback.",
+    "meaning": "Carnegie built the Edgar Thomson Works around the Bessemer process, which made steel cheap enough to replace iron rails. Building big and modern during the 1870s depression let him buy equipment and labour cheaply.",
+    "text": "Bet on the new process before rivals do",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company this week, compare its unit costs with the nearest rival's before looking at revenue growth.",
+    "meaning": "Carnegie demanded detailed cost reports for every department and drove them down relentlessly. Lower costs than rivals meant he could cut prices, fill his mills and still earn more when the market turned.",
+    "text": "Know your costs to the penny",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one company's key input: who controls it, and what happens to margins if that supplier raises prices 20%?",
+    "meaning": "Through Henry Clay Frick, Carnegie gained coke supplies, and later iron ore and transport. Controlling inputs protected margins and supply, a strategy now called vertical integration.",
+    "text": "Own the chain from ore to rail",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a company's reinvestment rate against its returns on capital before praising or criticising its dividend.",
+    "meaning": "Carnegie kept his firm a partnership, paid modest dividends and ploughed earnings back into plant. Partners who left had to sell their stakes back at book value, keeping capital and control inside.",
+    "text": "Reinvest profits; keep partners from cashing out",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare one public commitment your firm has made with how it actually behaves under pressure, and flag any gap.",
+    "meaning": "Carnegie had praised workers' right to organise, yet in 1892 his firm, run by Frick while Carnegie was in Scotland, broke the union at Homestead after a deadly battle with Pinkerton guards. Nasaw treats it as the central stain on his name.",
+    "text": "Homestead exposed the gap between words and deeds",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide one cause you will support this year and set the amount now, rather than waiting for a better time.",
+    "meaning": "From Carnegie's 1889 essay on wealth, later called The Gospel of Wealth. He argued the rich are trustees who should give their fortunes away in their lifetimes, for things that help people help themselves.",
+    "text": "“The man who dies thus rich dies disgraced.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what would make you sell your best asset today; writing a price down clarifies what you really think it is worth.",
+    "meaning": "In 1901 Carnegie sold his company to J.P. Morgan's group for about $480 million, forming U.S. Steel, the first billion-dollar corporation. Carnegie then turned full-time to giving.",
+    "text": "Selling to Morgan created U.S. Steel",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes this week helping a junior colleague learn a skill that opened doors for you.",
+    "meaning": "Carnegie funded over 2,500 libraries, plus institutions such as Carnegie Mellon and the Carnegie Endowment for International Peace. Nasaw shows a man who wanted ladders for others like the one he had climbed.",
+    "text": "Libraries were his bet on self-made people",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2418",
+  "createdAt": 1797119565150,
+  "library": "finance",
+  "order": 523,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Andrew Carnegie",
+  "id": "andrew-carnegie-2026121218"
  }
 ]
