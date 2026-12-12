@@ -338,5 +338,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "The Little Book That Still Beats the Market"
+ },
+ {
+  "id": "mortal-republic-2026121204",
+  "title": "Mortal Republic",
+  "author": "Edward J. Watts",
+  "color": "#3d1f12",
+  "library": "history",
+  "shelf": "rome",
+  "order": 509,
+  "source": "hourly",
+  "createdAt": 1797069120541,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rome's republic ran on shared norms, not just written rules.",
+    "meaning": "Edward Watts argues the Republic lasted nearly five centuries because leaders accepted unwritten limits: term limits, sharing power and losing gracefully. The laws alone never held it together; the habit of compromise did.",
+    "apply": "List the unwritten rules your team relies on. Pick one that is being quietly broken and raise it before it erodes further."
+   },
+   {
+    "type": "idea",
+    "text": "Victory over Carthage brought wealth that strained Rome's balance.",
+    "meaning": "After 146 BC, when Carthage and Corinth fell, conquest flooded Rome with money and slaves. Gains went mostly to an elite, small farmers lost land, and the gap between rich and poor became a political fault line.",
+    "apply": "When your firm has a windfall year, check who captured the gains. Ask whether the split will build loyalty or resentment."
+   },
+   {
+    "type": "idea",
+    "text": "Tiberius Gracchus broke the taboo on political violence.",
+    "meaning": "In 133 BC the tribune pushed land reform past opposition, and senators clubbed him and his supporters to death. Watts marks this as the first time a Roman political dispute was settled by killing in the city.",
+    "apply": "When a dispute turns personal at work, slow it down. Separate the person from the proposal before positions harden."
+   },
+   {
+    "type": "idea",
+    "text": "Once violence goes unpunished, it becomes a tool.",
+    "meaning": "In 121 BC the Senate passed an emergency decree, and Gaius Gracchus and thousands of followers died. Because no one was held to account, force became an accepted option the next time politics deadlocked.",
+    "apply": "Review a recent rule-bending shortcut that went unaddressed. Decide now whether to endorse it openly or close it off."
+   },
+   {
+    "type": "idea",
+    "text": "Emergency powers outlive the emergency that justified them.",
+    "meaning": "The Senate's 'final decree' was meant for crises, yet it was used again and again. Each use made the extraordinary feel ordinary and gave later leaders a precedent to stretch.",
+    "apply": "When you grant someone temporary authority, write down when it ends. Put a date in the calendar to review it."
+   },
+   {
+    "type": "idea",
+    "text": "Marius showed one man could outgrow the system.",
+    "meaning": "Gaius Marius held the consulship seven times, five in a row against custom, because Rome needed him to fight Germanic invaders. His popularity and army loyalty showed ambitious men how far personal power could go.",
+    "apply": "Check whether a key process depends on one star. Document it so the team can run it without them."
+   },
+   {
+    "type": "idea",
+    "text": "Sulla marched an army on Rome, and the city never forgot.",
+    "meaning": "In 88 BC Sulla led his legions into Rome to reverse a political loss, then later returned to publish proscription lists of enemies to be killed. Watts argues every later strongman had his example in mind.",
+    "apply": "Think of the most aggressive move you could make to win an internal argument. If you'd hate others copying it, don't make it."
+   },
+   {
+    "type": "idea",
+    "text": "Obstruction can paralyse a republic as surely as force.",
+    "meaning": "Leaders like Cato used vetoes, filibusters and religious delays to block rivals. Watts shows how tactics meant to defend tradition stopped the system from solving problems and pushed frustrated men toward force.",
+    "apply": "Before blocking a colleague's plan this week, offer an alternative. A no without a path forward invites someone to go around you."
+   },
+   {
+    "type": "idea",
+    "text": "Pompey's special commands bent the rules for good results.",
+    "meaning": "Rome gave Pompey sweeping, unusual authority to clear pirates and defeat Mithridates, and he delivered. Success made exceptions seem sensible, while slowly making the normal limits look optional.",
+    "apply": "When an exception works, ask whether it should become the new rule or end. Don't let it drift into permanent status quo."
+   },
+   {
+    "type": "idea",
+    "text": "Caesar crossed the Rubicon because the norms had already gone.",
+    "meaning": "By 49 BC Caesar faced prosecution if he gave up his command, and his enemies refused compromise. Watts argues his choice to march made sense only because decades of precedent had made civil war thinkable.",
+    "apply": "Map the incentives of a rival in a negotiation. If you leave them only bad options, expect them to take a drastic one."
+   },
+   {
+    "type": "idea",
+    "text": "Romans traded liberty for stability after decades of chaos.",
+    "meaning": "After repeated civil wars, Augustus offered peace while keeping republican forms on the surface. Watts argues many Romans accepted autocracy because the Republic had stopped delivering basic security.",
+    "apply": "Ask what your stakeholders most need from you right now. If you stop delivering it, they will accept whoever does."
+   },
+   {
+    "type": "idea",
+    "text": "Republics die when citizens stop believing politics works.",
+    "meaning": "Watts' closing lesson is that the Republic fell not to a single villain but to a long loss of faith in shared institutions. He writes it partly as a warning to modern democracies about tolerating norm-breaking.",
+    "apply": "Spend one meeting this week repairing trust in a process people have given up on. Show it can still produce a result."
+   }
+  ]
  }
 ]
