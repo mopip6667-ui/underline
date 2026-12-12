@@ -1279,5 +1279,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Stumbling on Happiness"
+ },
+ {
+  "id": "empires-of-the-sky-2026121120",
+  "author": "Alexander Rose",
+  "cards": [
+   {
+    "apply": "Pick one market you cover and name the two rival technologies fighting over it. Write down what each must prove to win.",
+    "meaning": "Alexander Rose frames the 1920s and 1930s as a duel between Hugo Eckener's Zeppelin company and Juan Trippe's Pan American Airways. Each believed his machine, the airship or the airplane, would carry passengers across oceans first.",
+    "text": "Two visionaries raced to own the world's long-distance air routes",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask how a struggling company you follow tells its story. A turnaround often needs a believable narrative as well as cost cuts.",
+    "meaning": "After Count Zeppelin died and Germany lost the war, Eckener kept the company alive. He was a former journalist who knew publicity mattered as much as engineering, so he made each long flight a public spectacle.",
+    "text": "Eckener turned a failing airship maker into a national symbol",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the first company to show a new service can run reliably. Being proven first can matter more than having the best technology.",
+    "meaning": "The Graf Zeppelin flew around the world in 1929, partly paid for by William Randolph Hearst's newspapers. It later ran regular passenger service to South America, which showed long-range commercial flight could work years before airplanes could match it.",
+    "text": "The Graf Zeppelin proved airships could cross oceans on schedule",
+    "type": "idea"
+   },
+   {
+    "apply": "For any company you analyse, find the customer that actually pays the bills. Revenue that depends on regulators is a moat and a risk at once.",
+    "meaning": "Pan Am started in 1927 with a short airmail route from Key West to Havana. Trippe understood that in early aviation, contracts from the US Post Office and political connections were the real source of revenue, not ticket sales.",
+    "text": "Trippe built Pan Am on government airmail contracts",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where policy, not product quality, protects a business you own or cover. Write down what happens to returns if that protection goes away.",
+    "meaning": "Trippe persuaded Washington to treat Pan Am as America's single overseas airline. Rivals could not get foreign routes, and Pan Am gained landing rights across Latin America that competitors could not easily copy.",
+    "text": "Become the government's 'chosen instrument' abroad",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one outside expert whose endorsement would make your next proposal credible. Ask for 20 minutes of their review this week.",
+    "meaning": "Charles Lindbergh worked for Pan Am as a technical adviser, surveying routes and lending his fame to the airline. His involvement helped Trippe sell the public and Congress on routes across the Caribbean and, later, the oceans.",
+    "text": "Lindbergh lent Pan Am credibility and technical judgement",
+    "type": "idea"
+   },
+   {
+    "apply": "When an industry lacks infrastructure, ask who will pay to build it. The builder often captures the route or the market for years.",
+    "meaning": "Long overwater routes lacked airports, so Pan Am ordered large flying boats from Sikorsky, Martin and later Boeing. The 1935 China Clipper service across the Pacific depended on island bases Pan Am built itself, such as Wake Island.",
+    "text": "Flying boats let Pan Am cross oceans without runways",
+    "type": "idea"
+   },
+   {
+    "apply": "List the single scarce input a company you follow depends on. Check who controls it and whether there's a second supplier.",
+    "meaning": "Zeppelins were safer with non-flammable helium, but the United States held nearly all of the world's supply and restricted its export. German airships kept flying on hydrogen, which left them one spark away from disaster.",
+    "text": "The airship's weakness was hydrogen, and America controlled helium",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how much one government or patron shapes a company's choices. Political capture can cut off a firm's options faster than any competitor.",
+    "meaning": "Eckener disliked the Nazi regime and refused to be its mouthpiece, so the government sidelined him. Swastikas were painted on the airships' tail fins and they were flown on propaganda tours, tying a commercial enterprise to a regime's image.",
+    "text": "The Nazis took over the airship as propaganda",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what one visible accident would do to a business you cover. Tail risks that hurt reputation can wipe out a category, not just a firm.",
+    "meaning": "In May 1937 the Hindenburg burned while landing at Lakehurst, New Jersey, and 36 people died. The disaster was filmed and broadcast widely, and public trust in passenger airships never recovered.",
+    "text": "The Hindenburg fire ended the airship era in seconds",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare the rate of improvement of two competing technologies, not just where they stand today. Bet on the steeper curve.",
+    "meaning": "In 1939 Pan Am's Boeing 314 Clippers began transatlantic passenger service. Airplanes kept getting faster and cheaper each generation, and wartime progress soon made airships look obsolete.",
+    "text": "Airplanes won by improving steadily while airships stood still",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate a manager's quality from the quality of the business model. Write one line on each for your top holding.",
+    "meaning": "Rose's story shows that vision, nerve and showmanship were not enough for Eckener. The economics and physics of the airplane, plus Trippe's political skill, decided the race.",
+    "text": "Great founders can still back the losing technology",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3550",
+  "createdAt": 1797040303305,
+  "library": "finance",
+  "order": 501,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Empires of the Sky"
  }
 ]
