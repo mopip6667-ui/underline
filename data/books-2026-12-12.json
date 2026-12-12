@@ -1188,5 +1188,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "The Beak of the Finch"
+ },
+ {
+  "id": "why-we-buy-2026121214",
+  "author": "Paco Underhill",
+  "cards": [
+   {
+    "apply": "Before redesigning a page, store or process, watch five real users go through it this week and note every pause.",
+    "meaning": "Underhill's firm, Envirosell, tracked shoppers on foot and on video to map every move. He calls it retail anthropology: surveys capture what people remember, but observation shows where they stop, touch, hesitate and leave.",
+    "text": "Watch what shoppers do, not what they say.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one business you cover, find a conversion-style metric (visitors to buyers, leads to deals) and compare it to peers.",
+    "meaning": "A store can be packed and still fail if few visitors buy. Underhill pushes retailers to measure conversion, the share of shoppers who make a purchase, because it reveals how well the space and staff actually sell.",
+    "text": "Conversion beats traffic as the number that matters.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check where your most important message sits in a deck or report; move it out of the opening 'transition' and into where attention lands.",
+    "meaning": "Shoppers entering need a few paces to slow down and adjust, a space he calls the transition zone. Displays, signs and baskets placed right at the door are mostly walked past unseen.",
+    "text": "The first steps inside a store are a dead zone.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of a retailer you analyse: what does it do to extend visit length, and is that trend rising or falling?",
+    "meaning": "Envirosell's data showed that the longer shoppers stay, the more they tend to spend. Good stores remove reasons to leave early and give people reasons to linger.",
+    "text": "Time in the store drives how much people buy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for one friction point in a customer journey you own where people are rushed or crowded, and give them room.",
+    "meaning": "Underhill found shoppers, especially women, often abandon browsing when they are brushed from behind in tight aisles. He dubbed it the 'butt-brush effect'; a display moved to a less jostled spot sold noticeably better.",
+    "text": "Crowded aisles quietly kill sales.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify a 'full hands' moment in your workflow or product where users can't take one more step, and remove it.",
+    "meaning": "Shoppers stop picking things up once their hands are full. Offering baskets throughout the store, not only at the entrance, lets people keep adding items they would otherwise leave behind.",
+    "text": "Free hands mean more purchases.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a retailer's cost cuts, ask whether lower labour costs are being paid for with lower conversion.",
+    "meaning": "Underhill measured that the more shoppers interacted with employees, the more likely they were to buy. Understaffing looks like savings on the payroll line but shows up as lost conversion.",
+    "text": "Contact with staff raises the odds of a sale.",
+    "type": "idea"
+   },
+   {
+    "apply": "Acknowledge every waiting request in your inbox today with a quick note and an ETA, even before you can answer fully.",
+    "meaning": "Time spent waiting in line or for help is perceived as much longer than the clock says, and it colours the whole visit. Acknowledging people quickly and giving them something to look at shortens the wait in their minds.",
+    "text": "Waiting feels longer than it is.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down who truly uses or buys your output (not who you assume) and adjust one detail to fit them.",
+    "meaning": "In one example, dog treats sat on high shelves though children and older shoppers, frequent buyers of them, struggled to reach them. Moving them within reach lifted sales; placement must fit the real buyer's body and habits.",
+    "text": "Design for who actually buys the product.",
+    "type": "idea"
+   },
+   {
+    "apply": "Think about the 'companion' in your client's decision, the person waiting on them, and make their experience easier too.",
+    "meaning": "Underhill observed men moving faster, looking less and asking for help less, while women spent more time comparing. He also found bored companions cut visits short, so seating for them could keep shoppers browsing.",
+    "text": "Men and women shop in different rhythms.",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut one slide or email this week to the few words a reader can absorb in the time they will really give it.",
+    "meaning": "Many signs are too wordy or placed where shoppers are not looking or not ready to read. A message works only if it fits the seconds and the spot where the shopper actually has attention.",
+    "text": "Signs fail when they ignore time and place.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a way to let a prospect 'touch' your work, a live demo or sample output, instead of only describing it.",
+    "meaning": "Many purchases are decided in the store, and they hinge on the senses: handling fabric, testing a gadget, sampling food. Underhill argues that stores' real edge over catalogs and the web is letting people experience the product.",
+    "text": "Touch, try and taste unlock unplanned buying.",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a2a12",
+  "createdAt": 1797105170477,
+  "library": "finance",
+  "order": 519,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "Why We Buy"
  }
 ]
