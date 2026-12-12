@@ -1018,5 +1018,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "Lost Islamic History"
+ },
+ {
+  "id": "seven-elements-that-have-changed-the-world-2026121212",
+  "title": "Seven Elements That Have Changed the World",
+  "author": "John Browne",
+  "color": "#2a2f3a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 517,
+  "source": "hourly",
+  "createdAt": 1797097968369,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Seven elements built the modern world, for better and worse.",
+    "meaning": "John Browne, the former BP chief executive, tells history through iron, carbon, gold, silver, uranium, titanium and silicon. Each one powered huge progress and also fuelled war, greed or damage.",
+    "apply": "Pick one raw material behind a company you cover and list who gains and who bears the cost when its price moves."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap steel turned iron into the skeleton of industry.",
+    "meaning": "Iron was ancient, but processes like Bessemer's made strong steel cheap in the 1800s. That unlocked railways, bridges and skyscrapers, and built fortunes like Carnegie's, while also arming nations for war.",
+    "apply": "When analysing an industrial firm, ask which process innovation drove its unit costs down and whether rivals can copy it."
+   },
+   {
+    "type": "idea",
+    "text": "Carbon fuels gave us energy on a scale nothing else could.",
+    "meaning": "Coal and then oil, refined and distributed by giants like Rockefeller's Standard Oil, let people travel, heat homes and run factories cheaply. Browne writes as someone who spent his career in that industry.",
+    "apply": "Map how much of a portfolio company's costs depend on energy prices, and stress-test margins for a sharp spike."
+   },
+   {
+    "type": "idea",
+    "text": "The same carbon now threatens the climate it reshaped.",
+    "meaning": "Burning fossil fuels releases carbon dioxide that warms the planet. Browne, who as BP's boss publicly acknowledged climate risk in the 1990s, argues the challenge is to keep carbon's benefits while cutting its damage.",
+    "apply": "Check one holding's emissions exposure and what a higher carbon price would do to its earnings."
+   },
+   {
+    "type": "idea",
+    "text": "Gold's worth rests mostly on belief, not usefulness.",
+    "meaning": "Gold is rare, beautiful and does not tarnish, so humans have prized it for millennia. That desire drove the Spanish conquest of the Incas and underpinned monetary systems like the gold standard.",
+    "apply": "Before buying any 'store of value', write down what demand supports its price beyond shared belief."
+   },
+   {
+    "type": "idea",
+    "text": "A flood of New World silver enriched Spain, then weakened it.",
+    "meaning": "Silver from mines such as Potosí in Bolivia poured into Spain and paid for an empire. But easy treasure fed inflation across Europe and let Spain neglect building productive industry at home.",
+    "apply": "Treat windfall income in a business or budget as temporary; ask what lasting capability it is funding."
+   },
+   {
+    "type": "idea",
+    "text": "Silver also gave us photography and captured memory.",
+    "meaning": "Light-sensitive silver compounds made film photography possible, and companies like Eastman Kodak brought cameras to the masses. A metal once used mainly for money became a way to record the world.",
+    "apply": "Look for an old asset in your field that a new technology could repurpose, as photography did with silver."
+   },
+   {
+    "type": "idea",
+    "text": "Uranium carries both the bomb and carbon-free power.",
+    "meaning": "Splitting uranium atoms destroyed Hiroshima, yet the same physics produces electricity without carbon emissions. Fear after accidents like Chernobyl and Fukushima shapes how societies weigh that trade-off.",
+    "apply": "When a risk feels terrifying, compare its measured harm against the alternative before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Titanium proves that strength and lightness can coexist.",
+    "meaning": "Titanium is strong, light and resists corrosion, making it vital for jet engines, spy planes and medical implants. Its oxide is also the bright white pigment in paints and many everyday products.",
+    "apply": "Identify one 'specialty' input in your sector whose supply is concentrated, and note who controls it."
+   },
+   {
+    "type": "idea",
+    "text": "Silicon turned sand into the information age.",
+    "meaning": "Silicon, from ordinary sand, gave us glass and then the transistor and microchip. Packing ever more transistors on a chip made computing cheaper every year and reshaped nearly every industry.",
+    "apply": "Ask of any business you assess: which costs are falling with computing power, and who captures those savings?"
+   },
+   {
+    "type": "idea",
+    "text": "Elements are neutral; human choices decide their impact.",
+    "meaning": "Across every chapter Browne returns to one idea: no element is good or evil in itself. The same metal can heal or kill, enrich or impoverish, depending on how people and institutions use it.",
+    "apply": "In your next decision on a new tool or asset, list its best and worst plausible uses before committing."
+   },
+   {
+    "type": "idea",
+    "text": "Progress depends on harnessing elements more wisely.",
+    "meaning": "Browne is optimistic that innovation and better rules can keep the benefits of these elements while limiting their harms. He sees business as part of that answer, not only the problem.",
+    "apply": "Propose one change this week that keeps a process's benefit while reducing its waste or risk."
+   }
+  ]
  }
 ]
