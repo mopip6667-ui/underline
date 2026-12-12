@@ -1194,5 +1194,90 @@
     "apply": "Map how hiring, incentives and rules in your team either support or undercut the service you promise."
    }
   ]
+ },
+ {
+  "id": "stumbling-on-happiness-2026121119",
+  "author": "Daniel Gilbert",
+  "cards": [
+   {
+    "apply": "Before your next big decision this week, write down the outcome you expect to feel and how strongly. You'll check it later.",
+    "meaning": "Gilbert opens by arguing that what makes our brains unusual is the frontal capacity to imagine futures we've never seen. We use that power constantly to pick jobs, partners and homes, assuming it tells us what will make us happy.",
+    "text": "Humans are the animal that lives in the future",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one meeting where you insist on control that adds no value. Delegate that piece and see if the result suffers.",
+    "meaning": "People feel better when they believe they're steering events, and studies of nursing-home residents found that losing a sense of control could hurt wellbeing. Part of why we predict the future is simply to feel in charge of it.",
+    "text": "We want control even when it changes nothing",
+    "type": "idea"
+   },
+   {
+    "apply": "When you imagine a deal or project outcome, list three details you assumed but don't actually know.",
+    "meaning": "When we picture a future event, the brain silently invents specifics and treats them as given. We then judge the whole future by a vivid scene that may look nothing like what actually happens.",
+    "text": "Imagination fills in details without telling you",
+    "type": "idea"
+   },
+   {
+    "apply": "For a choice you're weighing, map a typical Tuesday under each option, not the best day.",
+    "meaning": "Pictured futures skip the ordinary hours: the commute, the chores, the tedium that fill most of real life. So we overweight the headline moment and underweight the everyday experience that drives how we feel.",
+    "text": "Imagination also leaves out what matters",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't send a big email or sign a commitment while angry or tired. Draft it, sleep, then reread.",
+    "meaning": "We project our current hunger, mood and views onto our future selves, the way shopping while hungry fills the cart. Gilbert calls this presentism: forecasts are coloured by how we feel right now.",
+    "text": "Presentism: the future looks like today",
+    "type": "idea"
+   },
+   {
+    "apply": "Recall a setback you dreaded that turned out fine. Use it to rescale your fear about a current risk.",
+    "meaning": "Gilbert describes a 'psychological immune system' that reframes bad events so we can cope. Because we don't notice it working, we overestimate how long setbacks will hurt, a pattern known as the impact bias.",
+    "text": "We adapt far better than we expect",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one decision you keep reopening and close it for good. Stop revisiting it for a month.",
+    "meaning": "In a study by Gilbert and Jane Ebert, students who could swap a chosen photo later liked it less than those whose choice was final. Keeping options open feels safe but stops the mind from making peace with a decision.",
+    "text": "Irreversible choices make us happier with them",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify a small irritation you tolerate daily. Fix it now rather than assuming it'll fade.",
+    "meaning": "We cope best with situations we can't leave, so minor annoyances we can escape can bother us longer than serious problems we can't. The immune system kicks in when there's no way out.",
+    "text": "Our minds rationalise the inescapable, not the escapable",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next project, write a quick note on the typical days, not just the high and low points.",
+    "meaning": "We plan from memories, but memory stores highlights, endings and unusual moments rather than typical ones. Basing predictions on these distorted recollections repeats old forecasting errors.",
+    "text": "Memory rewrites experience, so it misleads forecasts",
+    "type": "idea"
+   },
+   {
+    "apply": "When evaluating an investment or price, ask what you'd think with no anchor in front of you.",
+    "meaning": "We judge options against whatever is nearby or recent, such as past prices or the alternatives on the table. Gilbert shows how those reference points sway choices in ways that don't match later experience.",
+    "text": "Comparisons shape value more than the thing itself",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a career or housing move, talk to two people already doing it and ask about an ordinary week.",
+    "meaning": "Gilbert's remedy is surrogation: instead of imagining a future, ask people who are already in it how they feel. We resist this because we believe we're unique, yet others' experience is often the better guide.",
+    "text": "The best predictor is someone living it now",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you think 'my case is different', name exactly why. If you can't, use the base rate.",
+    "meaning": "People overestimate how different they are from others, which makes surrogates' reports seem irrelevant. Gilbert argues this sense of uniqueness is a key reason we keep mispredicting our own happiness.",
+    "text": "We think we're unique, so we ignore good data",
+    "type": "idea"
+   }
+  ],
+  "color": "#14403a",
+  "createdAt": 1797036775957,
+  "library": "psych",
+  "order": 500,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Stumbling on Happiness"
  }
 ]
