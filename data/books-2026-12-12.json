@@ -933,5 +933,90 @@
   "source": "hourly",
   "title": "Mindset",
   "id": "mindset-2026121210"
+ },
+ {
+  "id": "lost-islamic-history-2026121211",
+  "author": "Firas Alkhateeb",
+  "cards": [
+   {
+    "apply": "Pick one region or era you only know from headlines and read one solid overview of it this week.",
+    "meaning": "Alkhateeb writes for readers who know little beyond headlines. He traces 1,400 years across Arabia, Spain, Persia, India, Africa, China and Southeast Asia to show how wide and varied Muslim civilisation has been.",
+    "text": "Islamic history is far bigger than the Middle East.",
+    "type": "idea"
+   },
+   {
+    "apply": "When your team grows, write down one process that now depends on one person's memory, and make it a system.",
+    "meaning": "The book shows the first caliphs, especially Umar, building institutions: a treasury, salaried soldiers, records and courts. Those systems let a small Arabian community govern huge, diverse empires.",
+    "text": "The early state was built on justice, not just conquest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one old disagreement in your organisation that still shapes who sides with whom; name it openly in a 1:1.",
+    "meaning": "The disputes after Uthman's killing, the conflict between Ali and Muawiya, and Karbala shaped the later Sunni–Shia divide. Alkhateeb shows how political fights over leadership hardened into religious identities.",
+    "text": "Civil war split the community early and left lasting fault lines.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your fastest-growing unit is building resentment elsewhere; ask one outside team how it looks to them.",
+    "meaning": "Ruling from Damascus, the Umayyads stretched from Spain to Central Asia, made Arabic the language of administration and minted their own coins. Scale brought wealth, but also resentment that helped topple them in 750.",
+    "text": "The Umayyads turned a movement into an empire.",
+    "type": "idea"
+   },
+   {
+    "apply": "Translate one great idea from another field into your own work this week, and share it with your team.",
+    "meaning": "Under the Abbasids, scholars translated Greek, Persian and Indian works into Arabic and then extended them in maths, astronomy and medicine. Patronage plus paper made Baghdad a world centre of learning.",
+    "text": "Baghdad's House of Wisdom made translation a state project.",
+    "type": "idea"
+   },
+   {
+    "apply": "Invite someone with a very different background into your next decision and give their view real weight.",
+    "meaning": "Muslim Spain, centred on Córdoba, became famous for its libraries, architecture and scholars, with Christians and Jews taking part in its culture. Its long decline ended with the fall of Granada in 1492.",
+    "text": "Al-Andalus showed what a confident, plural society could build.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the one shock that could wipe out your biggest asset, and write a first line of defence for it.",
+    "meaning": "The Mongol sack of Baghdad killed the Abbasid caliph and destroyed much of the city. Two years later the Mamluks of Egypt stopped the Mongols at Ain Jalut in 1260, saving Egypt and Syria.",
+    "text": "The Mongols nearly ended the Islamic world in 1258.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what makes people want to join your team, beyond pay, and strengthen that one thing.",
+    "meaning": "Within decades, Mongol rulers in Persia and Central Asia embraced Islam. Alkhateeb uses this to show the civilisation's pull came from its ideas, law and culture, not only from armies.",
+    "text": "Conquerors can be converted by the culture they conquer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for one market or region your industry overlooks, and read one report on it before Friday.",
+    "meaning": "The Mali emperor's hajj in 1324 carried so much gold that it is said to have depressed gold's value in Cairo for years. Timbuktu grew into a centre of trade and Islamic scholarship.",
+    "text": "Mansa Musa's pilgrimage put West Africa on the world map.",
+    "type": "idea"
+   },
+   {
+    "apply": "Influence often travels through trusted relationships: invest an hour this week in one cross-team ally.",
+    "meaning": "In Southeast Asia and coastal China, merchants, marriages and Sufi teachers spread the faith along trade routes. That is why Indonesia, never conquered by a caliphate, became the largest Muslim nation.",
+    "text": "Islam spread across Asia mostly through traders, not armies.",
+    "type": "idea"
+   },
+   {
+    "apply": "Give one group you oversee more autonomy over its own rules, and set clear limits on what stays central.",
+    "meaning": "After taking Constantinople in 1453, the Ottomans ruled across three continents, using a millet system to let religious communities run their own affairs. Their later decline came as Europe industrialised.",
+    "text": "The Ottomans held together a vast empire for six centuries.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before judging a messy current situation, read how it started; spend 20 minutes on its history this week.",
+    "meaning": "European empires carved up Muslim lands, and the Ottoman caliphate was abolished in 1924. Alkhateeb argues many modern borders and tensions make sense only against this history.",
+    "text": "Colonialism and the caliphate's end reshaped the modern Muslim world.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1e4a2a",
+  "createdAt": 1797094353139,
+  "library": "history",
+  "order": 516,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Lost Islamic History"
  }
 ]
