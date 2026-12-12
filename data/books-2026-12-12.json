@@ -508,5 +508,90 @@
     "apply": "Make your best work easy to replicate: write the playbook so a colleague could rebuild it without you."
    }
   ]
+ },
+ {
+  "id": "the-greeks-2026121206",
+  "title": "The Greeks",
+  "author": "H.D.F. Kitto",
+  "color": "#1a2e4a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 511,
+  "source": "hourly",
+  "createdAt": 1797076386084,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A poor, mountainous land made the Greeks tough and outward-looking",
+    "meaning": "Kitto starts with geography. Thin soil, mountains and a sea that was always near kept communities small, pushed Greeks into trade and colonies, and bred people used to living lean.",
+    "apply": "List the hard constraints your team or portfolio faces this week, then note one strength each constraint has forced you to build."
+   },
+   {
+    "type": "idea",
+    "text": "Homer gave the Greeks a shared picture of a hero",
+    "meaning": "For Kitto, the Iliad and Odyssey are not just old stories but the Greeks' common education. They show a world where honour, skill and clear thinking under pressure are what make a man admirable.",
+    "apply": "Pick one shared story or case study your team keeps retelling and ask what standard of behaviour it actually teaches."
+   },
+   {
+    "type": "idea",
+    "text": "The polis was not a 'state' but a way of life",
+    "meaning": "Kitto argues the English word 'state' misleads. The polis was the community itself: its gods, festivals, courts, army and politics, small enough that citizens could know one another.",
+    "apply": "Map the few communities you actually belong to at work and put one hour this week into the one that shapes you most."
+   },
+   {
+    "type": "idea",
+    "text": "'Political animal' means a creature made for the polis",
+    "meaning": "Kitto reads Aristotle's line literally: humans reach their full nature only by taking part in a community's shared life, not by living purely private lives.",
+    "apply": "Volunteer for one shared task this week that sits outside your job description, like reviewing a colleague's model or mentoring."
+   },
+   {
+    "type": "idea",
+    "text": "The private person who opted out was the 'idiotes'",
+    "meaning": "Kitto notes that the Greek word for a private individual who kept out of public affairs gave us 'idiot'. To Athenians, refusing to take part in the community was a failure, not a neutral choice.",
+    "apply": "In your next meeting, contribute one view you'd normally keep to yourself instead of staying a silent observer."
+   },
+   {
+    "type": "idea",
+    "text": "Athenian citizens governed in person, not through representatives",
+    "meaning": "Citizens sat in the Assembly, served on huge juries and held offices often chosen by lot. Kitto shows how this direct participation trained ordinary people in judgement and argument.",
+    "apply": "Instead of delegating your next key decision entirely, sit in on the analysis and form your own view of the numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Arete means excellence of every kind, not just moral virtue",
+    "meaning": "Kitto stresses that arete could describe a horse, a knife or a person. For a man it meant excellence across body, mind and conduct, not a narrow goodness.",
+    "apply": "Choose one skill outside your specialty, such as writing, public speaking or fitness, and practise it for 20 minutes three times this week."
+   },
+   {
+    "type": "idea",
+    "text": "Greek happiness meant using your powers fully and well",
+    "meaning": "Kitto offers a Greek definition of happiness as exercising your vital powers along lines of excellence, in a life that gives them scope. The line is Kitto's summary, often wrongly credited to John F. Kennedy.",
+    "apply": "Ask whether your current role gives your best abilities real scope. Write down one change that would stretch them further."
+   },
+   {
+    "type": "idea",
+    "text": "The Greeks saw life whole, not split into boxes",
+    "meaning": "Kitto calls 'wholeness' the mark of the Greek mind. Religion, politics, athletics and art were all part of one life, and a citizen could be a farmer, soldier, juror and poet at once.",
+    "apply": "Look for one link between your work and an outside interest, such as history or sport, and use it to explain an idea to a colleague."
+   },
+   {
+    "type": "idea",
+    "text": "Their gods explained the world rather than ordering moral rules",
+    "meaning": "Kitto argues Greek religion had no church, creed or sacred book. Myths helped people make sense of a world of forces, while ethics grew more from the polis and from philosophy.",
+    "apply": "When a market or project surprises you, write down the forces that caused it before you hunt for someone to blame."
+   },
+   {
+    "type": "idea",
+    "text": "Citizen-soldiers fought for a polis they themselves ran",
+    "meaning": "The hoplite phalanx relied on ordinary citizens holding the line together. Kitto links this to Greek freedom: men who governed their city also stood shoulder to shoulder to defend it.",
+    "apply": "Back a teammate publicly this week on a call you both own, rather than leaving them to defend it alone."
+   },
+   {
+    "type": "idea",
+    "text": "The polis declined when citizens stopped serving it themselves",
+    "meaning": "Kitto traces how, in the fourth century BC, mercenaries, professionalism and private concerns crept in. As citizens withdrew from public duty, the small free polis gave way to larger kingdoms.",
+    "apply": "Notice one shared duty you've quietly handed off. Take back a part of it this week before it becomes 'someone else's job'."
+   }
+  ]
  }
 ]
