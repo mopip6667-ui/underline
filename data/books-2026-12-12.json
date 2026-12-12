@@ -763,5 +763,90 @@
     "apply": "Schedule 30 minutes this week to ask: if we started today, would we build our business the same way?"
    }
   ]
+ },
+ {
+  "id": "the-deficit-myth-2026121209",
+  "title": "The Deficit Myth",
+  "author": "Stephanie Kelton",
+  "color": "#0e3a2e",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 514,
+  "source": "hourly",
+  "createdAt": 1797087166927,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Think like a currency issuer, not a household.",
+    "meaning": "Kelton's first myth is that Washington should budget like a family. A family uses dollars; the US government creates them. That only holds for countries that issue their own floating currency and borrow in it, which is why Greece or Italy can't act the same way.",
+    "apply": "When you read a sovereign credit note this week, tag the issuer: does it borrow in a currency it controls? Adjust your default-risk view to match."
+   },
+   {
+    "type": "idea",
+    "text": "Spending comes first; taxes and borrowing come after.",
+    "meaning": "Kelton flips the usual sequence. The Treasury spends by crediting bank accounts, then taxes and bond sales pull dollars back out. She sums it up as S(TAB): spend, then tax and borrow, not the other way round.",
+    "apply": "Sketch how money actually moves in one process you assume you understand, step by step. Check if the order you believed is the real one."
+   },
+   {
+    "type": "idea",
+    "text": "Taxes don't fund spending; they manage it.",
+    "meaning": "In MMT, federal taxes exist to create demand for the currency, cool inflation, shift income and discourage harmful activity. They free up real resources so public spending doesn't overheat the economy.",
+    "apply": "Ask of one cost or fee in your business: what job does it really do? Price or redesign it around that purpose, not habit."
+   },
+   {
+    "type": "idea",
+    "text": "Inflation, not the deficit, is the real limit.",
+    "meaning": "A currency issuer can always afford to pay in its own money, but the economy can only produce so much. Spend past the supply of workers, materials and capacity and prices rise. That, Kelton argues, is the budget constraint that matters.",
+    "apply": "For any spending plan on your desk, write the real bottleneck next to the dollar figure: people, inputs or capacity. Plan around that limit."
+   },
+   {
+    "type": "idea",
+    "text": "The government's deficit is someone else's surplus.",
+    "meaning": "Drawing on Wynne Godley's sectoral balances, Kelton shows that every dollar the government spends beyond its taxes lands in the private or foreign sector. A federal surplus means the rest of us are, in aggregate, losing financial assets.",
+    "apply": "Next time a macro chart shows the federal deficit, pull up the private-sector balance beside it. Read them as two sides of one ledger."
+   },
+   {
+    "type": "idea",
+    "text": "The national debt is a record of private savings.",
+    "meaning": "Treasury bonds are interest-paying dollars held by households, pension funds, banks and foreigners. Paying them down would drain those savings. Kelton likens buying bonds to moving money from a checking account into a savings account.",
+    "apply": "When you model Treasuries in a portfolio, note who holds the other side. Treat the debt as an asset stock, not only a liability."
+   },
+   {
+    "type": "idea",
+    "text": "Government bonds are a policy choice, not a necessity.",
+    "meaning": "Kelton argues a currency issuer doesn't need to borrow to spend; it sells bonds mainly to offer a safe interest-bearing asset and help steer interest rates. The debt ceiling and bond rules are self-imposed, not market-imposed.",
+    "apply": "Find one rule in your firm everyone treats as a hard limit. Trace where it came from and whether it's a real constraint or a chosen one."
+   },
+   {
+    "type": "idea",
+    "text": "Deficits don't automatically crowd out investment.",
+    "meaning": "The textbook claim is that government borrowing soaks up savings and lifts rates. Kelton counters that deficit spending adds dollars to the banking system, and the central bank, not bond vigilantes, sets the short-term interest rate.",
+    "apply": "Before you assume rising deficits mean rising yields, check what the central bank is doing. Weight the Fed's policy path above the headline deficit."
+   },
+   {
+    "type": "idea",
+    "text": "Social Security can always pay in dollars.",
+    "meaning": "Kelton says the trust-fund crisis is an accounting worry, not a solvency one. The real question for an ageing society is whether the economy produces enough goods and care for retirees, which is about productivity, not money.",
+    "apply": "When you plan retirement or pension assumptions, stress-test real output and inflation, not just whether the payer has the cash."
+   },
+   {
+    "type": "idea",
+    "text": "A trade deficit means getting real goods for dollars.",
+    "meaning": "Kelton calls the belief that we're 'losing' at trade a myth. Imports are real goods the country gains; exports are real goods it gives up. The real policy problem is helping workers and towns hurt by trade, not the deficit itself.",
+    "apply": "When you analyse an import-heavy company, separate the cost advantage it gains from the political risk of tariffs. Price both in your thesis."
+   },
+   {
+    "type": "idea",
+    "text": "A federal job guarantee would anchor jobs and prices.",
+    "meaning": "Kelton backs a public job offer at a fixed wage for anyone who wants work. It would expand in recessions and shrink in booms, acting as an automatic stabiliser that fights both unemployment and inflation.",
+    "apply": "Look at your team's staffing plan for a downturn. Decide now which work you'd keep people on, rather than cutting in a panic later."
+   },
+   {
+    "type": "idea",
+    "text": "The deficits that matter are real ones.",
+    "meaning": "Kelton closes by arguing that the true shortfalls are in good jobs, savings, healthcare, education, infrastructure and climate. Fixating on the budget number, she says, distracts from the resources a country is actually failing to use.",
+    "apply": "List the real assets your work is underusing: skills, data or capacity. Pick one to put to work this week."
+   }
+  ]
  }
 ]
