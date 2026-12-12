@@ -593,5 +593,90 @@
     "apply": "Notice one shared duty you've quietly handed off. Take back a part of it this week before it becomes 'someone else's job'."
    }
   ]
+ },
+ {
+  "id": "switch-2026121207",
+  "author": "Chip Heath & Dan Heath",
+  "cards": [
+   {
+    "apply": "Before pitching a change this week, write one line for the logic and one line for the feeling it should create.",
+    "meaning": "The Heaths borrow Jonathan Haidt's image: a rational Rider sits on a huge emotional Elephant. The Rider can steer for a while, but when the two disagree, the Elephant wins. Lasting change has to speak to both.",
+    "text": "Change needs both your Rider and your Elephant",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring task your team stalls on and remove one step, form or approval from it.",
+    "meaning": "The third part of the model is the Path: the environment both Rider and Elephant travel through. Make the right route easy and much of the 'people problem' disappears.",
+    "text": "Shape the Path, not just the people",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague pushes back, ask whether they know the very first concrete step. If not, spell it out.",
+    "meaning": "One of the book's three surprises about change. People who seem stubborn are often simply unsure what exactly to do. Ambiguity tires the Rider, who then defaults to the status quo.",
+    "text": "What looks like resistance is often a lack of clarity.",
+    "type": "quote"
+   },
+   {
+    "apply": "Schedule your hardest change-related decision for the morning, before meetings drain your self-control.",
+    "meaning": "Self-control draws on a limited supply. A Rider who has spent the day resisting temptation and weighing choices has less left for the change you want. Effort spent elsewhere looks like apathy here.",
+    "text": "What looks like laziness is often exhaustion.",
+    "type": "quote"
+   },
+   {
+    "apply": "Find your best-performing deal, client or week this quarter and list three things done differently. Repeat one.",
+    "meaning": "Jerry Sternin, sent to fight child malnutrition in Vietnam, studied poor families whose kids were well fed anyway and spread their habits. Instead of fixating on what is broken, ask what is already working and why.",
+    "text": "Find the bright spots and copy what works",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one fuzzy team goal into a single behaviour anyone could do tomorrow, and say it in one sentence.",
+    "meaning": "Vague goals like 'eat healthier' stall. A campaign in West Virginia asked people to switch to 1% milk, one specific behaviour, and milk-fat consumption shifted. Clear, concrete moves beat broad intentions.",
+    "text": "Script the critical moves, not the whole journey",
+    "type": "idea"
+   },
+   {
+    "apply": "Describe in two sentences what success looks like in 90 days for your current project, and share it.",
+    "meaning": "Leaders should paint a 'destination postcard': a picture of a near-term future that is both clear and appealing. It tells the Rider where to go and gives the Elephant a reason to want to go.",
+    "text": "Point to a vivid destination people can picture",
+    "type": "idea"
+   },
+   {
+    "apply": "Present one problem this week as a concrete object, chart or example on the table, not just a statistic.",
+    "meaning": "Knowing is rarely enough. In the book's glove story, an executive piled 424 different work gloves bought by his company on a boardroom table, and the waste became impossible to ignore. Make the problem visible and felt.",
+    "text": "Find the feeling: people change after they see",
+    "type": "idea"
+   },
+   {
+    "apply": "Break a daunting goal into a first step you can finish in under an hour, and do it today.",
+    "meaning": "A car-wash loyalty card needing ten stamps, with two already filled, was completed more often than one needing eight with none filled. Progress already made motivates. Small, visible steps calm a nervous Elephant.",
+    "text": "Shrink the change so the first win feels close",
+    "type": "idea"
+   },
+   {
+    "apply": "Frame your next request as fitting who your team is: 'We're the group that...' then name the new behaviour.",
+    "meaning": "People decide by asking 'What would someone like me do here?' Tie the change to an identity they hold or want, and expect failure along the way, so stumbles feel like learning, not proof they can't.",
+    "text": "Grow your people: change is easier as an identity",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one action trigger: 'When X happens at Y time, I will do Z.' Put it in your calendar.",
+    "meaning": "Small changes to surroundings change behaviour, and 'action triggers' (deciding when and where you'll act) make follow-through more likely. Good habits then run on autopilot, sparing the Rider's energy.",
+    "text": "Tweak the environment and build action triggers",
+    "type": "idea"
+   },
+   {
+    "apply": "Publicly highlight one colleague already doing the change you want, in a team chat or meeting.",
+    "meaning": "In unclear situations people look to others. Make the desired behaviour visible and show that many already do it. Spreading the right norm can beat any memo.",
+    "text": "Rally the herd: behaviour is contagious",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1f4a",
+  "createdAt": 1797079959477,
+  "library": "work",
+  "order": 512,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "Switch"
  }
 ]
