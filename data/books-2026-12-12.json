@@ -423,5 +423,90 @@
     "apply": "Spend one meeting this week repairing trust in a process people have given up on. Show it can still produce a result."
    }
   ]
+ },
+ {
+  "id": "longitude-2026121205",
+  "title": "Longitude",
+  "author": "Dava Sobel",
+  "color": "#3a2c12",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 510,
+  "source": "hourly",
+  "createdAt": 1797072769256,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Latitude was easy; longitude was a matter of life and death.",
+    "meaning": "Sailors could read latitude from the sun or the stars, but east-west position had no such marker. Ships guessed by dead reckoning, and wrong guesses ran fleets onto rocks and stretched voyages until crews died of scurvy.",
+    "apply": "List the one number your work keeps estimating by feel. This week, find a way to measure it directly instead."
+   },
+   {
+    "type": "idea",
+    "text": "Longitude is really a question of time.",
+    "meaning": "The Earth turns 15 degrees an hour, so knowing the time at home port and the local time at sea gives your position. The catch was that no clock of the age could keep accurate time on a rolling, damp ship.",
+    "apply": "Restate your hardest problem in a different unit, as Sobel shows longitude became a clock problem. See if the new framing points to a solution."
+   },
+   {
+    "type": "idea",
+    "text": "A naval disaster made the problem impossible to ignore.",
+    "meaning": "In 1707 a British fleet under Sir Cloudesley Shovell misjudged its position and wrecked off the Isles of Scilly, killing well over a thousand sailors. The loss pushed longitude to the top of the national agenda.",
+    "apply": "Write a short pre-mortem for your biggest project: what single misjudged number could sink it, and how will you check it?"
+   },
+   {
+    "type": "idea",
+    "text": "Parliament offered a fortune for a practical answer.",
+    "meaning": "The Longitude Act of 1714 promised up to £20,000 for a method accurate to half a degree, and created a Board of Longitude to judge entries. A public prize drew in astronomers, cranks and craftsmen alike.",
+    "apply": "If your team is stuck, define success precisely and attach a clear reward. A sharp target attracts better ideas than a vague request."
+   },
+   {
+    "type": "idea",
+    "text": "The experts bet on the heavens, not on machines.",
+    "meaning": "Leading astronomers favoured celestial methods, such as tracking Jupiter's moons or measuring the Moon's distance from stars. These were elegant on land but hard to use from a pitching deck, and needed heavy tables and calculation.",
+    "apply": "Ask whether your preferred solution suits the real field conditions, not just the conference room. Test it where it will actually be used."
+   },
+   {
+    "type": "idea",
+    "text": "A self-taught carpenter took on the greatest problem of his age.",
+    "meaning": "John Harrison, a Lincolnshire joiner with no formal training, built his first clocks largely from wood. Sobel casts him as an outsider whose hands-on skill let him see solutions that the scientific establishment dismissed.",
+    "apply": "Seek out one person outside your field who handles a similar problem in practice. Ask how they would approach yours."
+   },
+   {
+    "type": "idea",
+    "text": "Harrison beat friction and temperature with invention after invention.",
+    "meaning": "To keep time at sea he devised mechanisms like the gridiron pendulum, which offset metal expansion, and the near-frictionless grasshopper escapement. Each attacked a specific cause of error rather than the problem in general.",
+    "apply": "Break your project's error into its separate causes. Pick the largest one and design a fix aimed only at it."
+   },
+   {
+    "type": "idea",
+    "text": "He spent decades refining, then threw out his own design.",
+    "meaning": "Harrison's large sea clocks H1, H2 and H3 took him roughly thirty years. Then he switched to a far smaller watch, H4, which proved better than all of them. He was willing to abandon years of work when a better path appeared.",
+    "apply": "Look at one effort you've invested heavily in. Ask honestly whether a smaller, simpler version would now beat it."
+   },
+   {
+    "type": "idea",
+    "text": "The sea trials proved the watch astonishingly accurate.",
+    "meaning": "On a 1761–62 voyage to Jamaica, H4 lost only a few seconds after more than two months at sea, well within the prize's terms. It showed that a mechanical timekeeper could solve longitude.",
+    "apply": "When you claim results, run a test others can't argue with. Gather hard evidence before you ask for the reward."
+   },
+   {
+    "type": "idea",
+    "text": "The judges kept moving the goalposts.",
+    "meaning": "The Board, influenced by astronomers such as Nevil Maskelyne who backed the lunar method, demanded more trials and disclosures and withheld the full prize. Sobel portrays this as the establishment protecting its own approach.",
+    "apply": "Notice where incumbents in your organisation judge their own rivals. Push for neutral criteria agreed before results come in."
+   },
+   {
+    "type": "idea",
+    "text": "Harrison won recognition only by appealing over the Board's head.",
+    "meaning": "In old age Harrison, helped by his son William, won the support of King George III. Parliament then granted him a large sum in 1773, though the Board never formally awarded him the prize.",
+    "apply": "If a fair case is stalled by one gatekeeper, map who else has standing to decide. Prepare your evidence for that audience."
+   },
+   {
+    "type": "idea",
+    "text": "Copies of the watch carried explorers around the world.",
+    "meaning": "Larcum Kendall's copy of H4 sailed with Captain James Cook on his second Pacific voyage and performed superbly. Within decades marine chronometers became standard equipment, transforming navigation and trade.",
+    "apply": "Make your best work easy to replicate: write the playbook so a colleague could rebuild it without you."
+   }
+  ]
  }
 ]
