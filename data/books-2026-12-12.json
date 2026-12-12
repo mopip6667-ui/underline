@@ -83,5 +83,90 @@
     "apply": "Before sharing a statistic this week, trace it to its original source and check who measured it and how."
    }
   ]
+ },
+ {
+  "id": "losing-my-virginity-2026121201",
+  "author": "Richard Branson",
+  "cards": [
+   {
+    "apply": "Write one sentence on the problem your current project solves for someone. If you can't, sharpen it before you add more work.",
+    "meaning": "Branson began at 16 with Student, a magazine about issues young people cared about. Money was a means to keep it alive. Purpose gave him the energy to push through repeated near-failures.",
+    "text": "Start with a cause, not a business plan",
+    "type": "idea"
+   },
+   {
+    "apply": "List one assumption in your field that insiders never question. Ask a newcomer on your team what looks strange to them.",
+    "meaning": "The name Virgin was chosen because the founders were new to business. Instead of hiding inexperience, they made it a promise: fresh eyes on stale industries.",
+    "text": "Name your naivety and turn it into a brand",
+    "type": "idea"
+   },
+   {
+    "apply": "When a channel or deal falls through this week, spend 20 minutes listing two alternative routes before you try to repair the old one.",
+    "meaning": "Virgin started by selling discounted records by mail. When a postal strike cut off orders, Branson opened a shop instead, and retail became the core of the early business.",
+    "text": "A crisis can force a better business",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one shortcut you're tempted by. Ask whether you'd be comfortable seeing it described in a newspaper.",
+    "meaning": "Early on Branson was arrested over a purchase-tax scheme on exported records. He settled by paying back the tax and penalty, and says the scare taught him never to cut that corner again.",
+    "text": "Integrity lapses cost more than they save",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit one idea or candidate your team passed on quickly. Give it a second, structured look on its merits.",
+    "meaning": "Mike Oldfield's Tubular Bells had been rejected by other labels. It became Virgin Records' first release in 1973 and a huge seller, funding the label's growth.",
+    "text": "Back the talent everyone else turned down",
+    "type": "idea"
+   },
+   {
+    "apply": "Note the three biggest complaints customers have about your industry. Pick one you could fix faster than incumbents.",
+    "meaning": "Stranded by a cancelled flight, Branson chartered a plane and sold the spare seats to fellow passengers. Bad service, he saw, is an opening for a better offer.",
+    "text": "Enter markets where customers are treated badly",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next big commitment, write down the worst case and one clause or step that limits it. Get it agreed up front.",
+    "meaning": "Launching Virgin Atlantic in 1984 with one leased 747, Branson arranged to hand the plane back if the airline failed. A bold bet became one he could survive losing.",
+    "text": "Cap the downside before you leap",
+    "type": "idea"
+   },
+   {
+    "apply": "If a competitor misrepresents you, gather the facts in writing first. Respond with evidence, not anger.",
+    "meaning": "When British Airways ran a 'dirty tricks' campaign against Virgin Atlantic, Branson sued for libel and won a public settlement in 1993. He shared the damages with his staff.",
+    "text": "Fight a bigger rival in the open",
+    "type": "idea"
+   },
+   {
+    "apply": "Rank your projects by strategic importance. Identify one you'd release, sell or pause if a core bet needed the resources.",
+    "meaning": "In 1992 Branson sold Virgin Music to Thorn EMI to shore up the airline against BA's pressure. He describes it as heartbreaking but necessary to protect the group.",
+    "text": "Sell what you love to save what matters",
+    "type": "idea"
+   },
+   {
+    "apply": "In any deal you're analysing, check how risk is separated. Ask what happens to the parent if this unit goes to zero.",
+    "meaning": "Virgin grew as a family of separate companies, often with partners putting up capital. If one business failed, it would not drag down the others.",
+    "text": "Ring-fence each venture",
+    "type": "idea"
+   },
+   {
+    "apply": "If your team has grown past the point where everyone knows each other's work, propose one smaller sub-team with a clear owner.",
+    "meaning": "When a Virgin business grew too big, Branson preferred to split it and promote deputies to run the new units. Smaller teams kept energy and ownership high.",
+    "text": "Keep companies small enough to feel personal",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one way to tell your project's story in public this week, such as a post, a talk or a demo, instead of waiting for someone else to.",
+    "meaning": "Branson's powerboat and balloon record attempts were real risks and also free publicity. A founder willing to be the story gave Virgin reach rivals had to buy.",
+    "text": "Stunts and adventure as cheap marketing",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a1418",
+  "createdAt": 1797058378213,
+  "library": "business",
+  "order": 506,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "Losing My Virginity"
  }
 ]
