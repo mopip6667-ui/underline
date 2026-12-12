@@ -1443,5 +1443,90 @@
   "shelf": "stoicism",
   "source": "hourly",
   "title": "Stoicism and the Art of Happiness"
+ },
+ {
+  "id": "islamic-technology-2026121217",
+  "author": "Ahmad Y. al-Hassan & Donald R. Hill",
+  "cards": [
+   {
+    "apply": "Before adopting a competitor's playbook this week, write down one way to combine it with something you already do well.",
+    "meaning": "Al-Hassan and Hill argue that Muslim engineers absorbed Persian, Greek, Indian and Chinese know-how, then improved and combined it. Treating the era as a passive bridge between Greece and Europe misses its real inventiveness.",
+    "text": "Islamic engineering was synthesis, not mere copying",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who in your firm holds expertise others never see. Set up one cross-team share of a process that already works.",
+    "meaning": "The caliphate joined lands from Spain to Central Asia under one language of learning and trade. Craftsmen, texts and crops moved freely, so a technique proven in one region could spread across the whole network.",
+    "text": "A single empire turned scattered know-how into one market",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one binding constraint on your team's output. Spend this week's improvement effort only on that.",
+    "meaning": "In dry lands, prosperity depended on lifting and moving water. The book traces norias, saqiyas, dams and canals that kept fields and cities alive, and shows how much engineering effort went into this single constraint.",
+    "text": "Water was the master problem, and engineers solved it",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a slow, low-maintenance system in your work that quietly compounds. Protect it before chasing a flashier fix.",
+    "meaning": "Persian qanats tapped groundwater and carried it by gravity through tunnels, losing little to evaporation. Islamic rule spread the technique west to North Africa and Spain, where versions are still in use.",
+    "text": "Qanats: underground channels that moved water for miles",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a recurring task that could run on an input you already have, like a template or automation, and set it up.",
+    "meaning": "Large norias, like the famous wheels at Hama in Syria, used the river's own current to raise water into aqueducts. Using a free, continuous energy source made them cheap to run for centuries.",
+    "text": "Great waterwheels lifted rivers into whole towns",
+    "type": "idea"
+   },
+   {
+    "apply": "Give yourself one hour of play on a side project. Curiosity-driven tinkering often yields the tool you later need.",
+    "meaning": "The Banu Musa brothers in 9th-century Baghdad and al-Jazari around 1206 described self-regulating devices, valves, crankshaft-like linkages and water clocks. Many were built for delight, yet they advanced real control engineering.",
+    "text": "Automata and clocks pushed mechanical design forward",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what abundant local resource your business underuses, whether data, customers or skills, and test one way to tap it.",
+    "meaning": "Tenth-century Muslim geographers described vertical-axis windmills in Sistan, in eastern Iran, used to grind grain and lift water. They are among the earliest windmills on record, harnessing a region's relentless winds.",
+    "text": "Windmills appeared first in the dry plains of Sistan",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit how your team records decisions. Make one key document cheaper to create and easier to find.",
+    "meaning": "Papermaking came from China via Samarkand (tradition credits prisoners taken in 751), and Baghdad had paper production by the late 700s. Cheap writing material fuelled bureaucracy, scholarship and the book trade.",
+    "text": "Paper reached Baghdad and transformed administration",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one experiment your team ran this year and ask what it would take to turn it into a repeatable process.",
+    "meaning": "Islamic chemists refined the alembic and used distillation at scale for rosewater, perfumes and essences. The authors trace a path from laboratory apparatus to real industries in soap, glass, dyes and ceramics.",
+    "text": "Distillation turned alchemy into chemical industry",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the exact recipe for a process only you know how to run. Undocumented know-how dies with its holder.",
+    "meaning": "Armies used naphtha incendiaries, and by the late 1200s the treatise of Hasan al-Rammah gave recipes for purifying saltpetre and gunpowder devices. Warfare drove rapid chemical experimentation and recording.",
+    "text": "Military chemistry: naphtha, incendiaries, and early rockets",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair a junior colleague with your most skilled operator for one task this week so the craft gets passed on.",
+    "meaning": "The book covers mining, metallurgy, textiles and shipbuilding, where guild knowledge passed hand to hand. Famous blades and fabrics reflected accumulated craft skill, not one lone inventor.",
+    "text": "Steel, ships and mines rested on skilled crafts",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify where your industry's best practice originated outside your market. Read one source from that place this month.",
+    "meaning": "Techniques and vocabulary moved north through Andalusia, Sicily and contact with the Levant. Words such as alcohol, alembic and tariff hint at how much medieval Europe borrowed from the Islamic world.",
+    "text": "Spain, Sicily and the Crusades carried it into Europe",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3d33",
+  "createdAt": 1797115974866,
+  "library": "science",
+  "order": 522,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "Islamic Technology"
  }
 ]
