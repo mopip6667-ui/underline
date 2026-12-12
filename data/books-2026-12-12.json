@@ -678,5 +678,90 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "Switch"
+ },
+ {
+  "id": "the-profit-zone-2026121208",
+  "title": "The Profit Zone",
+  "author": "Adrian J. Slywotzky & David J. Morrison",
+  "color": "#3a1d2e",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 513,
+  "source": "hourly",
+  "createdAt": 1797083583295,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Market share no longer guarantees profit",
+    "meaning": "For decades managers chased volume, assuming profits would follow. Slywotzky and Morrison argue that in many industries the profit has moved away from the biggest players to companies with smarter business designs.",
+    "apply": "Rank your top five products or clients by profit, not revenue. Note where the two lists disagree."
+   },
+   {
+    "type": "idea",
+    "text": "Value migrates from old business designs to new ones",
+    "meaning": "Customer priorities keep shifting, and value flows toward business designs that serve the new priorities better. Incumbents with excellent products can watch value drain away while they keep optimising the old model.",
+    "apply": "Pick one company you follow and ask where its customers' spending is shifting over the next five years."
+   },
+   {
+    "type": "idea",
+    "text": "Start with the customer, not the product",
+    "meaning": "The authors flip the traditional chain: begin with what the customer needs and how their priorities are changing, then work back to channels, offerings, inputs and assets. Product-first thinking misses where profit is going.",
+    "apply": "Before your next pitch or plan, write one paragraph on what the customer's priorities are now, before mentioning your offer."
+   },
+   {
+    "type": "idea",
+    "text": "Every business has a design, chosen or not",
+    "meaning": "A business design has four parts: which customers to serve, how to capture value as profit, how to protect it through strategic control, and what scope of activities to own. Strong designs get all four aligned.",
+    "apply": "Map your team or a company you cover against those four elements and flag the weakest one."
+   },
+   {
+    "type": "idea",
+    "text": "Find the no-profit zones and avoid them",
+    "meaning": "Large parts of many industries earn little or nothing, however much revenue flows through them. The authors argue strategy should start by locating where profit actually pools, not where activity is busiest.",
+    "apply": "Sketch the profit pool of one industry you know: which step in the value chain earns the highest margins?"
+   },
+   {
+    "type": "idea",
+    "text": "Strategic control protects profit from competitors",
+    "meaning": "Profit lasts only if something stops rivals from copying it. The book ranks control points from weak, like a small cost edge, up to strong ones like owning a standard or a powerful brand.",
+    "apply": "For one holding or business line, name its control point and rate how hard it would be for a rival to copy."
+   },
+   {
+    "type": "idea",
+    "text": "Sell solutions, not just products",
+    "meaning": "In the customer solution model, a firm invests in understanding a customer's economics and solves their wider problem. The upfront cost is high, but it builds deep, profitable relationships that rivals find hard to break.",
+    "apply": "Ask one key client what problem sits around the thing they buy from you, and whether you could solve part of it."
+   },
+   {
+    "type": "idea",
+    "text": "Build an installed base, then profit from what follows",
+    "meaning": "Some firms earn most of their profit not on the first sale but on the consumables, upgrades and service that follow it. Gillette's razors and blades are the classic example.",
+    "apply": "When valuing a business, split revenue into first sales versus recurring follow-on sales and compare their margins."
+   },
+   {
+    "type": "idea",
+    "text": "Profit multipliers reuse one asset many times",
+    "meaning": "A strong character, brand or skill can be packaged into many formats, earning repeatedly from a single investment. Disney's characters reappearing across films, parks and merchandise illustrate the idea.",
+    "apply": "List one piece of work you've done that could be reused in a second format this month."
+   },
+   {
+    "type": "idea",
+    "text": "Own the standard and the ecosystem pays you",
+    "meaning": "When a product becomes the de facto standard, others build around it and switching becomes costly. Microsoft's operating system is the book's emblematic case of this compounding control.",
+    "apply": "In an industry you study, ask who sets the standard others must build around, and who simply complies."
+   },
+   {
+    "type": "idea",
+    "text": "Move downstream when products commoditise",
+    "meaning": "As hardware margins shrank, firms like GE pushed toward services, financing and solutions closer to the customer. The book treats moving to where value is migrating as the core strategic move.",
+    "apply": "Identify one service your customers buy from others after buying from you, and test whether you could offer it."
+   },
+   {
+    "type": "idea",
+    "text": "Redesign before the profit disappears",
+    "meaning": "The authors warn that by the time profits visibly fall, value has often already migrated. Leaders should regularly ask whether their business design still matches customer priorities, and reinvent early.",
+    "apply": "Schedule 30 minutes this week to ask: if we started today, would we build our business the same way?"
+   }
+  ]
  }
 ]
