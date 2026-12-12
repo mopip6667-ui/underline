@@ -848,5 +848,90 @@
     "apply": "List the real assets your work is underusing: skills, data or capacity. Pick one to put to work this week."
    }
   ]
+ },
+ {
+  "author": "Carol S. Dweck",
+  "cards": [
+   {
+    "apply": "This week, notice one moment you think 'I'm just not a numbers/people/writing person' and rewrite it as 'I haven't built that skill yet.'",
+    "meaning": "Dweck's research found two core beliefs. In a fixed mindset, talent and intelligence are set at birth; in a growth mindset, they can be developed through effort, strategy and help. Which one you hold quietly steers how you treat challenges, setbacks and criticism.",
+    "text": "Your beliefs about ability shape how you handle everything",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one assignment you've been avoiding because you might look slow at it, and start it with a colleague who knows the area.",
+    "meaning": "If ability is fixed, each result is a verdict on who you are, so you must keep proving yourself. That pressure makes people avoid hard problems, hide mistakes and pick tasks they know they can ace.",
+    "text": "A fixed mindset turns every task into a test of worth",
+    "type": "idea"
+   },
+   {
+    "apply": "Volunteer for one piece of work slightly beyond your current skill, such as a model, sector or client you haven't covered before.",
+    "meaning": "People who believe ability grows seek out stretch work because that's where improvement happens. They judge themselves by progress rather than by looking smart in the moment.",
+    "text": "In a growth mindset, challenge is the point, not the threat",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next feedback to a junior colleague, name the specific approach or work that made the output good instead of calling them brilliant.",
+    "meaning": "In Dweck's studies with Claudia Mueller, children praised for being smart later chose easier tasks and did worse after a setback, while those praised for effort sought harder ones. Praising talent teaches people to protect a label instead of learning.",
+    "text": "Praise effort and strategy, not intelligence",
+    "type": "idea"
+   },
+   {
+    "apply": "Track hours of deliberate practice on one skill this week, such as financial modelling, rather than judging yourself by how easy it feels.",
+    "meaning": "The fixed mindset sees needing to try hard as proof you aren't gifted, so effort feels embarrassing. The growth mindset sees effort as the path to mastery, even for people who later look naturally talented.",
+    "text": "Effort is what builds ability, not a sign you lack it",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next miss, write one line on what happened and one on what you'll try differently, without any sentence that starts with 'I am.'",
+    "meaning": "With a fixed mindset a setback becomes an identity: 'I am a failure.' With a growth mindset it is an event to learn from and act on. Dweck argues this difference decides whether people bounce back or give up.",
+    "text": "Failure is something you did, not something you are",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one person on your team to tell you the strongest case against a call you've already made, and thank them for it.",
+    "meaning": "Dweck contrasts leaders she saw as fixed-minded, like Lee Iacocca at Chrysler, with growth-minded ones such as Lou Gerstner at IBM. The fixed type needs to be the smartest in the room, punishes bad news and stops the company learning.",
+    "text": "Fixed-mindset leaders surround themselves with admirers",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, openly say 'I don't know, I'll check' once when it's true, and follow up with the answer.",
+    "meaning": "Dweck points to Enron's worship of raw talent as an example of an organisation where people felt they had to appear brilliant. When no one can admit ignorance, mistakes get hidden instead of fixed.",
+    "text": "Talent cultures can reward looking smart over getting it right",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one weak spot in your game, like public speaking, and schedule two short practice reps this week.",
+    "meaning": "Dweck uses sports stories, such as Michael Jordan's famous early setback in high-school basketball and his relentless practice afterwards, to argue that stars are made by drive and learning. She contrasts this with players who leaned on natural talent and blamed others.",
+    "text": "Great athletes were built, not just born",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring friction with a coworker and have a short, calm talk about what each of you could do differently.",
+    "meaning": "The fixed mindset assumes a good partner or friendship should just work, so problems feel like proof of a bad match and lead to blame. A growth mindset treats conflict as something both people can learn to handle better.",
+    "text": "Relationships need work, not perfect compatibility",
+    "type": "idea"
+   },
+   {
+    "apply": "Explain to someone you mentor how skill builds with practice, and set them one small goal to prove it to themselves.",
+    "meaning": "Dweck describes a study where struggling junior-high students were taught that the brain strengthens with learning, like a muscle. Their maths grades improved compared with a group given only study skills, showing that beliefs can be taught.",
+    "text": "Teaching that the brain grows can change results",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the situation that most often makes you defensive at work, and plan one growth response for the next time it happens.",
+    "meaning": "Dweck stresses no one has a pure growth mindset. Criticism, a rival's success or a high-stakes deadline can all set off the fixed voice. The aim is to spot that voice, recognise you have a choice, and answer it with a growth action.",
+    "text": "Everyone mixes both mindsets, so learn your triggers",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2236",
+  "createdAt": 1797090760428,
+  "library": "psych",
+  "order": 515,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Mindset",
+  "id": "mindset-2026121210"
  }
 ]
