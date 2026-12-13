@@ -338,5 +338,90 @@
     "apply": "At week's end, spend 15 minutes reviewing how you decided, not just what happened."
    }
   ]
+ },
+ {
+  "id": "the-annals-2026121304",
+  "author": "Tacitus",
+  "cards": [
+   {
+    "apply": "Before your next review or memo, strip out words that flatter or attack; keep only what the evidence supports.",
+    "meaning": "Tacitus opens by promising to write 'without anger or partisanship', since earlier histories of the emperors were flattery while they lived and spite once they died. Distance from the events, he claims, frees him from both.",
+    "text": "Sine ira et studio.",
+    "type": "quote"
+   },
+   {
+    "apply": "When judging who runs a company, ignore the org chart and trace who actually controls budget, hiring and veto.",
+    "meaning": "Augustus won the army with gifts, the people with grain and everyone with peace, then slowly absorbed the powers of the senate, magistrates and laws. The offices kept their old names, so the Republic seemed to survive in form while vanishing in substance.",
+    "text": "Augustus kept the old titles and took all the power.",
+    "type": "idea"
+   },
+   {
+    "apply": "State your actual goal plainly in your next meeting so your team can argue with it rather than guess at it.",
+    "meaning": "On Augustus's death Tiberius staged reluctance to accept power, and senators scrambled to guess what he really wanted. A ruler who rewards reading his mind gets flattery and fear instead of honest advice.",
+    "text": "When the leader hides his intent, everyone performs.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one long-serving colleague what grievance has gone unaddressed, before it turns into an exit or a revolt.",
+    "meaning": "In AD 14 the legions in Pannonia and on the Rhine revolted over decades of service and meagre pay. Germanicus and Drusus restored order partly by concessions, partly by luck, showing how fragile the empire's armed base was.",
+    "text": "Neglected soldiers mutiny; loyalty is not free.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether any single person filters what reaches you; add one direct line to customers or front-line staff.",
+    "meaning": "Sejanus, prefect of the Praetorian Guard, gathered the guard into one camp and encouraged Tiberius to withdraw from Rome. As gatekeeper he steered appointments and prosecutions until his sudden fall in AD 31.",
+    "text": "Whoever controls access to the leader controls the state.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one incentive in your team that rewards finding fault; make sure it doesn't pay more than fixing problems.",
+    "meaning": "Tacitus traces how accusers under the treason law were rewarded with part of the victim's property. Prosecution became a career path, and fear spread through the senatorial class.",
+    "text": "Paid informers turned treason law into a business.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding a new rule or approval step, ask whether the real problem is trust or incentives instead.",
+    "meaning": "'When the state was most corrupt, laws were most numerous.' Tacitus argues that piling up statutes is a symptom of decay, not a cure, because rules multiply when trust and character fail.",
+    "text": "Corruptissima re publica plurimae leges.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next decision meeting, voice one honest reservation instead of echoing the most senior person.",
+    "meaning": "'Men ready for slavery!' Tacitus reports that Tiberius said this in Greek whenever he left the senate, disgusted by its servility. Even the tyrant despised the flattery he received.",
+    "text": "O homines ad servitutem paratos!",
+    "type": "quote"
+   },
+   {
+    "apply": "When criticism of your work surfaces, engage it openly; suppressing it usually makes it spread further.",
+    "meaning": "The historian Cremutius Cordus was prosecuted in AD 25 for praising Brutus and Cassius; he starved himself and the senate ordered his books burned. Copies survived, and Tacitus notes that punishing talent only magnifies its prestige.",
+    "text": "Burning a writer's books only increases his authority.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down who would cover your key responsibilities if you were out for a month, and share it with your manager.",
+    "meaning": "Agrippina married her uncle Claudius and secured the adoption of her son Nero over Claudius's own son Britannicus. Claudius's death in AD 54, widely believed to be poisoning, put Nero on the throne.",
+    "text": "Succession left vague gets seized by the boldest.",
+    "type": "idea"
+   },
+   {
+    "apply": "When something goes wrong on your watch this week, own your part publicly before anyone starts searching for scapegoats.",
+    "meaning": "In AD 64 a fire ravaged Rome for days, and rumours spread that Nero had wanted it. To deflect them he blamed and cruelly punished Christians, a passage that is also an early non-Christian reference to Christ.",
+    "text": "After the Great Fire, Nero found someone to blame.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one principle you claim to hold and test whether your calendar this week actually reflects it.",
+    "meaning": "Implicated in the Pisonian conspiracy in AD 65, Seneca was ordered to die. Tacitus shows him consoling friends, leaving them 'the image of his life', and dictating to scribes as he bled.",
+    "text": "Seneca met a forced death with the calm he preached.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1f4a",
+  "createdAt": 1797155608588,
+  "library": "history",
+  "order": 533,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "The Annals"
  }
 ]
