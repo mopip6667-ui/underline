@@ -1449,5 +1449,90 @@
     "apply": "When a model fails to explain a market, resist calling it irrational. Ask which variable your framework hasn't captured yet."
    }
   ]
+ },
+ {
+  "id": "the-practicing-stoic-2026121317",
+  "title": "The Practicing Stoic",
+  "author": "Ward Farnsworth",
+  "color": "#3a2a1c",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 546,
+  "source": "hourly",
+  "createdAt": 1797202387141,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stoicism is a practice you rehearse, not a theory you admire",
+    "meaning": "Farnsworth gathers the Stoics' own words by topic so they read as working advice. Seneca, Epictetus and Marcus wrote to train themselves, and the book asks you to use the ideas daily, not just agree with them.",
+    "apply": "Pick one Stoic idea from this deck and test it on a real annoyance at work each day this week."
+   },
+   {
+    "type": "idea",
+    "text": "Your judgments, not events, are what disturb you",
+    "meaning": "The core Stoic claim is that distress comes from the opinion we add to what happened. A delayed deal or harsh email is neutral; calling it a disaster is a judgment you can examine and revise.",
+    "apply": "When a setback lands, write the bare facts in one line, then the story you're telling about them. Notice the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Separate what is up to you from what isn't",
+    "meaning": "Epictetus opens his Handbook with this split: your own choices and judgments are yours; reputation, markets, other people's actions are not. Effort spent worrying about the second category is wasted.",
+    "apply": "Before a key meeting, list what you control (preparation, tone, questions) and drop the rest from your prep notes."
+   },
+   {
+    "type": "idea",
+    "text": "Externals are indifferent: useful, but not good or bad",
+    "meaning": "Money, status and health can be preferred, but the Stoics deny they decide whether a life goes well. Only virtue—acting wisely and justly—is truly good, so losing externals cannot ruin you.",
+    "apply": "Ask of one goal you're chasing: would I still act with integrity if I never got it? Adjust how hard you grip it."
+   },
+   {
+    "type": "idea",
+    "text": "Desire less and you become harder to disappoint",
+    "meaning": "The Stoics see unchecked wanting as a source of anxiety and dependence. Training yourself to want what you already have makes you freer, steadier and less easily manipulated by others.",
+    "apply": "Before your next non-essential purchase or upgrade, wait 72 hours and see if the desire survives."
+   },
+   {
+    "type": "idea",
+    "text": "Wealth is a tool to hold loosely, not a master",
+    "meaning": "Seneca was rich and still argued that money should sit in your house, not in your heart. The danger isn't having wealth but needing it so badly that losing it would break you.",
+    "apply": "Review one position you'd panic about losing. Size it so a total loss would hurt but not shake your judgment."
+   },
+   {
+    "type": "idea",
+    "text": "Anger is temporary madness that serves you poorly",
+    "meaning": "Seneca treats anger as a passion that clouds reason and makes us act in ways we regret. Delay is the best remedy: the first surge passes if you refuse to act on it immediately.",
+    "apply": "Adopt a rule this week: no reply to a provoking email or message until at least an hour has passed."
+   },
+   {
+    "type": "idea",
+    "text": "Rehearse misfortune so it can't ambush you",
+    "meaning": "The Stoics practised imagining loss in advance. Picturing a failed project or a market drop beforehand softens the shock, sharpens planning and makes what you have feel more valuable today.",
+    "apply": "Run a five-minute pre-mortem on your biggest current project: assume it failed and list the three likeliest reasons."
+   },
+   {
+    "type": "idea",
+    "text": "Adversity is training material for character",
+    "meaning": "Hardship gives you the chance to practise courage, patience and endurance, which comfort never does. The Stoics welcome difficulty as an opponent that makes you stronger.",
+    "apply": "Reframe this week's hardest task as deliberate practice, and note one skill it forces you to build."
+   },
+   {
+    "type": "idea",
+    "text": "Remembering death clarifies what matters now",
+    "meaning": "Marcus and Seneca return often to mortality, not to be gloomy but to stop wasting time. Knowing life is short makes trivial grudges and endless postponing look absurd.",
+    "apply": "Name one important thing you keep deferring and schedule its first concrete step before Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Live in the present; the past and future aren't yours",
+    "meaning": "Marcus reminds himself that we only ever live this moment. Dwelling on old mistakes or imagined troubles multiplies pain, while the present task is something you can actually do well.",
+    "apply": "During deep work today, when your mind drifts to tomorrow's worries, note it and return to the single task in front of you."
+   },
+   {
+    "type": "idea",
+    "text": "Judge yourself by progress, not by perfection",
+    "meaning": "The Stoics called themselves students, not sages. Farnsworth closes on learning: keep reviewing your day, notice slips without self-punishment, and aim to be a little better tomorrow.",
+    "apply": "Try Seneca's nightly review: each evening, ask what you did well, what went wrong and what you'll change."
+   }
+  ]
  }
 ]
