@@ -1,0 +1,87 @@
+[
+ {
+  "id": "flying-off-course-2026121300",
+  "title": "Flying Off Course",
+  "author": "Rigas Doganis",
+  "color": "#4a1a2c",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 529,
+  "source": "hourly",
+  "createdAt": 1797141218217,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Airlines grow fast but struggle to earn back their capital.",
+    "meaning": "Doganis shows that air traffic has expanded for decades, yet airline profits have been thin and swing wildly over the cycle. Growth in passengers does not automatically become returns for owners.",
+    "apply": "Pull ten years of margins for any airline you follow and compare them with its traffic growth before paying for the growth story."
+   },
+   {
+    "type": "idea",
+    "text": "Profit is the gap between load factor and breakeven load factor.",
+    "meaning": "Breakeven load factor is unit cost divided by yield: the share of seats that must be sold to cover costs. Airlines run with breakeven points close to actual load factors, so small shifts in fares or costs swing results.",
+    "apply": "For a business you analyse, work out its breakeven utilisation and how far today's level sits above it."
+   },
+   {
+    "type": "idea",
+    "text": "Stage length, aircraft size and labour drive unit costs.",
+    "meaning": "Take-off, landing and ground time cost the same whatever the trip length, so longer sectors cost less per kilometre. Bigger aircraft lower cost per seat, and wages and staff productivity explain much of the rest.",
+    "apply": "When comparing two companies' unit costs, adjust for mix and scale first before calling one more efficient."
+   },
+   {
+    "type": "idea",
+    "text": "An empty seat is a product that spoils at departure.",
+    "meaning": "Most airline costs are fixed once the schedule is set, and an unsold seat earns nothing forever. Because an extra passenger costs little, airlines are tempted to discount hard, which feeds price wars.",
+    "apply": "List what in your business is perishable inventory, and set a rule for when discounting it helps rather than hurts."
+   },
+   {
+    "type": "idea",
+    "text": "Regulation, then deregulation, set the rules of the game.",
+    "meaning": "For decades bilateral agreements between governments controlled routes, capacity and often fares. US deregulation in 1978, Europe's single aviation market and open-skies deals opened entry and shifted power toward efficient carriers.",
+    "apply": "Map which rules protect the incumbents in a sector you cover, and what happens to margins if they go."
+   },
+   {
+    "type": "idea",
+    "text": "Low-cost carriers win through relentless simplicity.",
+    "meaning": "Southwest, Ryanair and easyJet cut costs with one aircraft family, quick turnarounds, high aircraft use, point-to-point routes, cheaper airports and direct sales. The savings come from the whole model, not one trick.",
+    "apply": "Pick one process on your team with too many variants and standardise it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Demand rises with income and falls with price, unevenly.",
+    "meaning": "Traffic tracks economic growth, but travellers differ. Business passengers care about schedules and flexibility and pay more; leisure travellers are far more sensitive to price.",
+    "apply": "Segment your customers by why they buy, then check whether your pricing treats those groups differently."
+   },
+   {
+    "type": "idea",
+    "text": "Fare rules fence off travellers by willingness to pay.",
+    "meaning": "Advance-purchase rules, minimum stays and change fees separate leisure from business demand on the same flight. Revenue management systems then decide how many seats to release at each fare.",
+    "apply": "Find one product you sell at a single price and sketch a simple fence that could serve two customer groups."
+   },
+   {
+    "type": "idea",
+    "text": "Hubs and alliances are about feeding connecting traffic.",
+    "meaning": "A hub links many spokes, so each new route adds many city pairs. Where ownership rules block mergers, alliances like Star, oneworld and SkyTeam let carriers extend their networks through partners.",
+    "apply": "Ask whether your product gains value as its network grows, and where a partnership could extend it faster than building."
+   },
+   {
+    "type": "idea",
+    "text": "Fleet choices lock in an airline's costs for decades.",
+    "meaning": "Aircraft are ordered years ahead and flown for decades, so today's fleet decision shapes future costs and capacity. Leasing adds flexibility, but orders placed in good times often arrive in bad ones.",
+    "apply": "Check the capex or order book of a company you follow against where its cycle is likely to be when it delivers."
+   },
+   {
+    "type": "idea",
+    "text": "An airline sells a schedule as much as a seat.",
+    "meaning": "Frequency, departure times and connections drive business travellers' choices, alongside cabin service and loyalty schemes. Distribution matters too: moving sales online cut costs that once went to agents.",
+    "apply": "Review how customers actually find and buy from you, and cut one costly middle step."
+   },
+   {
+    "type": "idea",
+    "text": "High fixed costs make every shock hit harder.",
+    "meaning": "Wars, terrorism, epidemics and recessions repeatedly hit demand, while capacity and costs adjust only slowly. Airlines with strong balance sheets survive and gain share when weaker rivals fail.",
+    "apply": "Stress-test one holding or your own budget for a sudden 30% drop in revenue and see what breaks first."
+   }
+  ]
+ }
+]
