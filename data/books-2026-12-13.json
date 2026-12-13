@@ -253,5 +253,90 @@
     "apply": "When you underwrite a business, assume its moat erodes. Model a fade in returns rather than permanent excess profits."
    }
   ]
+ },
+ {
+  "id": "the-logic-of-failure-2026121303",
+  "title": "The Logic of Failure",
+  "author": "Dietrich Dörner",
+  "color": "#1c3a3a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 532,
+  "source": "hourly",
+  "createdAt": 1797151978420,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Good intentions plus incompetence can wreck a system.",
+    "meaning": "Dörner ran players through simulated worlds and watched well-meaning decision-makers cause disasters. The failures came less from bad values than from predictable habits of thought when facing complexity.",
+    "apply": "Pick one decision you own this week and write down how it could backfire, not just how it helps."
+   },
+   {
+    "type": "idea",
+    "text": "In Tanaland, helping the villagers led to famine.",
+    "meaning": "Players ran a fictional African region, drilling wells and fighting disease. Population boomed, groundwater and herds collapsed, and many runs ended in famine. Each fix created the next crisis.",
+    "apply": "Before launching an initiative, map two second-order effects it could trigger six months out."
+   },
+   {
+    "type": "idea",
+    "text": "Complex systems hide their workings from you.",
+    "meaning": "Dörner names four traits: complexity, intransparency, internal dynamics and incomplete understanding. You see only part of the state, variables affect each other, and the system keeps moving while you think.",
+    "apply": "List which key variables in your current project you can't observe directly, and find one proxy to track."
+   },
+   {
+    "type": "idea",
+    "text": "Vague goals breed busywork, not progress.",
+    "meaning": "Goals like 'make things better' give no direction, so people fix whatever problem is nearest or easiest. Good performers broke fuzzy aims into concrete sub-goals and weighed them against each other.",
+    "apply": "Rewrite one fuzzy objective of yours into two measurable sub-goals and note where they conflict."
+   },
+   {
+    "type": "idea",
+    "text": "Fixing the visible problem is not the same as solving it.",
+    "meaning": "Dörner calls it 'repair-service behaviour': people jump from symptom to symptom without asking how problems connect. The result is a patchwork of fixes that ignores the system as a whole.",
+    "apply": "Before tackling today's fire, ask what links it to the last two problems you solved."
+   },
+   {
+    "type": "idea",
+    "text": "We badly underestimate exponential growth.",
+    "meaning": "Subjects asked to extrapolate growth, like a rising epidemic or population, consistently guessed far too low. Humans project in straight lines, so accelerating trends feel sudden when they finally bite.",
+    "apply": "Take one growing number in your work, such as costs, users or debt, and project it compounding for three years."
+   },
+   {
+    "type": "idea",
+    "text": "Bad decision-makers act fast and never check results.",
+    "meaning": "Poor performers made many decisions but rarely asked why things happened or tested whether their moves worked. Dörner likens it to firing a cannonball: once launched, nobody watches where it lands.",
+    "apply": "For your last major decision, check the outcome against what you expected and write down the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Feedback delays make people overcorrect.",
+    "meaning": "In a simple cold-storage thermostat task, people swung settings wildly because the temperature responded slowly. Delay plus impatience produces oscillation, a pattern seen in markets and inventories.",
+    "apply": "When a metric reacts with a lag, make one small adjustment and wait a full cycle before changing again."
+   },
+   {
+    "type": "idea",
+    "text": "Successful players asked 'why'; failing ones asked 'what'.",
+    "meaning": "Good participants gathered information, formed hypotheses about causes and tested them. Weak ones collected isolated facts or acted on surface descriptions without building a model of how the system worked.",
+    "apply": "In your next meeting about a problem, ask 'why did this happen?' three times before proposing fixes."
+   },
+   {
+    "type": "idea",
+    "text": "Under stress, people retreat to familiar, safe little tasks.",
+    "meaning": "Dörner calls it encystment: when overwhelmed, decision-makers focus on small problems they can handle and avoid the big frightening ones. Others hop restlessly between topics without finishing any.",
+    "apply": "Notice which hard task you keep avoiding, and spend the first hour of tomorrow on it."
+   },
+   {
+    "type": "idea",
+    "text": "Past success turns methods into rigid habits.",
+    "meaning": "Strategies that once worked get applied mechanically in new situations where they no longer fit. Dörner warns that 'methodism' blinds people to how the context has shifted.",
+    "apply": "Pick a process you run on autopilot and ask whether the conditions that made it work still hold."
+   },
+   {
+    "type": "idea",
+    "text": "No formula replaces flexible, reflective thinking.",
+    "meaning": "Dörner's conclusion is that there are no universal rules for complex systems. What helps is the habit of reflecting on your own thinking, balancing analysis with action, and adapting as you learn.",
+    "apply": "At week's end, spend 15 minutes reviewing how you decided, not just what happened."
+   }
+  ]
  }
 ]
