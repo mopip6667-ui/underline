@@ -423,5 +423,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "The Annals"
+ },
+ {
+  "id": "richer-wiser-happier-2026121305",
+  "title": "Richer, Wiser, Happier",
+  "author": "William Green",
+  "color": "#3a1f12",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 534,
+  "source": "hourly",
+  "createdAt": 1797159183301,
+  "cards": [
+   {
+    "apply": "Pick one investor you admire and read how they decide, not just what they bought. Note one habit to borrow this week.",
+    "meaning": "William Green spent decades interviewing elite investors and found their best lessons reach beyond stock picking. How they handle uncertainty, loss and temptation is a model for thinking well and living well.",
+    "text": "Great investors teach lessons about life, not just markets.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the best-run process in your field, like a top analyst's model or memo, and copy its structure for your next piece of work.",
+    "meaning": "Mohnish Pabrai built his record by copying the methods and even the holdings of investors he admired, like Buffett. Originality is overrated; borrowing proven ideas and applying them with discipline is a huge edge.",
+    "text": "Shamelessly clone the best ideas of others.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your watchlist and rank ideas by downside first. Drop any where a bad outcome would really hurt.",
+    "meaning": "Pabrai's 'heads I win, tails I don't lose much' approach means waiting for rare setups with limited downside and big upside, then sizing them meaningfully instead of spreading thin.",
+    "text": "Bet heavily and rarely, when the odds are lopsided.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your portfolio or a deal model for a 40% drawdown. If you couldn't hold through it, resize now.",
+    "meaning": "Green tells how Arnold Van Den Berg survived the Holocaust as a child and became a disciplined value investor. Avoiding ruin and staying steady through pain lets compounding do its work.",
+    "text": "Resilience matters more than brilliance over a long career.",
+    "type": "idea"
+   },
+   {
+    "apply": "Count your trades or project switches last quarter. Cut the ones that added activity but no real value.",
+    "meaning": "Nick Sleep and Qais Zakaria of Nomad Investment Partnership ran a concentrated fund and held winners like Amazon and Costco for years, ignoring noise. Doing less, but doing it with conviction, worked better than constant trading.",
+    "text": "Simplicity and patience can beat complexity and activity.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a company you cover and ask: as it grows, do customers get a better deal? Write down the evidence either way.",
+    "meaning": "Sleep and Zakaria favoured 'scale economics shared': firms like Costco pass cost savings to customers, which drives more volume, more savings and a widening moat. It is a self-reinforcing loop rivals struggle to copy.",
+    "text": "Look for companies that share scale benefits with customers.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your top holding or target, write one paragraph on its likely state in 10 years and what would prove you wrong.",
+    "meaning": "Nomad focused on 'destination analysis': imagining the company's position years ahead rather than next quarter's earnings. Long horizons let you exploit the impatience of most market participants.",
+    "text": "Judge a business by where it will be in a decade.",
+    "type": "idea"
+   },
+   {
+    "apply": "Make a short list of quality assets in today's most hated sector and note the price at which you would buy.",
+    "meaning": "Sir John Templeton made fortunes buying during panics, such as at the outbreak of the Second World War. Prices are lowest when the news is worst, so the hardest time to buy is often the best.",
+    "text": "Buy when others are most fearful and pessimistic.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rate current market sentiment from 1 to 10 using credit spreads, IPO activity and valuations. Adjust your risk to match.",
+    "meaning": "Howard Marks argues you can't predict the future but you can sense the market's temperature: how optimistic, leveraged and careless investors are. Adjust risk as sentiment swings to extremes.",
+    "text": "Markets move in cycles, so know where you stand.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next decision, list three things you don't know that could change the outcome.",
+    "meaning": "Many of Green's subjects stress that markets humble everyone. Admitting the limits of your knowledge leads to margins of safety, diversification where needed and fewer catastrophic errors.",
+    "text": "Humility about what you know is a competitive advantage.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your leverage and largest positions. Make sure no single bet could cause a loss you can't recover from.",
+    "meaning": "Green draws on figures like Ed Thorp, who stressed sizing bets so a bad run can't wipe you out. Survival comes first because only survivors get to compound.",
+    "text": "Avoid ruin above all else.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down your own definition of 'enough' in numbers and in life terms. Revisit it when you feel envy.",
+    "meaning": "The book closes on the idea that money is a tool, not a scorecard. The investors Green admires most pair financial success with gratitude, generosity, and freedom from endless comparison.",
+    "text": "True wealth means having enough and living by your values.",
+    "type": "idea"
+   }
+  ]
  }
 ]
