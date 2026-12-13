@@ -1018,5 +1018,96 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Competing for the Future"
+ },
+ {
+  "id": "the-crusades-through-arab-eyes-2026121312",
+  "author": "Amin Maalouf",
+  "cards": [
+   {
+    "apply": "Before a big decision this week, write the counterparty's case in their own words before you argue yours.",
+    "meaning": "Maalouf, a Lebanese-born French writer, retells the crusades (1096–1291) through Arab chroniclers such as Ibn al-Athir, Ibn al-Qalanisi and Usama ibn Munqidh. Heroes familiar from Western stories look very different from the other side.",
+    "text": "Same wars, told by the people who were invaded.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a competitor you beat recently and list what has changed since; benchmark against their current version, not the old one.",
+    "meaning": "The Seljuk sultan easily crushed the ragtag People's Crusade in 1096 and assumed the knights who followed would be just as weak. He was routed at Dorylaeum in 1097. An easy early win bred fatal complacency.",
+    "text": "Kilij Arslan judged the next army by the last one.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the people your project depends on most, and check this week that each is treated fairly and has a backup.",
+    "meaning": "After a long siege, the Franj got into Antioch in 1098 when an armourer named Firouz, who guarded a tower, let them in. Massive defences counted for little once one person on the inside turned.",
+    "text": "Antioch's great walls fell to one disaffected insider.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a joint effort, ask what each partner personally gains if it succeeds, and fix any misaligned incentive now.",
+    "meaning": "Kerbogha of Mosul arrived with a far larger force to retake Antioch, but rival emirs feared his rise more than the Franks and abandoned him during the battle. Numbers meant nothing without a shared purpose.",
+    "text": "A huge relief army dissolved because its emirs distrusted each other.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a neighbouring team gets hit by a problem, offer one concrete form of help this week, not just sympathy.",
+    "meaning": "After the massacre in Jerusalem in 1099, the qadi al-Harawi travelled to Baghdad to plead for help. He moved the caliph's court to tears but won no troops. A fragmented world failed to answer a shared threat.",
+    "text": "Jerusalem fell, and Baghdad wept but sent no army.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one internal rivalry in your organisation and ask whether it helps an outside competitor more than it helps you.",
+    "meaning": "For decades local rulers, Damascus among them, sometimes allied with Frankish Jerusalem against fellow Muslims they feared more. Their short-term survival kept the invaders entrenched.",
+    "text": "Muslim princes often sided with the Franj against each other.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break one big goal into a sequence of consolidating moves and finish the first of them this month.",
+    "meaning": "Zengi took Edessa in 1144; his son Nur al-Din united Syria and made war on the Franks a rallying cause; Saladin then joined Egypt and Syria. The turnaround took decades of patient consolidation.",
+    "text": "Unity was rebuilt step by step: Zengi, Nur al-Din, Saladin.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next negotiation, decide where, when and on what terms it happens, and set up conditions that favour you.",
+    "meaning": "In 1187 Saladin drew the Frankish army across dry country in summer heat, cut it off from water and destroyed it at the Horns of Hattin. He won by setting the conditions, not by bravado.",
+    "text": "At Hattin, Saladin shaped the battle before fighting it.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you win a dispute this week, give the other side a dignified way out; the reputation outlasts the deal.",
+    "meaning": "In 1187 he let most inhabitants ransom themselves and leave, and freed some of the poor without payment. That restraint, so unlike the Franks' conquest, became a lasting source of prestige remembered on both sides.",
+    "text": "Saladin retook Jerusalem without repeating the 1099 massacre.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare one 'standard' practice in your work with the best outside method you can find, and borrow what is better.",
+    "meaning": "The Syrian emir recalls an Arab physician treating a knight's leg abscess with a poultice, until a Frankish doctor had the leg cut off with an axe and the man died. To many Arab observers the Franj seemed brave but backward.",
+    "text": "Usama ibn Munqidh found Frankish medicine shocking.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trading away something symbolic, test how your team and customers will feel, not just what the numbers say.",
+    "meaning": "In 1229 Saladin's nephew al-Kamil ceded Jerusalem to Emperor Frederick II without a battle, preferring a deal while other threats pressed. Arab opinion was outraged: strategy and legitimacy can pull in opposite directions.",
+    "text": "A sultan handed Jerusalem back by treaty.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one place your team lacks a single clear owner, and name one this week.",
+    "meaning": "Egypt's Mamluks, who helped halt the Mongols at Ain Jalut in 1260, steadily took the Frankish strongholds; Acre fell in 1291 under al-Ashraf Khalil. A disciplined military state succeeded where rivals had failed.",
+    "text": "The Mamluks finished what quarrelling princes could not.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down how leadership would pass on if you left your role tomorrow, and fix the biggest gap.",
+    "meaning": "Maalouf argues the Franks absorbed Arab learning and trade, while the Arab world turned inward and never built stable institutions; succession fights kept undoing its gains. The crusades still colour how many Arabs see the West.",
+    "text": "The East won the wars; the West took the lessons.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2414",
+  "createdAt": 1797184403330,
+  "library": "history",
+  "order": 541,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "The Crusades Through Arab Eyes"
  }
 ]
