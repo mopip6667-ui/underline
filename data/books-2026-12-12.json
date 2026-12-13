@@ -1613,5 +1613,90 @@
   "source": "hourly",
   "title": "Andrew Carnegie",
   "id": "andrew-carnegie-2026121218"
+ },
+ {
+  "id": "the-power-of-less-2026121219",
+  "title": "The Power of Less",
+  "author": "Leo Babauta",
+  "color": "#2b2f5c",
+  "library": "work",
+  "shelf": "habits",
+  "order": 524,
+  "source": "hourly",
+  "createdAt": 1797123164136,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Limiting yourself forces you to choose what matters",
+    "meaning": "Babauta's first principle is setting limits. With unlimited tasks, email and commitments, everything gets a little attention and nothing gets enough. A cap makes you pick the few things that actually produce results.",
+    "apply": "Put a hard cap on one thing this week, such as three meetings a day or two email checks, and notice what you drop."
+   },
+   {
+    "type": "idea",
+    "text": "Identify the essential before you simplify anything",
+    "meaning": "Limits only help if you keep the right things. Babauta asks which tasks and projects truly serve your long-term goals and values, and treats the rest as candidates for cutting.",
+    "apply": "List everything on your plate, then star only the items that would matter in a year. Question every unstarred one."
+   },
+   {
+    "type": "idea",
+    "text": "Simplify by eliminating the non-essential",
+    "meaning": "Once you know what matters, the work is subtraction: dropping commitments, tasks and inputs that crowd out the essentials. Less clutter leaves more energy and attention for what counts.",
+    "apply": "Pick one recurring commitment that no longer serves your goals and politely step away from it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Work on one goal at a time",
+    "meaning": "Babauta argues that chasing many goals at once spreads focus thin, so most get abandoned. Concentrating on a single goal channels your energy and makes real progress far more likely.",
+    "apply": "Choose the one goal that would make the biggest difference this quarter and park the others in a 'later' list."
+   },
+   {
+    "type": "idea",
+    "text": "Change one habit at a time, for about a month",
+    "meaning": "Trying to overhaul your whole life at once usually fails. Babauta recommends adopting a single habit through a roughly 30-day challenge, so it becomes automatic before you add another.",
+    "apply": "Pick one small habit, like a daily 20-minute deep-work block, and commit to it every workday for 30 days."
+   },
+   {
+    "type": "idea",
+    "text": "Start so small you can't fail",
+    "meaning": "New habits stick when the first step is tiny. Babauta suggests starting with something almost trivially easy, such as a few minutes a day, and building up only once the routine is automatic.",
+    "apply": "Shrink your next habit to a version that takes under five minutes, and do that every day this week."
+   },
+   {
+    "type": "idea",
+    "text": "Begin each day with your Most Important Tasks",
+    "meaning": "Babauta's daily system is to pick a few Most Important Tasks, around three, each morning. Doing them early ensures the day's real work gets done before email and interruptions take over.",
+    "apply": "Tomorrow, write three MITs before opening your inbox, and finish at least one before checking messages."
+   },
+   {
+    "type": "idea",
+    "text": "Single-task: do one thing at a time",
+    "meaning": "Multitasking feels productive but splits attention and slows everything down. Babauta urges working on one task until it's done or you hit a set stopping point, with distractions closed.",
+    "apply": "For your next important task, close email and chat, set a timer for 45 minutes and work only on that."
+   },
+   {
+    "type": "idea",
+    "text": "Limit how often you process email",
+    "meaning": "Constant inbox checking fragments the day. Babauta suggests processing email at set times, emptying the inbox in each session by acting, filing or deleting, and keeping replies short.",
+    "apply": "Choose two or three fixed email windows a day this week and turn off notifications in between."
+   },
+   {
+    "type": "idea",
+    "text": "Cut back the information you consume",
+    "meaning": "News, feeds and alerts compete for limited attention and rarely change what you do. Babauta recommends trimming subscriptions and inputs down to the few that are genuinely useful.",
+    "apply": "Unsubscribe from five newsletters or feeds you skim without acting on, and mute one noisy channel."
+   },
+   {
+    "type": "idea",
+    "text": "Learn to say no to protect your commitments",
+    "meaning": "Every yes spends time you've already promised to your essentials. Babauta treats a smaller list of commitments as the foundation of doing fewer things well, which means declining more requests.",
+    "apply": "Next time you get a request outside your priorities, reply with a polite no or a 'not this month'."
+   },
+   {
+    "type": "idea",
+    "text": "Simplicity is a practice, not a one-time purge",
+    "meaning": "Babauta applies the same principles to files, desk, health and daily routines. Clutter creeps back, so limiting and focusing must be revisited regularly to keep working.",
+    "apply": "Block 30 minutes on Friday to review your commitments and inputs, and cut anything that crept back in."
+   }
+  ]
  }
 ]
