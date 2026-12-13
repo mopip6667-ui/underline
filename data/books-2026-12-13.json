@@ -1194,5 +1194,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Great Escape"
+ },
+ {
+  "id": "stuff-matters-2026121314",
+  "author": "Mark Miodownik",
+  "cards": [
+   {
+    "apply": "Pick one physical input your business or a company you cover depends on, and find out why that material was chosen over alternatives.",
+    "meaning": "Miodownik opens with being slashed by a mugger on the London Underground as a teenager. What stuck with him was how a tiny razor blade cut through his jacket. That question, why some materials beat others, drives the whole book.",
+    "text": "A schoolboy stabbing sparked a lifelong obsession with steel.",
+    "type": "idea"
+   },
+   {
+    "apply": "When comparing commodity producers, ask what grade or process differences let one charge a premium for a 'same' product.",
+    "meaning": "Metals bend because defects called dislocations slide through their crystals. A little carbon in iron, plus the right heat treatment, blocks that sliding, making steel both hard and tough. Tiny recipe changes create huge performance gaps.",
+    "text": "Steel is strong because carbon atoms pin sliding crystal defects.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which records in your workflow still live on paper or loose PDFs, and decide whether each is really your system of record.",
+    "meaning": "Paper is a mat of tangled cellulose fibres, tuned into forms from tissue to banknotes. It became the medium of trust and record-keeping, which is why it has proved so hard to replace.",
+    "text": "Paper quietly carries civilisation: money, contracts, tickets, books.",
+    "type": "idea"
+   },
+   {
+    "apply": "On any property or infrastructure deal, ask about the concrete's age and condition: rebar corrosion is a hidden capex line.",
+    "meaning": "Cement reacts with water to grow tiny crystals that bind stone together. The Romans built the Pantheon's unreinforced dome with it; adding steel bars later let concrete handle tension and made modern cities possible.",
+    "text": "Concrete is the world's most used material, and Romans mastered it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one property customers physically feel in your product, and check that your process controls it precisely.",
+    "meaning": "Cocoa butter can crystallise in six different forms. Chocolatiers temper it to get the one that is glossy, snaps cleanly and melts in the mouth. The pleasure of chocolate is a feat of materials science.",
+    "text": "Chocolate is engineered to melt just below body temperature.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a technology has amazing specs but little adoption, list the practical barriers (cost, durability, scale) before betting on it.",
+    "meaning": "Aerogels are ghostly solids that are mostly empty space, giving them extraordinary insulating power. NASA's Stardust mission used aerogel to catch comet dust. Yet brittleness and cost have kept them niche.",
+    "text": "Aerogel, a solid made mostly of air, is a superb insulator.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for substitution plays: which scarce or costly input in your industry could a cheaper engineered material replace?",
+    "meaning": "Early plastics such as celluloid were developed partly to replace ivory in billiard balls, and celluloid film went on to create cinema. Plastic's versatility made it everywhere; its durability created today's waste problem.",
+    "text": "Plastic began as a substitute for scarce ivory.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one 'invisible' enabler in your business, like glass for science, whose failure would stop everything. Make sure it has a backup.",
+    "meaning": "Glass is amorphous: its atoms lack a crystal's regular pattern, which helps make it transparent. From windows to lenses, telescopes and optical fibre, it extended human sight to the very small and the very far.",
+    "text": "Glass is a solid with the disordered structure of a liquid.",
+    "type": "idea"
+   },
+   {
+    "apply": "Structure matters as much as ingredients. Check whether your team's setup, not its talent, is what limits its output.",
+    "meaning": "Graphite and diamond are both pure carbon; they differ only in how the atoms bond. Graphene, a single atomic layer of graphite, was isolated in 2004 using sticky tape and won the 2010 Nobel Prize in Physics.",
+    "text": "Pencil lead and diamond are the same element: carbon.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what proprietary process knowledge protects a company you follow, and how long a rival would need to replicate it.",
+    "meaning": "Chinese porcelain was so prized that European courts poured money into copying it. Meissen in Saxony finally made true hard-paste porcelain in the early 1700s. Material know-how can be a moat that lasts centuries.",
+    "text": "Porcelain was China's secret, and Europe spent fortunes cracking it.",
+    "type": "idea"
+   },
+   {
+    "apply": "In medtech analysis, track the materials behind a device: durability drives revision rates, reputation and margins.",
+    "meaning": "Miodownik looks at materials built for the body, such as implants that must survive years of wear without being rejected. Making things last inside living tissue is one of the field's hardest problems.",
+    "text": "Modern materials are increasingly designed to live inside us.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, pick one object on your desk and spend five minutes finding out what it is made of and why.",
+    "meaning": "Stone Age, Bronze Age, Iron Age: Miodownik argues materials shape culture as much as we shape them. Look closely at everyday stuff and you find centuries of hidden science and ingenuity.",
+    "text": "We name whole ages after materials for a reason.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1c3440",
+  "createdAt": 1797191583420,
+  "library": "finance",
+  "order": 543,
+  "shelf": "materials",
+  "source": "hourly",
+  "title": "Stuff Matters"
  }
 ]
