@@ -1953,5 +1953,90 @@
     "apply": "For a role you're filling or delegating, write the three traits it truly needs and judge candidates against them."
    }
   ]
+ },
+ {
+  "id": "inside-intel-2026121223",
+  "title": "Inside Intel",
+  "author": "Tim Jackson",
+  "color": "#14304a",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 528,
+  "source": "hourly",
+  "createdAt": 1797137574503,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Intel began as a memory company, not a processor company",
+    "meaning": "Robert Noyce and Gordon Moore founded Intel in 1968 to make semiconductor memory, with Andy Grove joining at the start. Early hits like the 1103 DRAM chip paid the bills long before the microprocessor mattered.",
+    "apply": "When you analyse a company, separate the product that built it from the one that sustains it today. Note which one the market is actually valuing."
+   },
+   {
+    "type": "idea",
+    "text": "The microprocessor started as a side job for a calculator client",
+    "meaning": "The 4004 of 1971 was built for the Japanese calculator maker Busicom. Intel bought back the rights, turning a custom contract into a general-purpose product that would define the company.",
+    "apply": "Look at one custom project or client request on your desk and ask whether it could become a repeatable product."
+   },
+   {
+    "type": "idea",
+    "text": "Operation Crush: win design slots, not spec-sheet battles",
+    "meaning": "In 1980 Intel's 8086 trailed Motorola's 68000 on paper. Intel mobilised its sales force to win customer design-ins with support, roadmaps and reassurance, and one of those wins became the IBM PC.",
+    "apply": "When your offer isn't the best on paper, list what else the buyer is really purchasing: support, reliability, a roadmap. Lead with that this week."
+   },
+   {
+    "type": "idea",
+    "text": "One IBM contract turned Intel's chip into an industry standard",
+    "meaning": "IBM picked the 8088 for its 1981 PC. As clones copied IBM's design, Intel's x86 architecture became the default, and software written for it locked the standard in for decades.",
+    "apply": "In equity research, ask whether a company's key win creates switching costs for others too. Standards that pull in third parties compound."
+   },
+   {
+    "type": "idea",
+    "text": "Exiting memory meant abandoning the business that defined Intel",
+    "meaning": "By the mid-1980s Japanese producers had crushed DRAM prices. Grove and Moore chose to leave memory and bet the company on microprocessors, a painful move that cut thousands of jobs but saved Intel.",
+    "apply": "Name one product line or habit you keep mainly for identity reasons. Ask what a new manager with no history would do with it."
+   },
+   {
+    "type": "idea",
+    "text": "Grove ran Intel on constructive confrontation",
+    "meaning": "Jackson portrays a culture where ideas were attacked hard in meetings, regardless of rank. It sharpened decisions, but the book also shows how it could tip into intimidation and fear.",
+    "apply": "In your next review, challenge the idea, not the person: ask for the data behind a claim before debating the conclusion."
+   },
+   {
+    "type": "idea",
+    "text": "Single-sourcing the 386 took back pricing power",
+    "meaning": "Earlier chips were licensed to second sources such as AMD to reassure buyers. With the 386, Intel kept production to itself, capturing far more of the margin and sparking years of legal fights with AMD.",
+    "apply": "When you study a supplier, check how many credible alternatives its customers have. Fewer second sources usually means stronger margins."
+   },
+   {
+    "type": "idea",
+    "text": "Intel fought rivals in court as hard as in the fab",
+    "meaning": "The book details long legal battles over licences and microcode, especially with AMD. Litigation became a competitive weapon that slowed clones and bought Intel time.",
+    "apply": "Read the legal proceedings section of a company's annual report this week. Note which suits protect the moat and which threaten it."
+   },
+   {
+    "type": "idea",
+    "text": "Intel Inside made a hidden component a consumer brand",
+    "meaning": "Launched in 1991, the Intel Inside programme paid PC makers to feature Intel's logo in their ads. Buyers began asking for a part they would never see, shifting power from PC brands toward Intel.",
+    "apply": "Think about whether your work is invisible to the end customer. Find one way to make its value visible to the people who ultimately decide."
+   },
+   {
+    "type": "idea",
+    "text": "The Pentium bug showed engineers' logic can fail customers",
+    "meaning": "In 1994 a flaw in the Pentium's division unit surfaced. Intel first argued it rarely mattered, faced a public backlash and IBM halting shipments, then offered replacements and took a $475 million charge.",
+    "apply": "If a problem surfaces in your work, judge it by how the customer feels, not just by how often it occurs. Respond early and generously."
+   },
+   {
+    "type": "idea",
+    "text": "Paranoia was a management system, not a mood",
+    "meaning": "Grove assumed competitors, customers and technology shifts could destroy Intel at any time. That constant vigilance drove fast decisions, heavy investment and relentless pressure on rivals.",
+    "apply": "Write down the one development that could hurt your business or portfolio most in two years. Schedule a check on its early signals."
+   },
+   {
+    "type": "idea",
+    "text": "Great companies are built by flawed, driven people",
+    "meaning": "Jackson's account is admiring but critical: Intel's success came from brilliance, luck and hard-nosed tactics together. Treating founders as flawless hides the real lessons and risks.",
+    "apply": "When reading a CEO profile or pitch, list both the strengths and the blind spots. Weigh the blind spots in your thesis."
+   }
+  ]
  }
 ]
