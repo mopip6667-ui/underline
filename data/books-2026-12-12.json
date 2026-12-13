@@ -1868,5 +1868,90 @@
     "apply": "Notice a role or ritual at work that persists after its purpose faded. Decide whether to keep it for meaning or retire it."
    }
   ]
+ },
+ {
+  "id": "principles-2026121222",
+  "title": "Principles",
+  "author": "Ray Dalio",
+  "color": "#3a2a0e",
+  "library": "business",
+  "shelf": "operators",
+  "order": 527,
+  "source": "hourly",
+  "createdAt": 1797133973042,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Principles are recipes for situations that keep coming back",
+    "meaning": "Dalio's core claim is that most problems are 'another one of those.' Writing down how you'll handle each type turns painful lessons into repeatable decisions instead of fresh guesses every time.",
+    "apply": "Pick one decision you make every month, such as screening a deal, and write a three-line rule for how you'll make it."
+   },
+   {
+    "type": "idea",
+    "text": "Reality doesn't care what you wish were true",
+    "meaning": "Dalio puts accurate understanding of reality at the base of every good outcome. Wishful thinking feels better in the moment, but decisions built on it fail, so look at how things actually work, not how they should.",
+    "apply": "Before your next forecast or model, list the one assumption you most want to be true and test it against hard data."
+   },
+   {
+    "type": "quote",
+    "text": "Pain + Reflection = Progress.",
+    "meaning": "Dalio's formula for growth: setbacks hurt, but if you stop and ask what caused them, each one teaches you something. Avoiding the pain, or skipping the reflection, keeps you making the same mistake.",
+    "apply": "After your next frustrating miss at work, spend ten minutes writing what happened, why, and what you'll do differently."
+   },
+   {
+    "type": "idea",
+    "text": "Five steps: goals, problems, diagnosis, design, doing",
+    "meaning": "Dalio's loop for getting what you want: set clear goals, spot the problems in the way, diagnose their root causes, design a plan around them, then execute. Most people jump straight from problem to action.",
+    "apply": "Take one stalled project and write a line for each of the five steps. Find the step you've been skipping."
+   },
+   {
+    "type": "idea",
+    "text": "Diagnose root causes, not just what went wrong",
+    "meaning": "A proximate cause is the action that failed; a root cause is the trait or habit behind it, like 'I don't check details.' Fixing the root stops a whole class of repeat failures.",
+    "apply": "For your last mistake, keep asking 'why' until you reach a pattern in yourself or the process, not just a one-off slip."
+   },
+   {
+    "type": "idea",
+    "text": "Your ego and blind spots are your two biggest barriers",
+    "meaning": "Dalio says ego makes us defend being right instead of finding what's true, and blind spots mean we literally can't see some things. Both are normal; the fix is to know they exist and lean on others who see differently.",
+    "apply": "Ask one colleague where they think your judgment is weakest, and just listen without defending yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Be radically open-minded about being wrong",
+    "meaning": "Dalio treats disagreement as a chance to learn rather than a fight to win. The goal is to reach the best answer, not to have it be yours, which means seriously asking 'what if I'm wrong?'",
+    "apply": "In your next debate, restate the other side's argument well enough that they agree before you reply."
+   },
+   {
+    "type": "idea",
+    "text": "A disastrous 1982 call taught him humility",
+    "meaning": "Dalio publicly predicted a depression in 1982; instead markets boomed, he lost nearly everything and had to let his staff go. He says the loss shifted him from 'I'm right' to 'how do I know I'm right?'",
+    "apply": "Before your next high-conviction call, write down what evidence would prove you wrong and check it a month later."
+   },
+   {
+    "type": "idea",
+    "text": "Weigh opinions by believability, not by rank",
+    "meaning": "Not every view deserves equal weight. Dalio gives more weight to people who have repeatedly succeeded at the thing in question and can explain their reasoning, regardless of title.",
+    "apply": "On your next big question, find two people with a strong track record on exactly that topic and ask how they'd decide."
+   },
+   {
+    "type": "idea",
+    "text": "Radical truth and radical transparency at work",
+    "meaning": "At Bridgewater, Dalio built a culture where people say what they really think and most meetings are recorded. The aim is to surface problems early instead of letting politics bury them.",
+    "apply": "In your next team review, ask everyone to name one problem they see that nobody has raised yet."
+   },
+   {
+    "type": "idea",
+    "text": "Run your organisation like a machine",
+    "meaning": "Dalio sees a company as a machine made of culture and people that produces outcomes. When results are bad, compare them with goals and ask whether the design or a person is at fault, then fix that part.",
+    "apply": "Sketch your team's workflow as a simple machine and mark the one part that most often causes bad outcomes."
+   },
+   {
+    "type": "idea",
+    "text": "Who you hire matters more than what you plan",
+    "meaning": "Dalio argues the right people with the right values and abilities make good designs work, while the wrong people break any plan. Match people to roles by what they're actually good at.",
+    "apply": "For a role you're filling or delegating, write the three traits it truly needs and judge candidates against them."
+   }
+  ]
  }
 ]
