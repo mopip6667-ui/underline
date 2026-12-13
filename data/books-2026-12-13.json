@@ -168,5 +168,90 @@
     "apply": "Stress-test one deal you are weighing: rerun the numbers with rents 15% lower and the interest rate two points higher."
    }
   ]
+ },
+ {
+  "id": "the-social-contract-2026121302",
+  "title": "The Social Contract",
+  "author": "Jean-Jacques Rousseau",
+  "color": "#3d1a24",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 531,
+  "source": "hourly",
+  "createdAt": 1797148397565,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Man is born free; and everywhere he is in chains.",
+    "meaning": "The famous opening line. Rousseau doesn't ask how chains arose but what could make political power legitimate. His answer is consent, not force, birth or tradition.",
+    "apply": "Pick one rule you enforce on your team and ask: would they agree to it if asked fresh? If not, explain it or drop it."
+   },
+   {
+    "type": "quote",
+    "text": "The strongest is never strong enough to be always the master, unless he transforms strength into right.",
+    "meaning": "Force can compel for a moment but cannot create a duty. Power only lasts when the people under it accept it as rightful.",
+    "apply": "Before leaning on your title to push a decision, spend five minutes making the case for it on its merits instead."
+   },
+   {
+    "type": "quote",
+    "text": "To renounce liberty is to renounce being a man.",
+    "meaning": "Rousseau rejects arguments that people can sell themselves or their children into slavery. A contract that takes everything and gives nothing in return is void.",
+    "apply": "Review one agreement you're party to. If one side bears all the risk and the other all the reward, renegotiate it."
+   },
+   {
+    "type": "idea",
+    "text": "The real puzzle: unite with others yet stay free",
+    "meaning": "The core problem is a form of association that protects everyone with the common force, while each person 'may still obey himself alone, and remain as free as before.'",
+    "apply": "When designing a process, check that it protects the group without stripping people of judgement. Leave room for discretion."
+   },
+   {
+    "type": "idea",
+    "text": "Everyone gives up everything, so no one gains an edge",
+    "meaning": "In the compact, each person hands all their rights to the community on equal terms. Because the conditions are the same for all, no one has an interest in making them heavy for others.",
+    "apply": "Apply any new policy to yourself first. Rules leaders exempt themselves from tend to grow burdensome for everyone else."
+   },
+   {
+    "type": "quote",
+    "text": "The mere impulse of appetite is slavery, while obedience to a law which we prescribe to ourselves is liberty.",
+    "meaning": "Civil life swaps instinct for justice and gives people 'moral liberty'. Freedom isn't doing whatever you want; it's living by rules you chose with reason.",
+    "apply": "Write down one personal rule (e.g. no trades on impulse) and follow it all week. Notice how it frees rather than limits you."
+   },
+   {
+    "type": "idea",
+    "text": "The general will isn't the will of all",
+    "meaning": "The will of all is a sum of private interests; the general will aims only at the common good. A majority vote can still be selfish if each voter thinks only of himself.",
+    "apply": "In your next team vote, ask people to answer 'what's best for the project?' rather than 'what do you prefer?'"
+   },
+   {
+    "type": "quote",
+    "text": "The general will is always in the right, but the judgment which guides it is not always enlightened.",
+    "meaning": "Good intentions don't guarantee good decisions. People want their own good but don't always see it, which is why Rousseau thinks a wise lawgiver and clear information matter.",
+    "apply": "Before a group decision, circulate the key facts in a one-page brief so the group's goodwill is matched by good information."
+   },
+   {
+    "type": "idea",
+    "text": "Sovereignty can't be handed off or represented",
+    "meaning": "Power may be delegated, but the will cannot. Rousseau argues laws not ratified by the people in person are not truly laws, a radical claim against representative government.",
+    "apply": "Identify a decision you delegated and then stopped following. Schedule a check-in so delegation doesn't become abdication."
+   },
+   {
+    "type": "quote",
+    "text": "The people of England regards itself as free; but it is grossly mistaken.",
+    "meaning": "Rousseau mocks a people free only on election day. Once deputies are chosen, he says, the citizens go back to private life and lose their voice.",
+    "apply": "Don't save all your input for the annual review. Give feedback to your manager or board this week, while it can still shape things."
+   },
+   {
+    "type": "idea",
+    "text": "When citizens pay instead of serve, the state decays",
+    "meaning": "Rousseau warns that when people would 'rather serve with their money than with their persons,' hiring troops and deputies, the republic is near its fall. Engagement can't be outsourced.",
+    "apply": "Pick one responsibility you've been paying someone else to think about, such as your portfolio, and spend an hour on it yourself."
+   },
+   {
+    "type": "quote",
+    "text": "If Sparta and Rome perished, what State can hope to endure forever?",
+    "meaning": "Every government tends to decay as the ruling body grows and usurps the sovereign. Rousseau's advice is to build for long life, not to dream of permanence.",
+    "apply": "When you underwrite a business, assume its moat erodes. Model a fade in returns rather than permanent excess profits."
+   }
+  ]
  }
 ]

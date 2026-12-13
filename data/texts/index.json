@@ -36,7 +36,8 @@
   "meno-2026121020": "meno.json",
   "on-peace-of-mind-2026121109": "peace-of-mind.json",
   "discourses-on-livy-2026121122": "discourses-on-livy.json",
-  "personal-memoirs-of-u-s-grant-2026121215": "personal-memoirs-of-u-s-grant.json"
+  "personal-memoirs-of-u-s-grant-2026121215": "personal-memoirs-of-u-s-grant.json",
+  "the-social-contract-2026121302": "social-contract.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -80,7 +81,8 @@
   "meno": "meno.json",
   "onpeaceofmind": "peace-of-mind.json",
   "discoursesonlivy": "discourses-on-livy.json",
-  "personalmemoirsofusgrant": "personal-memoirs-of-u-s-grant.json"
+  "personalmemoirsofusgrant": "personal-memoirs-of-u-s-grant.json",
+  "socialcontract": "social-contract.json"
  },
  "meta": {
   "apology.json": {
@@ -287,6 +289,11 @@
    "title": "Personal Memoirs of U. S. Grant",
    "author": "Ulysses S. Grant",
    "chapters": 75
+  },
+  "social-contract.json": {
+   "title": "The Social Contract",
+   "author": "Jean-Jacques Rousseau",
+   "chapters": 52
   }
  }
 }
