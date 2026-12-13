@@ -763,5 +763,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "Anabasis"
+ },
+ {
+  "id": "attention-span-2026121309",
+  "title": "Attention Span",
+  "author": "Gloria Mark",
+  "color": "#0f3a2a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 538,
+  "source": "hourly",
+  "createdAt": 1797173571449,
+  "cards": [
+   {
+    "apply": "Count how many times you switch windows in one hour today. That number is your baseline to improve on.",
+    "meaning": "Mark's lab timed how long people stay on one screen before switching. It fell from about two and a half minutes in 2004 to roughly 47 seconds in recent studies. Constant switching is now the default, not the exception.",
+    "text": "Our screen attention has shrunk to under a minute.",
+    "type": "idea"
+   },
+   {
+    "apply": "Batch similar small tasks, like replies or approvals, into one block instead of scattering them through the day.",
+    "meaning": "Shifting tasks forces the brain to reload goals and context, which Mark calls a switch cost. Each reload drains mental resources, adds errors and slows the work. A day of rapid switching feels busy but leaves you depleted.",
+    "text": "Every switch carries a hidden cost.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before stepping away from deep work, jot one line on what you'll do next so you can restart fast.",
+    "meaning": "In Mark's workplace studies, people took around 25 minutes on average to return to an interrupted task, often touching other work in between. The interruption itself is short; the detour it starts is long.",
+    "text": "Interrupted work takes a long time to resume.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice the next three times you reach for email unprompted. Ask what feeling you're escaping before you click.",
+    "meaning": "Mark found many switches are self-interruptions: no ping, just an urge to check email or news. Outside interruptions train us, and soon we break our own focus without any prompt at all.",
+    "text": "We interrupt ourselves almost as often as others do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule your hardest analysis for when you're freshest, and leave admin for when the tank runs low.",
+    "meaning": "Mark treats cognitive resources as limited. Hard focus burns through them, and once they're low, quality falls and we drift toward easy distractions. The aim is to manage the tank, not to deny it exists.",
+    "text": "Attention runs on a tank that empties and refills.",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a list of easy, low-stakes tasks to slot in when your focus is spent, instead of scrolling.",
+    "meaning": "She describes focused attention, rote attention on easy mindless tasks, and boredom or frustration. Rote work, like a simple game or sorting files, can be restful and calm. Expecting constant flow is unrealistic.",
+    "text": "Not all attention is deep focus, and that's fine.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one week, rate your focus each hour from 1 to 5. Then guard your best two hours for the hardest work.",
+    "meaning": "Mark's data show many office workers peak in focus around late morning and again mid-afternoon. Rhythms vary, and short sleep flattens the peaks. Knowing your own pattern lets you place work where it fits.",
+    "text": "Each of us has a daily attention rhythm.",
+    "type": "idea"
+   },
+   {
+    "apply": "Close your inbox for two set blocks tomorrow and check it only at the boundaries.",
+    "meaning": "When Mark's team cut people off from work email for days, heart-rate monitors showed less stress and people stayed on tasks longer. Constant inbox checking keeps us on alert even when nothing urgent arrives.",
+    "text": "Removing email cut stress in her experiments.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn off every non-essential phone notification today, keeping only calls and messages from key people.",
+    "meaning": "Mark argues feeds and notifications are designed to hold attention through endless scroll and variable rewards. Fighting them with willpower alone is a losing game; the environment is stacked against us.",
+    "text": "Apps are built to capture your attention.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 20 minutes this week on one long-form piece, like a full report, without skimming or switching.",
+    "meaning": "Mark notes average shot lengths in films and TV have fallen sharply over decades. She suggests a media diet of rapid cuts and short clips may condition us to expect quick shifts, though causation isn't proven.",
+    "text": "Fast cuts on screens may shape our patience.",
+    "type": "idea"
+   },
+   {
+    "apply": "Put a sticky note by your screen: 'Where will I be in 20 minutes?' Read it before opening social media.",
+    "meaning": "Mark recommends picturing where you'll be in twenty minutes if you open that feed now. Making the future concrete gives your deliberate self a voice against the pull of the moment.",
+    "text": "Use forethought before you open a distraction.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one deliberate ten-minute walk this afternoon between deep-work blocks, without your phone.",
+    "meaning": "Mark's goal isn't endless concentration but psychological balance: alternating hard focus, light tasks and real breaks, like a walk outside. Breaks taken on purpose refill attention so the next stretch of focus works.",
+    "text": "Aim for balance, not perfect focus.",
+    "type": "idea"
+   }
+  ]
  }
 ]
