@@ -1783,5 +1783,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-knight-in-history-2026121221",
+  "title": "The Knight in History",
+  "author": "Frances Gies",
+  "color": "#352040",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 526,
+  "source": "hourly",
+  "createdAt": 1797130375144,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A knight was a job before he was an ideal",
+    "meaning": "Gies starts with the mounted warrior of the early Middle Ages: a hired fighter serving a lord, valued for skill with horse and lance. The romance of chivalry came later, layered on top of a violent profession.",
+    "apply": "Strip one title in your field back to its function: write what the role actually does all day, ignoring its prestige."
+   },
+   {
+    "type": "idea",
+    "text": "Horse and armour made knighthood an expensive elite",
+    "meaning": "A warhorse, mail and weapons cost a fortune, so fighting on horseback was tied to land and lordship. Knights became a class partly because few could afford the kit.",
+    "apply": "Price the real cost of entry in a business you follow. High fixed costs often explain who dominates a market."
+   },
+   {
+    "type": "idea",
+    "text": "The Church tried to tame knightly violence",
+    "meaning": "Movements like the Peace of God and Truce of God, from the late tenth century, sought to protect clergy and peasants and limit fighting to certain days. It was an early attempt to put rules around armed men.",
+    "apply": "Notice where your team's competition has no rules. Propose one simple norm, like no surprise escalations, and see if it sticks."
+   },
+   {
+    "type": "idea",
+    "text": "The Crusades gave fighting a sacred purpose",
+    "meaning": "Calling knights to the Holy Land turned warfare into a religious duty. It redirected aggression outward and helped fuse the warrior's role with Christian ideals.",
+    "apply": "When motivating a team, link the hard task to a purpose people actually believe in, not just a target number."
+   },
+   {
+    "type": "idea",
+    "text": "Military orders made monks of warriors",
+    "meaning": "The Templars and Hospitallers took religious vows yet fought as soldiers. They became rich, disciplined institutions, and the Templars' wealth helped bring about their suppression in the early 1300s.",
+    "apply": "Look at an organisation whose success made it a target. Ask what visible wealth or power is drawing hostility to your own firm."
+   },
+   {
+    "type": "idea",
+    "text": "Tournaments were training, sport and business",
+    "meaning": "Early tournaments were chaotic mock battles where knights captured rivals and took their horses and armour for ransom. Skilled fighters could grow rich on the circuit.",
+    "apply": "Find your field's practice arena, such as pitch competitions or case studies, and treat it as real training with real stakes."
+   },
+   {
+    "type": "idea",
+    "text": "William Marshal rose on talent alone",
+    "meaning": "A younger son with no inheritance, Marshal won fame and fortune in tournaments, served several English kings, and ended as regent for the boy Henry III. Gies uses him as the model knight.",
+    "apply": "Write down the one skill that could carry your career the way jousting carried Marshal's, and spend an hour on it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Loyalty was a knight's real currency",
+    "meaning": "Marshal's reputation for keeping faith with his lords, even through bitter royal quarrels, was what made him trusted and powerful. Service and fidelity bound the feudal world together.",
+    "apply": "Keep one promise this week that costs you something. Trust built in hard moments compounds far more than easy ones."
+   },
+   {
+    "type": "idea",
+    "text": "Romance literature invented the chivalric ideal",
+    "meaning": "Poets such as Chrétien de Troyes wrote of Arthur's knights, courtly love and quests. These stories taught warriors courtesy and refinement that real battlefields rarely showed.",
+    "apply": "Ask which stories your industry tells about itself. Separate the flattering myth from how people actually behave."
+   },
+   {
+    "type": "idea",
+    "text": "Common infantry humbled the armoured horseman",
+    "meaning": "At Courtrai in 1302 Flemish townsmen beat French knights, and at Crécy in 1346 English archers cut them down. Disciplined foot soldiers and missiles eroded the knight's battlefield edge.",
+    "apply": "List the cheap, disciplined rival that could beat your expensive advantage. Incumbents often lose to unglamorous competitors."
+   },
+   {
+    "type": "idea",
+    "text": "Du Guesclin won by refusing pitched battle",
+    "meaning": "Bertrand du Guesclin, a Breton knight who became Constable of France, wore down the English with raids, sieges and avoidance of big set-piece fights. Practical tactics beat chivalric display.",
+    "apply": "When a stronger rival wants a head-on fight, look for the indirect route: a niche, a delay or a flank they ignore."
+   },
+   {
+    "type": "idea",
+    "text": "Knighthood outlived its military purpose",
+    "meaning": "As armies changed, knighthood became an honour and a social rank, marked by dubbing ceremonies and orders like the Garter. The ideal of the gentleman survived long after the armoured cavalryman.",
+    "apply": "Notice a role or ritual at work that persists after its purpose faded. Decide whether to keep it for meaning or retire it."
+   }
+  ]
  }
 ]
