@@ -678,5 +678,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "anabasis-2026121308",
+  "author": "Xenophon",
+  "cards": [
+   {
+    "apply": "Before committing to a deal or project, ask what the sponsor's real objective is. Write it down and check it against what you've been told.",
+    "meaning": "Cyrus the Younger hired Greek mercenaries in 401 BC, hiding that his real target was his brother, King Artaxerxes II. The men learned the truth only deep inside Persia, when turning back was hard.",
+    "text": "Ten thousand Greeks marched east for a prince's hidden ambition",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the key-person risk in an investment or team you rely on. Ask: if this one person left tomorrow, what survives?",
+    "meaning": "At Cunaxa the Greeks routed the enemy in front of them, but Cyrus charged at his brother and was killed. Their victory on the field was erased in a moment, because the whole venture rested on one man.",
+    "text": "Winning the battle meant nothing once the leader fell",
+    "type": "idea"
+   },
+   {
+    "apply": "When a counterparty's offer seems too convenient, ask what it costs them if they break it. Insist on terms with real enforcement.",
+    "meaning": "The Persian satrap Tissaphernes invited the Greek commanders to talks under a truce, then seized them; they were later executed. Xenophon shows how desperation makes people accept promises they should test.",
+    "text": "Trusting a smiling enemy cost the Greeks their generals",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next stalled meeting, be the person who names the problem and proposes a first step. Initiative is often the only credential needed.",
+    "meaning": "Xenophon, a young Athenian with no command, could not sleep after the generals were taken. He reasoned that waiting meant death, rallied the officers, and was elected to lead. Leadership went to the one who spoke up first.",
+    "text": "A leaderless army found its leader in a sleepless night",
+    "type": "idea"
+   },
+   {
+    "apply": "List three commitments, tools or reports that slow your team down. Drop one of them this week.",
+    "meaning": "Xenophon urged the army to burn its wagons, tents and excess baggage so it could move fast and fight where it chose. Shedding comforts turned a slow column into a force that could outpace pursuit.",
+    "text": "Burn the wagons: travel light to survive",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a hard push, remind your team of a specific past win that resembles today's challenge. Evidence of capability beats a pep talk.",
+    "meaning": "Xenophon argued that the side with stronger spirit usually wins, not the side with more men. His speeches reminded soldiers of what they had already done and what they could still do.",
+    "text": "Morale is a weapon: speak to men's courage, not their fear",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one process your team runs 'because we always have.' Ask whether today's conditions still justify it.",
+    "meaning": "Harassed by slingers and cavalry, the Greeks formed their own slingers and a small horse unit, and used a hollow square with flexible companies to pass through narrow ground. They changed tactics as the terrain changed.",
+    "text": "Adapt your formation to the ground, not to habit",
+    "type": "idea"
+   },
+   {
+    "apply": "Before entering a tough negotiation, decide in advance your walk-away point and the 'high ground' that strengthens your position.",
+    "meaning": "In the mountains of the Carduchians and later Armenia, the Greeks faced hostile tribes, snow and hunger. Xenophon describes scouting ahead, seizing heights first, and choosing when to bargain and when to force a path.",
+    "text": "Every mountain pass was a negotiation or a fight",
+    "type": "idea"
+   },
+   {
+    "apply": "Give your long project a clear, visible milestone your team can see coming. Celebrate it out loud when you reach it.",
+    "meaning": "On reaching Mount Theches, the vanguard shouted 'Thalatta! Thalatta!' at the sight of the Black Sea. The cry spread back through the column; soldiers wept and embraced. Months of struggle became worth it in a single view.",
+    "text": "\"The sea! The sea!\" — the reward for endurance",
+    "type": "idea"
+   },
+   {
+    "apply": "Explain the reasoning behind one recent decision to the people it affects. Transparency builds the trust that authority alone cannot.",
+    "meaning": "The army ran itself much like a Greek assembly, voting on plans and even putting generals on trial. Xenophon had to defend his conduct publicly and answered charges with open accounts of his decisions.",
+    "text": "Elected leaders must keep earning consent",
+    "type": "idea"
+   },
+   {
+    "apply": "After a big win, hold a quick reset on goals and roles before small resentments grow into factions.",
+    "meaning": "Back among Greek cities on the Black Sea coast, the army split into factions, argued over pay and plunder, and was nearly torn apart. The hardest part of leadership came after the visible threat was gone.",
+    "text": "Survival makes allies quarrel once danger passes",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for an assumption in your industry everyone treats as fixed. Ask what small test would show whether it still holds.",
+    "meaning": "A band of mercenaries had crossed the Persian Empire and come home. Later writers saw the march as proof the empire could be penetrated, an idea Alexander's campaigns would make real decades later.",
+    "text": "Xenophon's march revealed Persia's weakness to the Greeks",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2a14",
+  "createdAt": 1797169995999,
+  "library": "mind",
+  "order": 537,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Anabasis"
  }
 ]
