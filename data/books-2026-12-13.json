@@ -593,5 +593,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "Genius"
+ },
+ {
+  "id": "crashed-2026121307",
+  "title": "Crashed",
+  "author": "Adam Tooze",
+  "color": "#1a2a44",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 536,
+  "source": "hourly",
+  "createdAt": 1797166392059,
+  "cards": [
+   {
+    "apply": "When you assess a holding's risk this week, map who funds it and who owns its paper, not just where it operates.",
+    "meaning": "Tooze argues the crash was born in a tightly linked US–European banking system. European banks bought huge amounts of US mortgage securities, so the damage crossed the Atlantic instantly. Seeing it as purely 'subprime America' misses where the risk actually sat.",
+    "text": "2008 was a North Atlantic crisis, not just an American one",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one bank or lender you follow and pull its funding mix: deposits versus wholesale and short-term borrowing.",
+    "meaning": "Economists worried about China's savings and America's deficits, the 'net' imbalances. Tooze shows the real danger was gross flows: banks borrowing and lending trillions across borders through their balance sheets, which current-account numbers barely show.",
+    "text": "Watch gross bank flows, not trade balances",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for currency mismatches in a company you cover: revenue in one currency, debt due in another.",
+    "meaning": "Banks in Europe had financed long-term dollar assets with short-term dollar borrowing from money markets. When those markets froze in 2007–08 they faced a desperate dollar shortage that their own central banks could not print away.",
+    "text": "European banks ran out of dollars overnight",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the latest Fed swap-line usage data and note when it spikes; it is a clean stress gauge for global dollar funding.",
+    "meaning": "Through dollar swap lines with the ECB, Bank of England, Swiss National Bank and others, the Federal Reserve lent hundreds of billions of dollars to foreign central banks. That backstop, Tooze argues, is what kept the global system from collapsing.",
+    "text": "The Fed quietly became the world's lender of last resort",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a problem hits your team, ship a fast, credible fix first and refine it later rather than debating the perfect plan.",
+    "meaning": "The US response was messy and unpopular, from TARP to bank recapitalisations to the 2009 stress tests. But forcing capital into banks quickly and publishing the results restored confidence faster than Europe's slower, piecemeal approach.",
+    "text": "Speed and scale beat elegance in a bank rescue",
+    "type": "idea"
+   },
+   {
+    "apply": "For any commodity or industrial name you track, check how much of its demand still depends on Chinese construction.",
+    "meaning": "In late 2008 Beijing launched a roughly 4 trillion yuan stimulus, and its banks lent heavily into infrastructure and property. That spending pulled in commodities and machinery from around the world, though it also left China with a large debt overhang.",
+    "text": "China's giant stimulus propped up the global recovery",
+    "type": "idea"
+   },
+   {
+    "apply": "When a headline blames one borrower's recklessness, ask which lenders are exposed and who gains from the official story.",
+    "meaning": "Greece was framed as a morality tale about fiscal profligacy. Tooze argues the deeper problem was banks: French and German lenders were heavily exposed, and early rescue packages largely shielded them while pushing the pain onto Greek taxpayers.",
+    "text": "The eurozone crisis was a banking crisis in disguise",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one forecast you rely on: what happens to it if fiscal policy tightens while the economy is still weak?",
+    "meaning": "Just as economies were stabilising, governments on both sides of the Atlantic pivoted to cutting deficits. Tooze sees this as a costly mistake that slowed growth, especially in Europe, and deepened unemployment for years.",
+    "text": "Turning to austerity in 2010 stalled the recovery",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where a credible commitment, rather than more resources, could settle a standoff you are in, and make it explicit.",
+    "meaning": "Mario Draghi said this in London in July 2012, and Tooze treats it as the turning point of the euro crisis. A credible promise of unlimited backing calmed bond markets with almost no money actually spent.",
+    "text": "\"…the ECB is ready to do whatever it takes to preserve the euro.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "When you defend a decision to clients or colleagues, explain who bears the cost, not just why it was technically right.",
+    "meaning": "Central bankers and finance ministers made enormous decisions with little democratic debate. Tooze links the sense that banks were rescued while ordinary people paid to the backlash that followed, from the Tea Party to Brexit and Trump.",
+    "text": "Crisis fighting by technocrats carried a political cost",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a 'Fed tightening' scenario to any emerging-market position you hold and size it so you can survive that shock.",
+    "meaning": "Cheap dollars after 2008 flooded into emerging economies, and the mere hint of tapering bond purchases in 2013 sent their currencies and bonds tumbling. Tooze shows how much the rest of the world depends on decisions made in Washington.",
+    "text": "Fed policy ripples straight into emerging markets",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one fragility your firm 'survived' but never fixed, and propose one concrete step to reduce it.",
+    "meaning": "Tooze's conclusion is uneasy: the response prevented a depression and reinforced the dollar's central role, but left the same interconnected, dollar-dependent banking system in place, along with the political anger it produced.",
+    "text": "The rescue saved the system but did not fix it",
+    "type": "idea"
+   }
+  ]
  }
 ]
