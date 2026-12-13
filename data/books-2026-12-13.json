@@ -83,5 +83,90 @@
     "apply": "Stress-test one holding or your own budget for a sudden 30% drop in revenue and see what breaks first."
    }
   ]
+ },
+ {
+  "id": "rich-dad-poor-dad-2026121301",
+  "title": "Rich Dad Poor Dad",
+  "author": "Robert T. Kiyosaki",
+  "color": "#2a3d1c",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 530,
+  "source": "hourly",
+  "createdAt": 1797144771722,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Two fathers, two money scripts: security versus ownership.",
+    "meaning": "Kiyosaki contrasts his educated, salaried father with a friend's entrepreneur father who built businesses and property. Critics doubt the 'rich dad' was one real person, so read it as a parable about money habits rather than a memoir.",
+    "apply": "Write down the money rules you absorbed growing up, then mark which ones you still follow without ever testing them."
+   },
+   {
+    "type": "idea",
+    "text": "The rich don't work for money; they make money work.",
+    "meaning": "The first lesson says wages tie your income to your hours, while owners let capital and systems earn for them. Kiyosaki frames fear and greed as the forces that keep people chasing the next paycheck.",
+    "apply": "Calculate what share of your income this year came from assets rather than hours worked, and set a target for next year."
+   },
+   {
+    "type": "idea",
+    "text": "An asset feeds your pocket; a liability drains it.",
+    "meaning": "Kiyosaki's simplest rule redefines an asset by cash flow, not by what an accountant lists. It is a blunt filter that pushes you to ask what each thing you own actually pays or costs you each month.",
+    "apply": "Sort your holdings into cash-in and cash-out columns this week, using real monthly figures rather than estimated values."
+   },
+   {
+    "type": "idea",
+    "text": "Your home is not an asset, in his cash-flow sense.",
+    "meaning": "Because a primary residence costs mortgage, tax and upkeep each month, Kiyosaki counts it as a liability. Many advisers disagree since homes can build equity, but his point is that a house you live in does not pay you.",
+    "apply": "Before upsizing your home, model how the extra monthly cost would compound if it went into an income property instead."
+   },
+   {
+    "type": "idea",
+    "text": "Financial literacy starts with reading the income statement.",
+    "meaning": "Kiyosaki argues schools never teach how income, expenses, assets and liabilities connect. Following where cash moves each month shows whether you are building wealth or just funding a lifestyle.",
+    "apply": "Build a one-page personal income statement and balance sheet this weekend and update it monthly."
+   },
+   {
+    "type": "idea",
+    "text": "Mind your own business: build your asset column.",
+    "meaning": "He separates your profession from your business. Your job pays the bills, but your 'business' is the asset column you keep and grow, such as rental property, stocks or a company.",
+    "apply": "Pick one asset you will add to or improve every month, and automate the first contribution today."
+   },
+   {
+    "type": "idea",
+    "text": "Taxes and corporations favour those who own.",
+    "meaning": "Kiyosaki claims business owners can pay expenses before tax while employees are taxed first. The rules vary by country and his examples are simplified, so treat this as a prompt to learn the law, not as tax advice.",
+    "apply": "Book an hour with a tax professional to learn which structures legitimately apply to your side income or property."
+   },
+   {
+    "type": "idea",
+    "text": "The rich invent money by spotting deals others miss.",
+    "meaning": "Kiyosaki tells of buying distressed houses cheaply during a downturn and reselling them. His claim is that knowledge and nerve create opportunities that capital alone cannot see.",
+    "apply": "Track foreclosure or distressed listings in one local market for a month to learn what a genuine bargain looks like."
+   },
+   {
+    "type": "idea",
+    "text": "Work to learn, not just to earn.",
+    "meaning": "He urges young people to take jobs that teach sales, management and communication, even at lower pay. Broad skills make someone harder to replace and better at running a business.",
+    "apply": "Volunteer for one task outside your role this week that builds selling, negotiating or presenting skills."
+   },
+   {
+    "type": "idea",
+    "text": "Fear of losing money keeps people poor.",
+    "meaning": "Kiyosaki says failure is part of how investors learn, and that avoiding all risk guarantees standing still. The sensible reading is to take small, understood risks rather than reckless ones.",
+    "apply": "Write a pre-mortem for your next investment listing three ways it could fail and the most you are willing to lose."
+   },
+   {
+    "type": "idea",
+    "text": "Pay yourself first, then the bills.",
+    "meaning": "He advises moving money to savings and investments before paying expenses, letting the pressure of bills push you to earn more. Note the risk: falling behind on debts can be costly.",
+    "apply": "Set an automatic transfer to your investment account on payday, sized so essential bills are still covered."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage works both ways in real estate.",
+    "meaning": "The book celebrates using borrowed money to control property. Its critics point out that leverage that multiplies gains also multiplies losses, as many investors learned in 2008.",
+    "apply": "Stress-test one deal you are weighing: rerun the numbers with rents 15% lower and the interest rate two points higher."
+   }
+  ]
  }
 ]
