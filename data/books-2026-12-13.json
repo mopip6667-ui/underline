@@ -1534,5 +1534,90 @@
     "apply": "Try Seneca's nightly review: each evening, ask what you did well, what went wrong and what you'll change."
    }
   ]
+ },
+ {
+  "id": "jack-straight-from-the-gut-2026121318",
+  "title": "Jack: Straight from the Gut",
+  "author": "Jack Welch",
+  "color": "#1f2e4a",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 547,
+  "source": "hourly",
+  "createdAt": 1797205998888,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Confidence is built at home, long before the boardroom.",
+    "meaning": "Welch credits his mother, who treated his childhood stutter as a sign his mind ran faster than his tongue. Her blunt encouragement gave him the self-belief he later tried to build in every manager he promoted.",
+    "apply": "This week, tell one junior colleague specifically what they do well. Confidence you give away compounds."
+   },
+   {
+    "type": "idea",
+    "text": "Small-company speed beats big-company bureaucracy.",
+    "meaning": "Starting in GE's young plastics business, Welch nearly quit over a token raise and red tape. He loved the scrappy, entrepreneurial feel of a small unit and spent his career trying to make a giant behave like one.",
+    "apply": "Find one approval step in your workflow that adds delay but no judgment, and propose cutting it."
+   },
+   {
+    "type": "idea",
+    "text": "Be number one or two in your market, or get out.",
+    "meaning": "Early as CEO, Welch demanded every GE business lead or be second in its industry. Those that couldn't were to be fixed, sold or closed, which reshaped GE's portfolio and led to many divestitures.",
+    "apply": "Rank the holdings or projects you cover by market position. Ask what you'd do with the laggards if starting fresh today."
+   },
+   {
+    "type": "idea",
+    "text": "Face reality as it is, not as you wish it were.",
+    "meaning": "Welch argues that the worst management sin is denial: protecting businesses, people or plans long after the facts have turned. Restructuring hurt and earned him the nickname Neutron Jack, but he believed waiting would hurt more.",
+    "apply": "Write down one assumption in your current model or plan you haven't re-tested in a year, and test it."
+   },
+   {
+    "type": "idea",
+    "text": "Candor is the rarest and most useful management habit.",
+    "meaning": "Welch saw politeness and evasion everywhere at GE, which let weak plans survive and slowed decisions. He pushed for blunt, open debate so problems surfaced early, when they were still cheap to fix.",
+    "apply": "In your next review, state your real view of the weakest assumption out loud, kindly but plainly."
+   },
+   {
+    "type": "idea",
+    "text": "Differentiate: reward the top, coach the middle, act on the bottom.",
+    "meaning": "Welch's 'vitality curve' sorted staff roughly into a top 20%, a vital middle 70% and a bottom 10%. He argued that treating everyone the same was the true unkindness, though the system drew heavy criticism.",
+    "apply": "List your team or peers and be honest about who most drives results. Invest your scarce time accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Delivering numbers without living the values isn't enough.",
+    "meaning": "Welch said the hardest call was the manager who hit targets but bullied people or hoarded information. He concluded such people had to go, because keeping them told everyone the values were optional.",
+    "apply": "Notice one result you're proud of this week, then ask honestly how you got it, not just whether you did."
+   },
+   {
+    "type": "idea",
+    "text": "Tear down walls between departments, layers and outsiders.",
+    "meaning": "His 'boundaryless' idea meant ideas should flow freely across divisions, ranks and even from other companies. GE copied practices from firms like Toyota and Walmart and celebrated borrowing good ideas.",
+    "apply": "Borrow one practice from another team or company this week and adapt it to your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Let the people closest to the work fix it.",
+    "meaning": "In Work-Out sessions, employees raised problems directly to bosses, who had to decide many on the spot. It cut needless reports, approvals and meetings and gave frontline workers a real voice.",
+    "apply": "Ask the person who does a task daily what one change would save them time, then act on it fast."
+   },
+   {
+    "type": "idea",
+    "text": "Bet the company on a quality method, then demand proof.",
+    "meaning": "Welch embraced Six Sigma in the mid-1990s, training huge numbers of staff to cut defects with data. He made it a requirement for promotion, insisting gains show up for customers, not just in internal charts.",
+    "apply": "Pick one recurring error in your process, count how often it happens, and track it for a month."
+   },
+   {
+    "type": "idea",
+    "text": "Big deals bring big mistakes; own them openly.",
+    "meaning": "Welch discusses painful errors, including the Kidder Peabody acquisition and the Honeywell merger blocked by European regulators. He presents them as lessons in culture fit and in underestimating risk.",
+    "apply": "Before your next major decision, write down how it could fail and what signal would tell you early."
+   },
+   {
+    "type": "idea",
+    "text": "Picking and growing leaders is the CEO's real job.",
+    "meaning": "Welch spent heavily on GE's Crotonville training centre and ran a long, deliberate process to choose his successor. He believed a company's strength rests on the depth of people ready to lead it.",
+    "apply": "Identify who could do your job if you were promoted tomorrow, and teach them one part of it this week."
+   }
+  ]
  }
 ]
