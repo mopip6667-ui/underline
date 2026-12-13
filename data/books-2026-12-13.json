@@ -933,5 +933,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "The Winner's Curse"
+ },
+ {
+  "id": "competing-for-the-future-2026121311",
+  "author": "Gary Hamel & C. K. Prahalad",
+  "cards": [
+   {
+    "apply": "List your team's last three big initiatives. Mark each as 'catching up' or 'creating the future' and note the balance.",
+    "meaning": "Hamel and Prahalad argue that downsizing and process reengineering fix yesterday's problems. They can make a firm leaner, but a company that only shrinks its way to profit is not building the markets of tomorrow.",
+    "text": "Restructuring and reengineering only catch you up",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one market that could exist in your field in ten years, and who is quietly positioning for it now.",
+    "meaning": "Today's share fight happens in a defined industry. The bigger prize is shaping industries that don't exist yet, where the winner sets the standards and rules before rivals show up.",
+    "text": "Compete for the future, not just market share",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one hour this week only for thinking about where your industry is heading in five years.",
+    "meaning": "The authors' '40/30/20' estimate: about 40% of executive time looks outward, 30% of that looks 3+ years ahead, and only 20% of that builds a shared view of the future. That leaves under 3% for the question that matters most.",
+    "text": "Senior leaders spend almost no time on the future",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one trend outside your industry and write down how it could change what your customers value.",
+    "meaning": "Foresight is not predicting a single outcome. It is a deep understanding of trends in technology, demographics and lifestyles that lets a firm imagine new benefits customers will want before they ask.",
+    "text": "Industry foresight beats forecasting",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-line goal for your team that is clearly out of reach with today's resources, then list what it would force you to learn.",
+    "meaning": "Companies like Komatsu ('Encircle Caterpillar') set goals that looked absurd given their size. The stretch between ambition and resources is what forces creativity and focus across the organisation.",
+    "text": "Strategic intent: an ambition far beyond today's resources",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one resource your team underuses, such as data, a relationship or a skill, and give it a new job this week.",
+    "meaning": "Big ambitions are reached not by outspending rivals but by getting more from fewer resources: concentrating them, accumulating know-how, combining skills, conserving and recovering investment fast.",
+    "text": "Stretch, then leverage what you have",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of a company you follow: what capability sits under all its products, and could a rival copy it in three years?",
+    "meaning": "A core competence is a bundle of skills and technologies, like Honda's engines or Sony's miniaturisation, that feeds many products. Products come and go; competencies compound across them.",
+    "text": "Core competencies, not products, are the real asset",
+    "type": "idea"
+   },
+   {
+    "apply": "Run your own top skill through the three tests. If it fails one, decide what would make it pass.",
+    "meaning": "A true competence makes a big contribution to customer value, is hard for competitors to imitate, and opens doors to new markets. Skills that fail these tests are just things a company does well.",
+    "text": "The three tests of a core competence",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair up with a colleague from another team and list one product neither of you could build alone.",
+    "meaning": "Seeing a company as a set of business units hides opportunities that fall between them. Viewed as competencies, 'white spaces' appear where skills from different units can combine into new businesses.",
+    "text": "Think of the firm as a portfolio of competencies",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch a one-page map: the benefit you want to offer in five years and the two skills you must build to get there.",
+    "meaning": "It is a high-level map of the benefits the firm will offer in ten years, the competencies needed to deliver them, and how the customer interface must change. It guides which skills to build now.",
+    "text": "Strategic architecture: a blueprint for getting there",
+    "type": "idea"
+   },
+   {
+    "apply": "Design one cheap experiment that would test a new idea with real customers within two weeks.",
+    "meaning": "When the market doesn't exist yet, research can't tell you what people want. The answer is many low-cost, fast probes into the market, each one teaching something that sharpens the next attempt.",
+    "text": "Expeditionary marketing: fail small, learn fast",
+    "type": "idea"
+   },
+   {
+    "apply": "For one long-term bet you believe in, set a small quarterly milestone so it keeps moving despite short-term pressure.",
+    "meaning": "New industries often take a decade or more to emerge. Winners commit to building competencies early and keep going through false starts, rather than chasing whatever pays off this quarter.",
+    "text": "Getting to the future first takes patience and persistence",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b1b45",
+  "createdAt": 1797180770675,
+  "library": "business",
+  "order": 540,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Competing for the Future"
  }
 ]
