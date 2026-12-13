@@ -1364,5 +1364,90 @@
     "apply": "Before your next decision meeting, have each person email their view and reasoning to you privately first."
    }
   ]
+ },
+ {
+  "id": "what-is-life-2026121316",
+  "title": "What Is Life?",
+  "author": "Erwin Schrödinger",
+  "color": "#14403a",
+  "library": "science",
+  "shelf": "life",
+  "order": 545,
+  "source": "hourly",
+  "createdAt": 1797198763460,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A physicist asks what life looks like from the outside",
+    "meaning": "In 1943 lectures in Dublin, Schrödinger asked how physics and chemistry could explain what happens inside a living cell. He admitted he was an outsider to biology, but argued the question was too important to leave to one field.",
+    "apply": "Pick one problem at work owned by another team and spend an hour studying it as an outsider. Note one assumption they take for granted."
+   },
+   {
+    "type": "idea",
+    "text": "Atoms are tiny so that order can emerge from chaos",
+    "meaning": "Physical laws are statistical: they hold only because huge numbers of atoms average out their random motion. An organism must be large compared with an atom, or its workings would be swamped by noise.",
+    "apply": "Before trusting a metric, check the sample size behind it. Treat any conclusion drawn from a handful of data points as noise until proven otherwise."
+   },
+   {
+    "type": "idea",
+    "text": "Yet heredity runs on astonishingly few atoms",
+    "meaning": "Estimates of gene size suggested a gene holds perhaps only a few million atoms, far too few for statistical averaging. Still, traits pass faithfully across generations, which classical physics struggled to explain.",
+    "apply": "Find a small team or process in your company that has outsized impact. Ask what keeps its output so consistent despite its small scale."
+   },
+   {
+    "type": "idea",
+    "text": "Mutations are quantum jumps, not gradual drifts",
+    "meaning": "Schrödinger tied de Vries's sudden mutations to quantum theory: a gene shifts between stable molecular configurations in discrete jumps. Small, continuous variation is not what natural selection mainly builds on here.",
+    "apply": "When analysing a company, separate gradual trend changes from step changes such as a new product or regulation. Model the step changes explicitly."
+   },
+   {
+    "type": "idea",
+    "text": "Gene stability comes from energy barriers, like a molecule",
+    "meaning": "Drawing on the Delbrück model, he argued genes are stable because shifting their configuration requires a large energy jump. Thermal jostling rarely supplies it, so a gene can last for centuries of generations.",
+    "apply": "List the switching costs that protect one business you follow. Ask how large a shock would be needed to knock customers out of their current habits."
+   },
+   {
+    "type": "idea",
+    "text": "The gene is probably an aperiodic crystal",
+    "meaning": "A regular crystal repeats one pattern and carries little information. Schrödinger proposed the gene is an aperiodic solid, a structure without repetition, able to store a vast amount of detail. DNA later fit this picture.",
+    "apply": "Review a report you rely on and ask where its real information sits. Strip out repeated boilerplate so the unique details stand out."
+   },
+   {
+    "type": "idea",
+    "text": "Chromosomes hold a code-script for the whole organism",
+    "meaning": "He described chromosomes as containing a miniature code that specifies the organism's full development. Watson and Crick both said the book influenced them, and the code idea became central to molecular biology.",
+    "apply": "Write down the 'code-script' of your role: the few rules that generate most of your decisions. Share it with a new colleague."
+   },
+   {
+    "type": "idea",
+    "text": "A small set of symbols can encode endless variety",
+    "meaning": "He compared the code to Morse code: with only a few signs arranged in groups, the number of possible messages grows enormously. A tiny molecule could therefore specify a highly complex living body.",
+    "apply": "Notice how a small set of reusable templates could cover most of your recurring documents. Build one this week."
+   },
+   {
+    "type": "idea",
+    "text": "Living things resist the slide toward equilibrium",
+    "meaning": "Left alone, physical systems decay to a uniform, dead state of maximum entropy. Organisms delay this by constantly eating, drinking and breathing. Being alive means actively staying away from that equilibrium.",
+    "apply": "Identify one asset or relationship at work that decays without upkeep. Schedule regular, small maintenance rather than waiting for a crisis."
+   },
+   {
+    "type": "quote",
+    "text": "What an organism feeds upon is negative entropy.",
+    "meaning": "Schrödinger's point is that food matters less for its energy than for its order. Life imports orderliness from its surroundings and exports disorder. Physicists later noted 'free energy' is the more precise term, as he himself admitted.",
+    "apply": "Look at where your best ideas come from. Feed your week with high-order inputs: primary sources, expert talks, well-built data."
+   },
+   {
+    "type": "idea",
+    "text": "Life makes order from order, not order from disorder",
+    "meaning": "Physics usually finds order emerging statistically from atomic chaos. Living matter instead runs on a tiny, highly ordered structure that directs the rest. He called this the 'order-from-order' principle.",
+    "apply": "When things run well, find the small ordered core behind it: a checklist, a leader, a ritual. Protect it from being diluted."
+   },
+   {
+    "type": "idea",
+    "text": "Biology may need new physics, not a break from physics",
+    "meaning": "He suggested life might obey physical laws not yet discovered, while insisting nothing in it contradicts physics. The book helped draw physicists into biology, shaping the molecular revolution that followed.",
+    "apply": "When a model fails to explain a market, resist calling it irrational. Ask which variable your framework hasn't captured yet."
+   }
+  ]
  }
 ]
