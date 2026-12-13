@@ -1279,5 +1279,90 @@
   "shelf": "materials",
   "source": "hourly",
   "title": "Stuff Matters"
+ },
+ {
+  "id": "how-to-decide-2026121315",
+  "title": "How to Decide",
+  "author": "Annie Duke",
+  "color": "#1f2d52",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 544,
+  "source": "hourly",
+  "createdAt": 1797195162087,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A good outcome doesn't prove a good decision.",
+    "meaning": "Duke calls judging a choice by how it turned out \"resulting.\" Luck sits between every decision and its outcome, so a win can hide a sloppy process and a loss can punish a sound one. Learning requires separating the two.",
+    "apply": "Pick one recent win and one loss at work. For each, ask: given what I knew then, was the decision itself sound?"
+   },
+   {
+    "type": "idea",
+    "text": "Hindsight rewrites what you knew before you decided.",
+    "meaning": "Once you know the outcome, it feels obvious, and your memory quietly edits what you believed beforehand. Duke calls this memory creep. It makes you overconfident about the past and blind to the real lessons.",
+    "apply": "Before your next big call, write down what you know, what you expect and why. Reread it when the result arrives."
+   },
+   {
+    "type": "idea",
+    "text": "Map the futures, not just the one you hope for.",
+    "meaning": "Duke asks you to list the plausible outcomes of each option, then weigh how much you'd like or dislike each one. Laying out the range of futures shows the trade-offs that a single best-case story hides.",
+    "apply": "For a pending deal or hire, sketch 3–5 realistic outcomes on one page, each with a rough payoff, good or bad."
+   },
+   {
+    "type": "idea",
+    "text": "Put a probability on it, even a rough one.",
+    "meaning": "You can't know the future, but you know more than nothing. An educated guess at how likely each outcome is beats leaving it implicit, and it forces you to confront what you actually believe.",
+    "apply": "Next time you say 'probably,' replace it with a number. Ask yourself: what would make me raise or lower it?"
+   },
+   {
+    "type": "idea",
+    "text": "Words like 'likely' mean wildly different things to different people.",
+    "meaning": "Surveys show people read terms such as 'probably' or 'real possibility' as anything from coin-flip odds to near certainty. Duke urges stating percentages so a team actually agrees on what it believes.",
+    "apply": "In your next forecast or investment memo, swap vague words for a percentage and see whether colleagues agree."
+   },
+   {
+    "type": "idea",
+    "text": "Use a range, then test it with the shock question.",
+    "meaning": "Give a lower and upper bound you'd be surprised to fall outside. Then ask: if I learned the true answer, would I be shocked if it were outside this range? If not, widen it. It exposes overconfidence.",
+    "apply": "Estimate next quarter's key metric as a range, then apply the shock test and adjust before sharing it."
+   },
+   {
+    "type": "idea",
+    "text": "Seek the outside view before trusting your own story.",
+    "meaning": "The inside view is your personal take on your situation; the outside view is what usually happens to people in similar spots, such as base rates. Blending both corrects the optimism of your own narrative.",
+    "apply": "Before backing a project, find the base rate: how often do similar projects hit their timeline and budget?"
+   },
+   {
+    "type": "idea",
+    "text": "If it won't matter in a year, decide faster.",
+    "meaning": "Duke's 'happiness test' asks whether the outcome will much affect your happiness in a week, a month or a year. If not, the decision is low-impact, and agonising over it wastes time you could spend on choices that count.",
+    "apply": "List three small decisions you've been stalling on. Run the one-year test and make each in under five minutes."
+   },
+   {
+    "type": "idea",
+    "text": "When options are close, the choice is easy.",
+    "meaning": "If two options seem equally good, it hardly matters which you pick, so stop deliberating. Duke notes the hardest-feeling decisions are often the ones where getting it 'wrong' costs least.",
+    "apply": "When stuck between two near-equal options this week, flip a coin and move on, unless your gut protests the result."
+   },
+   {
+    "type": "idea",
+    "text": "Reversible decisions deserve speed; one-way doors deserve care.",
+    "meaning": "Choices you can cheaply undo, or that let you quit easily, let you learn by doing. Duke suggests cutting big, hard-to-reverse decisions into smaller, reversible tests where possible.",
+    "apply": "Turn one big pending commitment into a small pilot with a clear exit point and a review date."
+   },
+   {
+    "type": "idea",
+    "text": "Imagine you failed, then ask why.",
+    "meaning": "In a premortem, you assume the plan went badly and list the reasons. Pairing it with a backcast, imagining success and working back, surfaces risks and drivers that optimism hides, so you can act on them early.",
+    "apply": "Run a 15-minute premortem on your current project: 'It's a year out and it flopped. What happened?'"
+   },
+   {
+    "type": "idea",
+    "text": "Collect opinions independently before the group talks.",
+    "meaning": "Beliefs are contagious: once someone senior speaks, others drift toward that view. Duke advises gathering each person's input separately and anonymously first, so the group sees genuine disagreement.",
+    "apply": "Before your next decision meeting, have each person email their view and reasoning to you privately first."
+   }
+  ]
  }
 ]
