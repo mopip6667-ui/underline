@@ -508,5 +508,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "genius-2026121306",
+  "author": "James Gleick",
+  "cards": [
+   {
+    "apply": "Pick one person you admire at work and list three concrete habits behind their results, not their talent.",
+    "meaning": "Gleick uses Richard Feynman to ask what genius really is. Mathematician Mark Kac called Feynman a 'magician' rather than an ordinary genius: his leaps seemed inexplicable, yet Gleick shows they grew from habits of mind anyone can study.",
+    "text": "Genius is a way of seeing, not a magic trick.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rebuild one model you rely on, such as a DCF or forecast, from a blank sheet this week to test what you really understand.",
+    "meaning": "As a teenager Feynman worked out trigonometry and calculus on his own, even inventing his own symbols. Rederiving ideas from scratch gave him a feel for them that borrowed formulas never could.",
+    "text": "Rebuild the basics yourself before trusting the textbook.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes on a question you're curious about with no deliverable attached, and note where it leads.",
+    "meaning": "Burned out at Cornell, Feynman decided to do physics for fun. Watching a plate wobble in the cafeteria, he worked out its motion just for the pleasure of it, and that playful work led him back into the problems behind his Nobel Prize.",
+    "text": "Play with small puzzles; big ideas can follow.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn your next complex analysis into one diagram before writing any text, and lead your memo with it.",
+    "meaning": "Feynman's diagrams turned brutal quantum electrodynamics calculations into simple sketches of particles interacting. Freeman Dyson helped spread them, and they became one of the most widely used tools in physics.",
+    "text": "A good picture can beat pages of equations.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague solves a problem differently, map their method against yours before arguing about who is right.",
+    "meaning": "Julian Schwinger built quantum electrodynamics with formidable formal math; Feynman used intuition and diagrams. Dyson showed the approaches were equivalent, and both men shared the 1965 Nobel with Sin-Itiro Tomonaga.",
+    "text": "Different paths can reach the same truth.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one process at work everyone assumes is safe and test it quietly for a gap you can report.",
+    "meaning": "At Los Alamos the young Feynman ran calculations with banks of human computers and punch-card machines. He also picked locks and cracked safes holding secret papers, partly to show how weak security really was.",
+    "text": "Question the system, even inside the most secret project.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block real time this week for the people who matter most, and guard it like a client meeting.",
+    "meaning": "Feynman married Arline Greenbaum knowing she had tuberculosis. She died in 1945 while he worked at Los Alamos, and Gleick shows how deeply that grief marked the playful public figure.",
+    "text": "Love and loss shaped the scientist.",
+    "type": "idea"
+   },
+   {
+    "apply": "Explain your current project to a non-expert in five minutes, and note where you stumble.",
+    "meaning": "Feynman's Caltech lectures for undergraduates became the famous Feynman Lectures on Physics. He held that failing to explain an idea at that level was a sign the idea itself wasn't yet understood.",
+    "text": "If you can't explain it simply, you don't understand it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next recommendation, write down the strongest evidence against it and include it.",
+    "meaning": "In his 1974 Caltech 'Cargo Cult Science' talk, Feynman warned that real integrity means reporting everything that could undercut your result. Self-deception, not others' lies, is the first danger.",
+    "text": "Never fool yourself; you are the easiest to fool.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one forecast where optimism has replaced evidence and test it with a simple, visible check.",
+    "meaning": "On the Challenger inquiry in 1986, Feynman dipped O-ring material in ice water at a public hearing to show it lost resilience in the cold. His report ended by warning that nature cannot be fooled by wishful thinking.",
+    "text": "Reality beats public relations: nature can't be fooled.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one concept you claim to know and try producing it from memory, without notes.",
+    "meaning": "These words were found on Feynman's Caltech blackboard when he died in 1988. They sum up his creed: true understanding means being able to build the idea yourself, not just recognize it.",
+    "text": "What I cannot create, I do not understand.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next meeting, say plainly which parts of your view you're unsure of and what would change your mind.",
+    "meaning": "Feynman was comfortable saying 'I don't know.' Gleick shows that this tolerance for uncertainty kept him open to new answers when others clung to tidy but wrong ones.",
+    "text": "Living with doubt is a strength.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f1a1a",
+  "createdAt": 1797162801844,
+  "library": "science",
+  "order": 535,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "Genius"
  }
 ]
