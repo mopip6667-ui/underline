@@ -848,5 +848,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-winners-curse-2026121310",
+  "author": "Richard H. Thaler",
+  "cards": [
+   {
+    "apply": "Pick one assumption in your current model or thesis. List any recent data point that contradicts it and decide whether to dig in.",
+    "meaning": "Thaler built the book from his 'Anomalies' columns in the Journal of Economic Perspectives. Each one documents a fact that standard theory, with its rational, self-interested agents, can't explain. His point: taking these puzzles seriously is how a field improves.",
+    "text": "Anomalies are where economics gets better",
+    "type": "idea"
+   },
+   {
+    "apply": "When a team effort depends on goodwill, make each person's contribution visible early, before free-riding erodes it.",
+    "meaning": "In public-goods experiments, theory says everyone should contribute nothing and free-ride. In practice, people in one-shot games give a sizeable share of their money, though contributions tend to fall as the game repeats. Cooperation is real but fragile.",
+    "text": "People cooperate more than free-rider theory predicts",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you send a tough offer, ask how it will look to the other side on fairness, not just on numbers.",
+    "meaning": "One player proposes a split of a sum; the other can accept or reject, leaving both with nothing. Theory says accept any positive offer. Real responders often reject lowball offers, and proposers usually offer close to half, anticipating it.",
+    "text": "Fairness can beat money in the ultimatum game",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next competitive deal, shade your bid below your value estimate. The more bidders and uncertainty, the more you shade.",
+    "meaning": "When an item has the same uncertain value to everyone, like an oil lease, the highest bidder is usually the one who overestimated it most. Thaler cites oil engineers who saw this in lease auctions and lab studies of bidding for jars of coins.",
+    "text": "The winner of a bidding war often overpays",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one holding you'd never buy at today's price. If you wouldn't buy it now, ask why you're still holding it.",
+    "meaning": "In the classic mug experiments by Kahneman, Knetsch and Thaler, people given a mug demanded roughly twice as much to sell it as others would pay to buy one. This endowment effect means fewer trades happen than theory predicts.",
+    "text": "Owning something makes you value it more",
+    "type": "idea"
+   },
+   {
+    "apply": "Reframe a decision you've been avoiding: compare options as if you held neither, so the status quo gets no free advantage.",
+    "meaning": "The endowment effect is tied to loss aversion: giving something up feels like a loss, which hurts more than an equal gain pleases. Together with status quo bias, it keeps people stuck in default choices.",
+    "text": "Losses loom larger than equal gains",
+    "type": "idea"
+   },
+   {
+    "apply": "When polling a team or client, ask the same question two ways, such as choose versus rank, and see whether answers flip.",
+    "meaning": "In preference-reversal studies, people choose a safe bet over a risky one, yet put a higher price on the risky one. Choosing and pricing should agree for rational agents. They don't, which means stated preferences depend on how the question is framed.",
+    "text": "How you ask changes what people prefer",
+    "type": "idea"
+   },
+   {
+    "apply": "If a strategy you're shown relies on a seasonal effect, check whether it still holds in data after it was published.",
+    "meaning": "Thaler reviews calendar effects: higher returns in January, especially for small stocks, and patterns around weekends and holidays. In efficient markets these should be arbitraged away. Some have faded since, so treat them as puzzles, not trading rules.",
+    "text": "Calendars shouldn't move markets, but they seem to",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen your watchlist for names down sharply over several years. Ask whether the price reflects the business or just the mood.",
+    "meaning": "De Bondt and Thaler found that past big losers went on to beat past big winners over the next three to five years. They read it as overreaction: investors push prices too far on bad news and good news alike, then prices partly reverse.",
+    "text": "Markets overreact, then drift back",
+    "type": "idea"
+   },
+   {
+    "apply": "When comparing a listed vehicle like a REIT or holding company to its net asset value, track the discount history before calling it cheap.",
+    "meaning": "Closed-end funds hold portfolios with a known value, yet their shares often trade at a discount, or sometimes a premium, to that value. Thaler and colleagues linked the swings to the mood of small investors. It's hard to square with efficient pricing.",
+    "text": "Closed-end funds: the price is not the assets",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up an automatic transfer so part of each paycheck lands in a separate account labelled for a goal.",
+    "meaning": "Through mental accounting, people sort money into buckets, like windfalls, savings or spending, and treat each differently. Money should be interchangeable, but labels change behaviour. That helps explain why saving rates respond to how income arrives.",
+    "text": "A dollar is not always a dollar",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether any part of your portfolio is a lottery ticket. Size it as one, not as a core position.",
+    "meaning": "Betting markets are a clean test of efficiency. Thaler and William Ziemba show the favourite-longshot bias: favourites tend to be underbet and long shots overbet, so long shots return less per dollar. People overpay for a small chance of a big win.",
+    "text": "Long shots are overbet at the racetrack",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1a2e",
+  "createdAt": 1797177170756,
+  "library": "psych",
+  "order": 539,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "The Winner's Curse"
  }
 ]
