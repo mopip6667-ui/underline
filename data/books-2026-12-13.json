@@ -1109,5 +1109,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "The Crusades Through Arab Eyes"
+ },
+ {
+  "id": "the-great-escape-2026121313",
+  "author": "Angus Deaton",
+  "cards": [
+   {
+    "apply": "When you model a sector's growth this week, ask who captures the gains and who is left out.",
+    "meaning": "Deaton argues that most people today are richer, healthier and longer-lived than at almost any time in history. That escape from poverty and early death was never shared evenly, so progress itself creates new gaps.",
+    "text": "Life is better than ever, but progress leaves people behind.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one metaphor that sums up your current thesis and test whether it still holds up.",
+    "meaning": "The 1963 film The Great Escape shows prisoners breaking out of a camp, while many others are left behind. Deaton uses it as a metaphor: escapes from deprivation are real, but they open gaps between those who got out and those who didn't.",
+    "text": "The title borrows from a POW escape film.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before quoting an average in a memo this week, check what is driving it underneath.",
+    "meaning": "Much of the historic jump in life expectancy came from fewer infants and children dying of infectious disease. Adding years to the end of life came later and more slowly, so the average hides very different stories.",
+    "text": "Early longevity gains came from saving children, not adding old age.",
+    "type": "idea"
+   },
+   {
+    "apply": "List one piece of know-how your team has that competitors could copy cheaply, and one they cannot.",
+    "meaning": "Germ theory, clean water, sanitation and vaccines spread health gains even to places that stayed poor. Deaton stresses that ideas and public health, not income alone, shifted what a given level of wealth could buy in health.",
+    "text": "Knowledge, not just money, made people healthier.",
+    "type": "idea"
+   },
+   {
+    "apply": "When comparing companies across decades, adjust for what the whole industry learned, not just their size.",
+    "meaning": "Deaton discusses the Preston curve linking national income to life expectancy. Over the twentieth century the whole curve shifted upward, which he reads as evidence that new knowledge and technology matter beyond income growth.",
+    "text": "Countries at every income level got healthier over time.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a healthcare name you follow, check whether its growth rides on chronic, older-age conditions.",
+    "meaning": "With child deaths already low, recent progress in rich countries has come from falling deaths from heart disease and some cancers, helped by drugs, screening and less smoking. That shift costs more and spreads unevenly.",
+    "text": "Rich countries now gain years in middle and old age.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break one headline growth number you rely on into its biggest contributors before trusting it.",
+    "meaning": "Counting people below a dollar-a-day style poverty line, Deaton shows a large fall since around 1980, driven mostly by fast growth in China and India. Africa's progress was slower, so the picture differs by region.",
+    "text": "Global poverty fell sharply, largely thanks to China and India.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the softest assumption in your current valuation model and run it at both extremes.",
+    "meaning": "International poverty lines depend on purchasing power parity estimates, which compare prices across very different economies. Deaton shows that revisions to these estimates can move poverty counts by hundreds of millions of people.",
+    "text": "Poverty numbers rest on shaky price comparisons.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a company with outsized margins, ask whether they come from better products or from favourable rules.",
+    "meaning": "Some inequality reflects incentives and reward for new ideas, which can spur progress. But Deaton warns that when the rich use their wealth to shape politics and rules in their favour, inequality starts to choke off the growth that created it.",
+    "text": "Inequality can reward effort or entrench the winners.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how much of a consumer company's sales depend on high-income households versus the middle.",
+    "meaning": "Deaton describes how US income growth since the 1970s went disproportionately to the top, while middle incomes grew slowly. He links this partly to technology and globalisation and partly to policy and political influence.",
+    "text": "America's top incomes pulled away from everyone else.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding budget to a struggling project this week, ask whether money is truly the constraint.",
+    "meaning": "Deaton argues that large aid flows can let governments answer to donors instead of their own people, undermining the accountability that development needs. He calls the belief that money alone can end poverty an illusion.",
+    "text": "Foreign aid can weaken the link between rulers and citizens.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one obstacle you could remove for a colleague this week instead of doing their work for them.",
+    "meaning": "Instead of more aid, Deaton suggests rich countries fund research on diseases of poor countries, make trade rules fairer and stop policies that harm them. The aim is to remove obstacles rather than direct someone else's escape.",
+    "text": "Help the poor in ways that don't run through their governments.",
+    "type": "idea"
+   }
+  ],
+  "color": "#423a12",
+  "createdAt": 1797187976496,
+  "library": "finance",
+  "order": 542,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Great Escape"
  }
 ]
