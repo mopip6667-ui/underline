@@ -1698,5 +1698,90 @@
     "apply": "Block 30 minutes on Friday to review your commitments and inputs, and cut anything that crept back in."
    }
   ]
+ },
+ {
+  "id": "americas-bitter-pill-2026121220",
+  "title": "America's Bitter Pill",
+  "author": "Steven Brill",
+  "color": "#1a3a4a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 525,
+  "source": "hourly",
+  "createdAt": 1797126761886,
+  "cards": [
+   {
+    "apply": "Ask for an itemised bill on your next medical charge and compare it with what your insurer actually paid.",
+    "meaning": "Brill began with patients' bills: $1.50 Tylenol tablets, thousands for routine tests. The prices came from a hospital's 'chargemaster', a list almost nobody pays in full except the uninsured.",
+    "text": "Nobody can explain a hospital bill, and that's the point",
+    "type": "idea"
+   },
+   {
+    "apply": "When modelling a hospital operator, look at net revenue per admission, not gross charges; the gap reveals payer mix.",
+    "meaning": "Medicare and big insurers pay a fraction of chargemaster rates, so the list price mostly exists as leverage. The people billed in full are those with the least bargaining power.",
+    "text": "The chargemaster is a starting bid, not a price",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull the Form 990 of a local non-profit hospital and check its margin and top salaries before accepting its framing.",
+    "meaning": "Many tax-exempt hospitals earned large operating margins and paid executives millions. Non-profit status described their tax treatment, not their economics.",
+    "text": "'Non-profit' hospitals can be very profitable",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a regulated sector, map who lobbies on its key rules and how much; it hints at where policy risk is low.",
+    "meaning": "Brill shows drugmakers, hospitals, insurers and device makers together outspending famous lobbies like defense. That spending shaped which reforms were even discussed.",
+    "text": "Healthcare is the biggest lobby in Washington",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate 'more customers' from 'cheaper service' when you read any policy; they have very different effects on profits.",
+    "meaning": "The Affordable Care Act expanded insurance to millions but left the underlying prices largely intact. Brill argues it paid the system's toll rather than lowering it.",
+    "text": "Obamacare was about coverage, not cost",
+    "type": "idea"
+   },
+   {
+    "apply": "In any negotiation, list what each party quietly keeps, not just what it gives up publicly.",
+    "meaning": "Drugmakers agreed to roughly $80 billion in concessions while securing, among other things, no Medicare drug-price negotiation. Each big player traded support for protection of its core economics.",
+    "text": "The industry got paid to support reform",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the career path of the people setting rules in your industry; it often predicts how rules will be written.",
+    "meaning": "Brill traces staff who moved between insurers, Senate offices and industry jobs, such as Liz Fowler, who went from WellPoint to drafting the bill to Johnson & Johnson. Expertise and conflicts travelled together.",
+    "text": "People who wrote the law moved through a revolving door",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next cross-team project, name one person accountable for the whole result, not just the pieces.",
+    "meaning": "Healthcare.gov failed at launch in 2013 because no one person owned the whole build. A small rescue team led by Jeff Zients and Silicon Valley engineers fixed it by setting clear ownership and daily goals.",
+    "text": "A government website nearly sank the law",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep quality and price as separate questions when you judge a business; one can be excellent while the other is indefensible.",
+    "meaning": "Mid-project, Brill needed emergency heart surgery and was grateful for the hospital that saved him. He concluded the care can be superb even when the pricing is broken.",
+    "text": "Being a patient changed the author's view",
+    "type": "idea"
+   },
+   {
+    "apply": "For any roll-up story, test whether the gains come from efficiency or simply from fewer competitors at the table.",
+    "meaning": "As hospital systems merged and bought physician practices, they gained leverage over insurers and raised prices. Bigger systems were not necessarily cheaper or better.",
+    "text": "Consolidation hands hospitals pricing power",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch how a business you follow would look under utility-style return caps; it tests how much of its value is pricing power.",
+    "meaning": "He suggests letting hospital systems also act as insurers, then capping their profits and prices like a regulated utility. It accepts consolidation but polices its returns.",
+    "text": "Brill proposes regulating integrated systems like utilities",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big decision at work, write down who profits from each option; it clarifies whose advice to weigh.",
+    "meaning": "The book's lesson is that healthcare behaves like any industry run on incentives. Understanding who gets paid, and how, explains most of what looks irrational.",
+    "text": "Follow the money before believing the mission",
+    "type": "idea"
+   }
+  ]
  }
 ]
