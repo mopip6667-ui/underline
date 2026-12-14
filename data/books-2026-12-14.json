@@ -1449,5 +1449,90 @@
     "apply": "In your next meeting request, propose two specific times instead of asking 'when works for you?'"
    }
   ]
+ },
+ {
+  "id": "why-evolution-is-true-2026121417",
+  "title": "Why Evolution Is True",
+  "author": "Jerry A. Coyne",
+  "color": "#1e4a5c",
+  "library": "science",
+  "shelf": "life",
+  "order": 570,
+  "source": "hourly",
+  "createdAt": 1797288799859,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A theory with six testable claims, not one",
+    "meaning": "Coyne splits evolution into six parts: species change over time, gradually, they split into new species, share common ancestors, adapt by natural selection, and also change by non-adaptive processes. Each claim can be tested on its own, and each could have failed.",
+    "apply": "Break your next big thesis into separate claims. Name the evidence that would sink each one, then check them one by one."
+   },
+   {
+    "type": "idea",
+    "text": "Fossils appear in the order evolution predicts",
+    "meaning": "Across the rock record, simpler forms come before complex ones and transitional forms sit between groups. Fish appear before amphibians, reptiles before mammals and birds. A single fossil badly out of sequence would be a serious problem, and none has been found.",
+    "apply": "Look at your data in time order. Ask whether the sequence fits your story, or whether something shows up 'too early' to be explained."
+   },
+   {
+    "type": "idea",
+    "text": "Tiktaalik was found by prediction, not luck",
+    "meaning": "Neil Shubin's team reasoned that a fish-to-land transition should sit in rocks about 375 million years old, found exposed rocks that age in the Canadian Arctic, and searched there. After several seasons they found Tiktaalik, a fish with a neck, sturdy fins and wrist-like bones.",
+    "apply": "Use your model to say where the next answer should be, then go there first. A forecast that guides the search is worth more than one written after it."
+   },
+   {
+    "type": "idea",
+    "text": "Whales still carry the remains of hind legs",
+    "meaning": "Some whales have small, buried pelvic and leg bones that do nothing for swimming. Fossils such as Pakicetus and Ambulocetus show whales descending from land mammals. Vestigial traits make sense as leftovers of ancestry, not as fresh design.",
+    "apply": "Find one process at work that survives only because 'we've always done it'. Trace why it started, then decide whether to keep it."
+   },
+   {
+    "type": "idea",
+    "text": "Dead genes record our history",
+    "meaning": "Humans, like other primates, carry a broken copy of the gene other mammals use to make vitamin C, so we must eat it. The gene is disabled in the same way in our close relatives, which is what shared descent predicts and a fresh start would not.",
+    "apply": "When two firms or reports share the same odd error, suspect a common source. Check where the shared assumption came from."
+   },
+   {
+    "type": "idea",
+    "text": "Embryos replay old body plans",
+    "meaning": "Human embryos briefly form structures like those of distant ancestors, including a covering of fine hair (lanugo) that is shed before birth. Development builds new forms by modifying old programmes rather than starting from scratch.",
+    "apply": "Before redesigning a product, map which old structure it still rests on. Change the foundation on purpose, not by accident."
+   },
+   {
+    "type": "idea",
+    "text": "Bad design is evidence too",
+    "meaning": "The recurrent laryngeal nerve loops down around a major vessel near the heart before going back up to the larynx, a detour that is many feet long in a giraffe. An engineer would not route it that way; inherited body plans, tinkered with over time, would.",
+    "apply": "Audit one workflow for detours that only make sense historically. Reroute the longest one this week."
+   },
+   {
+    "type": "idea",
+    "text": "Islands show where life could and couldn't reach",
+    "meaning": "Remote oceanic islands have plenty of birds, insects and plants but few or no native land mammals, amphibians or freshwater fish, which can't cross the sea. Their species resemble those of the nearest mainland. Geography, not ideal habitat, explains who lives where.",
+    "apply": "When a market lacks a product that would thrive there, ask what barrier stops entry. Access often matters more than fit."
+   },
+   {
+    "type": "idea",
+    "text": "Selection is seen working, even today",
+    "meaning": "Breeders reshape dogs and crops in a few generations. In the wild, bacteria evolve antibiotic resistance and insects evolve pesticide resistance. In Richard Lenski's long-running lab experiment, one line of E. coli evolved the ability to use citrate, a new trait.",
+    "apply": "Treat each new rule or incentive as selection pressure. Ask what behaviour it will breed in your team or market over a year."
+   },
+   {
+    "type": "idea",
+    "text": "Sex explains the peacock's tail",
+    "meaning": "Showy traits that hurt survival can spread if they win mates. Because females often invest more in each offspring, males often compete and females choose, which is why males tend to be more ornamented. Sexual selection explains features that natural selection alone cannot.",
+    "apply": "Identify who is doing the choosing in your market. Shape your offer around what the chooser rewards, not what you think is best."
+   },
+   {
+    "type": "idea",
+    "text": "New species form when populations stop interbreeding",
+    "meaning": "Coyne defines a species by reproductive isolation. Most new species seem to arise when populations are separated, often by geography, and drift apart until they can't or won't interbreed. In plants, doubling chromosomes can create a new species in a single generation.",
+    "apply": "Watch where your teams have stopped talking. Separate groups drift into separate cultures; schedule cross-team work before the gap hardens."
+   },
+   {
+    "type": "idea",
+    "text": "Humans belong on the same tree",
+    "meaning": "Fossils such as 'Lucy' (Australopithecus afarensis) show that our ancestors walked upright long before brains grew large. Genetics places chimps and bonobos as our closest living relatives. Coyne argues that accepting this takes nothing away from human morality or meaning.",
+    "apply": "Pick one belief you hold for comfort rather than evidence. Read the strongest case against it with an open mind this week."
+   }
+  ]
  }
 ]
