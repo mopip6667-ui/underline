@@ -1789,5 +1789,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-innovators-prescription-2026121321",
+  "title": "The Innovator's Prescription",
+  "author": "Clayton M. Christensen, Jerome H. Grossman and Jason Hwang",
+  "color": "#4a3412",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 550,
+  "source": "hourly",
+  "createdAt": 1797216765160,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Healthcare is costly because it was never disrupted.",
+    "meaning": "Christensen argues that most industries became affordable when simpler products let less-skilled people do what only experts once could. Healthcare stayed locked in expensive hospitals and specialist doctors, so costs kept rising.",
+    "apply": "Pick one costly service your firm buys. Ask who could deliver 80% of it more cheaply, and in a simpler setting."
+   },
+   {
+    "type": "idea",
+    "text": "Disruption needs three parts: technology, model, and network.",
+    "meaning": "A simplifying technology is not enough on its own. It needs a business model built to deliver it cheaply and a value network of suppliers, payers and rules that fits that model, or incumbents absorb it.",
+    "apply": "When you assess a disruptive startup, score all three: the technology, the business model, and whether payers and partners fit."
+   },
+   {
+    "type": "idea",
+    "text": "Medicine moves from intuition to precision.",
+    "meaning": "Intuitive medicine treats symptoms and needs expert judgment. As diagnosis pins down exact causes, care becomes rules-based and predictable, which lets nurses, technicians and even patients do work once reserved for doctors.",
+    "apply": "Map a process in your team that still runs on intuition. Write the rules that would let a junior person handle it."
+   },
+   {
+    "type": "idea",
+    "text": "Solution shops diagnose; they should charge for judgment.",
+    "meaning": "Some businesses solve unstructured problems, like a consulting firm or a diagnostic clinic. Their value comes from expert intuition, so they can only charge fee-for-service, and they are naturally expensive.",
+    "apply": "Separate your own diagnostic work from routine execution, and price or staff each one differently."
+   },
+   {
+    "type": "idea",
+    "text": "Process businesses deliver known fixes; charge for results.",
+    "meaning": "Once a problem is diagnosed, treating it is often a repeatable process, like a knee replacement. These value-adding process businesses can promise outcomes and charge a fixed price, which pushes them toward efficiency.",
+    "apply": "Find one repeatable task you bill or budget by the hour and try a fixed price or a fixed time box instead."
+   },
+   {
+    "type": "idea",
+    "text": "Networks help people help each other.",
+    "meaning": "The third model is the facilitated network, where members exchange help, like patient communities for chronic disease. These businesses earn membership fees and make money by keeping members healthy, not by doing procedures.",
+    "apply": "List one recurring problem where peers in your field could share answers, and start a small channel or group for it."
+   },
+   {
+    "type": "idea",
+    "text": "General hospitals mix three models and bear all the overhead.",
+    "meaning": "Full-service hospitals house solution shops, process work and more under one roof, so every procedure carries the overhead of everything. Focused facilities, like Canada's Shouldice hernia hospital, do one thing well at lower cost.",
+    "apply": "When analysing a hospital operator or any conglomerate, ask whether mixing business models is inflating unit costs."
+   },
+   {
+    "type": "idea",
+    "text": "Disrupt the doctor with nurse practitioners and clinics.",
+    "meaning": "Retail clinics staffed by nurse practitioners can treat simple, rules-based conditions quickly and cheaply. The authors see them as classic disruptors: worse by old standards, but more convenient and affordable.",
+    "apply": "Look for one decision your senior people make that a checklist and a well-trained junior could handle."
+   },
+   {
+    "type": "idea",
+    "text": "Chronic disease is a behaviour problem, not a procedure.",
+    "meaning": "Much of healthcare spending goes to chronic conditions where results depend on patients following treatment for years. The fee-for-service system does not reward helping people stick with it, so costs pile up.",
+    "apply": "If you cover a healthcare company, check whether its revenue grows when patients get healthier or when they get sicker."
+   },
+   {
+    "type": "idea",
+    "text": "Integrated systems can capture the savings they create.",
+    "meaning": "Christensen argues that organisations owning both insurance and care, like Kaiser Permanente and Geisinger, benefit when they keep people well. Fragmented players often lose money from the very changes that cut total cost.",
+    "apply": "Before backing a cost-saving idea, identify who keeps the savings. If it is not the one paying for change, expect resistance."
+   },
+   {
+    "type": "idea",
+    "text": "Precision diagnostics will reshape the drug business.",
+    "meaning": "As diagnosis splits diseases into narrower types, one-size blockbuster drugs give way to treatments aimed at smaller groups. Drug makers will need different trial designs, pricing and business models.",
+    "apply": "In a pharma model, test what happens to revenue if a key drug's market is split into precisely diagnosed subgroups."
+   },
+   {
+    "type": "idea",
+    "text": "Regulation and training must change with the model.",
+    "meaning": "The book argues that rules on who may practise, how care is paid for and how doctors are trained were built for the old model. Without changes there, disruptive models struggle to grow.",
+    "apply": "Name one internal rule that protects an old way of working and propose a trial that relaxes it."
+   }
+  ]
  }
 ]
