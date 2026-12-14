@@ -253,5 +253,90 @@
     "apply": "Pick one habit that holds you back and set one small rule to beat it each day this week."
    }
   ]
+ },
+ {
+  "id": "jet-age-2026121403",
+  "title": "Jet Age",
+  "author": "Sam Howe Verhovek",
+  "color": "#24401a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 556,
+  "source": "hourly",
+  "createdAt": 1797238367507,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Shrinking the world was the real product",
+    "meaning": "Verhovek frames the jet airliner as a story about time and distance, not just engines. Cutting a transatlantic trip from many hours of propeller droning to a few made global travel ordinary and reshaped business and leisure alike.",
+    "apply": "Ask of any industry you cover: what does its product save customers in time? Write one line on how that saving is priced today."
+   },
+   {
+    "type": "idea",
+    "text": "Britain got there first with the Comet",
+    "meaning": "De Havilland's Comet became the world's first jet airliner in passenger service with BOAC in 1952. It was fast, quiet inside and glamorous, and for a while Britain seemed set to own the jet age.",
+    "apply": "Look for an early leader in a sector you follow. Note what its lead actually rests on, and how long it would take a rival to match it."
+   },
+   {
+    "type": "idea",
+    "text": "Being first is not the same as winning",
+    "meaning": "The Comet's head start did not last. Its early models were small, short-ranged and, as it turned out, flawed, giving slower-moving rivals time to learn from its experience and build something better.",
+    "apply": "Before paying up for a first mover, list what a fast follower could copy cheaply. If the list is long, discount the first-mover premium."
+   },
+   {
+    "type": "idea",
+    "text": "The 1954 crashes grounded a national dream",
+    "meaning": "In 1954 two Comets broke apart in flight over the Mediterranean, and the fleet was grounded. The disasters shattered public confidence and handed the initiative away from Britain's aircraft industry.",
+    "apply": "Identify one single-point failure that could ground a business you analyse. Ask management or the filings how it is tested and mitigated."
+   },
+   {
+    "type": "idea",
+    "text": "Metal fatigue was the hidden killer",
+    "meaning": "Investigators pressurised a Comet fuselage again and again in a water tank until it cracked. Repeated cabin pressurisation cycles had fatigued the metal around corners of cut-outs in the skin, a failure mode engineers had underestimated.",
+    "apply": "Stress-test something you own by repetition, not one big shock: rerun a model or process many times and watch where small errors pile up."
+   },
+   {
+    "type": "idea",
+    "text": "Honest failure analysis became aviation's gift",
+    "meaning": "The Comet inquiry was a landmark in forensic engineering. Its lessons on fatigue, rounded openings and testing went into later airliners, so the whole industry, including competitors, flew more safely because of it.",
+    "apply": "After your next miss, write a short blameless post-mortem and share the lesson widely, even with people who might benefit at your expense."
+   },
+   {
+    "type": "idea",
+    "text": "Boeing bet the company on a prototype",
+    "meaning": "Boeing built the Dash 80 jet prototype largely with its own money and no airline order in hand. It was a huge wager for a firm then mostly known for military bombers, and success was far from certain.",
+    "apply": "When judging a big capital project, compare its cost to the firm's equity and ask what happens to the company if it fails outright."
+   },
+   {
+    "type": "idea",
+    "text": "Military know-how became a civilian edge",
+    "meaning": "Boeing's work on jet bombers such as the B-47 and B-52 gave it experience with swept wings and podded jet engines. It turned that defence knowledge into a commercial design rivals struggled to match.",
+    "apply": "Map one capability a company built for one customer that could be reused for another market. Reuse is often a cheap source of growth."
+   },
+   {
+    "type": "idea",
+    "text": "A barrel roll sold the airplane",
+    "meaning": "At a 1955 Seattle event, test pilot Tex Johnston rolled the Dash 80 over Lake Washington in front of crowds and Boeing's leaders. The stunt alarmed his bosses but showed the design's strength unforgettably.",
+    "apply": "Find one vivid, credible demonstration of your work's quality this week. A clear proof often persuades more than a slide of claims."
+   },
+   {
+    "type": "idea",
+    "text": "Juan Trippe's order lit the fuse",
+    "meaning": "Pan Am's Juan Trippe ordered both Boeing 707s and Douglas DC-8s in 1955, forcing other airlines to follow or fall behind. A single demanding launch customer turned the jet age from prototype into industry.",
+    "apply": "Identify the launch customer that matters most in a market you follow. Track their orders and commentary as an early signal for everyone else."
+   },
+   {
+    "type": "idea",
+    "text": "Scale and timing beat novelty",
+    "meaning": "The 707 entered service with Pan Am in 1958, weeks after an improved Comet 4 began transatlantic flights. Yet the bigger, longer-ranged Boeing carried more passengers at lower cost per seat and won the market.",
+    "apply": "Compare competitors on unit cost, not headline features. Calculate cost per unit served for two rivals you know and see who really leads."
+   },
+   {
+    "type": "idea",
+    "text": "The jet age remade daily life",
+    "meaning": "Jets made long-haul travel faster, cheaper and routine, opening mass tourism and global business travel. Verhovek shows how one technology race rearranged airlines, cities and how people thought about distance.",
+    "apply": "Pick a technology you think is overhyped and list three second-order effects it could have on industries far from its own."
+   }
+  ]
  }
 ]
