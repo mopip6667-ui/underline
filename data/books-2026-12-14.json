@@ -593,5 +593,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "On Duties"
+ },
+ {
+  "id": "normal-accidents-2026121407",
+  "author": "Charles Perrow",
+  "cards": [
+   {
+    "apply": "Pick one critical process you own and ask: if two small things broke at once, what would happen? Write the answer down.",
+    "meaning": "Perrow argues that certain high-risk technologies will eventually fail in ways no one can prevent. He calls these 'normal accidents' or system accidents: not because they are frequent, but because they follow from how the system is built.",
+    "text": "In some systems, catastrophe is built in, not bad luck",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the hidden links in one deal or model you run: which inputs feed several outputs at once? Flag any single input that touches three or more.",
+    "meaning": "Interactive complexity means parts can affect each other in unplanned, unseen ways. When two minor faults meet, the result can be invisible and baffling to the people running the system, just when they most need to understand it.",
+    "text": "Complexity hides how failures can combine",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a real buffer to one tightly sequenced task this week, such as a day between model sign-off and the IC memo deadline.",
+    "meaning": "In tightly coupled systems, steps follow fast and in fixed order, with few buffers or substitutes. A failure spreads before anyone can step in. Loose coupling gives time, slack and alternate paths to recover.",
+    "text": "Tight coupling means no slack to stop the chain",
+    "type": "idea"
+   },
+   {
+    "apply": "Place your three biggest projects on Perrow's two-by-two grid. Give extra review time to any that land complex and tight.",
+    "meaning": "Perrow sorts systems on two axes: linear or complex interactions, loose or tight coupling. Dams are linear but tight; universities are complex but loose. Nuclear plants and some chemical plants are both complex and tight, the worst mix.",
+    "text": "Complex plus tightly coupled is the danger zone",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one dashboard you rely on: does it show what actually happened, or only what was instructed? Fix one misleading signal.",
+    "meaning": "The 1979 accident started with a routine feedwater problem and a relief valve that stuck open. A control-room light showed the valve had been told to close, not that it had closed. Small faults combined into a partial meltdown.",
+    "text": "Three Mile Island began with small, ordinary faults",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next post-mortem, ban the phrase 'human error' as a root cause and ask what made the mistake easy to make.",
+    "meaning": "Perrow argues operators are blamed because it is convenient, while they often acted sensibly on confusing, incomplete information. Blaming people protects designers and owners and leaves the risky system unchanged.",
+    "text": "'Operator error' is often a label applied in hindsight",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding another check or control to a process, ask what new failure it could create, and remove one control that adds noise.",
+    "meaning": "Every alarm, backup and redundancy adds parts and interactions, so it adds complexity. Perrow gives cases where safety features themselves triggered or hid accidents, such as a safety plate that broke loose and blocked coolant at the Fermi reactor.",
+    "text": "Safety devices can become new sources of failure",
+    "type": "idea"
+   },
+   {
+    "apply": "When a position or forecast goes against you, list what evidence would prove your thesis wrong, then go and look for it.",
+    "meaning": "In a crisis, people form a story of what is going on and read new signals to fit it. At Three Mile Island, crews thought the reactor had too much water when it had too little. Ambiguous data reinforces the wrong model.",
+    "text": "Operators build a mental model and then defend it",
+    "type": "idea"
+   },
+   {
+    "apply": "For a fast-moving process, decide in advance which calls front-line staff can make alone and which need escalation. Write it down.",
+    "meaning": "Tight coupling calls for strict, centralised procedures so responses are fast and uniform. Complexity calls for people on the spot to improvise. A system that is both demands two opposite structures at once, which Perrow sees as an unsolvable bind.",
+    "text": "Tight systems need central control; complex ones need local judgment",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one incentive in your team that rewards speed over care, and add a counterweight such as a quality metric.",
+    "meaning": "Perrow studies marine accidents where vessels turned into each other after misreading one another. He calls shipping an error-inducing system: time pressure, profit incentives and fragmented authority push captains toward risk.",
+    "text": "Ships collide even when they were never on collision course",
+    "type": "idea"
+   },
+   {
+    "apply": "Simplify one workflow by cutting a handoff or a dependency rather than adding a new tool to monitor it.",
+    "meaning": "Perrow contrasts shipping with aviation's traffic control, which was made safer by separating airspace and simplifying interactions. Reducing complexity and loosening coupling lowered risk more than adding more gadgets did.",
+    "text": "Air traffic control shows a system can be redesigned",
+    "type": "idea"
+   },
+   {
+    "apply": "For any bet with a ruin-level downside, such as heavy leverage, size it so the worst case is survivable, whatever the odds.",
+    "meaning": "Perrow ends with a policy sort: abandon systems whose catastrophic potential outweighs their value, restrict some, and improve the rest. He placed nuclear weapons and nuclear power in the first group, a view many engineers dispute.",
+    "text": "Some risks are not worth running at any benefit",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1f4a",
+  "createdAt": 1797252766590,
+  "library": "psych",
+  "order": 560,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "Normal Accidents"
  }
 ]
