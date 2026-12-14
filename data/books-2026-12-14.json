@@ -1194,5 +1194,90 @@
     "apply": "Read one recent Treasury auction summary and note who the biggest foreign holders are and why they keep buying."
    }
   ]
+ },
+ {
+  "id": "phaedrus-2026121414",
+  "title": "Phaedrus",
+  "author": "Plato",
+  "color": "#3b2547",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 567,
+  "source": "hourly",
+  "createdAt": 1797278042820,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "I am a lover of knowledge, and the men who dwell in the city are my teachers, and not the trees or the country.",
+    "meaning": "Phaedrus teases Socrates for never leaving Athens. Socrates answers that he learns from conversation with people, not from scenery. For him, understanding grows through talk and questioning.",
+    "apply": "This week, book one conversation with a colleague who knows a part of the business you don't, and come with three questions."
+   },
+   {
+    "type": "idea",
+    "text": "Define what you're talking about before you argue it",
+    "meaning": "Lysias's speech on love is polished but never says what love is. Socrates starts his own reply by agreeing on a definition first, and shows how a vague starting point makes a whole argument drift.",
+    "apply": "Before your next debate over a deal or plan, write one sentence defining the key term, like 'value' or 'risk', and get everyone to agree on it."
+   },
+   {
+    "type": "quote",
+    "text": "There is also a madness which is a divine gift, and the source of the chiefest blessings granted to men.",
+    "meaning": "Socrates recants his first speech, which praised cool calculation over passion. He names four kinds of inspired 'madness': prophecy, purification, poetry and love. Not every departure from cold reason is a defect.",
+    "apply": "Notice one project you care about intensely. Instead of suppressing that energy, point it at the hardest part of the work this week."
+   },
+   {
+    "type": "idea",
+    "text": "Your soul is a charioteer with two very different horses",
+    "meaning": "Plato pictures the soul as a driver steering one noble horse that obeys a word and one unruly horse pulling toward appetite. A good life depends on the driver, reason, managing both rather than pretending one isn't there.",
+    "apply": "Name the 'unruly horse' in your workweek, like checking markets every hour, and set one rule that keeps it harnessed."
+   },
+   {
+    "type": "idea",
+    "text": "Beauty is a reminder of something higher you once saw",
+    "meaning": "In the myth, souls glimpsed true reality before birth and lost their wings. Seeing beauty on earth stirs that memory and makes the wings start to grow back. Love, rightly directed, pulls us toward wisdom.",
+    "apply": "When work you admire moves you, write down exactly what standard it shows, and use that as the bar for your own next piece."
+   },
+   {
+    "type": "idea",
+    "text": "Persuasion cut off from truth is a knack, not an art",
+    "meaning": "Socrates asks whether a speaker needs to know the truth or only what the audience believes. He argues that even to mislead well you must know where the truth lies, so real skill in speaking rests on knowledge.",
+    "apply": "Before pitching an idea, write the strongest fact against it. If you can't answer it honestly, fix the idea before polishing the pitch."
+   },
+   {
+    "type": "quote",
+    "text": "Every discourse ought to be a living creature, having a body of its own and a head and feet",
+    "meaning": "Socrates criticises Lysias's speech for having parts that could be shuffled in any order. A good speech or text has a beginning, middle and end that fit each other and the whole, like a living body.",
+    "apply": "Take your next memo or report and check that the opening, the analysis and the conclusion each depend on the part before it. Cut what floats loose."
+   },
+   {
+    "type": "idea",
+    "text": "Think by grouping things together, then splitting them apart",
+    "meaning": "Socrates says he loves 'division and generalization': collecting scattered cases under one idea, then dividing that idea at its natural joints. He calls it the method that helps him both to speak and to think.",
+    "apply": "For your next analysis, group the items under one heading, then split them into clear categories, such as companies by business model, before you draw conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "To persuade people, first understand the kinds of people",
+    "meaning": "Socrates calls oratory 'the art of enchanting the soul'. A real speaker must learn how souls differ and which kind of argument moves which kind of person, then match the speech to the listener.",
+    "apply": "Before your next presentation, write one line on what each key listener cares about most, and open with the point that serves them."
+   },
+   {
+    "type": "quote",
+    "text": "They will be hearers of many things and will have learned nothing",
+    "meaning": "In Socrates's Egyptian tale, King Thamus warns the inventor of writing that letters will weaken memory and give people the look of wisdom without the substance. Reading about something is not the same as knowing it.",
+    "apply": "After reading a report this week, close it and write its three main points from memory. Whatever you can't recall, you haven't learned yet."
+   },
+   {
+    "type": "quote",
+    "text": "For the creations of the painter have the attitude of life, and yet if you ask them a question they preserve a solemn silence.",
+    "meaning": "Socrates says written words are like paintings: they look alive, but cannot answer back or defend themselves. Real understanding lives in conversation, where ideas can be questioned and explained.",
+    "apply": "Don't just send the deck. Walk one key reader through it and invite their hardest questions, then revise based on what they ask."
+   },
+   {
+    "type": "quote",
+    "text": "Give me beauty in the inward soul; and may the outward and inward man be at one.",
+    "meaning": "The dialogue ends with Socrates's prayer to Pan. He asks that his inner character and outward life match, and that he count the wise as wealthy, wanting only as much gold as a moderate person needs.",
+    "apply": "Pick one value you claim at work, like candour, and check whether this week's calendar and emails actually show it."
+   }
+  ]
  }
 ]
