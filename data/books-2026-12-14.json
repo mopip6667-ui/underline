@@ -1279,5 +1279,90 @@
     "apply": "Pick one value you claim at work, like candour, and check whether this week's calendar and emails actually show it."
    }
   ]
+ },
+ {
+  "id": "merchants-of-grain-2026121415",
+  "author": "Dan Morgan",
+  "cards": [
+   {
+    "apply": "Map the hidden middlemen in an industry you cover: who handles the flow between producer and buyer, and how do they earn?",
+    "meaning": "Morgan profiles Cargill, Continental Grain, Louis Dreyfus, Bunge and André. In the 1970s these mostly family-owned, private companies handled the bulk of global grain exports, yet few outsiders knew their names.",
+    "text": "Five quiet firms moved most of the world's grain.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you analyse a private or family-controlled company, ask how its long horizon changes the decisions it can make.",
+    "meaning": "Several of the firms began in 19th-century Europe and spread with the grain trade to the Americas. Ownership stayed in a few families for generations, which let them think in decades and keep their books private.",
+    "text": "Grain traders are old family dynasties, not new money.",
+    "type": "idea"
+   },
+   {
+    "apply": "List what information your counterparties have that you don't. Close one gap before your next negotiation.",
+    "meaning": "Because the firms were private, they disclosed little about profits, positions or contracts. Morgan argues this opacity gave them a lasting edge over farmers, governments and the public.",
+    "text": "Secrecy is part of the business model.",
+    "type": "idea"
+   },
+   {
+    "apply": "Build a short weekly brief of leading indicators for your market so you see shifts before they show up in prices.",
+    "meaning": "The traders' advantage came from global networks reporting on crops, weather, freight and government plans. Knowing first where supply and demand were heading mattered more than owning the grain itself.",
+    "text": "Information, not grain, is the real product.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a low-margin business you study, find the volume and asset-turn numbers that really drive returns.",
+    "meaning": "Margins per bushel were small, so profit came from moving enormous quantities efficiently and from arbitrage between places and times. Scale and logistics were the moat.",
+    "text": "They earn on thin margins and huge volume.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next valuation, separate hard-to-replicate physical assets from the earnings they protect.",
+    "meaning": "The companies invested in storage, export terminals and shipping. Controlling the physical chain let them capture spreads others could not reach and made them hard to displace.",
+    "text": "Owning ports, elevators and ships locks in the trade.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the main price risk in one of your positions and decide whether you are paid to hold it or should hedge it.",
+    "meaning": "Futures markets such as the Chicago Board of Trade let the firms offset price risk on what they bought and sold. Their aim was to profit from the spread and the logistics, not from guessing price direction.",
+    "text": "Hedging lets traders take the deal, not the bet.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a big buyer spreads orders across many sellers, ask what the full picture looks like. Aggregate the signals yourself.",
+    "meaning": "Soviet buyers quietly bought huge amounts of US wheat from several firms at once, helped by US export subsidies. Prices then jumped, and the episode became known as the \"Great Grain Robbery.\"",
+    "text": "The 1972 Soviet purchase caught Washington off guard.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one holding for exposure to export controls, sanctions or trade deals. Note how a policy shift would hit earnings.",
+    "meaning": "After 1972, grain sales were tied to diplomacy and talk of a \"food weapon.\" Morgan shows how governments relied on private traders to carry out deals they only partly understood.",
+    "text": "Food became a tool of foreign policy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the segment and geographic notes in a company's filings to see where profits are booked, not just earned.",
+    "meaning": "The firms routed trade through affiliates abroad, notably in Switzerland. Morgan describes how this structure eased taxes and regulation and made their dealings even harder to trace.",
+    "text": "Offshore subsidiaries shaped where profits landed.",
+    "type": "idea"
+   },
+   {
+    "apply": "In any deal you structure, write down who bears the downside. Make sure it's priced, not just shifted.",
+    "meaning": "Growers faced weather, debt and volatile prices, while the merchants hedged and moved on. Morgan argues the system pushed much of the risk onto the least powerful players.",
+    "text": "Farmers carry the risk the traders avoid.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one essential commodity in your sector and identify the few firms that control its flow. Track them.",
+    "meaning": "Morgan's broader point is that a few unseen companies sit at the centre of the world's food supply. Understanding them is essential to understanding prices, politics and hunger.",
+    "text": "Whoever controls staples holds quiet power.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4f2a0a",
+  "createdAt": 1797281572356,
+  "library": "finance",
+  "order": 568,
+  "shelf": "materials",
+  "source": "hourly",
+  "title": "Merchants of Grain"
  }
 ]
