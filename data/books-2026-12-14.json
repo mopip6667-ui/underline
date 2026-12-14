@@ -848,5 +848,90 @@
     "apply": "When valuing a research-heavy company, list what its R&D has produced historically, not just what it promises. Weigh optionality honestly."
    }
   ]
+ },
+ {
+  "id": "feel-good-productivity-2026121410",
+  "title": "Feel-Good Productivity",
+  "author": "Ali Abdaal",
+  "color": "#1d4038",
+  "library": "work",
+  "shelf": "focus",
+  "order": 563,
+  "source": "hourly",
+  "createdAt": 1797263579310,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Feeling good fuels productivity, not the other way round.",
+    "meaning": "Abdaal flips the usual order: we assume success will make us happy, but positive emotion is what boosts energy, focus and creativity. He leans on Barbara Fredrickson's broaden-and-build research to argue that enjoying work makes us do more of it.",
+    "apply": "Before your hardest task this week, ask: what would make this more enjoyable? Change one thing, such as place, music or partner."
+   },
+   {
+    "type": "idea",
+    "text": "Approach work with the spirit of play.",
+    "meaning": "Play lowers the stakes and makes effort feel lighter. Abdaal suggests treating tasks as adventures, taking on a character, and adding curiosity or fun to routine work so it energises rather than drains.",
+    "apply": "Turn one dull task into a game: set a personal-best time or a quality challenge and track your score."
+   },
+   {
+    "type": "idea",
+    "text": "Feeling capable is a source of energy.",
+    "meaning": "Power, in Abdaal's sense, is self-belief built through competence. Small wins, a beginner's mindset and seeing yourself improve all raise confidence, and confidence makes hard work feel more doable.",
+    "apply": "Pick one skill gap at work and log a 20-minute practice session on it three days this week."
+   },
+   {
+    "type": "idea",
+    "text": "Teach what you learn to lock it in.",
+    "meaning": "Among his confidence boosters is the protégé effect: explaining something to others deepens your own understanding and makes you feel more competent.",
+    "apply": "Explain a model, framework or deal you studied recently to a colleague in five minutes."
+   },
+   {
+    "type": "idea",
+    "text": "Other people are a major energy source.",
+    "meaning": "Abdaal's third energiser is people. Working alongside others, sharing wins and doing small kindnesses create a sense of connection that makes work feel better and more sustainable.",
+    "apply": "Do one small unprompted favour for a teammate this week, like a useful intro, a review or a shared resource."
+   },
+   {
+    "type": "idea",
+    "text": "Procrastination often starts with unclear goals.",
+    "meaning": "When we don't know why or exactly what to do, we stall. Abdaal argues that clarity removes a key blocker: know the purpose behind a task and the concrete next action before you begin.",
+    "apply": "For a stalled project, write one line on why it matters and one specific next action, then calendar it."
+   },
+   {
+    "type": "idea",
+    "text": "Set goals you control and can act on soon.",
+    "meaning": "Abdaal proposes NICE goals: Near-term, Input-based, Controllable and Energising. Instead of distant outcome targets, focus on daily or weekly inputs within your control.",
+    "apply": "Turn one outcome goal into an input goal, e.g. 'read two 10-Ks a week' instead of 'find a great stock'."
+   },
+   {
+    "type": "idea",
+    "text": "Name the fear behind what you avoid.",
+    "meaning": "Many blocks are emotional, not logistical. Fear of failure or judgment drives avoidance, and simply acknowledging the fear tends to shrink it and makes action easier.",
+    "apply": "Write down the specific fear behind the task you keep postponing and the realistic worst case."
+   },
+   {
+    "type": "idea",
+    "text": "Make starting ridiculously easy.",
+    "meaning": "Inertia is strongest at the start. Abdaal recommends cutting friction by preparing your environment and choosing a tiny first step, since momentum usually carries you once you begin.",
+    "apply": "Define a two-minute first step for your most-avoided task and do just that today."
+   },
+   {
+    "type": "idea",
+    "text": "Burnout has three sources: overexertion, depletion, misalignment.",
+    "meaning": "Abdaal separates burnout from doing too much, from failing to recharge, and from work that clashes with your values. Each needs a different fix, so diagnose which one you're facing first.",
+    "apply": "Rate each of the three burnout types 1 to 5 for yourself this month and target the highest one."
+   },
+   {
+    "type": "idea",
+    "text": "Rest is part of the work, not a reward for it.",
+    "meaning": "Recharging is one of his sustainers. Creative hobbies, time in nature and genuine downtime restore energy, and sustained output depends on them rather than on pushing through.",
+    "apply": "Schedule a 20-minute phone-free walk on three workdays this week and guard it like a meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Align daily work with your values and long view.",
+    "meaning": "The deepest source of lasting energy is alignment: work that connects to what you care about and the life you want. Abdaal encourages imagining different future paths to see what truly matters.",
+    "apply": "Sketch two alternative five-year career paths and note which parts of your current role fit either."
+   }
+  ]
  }
 ]
