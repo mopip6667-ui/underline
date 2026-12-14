@@ -763,5 +763,90 @@
     "apply": "Pick one current mega-deal in the news. Ask who benefits from the price, who carries the risk, and who bears the debt."
    }
   ]
+ },
+ {
+  "id": "faraday-maxwell-and-the-electromagnetic-field-2026121409",
+  "title": "Faraday, Maxwell, and the Electromagnetic Field",
+  "author": "Nancy Forbes & Basil Mahon",
+  "color": "#4a1f24",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 562,
+  "source": "hourly",
+  "createdAt": 1797259979702,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A bookbinder's apprentice became Britain's greatest experimenter",
+    "meaning": "Michael Faraday left school early and was apprenticed to a London bookbinder, reading the science books he bound. With almost no mathematics, he became one of history's most important experimental physicists.",
+    "apply": "List one skill you're building outside formal training. Book 30 minutes this week to practise it on a real problem."
+   },
+   {
+    "type": "idea",
+    "text": "He turned lecture notes into a job offer",
+    "meaning": "Faraday attended Humphry Davy's lectures at the Royal Institution, wrote them up carefully and sent the bound notes to Davy. Soon after, in 1813, he was taken on as Davy's laboratory assistant.",
+    "apply": "Send someone you admire a piece of finished work, not a request. Summarise their idea well and show what you did with it."
+   },
+   {
+    "type": "idea",
+    "text": "Electricity and magnetism could make continuous motion",
+    "meaning": "In 1821 Faraday built a device where a current-carrying wire circled a magnet, the first conversion of electric current into continuous motion. It was the seed of the electric motor.",
+    "apply": "Pick one claim in your current analysis and test it with the simplest possible experiment or data pull before building on it."
+   },
+   {
+    "type": "idea",
+    "text": "A changing magnet makes a current: induction",
+    "meaning": "In 1831 Faraday showed that moving a magnet near a coil, or switching a nearby current on and off, induces a current. This principle underlies every generator and transformer powering the grid.",
+    "apply": "When you study a utility or industrial company, trace its revenue back to the physical process that creates it. Write that chain in one line."
+   },
+   {
+    "type": "idea",
+    "text": "He thought in pictures: lines of force",
+    "meaning": "Lacking algebra, Faraday imagined invisible lines of force filling the space around magnets and currents. Most physicists then saw space as empty, with forces acting at a distance; Faraday's field picture proved deeper.",
+    "apply": "Sketch the key relationships in your current project as a diagram before writing it up. Gaps show faster in a picture than in prose."
+   },
+   {
+    "type": "idea",
+    "text": "Keep a meticulous notebook of everything you try",
+    "meaning": "Faraday recorded thousands of numbered experiments in his laboratory diary, including failures. That record let him return to dead ends years later and spot patterns others missed.",
+    "apply": "Start a dated log for your investment ideas or decisions: what you expected and why. Review it monthly against what happened."
+   },
+   {
+    "type": "idea",
+    "text": "Explaining science to children was serious work",
+    "meaning": "Faraday helped launch the Royal Institution's Christmas lectures for young people and gave many of them, including The Chemical History of a Candle. He believed clear explanation was part of doing science well.",
+    "apply": "Explain your main thesis this week to someone outside your field in five minutes. Note where they get lost and fix that part."
+   },
+   {
+    "type": "idea",
+    "text": "Maxwell gave Faraday's intuition its mathematics",
+    "meaning": "James Clerk Maxwell, a gifted Scottish mathematician a generation younger, took Faraday's lines of force seriously and translated them into equations. The pairing of an intuitive experimenter and a theorist changed physics.",
+    "apply": "Pair up with a colleague whose strengths are opposite to yours, such as models versus field checks, on one open question this month."
+   },
+   {
+    "type": "idea",
+    "text": "A polymath who explained Saturn's rings and colour",
+    "meaning": "Before his field equations, Maxwell showed Saturn's rings must be made of many small particles, and in 1861 helped produce the first colour photograph using three filters. Range fed his big breakthrough.",
+    "apply": "Read one serious piece outside your sector this week. Write down one idea from it that could apply to your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Light turned out to be an electromagnetic wave",
+    "meaning": "Maxwell's equations predicted waves of electric and magnetic fields travelling at a speed matching the measured speed of light. He concluded that light itself is an electromagnetic wave, unifying optics with electricity.",
+    "apply": "Look for two metrics you track separately that may share one driver. Check whether they move together before modelling them apart."
+   },
+   {
+    "type": "idea",
+    "text": "Hertz proved the waves, and radio followed",
+    "meaning": "Maxwell died in 1879, aged 48, before his waves were detected. In the late 1880s Heinrich Hertz generated and detected them in the lab, opening the path to radio, radar and wireless communication.",
+    "apply": "Separate what is proven from what is predicted in your thesis. Name the evidence that would confirm the prediction and when it might arrive."
+   },
+   {
+    "type": "idea",
+    "text": "Curious basic research builds the industries of the future",
+    "meaning": "Neither man was chasing a product, yet motors, generators, power grids and wireless all grew from their work. The book argues that curiosity-driven science pays off in ways no one can schedule.",
+    "apply": "When valuing a research-heavy company, list what its R&D has produced historically, not just what it promises. Weigh optionality honestly."
+   }
+  ]
  }
 ]
