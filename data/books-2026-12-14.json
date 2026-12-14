@@ -338,5 +338,90 @@
     "apply": "Pick a technology you think is overhyped and list three second-order effects it could have on industries far from its own."
    }
   ]
+ },
+ {
+  "id": "the-book-on-investing-in-real-estate-with-no-and-low-money-down-2026121404",
+  "author": "Brandon Turner",
+  "cards": [
+   {
+    "apply": "List what you could offer a partner besides cash, such as deal-finding, management, or construction skills.",
+    "meaning": "Turner argues that buying property with little of your own money means substituting other resources: time, knowledge, creativity, relationships and hustle. Someone always funds the deal; your job is to bring enough value that they want to.",
+    "text": "Cash is only one resource you can bring to a deal.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before thinking about funding, underwrite one deal this week and confirm it cash-flows with conservative rent and vacancy.",
+    "meaning": "Lenders, partners and sellers all respond to the strength of the opportunity. Turner stresses that creative financing never rescues a mediocre property; it only works when the numbers are already strong.",
+    "text": "A great deal attracts money; a bad deal repels it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a target property: cut rent 10% and raise repairs 20%. Walk away if it no longer pays for itself.",
+    "meaning": "Borrowing most or all of the purchase price raises leverage, so small mistakes in rent, repairs or vacancy can wipe out cash flow. Turner warns that low-money-down investors must be even more disciplined than cash buyers.",
+    "text": "No money down never means no risk.",
+    "type": "idea"
+   },
+   {
+    "apply": "Price a duplex to fourplex in your area and estimate how much of the mortgage the other units would cover.",
+    "meaning": "Buying a small multifamily as your home lets you use owner-occupied loans with low down payments, such as FHA. Tenants in the other units help pay the mortgage while you learn landlording up close.",
+    "text": "House hacking: live in one unit, rent the rest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Draft a one-page term sheet for a hypothetical partnership: who contributes what, the split, and how either side can exit.",
+    "meaning": "One partner can bring money while another finds and manages the deal. Turner urges clear written agreements on roles, splits, decision rights and exit terms before any money moves, because vague partnerships end badly.",
+    "text": "Partnerships trade equity for capital or skill.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for listings sitting unsold for months and ask the agent whether the owner would consider carrying a note.",
+    "meaning": "Some owners, especially those who own outright, will accept payments over time instead of a lump sum. Terms like price, rate and down payment become negotiable, which can unlock deals banks would decline.",
+    "text": "Seller financing makes the owner your bank.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a two-sentence description of your investing approach you could share naturally with your network.",
+    "meaning": "Individuals with savings may lend against real estate for a fixed return. Turner advises building credibility first and talking about what you do, rather than asking strangers for money, and following securities and lending rules.",
+    "text": "Private money comes from people who already trust you.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any short-term loan, write down your exit plan and a backup exit before you sign.",
+    "meaning": "Hard money lenders lend mainly on the property's value, often for flips or rehabs, at high rates and points. It suits short projects with a clear exit, but becomes dangerous if a rehab or sale runs long.",
+    "text": "Hard money is expensive, short-term and deal-focused.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one distressed listing and estimate after-repair value, rehab cost and how much a 75% refinance would return.",
+    "meaning": "Buy below value, add value through renovation, rent it out, then refinance based on the higher appraisal to pull your cash back out. Done well, the same capital can fund the next property.",
+    "text": "Buy, rehab, rent, refinance, repeat.",
+    "type": "idea"
+   },
+   {
+    "apply": "Read your state's rules on lease options or rent-to-own before considering one, and note any required disclosures.",
+    "meaning": "With a lease and an option to buy, you can occupy or sublease a property now and purchase later at an agreed price. It needs little upfront cash but depends on careful contracts and local law.",
+    "text": "Lease options control property before you own it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Practice estimating a quick-sale price on three local properties, as an investor buyer would.",
+    "meaning": "A wholesaler puts a property under contract and assigns that contract to another investor for a fee. Turner frames it as a business that rewards marketing and negotiation, not a passive shortcut, and notes it has legal limits.",
+    "text": "Wholesaling turns deal-finding into cash.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one strategy from this book and set a 90-day goal, such as analysing 50 deals or making 5 offers.",
+    "meaning": "Turner closes by urging readers not to chase every technique. Choose the method that fits your situation, learn it deeply, and take action; the knowledge compounds with each completed deal.",
+    "text": "Pick one strategy and master it before stacking more.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3a3a",
+  "createdAt": 1797241969200,
+  "library": "finance",
+  "order": 557,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Book on Investing in Real Estate with No (and Low) Money Down"
  }
 ]
