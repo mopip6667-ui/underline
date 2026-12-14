@@ -1018,5 +1018,90 @@
     "apply": "Borrow a playbook from another industry for a problem you face, e.g. how airlines price seats, and test if it fits."
    }
   ]
+ },
+ {
+  "id": "the-lords-of-strategy-2026121412",
+  "title": "The Lords of Strategy",
+  "author": "Walter Kiechel III",
+  "color": "#4a2c12",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 565,
+  "source": "hourly",
+  "createdAt": 1797270804826,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Corporate strategy was invented, not discovered, in the 1960s.",
+    "meaning": "Kiechel argues that before the 1960s most companies planned budgets, not strategy. A handful of consultants turned 'how do we beat competitors?' into a discipline with its own tools and language.",
+    "apply": "Ask of your own plan this week: is it a budget with targets, or a real argument for why you'll win against named rivals?"
+   },
+   {
+    "type": "idea",
+    "text": "Bruce Henderson founded BCG on one big idea: think about competitors.",
+    "meaning": "Henderson launched the Boston Consulting Group in 1963. His insistence that strategy starts from your cost and position relative to rivals, not from internal goals, became the field's foundation.",
+    "apply": "For one business you cover, list its two closest rivals and write down where it's cheaper or better than each."
+   },
+   {
+    "type": "idea",
+    "text": "The experience curve: costs fall predictably as cumulative volume grows.",
+    "meaning": "BCG found that unit costs tended to drop by a steady share, often 20–30%, each time cumulative output doubled. The leader in volume could therefore become the leader in cost.",
+    "apply": "Check whether a company you follow is gaining or losing relative volume; cost advantage often follows share."
+   },
+   {
+    "type": "idea",
+    "text": "Market share became a strategic weapon, not just a scoreboard.",
+    "meaning": "If cost follows volume, then buying share early, even at thin margins, could pay off later. This logic drove aggressive pricing strategies and sometimes punishing price wars.",
+    "apply": "When a firm cuts price to grab share, test whether it really has a cost curve that rewards scale, or is just buying revenue."
+   },
+   {
+    "type": "idea",
+    "text": "The growth-share matrix: stars, cash cows, dogs, question marks.",
+    "meaning": "BCG's matrix plotted each unit by market growth and relative share. Cash cows funded question marks and stars; dogs were candidates for sale. It gave conglomerates a simple way to allocate capital.",
+    "apply": "Map a conglomerate or your own product lines on growth vs. share and ask where the cash really flows."
+   },
+   {
+    "type": "idea",
+    "text": "Bain & Company sold results, not reports.",
+    "meaning": "Bill Bain left BCG in 1973 to build a firm that worked with one company per industry and tied itself to measurable outcomes. Its model pulled consulting deeper into execution.",
+    "apply": "Next time you hand over analysis, attach one measurable result the recipient can track over 90 days."
+   },
+   {
+    "type": "idea",
+    "text": "Michael Porter gave strategy an economist's backbone.",
+    "meaning": "Porter's Five Forces, introduced in a 1979 Harvard Business Review article, explained profitability through industry structure: rivals, entrants, substitutes, buyers and suppliers. Strategy became about positioning.",
+    "apply": "Score one industry you cover on the five forces and note which force most caps its returns."
+   },
+   {
+    "type": "idea",
+    "text": "McKinsey had to catch up on strategy before leading it.",
+    "meaning": "Kiechel shows McKinsey, long focused on organisation, was jolted by BCG's success and built its own strategy practice in the 1970s. Competition among consultants spread the ideas fast.",
+    "apply": "Notice when a dominant player in your field is being out-thought by a smaller one, and what it would take to respond."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is 'Greater Taylorism': analysis applied to the whole firm.",
+    "meaning": "Kiechel's term links strategy to Frederick Taylor's scientific management. Where Taylor timed workers' motions, strategists measured costs, customers and competitors across entire companies.",
+    "apply": "Pick one decision you make by habit and gather the actual numbers behind it before deciding again."
+   },
+   {
+    "type": "idea",
+    "text": "The people side struck back with 'In Search of Excellence'.",
+    "meaning": "Peters and Waterman's 1982 bestseller, written by McKinsey consultants, argued culture and execution mattered as much as numbers. It was a backlash against strategy as pure analysis.",
+    "apply": "Pair your next quantitative recommendation with one note on who has to carry it out and whether they're able to."
+   },
+   {
+    "type": "idea",
+    "text": "Core competence shifted focus from markets to capabilities.",
+    "meaning": "Hamel and Prahalad's 1990 HBR article argued firms should build on deep skills that open many markets. Strategy looked inward again, at what a company can uniquely do.",
+    "apply": "Write down the one capability your team has that rivals would struggle to copy, and one way to use it more."
+   },
+   {
+    "type": "idea",
+    "text": "Private equity became strategy's most ruthless heir.",
+    "meaning": "Kiechel notes that buyout firms, several founded by consultants like Bain Capital, applied strategy tools with owners' money and control. The ideas moved from advising companies to running them.",
+    "apply": "When analysing a PE-owned company, ask which strategic levers the owners are pulling: cost, share, mix or leverage."
+   }
+  ]
  }
 ]
