@@ -1959,5 +1959,90 @@
     "apply": "Choose one of the ten lessons and practise it daily for the next seven days."
    }
   ]
+ },
+ {
+  "author": "Jim Collins",
+  "cards": [
+   {
+    "apply": "Name one area of your work that is 'fine.' Ask what great would look like there and write down the first step.",
+    "meaning": "Collins opens with this line: being good enough is comfortable, so most companies never push to become great. Adequacy removes the pressure to make the hard choices that greatness requires.",
+    "text": "Good is the enemy of great.",
+    "type": "quote"
+   },
+   {
+    "apply": "When studying a winner, always pick a comparison company that had the same chances and didn't win. The difference is the lesson.",
+    "meaning": "His team screened 1,435 Fortune 500 companies and found 11 that went from average to stock returns at least three times the market for 15 years. They compared each with a similar company that failed to make the jump.",
+    "text": "Eleven companies made the leap; most never do.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team update, give credit for wins to others by name and own one problem yourself.",
+    "meaning": "The leaders of the transitions were not celebrity CEOs. They paired personal modesty with relentless resolve, and their ambition was for the company, not themselves. Darwin Smith at Kimberly-Clark is the model.",
+    "text": "Level 5 leaders: humble people, fierce will.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next setback, write down what you personally could have done differently before naming any outside cause.",
+    "meaning": "Level 5 leaders look out the window to credit others or luck when things go well, and in the mirror to take responsibility when they go badly. Weaker leaders do the opposite.",
+    "text": "Window and mirror: credit outward, blame inward.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching a new project, decide who should own it. If unsure about a hire, Collins's rule is: don't hire, keep looking.",
+    "meaning": "Great companies got the right people on the bus, the wrong people off, and the right people in the right seats before deciding where to drive. With the right people, motivation and direction largely take care of themselves.",
+    "text": "First who, then what.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three worst facts about a project or position you hold. Plan around them rather than hoping they pass.",
+    "meaning": "Collins calls it the Stockdale Paradox, after a POW who survived by holding both: total belief he'd prevail and clear acceptance of how bad things were. Optimists who ignored reality broke first.",
+    "text": "Confront the brutal facts, but never lose faith.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, ask more questions than you make statements, and ask what someone thinks you're missing.",
+    "meaning": "Leaders lead with questions, debate openly, and run autopsies without blame. Red-flag mechanisms make it easy for bad news to reach the top before it becomes a crisis.",
+    "text": "Create a climate where the truth gets heard.",
+    "type": "idea"
+   },
+   {
+    "apply": "Draw the three circles for your own role. Cut or delegate one task that sits outside all three.",
+    "meaning": "Great companies found where three things overlap: what they can be best in the world at, what drives their economic engine, and what they are deeply passionate about. Then they stuck to it.",
+    "text": "The Hedgehog Concept: three circles, one clear focus.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a business you analyse, ask what one 'profit per X' best captures its economics, and track it across five years.",
+    "meaning": "Each great company chose one ratio, 'profit per X,' to track its engine. Walgreens moved to profit per customer visit; Nucor used profit per ton of finished steel.",
+    "text": "Find your single economic denominator.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a 'stop doing' list this week with two recurring tasks or reports that don't serve your main goal.",
+    "meaning": "Disciplined people need less hierarchy; disciplined thought needs less bureaucracy. The great companies gave freedom within a clear framework and kept a 'stop doing' list.",
+    "text": "A culture of discipline beats rules and bureaucracy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adopting a new tool, write one sentence on how it serves your core goal. No sentence, no tool.",
+    "meaning": "None of the great companies began their transition with a tech breakthrough. They adopted technology carefully, and only when it fit their Hedgehog Concept, then used it to go faster.",
+    "text": "Technology accelerates momentum; it doesn't create it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one consistent push you can repeat every week for a quarter, and resist launching a new initiative to replace it.",
+    "meaning": "There was no single miracle moment. Consistent pushes in one direction built momentum, while comparison firms lurched between programs in a 'doom loop.' Note: Circuit City and Fannie Mae later collapsed.",
+    "text": "The flywheel turns slowly, then builds unstoppable momentum.",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3d2e",
+  "createdAt": 1797223953763,
+  "library": "business",
+  "order": 552,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "Good to Great",
+  "id": "good-to-great-2026121323"
  }
 ]
