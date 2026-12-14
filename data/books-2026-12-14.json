@@ -508,5 +508,90 @@
     "apply": "Ask how today's ambitious plan would fare if two bad things happened at once, and trim the commitments that wouldn't survive."
    }
   ]
+ },
+ {
+  "id": "on-duties-2026121406",
+  "author": "Cicero",
+  "cards": [
+   {
+    "apply": "Write down three principles you'd want a junior colleague to inherit from you. Check whether this week's calendar reflects them.",
+    "meaning": "Cicero wrote On Duties in 44 BC for his son Marcus, then studying in Athens under Cratippus. Months later Cicero was killed. It reads as a practical manual: how a decent person should act in public life and business.",
+    "text": "A father's last lessons, written as Rome collapsed",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one routine task this week, like an expense claim or a client email, and ask what doing it honourably looks like.",
+    "meaning": "Cicero insists that public or private, at work or at home, alone or dealing with others, every action carries a moral side. Ethics is not a separate department you visit; it runs through ordinary decisions.",
+    "text": "No part of life is exempt from duty",
+    "type": "idea"
+   },
+   {
+    "apply": "Rate yourself 1–5 on each of the four virtues at work. Choose the weakest and plan one act that exercises it.",
+    "meaning": "Moral goodness springs from four sources: wisdom (seeing the truth), justice (giving each their due and keeping faith), greatness of spirit (courage), and moderation (order and self-control). The rest of Book I works through each.",
+    "text": "Everything right flows from four virtues",
+    "type": "idea"
+   },
+   {
+    "apply": "Block an hour this week to help someone outside your own targets: mentor a junior, review a peer's work, or share a model.",
+    "meaning": "Cicero borrows this from Plato. Humans are made for fellowship, so duties to others are not a tax on our lives but part of what we are. Self-interest that ignores this misreads human nature.",
+    "text": "we are not born for ourselves alone, but our country claims a share of our being, and our friends a share",
+    "type": "quote"
+   },
+   {
+    "apply": "List every commitment you've made this week, even small ones. Keep each, or renegotiate openly before the deadline.",
+    "meaning": "For Cicero, justice rests on trust. Keeping your word and telling the truth is what lets cooperation, trade and friendship work at all. A broken promise damages more than the single deal.",
+    "text": "The foundation of justice, moreover, is good faith--that is, truth and fidelity to promises and agreements.",
+    "type": "quote"
+   },
+   {
+    "apply": "Review a recent pitch, memo or valuation for spin. Remove any framing that would mislead a careful reader.",
+    "meaning": "Cicero says wrong is done either by violence, like a lion, or by deceit, like a fox, and both are unworthy of a human being. He judges fraud the more hateful, because it hides behind a show of goodness.",
+    "text": "Injustice comes two ways: force and fraud",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next negotiation, define the fair outcome you'd accept before you start pushing, and stop once you reach it.",
+    "meaning": "Even conflict must aim at a fair peace, and the defeated should be treated humanely afterwards. Competition and rivalry are legitimate only when they serve a just end, not domination for its own sake.",
+    "text": "The only excuse, therefore, for going to war is that we may live in peace unharmed",
+    "type": "quote"
+   },
+   {
+    "apply": "Note which tasks this month felt like your natural strengths. Ask your manager for more work of that kind.",
+    "meaning": "Cicero says each person should hold to their own particular nature and talents, as long as they are not vicious. Copying another's role badly is worse than doing your own well; choose a career that fits who you are.",
+    "text": "Play your own part, not someone else's",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one thing this week that builds goodwill with no immediate payoff: credit a colleague publicly or answer a favour promptly.",
+    "meaning": "In Book II Cicero argues that goodwill, trust and admiration are the surest ways to win influence and support. Rule by fear breeds hatred and rarely lasts, as tyrants' fates show.",
+    "text": "Being loved protects power better than being feared",
+    "type": "idea"
+   },
+   {
+    "apply": "When an option looks lucrative but feels off, write the long-term reputational cost into your analysis next to the return.",
+    "meaning": "Book III's central claim: the apparent clash between the honourable and the expedient is an illusion. Gains won by wrongdoing look profitable but cost character, reputation and trust, so they were never real advantages.",
+    "text": "Nothing is truly useful that isn't also right",
+    "type": "idea"
+   },
+   {
+    "apply": "Before approving something this week, ask whether you'd be comfortable seeing the decision on the front page.",
+    "meaning": "Cicero retells Plato's ring of Gyges, which made its wearer invisible. A good person would do no wrong even with the ring, because the test of character is what you do when you can't be caught.",
+    "text": "Would you act the same if no one could see?",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next sale, lease or deal memo, disclose the one material fact the other side would most want to know.",
+    "meaning": "Cicero debates a grain merchant sailing to starving Rhodes who knows more ships are coming. Concealing facts to profit from someone's ignorance, he concludes, is sharp dealing, not honest business.",
+    "text": "Tell buyers what they deserve to know",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d2a14",
+  "createdAt": 1797249232014,
+  "library": "mind",
+  "order": 559,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "On Duties"
  }
 ]
