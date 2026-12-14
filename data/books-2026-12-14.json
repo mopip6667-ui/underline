@@ -83,5 +83,90 @@
   "shelf": "islamic-science",
   "source": "hourly",
   "title": "The Rise of Early Modern Science: Islam, China, and the West"
+ },
+ {
+  "id": "the-soul-of-a-new-machine-2026121401",
+  "author": "Tracy Kidder",
+  "cards": [
+   {
+    "apply": "Pick one product your coverage universe sells and ask: who really built it, and how big was that team?",
+    "meaning": "Kidder spent months inside Data General as a small team raced to build a 32-bit minicomputer, codenamed Eagle, to answer DEC's VAX. The book won the 1982 Pulitzer and became the classic account of how hardware actually gets made.",
+    "text": "A computer company bets its future on a skunkworks team",
+    "type": "idea"
+   },
+   {
+    "apply": "In a company you follow, look past the flagship initiative and list the 'insurance' projects that could quietly win.",
+    "meaning": "Data General's official 32-bit effort was a new design in North Carolina. Tom West's group in Westborough pitched Eagle as an insurance policy, a less ambitious machine, and kept a low profile while the flagship stalled.",
+    "text": "The winning project started as the backup plan",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the one competitor move forcing a company's roadmap right now; test whether management is reacting or leading.",
+    "meaning": "DEC's VAX had shipped and Data General's customers wanted 32 bits. Eagle had to be fast, out soon, and able to run existing Eclipse software, so constraints from the market shaped almost every design choice.",
+    "text": "Competitive pressure defines the spec",
+    "type": "idea"
+   },
+   {
+    "apply": "When you study a competitor's product, note what it reveals about their structure, speed and priorities.",
+    "meaning": "West examined a VAX and saw DEC's processes reflected in the machine's design. He came away convinced Data General could compete, an early version of the idea that products mirror the organisations that build them.",
+    "text": "Tom West read a rival's org chart in its circuitry",
+    "type": "idea"
+   },
+   {
+    "apply": "Give a junior colleague a real stretch assignment this week, with clear stakes and room to own it.",
+    "meaning": "West's team recruited engineers just out of school, the 'Hardy Boys' on hardware and 'Microkids' on microcode. Their inexperience was a feature: they took on huge workloads and impossible schedules without the scepticism veterans carry.",
+    "text": "Hire hungry beginners who don't know it's impossible",
+    "type": "idea"
+   },
+   {
+    "apply": "Before kicking off a hard project, ask each person to explicitly commit, and let them say no.",
+    "meaning": "Recruits were asked to sign up: to accept that the work would consume their lives and do whatever it took. Kidder shows how a voluntary pledge, not orders, drove people through months of nights and weekends.",
+    "text": "'Signing up' turns a job into a commitment",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what truly motivates your best people; if it's the work itself, hand them the next hard problem first.",
+    "meaning": "Data General offered little in bonuses or stock. The engineers' reward for a successful machine was simply the chance to build the next one, Kidder's 'pinball' theory of motivation, where interesting work is the prize.",
+    "text": "The pinball reward: win, and you get to play again",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide what context your team truly needs to do great work, and share that even if you filter the noise.",
+    "meaning": "West deliberately buffered the team from corporate politics and rarely praised them openly, a style some called the mushroom theory. It focused effort but bred resentment, and Kidder shows both its power and its cost.",
+    "text": "Managers can shield teams by keeping them in the dark",
+    "type": "idea"
+   },
+   {
+    "apply": "When you model a tech launch, add buffer for testing and bring-up; it rarely goes as fast as the design phase.",
+    "meaning": "Much of the book follows the long grind of tracking down elusive hardware faults and timing glitches. The heroics of design are matched by the slow, unglamorous work of making a prototype actually run reliably.",
+    "text": "Debugging is where schedules go to die",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one deliverable you're polishing too long; set a ship date and define what 'good enough' means.",
+    "meaning": "West pushed for trade-offs that got a solid machine out the door rather than an elegant one that missed the market. Timing mattered as much as engineering brilliance in a race with DEC.",
+    "text": "Good enough, shipped on time, beats perfect and late",
+    "type": "idea"
+   },
+   {
+    "apply": "After a team success, make sure the people who did the work are named and rewarded by those above them.",
+    "meaning": "Eagle launched in 1980 as the Eclipse MV/8000 and sold well. Yet many engineers felt the credit went elsewhere, and the team soon dispersed, showing how companies often fail to keep the people behind their wins.",
+    "text": "The machine succeeded and the team scattered",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next management meeting or interview, ask what the engineers are excited to build next.",
+    "meaning": "Kidder's deeper subject is why people pour themselves into work: for craft, pride and the thrill of the hunt. Understanding that drive explains more about tech companies than balance sheets alone.",
+    "text": "The real product was the experience of building it",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a2a3a",
+  "createdAt": 1797231196360,
+  "library": "finance",
+  "order": 554,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "The Soul of a New Machine"
  }
 ]
