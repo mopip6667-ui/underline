@@ -678,5 +678,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "Normal Accidents"
+ },
+ {
+  "id": "barbarians-at-the-gate-2026121408",
+  "title": "Barbarians at the Gate",
+  "author": "Bryan Burrough & John Helyar",
+  "color": "#3a2440",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 561,
+  "source": "hourly",
+  "createdAt": 1797256408101,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A CEO who thought his stock cheap started a war",
+    "meaning": "In October 1988 RJR Nabisco CEO Ross Johnson proposed buying the company from its shareholders at $75 a share. By naming a price, he signalled the stock was undervalued and put the company in play for every buyout firm on Wall Street.",
+    "apply": "When management buys its own shares or bids for the company, ask what they know that the market doesn't. Re-check your valuation of one holding where insiders are buying."
+   },
+   {
+    "type": "idea",
+    "text": "Insiders bidding for their company face a built-in conflict",
+    "meaning": "Johnson was meant to get shareholders the highest price while trying to pay as little as possible himself. The book shows how that conflict shaped every move, and why boards form independent special committees to run such sales.",
+    "apply": "On any deal you work on, list who sits on both sides of the table. Ask how their incentives could quietly tilt the price."
+   },
+   {
+    "type": "idea",
+    "text": "Lavish perks revealed how management saw shareholders' money",
+    "meaning": "Johnson ran RJR with a fleet of corporate jets, sports-star endorsements and a headquarters move to Atlanta. The authors use these excesses to show how a company's cash can drift toward serving managers rather than owners.",
+    "apply": "Read the proxy statement of a company you follow. Note perks, aircraft use and pay that seem out of line with results."
+   },
+   {
+    "type": "idea",
+    "text": "Premier: a costly smokeless cigarette nobody wanted",
+    "meaning": "RJR poured heavy spending into Premier, a smokeless cigarette that smokers found unpleasant and that flopped in test markets. The failure helped convince Johnson the tobacco business would be valued more by private owners than by the public market.",
+    "apply": "Look at one big R&D or capex project in a company you cover. Ask what evidence exists that customers actually want it."
+   },
+   {
+    "type": "idea",
+    "text": "KKR's $90 counter-bid turned a buyout into an auction",
+    "meaning": "Henry Kravis of KKR was angered that Johnson had not brought the deal to him and quickly bid $90 a share. Ego, pride and rivalry between bankers became as important as spreadsheets in what followed.",
+    "apply": "In your next negotiation, note where personal pride is driving a side. Plan how to let them save face without overpaying."
+   },
+   {
+    "type": "idea",
+    "text": "The leaked management deal turned public opinion against Johnson",
+    "meaning": "Details of Johnson's proposed arrangement, which could have made him and a small team enormously rich, reached the press. The coverage cast him as the face of 1980s greed and weakened his standing with the board.",
+    "apply": "Before proposing any deal terms, imagine them on a newspaper front page. If they look indefensible, restructure them now."
+   },
+   {
+    "type": "idea",
+    "text": "Junk bonds made a $25 billion buyout possible",
+    "meaning": "The deal leaned on huge amounts of borrowed money, with Drexel Burnham's high-yield bonds a key part of KKR's financing. Ted Forstmann of Forstmann Little dismissed such paper as worthless 'wampum' and warned it was dangerous.",
+    "apply": "When you model a leveraged deal, stress-test the interest cover at higher rates and lower cash flow. Note the point where debt service fails."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers' fees rewarded doing the deal, not doing it well",
+    "meaning": "Investment banks, lawyers and advisers collected hundreds of millions in fees whatever happened to the company afterward. The book shows how that pay structure pushed everyone toward a bigger, faster deal.",
+    "apply": "For any adviser you rely on, write down how they get paid. Weigh their advice against what earns them the most."
+   },
+   {
+    "type": "idea",
+    "text": "Clever financial engineering can't hide a shaky bid",
+    "meaning": "First Boston entered late with a bid built around an aggressive tax structure. The board doubted it could be financed and closed in time, and it fell away; credibility counted as much as the headline number.",
+    "apply": "When comparing offers or projects, score certainty of execution beside the headline price. A lower sure thing can beat a higher maybe."
+   },
+   {
+    "type": "idea",
+    "text": "The board chose KKR even though Johnson bid slightly more",
+    "meaning": "KKR won at about $109 a share against the management group's nominal $112. The special committee judged KKR's package to be worth as much or more and its terms better for shareholders and employees.",
+    "apply": "Don't rank bids on price alone. Compare the form of payment, conditions and what happens to the business after closing."
+   },
+   {
+    "type": "idea",
+    "text": "A winning bid can still be a poor investment",
+    "meaning": "KKR won the auction but carried a massive debt load at a full price. The investment went on to deliver disappointing returns, a reminder that the winner of a bidding war often overpays.",
+    "apply": "Set your walk-away price before the next auction or negotiation starts. Write it down and stick to it when the bidding gets heated."
+   },
+   {
+    "type": "idea",
+    "text": "The deal became the symbol of an era's excess",
+    "meaning": "Burrough and Helyar tell the story through the people involved, showing how greed, rivalry and easy credit drove the largest buyout of its time. The book remains a classic on how deals really get done.",
+    "apply": "Pick one current mega-deal in the news. Ask who benefits from the price, who carries the risk, and who bears the debt."
+   }
+  ]
  }
 ]
