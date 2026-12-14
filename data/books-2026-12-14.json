@@ -168,5 +168,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "The Soul of a New Machine"
+ },
+ {
+  "id": "zen-in-the-martial-arts-2026121402",
+  "title": "Zen in the Martial Arts",
+  "author": "Joe Hyams",
+  "color": "#3b1414",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 555,
+  "source": "hourly",
+  "createdAt": 1797234761371,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Empty your cup before you try to learn.",
+    "meaning": "Hyams retells the Zen story of a teacher who keeps pouring tea into a full cup. A mind already full of opinions has no room for new skill, so real learning starts by setting aside what you think you know.",
+    "apply": "In your next meeting with an expert, hold back your view for the first ten minutes and only ask questions."
+   },
+   {
+    "type": "idea",
+    "text": "Mastery is mostly patience with small steps.",
+    "meaning": "His teachers refused to rush him toward flashy techniques. Progress in martial arts comes from repeating basics until they are automatic, and impatience is usually the thing that stalls growth.",
+    "apply": "Pick one basic skill in your job, like building a clean model, and practise it deliberately for 20 minutes daily this week."
+   },
+   {
+    "type": "idea",
+    "text": "Be like water: adapt instead of resisting.",
+    "meaning": "Bruce Lee, one of Hyams' teachers, taught that water takes the shape of any container yet can wear down stone. Rigid plans break under pressure; flexible ones flow around obstacles.",
+    "apply": "When a deal or project hits a snag, list three alternative routes before pushing harder on the original plan."
+   },
+   {
+    "type": "idea",
+    "text": "Unnecessary force wastes energy and invites defeat.",
+    "meaning": "Hyams learned that straining and tensing made his strikes slower, not stronger. Effortless technique comes from relaxed control, using only the effort a task truly needs.",
+    "apply": "Notice one task this week you are overworking, and define what 'good enough' looks like before you start."
+   },
+   {
+    "type": "idea",
+    "text": "Anger hands control to your opponent.",
+    "meaning": "A fighter who loses his temper becomes predictable and easy to beat. Staying calm under provocation keeps your judgment intact, which is the real advantage in any contest.",
+    "apply": "Next time an email irritates you, wait an hour before replying and reread it once with fresh eyes."
+   },
+   {
+    "type": "idea",
+    "text": "The bamboo bends under snow and springs back.",
+    "meaning": "Softness can outlast hardness. Yielding to a force for a moment, rather than meeting it head on, lets you recover and redirect it, a core idea in arts like judo and aikido.",
+    "apply": "In a tense negotiation, concede a minor point early to lower the pressure, then steer toward what matters most."
+   },
+   {
+    "type": "idea",
+    "text": "Live in the moment, not in the next move.",
+    "meaning": "Zen practice trains attention on the present action. A fighter thinking about what comes next misses what is happening now, and the same scattered attention hurts work quality.",
+    "apply": "Single-task your most important work block this week: one window, phone away, one clear goal."
+   },
+   {
+    "type": "idea",
+    "text": "Turn your weaknesses into teachers.",
+    "meaning": "Hyams describes how injuries and limits forced him to find new methods. Rather than hiding weak points, a good student studies them, because they show exactly where to grow.",
+    "apply": "Ask a colleague for one specific weakness in your recent work and plan one fix for it."
+   },
+   {
+    "type": "idea",
+    "text": "Defeat is a lesson, not a verdict.",
+    "meaning": "Losing a bout is useful only if you examine why it happened. The ego wants to forget failure, but the disciplined student replays it to extract the lesson.",
+    "apply": "Write a short post-mortem on a recent miss: what happened, why, and one change you will make."
+   },
+   {
+    "type": "idea",
+    "text": "See the fight in your mind before it starts.",
+    "meaning": "Hyams describes mental rehearsal as part of training: picturing a technique done well prepares the body to perform. Preparation of the mind lowers fear and sharpens execution.",
+    "apply": "Before your next big presentation or call, spend five minutes visualising it going smoothly, including tough questions."
+   },
+   {
+    "type": "idea",
+    "text": "Ki: focused energy comes from a calm centre.",
+    "meaning": "Martial traditions describe ki as inner energy directed by breath and intention. Whatever its nature, the practical lesson is that calm breathing and focus produce more power than tension.",
+    "apply": "Before a high-pressure moment, take three slow breaths, exhaling longer than you inhale."
+   },
+   {
+    "type": "idea",
+    "text": "The real opponent is yourself.",
+    "meaning": "For Hyams, the deepest lesson of the martial arts is self-mastery. Beating others matters less than overcoming your own fear, laziness and ego, which carries into every part of life.",
+    "apply": "Pick one habit that holds you back and set one small rule to beat it each day this week."
+   }
+  ]
  }
 ]
