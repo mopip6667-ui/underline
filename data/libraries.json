@@ -15,12 +15,12 @@
        "t": "The Joys of Compounding"
       },
       {
-       "a": "William Green",
-       "t": "Richer, Wiser, Happier"
+       "a": "Benjamin Graham & David Dodd",
+       "t": "Security Analysis"
       },
       {
-       "t": "Security Analysis",
-       "a": "Benjamin Graham & David Dodd"
+       "a": "Fred Schwed Jr.",
+       "t": "Where Are the Customers' Yachts?"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "The Soul of a New Machine",
-       "a": "Tracy Kidder"
+       "a": "Tracy Kidder",
+       "t": "The Soul of a New Machine"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Jack: Straight from the Gut",
-       "a": "Jack Welch"
+       "a": "Lee Iacocca",
+       "t": "Iacocca: An Autobiography"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "An American Saga: Juan Trippe and His Pan Am Empire"
       },
       {
-       "t": "Jet Age",
-       "a": "Sam Howe Verhovek"
+       "a": "Sam Howe Verhovek",
+       "t": "Jet Age"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Stuff Matters",
-       "a": "Mark Miodownik"
+       "a": "Dan Morgan",
+       "t": "Merchants of Grain"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "Last Man Standing"
       },
       {
-       "a": "Adam Tooze",
-       "t": "Crashed"
+       "a": "Bryan Burrough & John Helyar",
+       "t": "Barbarians at the Gate"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Grocery"
       },
       {
-       "t": "Billion Dollar Brand Club",
-       "a": "Lawrence Ingrassia"
+       "a": "Alecia Swasy",
+       "t": "Soap Opera"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "t": "The Innovator's Prescription",
-       "a": "Clayton Christensen"
+       "a": "Rebecca Skloot",
+       "t": "The Immortal Life of Henrietta Lacks"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "The Great Escape",
-       "a": "Angus Deaton"
+       "a": "David Graeber",
+       "t": "Debt: The First 5,000 Years"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "James Gleick",
-       "t": "Genius"
-      },
-      {
        "a": "Barbara Goldsmith",
        "t": "Obsessive Genius"
       },
       {
-       "t": "The Age of Wonder",
-       "a": "Richard Holmes"
+       "a": "Richard Holmes",
+       "t": "The Age of Wonder"
+      },
+      {
+       "a": "Nancy Forbes & Basil Mahon",
+       "t": "Faraday, Maxwell, and the Electromagnetic Field"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Lost History"
       },
       {
-       "t": "The Rise of Early Modern Science",
-       "a": "Toby Huff"
+       "a": "Howard R. Turner",
+       "t": "Science in Medieval Islam"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Endless Forms Most Beautiful"
       },
       {
-       "t": "What Is Life?",
-       "a": "Erwin Schrödinger"
+       "a": "Jerry A. Coyne",
+       "t": "Why Evolution Is True"
       }
      ]
     }
@@ -269,9 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "The Annals",
-       "a": "Tacitus",
-       "free": true
+       "a": "Kyle Harper",
+       "t": "The Fate of Rome"
       }
      ]
     },
@@ -288,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Crusades Through Arab Eyes",
-       "a": "Amin Maalouf"
+       "a": "María Rosa Menocal",
+       "t": "The Ornament of the World"
       }
      ]
     },
@@ -298,16 +297,16 @@
      "name": "Great Commanders",
      "suggest": [
       {
-       "a": "Robin Lane Fox",
-       "t": "Alexander the Great"
-      },
-      {
        "a": "Charles Esdaile",
        "t": "Napoleon's Wars"
       },
       {
        "a": "Winston S. Churchill",
        "t": "Marlborough: His Life and Times"
+      },
+      {
+       "a": "Tim Blanning",
+       "t": "Frederick the Great: King of Prussia"
       }
      ]
     },
@@ -324,8 +323,8 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "t": "Shaka Zulu",
-       "a": "E. A. Ritter"
+       "a": "E. A. Ritter",
+       "t": "Shaka Zulu"
       }
      ]
     }
@@ -351,9 +350,8 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Anabasis",
-       "a": "Xenophon",
-       "free": true
+       "a": "Edith Hall",
+       "t": "Aristotle's Way"
       }
      ]
     },
@@ -362,16 +360,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "Ward Farnsworth",
-       "t": "The Practicing Stoic"
-      },
-      {
        "a": "William B. Irvine",
        "t": "The Stoic Challenge"
       },
       {
-       "t": "Breakfast with Seneca",
-       "a": "David Fideler"
+       "a": "David Fideler",
+       "t": "Breakfast with Seneca"
+      },
+      {
+       "a": "Ryan Holiday",
+       "t": "Courage Is Calling"
       }
      ]
     },
@@ -390,9 +388,9 @@
        "t": "On Duties"
       },
       {
-       "a": "Jean-Jacques Rousseau",
+       "a": "Lucretius",
        "free": true,
-       "t": "The Social Contract"
+       "t": "On the Nature of Things"
       }
      ]
     }
@@ -417,8 +415,8 @@
        "t": "Irrationality"
       },
       {
-       "a": "Richard H. Thaler",
-       "t": "The Winner's Curse"
+       "a": "David Halpern",
+       "t": "Inside the Nudge Unit"
       }
      ]
     },
@@ -435,8 +433,8 @@
        "t": "Risk: A User's Guide"
       },
       {
-       "t": "The Logic of Failure",
-       "a": "Dietrich Dörner"
+       "a": "Charles Perrow",
+       "t": "Normal Accidents"
       }
      ]
     },
@@ -453,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "t": "How to Decide",
-       "a": "Annie Duke"
+       "a": "Brian Christian & Tom Griffiths",
+       "t": "Algorithms to Live By"
       }
      ]
     }
@@ -479,8 +477,8 @@
        "t": "The Lords of Strategy"
       },
       {
-       "t": "Competing for the Future",
-       "a": "Gary Hamel & C. K. Prahalad"
+       "a": "Rita McGrath",
+       "t": "Seeing Around Corners"
       }
      ]
     },
@@ -493,12 +491,12 @@
        "t": "Founders at Work"
       },
       {
-       "t": "Good to Great",
-       "a": "Jim Collins"
+       "a": "Michael E. Gerber",
+       "t": "The E-Myth Revisited"
       },
       {
-       "t": "The E-Myth Revisited",
-       "a": "Michael E. Gerber"
+       "a": "Jim Collins & Jerry I. Porras",
+       "t": "Built to Last"
       }
      ]
     }
@@ -519,12 +517,12 @@
        "t": "The Slight Edge"
       },
       {
-       "t": "Make Your Bed",
-       "a": "William H. McRaven"
+       "a": "Charles Duhigg",
+       "t": "Smarter Faster Better"
       },
       {
-       "t": "Smarter Faster Better",
-       "a": "Charles Duhigg"
+       "a": "Angela Duckworth",
+       "t": "Grit"
       }
      ]
     },
@@ -541,8 +539,8 @@
        "t": "Feel-Good Productivity"
       },
       {
-       "a": "Gloria Mark",
-       "t": "Attention Span"
+       "a": "Daniel Goleman",
+       "t": "Focus: The Hidden Driver of Excellence"
       }
      ]
     }

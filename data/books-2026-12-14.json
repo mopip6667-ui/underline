@@ -1,0 +1,87 @@
+[
+ {
+  "id": "the-rise-of-early-modern-science-2026121400",
+  "author": "Toby E. Huff",
+  "cards": [
+   {
+    "apply": "Next time a rival outperforms you, ask what structures they have, not just what talent they have. Write down one.",
+    "meaning": "Huff, a sociologist, starts from a fact: for centuries Arabic-language science outpaced Europe's, and China led in many technologies. So why did modern science take root in Europe? He argues the answer lies less in brilliance than in institutions.",
+    "text": "The real puzzle: why Europe, when others were ahead?",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one forum on your team where people can challenge a plan safely. If none exists, propose a monthly one.",
+    "meaning": "Huff's core claim is that sustained inquiry needs places where people can question received ideas without needing permission from religious or political authority. Genius alone is fragile; protected institutions let it compound across generations.",
+    "text": "Science needs protected neutral spaces to grow.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at the entities in a deal you're reviewing. Note which ones have real legal autonomy and which depend on one person.",
+    "meaning": "In the 12th and 13th centuries, revived Roman law and church canon law gave Europe the idea of the corporation: a legal person that could own property, make its own rules and outlive its members. Cities, guilds and universities all used it.",
+    "text": "Europe's legal revolution invented the self-governing body.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one core skill your field depends on and build it into a routine you or your team repeat every week, not just when inspired.",
+    "meaning": "Medieval European universities were chartered, self-governing corporations, and Aristotle's natural philosophy and logic sat at the core of the arts curriculum. That meant thousands of students were trained to reason about nature as a matter of routine.",
+    "text": "Universities made natural philosophy part of every degree.",
+    "type": "idea"
+   },
+   {
+    "apply": "When structuring something meant to last, ask: does it survive if the founder leaves? If not, document the rules that would let it.",
+    "meaning": "Huff argues that classical Islamic law recognised individuals, not abstract legal persons. So there was no ready legal form for an autonomous, self-ruling body of scholars that could set its own curriculum and standards.",
+    "text": "Islamic law had no place for the corporate person.",
+    "type": "idea"
+   },
+   {
+    "apply": "Reread the founding terms behind one fund, mandate or budget you work under. Note what it quietly excludes.",
+    "meaning": "Madrasas were funded as waqfs, charitable trusts tied to the founder's stated terms, and centred on religious law. Huff argues this tied teaching to the founder's purpose, leaving philosophy and natural science largely outside the formal syllabus.",
+    "text": "The madrasa was bound by its founder's wishes.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the projects in your work that rely on a single sponsor. Find a second champion for the most important one.",
+    "meaning": "In Huff's account, philosophy, astronomy and natural science, then called the 'foreign sciences', were pursued by brilliant individuals under the patronage of rulers or in private study, not taught as a protected part of the curriculum. Patronage could vanish with one ruler.",
+    "text": "The 'foreign sciences' lived on private patronage.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one piece of knowledge that lives in a single colleague's head into a written checklist anyone can use.",
+    "meaning": "Learning in the Islamic world was certified by the ijaza, a personal licence from a teacher. Huff contrasts this with European degrees granted by a corporate faculty, which created shared, impersonal standards that outlasted any one master.",
+    "text": "Licences from teachers, not degrees from institutions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of your best recent win: what would let it be repeated without the people who made it happen? Capture that.",
+    "meaning": "Huff credits real achievements: the Maragha observatory, Ibn al-Shatir's planetary models that are mathematically close to Copernicus's, Ibn al-Nafis on pulmonary circulation. Yet the Istanbul observatory was torn down in 1580, soon after it opened.",
+    "text": "Brilliant results did not guarantee lasting institutions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how your organisation rewards people. If one metric decides promotion, note what valuable work it ignores.",
+    "meaning": "Huff argues that in imperial China, careers ran through a state examination system centred on the Confucian classics, and astronomy served the court's calendar. Without autonomous institutions, independent natural inquiry had little room to grow.",
+    "text": "China had technical genius but a single path to status.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you rely on a big explanatory thesis, read its best critic before acting on it. Note one point the critic wins.",
+    "meaning": "Historians such as George Saliba dispute this kind of argument, stressing how much original science continued in Islamic lands after the supposed decline and how Copernicus may have drawn on that work. Read Huff as a strong case, not a final verdict.",
+    "text": "A contested thesis worth arguing with.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, write down one rule or process that would keep a good practice on your team alive after you move on.",
+    "meaning": "Huff's lasting lesson is that knowledge grows when legal and social structures protect inquiry, set shared standards and survive their founders. Talent is everywhere; durable institutions that reward questioning are rare.",
+    "text": "Institutions, not individuals, make progress compound.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a3f12",
+  "createdAt": 1797227641053,
+  "library": "science",
+  "order": 553,
+  "shelf": "islamic-science",
+  "source": "hourly",
+  "title": "The Rise of Early Modern Science: Islam, China, and the West"
+ }
+]
