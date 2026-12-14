@@ -933,5 +933,90 @@
     "apply": "Sketch two alternative five-year career paths and note which parts of your current role fit either."
    }
   ]
+ },
+ {
+  "id": "the-mind-is-flat-2026121411",
+  "title": "The Mind Is Flat",
+  "author": "Nick Chater",
+  "color": "#2a4a24",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 564,
+  "source": "hourly",
+  "createdAt": 1797267174065,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Your mind has no hidden depths, only the surface.",
+    "meaning": "Chater argues there is no inner sea of beliefs, motives and desires waiting to be discovered. The mind is flat: it improvises thought and behaviour moment by moment, and the 'depths' are a story we tell afterwards.",
+    "apply": "Next time you ask 'what do I really want?', try asking what you would choose right now with the options in front of you."
+   },
+   {
+    "type": "idea",
+    "text": "The rich visual world you see is a grand illusion.",
+    "meaning": "We only see sharp detail and colour at the tiny centre of gaze. The brain fills in the rest and moves the eyes so quickly that it feels as if the whole scene is present at once, when it is being sampled bit by bit.",
+    "apply": "Before signing off a deck or model, check it cell by cell. A confident glance over the whole page sees far less than it feels."
+   },
+   {
+    "type": "idea",
+    "text": "The brain answers one question at a time.",
+    "meaning": "Chater's 'cycle of thought' says the brain works on one interpretation of the world at a time. Like a Necker cube that flips but never shows both views at once, we can't truly attend to two things together.",
+    "apply": "Block one 60-minute session this week for a single task, with messages and tabs closed, and compare the output to a multitasked hour."
+   },
+   {
+    "type": "idea",
+    "text": "Feelings are interpretations of the body, not readouts.",
+    "meaning": "Physical arousal is vague: a racing heart could be fear, excitement or attraction. The mind decides what emotion it is by reading the situation, as classic experiments with injected adrenaline and a wobbly bridge suggested.",
+    "apply": "Before a big pitch, relabel the nerves out loud as 'I'm excited'. Same body, different story, often a better performance."
+   },
+   {
+    "type": "idea",
+    "text": "We invent reasons for choices after the fact.",
+    "meaning": "In 'choice blindness' studies, people were secretly handed the photo they had not chosen, and many confidently explained why they preferred it. Our explanations are made up on the spot, not read from an inner file.",
+    "apply": "When a team member defends a decision, ask for the evidence that was available beforehand, not the reasons that came after."
+   },
+   {
+    "type": "idea",
+    "text": "Characters in novels have no hidden depths. Neither do we.",
+    "meaning": "Chater compares us to fictional characters: asking what Anna Karenina 'really' felt beyond the text has no answer. Our inner lives are similarly made of the specific thoughts we have, not a fuller self behind them.",
+    "apply": "Judge people, including yourself, by what they actually say and do over time, not by guesses about hidden motives."
+   },
+   {
+    "type": "idea",
+    "text": "There is no secret unconscious thinking going on.",
+    "meaning": "The popular idea that a problem 'incubates' in a hidden mind is, for Chater, a myth. The breakthrough after a break comes from looking at the problem fresh, not from a backstage worker solving it in the dark.",
+    "apply": "Stuck on an analysis? Step away, then restart from a blank page rather than rereading your old notes and repeating the same path."
+   },
+   {
+    "type": "idea",
+    "text": "Preferences are made up on the spot, and they wobble.",
+    "meaning": "Because there is no stored list of values, our choices shift with framing, anchors and the options on display. Prices, risks and trade-offs are judged by comparison with what is nearby, not against a fixed inner scale.",
+    "apply": "When valuing an asset, write down your own number before looking at the asking price or comps, so the anchor doesn't set it for you."
+   },
+   {
+    "type": "idea",
+    "text": "Consciousness is the brain's interpretation of what it senses.",
+    "meaning": "We are only ever aware of the meaning the brain gives to sensory input, never the raw processing. That's why we can't introspect how we recognise a face or produce a sentence: there's nothing there to observe.",
+    "apply": "Don't trust 'gut feel' explanations of expertise. Ask experts for worked examples and outcomes, which can be checked."
+   },
+   {
+    "type": "idea",
+    "text": "The mind is a tradition built from past precedents.",
+    "meaning": "Each new thought reuses and reshapes memory traces of earlier ones. We are consistent not because of a fixed inner core, but because today's thinking follows grooves laid down by yesterday's, like case law building on precedent.",
+    "apply": "To change a habit of thought, deliberately repeat the new pattern in small daily cases until it becomes your default precedent."
+   },
+   {
+    "type": "idea",
+    "text": "Character is a pattern you can reshape, not a fixed fate.",
+    "meaning": "If there is no deep, hidden self, then who we are is the sum of how we keep interpreting the world. That's freeing: changing the stories and precedents we follow genuinely changes the person we become.",
+    "apply": "Pick one trait you want, say decisiveness, and practise it in three low-stakes decisions this week."
+   },
+   {
+    "type": "idea",
+    "text": "Creativity is finding new links between old precedents.",
+    "meaning": "Chater sees intelligence as imaginative leaps that stretch past experience to fit new situations. Our greatest strength is not hidden depth but the ability to improvise fresh meaning from what we have already met.",
+    "apply": "Borrow a playbook from another industry for a problem you face, e.g. how airlines price seats, and test if it fits."
+   }
+  ]
  }
 ]
