@@ -1364,5 +1364,90 @@
   "shelf": "materials",
   "source": "hourly",
   "title": "Merchants of Grain"
+ },
+ {
+  "id": "algorithms-to-live-by-2026121416",
+  "title": "Algorithms to Live By",
+  "author": "Brian Christian and Tom Griffiths",
+  "color": "#2c2c54",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 569,
+  "source": "hourly",
+  "createdAt": 1797285189614,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Look first, then leap: the 37% rule for choosing.",
+    "meaning": "In the classic 'secretary problem', the best strategy is to spend the first 37% of your options or time only looking, then commit to the first one better than all before. It still fails often, but nothing does better when you can't go back.",
+    "apply": "For your next hire or apartment search, set a 'looking only' window up front, then commit to the first option that beats it."
+   },
+   {
+    "type": "idea",
+    "text": "Explore when time is long; exploit when it runs short.",
+    "meaning": "The value of trying something new depends on how long you'll get to enjoy what you find. That's why the young sample widely and the old favour proven friends and places: it's a rational response to a shrinking horizon, not just habit.",
+    "apply": "Early in a new role, try new tools and contacts deliberately. Near a deadline, stick with what you know works."
+   },
+   {
+    "type": "idea",
+    "text": "Give untested options the benefit of the doubt.",
+    "meaning": "Algorithms like Upper Confidence Bound pick options by their best plausible value, not their average so far. This 'optimism in the face of uncertainty' minimises regret: you test new options enough to find winners without dropping proven ones.",
+    "apply": "This week, try one vendor, analyst or source you've ignored only because you lack data on them."
+   },
+   {
+    "type": "idea",
+    "text": "Tidiness has a price; skip sorting what you rarely search.",
+    "meaning": "Sorting costs grow faster than the pile itself, so being tidy is not automatically efficient. If you'll seldom look for something, leaving it unsorted and searching when needed is often the smarter trade.",
+    "apply": "Stop filing email into folders. Archive everything and rely on search, and spend the saved time on real work."
+   },
+   {
+    "type": "idea",
+    "text": "Keep what you used most recently closest at hand.",
+    "meaning": "When memory fills, computers evict the least recently used item. The authors argue a messy pile with recent papers on top is a self-organising cache, and cite research suggesting slower recall with age partly reflects a bigger store to search.",
+    "apply": "Put the files and tools you touched this week at the front of your desk and desktop; push the rest back."
+   },
+   {
+    "type": "idea",
+    "text": "Decide what you're optimising before you schedule.",
+    "meaning": "Different goals need different rules. Doing the task due soonest first minimises your worst lateness; doing the shortest task first minimises the total time people wait. Without a chosen metric, you're busy but not effective.",
+    "apply": "Write today's goal at the top of your to-do list (fewest late items, or most items done) and order tasks to match it."
+   },
+   {
+    "type": "idea",
+    "text": "Batch interruptions so switching doesn't eat your day.",
+    "meaning": "When a system spends all its time switching between tasks and none doing them, it's 'thrashing'. Computers fix this by grouping interrupts together; people can do the same by handling messages at set intervals.",
+    "apply": "Check email and chat at three fixed times tomorrow and close them in between."
+   },
+   {
+    "type": "idea",
+    "text": "Good predictions start with knowing the shape of the data.",
+    "meaning": "Lifespans cluster around an average; film grosses and city sizes follow power laws, where the longer something has run, the longer it's likely to last. Using Bayes' rule with the right prior beats guessing from one data point.",
+    "apply": "Before forecasting a deal's timeline or a stock's run, ask: does this usually cluster around an average or have a long tail?"
+   },
+   {
+    "type": "idea",
+    "text": "Thinking more isn't always better: beware overfitting.",
+    "meaning": "A model with too many factors fits past noise and predicts the future badly. Cross-validation, penalising complexity and stopping early keep decisions robust. Sometimes a simple rule beats an elaborate analysis.",
+    "apply": "Cut your next valuation or forecast model down to its three biggest drivers and see if the answer really changes."
+   },
+   {
+    "type": "idea",
+    "text": "When a problem is too hard, relax the rules first.",
+    "meaning": "Many problems can't be solved perfectly in any reasonable time. Computer scientists drop a constraint, solve the easier version, then bring the constraint back, getting a good-enough answer fast and a sense of what's possible.",
+    "apply": "Stuck on a plan? Ask 'what would I do if budget or time were no object?', then scale that answer back to reality."
+   },
+   {
+    "type": "idea",
+    "text": "After a failure, retry with ever-longer waits.",
+    "meaning": "Networks avoid overload with exponential backoff: after each failed send, the wait before retrying roughly doubles. The authors suggest the same for flaky relationships: never close the door, but stretch your patience interval.",
+    "apply": "For an unanswered pitch or follow-up, space reminders at 1, 2, then 4 weeks instead of nagging every few days."
+   },
+   {
+    "type": "idea",
+    "text": "Be computationally kind: do the hard thinking for others.",
+    "meaning": "Asking 'where do you want to eat?' hands someone a hard search problem. Proposing two concrete options does the work for them. The authors call this computational kindness: shaping choices so others have less to compute.",
+    "apply": "In your next meeting request, propose two specific times instead of asking 'when works for you?'"
+   }
+  ]
  }
 ]
