@@ -1194,5 +1194,90 @@
     "apply": "Name your own key-person risk, at work or in a holding, and write down who or what would take over tomorrow."
    }
   ]
+ },
+ {
+  "id": "strategy-safari-2026121514",
+  "title": "Strategy Safari",
+  "author": "Henry Mintzberg, Bruce Ahlstrand & Joseph Lampel",
+  "color": "#1a3a4f",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 591,
+  "source": "hourly",
+  "createdAt": 1797364369515,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Strategy is an elephant, and each school touches one part",
+    "meaning": "The book opens with the fable of the blind men and the elephant. Mintzberg, Ahlstrand and Lampel argue that each school of strategy grasps one real piece of the beast, but none sees the whole animal.",
+    "apply": "Before your next planning meeting, list which single lens your team habitually uses for strategy and name one it ignores."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy has five meanings: plan, pattern, position, perspective, ploy",
+    "meaning": "Mintzberg's 5 Ps show the word hides several ideas. Strategy can be an intended plan, a pattern of past behaviour, a market position, a firm's way of seeing the world, or a specific manoeuvre against a rival.",
+    "apply": "Describe your company's strategy under each of the five Ps. Where the answers clash, you have found a real issue."
+   },
+   {
+    "type": "idea",
+    "text": "Realised strategy is part deliberate, part emergent",
+    "meaning": "Some intended strategies are never realised, and some realised ones were never intended. Patterns often emerge from many small actions, so strategy forms as well as being formulated.",
+    "apply": "Look back at your last year: list one result you planned and one pattern that simply emerged. Decide which to back."
+   },
+   {
+    "type": "idea",
+    "text": "The Design school: strategy as a fit between inside and outside",
+    "meaning": "The oldest school matches internal strengths and weaknesses with external threats and opportunities, the root of SWOT. The authors credit its clarity but warn it separates thinking from doing and assumes the CEO can know enough.",
+    "apply": "Redo a SWOT for one business you cover, then test each item: is it verified, or just assumed from the top?"
+   },
+   {
+    "type": "idea",
+    "text": "The Planning school turned strategy into a formal procedure",
+    "meaning": "In the 1960s and 70s, big firms built planning departments and step-by-step systems. The authors, echoing Mintzberg's earlier work, argue planning can programme a strategy but cannot create one: synthesis is not analysis.",
+    "apply": "Keep your budget process, but schedule a separate, unstructured session just to generate new strategic ideas."
+   },
+   {
+    "type": "idea",
+    "text": "The Positioning school: pick the right spot in the industry",
+    "meaning": "Led by Michael Porter's work, this school treats strategy as choosing generic positions, such as cost leadership or differentiation, through industry analysis. The authors value its rigour but say it narrows strategy to calculation.",
+    "apply": "When analysing a company, ask what it would do that no industry model would predict. That gap often holds the real edge."
+   },
+   {
+    "type": "idea",
+    "text": "The Entrepreneurial school puts strategy in a leader's vision",
+    "meaning": "Here strategy lives in the head of a founder or chief as a broad, flexible sense of direction. It can move fast and boldly, but it depends on one person and can drift into an obsession when the leader errs.",
+    "apply": "Write your team's direction in one sentence a new hire could repeat. If you can't, the vision is not clear yet."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is also a mental process, shaped by bias",
+    "meaning": "The Cognitive school studies how strategists perceive and interpret a messy world. Maps, frames and biases filter what they notice, so two managers can see the same facts and form very different strategies.",
+    "apply": "Ask a colleague to state the key assumption behind your current plan. If it differs from yours, discuss it before acting."
+   },
+   {
+    "type": "idea",
+    "text": "The Learning school: strategy forms through trial and adjustment",
+    "meaning": "Drawing on ideas like logical incrementalism and emergent strategy, this school sees organisations learning their way to strategy over time. Anyone, not only top managers, can start a pattern that later becomes the strategy.",
+    "apply": "Find one small experiment a frontline colleague started that worked, and propose scaling it this quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Power, culture and environment also shape what gets chosen",
+    "meaning": "The Power school sees strategy as bargaining among interests; the Cultural school as rooted in shared beliefs; the Environmental school as a response to outside forces. Each explains why the 'best' plan on paper often isn't chosen.",
+    "apply": "Before pitching an idea, map who gains and who loses from it, and what the company culture will resist."
+   },
+   {
+    "type": "idea",
+    "text": "The Configuration school: organisations change in leaps",
+    "meaning": "This school sees firms holding stable configurations for long periods, then transforming in bursts. Strategy-making shifts between these states, so the right approach depends on which stage the organisation is in.",
+    "apply": "Judge whether your company is in a stable or a transforming phase, and match how boldly you propose change to it."
+   },
+   {
+    "type": "idea",
+    "text": "Good strategists combine the schools rather than pick one",
+    "meaning": "The authors close by urging managers to see the whole elephant: use each school where it fits, because real strategy-making is at once judgmental, visionary, analytical, political and emergent.",
+    "apply": "For your next strategic decision, run it past three different schools' questions before committing."
+   }
+  ]
  }
 ]
