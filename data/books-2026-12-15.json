@@ -684,5 +684,90 @@
     "apply": "Shift one regular purchase this week toward a product or supplier you actually want to see more of."
    }
   ]
+ },
+ {
+  "author": "René Descartes",
+  "cards": [
+   {
+    "apply": "Pick one belief your work relies on, like a key forecast assumption, and rebuild it from raw data rather than last year's model.",
+    "meaning": "Descartes opens by admitting he absorbed many false beliefs as a youth. Rather than patch them one by one, he resolves to clear everything and rebuild knowledge from a firm foundation.",
+    "text": "Once in your life, tear it all down and rebuild.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a thesis, list the two or three premises everything depends on and stress-test those first.",
+    "meaning": "He doesn't test each opinion separately, which would never end. He attacks the principles they rest on, because if a foundation fails, everything built on it falls too.",
+    "text": "Doubt the foundations, not every brick.",
+    "type": "idea"
+   },
+   {
+    "apply": "Note one data source that has misled you before. Add a cross-check against an independent source before you rely on it again.",
+    "meaning": "Our senses sometimes mislead us, so Descartes refuses to treat them as a source of certainty. A source that has failed once can't be the bedrock of knowledge, even if it is usually right.",
+    "text": "“It is the part of prudence not to place absolute confidence in that by which we have even once been deceived.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask of one confident conclusion this week: what would I see if I were wrong? If the answer is 'the same thing', dig deeper.",
+    "meaning": "Descartes notes that dreams can feel as vivid as waking life, so experience alone can't prove the world is as it seems. Even simple truths need a deeper guarantee.",
+    "text": "You can't always tell dreaming from waking.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run a pre-mortem on a current project: assume your best information is wrong and list what would still hold.",
+    "meaning": "To make his doubt as strong as possible, he supposes a powerful, malicious demon who fakes the whole outside world. Anything that survives that test is truly certain.",
+    "text": "Imagine a deceiver feeding you every belief.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start your next decision memo with the one fact you are most sure of, then build outward from it.",
+    "meaning": "Even a perfect deceiver can't fool him into doubting that he exists while he is thinking. The famous phrase 'I think, therefore I am' appears in his Discourse and Principles, not in these Meditations.",
+    "text": "“I am, I exist, is necessarily true each time it is expressed by me, or conceived in my mind.”",
+    "type": "quote"
+   },
+   {
+    "apply": "Separate what you observed from what you inferred in your next report. Label each clearly.",
+    "meaning": "What he can be sure of is not his body but his mind: doubting, understanding, willing, imagining. For Descartes, the self is first of all a thinking thing.",
+    "text": "“I am therefore, precisely speaking, only a thinking thing.”",
+    "type": "quote"
+   },
+   {
+    "apply": "When a company's numbers change shape after a restatement, ask what underlying business stayed the same.",
+    "meaning": "A piece of wax changes smell, colour, shape and hardness near a fire, yet we know it is the same wax. That knowledge comes from the mind's judgment, not from what the senses report.",
+    "text": "Melted wax shows the mind knows more than the senses.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before acting on an idea, try to explain it in two plain sentences. If you can't, it isn't clear enough yet.",
+    "meaning": "Descartes adopts a rule: whatever he grasps with full clarity and distinctness is true. He then argues that a non-deceiving God guarantees that rule, a step critics have long called circular.",
+    "text": "Trust what you perceive clearly and distinctly.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you don't fully understand something, say 'I don't know yet' instead of forming a view. Suspend judgment until you do.",
+    "meaning": "Errors come from judging beyond what we understand. Our will can say yes to anything, but our knowledge is limited, so mistakes happen when we assent to things we haven't grasped.",
+    "text": "“The will, which is of much wider range than the understanding”",
+    "type": "quote"
+   },
+   {
+    "apply": "Notice how hunger or fatigue changes your judgment. Schedule your hardest decision for when you are rested and fed.",
+    "meaning": "In the last Meditation, Descartes argues the mind can be conceived apart from the body, so they are different things. This mind-body dualism shaped philosophy for centuries and is still debated.",
+    "text": "Mind and body are distinct, yet deeply joined.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat sleep and exercise as part of your thinking toolkit this week, not a break from it.",
+    "meaning": "Descartes says the mind isn't just steering the body from outside. Pain and hunger are felt directly, showing mind and body form a unity, even though they are distinct substances.",
+    "text": "“I am not only lodged in my body as a pilot in a vessel”",
+    "type": "quote"
+   }
+  ],
+  "color": "#2a3550",
+  "createdAt": 1797342800417,
+  "library": "mind",
+  "order": 585,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Meditations on First Philosophy",
+  "id": "meditations-on-first-philosophy-2026121508"
  }
 ]

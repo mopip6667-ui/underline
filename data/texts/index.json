@@ -38,7 +38,8 @@
   "discourses-on-livy-2026121122": "discourses-on-livy.json",
   "personal-memoirs-of-u-s-grant-2026121215": "personal-memoirs-of-u-s-grant.json",
   "the-social-contract-2026121302": "social-contract.json",
-  "phaedrus-2026121414": "phaedrus.json"
+  "phaedrus-2026121414": "phaedrus.json",
+  "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -84,7 +85,8 @@
   "discoursesonlivy": "discourses-on-livy.json",
   "personalmemoirsofusgrant": "personal-memoirs-of-u-s-grant.json",
   "socialcontract": "social-contract.json",
-  "phaedrus": "phaedrus.json"
+  "phaedrus": "phaedrus.json",
+  "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json"
  },
  "meta": {
   "apology.json": {
@@ -301,6 +303,11 @@
    "title": "Phaedrus",
    "author": "Plato",
    "chapters": 7
+  },
+  "meditations-on-first-philosophy.json": {
+   "title": "Meditations on First Philosophy",
+   "author": "René Descartes",
+   "chapters": 9
   }
  }
 }
