@@ -854,5 +854,90 @@
     "apply": "Thank the next person who brings you bad news, publicly if possible, so others keep bringing it."
    }
   ]
+ },
+ {
+  "id": "commercial-real-estate-analysis-and-investments-2026121510",
+  "title": "Commercial Real Estate Analysis and Investments",
+  "author": "David Geltner & Norman G. Miller",
+  "color": "#2e2a4f",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 587,
+  "source": "hourly",
+  "createdAt": 1797349971095,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Real estate lives in three linked markets",
+    "meaning": "The space market sets rents, the asset market sets prices via cap rates, and the development industry adds stock when prices exceed construction cost. A shock in one ripples through the others, which is why the book's four-quadrant model sits at its core.",
+    "apply": "Pick one property you follow and write down which of the three markets is driving its value right now."
+   },
+   {
+    "type": "idea",
+    "text": "Rents are set by space supply and demand",
+    "meaning": "Tenants rent space for use, so demand depends on local employment, households and how firms use space. Supply is fixed in the short run, so rents swing sharply when demand moves and only adjust slowly as new buildings arrive.",
+    "apply": "For a submarket you cover, list the employers and job trends that actually drive tenant demand there."
+   },
+   {
+    "type": "idea",
+    "text": "A cap rate is a price, not a return",
+    "meaning": "The cap rate is net operating income divided by value: a snapshot of how much investors pay per dollar of current income. It reflects the required return minus expected income growth, so a low cap rate can mean high expected growth, not just expensive pricing.",
+    "apply": "Next time you see a cap rate quoted, ask what income growth and discount rate it implicitly assumes."
+   },
+   {
+    "type": "idea",
+    "text": "Value equals the present value of future cash flows",
+    "meaning": "The book treats property like any capital asset: forecast operating cash flows and a resale value, then discount at a rate matching the risk. Direct capitalization is just a shortcut for that full DCF when growth is steady.",
+    "apply": "Rebuild one deal's value with a simple 10-year DCF and compare it to the cap-rate shortcut."
+   },
+   {
+    "type": "idea",
+    "text": "Discount rates come from the capital markets",
+    "meaning": "The right discount rate is the opportunity cost of capital: a risk-free rate plus a risk premium investors demand for property. That ties real estate pricing to bond yields and to competing assets like stocks.",
+    "apply": "Note today's 10-year Treasury yield and estimate the risk premium implied by a typical cap rate in your market."
+   },
+   {
+    "type": "idea",
+    "text": "NPV, not IRR alone, should drive decisions",
+    "meaning": "IRR is intuitive but can mislead when deals differ in size, timing or have unusual cash flows. The authors stress that a deal adds wealth only if its NPV, at a market-based discount rate, is positive.",
+    "apply": "On your next comparison of two deals, compute both NPVs at the same discount rate before looking at IRRs."
+   },
+   {
+    "type": "idea",
+    "text": "In efficient markets, NPV is close to zero",
+    "meaning": "When buyers bid competitively at market value, the typical deal earns just a fair risk-adjusted return. Big positive NPVs usually come from an edge, like better information, management or development skill.",
+    "apply": "Write down the specific edge you have on a deal before claiming it beats the market."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage magnifies both return and risk",
+    "meaning": "Borrowing raises expected equity returns when the property earns more than the cost of debt, but it equally amplifies losses and volatility. Positive leverage is not free money; it is a trade of more risk for more expected return.",
+    "apply": "Stress-test one leveraged deal: what happens to equity if value falls 20%?"
+   },
+   {
+    "type": "idea",
+    "text": "Appraisal-based indices smooth away real volatility",
+    "meaning": "Indices built from appraisals lag the market and understate how much prices swing, because appraisers anchor on past values. Transaction-based and REIT-based measures reveal more volatility and earlier turning points.",
+    "apply": "When judging real estate risk, compare appraisal index swings with REIT price swings over the same period."
+   },
+   {
+    "type": "idea",
+    "text": "Development is a call option on land",
+    "meaning": "Vacant land gives the owner the right, not the obligation, to build later. That option has value from uncertainty, which explains why owners sometimes wait to build even when building looks profitable today.",
+    "apply": "For any land or redevelopment site, ask what waiting another year is worth before committing."
+   },
+   {
+    "type": "idea",
+    "text": "Real estate cycles come from lags in supply",
+    "meaning": "Because buildings take years to plan and construct, developers respond to today's strong rents with supply that arrives after demand has cooled. This lag makes property markets prone to overbuilding and boom-bust cycles.",
+    "apply": "Check the construction pipeline in your market as a share of existing stock before underwriting rent growth."
+   },
+   {
+    "type": "idea",
+    "text": "Public and private property markets price the same assets",
+    "meaning": "REITs trade daily in the stock market while private property trades slowly, yet both own buildings. Gaps between REIT pricing and private values can signal where private appraisals are heading.",
+    "apply": "Compare a REIT's implied cap rate with private-market cap rates for the same property type this week."
+   }
+  ]
  }
 ]
