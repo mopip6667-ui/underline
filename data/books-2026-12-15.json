@@ -429,5 +429,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "Chaos Monkeys"
+ },
+ {
+  "id": "time-smart-2026121505",
+  "author": "Ashley Whillans",
+  "cards": [
+   {
+    "apply": "Rate your sense of time pressure from 1 to 10 each evening this week to see how often you feel time poor.",
+    "meaning": "Whillans, a Harvard Business School researcher, argues that time poverty, the chronic sense of having too much to do and not enough time, is widespread even among the well-off. Her research links it to lower happiness, health and productivity.",
+    "text": "Most of us are time poor, not just busy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you face a time-versus-money trade, write down the hours it costs before deciding.",
+    "meaning": "Because money is concrete and time is vague, people routinely trade hours for dollars without noticing. Surveys she cites show most people say they would rather have more money than more time, yet those who prioritise time report being happier.",
+    "text": "Money is easier to count, so we chase it over time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn off non-essential notifications for one evening and notice how long your free time feels.",
+    "meaning": "Borrowing a term from journalist Brigid Schulte, Whillans shows how phone alerts and quick checks chop leisure into useless fragments. An hour broken into twelve five-minute pieces doesn't feel like an hour off.",
+    "text": "Time confetti: small interruptions shred your free hours.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop answering 'How are you?' with 'busy' this week, and notice whether it changes how you plan your day.",
+    "meaning": "In many workplaces, looking overloaded signals importance. Whillans argues this norm pushes people to wear time poverty as a badge, making it harder to protect the hours that actually restore them.",
+    "text": "Busyness became a status symbol, and it backfires.",
+    "type": "idea"
+   },
+   {
+    "apply": "Log your activities in 30-minute blocks for two workdays and mark each as energising or draining.",
+    "meaning": "Whillans asks readers to track what they actually do and how each activity makes them feel. The point is to find which hours bring joy, which drain you, and where time quietly leaks away.",
+    "text": "Run a time audit before you try to fix anything.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one disliked chore this week and pay to outsource it, then notice how you use the hour.",
+    "meaning": "In research she co-led, people who spent money to save time, such as paying for chores they dislike, reported greater life satisfaction. A related experiment found a time-saving purchase lifted mood more than a material one.",
+    "text": "Buying time can make you happier than buying things.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask yourself which tasks you do only out of guilt, and drop or delegate one of them.",
+    "meaning": "Whillans found that even wealthy people rarely spend to save time, partly from guilt and a sense that they should do chores themselves. That reluctance leaves an easy gain on the table.",
+    "text": "Even people who can afford it rarely buy time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one recurring gap, like your commute, and reserve it for something you enjoy, such as a podcast or a call.",
+    "meaning": "Commutes, waiting and gaps between meetings add up to a lot of hours. Instead of filling them with email or scrolling, Whillans suggests using them deliberately for things you value.",
+    "text": "Find the hidden time already in your week.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block a protected two-hour slot for something restorative this weekend and keep it.",
+    "meaning": "Unplanned time tends to disappear into errands and messages. Whillans recommends proactively blocking time for rest and relationships in your calendar, treating it with the same respect as a meeting.",
+    "text": "Schedule free time, or work will fill it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair one tedious task this week with a favourite playlist or a walk-and-talk call.",
+    "meaning": "How you see an activity shapes how it feels. Pairing a chore with something pleasant, or reminding yourself why a task matters, can turn draining hours into neutral or even good ones.",
+    "text": "Reframe dull tasks to change how time feels.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before accepting any new request this week, ask: would I say yes if this were tomorrow?",
+    "meaning": "People overcommit because the future always seems emptier than the present. Whillans suggests asking whether you'd agree to a request if it were happening tomorrow; if not, decline it now.",
+    "text": "Say no to future favours you'd refuse today.",
+    "type": "idea"
+   },
+   {
+    "apply": "Propose cancelling or shortening one recurring meeting your team doesn't really need.",
+    "meaning": "Time poverty is not only personal. Whillans argues employers can reduce it by cutting needless meetings, respecting off-hours and even offering time-saving benefits, which can help retention and performance.",
+    "text": "Organisations can make whole teams time-affluent.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e3a12",
+  "createdAt": 1797331976781,
+  "library": "work",
+  "order": 582,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Time Smart"
  }
 ]
