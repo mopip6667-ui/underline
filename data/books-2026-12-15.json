@@ -1279,5 +1279,90 @@
     "apply": "For your next strategic decision, run it past three different schools' questions before committing."
    }
   ]
+ },
+ {
+  "author": "Nick Timiraos",
+  "cards": [
+   {
+    "apply": "In your next model review, ask the operator's question: what will the people in this business actually do if this assumption breaks?",
+    "meaning": "Jerome Powell came to the Fed from law, Treasury and private equity rather than an economics PhD. Timiraos argues that background made him a pragmatist who leaned on staff expertise and judged decisions by what markets and businesses would actually do.",
+    "text": "A lawyer, not an economist, ended up steering the Fed",
+    "type": "idea"
+   },
+   {
+    "apply": "When a client or boss pressures a valuation, reply in writing with the data and method, not opinion. Let the process carry the argument.",
+    "meaning": "Trump publicly berated Powell over the 2018 rate hikes, and talk of firing or demoting him spread. Powell's response was to avoid public fights and keep explaining policy through data, treating the Fed's credibility as the asset to protect.",
+    "text": "Presidential attacks made Fed independence a live risk",
+    "type": "idea"
+   },
+   {
+    "apply": "List the one or two downside risks to your portfolio that are cheap to hedge now. Price the insurance before you need it.",
+    "meaning": "With trade-war uncertainty and slowing global growth, the Fed cut rates three times in 2019 and called it a mid-cycle adjustment. The book shows how hard it is to cut pre-emptively without signalling panic or seeming to bow to political pressure.",
+    "text": "2019's rate cuts were insurance, not a rescue",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your liquidity assuming your safest assets can't be sold at a fair price for a week. Where does the cash come from?",
+    "meaning": "As COVID hit, investors dumped everything for cash, and the Treasury market, supposedly the deepest and safest, seized up. Leveraged trades such as the basis trade unwound and dealers ran out of balance-sheet room, so 'risk-free' assets fell with risky ones.",
+    "text": "In March 2020, even Treasuries stopped working",
+    "type": "idea"
+   },
+   {
+    "apply": "Facing an urgent problem this week, act on the 80% answer and fix details later. Write down the cost of waiting one more day.",
+    "meaning": "The Fed cut rates to near zero on a Sunday in mid-March 2020, then promised open-ended asset purchases. Timiraos shows Powell's view that in a crisis, the cost of doing too little far outweighs the cost of doing too much.",
+    "text": "Go big and go fast beats getting it exactly right",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the terms of one Fed or central-bank facility that touches your sector. Know what backstops exist before the next shock.",
+    "meaning": "Backed by Treasury money from the CARES Act, the Fed set up facilities to buy corporate bonds, lend to midsize firms and support municipal debt. These moved the central bank far beyond its usual role as lender to banks.",
+    "text": "The Fed crossed lines it had never crossed before",
+    "type": "idea"
+   },
+   {
+    "apply": "In a negotiation this week, state your walk-away terms clearly and credibly. A firm commitment can settle things without using it.",
+    "meaning": "Once the Fed said it would buy corporate bonds, credit markets reopened and companies issued record debt, even though the Fed ended up buying relatively little. Credibility and a clear backstop changed behaviour before any money moved.",
+    "text": "An announcement can do the work of a purchase",
+    "type": "idea"
+   },
+   {
+    "apply": "For any deal pipeline, separate capital that is announced from capital actually deployed. Track the conversion rate, not the headline.",
+    "meaning": "The Main Street Lending Program for midsize firms was slow to launch and little used. Lending to thousands of varied businesses through banks, with strict terms to protect taxpayers, was far harder than buying liquid bonds in markets.",
+    "text": "Main Street lending proved much harder than Wall Street",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who holds the risk and who holds the money on your next project. Agree in advance how and when support will be withdrawn.",
+    "meaning": "The book details how Powell and Treasury Secretary Steven Mnuchin worked closely to design the emergency facilities, Treasury taking the credit risk and the Fed supplying the lending power. Their alliance frayed when Mnuchin moved to end several facilities in late 2020.",
+    "text": "Powell and Mnuchin's partnership was the hidden engine",
+    "type": "idea"
+   },
+   {
+    "apply": "When pitching a fix, ask whether the problem is liquidity or solvency. Lending to a business that has lost its revenue only delays the reckoning.",
+    "meaning": "Powell repeatedly said the Fed has lending powers, not spending powers. Timiraos shows him pushing Congress for direct support to households and firms, because cheap loans alone can't replace income that has vanished.",
+    "text": "Fiscal policy did what monetary policy could not",
+    "type": "idea"
+   },
+   {
+    "apply": "Check which of your models still assume the low-rate, low-inflation 2010s. Rerun one with rates and inflation a few points higher.",
+    "meaning": "In August 2020 the Fed adopted flexible average inflation targeting, aiming to make up for past shortfalls and to stop pre-emptively raising rates on a strong job market. It reflected a decade in which inflation had stayed stubbornly low.",
+    "text": "A new framework let inflation run above 2% on purpose",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one assumption you rely on that held for years. Set a specific signal that would tell you it has stopped being true.",
+    "meaning": "As prices surged in 2021, the Fed judged the spike temporary and was slow to tighten. Timiraos closes on how a framework built for the last problem left the Fed behind the next one, forcing the fast hikes that followed.",
+    "text": "Calling inflation 'transitory' became a costly misread",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2440",
+  "createdAt": 1797367980294,
+  "library": "finance",
+  "order": 592,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Trillion Dollar Triage",
+  "id": "trillion-dollar-triage-2026121515"
  }
 ]
