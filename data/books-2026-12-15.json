@@ -939,5 +939,90 @@
     "apply": "Compare a REIT's implied cap rate with private-market cap rates for the same property type this week."
    }
   ]
+ },
+ {
+  "id": "last-man-standing-2026121511",
+  "author": "Duff McDonald",
+  "cards": [
+   {
+    "apply": "Write down which skills you absorbed early and still lean on. Pick one and use it deliberately on a project this week.",
+    "meaning": "Dimon grew up in a family of stockbrokers; his grandfather and father both worked in the business. McDonald shows that his comfort with markets and money started at the kitchen table, long before Harvard Business School.",
+    "text": "A finance family raised a banker who loved the numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "Send one piece of thoughtful work, a memo or analysis, to someone senior you admire. Good work is the best introduction.",
+    "meaning": "As a student Dimon wrote a paper on a Shearson merger; his mother passed it to Weill, a family friend, who offered him a summer job. That link shaped the next sixteen years of his career.",
+    "text": "A college paper got him noticed by Sandy Weill",
+    "type": "idea"
+   },
+   {
+    "apply": "When weighing roles, rank them by who you'll learn from daily, not by the logo. Ask one mentor what they would teach you.",
+    "meaning": "After business school Dimon skipped offers from top banks to be Weill's assistant at American Express. He bet on learning from one ambitious operator up close rather than on a prestigious brand.",
+    "text": "He skipped Wall Street's big names to learn from one builder",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one unglamorous asset or business you cover. Ask what disciplined management plus smart add-ons could make of it.",
+    "meaning": "In 1986 Weill and Dimon took over Commercial Credit, a modest consumer-finance company. Through relentless cost control and acquisitions like Primerica, Travelers and Salomon, it became the core of Citigroup.",
+    "text": "Commercial Credit: building an empire from a dull lender",
+    "type": "idea"
+   },
+   {
+    "apply": "Go through one budget or model line by line this week. Flag every cost you can't explain in one sentence.",
+    "meaning": "Dimon became known for line-by-line scrutiny of expenses and for hating waste, from bloated perks to idle office space. To him, lean costs were what let a firm invest and survive bad years.",
+    "text": "Cost discipline is a habit, not a cutback",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down where your career depends on one person. Build at least one more relationship that doesn't run through them.",
+    "meaning": "After the 1998 Travelers-Citicorp merger, tension with Weill grew, partly over Dimon's refusal to promote Weill's daughter. Weill forced him out that November, ending a partnership of nearly two decades.",
+    "text": "Mentors can become rivals",
+    "type": "idea"
+   },
+   {
+    "apply": "If a setback hits, use the pause to study and meet people, not to rush. List three things you would learn with a free month.",
+    "meaning": "Dimon spent over a year out of work, reading and meeting people, before taking the top job at Bank One in 2000. McDonald presents the exile as the time he became his own leader instead of Weill's deputy.",
+    "text": "Getting fired can be the start of the best chapter",
+    "type": "idea"
+   },
+   {
+    "apply": "When you inherit a mess, name the problems openly and early. Write the honest list before you propose any fix.",
+    "meaning": "Bank One in Chicago was struggling after a messy merger. Dimon took big write-downs, cut costs, unified systems and put a lot of his own money into its stock, signalling he was in for the long haul.",
+    "text": "At Bank One he cleaned house fast",
+    "type": "idea"
+   },
+   {
+    "apply": "Deliver one result so clearly that it changes how others see you. Pick the metric your boss cares about most and move it.",
+    "meaning": "In 2004 JPMorgan Chase bought Bank One, with Dimon named as the next chief executive. He took over at the end of 2005, so a Midwest rescue job became the route to running one of the biggest US banks.",
+    "text": "A turnaround that became a takeover of JPMorgan",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next valuation, stress-test the balance sheet as hard as the income statement. Ask: could this firm survive a year of frozen credit?",
+    "meaning": "Dimon's signature idea: hold ample capital and liquidity and stay conservative on risk, even when that looks too cautious in a boom. The goal is to be standing, and able to act, when others are forced to sell.",
+    "text": "Build a fortress balance sheet",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one position or deal where everyone agrees it's safe. Write down what would have to go wrong and how much it would cost.",
+    "meaning": "JPMorgan cut back its exposure to subprime mortgage securities in 2006-07 as Dimon grew wary of the risks. It still took losses, but far smaller ones than rivals who kept piling in.",
+    "text": "He pulled back from subprime before the crash",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short list of assets you'd love to own at a lower price. Decide your buy price now, while you're calm.",
+    "meaning": "In March 2008, with Federal Reserve backing, JPMorgan bought the collapsing Bear Stearns for a fraction of its old value, and later took over Washington Mutual's banking operations. Caution earlier made these bold moves possible.",
+    "text": "Strength lets you buy when others must sell",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b2f12",
+  "createdAt": 1797353587794,
+  "library": "finance",
+  "order": 588,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "Last Man Standing"
  }
 ]
