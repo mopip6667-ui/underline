@@ -1364,5 +1364,90 @@
   "source": "hourly",
   "title": "Trillion Dollar Triage",
   "id": "trillion-dollar-triage-2026121515"
+ },
+ {
+  "title": "Animal Spirits",
+  "author": "George A. Akerlof & Robert J. Shiller",
+  "color": "#1f3d2b",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 593,
+  "source": "hourly",
+  "createdAt": 1797371640869,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Economies are driven by moods, not just math.",
+    "meaning": "Akerlof and Shiller argue that standard economics assumes people act rationally, so it can't explain booms, busts and depressions. Borrowing Keynes's term, they say non-economic motives, or animal spirits, are central to how economies actually move.",
+    "apply": "This week, when you build a forecast, add one line on the mood driving the numbers: what are buyers or lenders feeling right now?"
+   },
+   {
+    "type": "quote",
+    "text": "A spontaneous urge to action rather than inaction.",
+    "meaning": "This is Keynes's description of animal spirits in his 1936 General Theory, which the authors take as their starting point. Many big decisions, like investing or hiring, can't be fully calculated, so they rest partly on gut-level willingness to act.",
+    "apply": "Name one decision you are delaying for more data that won't come. Set a deadline and decide with what you have."
+   },
+   {
+    "type": "idea",
+    "text": "Confidence multiplies: it feeds on itself in both directions.",
+    "meaning": "Confidence is more than a rational forecast; it means trusting beyond the evidence. When people feel confident they spend, lend and invest, which lifts incomes and justifies more confidence. The same loop runs in reverse in a downturn.",
+    "apply": "In your next market review, track one sentiment gauge, such as credit spreads or a confidence survey, alongside fundamentals."
+   },
+   {
+    "type": "idea",
+    "text": "Fairness shapes wages and prices more than models admit.",
+    "meaning": "People care deeply about what feels fair, not only about what pays. Firms avoid cutting wages partly because workers see cuts as unfair, and customers punish price hikes that feel opportunistic. Economics that ignores fairness misreads real behaviour.",
+    "apply": "Before a price or pay change, ask how it will look to the other side. Explain the reason openly rather than letting them guess."
+   },
+   {
+    "type": "idea",
+    "text": "Booms breed corruption and bad faith, which busts expose.",
+    "meaning": "The authors argue that easy times reward shady products and misleading accounting, from the 1920s to Enron to subprime lending. Bad faith tends to surface only when the cycle turns, and the revelations then deepen the downturn.",
+    "apply": "Pick one fast-growing company you follow and stress-test its accounting: compare cash flow to reported earnings over three years."
+   },
+   {
+    "type": "idea",
+    "text": "Money illusion: people think in nominal dollars, not real ones.",
+    "meaning": "People often judge wages, prices and contracts by their face value and ignore inflation. A 2% raise with 4% inflation can feel better than a 2% cut with zero inflation, though the second is better in real terms.",
+    "apply": "Restate one figure you report this week, such as rent growth or a salary increase, in inflation-adjusted terms."
+   },
+   {
+    "type": "idea",
+    "text": "Stories move economies as much as data does.",
+    "meaning": "Narratives like 'this time is different' or 'house prices only go up' spread from person to person and shape how much people spend and invest. Confidence often rides on a story, and when the story dies, confidence goes with it.",
+    "apply": "Write down the one-sentence story the market believes about a stock or sector you cover. What evidence would break it?"
+   },
+   {
+    "type": "idea",
+    "text": "Depressions happen when confidence and credit collapse together.",
+    "meaning": "The book uses animal spirits to explain why economies fall into deep slumps. A loss of confidence makes banks and borrowers pull back at once, and the shrinking of credit becomes a downward spiral that markets don't fix on their own.",
+    "apply": "Check how your firm or portfolio would cope if credit lines tightened for six months. Note what you'd cut first."
+   },
+   {
+    "type": "idea",
+    "text": "Central banks and governments must restore trust, not just rates.",
+    "meaning": "Because confidence and credit drive downturns, the authors argue policymakers should act boldly to restart lending and steady expectations. Writing during the 2008-09 crisis, they backed strong intervention to repair the credit system.",
+    "apply": "When the Fed or a central bank speaks this month, note what it says about confidence and credit, not only the rate decision."
+   },
+   {
+    "type": "idea",
+    "text": "Wage rigidity and fairness help explain persistent unemployment.",
+    "meaning": "Since employers resist cutting pay, which workers see as unfair, they lay people off instead in bad times. Paying above-market wages for morale can also keep some people out of work. Unemployment is not simply people choosing leisure.",
+    "apply": "If you manage people, ask one team member this week what they see as fair about pay or workload, and listen."
+   },
+   {
+    "type": "idea",
+    "text": "Real estate and stock prices swing because of feedback loops.",
+    "meaning": "The authors say asset prices are prone to bubbles because rising prices create stories and confidence that pull in more buyers. Housing is especially vulnerable, since owners anchor on recent gains and lenders loosen standards in booms.",
+    "apply": "In your next property or equity valuation, add a scenario where prices revert to their long-run trend, and see what it does to returns."
+   },
+   {
+    "type": "idea",
+    "text": "Capitalism needs a referee to channel its animal spirits.",
+    "meaning": "The book's closing message is that free markets are powerful but not self-correcting. Good rules and active policy are needed to harness creativity while limiting excess, much as a coach channels energy rather than suppressing it.",
+    "apply": "List one guardrail you could add to your own investing or work process to stop enthusiasm from overriding judgment."
+   }
+  ],
+  "id": "animal-spirits-2026121516"
  }
 ]
