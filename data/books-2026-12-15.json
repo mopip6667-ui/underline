@@ -599,5 +599,90 @@
     "apply": "Before you repeat a dramatic story about a leader or company, check who first told it and what they gained from telling it."
    }
   ]
+ },
+ {
+  "id": "grocery-2026121507",
+  "title": "Grocery",
+  "author": "Michael Ruhlman",
+  "color": "#4a1f1a",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 584,
+  "source": "hourly",
+  "createdAt": 1797339177325,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The supermarket is a mirror of how a nation eats",
+    "meaning": "Ruhlman treats the grocery store as a lens on American food culture. What fills the aisles reflects our habits, our anxieties about health and our trade-offs between convenience and quality.",
+    "apply": "Walk one store this week as an analyst: note what gets the most shelf space and what that says about demand."
+   },
+   {
+    "type": "idea",
+    "text": "A family chain shows the business from the inside",
+    "meaning": "The book centres on Heinen's, a family-owned grocer in the Cleveland area. Following its owners and staff lets Ruhlman show the decisions behind what ends up on shelves, from buying to display.",
+    "apply": "Pick one company you follow and find a ground-level view of it: a store visit, a supplier or an employee review."
+   },
+   {
+    "type": "idea",
+    "text": "Self-service changed shopping forever",
+    "meaning": "Early grocers fetched goods from behind a counter. Clarence Saunders' Piggly Wiggly in Memphis (1916) let shoppers serve themselves, cutting labour costs and laying the template for the modern supermarket.",
+    "apply": "Ask where a customer could do the work themselves in your business, and what it would save both sides."
+   },
+   {
+    "type": "idea",
+    "text": "Grocery runs on razor-thin margins",
+    "meaning": "Supermarkets typically keep only a cent or two of profit per dollar of sales. Survival depends on volume, fast inventory turnover and relentless control of waste and labour costs.",
+    "apply": "When you analyse a low-margin retailer, model inventory turns and shrink first; small changes there swing profit."
+   },
+   {
+    "type": "idea",
+    "text": "The store is designed to steer you",
+    "meaning": "Layout is deliberate: staples and fresh food pull you through the store, and placement at eye level or on end caps drives sales. Shelf space is a scarce asset that suppliers compete for.",
+    "apply": "Check what sits at eye level in a category you buy, and ask who paid or earned the right to be there."
+   },
+   {
+    "type": "idea",
+    "text": "The perimeter holds the fresh, the centre the processed",
+    "meaning": "Fresh produce, meat, fish and dairy usually line the walls, while packaged and processed products fill the middle aisles. Ruhlman urges shoppers to spend more of their time and money at the edges.",
+    "apply": "On your next shop, fill most of the cart from the perimeter before you enter the centre aisles."
+   },
+   {
+    "type": "idea",
+    "text": "Tens of thousands of products, mostly noise",
+    "meaning": "A big supermarket stocks tens of thousands of items, many near-identical variations. Abundance looks like choice but mostly creates confusion and marketing clutter.",
+    "apply": "Simplify one recurring decision this week by choosing a default and ignoring the alternatives."
+   },
+   {
+    "type": "idea",
+    "text": "Nutrition advice has confused more than it helped",
+    "meaning": "Ruhlman argues that decades of shifting diet advice and health claims on packaging left shoppers anxious and misled. Labels like 'low-fat' often sold processed food as healthy.",
+    "apply": "Read the ingredient list, not the front-of-pack claim, on one product you buy regularly."
+   },
+   {
+    "type": "idea",
+    "text": "Cooking your own food is the real fix",
+    "meaning": "His deeper message, consistent with his cooking books, is that buying whole ingredients and cooking them is the surest path to eating well. The store offers both; the shopper decides.",
+    "apply": "Cook two weeknight dinners from whole ingredients this week and note the cost versus takeout."
+   },
+   {
+    "type": "idea",
+    "text": "Fresh departments are where grocers win or lose",
+    "meaning": "Produce, meat and prepared foods are hard to run but build loyalty and differentiate a store. Handling perishables well takes skilled people, careful buying and constant attention to waste.",
+    "apply": "In any business, find the hard-to-do part customers notice most; that is usually where the moat is."
+   },
+   {
+    "type": "idea",
+    "text": "Independent grocers fight giants on quality and service",
+    "meaning": "Big chains and discounters win on price and scale. Family grocers like Heinen's survive by curating better products, knowing their customers and offering service the giants can't match.",
+    "apply": "If you can't win on price, name the one service or quality edge you will deliberately over-invest in."
+   },
+   {
+    "type": "idea",
+    "text": "Shopping well is an act of citizenship",
+    "meaning": "Ruhlman closes by arguing that what we buy shapes what stores stock and how food is produced. Every purchase is a vote for the kind of food system we want.",
+    "apply": "Shift one regular purchase this week toward a product or supplier you actually want to see more of."
+   }
+  ]
  }
 ]
