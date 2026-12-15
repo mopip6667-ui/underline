@@ -769,5 +769,90 @@
   "source": "hourly",
   "title": "Meditations on First Philosophy",
   "id": "meditations-on-first-philosophy-2026121508"
+ },
+ {
+  "id": "risk-a-users-guide-2026121509",
+  "title": "Risk: A User's Guide",
+  "author": "Stanley McChrystal & Anna Butrico",
+  "color": "#0f3a2a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 586,
+  "source": "hourly",
+  "createdAt": 1797346382227,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Threats rarely defeat us; our own vulnerabilities do.",
+    "meaning": "McChrystal argues that organisations fixate on predicting outside threats. The real failures usually come from internal weaknesses that let a manageable threat turn into a disaster.",
+    "apply": "List the three outside risks your team worries about most, then write the internal weakness that would make each one hurt."
+   },
+   {
+    "type": "idea",
+    "text": "Treat risk management like an immune system.",
+    "meaning": "Rather than trying to forecast every danger, a healthy organisation builds a system that detects, assesses, responds to and learns from threats as they arrive, much as a body fights infection.",
+    "apply": "Pick one recent surprise at work and trace how it was spotted, judged, handled and learned from. Note the weakest step."
+   },
+   {
+    "type": "idea",
+    "text": "Risk control rests on ten dimensions you can actually manage.",
+    "meaning": "The book's framework names ten factors: communication, narrative, structure, technology, diversity, bias, action, timing, adaptability and leadership. Each can strengthen or weaken a team's defences.",
+    "apply": "Score your team 1–5 on each of the ten dimensions this week, and pick the lowest one to work on first."
+   },
+   {
+    "type": "idea",
+    "text": "Information that never reaches decision-makers is useless.",
+    "meaning": "Communication failures turn small problems into big ones. Warnings often exist somewhere in the organisation but are muffled, delayed or ignored before they reach the people who could act.",
+    "apply": "Ask a junior colleague what risk they see that leadership may not. Make it easy for them to say it plainly."
+   },
+   {
+    "type": "idea",
+    "text": "The story you tell yourselves shapes what risks you notice.",
+    "meaning": "A shared narrative gives a group identity and purpose, but it can also blind it. Teams convinced they are the best can dismiss evidence that contradicts their story.",
+    "apply": "Write your team's one-line story about itself, then list one fact that doesn't fit it."
+   },
+   {
+    "type": "idea",
+    "text": "Structure should match the threats you actually face.",
+    "meaning": "How an organisation is arranged decides how fast information moves and who can act. Rigid hierarchies built for stable conditions struggle when threats move quickly.",
+    "apply": "Map how long a red-flag finding on your desk takes to reach someone who can act on it. Cut one step."
+   },
+   {
+    "type": "idea",
+    "text": "Technology is a tool, not a substitute for judgement.",
+    "meaning": "New systems bring power and new weak points. Leaders who don't understand the technology they rely on can neither use it well nor see how it might fail.",
+    "apply": "Choose one model or system you trust daily and write down two ways its output could be wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Diverse teams catch risks homogeneous ones miss.",
+    "meaning": "People with different backgrounds and viewpoints question assumptions a uniform group shares without noticing. Diversity of thought is a practical defence, not just a value.",
+    "apply": "Before your next big call, invite someone from outside your team to poke holes in the plan."
+   },
+   {
+    "type": "idea",
+    "text": "Bias is built in, so design around it.",
+    "meaning": "Everyone carries mental shortcuts that distort how they read risk. Knowing about bias isn't enough; processes like red teams and pre-mortems are needed to counter it.",
+    "apply": "Run a ten-minute pre-mortem on a current project: assume it failed a year from now and list why."
+   },
+   {
+    "type": "idea",
+    "text": "Knowing about a risk means nothing without acting.",
+    "meaning": "Many failures happen not because no one saw the danger but because no one moved. Inaction, wishful waiting and diffuse responsibility let warnings expire.",
+    "apply": "Find one known risk with no owner on your team and assign it a name and a date this week."
+   },
+   {
+    "type": "idea",
+    "text": "Timing and adaptability decide whether a response works.",
+    "meaning": "The same action can succeed early and fail late. Organisations must read when to act, and stay flexible enough to change course as a situation unfolds.",
+    "apply": "For one open decision, set the date by which waiting becomes riskier than acting."
+   },
+   {
+    "type": "idea",
+    "text": "Leadership ties the whole immune system together.",
+    "meaning": "McChrystal's closing point is that leaders set the culture in which the other nine dimensions work or fail. Their behaviour signals whether bad news is welcome.",
+    "apply": "Thank the next person who brings you bad news, publicly if possible, so others keep bringing it."
+   }
+  ]
  }
 ]
