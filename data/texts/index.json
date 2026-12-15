@@ -39,7 +39,8 @@
   "personal-memoirs-of-u-s-grant-2026121215": "personal-memoirs-of-u-s-grant.json",
   "the-social-contract-2026121302": "social-contract.json",
   "phaedrus-2026121414": "phaedrus.json",
-  "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json"
+  "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json",
+  "crito-2026121518": "crito.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -86,7 +87,8 @@
   "personalmemoirsofusgrant": "personal-memoirs-of-u-s-grant.json",
   "socialcontract": "social-contract.json",
   "phaedrus": "phaedrus.json",
-  "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json"
+  "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json",
+  "crito": "crito.json"
  },
  "meta": {
   "apology.json": {
@@ -308,6 +310,11 @@
    "title": "Meditations on First Philosophy",
    "author": "René Descartes",
    "chapters": 9
+  },
+  "crito.json": {
+   "title": "Crito",
+   "author": "Plato",
+   "chapters": 4
   }
  }
 }

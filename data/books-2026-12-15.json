@@ -1534,5 +1534,90 @@
    }
   ],
   "id": "smarter-faster-better-2026121517"
+ },
+ {
+  "id": "crito-2026121518",
+  "title": "Crito",
+  "author": "Plato",
+  "color": "#3f1f14",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 595,
+  "source": "hourly",
+  "createdAt": 1797378818635,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A condemned man sleeps soundly the night before bad news.",
+    "meaning": "Crito arrives at dawn to find Socrates calmly asleep in prison, his execution only days away. The dialogue opens by showing that his calm is real, then tests whether his principles hold when his life is on the line.",
+    "apply": "Before a high-stakes decision this week, notice whether fear is making the call. Write down what you would decide if the outcome didn't scare you."
+   },
+   {
+    "type": "quote",
+    "text": "But why, my dear Crito, should we care about the opinion of the many?",
+    "meaning": "Crito begs Socrates to escape, partly because people will think his friends were too cheap to buy his freedom. Socrates replies that reputation with the crowd is not a reason to act; only the judgment of good people, who will see the facts, counts.",
+    "apply": "List the people whose opinion on your work actually matters. Next time you hesitate over how something 'looks', ask only what they would think."
+   },
+   {
+    "type": "quote",
+    "text": "Dear Crito, your zeal is invaluable, if a right one; but if wrong, the greater the zeal the greater the danger",
+    "meaning": "Socrates honours his friend's loyalty but refuses to let passion stand in for argument. Energy multiplies whatever direction it points in, so the first job is to check the direction.",
+    "apply": "When a colleague pushes hard for an urgent plan, thank them, then ask for ten minutes to test the reasoning before anyone acts."
+   },
+   {
+    "type": "idea",
+    "text": "Principles that bend under pressure were never principles.",
+    "meaning": "Socrates says he has always followed whatever reasoning seems best on reflection, and a death sentence does not change what the argument showed before. If the old reasoning was sound when he was safe, it is still sound now.",
+    "apply": "Pick one rule you hold for your work, such as never shading numbers. Decide now how you'll apply it in the worst case, before that case arrives."
+   },
+   {
+    "type": "idea",
+    "text": "Take advice from the one who knows, not the crowd.",
+    "meaning": "An athlete follows his trainer or physician, not the praise and blame of everyone watching, or his body suffers. Socrates argues that questions of right and wrong likewise deserve the one person who understands, not a vote of the many.",
+    "apply": "For your next big call, name the single most expert person you can reach and ask them directly, rather than polling everyone around you."
+   },
+   {
+    "type": "quote",
+    "text": "not life, but a good life, is to be chiefly valued",
+    "meaning": "Crito agrees that this old conclusion still stands, and that a good life means a just and honourable one. It reframes the whole debate: the question is not how to stay alive but how to act rightly.",
+    "apply": "In a tough negotiation or deal, ask which outcome you could defend to yourself in five years, not just which one wins this quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Strip out the noise, then decide on the merits alone.",
+    "meaning": "Socrates sets aside money, reputation and even his children's upbringing as 'doctrines of the multitude'. The only question left is whether escaping is right; if it isn't, the risk of death must not enter the calculation.",
+    "apply": "Before your next decision memo, write the one question that truly decides it at the top. Cross out factors that are really about fear of embarrassment."
+   },
+   {
+    "type": "quote",
+    "text": "Then we ought not to retaliate or render evil for evil to anyone, whatever evil we may have suffered from him.",
+    "meaning": "This was radical in a culture that prized helping friends and harming enemies. Socrates admits few people will ever agree, and that those who disagree on it have no common ground.",
+    "apply": "If someone undercut you at work, respond to the problem, not the person. Fix the issue without hitting back, and see what that does to the relationship."
+   },
+   {
+    "type": "idea",
+    "text": "No state survives if each person can overrule its verdicts.",
+    "meaning": "Socrates imagines the Laws of Athens questioning him: if individuals can set aside court decisions whenever they think them unjust, the city cannot stand. Escaping would be an act aimed at destroying them.",
+    "apply": "When a team decision goes against you, ask what would happen if everyone ignored decisions they disliked. Argue your case openly instead of working around it."
+   },
+   {
+    "type": "idea",
+    "text": "Staying where you could leave is a silent agreement.",
+    "meaning": "The Laws point out that any Athenian who dislikes them may leave with his property. Socrates stayed seventy years, rarely left the city and could have proposed exile at his trial, so by staying he agreed to abide by its rules.",
+    "apply": "Review the commitments you've accepted simply by staying in a role or deal. Either honour them fully or raise the issue openly this week."
+   },
+   {
+    "type": "idea",
+    "text": "Persuade or obey: dodging both is the real wrong.",
+    "meaning": "The Laws say they don't impose their commands rudely but offer a choice: convince them they are unjust, or obey. Fleeing does neither. Socrates had argued his case in court and lost, so escape would break the bargain.",
+    "apply": "If you disagree with a policy, make your best case to the person who owns it. If it stands, follow it or leave openly, not quietly ignore it."
+   },
+   {
+    "type": "quote",
+    "text": "Think not of life and children first, and of justice afterwards, but of justice first",
+    "meaning": "The Laws close their speech by putting justice before life and family. Socrates says their voice hums in his ears like a flute and drowns out everything else, so he stays and accepts death. The story of his last day continues in Phaedo.",
+    "apply": "Write one sentence on what you will not trade away for a promotion or a deal. Keep it where you'll see it when the pressure is on."
+   }
+  ]
  }
 ]
