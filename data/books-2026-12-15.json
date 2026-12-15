@@ -89,5 +89,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "Built to Last"
+ },
+ {
+  "id": "the-immortal-life-of-henrietta-lacks-2026121501",
+  "title": "The Immortal Life of Henrietta Lacks",
+  "author": "Rebecca Skloot",
+  "color": "#4a2418",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 578,
+  "source": "hourly",
+  "createdAt": 1797317598927,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A poor tobacco farmer's cells became medicine's workhorse",
+    "meaning": "In 1951 Henrietta Lacks, a Black mother of five from Virginia, was treated for cervical cancer at Johns Hopkins. A sample of her tumour, taken without her knowledge, became HeLa: the first human cells to keep dividing in a lab dish.",
+    "apply": "Pick one tool you rely on daily and trace where it came from. Hidden origins often explain hidden risks."
+   },
+   {
+    "type": "idea",
+    "text": "Consent in 1951 meant almost nothing",
+    "meaning": "Taking tissue from patients without asking was routine and legal then, and Lacks was treated in Hopkins' segregated public ward. Skloot shows that what was legal and what was fair are separate questions.",
+    "apply": "On your next deal or project, ask 'is this allowed?' and then separately 'would the other side think this was fair?'"
+   },
+   {
+    "type": "idea",
+    "text": "Her cells refused to die",
+    "meaning": "George Gey's lab had tried for years to keep human cells alive in culture; most died within days. Hers multiplied relentlessly, doubling about once a day, and gave scientists an endless, standard supply to experiment on.",
+    "apply": "Look for the one input in your work that scales without limit. Build the process around it, not around scarce inputs."
+   },
+   {
+    "type": "idea",
+    "text": "HeLa helped prove the polio vaccine worked",
+    "meaning": "In the early 1950s a lab at the Tuskegee Institute mass-produced HeLa and shipped it across the US to test Salk's polio vaccine. Her cells went on to aid work on cancer, viruses, gene mapping and more.",
+    "apply": "When valuing a platform business, count everything built on top of it, not just its direct sales."
+   },
+   {
+    "type": "idea",
+    "text": "A product before she was a person",
+    "meaning": "Gey gave HeLa freely to colleagues, but soon companies were selling vials worldwide. A vast research industry grew from her cells while her family lived in poverty, many without health insurance.",
+    "apply": "In any value chain you analyse, map who supplies the raw input and what share of the value they actually capture."
+   },
+   {
+    "type": "idea",
+    "text": "One cell line quietly contaminated many others",
+    "meaning": "HeLa was so vigorous it hitched rides on dust and unwashed hands. In 1966 geneticist Stanley Gartler showed many supposedly distinct cell lines were really HeLa, which meant years of results rested on the wrong cells.",
+    "apply": "Audit one data source you trust blindly this week. Confirm it is what its label says before you build on it."
+   },
+   {
+    "type": "idea",
+    "text": "Her family found out decades later",
+    "meaning": "Around 1973, more than 20 years after her death, the Lacks family learned her cells were still alive. Researchers then drew their blood to study HeLa's genetics without clearly explaining why, deepening their confusion and mistrust.",
+    "apply": "When you need something from people, explain the why in plain words. Unexplained requests breed suspicion."
+   },
+   {
+    "type": "idea",
+    "text": "Who owns your tissue once it leaves your body?",
+    "meaning": "Skloot covers Moore v. Regents (1990), where California's Supreme Court ruled a patient had no property right to cells a doctor had patented. Once tissue leaves you, the law mostly says it isn't yours.",
+    "apply": "Read the data and IP clauses in one agreement you have signed. Know what you have already given away."
+   },
+   {
+    "type": "idea",
+    "text": "Deborah's search is the heart of the book",
+    "meaning": "Henrietta's daughter Deborah, who was a toddler when her mother died, spent years trying to learn who she was. Her search, including what happened to her sister Elsie in a state hospital, turns a science story into a family one.",
+    "apply": "Behind every statistic in your next report is a person. Add one concrete human example to make the numbers land."
+   },
+   {
+    "type": "idea",
+    "text": "Trust is the real infrastructure of medicine",
+    "meaning": "The Lacks story sits alongside Tuskegee and other abuses that taught many Black Americans to distrust doctors. Skloot shows that research depends on public trust, and that ignoring people's dignity spends it down.",
+    "apply": "Treat trust as an asset on your own balance sheet: list one action that builds it with clients this week."
+   },
+   {
+    "type": "idea",
+    "text": "Privacy risks can outlive the patient",
+    "meaning": "After the book, researchers published HeLa's genome in 2013, exposing family genetic information. NIH then agreed with the family that controlled-access rules would apply, with relatives helping review requests.",
+    "apply": "Before sharing any dataset, ask whose information it reveals besides the obvious subject."
+   },
+   {
+    "type": "idea",
+    "text": "Giving back can be designed in",
+    "meaning": "Skloot set up the Henrietta Lacks Foundation, which funds grants for people who contributed to research without consent, and their families. It is a small model for sharing value with those who made it possible.",
+    "apply": "Name one stakeholder whose contribution your team takes for granted, and find a concrete way to credit them."
+   }
+  ]
  }
 ]
