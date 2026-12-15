@@ -19,8 +19,8 @@
        "t": "Security Analysis"
       },
       {
-       "a": "Fred Schwed Jr.",
-       "t": "Where Are the Customers' Yachts?"
+       "t": "Investing: The Last Liberal Art",
+       "a": "Robert Hagstrom"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "a": "Tracy Kidder",
-       "t": "The Soul of a New Machine"
+       "t": "Chaos Monkeys",
+       "a": "Antonio García Martínez"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "a": "Lee Iacocca",
-       "t": "Iacocca: An Autobiography"
+       "t": "The Perfectionists",
+       "a": "Simon Winchester"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "An American Saga: Juan Trippe and His Pan Am Empire"
       },
       {
-       "a": "Sam Howe Verhovek",
-       "t": "Jet Age"
+       "t": "The Airline Business",
+       "a": "Rigas Doganis"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "a": "Dan Morgan",
-       "t": "Merchants of Grain"
+       "t": "The World in a Grain",
+       "a": "Vince Beiser"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "a": "Brandon Turner",
-       "t": "The Book on Investing in Real Estate with No (and Low) Money Down"
+       "t": "Commercial Real Estate Analysis and Investments",
+       "a": "David Geltner et al."
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "Last Man Standing"
       },
       {
-       "a": "Bryan Burrough & John Helyar",
-       "t": "Barbarians at the Gate"
+       "t": "Money and Power",
+       "a": "William D. Cohan"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "a": "David Graeber",
-       "t": "Debt: The First 5,000 Years"
+       "t": "Trillion Dollar Triage",
+       "a": "Nick Timiraos"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "The Age of Wonder"
       },
       {
-       "a": "Nancy Forbes & Basil Mahon",
-       "t": "Faraday, Maxwell, and the Electromagnetic Field"
+       "t": "The Man Who Changed Everything",
+       "a": "Basil Mahon"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Endless Forms Most Beautiful"
       },
       {
-       "a": "Jerry A. Coyne",
-       "t": "Why Evolution Is True"
+       "t": "Life's Greatest Secret",
+       "a": "Matthew Cobb"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "a": "Kyle Harper",
-       "t": "The Fate of Rome"
+       "t": "The Roman Revolution",
+       "a": "Ronald Syme"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "a": "María Rosa Menocal",
-       "t": "The Ornament of the World"
+       "t": "God's Shadow",
+       "a": "Alan Mikhail"
       }
      ]
     },
@@ -301,12 +301,12 @@
        "t": "Napoleon's Wars"
       },
       {
-       "a": "Winston S. Churchill",
-       "t": "Marlborough: His Life and Times"
-      },
-      {
        "a": "Tim Blanning",
        "t": "Frederick the Great: King of Prussia"
+      },
+      {
+       "t": "Nelson: Britannia's God of War",
+       "a": "Andrew Lambert"
       }
      ]
     },
@@ -315,16 +315,16 @@
      "name": "The Warrior's Way",
      "suggest": [
       {
-       "a": "Joe Hyams",
-       "t": "Zen in the Martial Arts"
-      },
-      {
        "a": "Stephen Turnbull",
        "t": "Samurai: The World of the Warrior"
       },
       {
        "a": "E. A. Ritter",
        "t": "Shaka Zulu"
+      },
+      {
+       "t": "Chivalry",
+       "a": "Maurice Keen"
       }
      ]
     }
@@ -360,16 +360,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "William B. Irvine",
-       "t": "The Stoic Challenge"
-      },
-      {
        "a": "David Fideler",
        "t": "Breakfast with Seneca"
       },
       {
        "a": "Ryan Holiday",
        "t": "Courage Is Calling"
+      },
+      {
+       "t": "Stillness Is the Key",
+       "a": "Ryan Holiday"
       }
      ]
     },
@@ -383,14 +383,14 @@
        "t": "The Praise of Folly"
       },
       {
-       "a": "Cicero",
-       "free": true,
-       "t": "On Duties"
-      },
-      {
        "a": "Lucretius",
        "free": true,
        "t": "On the Nature of Things"
+      },
+      {
+       "t": "Meditations on First Philosophy",
+       "a": "René Descartes",
+       "free": true
       }
      ]
     }
@@ -407,16 +407,16 @@
      "name": "Behavioral Science",
      "suggest": [
       {
-       "a": "Nick Chater",
-       "t": "The Mind Is Flat"
-      },
-      {
        "a": "Stuart Sutherland",
        "t": "Irrationality"
       },
       {
        "a": "David Halpern",
        "t": "Inside the Nudge Unit"
+      },
+      {
+       "t": "Animal Spirits",
+       "a": "George Akerlof and Robert Shiller"
       }
      ]
     },
@@ -433,8 +433,8 @@
        "t": "Risk: A User's Guide"
       },
       {
-       "a": "Charles Perrow",
-       "t": "Normal Accidents"
+       "t": "Safe Haven",
+       "a": "Mark Spitznagel"
       }
      ]
     },
@@ -451,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "a": "Brian Christian & Tom Griffiths",
-       "t": "Algorithms to Live By"
+       "t": "Being Wrong",
+       "a": "Kathryn Schulz"
       }
      ]
     }
@@ -473,12 +473,12 @@
        "t": "Strategy: A History"
       },
       {
-       "a": "Walter Kiechel",
-       "t": "The Lords of Strategy"
-      },
-      {
        "a": "Rita McGrath",
        "t": "Seeing Around Corners"
+      },
+      {
+       "t": "Strategy Safari",
+       "a": "Henry Mintzberg"
       }
      ]
     },
@@ -495,8 +495,8 @@
        "t": "The E-Myth Revisited"
       },
       {
-       "a": "Jim Collins & Jerry I. Porras",
-       "t": "Built to Last"
+       "t": "Trillion Dollar Coach",
+       "a": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle"
       }
      ]
     }
@@ -521,8 +521,8 @@
        "t": "Smarter Faster Better"
       },
       {
-       "a": "Angela Duckworth",
-       "t": "Grit"
+       "t": "How to Change",
+       "a": "Katy Milkman"
       }
      ]
     },
@@ -535,12 +535,12 @@
        "t": "Time Smart"
       },
       {
-       "a": "Ali Abdaal",
-       "t": "Feel-Good Productivity"
-      },
-      {
        "a": "Daniel Goleman",
        "t": "Focus: The Hidden Driver of Excellence"
+      },
+      {
+       "t": "Peak Mind",
+       "a": "Amishi Jha"
       }
      ]
     }
