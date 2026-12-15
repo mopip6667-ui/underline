@@ -1874,5 +1874,90 @@
     "apply": "Read one history of a problem like yours and write down three moves you could borrow."
    }
   ]
+ },
+ {
+  "id": "the-stoic-challenge-2026121422",
+  "title": "The Stoic Challenge",
+  "author": "William B. Irvine",
+  "color": "#40321a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 575,
+  "source": "hourly",
+  "createdAt": 1797306768254,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Setbacks are inevitable; your response is the only variable.",
+    "meaning": "Irvine starts from a plain fact: flat tires, delays and rejections will keep coming no matter how well you plan. What Stoicism can change is how much each one costs you emotionally. The goal is not avoiding setbacks but handling them well.",
+    "apply": "This week, list three recurring setbacks at work and write the calm response you want to have next time."
+   },
+   {
+    "type": "idea",
+    "text": "Imagine the Stoic gods are testing you.",
+    "meaning": "The book's core device: picture setbacks as tests set by playful gods who want to see how you respond. Irvine says plainly the gods are imaginary; the point is the frame, which turns 'why me?' into 'let's see how I do.'",
+    "apply": "Next time a deal slips or a model breaks, say to yourself 'this is a test' before reacting, and notice the difference."
+   },
+   {
+    "type": "idea",
+    "text": "Framing changes how a setback feels.",
+    "meaning": "Irvine leans on psychology research on framing: the same event feels different depending on how it is described. A setback framed as an injustice breeds anger; framed as a challenge, it invites problem-solving. You choose the frame.",
+    "apply": "When reporting a problem to your team, describe it as a challenge to solve rather than a failure to explain."
+   },
+   {
+    "type": "idea",
+    "text": "Tests measure resilience and resourcefulness.",
+    "meaning": "In Irvine's frame, each setback asks two things: can you stay calm, and can you find a good workaround? Passing means keeping your composure and then acting cleverly, not merely enduring the blow.",
+    "apply": "After your next setback, score yourself on two lines: did I stay calm, and did I find a good workaround?"
+   },
+   {
+    "type": "idea",
+    "text": "Use the first few seconds to name the test.",
+    "meaning": "Irvine stresses speed: emotions like anger take hold fast, so the frame must come in early. He suggests recognising a setback as a test within seconds, before frustration builds momentum and hijacks your judgement.",
+    "apply": "Pick a trigger phrase such as 'Stoic test' and practise saying it the instant something goes wrong this week."
+   },
+   {
+    "type": "idea",
+    "text": "Your first jolt is not yet a choice.",
+    "meaning": "Drawing on Seneca, Irvine notes that the initial startle at bad news is involuntary, even for a sage. What you can govern is the next step: whether you feed that jolt into lasting anger or let it pass.",
+    "apply": "When bad news lands, wait one breath before replying to any email or message about it."
+   },
+   {
+    "type": "idea",
+    "text": "Negative emotions are a second setback.",
+    "meaning": "A missed flight costs time; raging about it costs time plus peace of mind. Irvine argues that anger and self-pity often do more damage than the original event, and they make the practical fix harder to find.",
+    "apply": "Ask of your next frustration: what will being upset add here? Then spend that energy on the fix instead."
+   },
+   {
+    "type": "idea",
+    "text": "Treat setbacks with a sense of play.",
+    "meaning": "Irvine suggests approaching tests almost like a game or puzzle. A playful attitude lowers the stakes emotionally and frees up creativity, the way a chess player treats a tricky position as interesting rather than insulting.",
+    "apply": "Turn one dull obstacle this week, like a broken process, into a puzzle with a time limit and a small reward."
+   },
+   {
+    "type": "idea",
+    "text": "Don't play the victim.",
+    "meaning": "Seeing yourself as wronged by the universe feels justified but traps you in complaint. The test frame removes the villain: nobody is persecuting you, you are simply being asked to perform. That shift makes action possible.",
+    "apply": "Rewrite one complaint you've been repeating as a sentence starting 'The test here is...'."
+   },
+   {
+    "type": "idea",
+    "text": "Small daily tests train you for big ones.",
+    "meaning": "Irvine argues that minor annoyances like traffic and queues are useful practice. Handling them well builds the habits you'll need when a serious setback arrives, such as illness, job loss or bereavement.",
+    "apply": "Choose one daily irritant, like your commute, and treat it as deliberate practice in staying calm all week."
+   },
+   {
+    "type": "idea",
+    "text": "Some setbacks turn out to be gifts.",
+    "meaning": "Irvine notes that what looks like a disaster can open doors: a lost job leads to a better career, a cancelled plan to a lucky meeting. Since you can't know yet, panic is premature.",
+    "apply": "Recall a past setback that later helped you, and keep it in mind the next time a plan falls apart."
+   },
+   {
+    "type": "idea",
+    "text": "Death is the final test.",
+    "meaning": "Irvine ends with mortality, the one test everyone faces. Applying the Stoic frame even here means meeting decline and death with as much calm and grace as possible, and that practice can make the life before it fuller.",
+    "apply": "Spend ten minutes this week writing what you would want to have done if this were your last working year."
+   }
+  ]
  }
 ]
