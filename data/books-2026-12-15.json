@@ -259,5 +259,90 @@
     "apply": "Look outside your sector this week: borrow one practice from another industry and test it in your work."
    }
   ]
+ },
+ {
+  "id": "the-airline-business-2026121503",
+  "author": "Rigas Doganis",
+  "cards": [
+   {
+    "apply": "Before valuing any high-growth industry, pull ten years of ROIC against its cost of capital. Growth that never beats that hurdle destroys value.",
+    "meaning": "Doganis shows that decades of rising passenger traffic never translated into steady profits. Across the cycle the industry's returns have tended to fall short of what investors could earn elsewhere, so growth alone is no reason to own an airline.",
+    "text": "Airlines grow fast but rarely earn their cost of capital.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a cyclical holding, model a downturn year with revenue 10–15% lower and fixed costs flat. See what happens to margins and debt cover.",
+    "meaning": "Aircraft, crews and schedules are committed months ahead, while traffic falls sharply in recessions, wars and pandemics. A small drop in revenue therefore wipes out thin margins, making airline earnings among the most cyclical in industry.",
+    "text": "Profits swing wildly because costs are fixed and demand is not.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one business you follow and find its version of breakeven load factor: the utilisation level where it starts making money. Track that gap monthly.",
+    "meaning": "Doganis reduces airline economics to a few ratios: how full the seats are, how much each passenger-kilometre earns, and what each seat-kilometre costs. Profit comes from the gap between the actual load factor and the breakeven load factor.",
+    "text": "Load factor, yield and unit cost decide everything.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify any perishable capacity in your work, like booked hours or ad slots. Price or allocate it before it expires instead of letting it go unused.",
+    "meaning": "Airline seats are perishable: unsold inventory can't be stored for tomorrow. That's why carriers rely on yield management, selling the same seat at many prices to fill the plane while protecting high-fare demand.",
+    "text": "An empty seat is lost the moment the door closes.",
+    "type": "idea"
+   },
+   {
+    "apply": "When studying a market about to open up, list which incumbents depend on rules rather than real cost or service advantages. Those are most exposed.",
+    "meaning": "US domestic deregulation in 1978 and Europe's later single aviation market removed controls on fares, routes and entry. Fares fell and traffic boomed, but many legacy carriers that had grown up under protection failed or merged.",
+    "text": "Deregulation turned a protected club into a price war.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one process for complexity that adds cost but not value to the customer. Remove one variant, step or exception this week.",
+    "meaning": "Southwest in the US, then Ryanair and easyJet in Europe, used one aircraft type, point-to-point routes, fast turnarounds, high utilisation and direct sales. Every element lowers unit cost, letting them price below legacy airlines and still profit.",
+    "text": "Low-cost carriers win on a ruthlessly simple model.",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing a network business, ask whether its scale gives pricing power at key nodes, or just adds coordination costs rivals don't carry.",
+    "meaning": "Hub-and-spoke networks let a carrier connect many city pairs and dominate traffic at its hub. But banks of connecting flights mean idle aircraft, congestion and higher costs, which point-to-point rivals avoid.",
+    "text": "Hubs are a network weapon and a cost burden.",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate your costs into those you control and those you don't. Put your improvement effort only on the first list.",
+    "meaning": "Fuel prices, airport charges and taxes are largely set by others, so carriers turn to staff costs and productivity. Doganis shows how legacy airlines' pay and work rules left them structurally more expensive than newer entrants.",
+    "text": "Labour is the biggest cost managers can really control.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any company you analyse, find its biggest commodity input. Check how much of a price spike it could pass on, and for how long its hedges last.",
+    "meaning": "Fuel is one of the largest and most volatile airline costs, and carriers can only partly pass spikes on in fares. Hedging smooths the shocks for a while but cannot remove the exposure.",
+    "text": "Fuel turns profits on and off.",
+    "type": "idea"
+   },
+   {
+    "apply": "Where regulation or politics blocks a deal, look for partnership structures that capture most of the benefit. Sketch one for a problem you face.",
+    "meaning": "Ownership limits and bilateral air service deals stop airlines merging across borders. Alliances like Star, oneworld and SkyTeam let them share codes, networks and loyalty schemes to gain reach without full consolidation.",
+    "text": "Alliances are a substitute for mergers that rules block.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company has a dominant non-commercial owner, list what that owner really wants. It will shape decisions more than the profit motive.",
+    "meaning": "For decades flag carriers were state-owned and judged on national prestige and jobs. Doganis, who ran Olympic Airways for a time, describes how privatisation forced a new focus on costs and returns.",
+    "text": "Many airlines answered to governments, not shareholders.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name your own or your firm's edge in one line: lowest cost or clearly different. If you can't, that's the problem to work on.",
+    "meaning": "Doganis concludes that an airline needs either the lowest costs in its market or a clear premium niche. Carriers caught in the middle, with high costs and no distinct product, are the ones that keep failing.",
+    "text": "Survivors find a niche or a cost edge, not just size.",
+    "type": "idea"
+   }
+  ],
+  "color": "#123d3a",
+  "createdAt": 1797324802859,
+  "library": "finance",
+  "order": 580,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "The Airline Business"
  }
 ]
