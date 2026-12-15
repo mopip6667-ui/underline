@@ -1704,5 +1704,90 @@
     "apply": "When a pitch uses jargon you can't decode, ask the presenter to restate it in plain words before you go further."
    }
   ]
+ },
+ {
+  "id": "iacocca-an-autobiography-2026121420",
+  "title": "Iacocca: An Autobiography",
+  "author": "Lee Iacocca with William Novak",
+  "color": "#3a1e2e",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 573,
+  "source": "hourly",
+  "createdAt": 1797299597626,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Start where the money is made: in front of customers.",
+    "meaning": "Iacocca trained at Ford as an engineer but asked to move into sales. Selling cars to dealers in Pennsylvania taught him how buyers actually decide, an education he later said shaped everything he did as an executive.",
+    "apply": "Spend an hour this week with whoever sells or services your product, and note one assumption about customers it overturns."
+   },
+   {
+    "type": "idea",
+    "text": "Make the purchase easy and the product sells itself.",
+    "meaning": "In 1956 his Philadelphia district offered a new Ford for 20% down and $56 a month. The \"56 for '56\" plan lifted his region from last to first in sales and won him national attention inside Ford.",
+    "apply": "For one investment or product you follow, check whether financing terms, not features, are what really drive demand."
+   },
+   {
+    "type": "idea",
+    "text": "The Mustang: build for a market you can see coming.",
+    "meaning": "Iacocca read the data on baby boomers reaching driving age and pushed for a sporty, affordable car. Built cheaply on Falcon components, the 1964 Mustang became one of the most successful launches in auto history.",
+    "apply": "Pick one demographic shift in your sector and write down which company is best placed to profit from it."
+   },
+   {
+    "type": "idea",
+    "text": "Reuse what works; spend boldly only on what shows.",
+    "meaning": "The Mustang's speed to market came from borrowing a proven chassis and parts. Money went into styling and options buyers could see, keeping the base price low while margins came from add-ons.",
+    "apply": "In your next project, list which parts can be borrowed from existing work so effort goes only where it differentiates."
+   },
+   {
+    "type": "idea",
+    "text": "Ask every manager for a 90-day plan.",
+    "meaning": "Iacocca ran a quarterly review: each manager set goals for the next three months, the plan to reach them and their priorities, then reported back. It forced clear thinking and made accountability routine.",
+    "apply": "Write your own three goals for the next 90 days, with one action each, and book a date to review them."
+   },
+   {
+    "type": "idea",
+    "text": "Write it down to think it through.",
+    "meaning": "He insisted ideas be put on paper because writing exposes vague thinking. A plan that can't be stated clearly in a short memo, he argued, usually isn't a plan yet.",
+    "apply": "Before your next proposal meeting, summarise the idea in one page. Cut anything you can't justify in a sentence."
+   },
+   {
+    "type": "idea",
+    "text": "Decide with enough facts, not all of them.",
+    "meaning": "Iacocca warned that waiting for perfect information is itself a decision, usually a bad one. Good executives gather what they reasonably can, then act and correct course as new facts arrive.",
+    "apply": "Name one decision you've been postponing. Set a deadline and list the single fact that would change your mind."
+   },
+   {
+    "type": "idea",
+    "text": "Even top performers serve at the owner's pleasure.",
+    "meaning": "Despite record Ford profits, Henry Ford II fired Iacocca in 1978. His account of the firing shows how concentrated ownership can override results, a lesson in key-person and governance risk.",
+    "apply": "For a company you own or cover, check who really controls the board and how that could override strong results."
+   },
+   {
+    "type": "idea",
+    "text": "Diagnose the crisis before you prescribe.",
+    "meaning": "At Chrysler in late 1978 he found no real financial controls, dozens of loosely run vice presidents and lots of unsold cars piling up. He rebuilt management and systems before chasing growth.",
+    "apply": "In a struggling business you analyse, list the three numbers management can't produce quickly. That's where the rot is."
+   },
+   {
+    "type": "idea",
+    "text": "Equality of sacrifice makes hard cuts possible.",
+    "meaning": "Iacocca cut his salary to $1 a year while asking unions, suppliers and lenders for concessions. Sharing the pain visibly, he argued, is what made others willing to accept theirs.",
+    "apply": "If you must ask your team for extra effort, first show what you are giving up yourself, in concrete terms."
+   },
+   {
+    "type": "idea",
+    "text": "Government guarantees bought time, not success.",
+    "meaning": "Chrysler won $1.5 billion in federal loan guarantees in 1979 after a bruising public fight. The money only mattered because new products, like the K-car, followed fast enough to restore sales.",
+    "apply": "When a company announces a bailout or rescue financing, ask what product or cost change will actually repay it."
+   },
+   {
+    "type": "idea",
+    "text": "Pay it back early and tell the world.",
+    "meaning": "Chrysler repaid the guaranteed loans in 1983, years ahead of schedule, and launched the minivan soon after. Iacocca used the payoff to rebuild public trust and the brand at the same time.",
+    "apply": "Identify one commitment you can deliver early this month, and communicate it clearly to the people who doubted you."
+   }
+  ]
  }
 ]
