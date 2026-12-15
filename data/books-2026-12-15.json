@@ -344,5 +344,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "The Airline Business"
+ },
+ {
+  "id": "chaos-monkeys-2026121504",
+  "author": "Antonio García Martínez",
+  "cards": [
+   {
+    "apply": "Name one process at work that would survive a random failure badly. Write down the fix before a competitor forces it.",
+    "meaning": "García Martínez borrows Netflix's Chaos Monkey, a tool that randomly kills servers to test resilience. Founders, he argues, play the same role in the economy: they break incumbents, and most of them break themselves too.",
+    "text": "Startups are chaos monkeys; the valley runs on breakage.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat your next career decision like a trade: write the upside, the downside and the odds before you choose.",
+    "meaning": "He left a strats job at Goldman Sachs in 2008, worked at ad-tech startup Adchemy, then quit to found AdGrok. The trading desk taught him to price bets, a habit he carries into every career move in the book.",
+    "text": "From Goldman quant to founder: risk was the only real skill.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a public demo date for a project you are stalling on. A fixed audience forces decisions a private deadline never does.",
+    "meaning": "AdGrok got into YC with a tiny team and a rough product. The book shows Demo Day as theatre: investors fund momentum and social proof as much as code, so founders learn to perform progress.",
+    "text": "Y Combinator sells access, credibility and a hard deadline.",
+    "type": "idea"
+   },
+   {
+    "apply": "Reread any non-compete or IP clause you have signed. Know exactly what you could not take with you.",
+    "meaning": "Adchemy sued AdGrok's founders, alleging they took its technology. The fight drained cash and attention at the worst moment, a reminder that legal risk sits inside every spin-out story.",
+    "text": "Your old employer can sue you just as you take off.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a tech acquisition, ask what share of the price is talent retention. Check the vesting terms in the filing.",
+    "meaning": "Twitter bought AdGrok mostly for its engineers, while García Martínez pushed himself into a separate offer from Facebook. Acqui-hires price people, not revenue, which changes how you should value such deals.",
+    "text": "In an acqui-hire, the team is the product.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one team ritual that speeds you up and one that is only theatre. Keep the first, drop the second this week.",
+    "meaning": "Inside Facebook he found a culture of slogans on walls and hackathons that shipped real features. The book admires the speed and mocks the cult-like rituals, both of which helped a young company outrun bigger rivals.",
+    "text": "Facebook ran on posters: 'Move fast and break things.'",
+    "type": "idea"
+   },
+   {
+    "apply": "When a rival makes a move, define the one metric that tells you if it is working. Track it weekly, not on gut feel.",
+    "meaning": "When Google launched its social network in 2011, Zuckerberg declared a lockdown and staff worked around the clock. A credible threat, framed well, can rally a whole organisation fast.",
+    "text": "Google+ triggered 'Lockdown': the company treated it as war.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any platform stock you follow, separate users from revenue per user. Ask what has to happen for monetisation to catch up.",
+    "meaning": "Around the 2012 IPO, investors doubted Facebook could earn from its huge audience, especially on mobile. His ads team was under pressure to prove the user base could be monetised at scale.",
+    "text": "Facebook's money problem before the IPO was ads.",
+    "type": "idea"
+   },
+   {
+    "apply": "When two internal projects compete, write down who decides and on what metric. Fighting without that clarity wastes months.",
+    "meaning": "He championed Facebook Exchange, a real-time bidding system using outside browsing data. A rival approach, Custom Audiences, matched advertisers' own customer lists. Leadership backed the latter, and his project lost ground.",
+    "text": "Exchange versus targeting: an internal fight over the ad model.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a data-driven business you cover, list the single rule change that would hurt it most. Price that risk explicitly.",
+    "meaning": "Targeting on what Facebook knew about users was its edge over display-ad rivals. The book foreshadows the trade-off that later dominated the company: the same data that sells ads attracts regulators.",
+    "text": "Data is the moat; privacy is the political risk.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who must say yes for your main project to ship. Have one useful conversation with each of them this week.",
+    "meaning": "He clashed with managers and was fired in 2013. His candid account shows how large companies reward alliances and timing as much as ideas, something startup founders often underestimate.",
+    "text": "Politics, not products, ended his Facebook run.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before joining or backing a tech company, ask who owns the equity and the data. Follow the cap table, not the mission statement.",
+    "meaning": "His verdict is cynical but clear: the industry is driven by money, ego and luck, dressed up as mission. Seeing it plainly helps employees, founders and investors judge who actually captures the value.",
+    "text": "Silicon Valley is capitalism with the volume turned up.",
+    "type": "idea"
+   }
+  ],
+  "color": "#452a10",
+  "createdAt": 1797328385695,
+  "library": "finance",
+  "order": 581,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Chaos Monkeys"
  }
 ]
