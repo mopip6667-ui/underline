@@ -1449,5 +1449,90 @@
    }
   ],
   "id": "animal-spirits-2026121516"
+ },
+ {
+  "title": "Smarter Faster Better",
+  "author": "Charles Duhigg",
+  "color": "#12403f",
+  "library": "work",
+  "shelf": "habits",
+  "order": 594,
+  "source": "hourly",
+  "createdAt": 1797375182191,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Motivation starts with feeling in control.",
+    "meaning": "Duhigg argues drive grows when people believe their choices shape outcomes, what psychologists call an internal locus of control. Even small decisions, like choosing the order of tasks, can trigger that sense of agency.",
+    "apply": "Pick one dreaded task this week and make a small choice about how or when you do it before you start."
+   },
+   {
+    "type": "idea",
+    "text": "Ask 'why' until a chore connects to something you value.",
+    "meaning": "Marine recruits are taught to link hard tasks to bigger goals, and Duhigg says anyone can do the same. When a dull job is tied to a value you care about, it stops feeling imposed and starts feeling chosen.",
+    "apply": "Write one line above your hardest to-do item explaining which bigger goal it serves."
+   },
+   {
+    "type": "idea",
+    "text": "Great teams depend on how they work, not who's on them.",
+    "meaning": "Google's Project Aristotle found that team composition mattered less than group norms. The best teams felt safe to take risks and speak up, which researcher Amy Edmondson calls psychological safety.",
+    "apply": "In your next team meeting, ask a quiet colleague for their view before you give your own."
+   },
+   {
+    "type": "idea",
+    "text": "Let everyone talk about equally, and notice how people feel.",
+    "meaning": "Two norms stood out in Google's research: members spoke in roughly equal shares, and they were good at reading each other's emotions. Teams where one voice dominated tended to do worse.",
+    "apply": "Track who speaks in one meeting this week; if one person dominates, invite others in directly."
+   },
+   {
+    "type": "idea",
+    "text": "Tell yourself stories about what's about to happen.",
+    "meaning": "Using Air France 447 as a warning, Duhigg describes cognitive tunneling: when automation fails, people fixate on the wrong signal. Those who habitually picture what to expect next keep their focus when surprises hit.",
+    "apply": "Before your next big meeting, take two minutes to picture how it will go and what could derail it."
+   },
+   {
+    "type": "idea",
+    "text": "Pair a big stretch goal with small SMART steps.",
+    "meaning": "Stretch goals spark ambition but can paralyse on their own, while SMART goals alone can keep you busy on easy wins. Duhigg says the combination works: a bold aim broken into specific, measurable, time-bound steps.",
+    "apply": "Write one ambitious goal for next year, then list three SMART steps you can finish this month."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the urge to close a question too fast.",
+    "meaning": "Israel's intelligence chiefs dismissed warnings before the 1973 Yom Kippur War, a case Duhigg uses to show 'cognitive closure'. Locking onto a tidy answer feels productive but blinds you to new evidence.",
+    "apply": "Before finalising your next analysis, list one piece of evidence that would change your conclusion."
+   },
+   {
+    "type": "idea",
+    "text": "Push decisions to the people closest to the problem.",
+    "meaning": "At the NUMMI car plant, any worker could stop the line to fix a defect. Duhigg argues that trusting front-line people with authority raises both commitment and quality.",
+    "apply": "Pick one decision you usually make and let the person nearest the work make it this week."
+   },
+   {
+    "type": "idea",
+    "text": "A culture of commitment beats a culture of stars.",
+    "meaning": "Duhigg cites Stanford research on Silicon Valley start-ups: firms built on employee commitment and trust were more likely to survive than those built around hiring stars. Loyalty gives people room to collaborate.",
+    "apply": "Thank a teammate this week for specific work that helped others, not just their own results."
+   },
+   {
+    "type": "idea",
+    "text": "Make better bets by imagining several possible futures.",
+    "meaning": "Drawing on poker player Annie Duke, Duhigg says good decision makers think in probabilities, not certainties. They picture multiple outcomes and update as information arrives, a habit called Bayesian thinking.",
+    "apply": "For your next forecast or deal, write a bear, base and bull case with a rough probability for each."
+   },
+   {
+    "type": "idea",
+    "text": "New ideas come from mixing old ones in new places.",
+    "meaning": "A study by Brian Uzzi and Ben Jones found the most influential research combined conventional ideas with unusual ones. Duhigg calls people who carry ideas between fields 'innovation brokers'.",
+    "apply": "Borrow one practice from another industry and test whether it would improve a process you own."
+   },
+   {
+    "type": "idea",
+    "text": "Make information harder to absorb so you learn it.",
+    "meaning": "Duhigg calls this disfluency: when we work with data, by writing it down or rearranging it, we understand it better. Teachers in Cincinnati improved results by hand-processing student data rather than just reading reports.",
+    "apply": "Rebuild one key report this week by hand in your own format, then note what surprised you."
+   }
+  ],
+  "id": "smarter-faster-better-2026121517"
  }
 ]
