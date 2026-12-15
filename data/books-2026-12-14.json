@@ -1959,5 +1959,90 @@
     "apply": "Spend ten minutes this week writing what you would want to have done if this were your last working year."
    }
   ]
+ },
+ {
+  "id": "grit-2026121423",
+  "author": "Angela Duckworth",
+  "cards": [
+   {
+    "apply": "When you assess a hire or a deal team this week, ask how they handled a long, unglamorous slog, not just their credentials.",
+    "meaning": "Duckworth found that West Point's Whole Candidate Score, built on grades, tests and fitness, did poorly at predicting who would quit the brutal first summer. A short grit questionnaire did better.",
+    "text": "Talent didn't predict who survived West Point's Beast Barracks.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the one professional goal you'd still care about in five years. Check whether this week's calendar serves it.",
+    "meaning": "Grit isn't intensity in bursts. It's staying loyal to the same top-level aim for years and continuing to work at it after setbacks and boredom set in.",
+    "text": "Grit is passion plus perseverance for long-term goals.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one skill you're 'naturally good at' and stopped practising. Schedule two focused sessions on it this week.",
+    "meaning": "Her rough model: talent times effort gives skill, and skill times effort gives achievement. Someone half as talented who keeps working can overtake a gifted person who stops.",
+    "text": "Effort counts twice: once building skill, once using it.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next review of a colleague, praise a specific practice habit rather than how 'gifted' they are.",
+    "meaning": "Research she cites found that professional musicians said effort mattered more than talent, yet rated a performer framed as a natural more highly than an identical one framed as a hard worker. The bias hides the value of practice.",
+    "text": "We secretly favour 'naturals' over 'strivers'.",
+    "type": "idea"
+   },
+   {
+    "apply": "List your current projects under one top goal. Drop or delegate one that doesn't connect to it.",
+    "meaning": "Lower-level goals are just means to a higher goal; they can be swapped when they fail. Gritty people stay stubborn about the top goal but flexible about the route to it.",
+    "text": "Give your goals a hierarchy, with one aim at the top.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend an hour going deeper on the part of your work you're mildly curious about. Note what new questions it raises.",
+    "meaning": "Interest usually starts with a light trigger and deepens through repeated engagement and growing knowledge. Waiting to 'find your passion' before committing gets the order backwards.",
+    "text": "Passion is developed, not discovered in a flash.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one weak spot, e.g. a model or a pitch, and do a 30-minute drill on it with someone giving you instant feedback.",
+    "meaning": "Drawing on Anders Ericsson, she describes practice with a clear stretch goal, full concentration, immediate feedback and repetition with refinement. It's effortful and often not fun.",
+    "text": "Experts practise deliberately, not just for longer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence on who actually benefits from your current project. Share it with your team at the next stand-up.",
+    "meaning": "Her parable of three bricklayers: one is laying bricks, one building a church, one building a house of God. Gritty people tend to see how their work connects to the well-being of others.",
+    "text": "Purpose turns a job into a calling.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next setback, write down one cause that's temporary and fixable, and one action you'll take on it.",
+    "meaning": "Building on Martin Seligman's work on learned helplessness, she notes that people who explain setbacks as temporary and specific keep going. A growth mindset feeds that optimistic explanatory style.",
+    "text": "Hope means believing your own efforts can improve things.",
+    "type": "idea"
+   },
+   {
+    "apply": "With someone you mentor, raise one standard this week and, in the same conversation, offer a concrete form of help.",
+    "meaning": "She argues that 'wise' parents and coaches combine high expectations with real support, rather than being permissive or authoritarian. The same mix helps grit grow in teams.",
+    "text": "The best support is both warm and demanding.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick your own hard thing for the next quarter, such as a certification or a new language, and commit to a fixed end date.",
+    "meaning": "In Duckworth's family, everyone does one hard thing that needs deliberate practice, picks it themselves, and can't quit until the season or commitment ends. It builds stamina without forcing a single path.",
+    "text": "The Hard Thing Rule: pick something hard, never quit midway.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend time this week with the most persistent person in your organisation. Ask how their team handles setbacks.",
+    "meaning": "Grit is partly contagious. People adopt the norms of the groups they belong to, so organisations that celebrate finishing what they start raise everyone's persistence.",
+    "text": "Join a gritty culture and you'll get grittier.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1d3a2c",
+  "createdAt": 1797310376861,
+  "library": "work",
+  "order": 576,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "Grit"
  }
 ]
