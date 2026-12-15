@@ -174,5 +174,90 @@
     "apply": "Name one stakeholder whose contribution your team takes for granted, and find a concrete way to credit them."
    }
   ]
+ },
+ {
+  "id": "science-in-medieval-islam-2026121502",
+  "title": "Science in Medieval Islam",
+  "author": "Howard R. Turner",
+  "color": "#3d1a4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 579,
+  "source": "hourly",
+  "createdAt": 1797321198718,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Science in Islam began with a giant translation project.",
+    "meaning": "Turner shows how Abbasid Baghdad paid scholars to render Greek, Persian and Indian works into Arabic. That borrowed library became the base camp, not the summit: later thinkers tested, corrected and extended it.",
+    "apply": "Before starting a new project this week, gather the three best existing sources on it and summarise them first."
+   },
+   {
+    "type": "idea",
+    "text": "One shared language let a whole empire think together.",
+    "meaning": "Arabic became the working language of scholarship from Spain to Central Asia. A doctor in Cordoba and an astronomer in Samarkand could read the same texts, so ideas travelled and compounded fast.",
+    "apply": "Agree on one shared template or glossary for your team's analysis so everyone's work plugs together."
+   },
+   {
+    "type": "idea",
+    "text": "Faith created practical questions that demanded precise answers.",
+    "meaning": "Finding the direction of Mecca, fixing prayer times and tracking a lunar calendar required real astronomy and spherical trigonometry. Turner stresses that religious needs pushed science forward rather than holding it back.",
+    "apply": "Ask which daily recurring question in your job, if answered precisely, would save the most time, and build that tool."
+   },
+   {
+    "type": "idea",
+    "text": "Indian numerals and zero changed how the world calculates.",
+    "meaning": "Muslim mathematicians adopted the Indian place-value system with zero and spread it west. Calculation moved from the abacus to written working that anyone could check line by line.",
+    "apply": "Show your working in your next model: lay out every calculation step so a reviewer can verify it quickly."
+   },
+   {
+    "type": "idea",
+    "text": "Algebra turned messy problems into general methods.",
+    "meaning": "Al-Khwarizmi's book on restoring and balancing equations gave algebra its name. Its aim was practical: inheritance shares, trade and land measurement solved by repeatable rules instead of one-off tricks.",
+    "apply": "Turn one problem you solve repeatedly into a written rule or spreadsheet template you can reuse."
+   },
+   {
+    "type": "idea",
+    "text": "Observatories made astronomy a team effort with instruments.",
+    "meaning": "Turner describes large observatories such as Maragha and Samarkand, staffed by scholars and built around big instruments. Collecting careful data over years let them correct inherited tables.",
+    "apply": "Start a simple log of one key metric you track by gut feel, and record it consistently for a month."
+   },
+   {
+    "type": "idea",
+    "text": "Respect for Ptolemy did not stop them from criticising him.",
+    "meaning": "Islamic astronomers admired Ptolemy yet listed where his models failed, and some built alternatives. Turner presents this as science working properly: honouring authorities while testing them.",
+    "apply": "Pick one widely accepted assumption in your field and write down the evidence that would prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "The astrolabe put a model of the sky in your hand.",
+    "meaning": "This brass instrument let users tell time, find star positions and solve astronomy problems without long calculations. Turner shows how craftsmen and scholars together made theory portable and practical.",
+    "apply": "Build a one-page cheat sheet that lets a colleague answer a common question without asking you."
+   },
+   {
+    "type": "idea",
+    "text": "Hospitals became places of teaching and careful observation.",
+    "meaning": "Large hospitals in cities like Baghdad and Cairo treated patients and trained physicians. Doctors such as al-Razi recorded cases closely, and Ibn Sina's Canon of Medicine was taught in Europe for centuries.",
+    "apply": "After your next key decision, write a short case note: what you saw, what you did, and how it turned out."
+   },
+   {
+    "type": "idea",
+    "text": "Ibn al-Haytham tested ideas about light with experiments.",
+    "meaning": "His Book of Optics argued that we see because light enters the eye, and backed claims with controlled tests using dark rooms and apertures. Turner treats this as a landmark in experimental method.",
+    "apply": "Before arguing for a change, run a small test on a sample and let the result make the case."
+   },
+   {
+    "type": "idea",
+    "text": "Alchemy built the lab skills that chemistry later inherited.",
+    "meaning": "Alchemists pursued goals we now reject, yet they refined distillation, classified substances and designed apparatus. Turner notes that the useful techniques outlasted the mistaken theories behind them.",
+    "apply": "When a project fails, list the methods and skills it gave you that still have value elsewhere."
+   },
+   {
+    "type": "idea",
+    "text": "Through Spain and Sicily, this knowledge reshaped Europe.",
+    "meaning": "In the twelfth century translators in places like Toledo turned Arabic works into Latin, carrying Greek learning and new Islamic advances into Europe's universities. Turner's point: modern science has many parents.",
+    "apply": "Look outside your sector this week: borrow one practice from another industry and test it in your work."
+   }
+  ]
  }
 ]
