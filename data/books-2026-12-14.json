@@ -1619,5 +1619,90 @@
     "apply": "Write down one practice that made your team strong in a good year, so a policy change doesn't erase it unnoticed."
    }
   ]
+ },
+ {
+  "id": "where-are-the-customers-yachts-2026121419",
+  "title": "Where Are the Customers' Yachts?",
+  "author": "Fred Schwed Jr.",
+  "color": "#4a1438",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 572,
+  "source": "hourly",
+  "createdAt": 1797295981200,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Where are the customers' yachts?",
+    "meaning": "Schwed opens with an out-of-town visitor shown the yachts of bankers and brokers, who innocently asks where the customers' yachts are. The joke frames the whole book: the people selling financial advice reliably get rich, while the people buying it often do not.",
+    "apply": "Add up every fee, commission and spread you paid on investments this year. Compare it with what you actually earned after those costs."
+   },
+   {
+    "type": "idea",
+    "text": "Brokers are paid on activity, not on your results",
+    "meaning": "A broker earns a commission whether a trade wins or loses, so the industry's incentive is to keep customers buying and selling. Schwed doesn't call brokers crooks; most believe their own tips. The structure, not malice, is the problem.",
+    "apply": "Before acting on any recommendation this week, write down how the person giving it gets paid if you follow it."
+   },
+   {
+    "type": "idea",
+    "text": "Nobody can reliably forecast the market",
+    "meaning": "Schwed was a 1920s trader who watched the experts miss the 1929 crash. He argues that confident predictions about prices are mostly guesses dressed up in authority, and that the forecasters' records rarely get checked.",
+    "apply": "Pull up a strategist's forecast from a year ago and compare it to what happened. Use that hit rate to weight their next call."
+   },
+   {
+    "type": "idea",
+    "text": "Forecasts are hedged so they can never be wrong",
+    "meaning": "Market letters are written with so many qualifiers that almost any outcome can be claimed as a hit afterwards. A prediction that cannot fail tells you nothing useful.",
+    "apply": "In your next model or memo, state one forecast with a number and a date so it can be checked. Track it."
+   },
+   {
+    "type": "idea",
+    "text": "Speculating and investing are different goals",
+    "meaning": "Schwed separates trying to turn a little money into a lot (speculation, usually unsuccessful) from trying to stop a lot of money becoming a little (investment, which should succeed). Most trouble starts when people confuse the two.",
+    "apply": "Label each position you hold as either 'investment' or 'speculation'. Size the speculative ones as money you can afford to lose."
+   },
+   {
+    "type": "idea",
+    "text": "Customers want certainty, so salesmen supply it",
+    "meaning": "Investors pay for someone to tell them what will happen next, even though no one knows. That demand for confident answers is what keeps the forecasting business alive, Schwed argues.",
+    "apply": "Next time you ask an adviser what will happen, ask instead what could go wrong and how much you'd lose."
+   },
+   {
+    "type": "idea",
+    "text": "Doing nothing is the hardest, most profitable skill",
+    "meaning": "Schwed notes that customers can't bear to sit still, and every trade feeds the commission machine. Long stretches of inactivity often beat constant tinkering, yet nobody sells patience.",
+    "apply": "Set a rule: no portfolio change this week unless your original reason for owning something has actually changed."
+   },
+   {
+    "type": "idea",
+    "text": "Take money off the table in a boom",
+    "meaning": "Schwed suggests that when everyone is euphoric, a sensible investor quietly moves some winnings into safe assets. You will never sell at the top, but you avoid giving everything back in the crash that follows.",
+    "apply": "If a position has grown well beyond its target weight, trim part of it back this week and write down why."
+   },
+   {
+    "type": "idea",
+    "text": "Professionals lose money too",
+    "meaning": "Schwed describes seasoned floor traders and fund managers who were wiped out alongside amateurs. Experience on Wall Street brings fluency in the jargon, not immunity from crowd psychology.",
+    "apply": "When a pro's view sways you, ask for their track record through a full cycle, not their credentials."
+   },
+   {
+    "type": "idea",
+    "text": "Beware products built to be sold, not owned",
+    "meaning": "The 1920s investment trusts that Schwed watched were packaged and marketed with heavy fees and leverage, then collapsed. New financial products are often designed around what sells best rather than what serves the buyer.",
+    "apply": "Read the fee table and leverage terms of one fund or product you own. If you can't explain them simply, reconsider it."
+   },
+   {
+    "type": "idea",
+    "text": "Hindsight makes every crash look obvious",
+    "meaning": "After a collapse, everyone remembers the warnings and forgets the confident bullishness. Schwed warns that the clarity of hindsight tempts us to think we'll see the next turn coming.",
+    "apply": "Keep a short decision journal: write why you made each trade at the time, so hindsight can't rewrite it."
+   },
+   {
+    "type": "idea",
+    "text": "Humor is a defense against financial nonsense",
+    "meaning": "Schwed, with cartoons by Peter Arno, uses wit rather than outrage to puncture Wall Street's pretensions. Laughing at the jargon makes it easier to see that the emperor often has no clothes.",
+    "apply": "When a pitch uses jargon you can't decode, ask the presenter to restate it in plain words before you go further."
+   }
+  ]
  }
 ]
