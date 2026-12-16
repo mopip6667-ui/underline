@@ -1188,5 +1188,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "Some Assembly Required"
+ },
+ {
+  "id": "the-high-cost-of-free-parking-2026121614",
+  "title": "The High Cost of Free Parking",
+  "author": "Donald Shoup",
+  "color": "#462a1f",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 615,
+  "source": "hourly",
+  "createdAt": 1797450849796,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Free parking isn't free; someone else pays for it.",
+    "meaning": "Shoup shows that the cost of parking doesn't vanish when drivers pay nothing at the curb. It gets buried in rents, store prices, wages and taxes, so everyone pays, including people who never drive.",
+    "apply": "Pick one property you own or cover and estimate what its parking costs per space per year. Treat it as a real line item."
+   },
+   {
+    "type": "idea",
+    "text": "Most car trips in America end in a free space.",
+    "meaning": "Survey data Shoup cites suggest the vast majority of US car trips end at free parking. When the price of something is zero, people use more of it, and parking becomes a hidden subsidy for driving.",
+    "apply": "Next time you model a retail or office asset, ask who pays for its parking and how that shows up in tenant demand."
+   },
+   {
+    "type": "idea",
+    "text": "Parking minimums are guesses dressed up as science.",
+    "meaning": "Zoning codes require set numbers of spaces per use, often copied from other cities or from peak-demand counts at suburban sites with free parking. Shoup argues these figures carry false precision and lock in oversupply.",
+    "apply": "Pull the parking requirement in a zoning code you deal with and ask where its number actually came from."
+   },
+   {
+    "type": "idea",
+    "text": "Required parking quietly raises the cost of everything built.",
+    "meaning": "Every mandated space, especially in a garage, adds land and construction cost to a project. Developers pass that on, so housing, offices and shops cost more and fewer projects pencil out.",
+    "apply": "In your next development or acquisition model, run a version with fewer stalls and see how much yield changes."
+   },
+   {
+    "type": "idea",
+    "text": "Parking rules shape cities more than planners admit.",
+    "meaning": "Because space for cars must be found on every lot, minimums push buildings apart, lower density and favour surface lots. The result is spread-out, car-dependent places that are hard to walk.",
+    "apply": "Look at a site plan you're reviewing and measure what share of the land goes to parking versus rentable space."
+   },
+   {
+    "type": "idea",
+    "text": "Underpriced curbs create traffic from drivers cruising for a space.",
+    "meaning": "When street parking is cheaper than garages, drivers circle the block waiting for a spot. Shoup reviews studies showing this cruising adds congestion, wasted fuel and pollution in busy districts.",
+    "apply": "When underwriting a downtown asset, check how easy it is for visitors to find parking; it affects foot traffic."
+   },
+   {
+    "type": "idea",
+    "text": "Price curbs so a couple of spaces stay open per block.",
+    "meaning": "Shoup's first reform: set meter prices at the lowest level that keeps a few spaces free on each block, roughly 85% occupancy. Prices go up where demand is high and down where it's low.",
+    "apply": "Apply the same logic to any scarce resource you manage: adjust the price until there's always a little slack."
+   },
+   {
+    "type": "idea",
+    "text": "The right price is set by demand, not by politics.",
+    "meaning": "Shoup argues meters shouldn't aim to raise maximum revenue or be kept cheap to please voters. The goal is availability, so drivers can always find a space near where they're going.",
+    "apply": "Before you set or approve a fee, write down the outcome it's meant to produce, not just the money it raises."
+   },
+   {
+    "type": "idea",
+    "text": "Give meter money back to the block that pays it.",
+    "meaning": "His second reform: return parking revenue to the neighbourhood that generates it for sidewalks, trees, lighting and cleaning. Local benefit turns residents and merchants into supporters of priced parking.",
+    "apply": "If you're pitching a change that costs people something, show them exactly what they get back in their own patch."
+   },
+   {
+    "type": "idea",
+    "text": "Old Pasadena shows paid parking can revive a district.",
+    "meaning": "Shoup describes how Pasadena installed meters in its historic downtown and spent the revenue on the area's streets and upkeep. The district became busier and more valuable, not emptier.",
+    "apply": "Find one example in your market where a fee funded visible improvements, and note how values moved afterward."
+   },
+   {
+    "type": "idea",
+    "text": "Drop the minimums and let the market decide the supply.",
+    "meaning": "His third reform: remove off-street parking requirements. Developers can still build parking, but only as much as they judge tenants and customers will pay for.",
+    "apply": "Check whether a city you invest in has cut parking minimums. It can change what's buildable on your sites."
+   },
+   {
+    "type": "idea",
+    "text": "Offer cash instead of a free space to commuters.",
+    "meaning": "Shoup backs parking cash-out: employers that give free parking should offer an equal cash payment to staff who don't use it. Many then choose to carpool, ride transit or walk and keep the money.",
+    "apply": "If you manage a team or a building, price out what a cash-out offer would cost versus the spaces you rent."
+   }
+  ]
  }
 ]
