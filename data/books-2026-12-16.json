@@ -423,5 +423,90 @@
     "apply": "Ask how your change looks to those who lose by it. Involve them early so it isn't seen as imposed from outside."
    }
   ]
+ },
+ {
+  "id": "unaccountable-2026121605",
+  "title": "Unaccountable",
+  "author": "Marty Makary",
+  "color": "#4a1a2a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 606,
+  "source": "hourly",
+  "createdAt": 1797418388332,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Everyone inside the hospital knows who the dangerous doctor is.",
+    "meaning": "Makary, a Johns Hopkins surgeon, opens with colleagues who quietly avoid a surgeon with poor results yet never warn patients. Staff nicknames like \"HODAD\" (hands of death and destruction) show the knowledge exists; the system just keeps it inside.",
+    "apply": "Ask who on your team everyone privately routes work around. If a known weak spot exists, raise it through a proper channel this week."
+   },
+   {
+    "type": "idea",
+    "text": "Hospital quality varies enormously, and patients can't see it.",
+    "meaning": "Complication and death rates for the same operation can differ several-fold between hospitals and surgeons. Yet patients mostly choose on reputation, location or advertising, because outcome data is rarely published.",
+    "apply": "Before committing to a vendor or advisor, ask for their actual track record in numbers, not testimonials or brand."
+   },
+   {
+    "type": "idea",
+    "text": "Medical error is a leading, largely invisible cause of death.",
+    "meaning": "Makary leans on the Institute of Medicine's 1999 report To Err Is Human, which estimated up to 98,000 US deaths a year from preventable mistakes. Because errors rarely appear on death certificates, they don't get counted or fixed.",
+    "apply": "List the failures your team never records. If a mistake doesn't show up in any metric, start logging it."
+   },
+   {
+    "type": "idea",
+    "text": "Ask the staff: would you be treated here yourself?",
+    "meaning": "Makary helped develop safety-culture surveys asking nurses and doctors whether they'd feel safe receiving care in their own unit. Units where staff say no tend to have worse results, making frontline opinion a cheap, telling signal.",
+    "apply": "When judging a company or team, ask insiders if they'd invest their own money or career there. Weigh the answer heavily."
+   },
+   {
+    "type": "idea",
+    "text": "Hierarchy silences the people who see problems first.",
+    "meaning": "Nurses and junior staff often notice a mistake in progress but stay quiet in front of a senior surgeon. Makary argues safety depends on a culture where anyone can stop the line without punishment.",
+    "apply": "In your next meeting, explicitly invite the most junior person to name a risk before you decide."
+   },
+   {
+    "type": "idea",
+    "text": "Simple checklists prevent \"never events\" like wrong-site surgery.",
+    "meaning": "Operating on the wrong side or leaving instruments inside a patient still happens. Makary championed pre-operative briefings and checklists, where the team confirms the patient, site and plan aloud before the first cut.",
+    "apply": "Write a five-line pre-flight checklist for your riskiest recurring task (a model, a filing, a deal close) and use it every time."
+   },
+   {
+    "type": "idea",
+    "text": "Many patients get open surgery when keyhole surgery would do.",
+    "meaning": "Minimally invasive techniques often mean less pain and faster recovery, but some surgeons stick with what they trained on and don't mention the alternative. Patients rarely know to ask.",
+    "apply": "For any major decision, ask the expert: what's the less invasive option, and why aren't we using it?"
+   },
+   {
+    "type": "idea",
+    "text": "Fee-for-service pays for doing more, not for doing right.",
+    "meaning": "Makary describes unnecessary procedures, from extra scans to questionable spine surgery and stents, encouraged by a system that rewards volume. Overtreatment harms patients and inflates costs at the same time.",
+    "apply": "When analysing a healthcare company, map which revenue lines depend on procedure volume and how exposed they'd be to value-based pay."
+   },
+   {
+    "type": "idea",
+    "text": "Cameras and measurement quietly improve performance.",
+    "meaning": "Recording procedures and tracking simple metrics, such as how long a doctor spends examining during a colonoscopy, tends to raise quality. People do better work when they know it can be reviewed.",
+    "apply": "Pick one key output you produce and make it reviewable: share the model, the memo or the call notes with a peer."
+   },
+   {
+    "type": "idea",
+    "text": "Hospital bills are designed to be impossible to understand.",
+    "meaning": "Patients face inflated list prices, surprise charges and aggressive collection with no way to compare costs in advance. Makary treats price secrecy as part of the same transparency failure as hidden outcomes.",
+    "apply": "Next time you get a medical or service bill, request the itemised version and question every line you don't recognise."
+   },
+   {
+    "type": "idea",
+    "text": "Let patients read what their doctors write.",
+    "meaning": "Makary supports open notes, where patients can see their own medical records and doctors' notes. Shared notes catch errors, improve follow-through and build trust instead of eroding it.",
+    "apply": "Share your working notes with the client or stakeholder they concern. Ask them to flag anything that looks wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Publishing outcomes makes care safer.",
+    "meaning": "When New York began publicly reporting cardiac surgery death rates around 1990, results improved markedly. Makary's core argument: sunlight, not more regulation, is what pushes hospitals to fix themselves.",
+    "apply": "Publish one honest performance number for your team this week, good or bad, and track it openly from now on."
+   }
+  ]
  }
 ]
