@@ -678,5 +678,90 @@
     "apply": "Pick one argument you need to win and write it out in full. Clear writing forces clear thinking."
    }
   ]
+ },
+ {
+  "id": "mcdonalds-behind-the-arches-2026121608",
+  "author": "John F. Love",
+  "cards": [
+   {
+    "apply": "Pick one recurring task in your work and map its steps. Cut one step that adds time but no value this week.",
+    "meaning": "Love shows that the McDonald brothers' 1948 San Bernardino redesign cut the menu, dropped carhops and ran the kitchen like an assembly line. Speed, low prices and consistency came from process design, not from a secret recipe.",
+    "text": "The real invention was the system, not the burger",
+    "type": "idea"
+   },
+   {
+    "apply": "Scan a dataset you already own for one outlier customer or product. Ask what that anomaly is telling you before explaining it away.",
+    "meaning": "Ray Kroc sold Multimixers and noticed one small restaurant was buying far more machines than anyone else. Unusual demand data led him to the brothers and to the franchise rights in 1954.",
+    "text": "A milkshake-mixer salesman spotted the opportunity everyone missed",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a franchisor, check how it earns from operators. Fees tied to franchisee sales align incentives; supply markups often don't.",
+    "meaning": "Unlike rival chains that marked up supplies sold to operators, Kroc's company made money mainly from a share of sales. That meant headquarters only did well when franchisees did well.",
+    "text": "Kroc refused to profit by overcharging his own franchisees",
+    "type": "idea"
+   },
+   {
+    "apply": "Review who owns outcomes on your team. Give one project to a single accountable owner instead of a committee.",
+    "meaning": "McDonald's avoided selling huge territories to distant investors. Granting individual restaurants to owner-operators kept quality high and let the company choose who expanded.",
+    "text": "Single-store franchises kept control close to the counter",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the three or four standards your work must always meet. Check this week's output against them before it ships.",
+    "meaning": "Quality, Service, Cleanliness and Value were drilled into every store. Love argues that obsessive uniformity let a customer trust any McDonald's anywhere, which was the brand's core promise.",
+    "text": "QSC and V became a near-religious operating standard",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one process only you know how to do. A one-page checklist this week makes you less of a bottleneck.",
+    "meaning": "Early executive Fred Turner codified exact procedures for cooking times, portions and cleaning. Writing it down made the system teachable to thousands of new operators.",
+    "text": "Fred Turner turned know-how into an operating manual",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one hour this week to teach a junior colleague a skill you use daily. Training is how quality scales past you.",
+    "meaning": "Founded in 1961 in a restaurant basement in Elk Grove Village, Illinois, it trained operators in the system. Investing in training let the chain scale without diluting standards.",
+    "text": "Hamburger University made training a core asset",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a restaurant or retail chain, separate operating income from property income. Ask who owns the real estate.",
+    "meaning": "Finance chief Harry Sonneborn had the company lease or buy sites and sublease them to franchisees at a markup. Rent became a steady income stream and collateral that funded expansion.",
+    "text": "Owning the land turned a burger chain into a real-estate business",
+    "type": "idea"
+   },
+   {
+    "apply": "List one constraint in a deal or partnership that limits your options. Estimate what removing it would be worth.",
+    "meaning": "In 1961 Kroc paid the McDonald brothers $2.7 million, money he had to borrow. It was a painful price, but it gave him full control of the name and the system.",
+    "text": "Buying out the founders was expensive but bought freedom",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask the people closest to customers for one idea this week. Test the best one small before rolling it out.",
+    "meaning": "The Filet-O-Fish, Big Mac and Egg McMuffin all started with operators solving local problems. Kroc's own Hula Burger flopped. Decentralised experimentation beat central planning.",
+    "text": "The best menu ideas came from franchisees, not headquarters",
+    "type": "idea"
+   },
+   {
+    "apply": "Name your most important supplier or vendor. Share a forecast with them so they can plan and improve service.",
+    "meaning": "McDonald's built lasting, often handshake relationships with suppliers like potato processor J.R. Simplot. Large, steady orders let partners invest in better processes such as frozen fries.",
+    "text": "Suppliers grew alongside the chain as long-term partners",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the partners your business depends on. Pick the weakest relationship and take one step to strengthen it.",
+    "meaning": "Kroc pictured McDonald's as a stool resting on franchisees, suppliers and company employees. Love's core argument is that this balance of independent partners, not one genius, built the company.",
+    "text": "The system's strength is balance among three partners",
+    "type": "idea"
+   }
+  ],
+  "color": "#5c1414",
+  "createdAt": 1797429201534,
+  "library": "finance",
+  "order": 609,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "McDonald's: Behind the Arches"
  }
 ]
