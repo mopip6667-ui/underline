@@ -1103,5 +1103,90 @@
     "apply": "Review a key-person risk in your work or portfolio and write down who could run it, and how, if that person left tomorrow."
    }
   ]
+ },
+ {
+  "id": "some-assembly-required-2026121613",
+  "author": "Neil Shubin",
+  "cards": [
+   {
+    "apply": "Before building something new this week, list the tools, data or relationships your team already has that could do the job.",
+    "meaning": "Shubin's core theme: life's big leaps, like fish moving onto land, mostly used organs and genes that already existed, put to new jobs. Darwin called this a change of function, and it runs through every chapter.",
+    "text": "Evolution rarely invents from scratch; it repurposes old parts",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project looks useless half-built, ask what value its first stage can deliver on its own, and ship that.",
+    "meaning": "The naturalist St. George Mivart argued that early, partial structures would be useless, so selection could not build them. Darwin's answer was that features begin serving one purpose and later shift to another.",
+    "text": "A critic asked Darwin what use half a wing could be",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the transitional case in your field: the customer or product already halfway to the next market.",
+    "meaning": "Shubin's team found Tiktaalik in Arctic Canada in 2004, a 375-million-year-old fish with traits of land animals. It shows that limb-like fins evolved in water, before any creature walked.",
+    "text": "Tiktaalik: a fish with a neck and wrist bones",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot a capability you built for one constraint and ask which new opportunity it already prepares you for.",
+    "meaning": "Air-breathing fishes, like today's lungfish, had lungs long before the move to land. The ability to walk on land was built on equipment first used for gulping air in warm, oxygen-poor water.",
+    "text": "Lungs came before animals ever left the water",
+    "type": "idea"
+   },
+   {
+    "apply": "In a process you own, test changing the order or timing of one step instead of adding a new one.",
+    "meaning": "Changing when growth starts or stops can produce new forms. The axolotl keeps juvenile features like gills into adulthood. Embryos, not adults, are where much evolutionary change is made.",
+    "text": "Small shifts in development timing reshape whole bodies",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the few decisions that control everything downstream in your work, and review those first.",
+    "meaning": "Hox genes, first studied in fruit flies, set the identity of each body region. Mutations can put legs where antennae belong. Versions of the same genes shape mice and humans.",
+    "text": "Master genes lay out the body from head to tail",
+    "type": "idea"
+   },
+   {
+    "apply": "Instead of buying new software, try reconfiguring one tool you already pay for to fix a current pain point.",
+    "meaning": "Animals that look nothing alike share many of the same developmental genes. Diversity comes less from new genes than from switching old ones on in new places and at new times.",
+    "text": "One genetic toolkit builds flies, fish and people",
+    "type": "idea"
+   },
+   {
+    "apply": "Run an experiment on a copy of your main process or model, so the original keeps working while you tinker.",
+    "meaning": "Building on Susumu Ohno's work, Shubin shows that when a gene is duplicated, one copy keeps its job while the other is free to mutate into something new. Many gene families arose this way.",
+    "text": "Gene copies give evolution spare parts to tinker with",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice the unglamorous parts of your organisation that move information around; they often drive more change than the org chart.",
+    "meaning": "Barbara McClintock found genes that move around the genome while studying maize, and won a Nobel Prize in 1983. Such mobile elements make up roughly half of human DNA and can drive change.",
+    "text": "Jumping genes make up a huge share of our DNA",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether a competitor's or outsider's method could be absorbed and turned to your own use.",
+    "meaning": "Genes captured from viruses long ago were put to work by mammals. Syncytin, which helps placenta cells fuse, comes from a viral gene. An invader's tool became essential to pregnancy.",
+    "text": "Ancient viruses helped build the mammal placenta",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop waiting for a perfect redesign; improve one existing workflow with what you have before Friday.",
+    "meaning": "The biologist François Jacob described evolution as tinkering with what is at hand. The results work but are messy and full of history, which is why bodies carry odd, roundabout designs.",
+    "text": "Evolution is a tinkerer, not an engineer",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one lesson from your company's past that explains how it works today, and share it with a new colleague.",
+    "meaning": "Shubin ends with the idea that fossils, embryos and genomes tell one story from different angles. Change comes from repurposing, copying and borrowing, assembled over immense time.",
+    "text": "Every body is an archive of billions of years of history",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b2a52",
+  "createdAt": 1797447184166,
+  "library": "science",
+  "order": 614,
+  "shelf": "life",
+  "source": "hourly",
+  "title": "Some Assembly Required"
  }
 ]
