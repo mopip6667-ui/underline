@@ -168,5 +168,90 @@
     "apply": "Document one decision only you currently make. Teach a colleague to make it and let them run it next week."
    }
   ]
+ },
+ {
+  "id": "the-e-myth-revisited-2026121602",
+  "title": "The E-Myth Revisited",
+  "author": "Michael E. Gerber",
+  "color": "#2a1f4f",
+  "library": "business",
+  "shelf": "operators",
+  "order": 603,
+  "source": "hourly",
+  "createdAt": 1797407580944,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most small businesses are started by technicians, not entrepreneurs.",
+    "meaning": "Gerber calls it the 'Entrepreneurial Seizure': a skilled worker gets fed up with a boss and opens a shop doing the same work. They are good at the craft but have never learned to build or run a business, which is why so many stall or fail.",
+    "apply": "Write down what share of your week goes to doing the work versus building how the work gets done. Note the ratio."
+   },
+   {
+    "type": "idea",
+    "text": "Knowing the technical work is not knowing the business.",
+    "meaning": "This is the 'Fatal Assumption'. A great baker does not automatically know pricing, hiring, marketing or cash flow. Treating craft skill as business skill turns the new owner's dream job into a job with a worse boss: themselves.",
+    "apply": "List three business functions in your area (e.g. pricing, hiring, sales) you have never been trained in. Pick one to study this week."
+   },
+   {
+    "type": "idea",
+    "text": "Every owner is three people: Entrepreneur, Manager, Technician.",
+    "meaning": "The Entrepreneur dreams and looks to the future, the Manager craves order and planning, and the Technician wants to do the work now. Gerber says the typical owner is about 70% Technician, so vision and systems get crowded out.",
+    "apply": "Block one hour this week for each role: an Entrepreneur hour on direction, a Manager hour on process, alongside your normal work."
+   },
+   {
+    "type": "idea",
+    "text": "A business grows through infancy, adolescence and maturity.",
+    "meaning": "In infancy the owner is the business and does everything. In adolescence they hire help, often by 'management by abdication', then take the work back when it goes wrong. Mature businesses were built with a clear model from the start.",
+    "apply": "Think of one task you delegated and then took back. Write what instructions or standards were missing when you handed it over."
+   },
+   {
+    "type": "idea",
+    "text": "Work on your business, not just in it.",
+    "meaning": "Gerber's central message: the owner's job is to design the system that produces results, not to be the system. Time spent improving how the business works compounds; time spent only doing the work keeps you trapped.",
+    "apply": "Schedule a recurring weekly slot to improve one process in your team rather than execute it. Protect it like a client meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Build your business as if it were a franchise prototype.",
+    "meaning": "Gerber points to Ray Kroc's McDonald's: the product was the business system itself. Imagine you will copy your business 5,000 times, so everything must be documented, predictable and repeatable.",
+    "apply": "Pick one task you do often and write a one-page checklist good enough that a new colleague could do it the same way."
+   },
+   {
+    "type": "idea",
+    "text": "Systems run the business; people run the systems.",
+    "meaning": "A turn-key business delivers consistent results because the method lives in documented systems, not in a few star employees' heads. That makes quality predictable and reduces dependence on any single person, including the owner.",
+    "apply": "Identify the one piece of knowledge only you hold at work. Document it so the team would not stall if you were away."
+   },
+   {
+    "type": "idea",
+    "text": "Design work for the lowest workable level of skill.",
+    "meaning": "Gerber argues that if a business depends on rare, expensive talent, it cannot scale or stay consistent. The goal is a system so clear that ordinary, trainable people can deliver excellent results, freeing experts for harder problems.",
+    "apply": "Review a workflow that only senior people can do. Find one step that could be templated so a junior colleague can handle it."
+   },
+   {
+    "type": "idea",
+    "text": "Start with your Primary Aim: the life you want.",
+    "meaning": "Before designing the business, Gerber asks what you want your life to look like. The business is a means to that life, not the other way round. Without this aim, owners build businesses that consume them.",
+    "apply": "Write three sentences on what you want your working life to look like in five years. Check whether this week's plans move toward it."
+   },
+   {
+    "type": "idea",
+    "text": "Set a Strategic Objective that defines what 'done' looks like.",
+    "meaning": "The Strategic Objective is a clear statement of what the business must become to serve your Primary Aim: its market, revenue, and the standards it must meet. It turns vague ambition into a target everyone can measure against.",
+    "apply": "For one project you lead, write a single measurable definition of success and share it with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Chart every role, even if you fill them all.",
+    "meaning": "Gerber has owners sketch the positions the mature business will need, from sales to operations, and write a 'position contract' for each. Seeing yourself in every box shows what to hand off first and clarifies accountability.",
+    "apply": "Sketch your team's roles as boxes, put names in them, and mark where one person holds too many. Pick one to reassign."
+   },
+   {
+    "type": "idea",
+    "text": "Treat marketing and systems as designed strategies, not chores.",
+    "meaning": "Gerber's development program ends with marketing and systems strategy: understand what your customer actually wants and build repeatable ways to deliver it. Orchestrating the customer's experience consistently is what makes a small firm feel professional.",
+    "apply": "Map the five touchpoints a client has with your work, from first contact to delivery. Fix the one that varies most."
+   }
+  ]
  }
 ]
