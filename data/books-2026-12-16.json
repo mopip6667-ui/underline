@@ -1,0 +1,87 @@
+[
+ {
+  "id": "investing-the-last-liberal-art-2026121600",
+  "title": "Investing: The Last Liberal Art",
+  "author": "Robert G. Hagstrom",
+  "color": "#2e3a14",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 601,
+  "source": "hourly",
+  "createdAt": 1797400400146,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Investing is best seen through many disciplines, not one.",
+    "meaning": "Hagstrom builds on Charlie Munger's idea of a latticework of mental models. Finance alone gives a narrow view of markets; borrowing big ideas from physics, biology, psychology and philosophy helps you see what single-lens experts miss.",
+    "apply": "List the three models you lean on most when judging an investment. Add one from a field outside finance and test it on a current idea."
+   },
+   {
+    "type": "idea",
+    "text": "Economics borrowed its view of equilibrium from Newtonian physics.",
+    "meaning": "Early economists modelled markets on physics: forces push prices toward a stable balance. Hagstrom shows how this shaped efficient-market thinking, and why markets rarely sit at a neat equilibrium for long.",
+    "apply": "When a model assumes prices are 'fair', ask what would knock them out of balance. Note one force that could do it for a stock you follow."
+   },
+   {
+    "type": "idea",
+    "text": "Markets evolve like living systems, not machines.",
+    "meaning": "From Darwin, Hagstrom takes the idea that strategies compete, adapt and die out. Investing approaches that work attract imitators until the edge fades, so the market keeps changing rather than settling.",
+    "apply": "Pick a strategy that has worked well for years. Ask how many others now copy it and what that crowding does to future returns."
+   },
+   {
+    "type": "idea",
+    "text": "The market is a complex adaptive system.",
+    "meaning": "Drawing on the Santa Fe Institute, Hagstrom describes markets as many agents with different rules, constantly reacting to one another. Big moves can emerge from small causes, so simple cause-and-effect stories often mislead.",
+    "apply": "Next time you read a one-line explanation for a market move, write down two other plausible causes before accepting it."
+   },
+   {
+    "type": "idea",
+    "text": "Crowds can be wise or foolish depending on diversity.",
+    "meaning": "Sociology shows that group behaviour emerges from individual choices. When participants think independently, errors cancel out; when they copy each other, the crowd tips into bubbles and crashes.",
+    "apply": "Before your next decision, check whether your sources are truly independent or all repeating the same view."
+   },
+   {
+    "type": "idea",
+    "text": "Our minds are wired to misjudge risk and reward.",
+    "meaning": "The psychology chapter covers behavioural finance: overconfidence, anchoring and loss aversion. Kahneman and Tversky showed losses hurt roughly twice as much as equal gains please, which pushes investors into poor choices.",
+    "apply": "Review one holding you're reluctant to sell at a loss. Decide on it as if you were buying it fresh today."
+   },
+   {
+    "type": "idea",
+    "text": "Checking your portfolio too often makes you fear stocks.",
+    "meaning": "Hagstrom discusses myopic loss aversion, studied by Benartzi and Thaler. The more often you look, the more losses you see, and the more painful investing feels, even when long-run returns are strong.",
+    "apply": "Set a fixed schedule for reviewing your portfolio, such as monthly, and stick to it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Judge ideas by whether they work, not by how they sound.",
+    "meaning": "From pragmatist philosophers like William James and Charles Peirce, Hagstrom takes a practical test of truth: an idea's value lies in its results. Investors should keep beliefs that predict well and drop those that don't.",
+    "apply": "Write down one investing belief you hold. Find evidence of how it has actually performed, not just why it seems right."
+   },
+   {
+    "type": "idea",
+    "text": "Read actively, as if arguing with the author.",
+    "meaning": "Hagstrom draws on Mortimer Adler's How to Read a Book. Good readers ask what the author is saying, whether it is true, and what follows from it. That habit turns reading into a tool for sharper judgment.",
+    "apply": "With the next report you read, write three questions in the margin and answer them before moving on."
+   },
+   {
+    "type": "idea",
+    "text": "Think in probabilities, and update them as facts arrive.",
+    "meaning": "The mathematics chapter traces probability from Pascal and Fermat to Bayes. Rather than seeking certainty, investors should weigh likely outcomes and revise their odds as new evidence comes in.",
+    "apply": "For one position, write a rough base, bull and bear case with probabilities. Revisit them when the next earnings report lands."
+   },
+   {
+    "type": "idea",
+    "text": "Variety of models beats depth in a single one.",
+    "meaning": "Hagstrom argues the best investors combine ideas from many fields. A person with only one model forces every problem into it; a broad toolkit lets you pick the lens that fits the situation.",
+    "apply": "This week, read one article from a field you never study and note one idea that might apply to your work."
+   },
+   {
+    "type": "idea",
+    "text": "Wisdom comes from connecting ideas across fields.",
+    "meaning": "The book's closing message is that a liberal-arts education, built over a lifetime, makes better investors. Understanding comes less from more data and more from linking what different disciplines teach.",
+    "apply": "Start a simple notebook of mental models. Add one entry this week with where you found it and how it applies to investing."
+   }
+  ]
+ }
+]

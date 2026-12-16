@@ -19,8 +19,8 @@
        "t": "Security Analysis"
       },
       {
-       "t": "Investing: The Last Liberal Art",
-       "a": "Robert Hagstrom"
+       "t": "Quality of Earnings",
+       "a": "Thornton L. O'glove"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Chaos Monkeys",
-       "a": "Antonio García Martínez"
+       "t": "Power and Prediction",
+       "a": "Ajay Agrawal, Joshua Gans & Avi Goldfarb"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "The Perfectionists",
-       "a": "Simon Winchester"
+       "a": "Simon Winchester",
+       "t": "The Perfectionists"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "An American Saga: Juan Trippe and His Pan Am Empire"
       },
       {
-       "t": "The Airline Business",
-       "a": "Rigas Doganis"
+       "t": "The Jet Sex",
+       "a": "Victoria Vantoch"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "The World in a Grain",
-       "a": "Vince Beiser"
+       "t": "The Seven Sisters",
+       "a": "Anthony Sampson"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Commercial Real Estate Analysis and Investments",
-       "a": "David Geltner et al."
+       "t": "Building Wealth One House at a Time",
+       "a": "John W. Schaub"
       }
      ]
     },
@@ -123,12 +123,12 @@
        "t": "The Money Machine"
       },
       {
-       "a": "Duff McDonald",
-       "t": "Last Man Standing"
+       "a": "William D. Cohan",
+       "t": "Money and Power"
       },
       {
-       "t": "Money and Power",
-       "a": "William D. Cohan"
+       "t": "F.I.A.S.C.O.",
+       "a": "Frank Partnoy"
       }
      ]
     },
@@ -141,12 +141,12 @@
        "t": "The Cola Wars"
       },
       {
-       "a": "Michael Ruhlman",
-       "t": "Grocery"
-      },
-      {
        "a": "Alecia Swasy",
        "t": "Soap Opera"
+      },
+      {
+       "t": "McDonald's: Behind the Arches",
+       "a": "John F. Love"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "a": "Rebecca Skloot",
-       "t": "The Immortal Life of Henrietta Lacks"
+       "t": "Unaccountable",
+       "a": "Marty Makary"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Trillion Dollar Triage",
-       "a": "Nick Timiraos"
+       "t": "The Battle of Bretton Woods",
+       "a": "Benn Steil"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Barbara Goldsmith",
-       "t": "Obsessive Genius"
-      },
-      {
        "a": "Richard Holmes",
        "t": "The Age of Wonder"
       },
       {
-       "t": "The Man Who Changed Everything",
-       "a": "Basil Mahon"
+       "a": "Basil Mahon",
+       "t": "The Man Who Changed Everything"
+      },
+      {
+       "t": "The Discoverers",
+       "a": "Daniel J. Boorstin"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Lost History"
       },
       {
-       "a": "Howard R. Turner",
-       "t": "Science in Medieval Islam"
+       "t": "The Islamic Enlightenment",
+       "a": "Christopher de Bellaigue"
       }
      ]
     },
@@ -239,12 +239,12 @@
        "t": "Some Assembly Required"
       },
       {
-       "a": "Sean B. Carroll",
-       "t": "Endless Forms Most Beautiful"
+       "a": "Matthew Cobb",
+       "t": "Life's Greatest Secret"
       },
       {
-       "t": "Life's Greatest Secret",
-       "a": "Matthew Cobb"
+       "t": "Life on the Edge",
+       "a": "Jim Al-Khalili & Johnjoe McFadden"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Caesar: Life of a Colossus"
       },
       {
-       "t": "The Roman Revolution",
-       "a": "Ronald Syme"
+       "t": "Emperor of Rome",
+       "a": "Mary Beard"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "God's Shadow",
-       "a": "Alan Mikhail"
+       "t": "The Last Mughal",
+       "a": "William Dalrymple"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Frederick the Great: King of Prussia"
       },
       {
-       "t": "Nelson: Britannia's God of War",
-       "a": "Andrew Lambert"
+       "a": "Andrew Lambert",
+       "t": "Nelson: Britannia's God of War"
       }
      ]
     },
@@ -319,12 +319,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "E. A. Ritter",
-       "t": "Shaka Zulu"
+       "a": "Maurice Keen",
+       "t": "Chivalry"
       },
       {
-       "t": "Chivalry",
-       "a": "Maurice Keen"
+       "t": "Legion versus Phalanx",
+       "a": "Myke Cole"
       }
      ]
     }
@@ -368,8 +368,8 @@
        "t": "Courage Is Calling"
       },
       {
-       "t": "Stillness Is the Key",
-       "a": "Ryan Holiday"
+       "t": "The Greatest Empire",
+       "a": "Emily Wilson"
       }
      ]
     },
@@ -388,8 +388,8 @@
        "t": "On the Nature of Things"
       },
       {
-       "t": "Meditations on First Philosophy",
-       "a": "René Descartes",
+       "t": "The Federalist Papers",
+       "a": "Hamilton, Madison & Jay",
        "free": true
       }
      ]
@@ -415,8 +415,8 @@
        "t": "Inside the Nudge Unit"
       },
       {
-       "t": "Animal Spirits",
-       "a": "George Akerlof and Robert Shiller"
+       "t": "The Hidden Brain",
+       "a": "Shankar Vedantam"
       }
      ]
     },
@@ -429,11 +429,11 @@
        "t": "Risk Intelligence"
       },
       {
-       "a": "Stanley McChrystal",
-       "t": "Risk: A User's Guide"
+       "a": "Mark Spitznagel",
+       "t": "Safe Haven"
       },
       {
-       "t": "Safe Haven",
+       "t": "The Dao of Capital",
        "a": "Mark Spitznagel"
       }
      ]
@@ -451,8 +451,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Being Wrong",
-       "a": "Kathryn Schulz"
+       "t": "Thinking 101",
+       "a": "Woo-kyoung Ahn"
       }
      ]
     }
@@ -477,8 +477,8 @@
        "t": "Seeing Around Corners"
       },
       {
-       "t": "Strategy Safari",
-       "a": "Henry Mintzberg"
+       "t": "Hidden Champions of the Twenty-First Century",
+       "a": "Hermann Simon"
       }
      ]
     },
@@ -495,8 +495,8 @@
        "t": "The E-Myth Revisited"
       },
       {
-       "t": "Trillion Dollar Coach",
-       "a": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle"
+       "a": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle",
+       "t": "Trillion Dollar Coach"
       }
      ]
     }
@@ -517,12 +517,12 @@
        "t": "The Slight Edge"
       },
       {
-       "a": "Charles Duhigg",
-       "t": "Smarter Faster Better"
+       "a": "Katy Milkman",
+       "t": "How to Change"
       },
       {
-       "t": "How to Change",
-       "a": "Katy Milkman"
+       "t": "The Art of Impossible",
+       "a": "Steven Kotler"
       }
      ]
     },
@@ -531,16 +531,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Ashley Whillans",
-       "t": "Time Smart"
-      },
-      {
        "a": "Daniel Goleman",
        "t": "Focus: The Hidden Driver of Excellence"
       },
       {
-       "t": "Peak Mind",
-       "a": "Amishi Jha"
+       "a": "Amishi Jha",
+       "t": "Peak Mind"
+      },
+      {
+       "t": "Dopamine Nation",
+       "a": "Anna Lembke"
       }
      ]
     }
