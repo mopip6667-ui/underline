@@ -1795,5 +1795,90 @@
     "apply": "Audit one habit your ambition depends on, like sleep or long hours. Set one guardrail that protects you."
    }
   ]
+ },
+ {
+  "id": "being-wrong-2026121521",
+  "author": "Kathryn Schulz",
+  "cards": [
+   {
+    "apply": "Pick one strong view you hold at work. Write down what evidence, if it appeared next month, would prove you wrong.",
+    "meaning": "Schulz calls this error blindness: there is no internal alarm for a mistake while you are making it. We only ever say 'I was wrong', almost never 'I am wrong', because the moment we see an error it stops being our belief.",
+    "text": "Being wrong feels exactly like being right.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next post-mortem, ask 'what did this mistake teach us?' before asking 'whose fault was it?'",
+    "meaning": "Western thought has two attitudes to mistakes: a pessimistic one that sees error as shameful deviance, and an optimistic one that sees it as part of discovery. Schulz argues the second is closer to how knowledge actually grows.",
+    "text": "Error is not a defect; it is how minds learn.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a chart or model output, ask what assumption your eye is filling in. Check one figure against the raw data.",
+    "meaning": "Optical illusions show that perception is interpretation: the brain fills gaps with assumptions to give you a fast, usable picture. Usually that works, which is exactly why its failures feel so convincing.",
+    "text": "Your senses are making guesses, not recording reality.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before sizing up a company or deal, count how many data points your thesis actually rests on. If it's under three, label it a hunch.",
+    "meaning": "Minds are inductive: we leap from a few examples to a general rule because that is efficient. The same shortcut that makes us smart also makes us confidently wrong, and we rarely notice which one is happening.",
+    "text": "We build beliefs fast, from thin evidence.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a colleague disagrees, write down the strongest reason a smart, honest person might hold their view.",
+    "meaning": "Schulz describes a sequence: when others reject our view, we first think they lack the facts, then that they can't reason, then that they are acting in bad faith. Each step protects our own certainty.",
+    "text": "Disagreement makes us assume ignorance, then idiocy, then malice.",
+    "type": "idea"
+   },
+   {
+    "apply": "When asked a question you can't fully answer this week, say 'I don't know yet, I'll check' instead of improvising.",
+    "meaning": "Schulz draws on cases of confabulation, where patients with brain damage confidently explain away what they cannot perceive. Healthy minds do a milder version, producing plausible stories to cover gaps in what we know.",
+    "text": "The brain would rather invent an answer than admit a blank.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before citing a past meeting or deal term from memory, find the email or document that confirms it.",
+    "meaning": "Studies of 'flashbulb' memories, such as where people were when the Challenger shuttle exploded, found that recollections drifted over time while confidence stayed high. Vividness is not evidence of accuracy.",
+    "text": "Vivid memories can be confidently, completely wrong.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you notice you feel completely sure about a call, treat it as a cue to seek one dissenting opinion.",
+    "meaning": "Feeling sure tells you about your state of mind, not about the world. Because certainty feels like knowledge, it shuts down the curiosity and checking that would catch an error.",
+    "text": "Certainty is a feeling, not proof.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team decision, assign someone to argue the opposite case before you commit.",
+    "meaning": "We take most beliefs from the people around us, and communities reward agreement and punish doubt. That makes shared errors hard to dislodge, because leaving the belief can mean leaving the group.",
+    "text": "Groups keep us wrong together.",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate the idea from your identity: describe your forecasts as 'my current estimate', not 'my view', so updating costs less.",
+    "meaning": "Denial and defensiveness are normal reactions when a mistake threatens who we think we are. Schulz notes Alan Greenspan's 2008 admission to Congress that he had found a 'flaw' in his model as a rare public example.",
+    "text": "Admitting error hurts most when identity is at stake.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short note on one belief you've changed in the past year and what changed it. Share it with your team.",
+    "meaning": "The shock of discovering you were wrong is painful, but it is also when people grow. Schulz argues that error can loosen rigid views and make us more humble, curious and open to others.",
+    "text": "Seeing your mistake can change who you become.",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a 'what could we be wrong about?' line to your next memo or investment write-up.",
+    "meaning": "Systems that assume people won't err hide mistakes until they're disastrous. Schulz argues that acknowledging error openly, in medicine, business and private life, is the way to catch and reduce it.",
+    "text": "Make room for error instead of pretending to avoid it.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4f2a3a",
+  "createdAt": 1797389579308,
+  "library": "psych",
+  "order": 598,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Being Wrong: Adventures in the Margin of Error"
  }
 ]
