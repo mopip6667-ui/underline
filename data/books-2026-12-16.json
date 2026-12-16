@@ -1273,5 +1273,90 @@
     "apply": "If you manage a team or a building, price out what a cash-out offer would cost versus the spaces you rent."
    }
   ]
+ },
+ {
+  "id": "seeing-around-corners-2026121615",
+  "title": "Seeing Around Corners",
+  "author": "Rita McGrath",
+  "color": "#5a1f33",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 616,
+  "source": "hourly",
+  "createdAt": 1797454383529,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Inflection points quietly change the rules your business runs on.",
+    "meaning": "McGrath defines a strategic inflection point as a shift that alters the basic assumptions a business depends on. The danger isn't the change itself but leaders running on assumptions that are no longer true.",
+    "apply": "Write down the three assumptions your team's plan most depends on. Ask what would have to happen for each to stop being true."
+   },
+   {
+    "type": "idea",
+    "text": "Snow melts from the edges.",
+    "meaning": "Her central image: change rarely starts at the core of a business. It appears first at the periphery, among fringe customers, new entrants or odd uses, long before it hits the headline numbers.",
+    "apply": "This week, talk to one customer or user you'd normally ignore as an outlier. Note what they do differently."
+   },
+   {
+    "type": "idea",
+    "text": "Inflections are visible early, if you know where to look.",
+    "meaning": "McGrath argues most disruptions were foreseeable years ahead. The signals were there; organisations simply filtered them out because they didn't fit the existing story.",
+    "apply": "List one trend you've dismissed as 'too small to matter'. Set a calendar reminder to check its numbers each quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Compete in arenas, not industries.",
+    "meaning": "Industry labels hide your real rivals. An arena is defined by the outcome a customer wants, so competition can come from firms that look nothing like you.",
+    "apply": "For a company you cover or work at, name the customer outcome it sells. List two non-obvious firms that deliver the same outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Ask which constraint is about to disappear.",
+    "meaning": "Many inflections happen when something that limited everyone suddenly stops limiting them, such as cost, distance or access. Whoever spots the vanishing constraint first can redesign the offer around it.",
+    "apply": "Pick one constraint your business takes for granted. Sketch what you'd do differently if it vanished next year."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders need unfiltered news from the front line.",
+    "meaning": "Bad news gets softened as it travels up a hierarchy, so senior people are often the last to learn things are shifting. McGrath urges leaders to build direct, regular contact with the edges.",
+    "apply": "Spend 30 minutes with someone two levels closer to customers than you. Ask what's surprised them lately."
+   },
+   {
+    "type": "idea",
+    "text": "Diverse perspectives widen what you can see.",
+    "meaning": "People who share your background share your blind spots. Bringing in outsiders, other functions and contrarians helps surface signals a homogeneous team would miss.",
+    "apply": "Invite one person from outside your function to your next planning discussion and ask them to challenge it."
+   },
+   {
+    "type": "idea",
+    "text": "Treat your strategy as assumptions to test.",
+    "meaning": "Drawing on her discovery-driven planning work, McGrath says a plan under uncertainty is a set of guesses. The job is to convert assumptions into knowledge quickly and cheaply.",
+    "apply": "Turn your biggest project's key assumption into a test you can run for under a week."
+   },
+   {
+    "type": "idea",
+    "text": "Make small bets before big commitments.",
+    "meaning": "Rather than betting everything on one forecast, take modest options that let you learn and that can be scaled up or dropped. It keeps the cost of being wrong low.",
+    "apply": "Identify one decision you're about to make all at once. Find a smaller pilot version you could try first."
+   },
+   {
+    "type": "idea",
+    "text": "Set checkpoints to decide: continue, pivot or stop.",
+    "meaning": "Pre-agreed checkpoints stop projects from drifting on momentum. At each one, you compare what you've learned with what you assumed and choose deliberately.",
+    "apply": "Add a dated checkpoint to an ongoing project, with the evidence that would make you change course."
+   },
+   {
+    "type": "idea",
+    "text": "Competitive advantage is transient.",
+    "meaning": "Echoing her earlier book, McGrath argues advantages erode faster than ever. Firms should expect to keep moving to new advantages rather than defend old ones forever.",
+    "apply": "In your next company analysis, estimate how many years its main edge can last, and what would shorten it."
+   },
+   {
+    "type": "idea",
+    "text": "Spotting an inflection is useless without the will to act.",
+    "meaning": "Seeing the shift is half the job; the organisation must also mobilise resources and change habits. McGrath stresses leaders must move people early, before the crisis makes it obvious.",
+    "apply": "Choose one early signal you've seen and propose one concrete response to your team this week."
+   }
+  ]
  }
 ]
