@@ -508,5 +508,90 @@
     "apply": "Publish one honest performance number for your team this week, good or bad, and track it openly from now on."
    }
   ]
+ },
+ {
+  "id": "dopamine-nation-2026121606",
+  "title": "Dopamine Nation",
+  "author": "Anna Lembke",
+  "color": "#3d1a4a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 607,
+  "source": "hourly",
+  "createdAt": 1797421970144,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Abundance is the new environmental hazard",
+    "meaning": "Lembke, a Stanford psychiatrist, argues that modern life has swapped scarcity for an overwhelming supply of high-dopamine goods: food, phones, shopping, porn, gaming. Our brains evolved for scarcity, so easy access itself makes compulsive overuse far more likely.",
+    "apply": "List the three most frictionless pleasures in your day. Pick one and add a single barrier this week, like logging out after each use."
+   },
+   {
+    "type": "idea",
+    "text": "Pleasure and pain sit on the same seesaw",
+    "meaning": "The brain processes pleasure and pain in overlapping regions and works to keep them balanced. Every tilt toward pleasure triggers an automatic push back toward pain, so the brain can return to a level baseline, or homeostasis.",
+    "apply": "Next time you reach for a quick hit, notice the dip afterwards. Jot down how you feel 20 minutes later, not just in the moment."
+   },
+   {
+    "type": "idea",
+    "text": "Tolerance is the brain tipping the scale back",
+    "meaning": "Lembke pictures 'gremlins' piling onto the pain side after each indulgence. With repeated exposure they stay longer and multiply, so the same reward feels weaker and its absence feels worse. That is tolerance, and it drives escalation.",
+    "apply": "Track one habit you've escalated, such as hours of scrolling or coffee per day. Compare this month with a year ago to see the drift."
+   },
+   {
+    "type": "idea",
+    "text": "Chronic overuse leaves you in a pleasure deficit",
+    "meaning": "After long, heavy use, the balance rests tilted toward pain. People then use not to feel good but to stop feeling bad: anxious, irritable, unable to enjoy ordinary things. The craving is the brain's deficit talking.",
+    "apply": "If a habit now feels like relief rather than enjoyment, treat that as a signal. Name it and decide on a limit before the weekend."
+   },
+   {
+    "type": "idea",
+    "text": "Abstain for about four weeks to reset",
+    "meaning": "Lembke often asks patients to stop their drug of choice for roughly 30 days, the time she observes it takes for the brain's reward balance to begin restoring. The first two weeks usually feel worse before they feel better.",
+    "apply": "Choose one compulsive habit and commit to a 30-day break. Put the start date in your calendar and warn a colleague or friend."
+   },
+   {
+    "type": "idea",
+    "text": "Use self-binding to put space between you and the urge",
+    "meaning": "Willpower alone tends to fail, so Lembke recommends self-binding: physical barriers (removing the app), chronological limits (only after 6 pm) and categorical rules (no sugar at all) that make the choice before temptation arrives.",
+    "apply": "Set one rule of each type for your weakest habit: delete an app, fix a cutoff time and name one category you won't touch this week."
+   },
+   {
+    "type": "idea",
+    "text": "Press on the pain side to earn pleasure",
+    "meaning": "Small doses of discomfort, such as hard exercise, cold water or fasting, can tilt the balance the other way, after which the brain compensates with a lift in mood. This idea of hormesis lets people seek reward through effort rather than indulgence.",
+    "apply": "Swap one comfort-seeking break this week for something effortful, like a brisk walk or a tough workout, and note your mood afterward."
+   },
+   {
+    "type": "idea",
+    "text": "Don't over-medicate ordinary pain",
+    "meaning": "Lembke worries that we increasingly treat normal sadness, boredom and discomfort as problems to remove instantly. Learning to tolerate some pain is part of keeping the balance healthy and building resilience.",
+    "apply": "When you feel bored or uneasy at work, wait ten minutes before reaching for a distraction. Notice that the feeling often passes."
+   },
+   {
+    "type": "idea",
+    "text": "Radical honesty strengthens recovery",
+    "meaning": "She found that patients who commit to telling the truth, even in small matters, do better. Honesty builds self-awareness, deepens relationships and keeps the story we tell ourselves about our habits from drifting.",
+    "apply": "Give one fully honest account this week, for example of a missed deadline or a cost overrun, without shading it."
+   },
+   {
+    "type": "idea",
+    "text": "Prosocial shame binds, destructive shame isolates",
+    "meaning": "Lembke contrasts shame that pushes people to hide with shame that, once shared openly, invites acceptance and accountability. Admitting a problem to a group that responds with support helps people change.",
+    "apply": "Tell a trusted peer about one habit you want to cut and ask them to check in with you in two weeks."
+   },
+   {
+    "type": "idea",
+    "text": "Compulsive overconsumption isn't only about drugs",
+    "meaning": "Her patients' struggles range from opioids and alcohol to romance novels, video games and phones. The same reward mechanism is at work, so the same tools of abstinence, self-binding and honesty apply.",
+    "apply": "Audit your 'drugs of choice' at work, like email checking, news or markets on your phone. Pick the one that costs you most focus."
+   },
+   {
+    "type": "idea",
+    "text": "Balance is found by stepping back, not escaping",
+    "meaning": "The aim is not to eliminate pleasure but to stop chasing it so hard that it turns to pain. By pressing less on the pleasure side, people can rediscover the quieter rewards of ordinary life and present-moment attention.",
+    "apply": "Plan one low-stimulation evening this week with no screens. Afterwards, write one sentence on what you noticed."
+   }
+  ]
  }
 ]
