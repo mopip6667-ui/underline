@@ -848,5 +848,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "The Perfectionists"
+ },
+ {
+  "id": "chivalry-2026121610",
+  "title": "Chivalry",
+  "author": "Maurice Keen",
+  "color": "#1e3b32",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 611,
+  "source": "hourly",
+  "createdAt": 1797436398620,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Chivalry was a real ethos, not just romantic fiction",
+    "meaning": "Maurice Keen defines chivalry as the code of a warrior aristocracy, blending martial, noble and Christian values. He treats it as a force that shaped how knights actually behaved, not a literary pose.",
+    "apply": "Write down the unwritten code your team really works by, then compare it to the one on the wall."
+   },
+   {
+    "type": "idea",
+    "text": "It was born in twelfth-century northern France",
+    "meaning": "Keen traces chivalry's emergence to roughly 1100, as mounted knights became a distinct social class. Romance writers, churchmen and heralds then gave that class a shared identity and ideals.",
+    "apply": "Trace where a norm in your industry came from; knowing its origin shows whether it still serves a purpose."
+   },
+   {
+    "type": "idea",
+    "text": "Three strands wove the code: court, church and battlefield",
+    "meaning": "Secular romances, Church teaching on holy war and the knights' own martial customs each pulled chivalry in different directions. Keen argues its strength came from holding these tensions together.",
+    "apply": "Name the competing pressures on one decision this week, such as client, firm and ethics, and state which wins."
+   },
+   {
+    "type": "idea",
+    "text": "Romances taught knights who they were meant to be",
+    "meaning": "Writers like Chrétien de Troyes gave knights heroes such as Lancelot and Perceval to imitate. Keen shows that this literature was read by real fighters and helped set their standards of courtesy and prowess.",
+    "apply": "Pick one leader whose story you admire and copy one specific habit of theirs for a week."
+   },
+   {
+    "type": "idea",
+    "text": "The Church tried to point knightly violence at holy war",
+    "meaning": "Peace movements and then the crusades sought to redirect warriors from feuding toward a sanctioned cause. Bernard of Clairvaux praised the new military orders like the Templars as a fusion of monk and soldier.",
+    "apply": "Channel competitive energy on your team toward an external goal rather than internal rivalries."
+   },
+   {
+    "type": "idea",
+    "text": "Dubbing turned a fighter into a member of an order",
+    "meaning": "Keen describes the ceremony of knighting, with arms, vigil and oaths, as entry into an order with duties. Ramon Llull's Book of the Order of Chivalry set out those obligations in detail.",
+    "apply": "Mark a new hire's or promotion's start with a clear statement of what is now expected of them."
+   },
+   {
+    "type": "idea",
+    "text": "Prowess, loyalty, largesse and courtesy defined the ideal",
+    "meaning": "Keen lists the core knightly virtues: courage in arms, faithfulness to one's lord and word, generosity, and refined conduct. Reputation for these was a knight's real capital.",
+    "apply": "Audit yourself on one virtue, such as keeping your word on small commitments, and fix one lapse."
+   },
+   {
+    "type": "idea",
+    "text": "Tournaments began as brutal melees and became theatre",
+    "meaning": "Early tournaments were mock battles that killed men, and the Church banned them repeatedly. Over time they grew into staged jousts full of pageantry, and Keen shows they remained real training and a stage for fame.",
+    "apply": "Run a low-stakes rehearsal, such as a mock pitch, before a high-stakes presentation."
+   },
+   {
+    "type": "idea",
+    "text": "Heralds kept the record of who was noble and brave",
+    "meaning": "Heralds managed coats of arms, judged tournaments and recorded deeds in war. Keen sees heraldry as chivalry's memory system, linking honour to lineage and visible identity.",
+    "apply": "Keep a short running log of your wins and lessons; it is your own record when reviews come round."
+   },
+   {
+    "type": "idea",
+    "text": "Secular orders like the Garter bound knights to kings",
+    "meaning": "From the fourteenth century, rulers founded orders such as the Garter in England and the Golden Fleece in Burgundy. Keen shows they used chivalric prestige to secure loyalty and build political networks.",
+    "apply": "Notice how status and belonging are used to retain talent where you work, and use them deliberately."
+   },
+   {
+    "type": "idea",
+    "text": "Chivalry shaped the laws of war, including ransom",
+    "meaning": "Customs about surrender, ransom and the treatment of captured nobles grew out of the knightly code. Keen notes this protected knights far more than common soldiers or civilians, so its mercy was selective.",
+    "apply": "Check whether a rule that protects people on your side treats everyone else fairly too."
+   },
+   {
+    "type": "idea",
+    "text": "It did not die at the Renaissance; it transformed",
+    "meaning": "Keen rejects the view that late-medieval chivalry was hollow decadence. He argues its ideals of honour and service passed into the code of the gentleman and the officer, surviving long after the armoured knight.",
+    "apply": "When an old practice fades, keep the principle behind it and find a new form for it."
+   }
+  ]
  }
 ]
