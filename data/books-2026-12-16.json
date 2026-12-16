@@ -933,5 +933,90 @@
     "apply": "When an old practice fades, keep the principle behind it and find a new form for it."
    }
   ]
+ },
+ {
+  "id": "thinking-101-2026121611",
+  "title": "Thinking 101",
+  "author": "Woo-kyoung Ahn",
+  "color": "#4a3a12",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 612,
+  "source": "hourly",
+  "createdAt": 1797439972899,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Watching an expert makes you think you can do it too.",
+    "meaning": "Ahn opens with the fluency effect: when something looks easy to process, like a smooth demo or a polished talk, we overrate our own ability to do it. Familiarity feels like skill, but it isn't.",
+    "apply": "Before committing to a deadline this week, actually try a small piece of the task instead of judging it by how easy it looked."
+   },
+   {
+    "type": "idea",
+    "text": "Rehearse for real, out loud, to expose the gaps.",
+    "meaning": "Her fix for fluency overconfidence is to perform the task rather than imagine it. Explaining a process step by step or doing a dry run quickly reveals what you only thought you understood.",
+    "apply": "Present your next pitch or model walkthrough out loud to a colleague before the real meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Plans run late because we picture only the smooth path.",
+    "meaning": "The planning fallacy is fluency applied to time: we imagine the task going well and ignore the snags. Ahn suggests adding generous buffers, since even people who know about the bias still fall for it.",
+    "apply": "Take your next estimate for a deliverable and add a buffer for the delays you didn't picture."
+   },
+   {
+    "type": "idea",
+    "text": "We test our beliefs by looking for proof we're right.",
+    "meaning": "Confirmation bias, shown in Wason's classic 2-4-6 number task, makes people check only examples that fit their hunch. They rarely try a case that could prove them wrong, so wrong rules survive.",
+    "apply": "For one investment or project thesis, write down the single fact that would prove it wrong and go look for it."
+   },
+   {
+    "type": "idea",
+    "text": "Confirmation bias can trap whole lives, not just puzzles.",
+    "meaning": "Ahn shows how people who believe they are bad at something avoid the very tests that could show otherwise. The belief then hardens because it is never challenged.",
+    "apply": "Pick one skill you've written yourself off on and try one small, honest test of it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Causes are messy; we grab the easiest one to see.",
+    "meaning": "When explaining outcomes, we favour causes that are similar, recent, or under someone's control, and we overblame individuals. Most results have many causes acting together.",
+    "apply": "In your next post-mortem, list at least three contributing causes before naming anyone responsible."
+   },
+   {
+    "type": "idea",
+    "text": "A vivid story beats statistics, even when it shouldn't.",
+    "meaning": "One gripping anecdote can outweigh data from thousands of cases in our minds. Ahn walks through the law of large numbers and regression to the mean to show why single examples mislead.",
+    "apply": "When a single dramatic case drives a decision, ask for the base rate before acting on it."
+   },
+   {
+    "type": "idea",
+    "text": "Bad news weighs more than equally sized good news.",
+    "meaning": "Negativity bias means a single bad review or loss looms larger than a matching gain. Loss aversion and framing effects follow from it, so the same option feels different worded as a loss.",
+    "apply": "Reframe one decision this week both as a gain and as a loss, and see if your preference flips."
+   },
+   {
+    "type": "idea",
+    "text": "We read evidence through the beliefs we already hold.",
+    "meaning": "Even smart people interpret the same data differently depending on prior views; Ahn notes that skill with numbers can make this worse, not better. Intelligence doesn't protect you from biased interpretation.",
+    "apply": "Ask someone who disagrees with you to read the same data and tell you what they see."
+   },
+   {
+    "type": "idea",
+    "text": "Imagining someone's view is less accurate than asking them.",
+    "meaning": "Ahn argues perspective-taking often fails: we project our own thoughts onto others and misjudge how clear we are. Directly asking people what they think beats trying harder to guess.",
+    "apply": "Instead of guessing what your manager or client wants, ask one direct question about it this week."
+   },
+   {
+    "type": "idea",
+    "text": "The future self always gets the short end of the deal.",
+    "meaning": "We discount future rewards steeply, preferring something now over a bigger payoff later. Ahn links this to uncertainty and to how distant the future self feels.",
+    "apply": "Automate one choice your future self would thank you for, like a recurring transfer to savings."
+   },
+   {
+    "type": "idea",
+    "text": "Knowing about a bias isn't enough; build habits around it.",
+    "meaning": "Ahn's closing point is that biases are side effects of useful mental shortcuts, so awareness alone rarely fixes them. Concrete practices, like trying, asking and seeking disconfirmation, do the work.",
+    "apply": "Choose one bias from this book and add a matching checklist step to a routine you use weekly."
+   }
+  ]
  }
 ]
