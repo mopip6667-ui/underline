@@ -1528,5 +1528,96 @@
     "apply": "When you study a bank or broker, check its funding: who would stand behind it in a panic, and at what price?"
    }
   ]
+ },
+ {
+  "id": "how-to-change-2026121618",
+  "title": "How to Change",
+  "author": "Katy Milkman",
+  "color": "#2b4a2f",
+  "library": "work",
+  "shelf": "habits",
+  "order": 619,
+  "source": "hourly",
+  "createdAt": 1797465188804,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Lasting change starts by diagnosing the real obstacle.",
+    "meaning": "Milkman, a Wharton behavioral scientist, argues most change efforts fail because they apply generic advice. The barrier might be impulsivity, procrastination, forgetfulness, laziness, low confidence or conformity, and each needs a different fix.",
+    "apply": "Pick one goal you keep missing and write down the single obstacle that actually stops you before choosing any tactic."
+   },
+   {
+    "type": "idea",
+    "text": "Fresh starts give motivation a natural boost.",
+    "meaning": "Her research on the fresh start effect found people are more likely to pursue goals after temporal landmarks such as New Year, birthdays, the start of a week or a new job. These dates make the old, failing self feel like the past.",
+    "apply": "Relaunch a stalled project on a meaningful date, like the first workday of next month, and mark it in your calendar now."
+   },
+   {
+    "type": "idea",
+    "text": "Bundle temptations with the things you should do.",
+    "meaning": "Temptation bundling pairs a guilty pleasure with a virtuous chore. In her gym study, people who could only hear gripping audiobooks while exercising went more often, at least until the novelty wore off.",
+    "apply": "Allow your favourite podcast only during a dreaded task this week, such as updating models or clearing expense reports."
+   },
+   {
+    "type": "idea",
+    "text": "Make the good behaviour fun, not just useful.",
+    "meaning": "Research she cites shows people stick with goals they enjoy far longer than ones they merely believe are good for them. Turning a task into a game or picking the most enjoyable version of it beats sheer willpower.",
+    "apply": "Choose the most enjoyable way to do one recurring chore, even if it is slightly less efficient, and track whether you keep it up."
+   },
+   {
+    "type": "idea",
+    "text": "Commitment devices protect you from future procrastination.",
+    "meaning": "We often know what we should do but delay. Binding yourself in advance, with deadlines, money at stake or schemes like Save More Tomorrow that pre-commit future raises to saving, shuts the door on the tempting delay.",
+    "apply": "Set a public or financial stake on one deliverable due this month, such as promising a colleague a draft by Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Vague intentions get forgotten; concrete plans get done.",
+    "meaning": "Forgetfulness quietly kills good intentions. Milkman shows that making a specific plan for when and where you will act, and linking it to a cue, sharply raises follow-through, as seen in studies of vaccinations and voting.",
+    "apply": "Turn one to-do into a when-where plan: 'Tuesday at 9am at my desk I will review the lease comps.'"
+   },
+   {
+    "type": "idea",
+    "text": "Use reminders that arrive right when you can act.",
+    "meaning": "Reminders work best when they reach you at the moment action is possible. A prompt that arrives when you cannot act is just noise you learn to ignore.",
+    "apply": "Move one reminder from a morning alert to the exact moment you sit down to do the task."
+   },
+   {
+    "type": "idea",
+    "text": "Make the right choice the easy default.",
+    "meaning": "People take the path of least resistance, so defaults shape outcomes. Automatic retirement plan enrolment raises participation dramatically. Design your environment so that doing nothing produces the good result.",
+    "apply": "Set one automatic default this week, such as an auto-transfer to savings or a recurring focus block on your calendar."
+   },
+   {
+    "type": "idea",
+    "text": "Build habits flexible enough to survive disruption.",
+    "meaning": "In a study with Google staff, people rewarded for exercising at a fixed time formed rigid routines that collapsed when their slot was disrupted. Those rewarded for exercising whenever they could built sturdier habits.",
+    "apply": "Instead of tying a habit to one time slot, list two or three backup times you can use when the main one falls through."
+   },
+   {
+    "type": "idea",
+    "text": "Give yourself emergency passes to avoid giving up.",
+    "meaning": "Research with Marissa Sharif found ambitious goals with a few allowed emergency skips kept people going better than easy goals or rigid ones. A planned slip stops one miss from turning into 'I've failed, so why bother'.",
+    "apply": "Set your next weekly goal with two allowed skips, and log when you use them rather than abandoning the goal."
+   },
+   {
+    "type": "idea",
+    "text": "Giving advice can build your own confidence.",
+    "meaning": "Milkman and colleagues found that people who struggle with a goal often gain more from advising others than from receiving advice. Explaining what works reminds you that you already know how to succeed.",
+    "apply": "Mentor a junior colleague on a skill you are trying to improve; write down the advice and follow it yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Copy the people already succeeding around you.",
+    "meaning": "We conform to what peers do, so the right social environment helps. Seeking out people who already have the habit you want, and borrowing their exact strategies, makes change feel normal and doable.",
+    "apply": "Ask one colleague you admire how they handle a specific task, then copy their method for a week."
+   },
+   {
+    "type": "idea",
+    "text": "Change is ongoing management, not a one-time cure.",
+    "meaning": "Milkman ends by warning that the obstacles don't disappear once you succeed. Like a chronic condition, behaviour needs continued attention, and tactics that worked once may need repeating or replacing.",
+    "apply": "Schedule a monthly 15-minute check-in on your key habits to spot slipping early and choose a fresh tactic."
+   }
+  ]
  }
 ]
