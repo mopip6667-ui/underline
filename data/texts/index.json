@@ -40,7 +40,8 @@
   "the-social-contract-2026121302": "social-contract.json",
   "phaedrus-2026121414": "phaedrus.json",
   "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json",
-  "crito-2026121518": "crito.json"
+  "crito-2026121518": "crito.json",
+  "the-federalist-papers-2026121607": "the-federalist-papers.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -88,7 +89,8 @@
   "socialcontract": "social-contract.json",
   "phaedrus": "phaedrus.json",
   "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json",
-  "crito": "crito.json"
+  "crito": "crito.json",
+  "federalistpapers": "the-federalist-papers.json"
  },
  "meta": {
   "apology.json": {
@@ -315,6 +317,11 @@
    "title": "Crito",
    "author": "Plato",
    "chapters": 4
+  },
+  "the-federalist-papers.json": {
+   "title": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison & John Jay",
+   "chapters": 87
   }
  }
 }

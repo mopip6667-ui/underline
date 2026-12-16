@@ -593,5 +593,90 @@
     "apply": "Plan one low-stimulation evening this week with no screens. Afterwards, write one sentence on what you noticed."
    }
   ]
+ },
+ {
+  "id": "the-federalist-papers-2026121607",
+  "title": "The Federalist Papers",
+  "author": "Alexander Hamilton, James Madison & John Jay",
+  "color": "#1f2440",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 608,
+  "source": "hourly",
+  "createdAt": 1797425608088,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A nation was choosing between reflection and accident",
+    "meaning": "Hamilton opens No. 1 by framing ratification as a test of whether people can design good government on purpose rather than inherit it from conquest or luck. The essays were written to win a vote in New York in 1787–88, so every argument is aimed at persuading skeptics.",
+    "apply": "Before your next big decision, write down whether you're choosing deliberately or just drifting with defaults. Then make one explicit choice."
+   },
+   {
+    "type": "quote",
+    "text": "\"Liberty is to faction what air is to fire, an aliment without which it instantly expires.\"",
+    "meaning": "In No. 10, Madison says factions are the price of freedom: you can't abolish them without abolishing liberty, a cure worse than the disease. Since the causes can't be removed, a good system must control their effects instead.",
+    "apply": "Stop trying to eliminate disagreement on your team. Design the process so competing views get surfaced and weighed."
+   },
+   {
+    "type": "idea",
+    "text": "Faction is rooted in human nature, especially unequal property",
+    "meaning": "Madison argues people will always divide by opinion, loyalty and interest, and that 'the most common and durable source of factions' is the unequal distribution of property. Creditors and debtors, landowners and merchants will push for laws that favour themselves.",
+    "apply": "When analysing any policy or deal, map who gains and who pays. Their incentives predict their positions better than their stated principles."
+   },
+   {
+    "type": "idea",
+    "text": "A large republic dilutes any single faction's power",
+    "meaning": "Madison's surprising claim was that a big, diverse country is safer than a small one. With many interests spread over a wide area, it's harder for one majority to unite and oppress others, and representatives filter raw public passion.",
+    "apply": "Diversify decision inputs: add one stakeholder from outside your usual group before finalising a plan this week."
+   },
+   {
+    "type": "quote",
+    "text": "\"Ambition must be made to counteract ambition.\"",
+    "meaning": "No. 51 doesn't rely on virtuous leaders. It gives each branch the motives and tools to resist encroachment by the others, so self-interest becomes the guard of liberty. Checks and balances are designed around people as they are.",
+    "apply": "Build checks into your work: have someone with a different incentive review your model or memo before it goes out."
+   },
+   {
+    "type": "quote",
+    "text": "\"If men were angels, no government would be necessary.\"",
+    "meaning": "Madison continues that government must first be able to control the governed and then be obliged to control itself. The people are the primary check, but experience shows 'auxiliary precautions' are needed too.",
+    "apply": "Write down one control on your own power at work, such as a second sign-off, and keep it even when you're sure you're right."
+   },
+   {
+    "type": "idea",
+    "text": "Weak central government had already failed",
+    "meaning": "Hamilton spends many essays on the Articles of Confederation, which could request money from states but not compel it. He asks why government exists at all and answers: because passions won't obey reason and justice without constraint.",
+    "apply": "Look for one rule at work that has no enforcement behind it. Either give it teeth or drop it."
+   },
+   {
+    "type": "quote",
+    "text": "\"Decision, activity, secrecy, and despatch will generally characterize the proceedings of one man.\"",
+    "meaning": "In No. 70 Hamilton argues for a single president over an executive council. One person acts with energy and can be held accountable; a committee spreads blame until no one owns the result.",
+    "apply": "For every project you lead, name a single owner. Shared ownership usually means nobody is accountable."
+   },
+   {
+    "type": "idea",
+    "text": "Unstable laws betray the people who must obey them",
+    "meaning": "In No. 62 the authors warn that laws 'so voluminous that they cannot be read' or changed constantly destroy confidence and reward insiders who track every shift. A stable Senate was meant to slow this churn.",
+    "apply": "Freeze your team's process for a quarter. Changing the rules too often costs more than imperfect rules."
+   },
+   {
+    "type": "quote",
+    "text": "\"It may truly be said to have neither force nor will, but merely judgment.\"",
+    "meaning": "In No. 78 Hamilton calls the judiciary the 'least dangerous' branch: it controls neither the sword nor the purse. Its power rests on reasoned judgment, which is why judges need independence and life tenure.",
+    "apply": "When you have no formal authority, win on the quality of your reasoning. Show your work so others can check it."
+   },
+   {
+    "type": "idea",
+    "text": "New rules only gain meaning through practice",
+    "meaning": "Madison admits in No. 37 that all new laws are 'more or less obscure and equivocal' until clarified by discussion and rulings. The Constitution was a starting framework, expected to be worked out over time.",
+    "apply": "Treat a new policy or model as version one. Schedule a review after real use to fix the ambiguities."
+   },
+   {
+    "type": "idea",
+    "text": "Persuasion at scale: 85 essays in under a year",
+    "meaning": "Published under the pen name 'Publius', the essays were mostly Hamilton's, with about 29 by Madison and 5 by Jay. They remain a key guide to what the framers intended and are still cited by courts.",
+    "apply": "Pick one argument you need to win and write it out in full. Clear writing forces clear thinking."
+   }
+  ]
  }
 ]
