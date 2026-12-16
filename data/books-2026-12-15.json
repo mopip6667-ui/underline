@@ -1704,5 +1704,96 @@
     "apply": "Find one way your work or portfolio could favour recycled materials. Note a company that does it well."
    }
   ]
+ },
+ {
+  "id": "obsessive-genius-2026121520",
+  "title": "Obsessive Genius",
+  "author": "Barbara Goldsmith",
+  "color": "#0f3346",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 597,
+  "source": "hourly",
+  "createdAt": 1797385983020,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "She studied in secret under Russian rule.",
+    "meaning": "Maria Skłodowska was born in Warsaw in 1867, when Russia barred Polish women from university. She learned at the clandestine 'Flying University'. Goldsmith shows her drive was forged by a culture where knowledge itself was an act of resistance.",
+    "apply": "Name one skill you'd learn even if no one gave you credit. Block an hour this week to start it on your own."
+   },
+   {
+    "type": "idea",
+    "text": "She paid for her sister's degree before her own.",
+    "meaning": "Marie and her sister Bronisława made a pact: Marie worked as a governess to fund Bronya's medical studies in Paris, then Bronya would help her. Marie reached the Sorbonne in 1891, years later than she wanted, but she got there.",
+    "apply": "If a goal is blocked, sequence it. Write down what must happen first and who could help you in return."
+   },
+   {
+    "type": "idea",
+    "text": "A marriage built on shared work.",
+    "meaning": "She married physicist Pierre Curie in 1895. Their partnership ran on a common obsession with research, and each made the other's work stronger. Goldsmith treats the lab as the centre of their life together.",
+    "apply": "Pick one colleague whose strengths offset yours. Propose a small joint project this week."
+   },
+   {
+    "type": "idea",
+    "text": "She chose an obscure topic nobody was chasing.",
+    "meaning": "For her doctorate she picked Henri Becquerel's newly found uranium rays, then largely ignored. She showed the radiation depended only on the amount of uranium, pointing to a property of the atom itself. She coined the word 'radioactivity'.",
+    "apply": "Look for a question in your field that peers overlook. Spend 30 minutes this week testing whether it holds anything."
+   },
+   {
+    "type": "idea",
+    "text": "An anomaly in the data hid two new elements.",
+    "meaning": "Pitchblende ore was more radioactive than its uranium could explain. Instead of dismissing the gap, the Curies hunted it and in 1898 announced polonium, named for her occupied homeland, and radium.",
+    "apply": "When a number doesn't reconcile in a model or report, don't round it away. Trace it to the source this week."
+   },
+   {
+    "type": "idea",
+    "text": "Proof meant tons of ore and years of grind.",
+    "meaning": "Chemists wanted a sample, not just a signal. In a leaky shed she processed tons of pitchblende residue by hand, finally isolating about a tenth of a gram of radium chloride in 1902. Brilliance needed brute persistence.",
+    "apply": "Identify the unglamorous step your big idea depends on. Schedule real time for it instead of waiting for inspiration."
+   },
+   {
+    "type": "idea",
+    "text": "The first woman Nobel laureate, almost left off.",
+    "meaning": "The 1903 physics prize went to the Curies and Becquerel. Early nominations named only the men; Pierre insisted Marie's work be recognised. Credit for women's work could not be taken for granted.",
+    "apply": "Next time you present team results, name who did what. Make sure quiet contributors get explicit credit."
+   },
+   {
+    "type": "idea",
+    "text": "They refused to patent how to make radium.",
+    "meaning": "The Curies published their extraction method freely rather than patent it, even though radium became enormously valuable. They saw science as belonging to everyone, and paid for that choice with years of tight funding.",
+    "apply": "Decide one thing you'll share openly this week, like a template or analysis, and note what it earns you in trust."
+   },
+   {
+    "type": "idea",
+    "text": "Grief didn't stop her; she took his chair.",
+    "meaning": "In 1906 Pierre was killed by a horse-drawn wagon in a Paris street. Marie was given his teaching post, becoming the first woman professor at the Sorbonne, and threw herself into the work they had shared.",
+    "apply": "When a setback hits, pick one meaningful task to keep moving on. Protect time for it even while you recover."
+   },
+   {
+    "type": "idea",
+    "text": "Two Nobel Prizes in two different sciences.",
+    "meaning": "In 1911 she won the chemistry prize for isolating radium and polonium, after the 1903 physics award. She remains the only person to win Nobels in two different sciences, a record built on one sustained line of inquiry.",
+    "apply": "Go deep instead of wide. Choose one topic to build real expertise in over the next year and plan this month's step."
+   },
+   {
+    "type": "idea",
+    "text": "Under scandal, she showed up anyway.",
+    "meaning": "In 1911 the press attacked her over a relationship with physicist Paul Langevin, and she was urged not to travel to Stockholm. She went and accepted the prize, insisting her science and private life were separate matters.",
+    "apply": "When criticism is about the person, not the work, keep delivering. Write down the commitment you'll honour regardless."
+   },
+   {
+    "type": "idea",
+    "text": "In wartime she drove X-rays to the front.",
+    "meaning": "During World War I she built mobile X-ray units, nicknamed 'petites Curies', and trained operators with her daughter Irène. Surgeons could locate bullets and shrapnel near the front, helping treat many wounded soldiers.",
+    "apply": "Ask how your expertise could solve an urgent problem outside your usual role. Offer it to one team this week."
+   },
+   {
+    "type": "idea",
+    "text": "Her obsession had a physical price.",
+    "meaning": "She handled radioactive material for decades without protection, and died in 1934 of aplastic anaemia, likely caused by radiation. Her notebooks are still radioactive. Goldsmith's portrait shows genius and obsession bound together, costs included.",
+    "apply": "Audit one habit your ambition depends on, like sleep or long hours. Set one guardrail that protects you."
+   }
+  ]
  }
 ]
