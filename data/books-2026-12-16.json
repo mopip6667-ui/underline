@@ -1443,5 +1443,90 @@
     "apply": "Block two hours this weekend for something purely for growth: a serious book, a course, or a long walk to think."
    }
   ]
+ },
+ {
+  "id": "money-and-power-2026121617",
+  "title": "Money and Power",
+  "author": "William D. Cohan",
+  "color": "#283a52",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 618,
+  "source": "hourly",
+  "createdAt": 1797461600442,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A pushcart start: Goldman began by trading IOUs",
+    "meaning": "Marcus Goldman, a German-Jewish immigrant, opened shop in 1869 buying merchants' short-term promissory notes and reselling them to banks. The firm that became a global giant started as a one-man commercial paper broker.",
+    "apply": "List the unglamorous niche service at the core of your business. Ask whether you still do it better than anyone."
+   },
+   {
+    "type": "idea",
+    "text": "Henry Goldman priced IPOs on earnings, not assets",
+    "meaning": "With Lehman Brothers, Goldman took Sears, Roebuck public in 1906, valuing a retailer on its profits rather than its hard assets. That shift helped open public markets to fast-growing companies without factories to pledge.",
+    "apply": "When you value a business this week, start from normalised earnings power, then check the asset value as a floor."
+   },
+   {
+    "type": "idea",
+    "text": "The 1929 trust disaster nearly ended the firm",
+    "meaning": "The Goldman Sachs Trading Corporation, a leveraged investment trust launched in 1928, collapsed in the crash and wiped out investors. The reputational damage took the firm decades to repair.",
+    "apply": "Before using leverage on a hot strategy, write down what a 50% drawdown would do to your clients and your name."
+   },
+   {
+    "type": "idea",
+    "text": "Sidney Weinberg rebuilt trust one boardroom at a time",
+    "meaning": "Weinberg led the firm for decades after the crash, rebuilding it on relationships with CEOs and serving on many corporate boards. His crowning deal was Ford Motor's 1956 IPO, then the largest ever.",
+    "apply": "Pick three senior relationships that matter to your career. Do one useful thing for each with no ask attached."
+   },
+   {
+    "type": "idea",
+    "text": "'Long-term greedy' became the house creed",
+    "meaning": "Senior partner Gus Levy is credited with the idea that the firm should be greedy, but long-term greedy: pass up a quick profit that harms a client relationship. Cohan shows how much the firm's success depended on that balance.",
+    "apply": "Before your next negotiation, write the outcome that maximises the relationship over five years, not just this deal."
+   },
+   {
+    "type": "idea",
+    "text": "Penn Central showed that selling paper carries liability",
+    "meaning": "In 1970 Goldman had sold Penn Central's commercial paper to clients shortly before the railroad went bankrupt. Lawsuits from buyers threatened the partners' own capital and nearly broke the firm.",
+    "apply": "If you recommend a security, document what you knew about its credit risk on the day you recommended it."
+   },
+   {
+    "type": "idea",
+    "text": "Whitehead wrote down the principles in 1979",
+    "meaning": "John Whitehead codified the firm's business principles, starting with putting clients' interests first. Cohan uses them as a yardstick to measure how far later conduct drifted from the stated ideals.",
+    "apply": "Write your team's top three principles in one line each. Then check last month's biggest decision against them."
+   },
+   {
+    "type": "idea",
+    "text": "The partnership forced partners to own their risk",
+    "meaning": "For 130 years partners' personal fortunes were the firm's capital, which made them cautious. Cohan argues the 1999 IPO under Hank Paulson moved risk onto shareholders while bonuses stayed with employees.",
+    "apply": "When judging a company, map who bears losses versus who collects gains. Misaligned incentives deserve a valuation discount."
+   },
+   {
+    "type": "idea",
+    "text": "In late 2006 Goldman decided to get closer to home",
+    "meaning": "As mortgage losses began to show, CFO David Viniar and others pushed to cut exposure and hedge the housing market. Marking positions to market daily gave them an early warning many rivals ignored.",
+    "apply": "Mark one illiquid position or forecast to a realistic current price this week, even if the answer is uncomfortable."
+   },
+   {
+    "type": "idea",
+    "text": "Being right and being trusted aren't the same",
+    "meaning": "Goldman profited by shorting mortgages while it still sold mortgage securities to clients. Cohan shows how that conflict, legal or not, turned a winning trade into a public-relations crisis.",
+    "apply": "Spot one place where your interests diverge from a client's. Disclose it clearly before they find it themselves."
+   },
+   {
+    "type": "idea",
+    "text": "Abacus cost $550 million and a lot of reputation",
+    "meaning": "The SEC charged that Goldman didn't tell buyers of the Abacus 2007-AC1 mortgage deal that a hedge fund betting against it helped pick its assets. Goldman settled in 2010 for $550 million without admitting wrongdoing.",
+    "apply": "Reread the disclosures on a deal or report you own. Would a buyer feel misled if they learned everything you know?"
+   },
+   {
+    "type": "idea",
+    "text": "The bailout made Goldman a symbol of Wall Street power",
+    "meaning": "In 2008 the firm became a bank holding company, took Warren Buffett's $5 billion investment and federal aid, and was paid in full on its AIG contracts. Cohan asks whether a firm that close to Washington still plays by market rules.",
+    "apply": "When you study a bank or broker, check its funding: who would stand behind it in a panic, and at what price?"
+   }
+  ]
  }
 ]
