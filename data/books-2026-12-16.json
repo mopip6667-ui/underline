@@ -253,5 +253,90 @@
     "apply": "Map the five touchpoints a client has with your work, from first contact to delivery. Fix the one that varies most."
    }
   ]
+ },
+ {
+  "id": "power-and-prediction-2026121603",
+  "title": "Power and Prediction",
+  "author": "Ajay Agrawal, Joshua Gans & Avi Goldfarb",
+  "color": "#5a2e0e",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 604,
+  "source": "hourly",
+  "createdAt": 1797411186838,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "In the Between Times, AI's promise outruns its payoff",
+    "meaning": "The authors argue AI is like electricity around 1900: clearly powerful, yet most firms saw little gain. The delay isn't the technology; it's that the systems around it haven't been redesigned yet.",
+    "apply": "List three AI pilots your team or a portfolio company runs. For each, ask: did any workflow actually change, or did we just bolt on a tool?"
+   },
+   {
+    "type": "idea",
+    "text": "Electric motors paid off only once factories were rebuilt",
+    "meaning": "Early factories swapped a steam engine for an electric one and kept the old layout. Big productivity gains came decades later, when plants were redesigned around small motors at each machine.",
+    "apply": "Pick one process you own and sketch how it would look if built from scratch today, not how to speed up the current version."
+   },
+   {
+    "type": "idea",
+    "text": "AI is a drop in the cost of prediction",
+    "meaning": "Building on their earlier book Prediction Machines, the authors frame AI simply: it makes predictions cheaper. When something gets cheap we use more of it, and its complements, like judgment, rise in value.",
+    "apply": "When a pitch says 'AI-powered', ask what exactly is being predicted and who acts on it. If no one can answer, discount the claim."
+   },
+   {
+    "type": "idea",
+    "text": "Point, application and system solutions are different bets",
+    "meaning": "A point solution improves one decision without changing anything else. An application solution enables a new decision. A system solution redesigns how many decisions fit together, and that's where most value and disruption sit.",
+    "apply": "Label your company's or a holding's AI efforts as point, application or system. Note which category the biggest promised savings actually depend on."
+   },
+   {
+    "type": "idea",
+    "text": "Rules are what we use when prediction is too expensive",
+    "meaning": "Organisations lean on fixed rules, like checking every bag or reordering at set levels, because deciding case by case costs too much. Cheap prediction lets rules turn back into decisions, but only if the system lets them.",
+    "apply": "Find one rigid rule in your workflow, such as a fixed approval threshold. Ask what you'd do differently if you could predict each case accurately."
+   },
+   {
+    "type": "idea",
+    "text": "Rules hide uncertainty behind costly scaffolding",
+    "meaning": "To make rules safe, firms build buffers: extra inventory, slack time, layers of review. This scaffolding absorbs uncertainty quietly, so it's easy to miss how much a better prediction could remove.",
+    "apply": "Look for buffers in a business you cover: safety stock, idle capacity, excess staffing. Estimate what share exists only because demand is hard to predict."
+   },
+   {
+    "type": "idea",
+    "text": "The glue that holds a system together resists change",
+    "meaning": "Decisions in an organisation are interdependent. Improve one with AI and others may break, so managers often reject a better prediction because the surrounding system can't use it.",
+    "apply": "Before adopting a new tool, map which upstream and downstream teams must change their decisions too. Bring them in before the rollout, not after."
+   },
+   {
+    "type": "idea",
+    "text": "AI splits prediction from judgment",
+    "meaning": "A human decision bundles a prediction with judgment about what matters. AI can take over the prediction, so judgment can move to whoever is best placed to make it, often someone else in the organisation.",
+    "apply": "For one recurring decision, write down separately the forecast you make and the trade-off you weigh. Ask which part a model could handle."
+   },
+   {
+    "type": "idea",
+    "text": "Disruption is about shifting power, not better tech",
+    "meaning": "The authors argue AI disrupts when new systems shift economic power, from incumbents to newcomers, or between groups inside a firm. Machines don't hold power; the people who own judgment and control the system do.",
+    "apply": "In an industry you follow, ask who gains bargaining power if predictions get cheap: suppliers, customers, platforms or new entrants?"
+   },
+   {
+    "type": "idea",
+    "text": "Better prediction can change what a business sells",
+    "meaning": "When predictions get good enough, a firm can move from reacting to preventing. An insurer that can foresee losses might shift toward helping customers avoid them, which redraws the business itself.",
+    "apply": "Ask of a company you analyse: if it could forecast its customers' problems well, what would it sell instead? Note any player already doing it."
+   },
+   {
+    "type": "idea",
+    "text": "Machine bias is easier to spot and fix than ours",
+    "meaning": "The authors argue an AI system's decisions can be audited and tested at scale, unlike a person's gut calls. That makes bias visible, which is uncomfortable but gives a chance to correct it.",
+    "apply": "If your team uses a scoring model, run its outputs across groups or segments this week and check for skew before trusting it further."
+   },
+   {
+    "type": "idea",
+    "text": "Start from a blank slate to find the system solution",
+    "meaning": "Incumbents tend to ask where AI fits in today's process. The authors suggest asking instead how you would design the whole system if prediction were cheap, the way newcomers do.",
+    "apply": "Hold a 30-minute session: 'If we started this business today with cheap prediction, what would we stop doing?' Capture three answers."
+   }
+  ]
  }
 ]
