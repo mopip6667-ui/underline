@@ -1358,5 +1358,90 @@
     "apply": "Choose one early signal you've seen and propose one concrete response to your team this week."
    }
   ]
+ },
+ {
+  "id": "aristotles-way-2026121616",
+  "title": "Aristotle's Way",
+  "author": "Edith Hall",
+  "color": "#1f3d3a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 617,
+  "source": "hourly",
+  "createdAt": 1797457990176,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Aristotle wrote ethics for ordinary people, not saints",
+    "meaning": "Edith Hall argues Aristotle offers a practical, non-religious guide to living well. His ethics assume no divine rulebook; they start from human nature and ask what helps a person flourish over a whole life.",
+    "apply": "Pick one recurring choice at work this week and ask, 'what would a person of good character do here?' instead of 'what's the rule?'"
+   },
+   {
+    "type": "idea",
+    "text": "Happiness is an activity, not a feeling",
+    "meaning": "Aristotle's eudaimonia means flourishing: living and acting well over time, not a passing mood. Hall stresses that you can only judge it across a life, and that you build it through what you do daily.",
+    "apply": "Write down which of this week's tasks actually use your best abilities. Plan to spend more of next week on those."
+   },
+   {
+    "type": "idea",
+    "text": "Find your potential and work to realise it",
+    "meaning": "Every living thing has capacities that it fulfils by developing them. For Hall, the Aristotelian question is what you are distinctively good at and whether your daily life gives it room to grow.",
+    "apply": "List two skills you are underusing in your current role. Ask your manager for one project that would stretch either of them."
+   },
+   {
+    "type": "idea",
+    "text": "Virtue is a habit, built by repetition",
+    "meaning": "We become just by doing just acts and brave by doing brave ones. Character is not fixed; it is trained like a skill, so small repeated choices shape who you become.",
+    "apply": "Pick one behaviour you want to own, such as speaking up in meetings, and do it deliberately three times this week."
+   },
+   {
+    "type": "idea",
+    "text": "Aim for the mean between two extremes",
+    "meaning": "Each virtue sits between a vice of excess and one of deficiency: courage between rashness and cowardice. The right point depends on the situation, so it takes judgment, not a formula.",
+    "apply": "Before your next hard conversation, name the two extremes (too blunt, too soft) and decide where the middle lies."
+   },
+   {
+    "type": "idea",
+    "text": "Deliberate well: decisions are a learnable craft",
+    "meaning": "Hall draws on Aristotle's account of deliberation: think about means, consult others, consider consequences, and take time on big choices. Good decisions come from a method, not from impulse.",
+    "apply": "For one significant decision this week, write the options, who you consulted and the likely consequences before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Persuasion needs character, emotion and argument",
+    "meaning": "In the Rhetoric, Aristotle says speakers persuade through ethos (credibility), pathos (the audience's feelings) and logos (reasoning). Hall shows how this still explains why some messages land and others don't.",
+    "apply": "Review your next pitch or memo: does it show why you're credible, why it matters to the reader, and the evidence?"
+   },
+   {
+    "type": "idea",
+    "text": "Know yourself, including your blind spots",
+    "meaning": "Self-knowledge, for Aristotle, means honest awareness of your own tendencies. Hall notes he valued friends as mirrors, because others can see our faults more clearly than we can.",
+    "apply": "Ask one trusted colleague: 'What's one thing I do that undermines my work?' Listen without defending."
+   },
+   {
+    "type": "idea",
+    "text": "Judge actions by intention as well as outcome",
+    "meaning": "Aristotle distinguishes voluntary from involuntary acts and weighs what a person knew and intended. Hall uses this to argue for fairer judgments of others and honest accounting of our own mistakes.",
+    "apply": "Next time a teammate drops the ball, ask what they knew and intended before deciding how to respond."
+   },
+   {
+    "type": "idea",
+    "text": "The best friendships are built on shared good",
+    "meaning": "Aristotle sorts friendships into those of utility, pleasure and virtue. Only the last, where each wants the good for the other, is lasting, though the other kinds still have their place.",
+    "apply": "Identify one work relationship that's purely transactional. Do something useful for that person with no ask attached."
+   },
+   {
+    "type": "idea",
+    "text": "We are political animals; community completes us",
+    "meaning": "Humans flourish only within communities, Aristotle argues, so taking part in shared life is part of living well. Hall links this to civic involvement and to how we treat people around us.",
+    "apply": "Volunteer for one shared task this week, like mentoring a junior or improving a team process, beyond your own job."
+   },
+   {
+    "type": "idea",
+    "text": "Use leisure well and face mortality calmly",
+    "meaning": "Aristotle prized leisure as time for the highest activities, like learning and contemplation, not idle rest. Hall closes with his calm view of death: a life well lived is the best preparation for its end.",
+    "apply": "Block two hours this weekend for something purely for growth: a serious book, a course, or a long walk to think."
+   }
+  ]
  }
 ]
