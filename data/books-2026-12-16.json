@@ -338,5 +338,90 @@
     "apply": "Hold a 30-minute session: 'If we started this business today with cheap prediction, what would we stop doing?' Capture three answers."
    }
   ]
+ },
+ {
+  "id": "the-islamic-enlightenment-2026121604",
+  "title": "The Islamic Enlightenment",
+  "author": "Christopher de Bellaigue",
+  "color": "#3a3010",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 605,
+  "source": "hourly",
+  "createdAt": 1797414792105,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The Muslim world did modernise; it needed no imported Enlightenment.",
+    "meaning": "De Bellaigue argues against the cliché that Islam never had its Enlightenment. From 1798 onward, Cairo, Istanbul and Tehran went through fast, painful modernisation of their own, with real thinkers, reforms and losers.",
+    "apply": "Pick one story you tell about a market or region that sounds like a cliché. Find one data point this week that tests it."
+   },
+   {
+    "type": "idea",
+    "text": "Napoleon's 1798 invasion of Egypt was the wake-up call.",
+    "meaning": "A French army arrived with scholars, scientific instruments and a printing press. Egyptian elites saw first-hand how far Europe had moved in science, organisation and warfare, and the shock set off a century of change.",
+    "apply": "Ask what outside shock would expose your team's blind spots. Run a 30-minute 'competitor lands tomorrow' exercise."
+   },
+   {
+    "type": "idea",
+    "text": "Muhammad Ali built a modern state to feed a modern army.",
+    "meaning": "Egypt's ruler sent students to Europe and founded schools, factories and a translation effort, mainly to support a conscript army. Modernity in the region often began as a military and fiscal project, not a philosophical one.",
+    "apply": "When a reform is proposed, name the real driver behind it (cost, control, defence). Plan around that, not the stated rationale."
+   },
+   {
+    "type": "idea",
+    "text": "Tahtawi went to Paris as an imam, returned a reformer.",
+    "meaning": "Rifa'a al-Tahtawi joined an Egyptian student mission to Paris in 1826 as its religious guide. His account of French society, laws and habits was frank and curious, and it introduced Arabic readers to ideas like constitutions.",
+    "apply": "Spend an hour this week with a team or industry you don't know. Write down three practices worth copying."
+   },
+   {
+    "type": "idea",
+    "text": "Translation is infrastructure for new ideas.",
+    "meaning": "Back in Cairo, Tahtawi led a school of languages that translated European works into Arabic. Ideas spread only when someone makes them readable in the local tongue, so translators quietly shaped what reform meant.",
+    "apply": "Take one dense report your colleagues avoid and rewrite its key points in plain language for them."
+   },
+   {
+    "type": "idea",
+    "text": "Mahmud II crushed the Janissaries before he could reform.",
+    "meaning": "In 1826 the Ottoman sultan destroyed the Janissary corps, which had blocked earlier modernisers. De Bellaigue shows that reform often requires first breaking an entrenched interest group, at a brutal cost.",
+    "apply": "List who benefits from the status quo you want to change. Plan how to win, neutralise or route around them."
+   },
+   {
+    "type": "idea",
+    "text": "The Tanzimat promised equality from the top down.",
+    "meaning": "The 1839 Gülhane decree pledged security of life and property and fair treatment for Ottoman subjects regardless of religion. Decrees from above raised new expectations that the state then struggled to meet.",
+    "apply": "Before announcing a new policy, check you can deliver it. Promising more than you can keep erodes trust fast."
+   },
+   {
+    "type": "idea",
+    "text": "Iran's reformer was murdered, and his reforms stalled.",
+    "meaning": "Amir Kabir, Iran's chief minister, founded the Dar al-Funun college in 1851 and pushed sweeping change. He was killed on the shah's orders in 1852. Reform that rests on one person rarely outlives them.",
+    "apply": "Identify a process that depends on a single person on your team. Document it and train a backup this week."
+   },
+   {
+    "type": "idea",
+    "text": "Newspapers created a public that could argue back.",
+    "meaning": "In the nineteenth century, presses and newspapers spread across the region and created a reading public. Writers such as the Young Ottoman Namık Kemal used them to push ideas like liberty, fatherland and constitutional rule.",
+    "apply": "Share one well-argued idea in writing with a wider group, rather than only in meetings, and invite replies."
+   },
+   {
+    "type": "idea",
+    "text": "Constitutions came, and could be taken away.",
+    "meaning": "The Ottoman constitution of 1876 was suspended by Abdülhamid II in 1878, and Iran's 1906 Constitutional Revolution was later rolled back by force. Hard-won gains proved fragile without institutions to defend them.",
+    "apply": "Turn a recent win (a new process or agreement) into something durable: write it down, assign an owner, set a review date."
+   },
+   {
+    "type": "idea",
+    "text": "Reformers argued faith and reason were allies.",
+    "meaning": "Thinkers such as Jamal al-Din al-Afghani and Muhammad Abduh argued that Islam, properly understood, was compatible with science and reason. They tried to modernise from inside the tradition rather than discard it.",
+    "apply": "When pitching change, frame it in terms of values your audience already holds instead of asking them to abandon them."
+   },
+   {
+    "type": "idea",
+    "text": "Reform tied to foreign power invited a backlash.",
+    "meaning": "Because modernisation often arrived alongside European debt and occupation, such as Britain's takeover of Egypt in 1882, many came to see it as foreign. De Bellaigue sees later religious reaction as a response to modernity, not its absence.",
+    "apply": "Ask how your change looks to those who lose by it. Involve them early so it isn't seen as imposed from outside."
+   }
+  ]
  }
 ]
