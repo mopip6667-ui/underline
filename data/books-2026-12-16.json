@@ -763,5 +763,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "McDonald's: Behind the Arches"
+ },
+ {
+  "id": "the-perfectionists-2026121609",
+  "author": "Simon Winchester",
+  "cards": [
+   {
+    "apply": "Pick one process at work that depends on a tolerance nobody has written down. Write it down and measure how often you hit it.",
+    "meaning": "Winchester dates the age of precision to 1776, when John Wilkinson's new boring method produced cylinders true enough for James Watt's steam engine. Before that, Watt's engines leaked steam through badly bored cylinders.",
+    "text": "Precision is a modern invention, and it has a birthday.",
+    "type": "idea"
+   },
+   {
+    "apply": "When an idea stalls, ask whether the bottleneck is the concept or the tooling around it. Fund the tooling first.",
+    "meaning": "Wilkinson bored cannon by turning the barrel around a fixed, rigid cutting bar. Applied to Watt's cylinders, the method gave a fit tight enough to hold pressure, which turned a clever design into a commercial machine.",
+    "text": "Wilkinson's cannon-boring trick made the steam engine actually work.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the 'machine tool' in your own field, the asset that improves every other asset. Prioritise it in your next budget.",
+    "meaning": "Henry Maudslay's screw-cutting lathe, with its slide rest holding the tool steady, could make accurate screws over and over. Accurate screws made accurate measuring and machine tools possible, so precision fed on itself.",
+    "text": "Maudslay's lathe let machines make machines more accurately than hands could.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one input your team defines differently from a partner's, a unit, a format, a metric. Agree a single standard this week.",
+    "meaning": "Joseph Whitworth pushed Britain toward a single standard screw thread and built measuring machines far finer than anything before. Shared standards let parts from different shops fit together, which made whole supply chains cheaper.",
+    "text": "Standards turned private skill into an industry-wide advantage.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat a bold capability claim, in a pitch or an earnings call, as a hypothesis. Ask for the demonstration, not the deck.",
+    "meaning": "French gunsmith Honoré Blanc showed off muskets with swappable locks in the 1780s, and Eli Whitney later claimed the same in America. Winchester notes Whitney's claims were overstated; true interchangeability came slowly, through federal armories.",
+    "text": "Interchangeable parts began as a military dream, not a factory fact.",
+    "type": "idea"
+   },
+   {
+    "apply": "Design one proof test for your product's key promise that a sceptic would accept. Run it before a customer asks.",
+    "meaning": "In 1908 Britain's Royal Automobile Club had three Cadillacs dismantled, their parts jumbled, and the cars rebuilt and driven. Henry Leland's precision won the Dewar Trophy and proved that mass-produced parts could truly be interchangeable.",
+    "text": "Three Cadillacs, taken apart and mixed up, still drove away.",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide whether your offering competes on finish or on consistency at scale. Cut spending that serves the other goal.",
+    "meaning": "Rolls-Royce pursued perfection through skilled hand-finishing; Ford pursued consistency so unskilled workers could assemble cars at scale. Winchester shows both are precision, aimed at different markets and costs.",
+    "text": "Rolls-Royce and Ford chose two different meanings of quality.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a model or process you own, list the small inputs that could quietly break everything. Add a check on the riskiest one.",
+    "meaning": "In 2010 an engine on Qantas Flight 32, an Airbus A380, burst soon after takeoff from Singapore. The cause was a small oil feed pipe in the Rolls-Royce Trent 900 engine that had been made slightly out of spec.",
+    "text": "When tolerances shrink, a tiny error can become a catastrophe.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a precise result, check the instrument that produced it. Audit one key assumption in your model's inputs.",
+    "meaning": "Hubble's main mirror was polished with extraordinary accuracy, but a test instrument was set up wrong, so its edge was off by about a fiftieth of a sheet of paper's thickness. The telescope's images were blurred until astronauts installed corrective optics in 1993.",
+    "text": "Hubble's mirror was ground perfectly, to the wrong shape.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which suppliers of 'invisible precision' your business or portfolio depends on. Note where a single source could fail.",
+    "meaning": "GPS works because satellite clocks keep near-perfect time and adjust for relativity; chipmaking prints features measured in nanometres. Winchester argues that invisible precision now underpins navigation, phones and finance alike.",
+    "text": "Modern life runs on precision you never see.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a tech or industrial company, ask what its precision roadmap costs per step. Rising cost per gain signals a maturing moat.",
+    "meaning": "Moore's law kept transistors shrinking for decades, pushing lithography toward the scale of atoms. Winchester treats this as precision's limit case: each step costs more and edges closer to physical boundaries.",
+    "text": "Chipmaking is the frontier where precision meets physics.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one place where you are polishing beyond what anyone needs. Redirect that effort to something customers notice.",
+    "meaning": "Winchester ends in Japan, where he finds an ethic that prizes the handmade and imperfect alongside high-tech exactness. He asks whether chasing ever-finer precision serves people or only itself.",
+    "text": "Precision is a tool, not a virtue in itself.",
+    "type": "idea"
+   }
+  ],
+  "color": "#24333d",
+  "createdAt": 1797432810346,
+  "library": "finance",
+  "order": 610,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "The Perfectionists"
  }
 ]
