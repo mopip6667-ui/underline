@@ -1,0 +1,87 @@
+[
+ {
+  "id": "the-battle-of-bretton-woods-2026121700",
+  "title": "The Battle of Bretton Woods",
+  "author": "Benn Steil",
+  "color": "#1e3d4a",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 625,
+  "source": "hourly",
+  "createdAt": 1797486800013,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Bretton Woods was a contest of power, not ideas.",
+    "meaning": "Steil frames the 1944 conference as Britain, broke after the war, negotiating with an America that held the cards. The rules that emerged reflected US creditor power far more than Keynes's elegant theories.",
+    "apply": "Before your next negotiation, write down who needs the deal more. Let that, not the quality of the arguments, set your expectations."
+   },
+   {
+    "type": "idea",
+    "text": "Keynes wanted a global bank; White wanted dollar supremacy.",
+    "meaning": "Keynes proposed an International Clearing Union with its own unit, the bancor, that would pressure surplus and deficit countries alike. Harry Dexter White's Stabilization Fund kept creditors safe and the dollar supreme. White's plan largely won.",
+    "apply": "When comparing two proposals, ask who carries the adjustment burden in each. That usually reveals whose interests the design serves."
+   },
+   {
+    "type": "idea",
+    "text": "Wartime aid came with strings that reshaped Britain's empire.",
+    "meaning": "Lend-Lease kept Britain fighting, but Washington used it to push for an end to imperial trade preferences. Steil shows US officials treating Britain's weakness as a chance to open the sterling bloc to American goods.",
+    "apply": "Review any financing you rely on for covenants or conditions. Know what the lender can demand of you when times get hard."
+   },
+   {
+    "type": "idea",
+    "text": "The dollar order's architect was passing secrets to Moscow.",
+    "meaning": "Steil details evidence that White, the Treasury's key negotiator, gave confidential information to Soviet intelligence. He argues White saw cooperation with the USSR as central to the post-war order, not merely as a betrayal for its own sake.",
+    "apply": "When a key decision-maker's motives seem puzzling, map their incentives and loyalties. Hidden agendas often explain odd positions."
+   },
+   {
+    "type": "idea",
+    "text": "Keynes was brilliant, but brilliance did not beat leverage.",
+    "meaning": "Keynes dazzled delegates and won drafting fights, yet repeatedly had to concede on substance. Britain's need for US money meant his best ideas, like symmetric pressure on creditor nations, were watered down or dropped.",
+    "apply": "Don't confuse winning the argument with winning the outcome. Track what actually changed in the final terms, not who sounded smartest."
+   },
+   {
+    "type": "idea",
+    "text": "The IMF and World Bank were born in a resort hotel.",
+    "meaning": "In July 1944, delegates from 44 nations met at the Mount Washington Hotel and agreed the charters of the IMF and the World Bank. Currencies were pegged to the dollar, and the dollar to gold at $35 an ounce.",
+    "apply": "Read the mandate of one institution your work depends on, such as a central bank or regulator. Knowing its original purpose explains its behaviour today."
+   },
+   {
+    "type": "idea",
+    "text": "Fixed rates traded flexibility for stability and capital controls.",
+    "meaning": "The system let countries peg their currencies while restricting capital flows, so they could run domestic policy without constant speculative attacks. This trade-off is the 'trilemma' later economists named: you can't have everything at once.",
+    "apply": "When you assess a country exposure, check which two of fixed rates, open capital and independent policy it has chosen. The missing one is the risk."
+   },
+   {
+    "type": "idea",
+    "text": "Britain's post-war loan nearly broke it within a year.",
+    "meaning": "The 1946 Anglo-American loan required sterling to become convertible. When convertibility began in 1947, reserves drained so fast that Britain suspended it within weeks, a humbling lesson in the cost of terms set by a creditor.",
+    "apply": "Stress-test any commitment with a hard deadline. Ask what happens if conditions on that date are worse than you planned for."
+   },
+   {
+    "type": "idea",
+    "text": "Deficit countries must adjust; surplus countries rarely do.",
+    "meaning": "Keynes's central worry was that the burden of fixing imbalances falls on debtors, forcing them into austerity while creditors sit tight. Bretton Woods left that asymmetry in place, and it still shapes debates about trade surpluses today.",
+    "apply": "In any partnership with recurring imbalances, agree up front how both sides will adjust. Don't leave the fix entirely to the weaker party."
+   },
+   {
+    "type": "idea",
+    "text": "The dollar's privilege seeded the system's collapse.",
+    "meaning": "As the world needed more dollars, the US ran deficits that eventually outgrew its gold. Steil traces how this tension built until Nixon closed the gold window in 1971, ending dollar convertibility into gold.",
+    "apply": "Look for an advantage in your business that depends on something finite. Plan for the day the underlying asset can no longer back the promise."
+   },
+   {
+    "type": "idea",
+    "text": "Monetary orders are written by the dominant creditor.",
+    "meaning": "Steil's broad lesson is that international monetary rules are written by the dominant creditor power. Shifts in who lends to whom tend to come before shifts in the system itself.",
+    "apply": "Track the net creditor and debtor positions of the economies you follow. Big changes there are an early signal of policy and currency shifts."
+   },
+   {
+    "type": "idea",
+    "text": "A gold anchor disciplines everyone, especially its issuer.",
+    "meaning": "Steil is sympathetic to a rules-based anchor, yet shows how a gold link constrained the US once its obligations outgrew its reserves. Any fixed standard is only as credible as the issuer's willingness to bear its costs.",
+    "apply": "For any rule you've committed to, ask what it will cost to keep in a bad year. A rule you'll abandon under stress isn't really a rule."
+   }
+  ]
+ }
+]

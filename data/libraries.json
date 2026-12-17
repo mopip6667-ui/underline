@@ -15,12 +15,12 @@
        "t": "The Joys of Compounding"
       },
       {
-       "a": "Benjamin Graham & David Dodd",
-       "t": "Security Analysis"
+       "a": "Thornton L. O'glove",
+       "t": "Quality of Earnings"
       },
       {
-       "t": "Quality of Earnings",
-       "a": "Thornton L. O'glove"
+       "t": "Expectations Investing",
+       "a": "Michael Mauboussin & Alfred Rappaport"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Power and Prediction",
-       "a": "Ajay Agrawal, Joshua Gans & Avi Goldfarb"
+       "t": "The Master Switch",
+       "a": "Tim Wu"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "a": "Simon Winchester",
-       "t": "The Perfectionists"
+       "t": "Kochland",
+       "a": "Christopher Leonard"
       }
      ]
     },
@@ -69,12 +69,12 @@
        "t": "Pan Am: An Aviation Legend"
       },
       {
-       "a": "Marylin Bender & Selig Altschul",
-       "t": "An American Saga: Juan Trippe and His Pan Am Empire"
+       "a": "Victoria Vantoch",
+       "t": "The Jet Sex"
       },
       {
-       "t": "The Jet Sex",
-       "a": "Victoria Vantoch"
+       "t": "Aloft",
+       "a": "William Langewiesche"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "The Seven Sisters",
-       "a": "Anthony Sampson"
+       "a": "Anthony Sampson",
+       "t": "The Seven Sisters"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Building Wealth One House at a Time",
-       "a": "John W. Schaub"
+       "a": "John W. Schaub",
+       "t": "Building Wealth One House at a Time"
       }
      ]
     },
@@ -123,12 +123,12 @@
        "t": "The Money Machine"
       },
       {
-       "a": "William D. Cohan",
-       "t": "Money and Power"
+       "a": "Frank Partnoy",
+       "t": "F.I.A.S.C.O."
       },
       {
-       "t": "F.I.A.S.C.O.",
-       "a": "Frank Partnoy"
+       "t": "Other People's Money",
+       "a": "John Kay"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "McDonald's: Behind the Arches",
-       "a": "John F. Love"
+       "t": "How Brands Grow",
+       "a": "Byron Sharp"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "t": "Unaccountable",
-       "a": "Marty Makary"
+       "t": "Overdiagnosed",
+       "a": "H. Gilbert Welch"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "The Battle of Bretton Woods",
-       "a": "Benn Steil"
+       "t": "The Great Rebalancing",
+       "a": "Michael Pettis"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Richard Holmes",
-       "t": "The Age of Wonder"
-      },
-      {
        "a": "Basil Mahon",
        "t": "The Man Who Changed Everything"
       },
       {
-       "t": "The Discoverers",
-       "a": "Daniel J. Boorstin"
+       "a": "Daniel J. Boorstin",
+       "t": "The Discoverers"
+      },
+      {
+       "t": "The Character of Physical Law",
+       "a": "Richard Feynman"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Lost History"
       },
       {
-       "t": "The Islamic Enlightenment",
-       "a": "Christopher de Bellaigue"
+       "t": "Islam's Quantum Question",
+       "a": "Nidhal Guessoum"
       }
      ]
     },
@@ -235,16 +235,16 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "a": "Neil Shubin",
-       "t": "Some Assembly Required"
-      },
-      {
        "a": "Matthew Cobb",
        "t": "Life's Greatest Secret"
       },
       {
-       "t": "Life on the Edge",
-       "a": "Jim Al-Khalili & Johnjoe McFadden"
+       "a": "Jim Al-Khalili & Johnjoe McFadden",
+       "t": "Life on the Edge"
+      },
+      {
+       "t": "Spillover",
+       "a": "David Quammen"
       }
      ]
     }
@@ -265,12 +265,12 @@
        "t": "Pax"
       },
       {
-       "a": "Adrian Goldsworthy",
-       "t": "Caesar: Life of a Colossus"
+       "a": "Mary Beard",
+       "t": "Emperor of Rome"
       },
       {
-       "t": "Emperor of Rome",
-       "a": "Mary Beard"
+       "t": "Cicero",
+       "a": "Anthony Everitt"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Last Mughal",
-       "a": "William Dalrymple"
+       "a": "William Dalrymple",
+       "t": "The Last Mughal"
       }
      ]
     },
@@ -301,12 +301,12 @@
        "t": "Napoleon's Wars"
       },
       {
-       "a": "Tim Blanning",
-       "t": "Frederick the Great: King of Prussia"
-      },
-      {
        "a": "Andrew Lambert",
        "t": "Nelson: Britannia's God of War"
+      },
+      {
+       "t": "The Guns of August",
+       "a": "Barbara Tuchman"
       }
      ]
     },
@@ -319,12 +319,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Maurice Keen",
-       "t": "Chivalry"
+       "a": "Myke Cole",
+       "t": "Legion versus Phalanx"
       },
       {
-       "t": "Legion versus Phalanx",
-       "a": "Myke Cole"
+       "t": "The Mongol Art of War",
+       "a": "Timothy May"
       }
      ]
     }
@@ -350,8 +350,9 @@
        "t": "The Trial of Socrates"
       },
       {
-       "a": "Edith Hall",
-       "t": "Aristotle's Way"
+       "t": "Protagoras",
+       "a": "Plato",
+       "free": true
       }
      ]
     },
@@ -364,12 +365,12 @@
        "t": "Breakfast with Seneca"
       },
       {
-       "a": "Ryan Holiday",
-       "t": "Courage Is Calling"
+       "a": "Emily Wilson",
+       "t": "The Greatest Empire"
       },
       {
-       "t": "The Greatest Empire",
-       "a": "Emily Wilson"
+       "t": "Epictetus: A Stoic and Socratic Guide to Life",
+       "a": "A. A. Long"
       }
      ]
     },
@@ -388,8 +389,8 @@
        "t": "On the Nature of Things"
       },
       {
-       "t": "The Federalist Papers",
-       "a": "Hamilton, Madison & Jay",
+       "t": "Common Sense",
+       "a": "Thomas Paine",
        "free": true
       }
      ]
@@ -411,12 +412,12 @@
        "t": "Irrationality"
       },
       {
-       "a": "David Halpern",
-       "t": "Inside the Nudge Unit"
+       "a": "Shankar Vedantam",
+       "t": "The Hidden Brain"
       },
       {
-       "t": "The Hidden Brain",
-       "a": "Shankar Vedantam"
+       "t": "Everybody Lies",
+       "a": "Seth Stephens-Davidowitz"
       }
      ]
     },
@@ -433,8 +434,8 @@
        "t": "Safe Haven"
       },
       {
-       "t": "The Dao of Capital",
-       "a": "Mark Spitznagel"
+       "a": "Mark Spitznagel",
+       "t": "The Dao of Capital"
       }
      ]
     },
@@ -451,8 +452,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Thinking 101",
-       "a": "Woo-kyoung Ahn"
+       "t": "Rationality",
+       "a": "Steven Pinker"
       }
      ]
     }
@@ -473,12 +474,12 @@
        "t": "Strategy: A History"
       },
       {
-       "a": "Rita McGrath",
-       "t": "Seeing Around Corners"
+       "a": "Hermann Simon",
+       "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "Hidden Champions of the Twenty-First Century",
-       "a": "Hermann Simon"
+       "t": "Strategy Beyond the Hockey Stick",
+       "a": "Chris Bradley, Martin Hirt & Sven Smit"
       }
      ]
     },
@@ -491,12 +492,12 @@
        "t": "Founders at Work"
       },
       {
-       "a": "Michael E. Gerber",
-       "t": "The E-Myth Revisited"
-      },
-      {
        "a": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle",
        "t": "Trillion Dollar Coach"
+      },
+      {
+       "t": "The Great CEO Within",
+       "a": "Matt Mochary"
       }
      ]
     }
@@ -517,12 +518,12 @@
        "t": "The Slight Edge"
       },
       {
-       "a": "Katy Milkman",
-       "t": "How to Change"
+       "a": "Steven Kotler",
+       "t": "The Art of Impossible"
       },
       {
-       "t": "The Art of Impossible",
-       "a": "Steven Kotler"
+       "t": "The Practicing Mind",
+       "a": "Thomas M. Sterner"
       }
      ]
     },
@@ -539,8 +540,8 @@
        "t": "Peak Mind"
       },
       {
-       "t": "Dopamine Nation",
-       "a": "Anna Lembke"
+       "t": "The Distracted Mind",
+       "a": "Adam Gazzaley & Larry Rosen"
       }
      ]
     }
