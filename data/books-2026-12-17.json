@@ -1024,5 +1024,90 @@
     "apply": "Look at how your team's time or budget split compares with last year. Move at least one meaningful chunk to the highest-return area this week."
    }
   ]
+ },
+ {
+  "id": "kochland-2026121712",
+  "title": "Kochland",
+  "author": "Christopher Leonard",
+  "color": "#2c3d24",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 637,
+  "source": "hourly",
+  "createdAt": 1797529989831,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Private ownership let Koch think in decades, not quarters.",
+    "meaning": "Leonard shows Charles Koch kept Koch Industries privately held and reinvested most profits. Free of quarterly earnings calls, it could make long, patient bets public rivals avoided.",
+    "apply": "When valuing a public peer, ask which of its moves are shaped by quarterly pressure. That gap is often where private competitors win."
+   },
+   {
+    "type": "idea",
+    "text": "A Minnesota refinery became the company's cash engine.",
+    "meaning": "Koch's control of the Pine Bend refinery gave it a steady stream of cash from processing heavy Canadian crude. Leonard treats it as the base that funded decades of expansion.",
+    "apply": "Find the 'Pine Bend' in a company you cover: the one unglamorous asset that throws off the cash for everything else."
+   },
+   {
+    "type": "idea",
+    "text": "Market-Based Management ran the firm like an internal economy.",
+    "meaning": "Charles Koch built a management philosophy, MBM, that asks employees to act like entrepreneurs, measured by the value they create. Leonard shows how it shaped hiring, pay and decisions.",
+    "apply": "Pick one decision this week and frame it like Koch would: what value does it create, and who bears its cost?"
+   },
+   {
+    "type": "idea",
+    "text": "Information was Koch's real edge in commodity markets.",
+    "meaning": "Koch's trading desks drew on what its pipelines, refineries and plants saw in physical markets. Owning the assets gave it early signals about supply and demand.",
+    "apply": "List the operating data your own work touches that the market can't see. Ask how it could sharpen a forecast."
+   },
+   {
+    "type": "idea",
+    "text": "Volatility was something to harvest, not fear.",
+    "meaning": "Leonard argues Koch learned to profit from price swings through trading and derivatives. Where others saw turbulence as a threat, Koch built the systems to trade it.",
+    "apply": "For one holding, ask who actually benefits when its prices swing. Volatility is someone's revenue line."
+   },
+   {
+    "type": "idea",
+    "text": "Koch looked for optionality: cheap bets with big upside.",
+    "meaning": "The company favoured positions that cost little to hold but could pay off handsomely if markets moved. It built flexibility into assets and contracts.",
+    "apply": "When you model a deal, value the options embedded in it: expansion rights, flexibility, or an exit. They rarely show in a base case."
+   },
+   {
+    "type": "idea",
+    "text": "Long patience in labour fights shaped its plants.",
+    "meaning": "Leonard details a long, hard standoff with unionised workers at Pine Bend in the early 1970s. Koch outlasted the strike and gained tighter control over operations.",
+    "apply": "In any negotiation, know your real walk-away time. Patience is leverage only if you can truly afford to wait."
+   },
+   {
+    "type": "idea",
+    "text": "Rapid growth exposed costly safety and legal failures.",
+    "meaning": "The book covers serious lapses, including a deadly 1996 butane pipeline leak in Texas that led to a major jury verdict. Leonard shows how these pushed Koch to tighten compliance.",
+    "apply": "When you assess a fast-growing firm, check how its safety and compliance spending has kept pace with its asset base."
+   },
+   {
+    "type": "idea",
+    "text": "Big acquisitions turned a refiner into a conglomerate.",
+    "meaning": "Koch moved into fibres with Invista and into paper and building products with its Georgia-Pacific buyout in 2005. It used its cash and private status to buy large, steady businesses.",
+    "apply": "Screen your sector for stable, cash-rich businesses a patient private buyer would want. They can be takeover targets."
+   },
+   {
+    "type": "idea",
+    "text": "Koch spent heavily to shape the rules it operated under.",
+    "meaning": "Leonard traces how Koch built a large lobbying and policy network. He links it to campaigns against carbon regulation, which threatened the economics of its fossil fuel assets.",
+    "apply": "For each holding, map the one regulation that could hurt it most, and track who is working to shape that rule."
+   },
+   {
+    "type": "idea",
+    "text": "Secrecy and scale made Koch hard to see from outside.",
+    "meaning": "Despite being one of America's largest private firms, Koch disclosed little. Leonard's reporting pieces together how it actually makes money.",
+    "apply": "When public data is thin, build a picture from suppliers, regulators and court filings. Primary sources fill disclosure gaps."
+   },
+   {
+    "type": "idea",
+    "text": "Koch's story is a mirror of modern American capitalism.",
+    "meaning": "Leonard's larger theme is that Koch's rise tracks shifts in energy, finance, labour and politics since the 1960s. Understanding Koch helps explain how the US economy changed.",
+    "apply": "Pick one company you know well and write a paragraph on what its history reveals about its industry's bigger shifts."
+   }
+  ]
  }
 ]
