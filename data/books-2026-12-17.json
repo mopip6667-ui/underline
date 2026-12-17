@@ -429,5 +429,90 @@
     "apply": "Add a political-risk line to your next energy or commodities model: which governments could change your cash flows, and how fast?"
    }
   ]
+ },
+ {
+  "id": "the-dao-of-capital-2026121705",
+  "title": "The Dao of Capital",
+  "author": "Mark Spitznagel",
+  "color": "#2a4a3a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 630,
+  "source": "hourly",
+  "createdAt": 1797504791586,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Take the detour: lose a little now to win bigger later.",
+    "meaning": "Spitznagel's core idea is the roundabout path, or Umweg: deliberately taking an indirect route that looks worse at first but builds a far stronger position. He sees it in Daoist strategy, Austrian economics and nature alike.",
+    "apply": "Pick one decision this week where the quick win is tempting and write down what the patient, indirect option would gain you in a year."
+   },
+   {
+    "type": "idea",
+    "text": "Shi beats li: position matters more than immediate gain.",
+    "meaning": "Borrowing from Chinese strategic thought, he contrasts li, the direct and immediate advantage, with shi, the positional advantage that makes future wins easy. Most investors chase li; the best quietly build shi.",
+    "apply": "Ask of one current project: am I grabbing an immediate result, or setting up a position that makes the next three moves easier?"
+   },
+   {
+    "type": "idea",
+    "text": "Be the conifer: grow slowly where others can't, then outlast them.",
+    "meaning": "He uses conifers as a model: they take root on poor ground broadleaf trees avoid, grow slowly, and inherit the forest after fires clear the competition. Patience on hard terrain becomes dominance later.",
+    "apply": "Identify an unglamorous niche or skill your peers ignore and commit a few hours this week to building it."
+   },
+   {
+    "type": "idea",
+    "text": "Capital is time: build the net before you fish.",
+    "meaning": "Following Austrian economist Eugen von Böhm-Bawerk, he argues production grows more productive by detouring through tools and capital goods first. Investment is really the choice to wait for a better result.",
+    "apply": "When you model a project or company, note how long its capital takes to pay back and whether real savings, not hope, fund that wait."
+   },
+   {
+    "type": "idea",
+    "text": "Artificially cheap money sends false signals.",
+    "meaning": "Drawing on Ludwig von Mises, he argues that when central banks hold interest rates below their natural level, businesses launch longer projects than real savings can support. Prices stop telling the truth about time.",
+    "apply": "Check how sensitive one holding or deal is to rates rising 2 points; if the thesis breaks, it may rest on cheap money, not real demand."
+   },
+   {
+    "type": "idea",
+    "text": "Credit booms end in busts because the investments were never viable.",
+    "meaning": "In the Austrian view the crash isn't a random shock but the correction of malinvestment: projects that only looked profitable under distorted rates. The bust is the economy liquidating its errors.",
+    "apply": "List the assumptions behind one investment that only work in a low-rate world, and decide what you'd do if they reversed."
+   },
+   {
+    "type": "idea",
+    "text": "Compare market value to the cost of replacing the assets.",
+    "meaning": "He adapts forester Martin Faustmann's land valuation into a ratio of a company's market value to the replacement cost of its invested capital, close to Tobin's q. Paying far above replacement cost leaves little room for error.",
+    "apply": "For one stock or property you follow, estimate what it would cost to rebuild the business or building, and compare that with its price."
+   },
+   {
+    "type": "idea",
+    "text": "A market priced far above replacement cost means poor returns ahead.",
+    "meaning": "Applied to the aggregate US market, he argues the ratio has historically flagged periods of distortion that were followed by weak returns and larger drawdowns. It's a warning about conditions, not a timing tool.",
+    "apply": "Look up one broad valuation gauge, such as market cap to replacement cost or Shiller CAPE, and note where today sits in its history."
+   },
+   {
+    "type": "idea",
+    "text": "Don't predict the crash; be positioned to profit from it.",
+    "meaning": "Rather than guessing when distortions unwind, he favours holding small, cheap protection that pays off sharply in a crash. The hedge lets you stay invested now and buy bargains when others are forced to sell.",
+    "apply": "Review your portfolio's worst plausible month and decide what you'd own, or keep in cash, to be a buyer rather than a seller then."
+   },
+   {
+    "type": "idea",
+    "text": "A strategic retreat can be the strongest offensive move.",
+    "meaning": "He draws on military strategy to show that yielding ground to an overextended opponent often wins wars. In markets, stepping back from overpriced assets preserves the strength to advance later.",
+    "apply": "Name one position or commitment you're holding mainly from pride; consider trimming it to free resources for a better opportunity."
+   },
+   {
+    "type": "idea",
+    "text": "Savings, not credit, fund lasting growth.",
+    "meaning": "Throughout the book he insists that real roundabout investment must be backed by genuine deferred consumption. Growth financed by borrowed or printed money borrows from the future and must be repaid.",
+    "apply": "Compare the share of your own or a target company's growth funded by retained earnings versus new debt."
+   },
+   {
+    "type": "idea",
+    "text": "The hardest part is enduring the wait while looking wrong.",
+    "meaning": "The roundabout investor often underperforms for long stretches while others profit from the distortion. Spitznagel's lesson is that impatience, not lack of insight, is what defeats most investors.",
+    "apply": "Write down your thesis and time horizon for one long-term bet, and agree with yourself not to judge it on a single quarter."
+   }
+  ]
  }
 ]
