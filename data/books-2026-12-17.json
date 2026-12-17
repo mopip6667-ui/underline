@@ -599,5 +599,90 @@
     "apply": "Rate yourself 1 to 5 on each focus this week and plan one small action for your weakest."
    }
   ]
+ },
+ {
+  "id": "overdiagnosed-2026121707",
+  "title": "Overdiagnosed",
+  "author": "H. Gilbert Welch, Lisa Schwartz & Steven Woloshin",
+  "color": "#5a2440",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 632,
+  "source": "hourly",
+  "createdAt": 1797512002839,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Overdiagnosis is diagnosing a disease that would never have harmed you",
+    "meaning": "Welch, Schwartz and Woloshin define overdiagnosis as finding a real abnormality that would never have caused symptoms or death. The person can't benefit from treatment, but can still be harmed by it, along with the worry and the cost.",
+    "apply": "Next time you see a screening or test result, ask: would this ever have caused a problem if no one had looked?"
+   },
+   {
+    "type": "idea",
+    "text": "Moving a threshold creates millions of new patients overnight",
+    "meaning": "Experts have repeatedly lowered the cut-offs for blood pressure, blood sugar, cholesterol and bone density. Each change turns healthy people into patients without anyone's body changing, and often panel members have industry ties.",
+    "apply": "When a company cites a growing patient population, check whether the disease is spreading or the definition is."
+   },
+   {
+    "type": "idea",
+    "text": "The milder the abnormality, the less treatment can help",
+    "meaning": "Treating severe high blood pressure prevents many strokes. Treat people with only mild readings and most get no benefit, because few of them were heading for trouble anyway. The side effects, however, stay the same.",
+    "apply": "When judging any intervention, ask what the benefit is for the marginal case, not the average or the extreme one."
+   },
+   {
+    "type": "idea",
+    "text": "Sharper scanners find abnormalities in almost everyone",
+    "meaning": "CT, MRI and ultrasound now reveal tiny nodules, cysts and gallstones that once went unseen. Many are 'incidentalomas' found while looking for something else, and chasing them leads to more scans, biopsies and surgery.",
+    "apply": "Before ordering more data in any analysis, decide in advance what you'd do differently with the answer."
+   },
+   {
+    "type": "idea",
+    "text": "Many people die with cancer, not from it",
+    "meaning": "Autopsy studies find small cancers of the prostate, thyroid and breast in many people who died of other causes. Screening hard enough will turn up this hidden reservoir, so diagnoses rise while death rates barely move.",
+    "apply": "Compare diagnosis trends with outcome trends. If cases soar but deaths stay flat, detection, not disease, is growing."
+   },
+   {
+    "type": "idea",
+    "text": "Cancers behave like turtles, rabbits and birds",
+    "meaning": "The authors' barnyard image: some cancers are birds that fly off before screening can catch them, some are turtles that never go anywhere, and only the rabbits are caught usefully early. Screening helps only with rabbits.",
+    "apply": "Segment a problem by how it behaves, not by its label, before deciding where an early-warning system will pay off."
+   },
+   {
+    "type": "idea",
+    "text": "Survival rates can improve even when no one lives longer",
+    "meaning": "Finding cancer earlier starts the survival clock sooner, and adding harmless cancers to the count pads the numbers. Five-year survival can climb sharply while mortality, the figure that matters, stays unchanged.",
+    "apply": "Distrust a metric that the measurement method itself can inflate. Track the outcome that can't be gamed."
+   },
+   {
+    "type": "idea",
+    "text": "Overdiagnosis makes screening more popular, not less",
+    "meaning": "Every overdiagnosed person who is treated believes screening saved their life. The more harmless disease is found, the more grateful survivors there are, so the harm grows quieter as it grows larger.",
+    "apply": "When everyone gives a policy glowing testimonials, ask what a person it hurt would look like, and whether they'd know."
+   },
+   {
+    "type": "idea",
+    "text": "The system punishes missed diagnoses but not excess ones",
+    "meaning": "Doctors get sued for missing a disease, almost never for finding one that didn't matter. Fee-for-service pay, device makers and drug companies all gain from more testing, so the incentives push one way.",
+    "apply": "Map who gets paid or blamed for each kind of error in your own work, and adjust for the bias that creates."
+   },
+   {
+    "type": "idea",
+    "text": "Early diagnosis isn't free: it brings its own harms",
+    "meaning": "A diagnosis can mean anxiety, labels on insurance records, follow-up procedures with complications, and lifelong drugs. For overdiagnosed people these costs bring no benefit at all.",
+    "apply": "In a healthcare investment, model the downstream costs of false positives and overtreatment, not just test revenue."
+   },
+   {
+    "type": "idea",
+    "text": "Healthy people should face a high bar before being tested",
+    "meaning": "Sick people seeking help gain more from tests than healthy people being screened. The authors argue that testing the well should require clear evidence that it reduces deaths, not just that it finds more disease.",
+    "apply": "Before adding a new check or review to a healthy process, ask what evidence shows it prevents real failures."
+   },
+   {
+    "type": "idea",
+    "text": "Ask your doctor: what happens if we wait?",
+    "meaning": "The book closes with practical advice: ask about absolute benefits and harms, whether watchful waiting is an option, and how sure the doctor is that the problem will cause trouble. More medicine isn't always better medicine.",
+    "apply": "At your next check-up, ask for the benefit of a suggested test in absolute numbers, such as 1 in 1,000."
+   }
+  ]
  }
 ]
