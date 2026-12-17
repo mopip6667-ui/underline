@@ -1874,5 +1874,90 @@
     "apply": "Keep one corner of your week for curiosity-driven exploration that isn't measured or reviewed."
    }
   ]
+ },
+ {
+  "id": "inside-the-nudge-unit-2026121622",
+  "author": "David Halpern",
+  "cards": [
+   {
+    "apply": "Give your next side project a hard review date and a payback target. Decide now what result would justify keeping it.",
+    "meaning": "The Behavioural Insights Team began in 2010 inside the UK Cabinet Office with a sunset clause: deliver at least ten times its cost or be shut down. That deadline forced it to pick measurable problems and prove results fast.",
+    "text": "A small team was given two years to prove its worth.",
+    "type": "idea"
+   },
+   {
+    "apply": "Walk through one process your clients or team must complete. Count the steps and remove one.",
+    "meaning": "Halpern argues that policy often fails on tiny frictions, not big incentives. A confusing form, an extra click or an awkward deadline can outweigh a financial reward, so the design of the moment of choice deserves real attention.",
+    "text": "Small details of a choice change what people do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run one request you send this week, like a report deadline, through all four EAST letters before sending it.",
+    "meaning": "The team's core framework. Make the desired action simple, make it catch attention and feel rewarding, show that others do it, and prompt people when they are most receptive. It is a checklist for any behaviour you want more of.",
+    "text": "EAST: make it Easy, Attractive, Social and Timely.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set your own savings or investment contribution to happen automatically on payday, so doing nothing means saving.",
+    "meaning": "Most people stick with whatever happens if they do nothing. Halpern points to UK pension auto-enrolment, where making saving the default sharply raised participation while still letting anyone opt out.",
+    "text": "Defaults are the most powerful nudge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pre-fill whatever you can in the next form, model template or request you send to someone else.",
+    "meaning": "People intend to claim benefits, file forms or switch to better deals, then stall on small costs. Pre-filling details and cutting steps often lifts take-up more than raising the reward.",
+    "text": "Hassle factors quietly kill good intentions.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you ask a team for something, mention honestly how many colleagues have already done it.",
+    "meaning": "In trials with the tax authority, letters saying that most people in the recipient's area pay their tax on time brought in payments faster than standard letters. Social norms work because people take cues from peers.",
+    "text": "Telling people what most others do changes behaviour.",
+    "type": "idea"
+   },
+   {
+    "apply": "Frame your next ask around fairness and mutual benefit, not just the facts, and compare the response.",
+    "meaning": "On a government web page, the team tested several prompts to join the organ donor register. A message asking whether you would take an organ if you needed one, and if so to help others, performed best.",
+    "text": "Reciprocity beat other messages for organ donor sign-ups.",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one template email this week with a short personal note that uses the recipient's name and situation.",
+    "meaning": "Text messages that used a person's name proved more effective at prompting payment of court fines than impersonal ones. Feeling addressed as an individual makes a message harder to ignore.",
+    "text": "Personal touches get replies that generic notices miss.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule your key reminder for the day before a decision is due, not a week ahead.",
+    "meaning": "People are most open to change at moments of transition, such as starting a job or moving house, and when a prompt arrives just before the decision. The same message at the wrong time does little.",
+    "text": "Timing matters: prompt people when habits are in flux.",
+    "type": "idea"
+   },
+   {
+    "apply": "Try two versions of one recurring email or pitch slide and track which gets the better response.",
+    "meaning": "The team pushed randomised controlled trials into policy, comparing versions of a letter or process on real people. Many cheap ideas failed, which is exactly why testing them beat relying on intuition.",
+    "text": "Test, learn, adapt: run real trials in government.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down when and where you will do your hardest task tomorrow, in one specific sentence.",
+    "meaning": "In jobcentre trials, cutting paperwork and helping people make specific plans for their job search was linked to more people moving off benefits. Concrete plans turn vague intentions into action.",
+    "text": "Commitment and planning help job seekers act.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before using a persuasion tactic at work, ask whether you would be comfortable explaining it to the person affected.",
+    "meaning": "Halpern takes the ethics seriously: nudging should respect choice and be something officials would explain openly. Public consent and transparency are what separate behavioural policy from manipulation.",
+    "text": "Nudges must be transparent enough to defend in public.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f3d",
+  "createdAt": 1797479576648,
+  "library": "psych",
+  "order": 623,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Inside the Nudge Unit"
  }
 ]
