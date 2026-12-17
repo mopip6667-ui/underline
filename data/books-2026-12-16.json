@@ -1959,5 +1959,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Inside the Nudge Unit"
+ },
+ {
+  "id": "courage-is-calling-2026121623",
+  "author": "Ryan Holiday",
+  "cards": [
+   {
+    "apply": "Pick one thing you know is right but have been avoiding at work, and decide today when you'll do it.",
+    "meaning": "Holiday opens his series on the four Stoic virtues with courage. Wisdom, justice and self-control mean little if you lack the nerve to act on them when it costs you something.",
+    "text": "Courage comes first because every other virtue depends on it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the worst realistic outcome of the move you're dreading. Note how survivable it actually is.",
+    "meaning": "Most of what holds people back isn't a real threat but fear of embarrassment, rejection or failure. Holiday argues that seeing fear clearly is the first step to beating it.",
+    "text": "Fear, not danger, is usually what stops us.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next hard conversation, write one sentence: 'I'm afraid that…'. Then plan for that specific outcome.",
+    "meaning": "Vague dread grows in the dark. Spelling out exactly what you're afraid of, and why, turns a feeling into a problem you can think about and plan around.",
+    "text": "Name the fear and it loses much of its power.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one 'calling' you've postponed because of others' expectations. Take one small, concrete step toward it this week.",
+    "meaning": "Holiday uses Nightingale's story: she felt called to serve as a young woman but faced years of family opposition before taking up nursing and leading nurses in the Crimean War. Courage often means defying people who love you.",
+    "text": "Florence Nightingale heard a call and spent years answering it.",
+    "type": "idea"
+   },
+   {
+    "apply": "List one decision you've been deferring. Write down what waiting another three months will cost you.",
+    "meaning": "Waiting feels safe because its costs are invisible. But missed chances, problems left to grow and silence when you should speak all carry a price that compounds.",
+    "text": "Doing nothing is a decision too, and often the riskiest.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you feel nervous before speaking up in a meeting, treat the nerves as a signal to speak, not to stay quiet.",
+    "meaning": "Brave people feel fear like everyone else. What sets them apart is that they don't let it make the decision for them.",
+    "text": "Courage is not the absence of fear but acting anyway.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one small brave thing each day this week: push back once, ask once, or admit one error openly.",
+    "meaning": "Great acts of bravery rest on a habit formed in small moments: asking the awkward question, admitting a mistake, saying no. Each small act makes the next, bigger one easier.",
+    "text": "Build courage like a muscle, with small daily acts.",
+    "type": "idea"
+   },
+   {
+    "apply": "Instead of waiting to be asked, propose one idea or project to your manager or a client this week.",
+    "meaning": "The old Latin proverb, found in Virgil's Aeneid as 'audentes fortuna iuvat', runs through the book. Holiday argues that those who act first and decisively often create their own luck.",
+    "text": "Fortune favours the bold, so take the initiative.",
+    "type": "idea"
+   },
+   {
+    "apply": "Share one piece of work or an opinion you've been holding back because you feared judgement.",
+    "meaning": "Fear of criticism and ridicule silences more people than real danger. Holiday notes that critics are many and the courageous few, and that history rarely remembers the scoffers.",
+    "text": "Stop letting 'what will people think' decide for you.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one colleague who's being treated unfairly or overlooked, and speak up for them this week.",
+    "meaning": "In the book's final part Holiday moves from personal bravery to the heroic: risking your comfort, career or safety for others. The highest courage serves something bigger than yourself.",
+    "text": "Heroism is courage put to work for other people.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, be the first to voice the concern you suspect others share but won't raise.",
+    "meaning": "When one person takes a stand, others who felt the same but stayed silent often follow. Being first is the hard part, and the most valuable.",
+    "text": "Courage is contagious: one person standing up frees others.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a bold move, check it against one question: does this serve a goal I'd defend calmly tomorrow?",
+    "meaning": "Echoing Aristotle's idea of courage as a mean between cowardice and rashness, Holiday warns that courage must be guided by wisdom. The goal is the right risk for the right reason.",
+    "text": "Bravery without judgement is just recklessness.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1d4650",
+  "createdAt": 1797483195078,
+  "library": "mind",
+  "order": 624,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "Courage Is Calling"
  }
 ]
