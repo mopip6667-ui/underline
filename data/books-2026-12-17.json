@@ -1364,5 +1364,90 @@
     "apply": "Recognise one quiet high performer on your team this week, privately or publicly. The people outside the spotlight often carry the culture."
    }
   ]
+ },
+ {
+  "title": "Lost History",
+  "author": "Michael Hamilton Morgan",
+  "color": "#123a52",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 641,
+  "source": "hourly",
+  "createdAt": 1797544394652,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The story of science has a missing chapter.",
+    "meaning": "Morgan argues the usual narrative jumps from ancient Greece straight to the Renaissance, skipping centuries of work by scholars across the Muslim world. Restoring that chapter changes who gets credit for modern knowledge.",
+    "apply": "Pick one idea you rely on at work and trace where it really came from. Credit the overlooked link when you next present it."
+   },
+   {
+    "type": "idea",
+    "text": "Baghdad's House of Wisdom turned translation into discovery.",
+    "meaning": "Under Abbasid caliphs like al-Ma'mun, Greek, Persian and Indian texts were gathered and translated into Arabic in Baghdad. Scholars then corrected, extended and combined them rather than just preserving them.",
+    "apply": "Before starting a project, collect the three best existing sources on it. Then write down where you disagree with them."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Khwarizmi gave us algebra and the word algorithm.",
+    "meaning": "His treatise on al-jabr set out systematic methods for solving equations, and his name, Latinised, became 'algorithm'. His work also helped spread Hindu-Arabic numerals westward.",
+    "apply": "Turn one repeated task this week into a written step-by-step procedure, so anyone could follow it without you."
+   },
+   {
+    "type": "idea",
+    "text": "Good tools travel: the numerals that conquered the world.",
+    "meaning": "The place-value numerals and zero, developed in India and transmitted through Arabic writers, made calculation vastly easier than Roman numerals. Commerce, accounting and science all depended on that upgrade.",
+    "apply": "Audit one spreadsheet or model you use. Replace any clumsy manual step with a simpler formula or tool."
+   },
+   {
+    "type": "idea",
+    "text": "Ibn al-Haytham tested ideas instead of trusting authorities.",
+    "meaning": "In his Book of Optics he argued that sight comes from light entering the eye, and he checked claims with controlled experiments. He is often called an early champion of the experimental method.",
+    "apply": "Take one assumption your team treats as fact and design a small test to check it before your next decision."
+   },
+   {
+    "type": "idea",
+    "text": "Medicine advanced through careful observation of patients.",
+    "meaning": "Al-Razi wrote a celebrated treatise telling smallpox apart from measles by their symptoms. Ibn Sina's Canon of Medicine organised medical knowledge so well it was taught in European universities for centuries.",
+    "apply": "When a problem recurs, keep a short log of each case. Patterns you write down beat patterns you remember."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Zahrawi drew the tools so others could do the surgery.",
+    "meaning": "Working in Cordoba around the year 1000, al-Zahrawi wrote a medical encyclopedia whose surgical section illustrated hundreds of instruments. Showing exactly how work is done let the knowledge outlive him.",
+    "apply": "Document one skill only you have, with screenshots or diagrams, so a colleague could repeat it."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Andalus thrived when scholars of different faiths worked together.",
+    "meaning": "Morgan presents Cordoba and Toledo as places where Muslim, Jewish and Christian thinkers shared libraries and ideas. Toledo later became a hub for translating Arabic works into Latin for Europe.",
+    "apply": "Invite someone from a different team or background to review your next proposal before it goes out."
+   },
+   {
+    "type": "idea",
+    "text": "Bold experiments matter even when they crash.",
+    "meaning": "In ninth-century Cordoba, Abbas ibn Firnas is reported to have attempted a glide with wings, landing badly. Morgan uses such stories to show a culture willing to try the improbable.",
+    "apply": "Run one small, low-cost experiment this week on an idea you've been putting off because it might fail."
+   },
+   {
+    "type": "idea",
+    "text": "Observatories were big science, funded by rulers.",
+    "meaning": "The Maragha observatory under al-Tusi and Ulugh Beg's observatory in Samarkand produced precise tables and star catalogues. Some of al-Tusi's mathematical models later resemble those used by Copernicus.",
+    "apply": "Find the sponsor who could fund a project you care about, and frame it in terms of what they want."
+   },
+   {
+    "type": "idea",
+    "text": "Beauty and engineering met in Ottoman architecture.",
+    "meaning": "The architect Sinan designed mosques such as the Suleymaniye in Istanbul, solving hard structural problems with domes while creating harmonious spaces. Morgan treats art and engineering as part of the same legacy.",
+    "apply": "Revisit a deliverable that works but looks clumsy. Spend 20 minutes making it clear and well designed."
+   },
+   {
+    "type": "idea",
+    "text": "Golden ages end when openness and curiosity fade.",
+    "meaning": "Morgan links the decline to invasions like the Mongol sack of Baghdad in 1258 and to a gradual closing toward outside ideas. Knowledge survives only as long as institutions keep feeding it.",
+    "apply": "Schedule one hour each week to learn from outside your field, and protect it like a meeting."
+   }
+  ],
+  "id": "lost-history-2026121716"
  }
 ]
