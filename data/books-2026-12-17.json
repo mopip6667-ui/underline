@@ -514,5 +514,90 @@
     "apply": "Write down your thesis and time horizon for one long-term bet, and agree with yourself not to judge it on a single quarter."
    }
   ]
+ },
+ {
+  "id": "focus-2026121706",
+  "title": "Focus",
+  "author": "Daniel Goleman",
+  "color": "#2a2f5a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 631,
+  "source": "hourly",
+  "createdAt": 1797508386354,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Attention is the hidden driver of excellence.",
+    "meaning": "Goleman argues that focus underlies nearly every skill we value, from learning to leading. Because it works quietly in the background, we rarely train it, yet it shapes how well we perform almost everything.",
+    "apply": "Pick the one task this week that most needs your full attention and protect a distraction-free block for it."
+   },
+   {
+    "type": "idea",
+    "text": "Your brain runs two attention systems: bottom-up and top-down.",
+    "meaning": "The bottom-up system is fast, automatic and grabbed by whatever is vivid or emotional. The top-down system is slower and deliberate, letting you choose where to aim attention. Good focus means the deliberate system stays in charge.",
+    "apply": "Notice when a ping or headline hijacks you today, name it, and steer back to what you had chosen to work on."
+   },
+   {
+    "type": "idea",
+    "text": "Selective attention is the ability to tune out noise.",
+    "meaning": "Real concentration is less about intensity and more about ignoring what doesn't matter, especially emotional distractions. People who can hold focus despite inner chatter learn faster and do better work.",
+    "apply": "Before deep work, write down nagging worries on paper so your mind can let them go for the next hour."
+   },
+   {
+    "type": "idea",
+    "text": "A wandering mind is not always a wasted mind.",
+    "meaning": "Mind-wandering costs us when a task needs precision, but open, loose attention helps creative leaps and future planning. The skill is knowing which mode a moment calls for and switching on purpose.",
+    "apply": "Schedule a short walk without your phone after a hard problem session and let your mind roam over it."
+   },
+   {
+    "type": "idea",
+    "text": "Self-awareness starts with focusing inward.",
+    "meaning": "Inner focus means tuning in to your own signals: emotions, body cues and gut sense. Goleman links this to better decisions, since those signals often carry lessons from past experience that logic misses.",
+    "apply": "When a deal or hire feels 'off', pause and write one sentence on what the feeling might be picking up."
+   },
+   {
+    "type": "idea",
+    "text": "Cognitive control predicts life outcomes better than IQ alone.",
+    "meaning": "Goleman cites long-running studies, like the Dunedin cohort, where childhood self-control predicted later health and wealth. The ability to delay gratification and resist impulses can be trained at any age.",
+    "apply": "Choose one recurring impulse, like checking prices or email, and set a fixed time window for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Empathy has three distinct forms.",
+    "meaning": "Cognitive empathy is understanding how someone thinks; emotional empathy is feeling what they feel; empathic concern is caring enough to help. Leaders need all three, since each alone can mislead or burn you out.",
+    "apply": "In your next tough conversation, first restate the other person's view in their terms before giving yours."
+   },
+   {
+    "type": "idea",
+    "text": "Focusing on others means reading the room.",
+    "meaning": "Social sensitivity, noticing context, norms and power dynamics, lets you act appropriately and influence well. People who miss these cues often fail despite strong technical skill.",
+    "apply": "In your next meeting, watch who speaks least and who others look to, then follow up with one quiet voice."
+   },
+   {
+    "type": "idea",
+    "text": "Outer focus means seeing the systems around you.",
+    "meaning": "Many crises, from climate to financial bubbles, stem from 'systems blindness': we struggle to grasp complex, slow-moving forces. Outer focus is the effort to see how wider systems shape outcomes.",
+    "apply": "Map the key drivers behind one company or market you follow and note which ones move slowly but matter most."
+   },
+   {
+    "type": "idea",
+    "text": "Smart practice needs full attention to improve.",
+    "meaning": "Goleman builds on deliberate practice research: hours alone don't create expertise. Progress comes from focused repetition with feedback, aimed at the edge of your current ability.",
+    "apply": "Pick one skill, like modeling or writing memos, and get specific feedback on one piece of work this week."
+   },
+   {
+    "type": "idea",
+    "text": "Attention is a muscle that training can strengthen.",
+    "meaning": "Goleman points to evidence that mindfulness-style practice, simply returning attention to a chosen target, can improve concentration. Every time you notice drift and return, you are doing a rep.",
+    "apply": "Try ten minutes a day of breath focus this week, gently bringing attention back each time it strays."
+   },
+   {
+    "type": "idea",
+    "text": "Great leaders combine inner, other and outer focus.",
+    "meaning": "Goleman's 'triple focus' says leaders must know themselves, understand people, and read the wider system. Strength in one area cannot make up for blindness in the others.",
+    "apply": "Rate yourself 1 to 5 on each focus this week and plan one small action for your weakest."
+   }
+  ]
  }
 ]
