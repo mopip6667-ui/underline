@@ -259,5 +259,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "The Last Mughal"
+ },
+ {
+  "id": "trillion-dollar-coach-2026121703",
+  "title": "Trillion Dollar Coach",
+  "author": "Eric Schmidt, Jonathan Rosenberg & Alan Eagle",
+  "color": "#14403a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 628,
+  "source": "hourly",
+  "createdAt": 1797497595358,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Leadership is granted by your team, not by your title",
+    "meaning": "A title makes you a manager, but in Campbell's view people decide whether you are a leader. Authority on paper buys compliance; earned respect buys effort and candour.",
+    "apply": "Ask one direct report this week what you could do to make their job easier, then do it."
+   },
+   {
+    "type": "idea",
+    "text": "Your people's success is the manager's top priority",
+    "meaning": "Campbell coached that a leader's first job is the wellbeing and growth of the team. Good results follow when people feel supported and set up to win, not just measured.",
+    "apply": "Block 30 minutes to map each report's biggest blocker and remove one of them before Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Open meetings with real talk before the agenda",
+    "meaning": "Campbell liked teams to start with personal check-ins, such as weekend or trip reports. Knowing each other as people builds the trust that hard business debates later depend on.",
+    "apply": "Start your next team meeting with a five-minute round of non-work updates before the numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Solve the team before you solve the problem",
+    "meaning": "When something goes wrong, Campbell's first question was whether the right people were working on it together. Fix the team and the dynamics, and the problem usually gets solved.",
+    "apply": "On your thorniest open issue, check who owns it and who's missing from the room before debating fixes."
+   },
+   {
+    "type": "idea",
+    "text": "Aim for the best idea, not for consensus",
+    "meaning": "Consensus can water decisions down to what nobody objects to. Campbell pushed teams to argue openly, surface the strongest idea, and let the leader break the tie when needed.",
+    "apply": "In your next decision meeting, ask the quietest expert to argue the alternative before you decide."
+   },
+   {
+    "type": "idea",
+    "text": "Only coach people who are coachable",
+    "meaning": "Campbell looked for honesty, humility, persistence and a willingness to learn. Without those, advice bounces off; with them, even a gifted executive can keep improving.",
+    "apply": "Before mentoring someone, give one small piece of frank feedback and see how they respond to it."
+   },
+   {
+    "type": "idea",
+    "text": "Give feedback that is honest and caring together",
+    "meaning": "His style combined blunt candour with obvious care, so criticism landed as help rather than attack. People take hard truths from someone they know is on their side.",
+    "apply": "Deliver one overdue piece of feedback this week, starting with why you want that person to succeed."
+   },
+   {
+    "type": "idea",
+    "text": "Run structured one-on-ones that cover the whole job",
+    "meaning": "The authors describe Campbell's one-on-ones as covering performance, relationships with peers, how the person manages, and innovation. A consistent frame stops the meeting becoming status updates.",
+    "apply": "Rewrite your one-on-one agenda into four headings: results, peers, team, and new ideas."
+   },
+   {
+    "type": "idea",
+    "text": "Believe in people more than they believe in themselves",
+    "meaning": "Campbell pushed people to take on bigger roles than they felt ready for. Confidence lent by a respected coach often turns into real capability once tested.",
+    "apply": "Name one teammate ready for a stretch assignment and offer it to them this week."
+   },
+   {
+    "type": "idea",
+    "text": "Build peer relationships deliberately",
+    "meaning": "Strong teams need peers who trust one another, not just links to the boss. Campbell would pair colleagues on projects so they learned to work together directly.",
+    "apply": "Pair two people on your team who rarely collaborate on a small, concrete task this week."
+   },
+   {
+    "type": "idea",
+    "text": "Tolerate brilliant mavericks only within limits",
+    "meaning": "The book discusses 'aberrant geniuses': stars whose talent is worth some friction. Campbell protected them only while their behaviour didn't damage the team or break ethics.",
+    "apply": "List your high performers and note honestly whether any are costing the team more than they add."
+   },
+   {
+    "type": "idea",
+    "text": "Care openly; love belongs at work too",
+    "meaning": "The authors argue Campbell's real edge was genuine care for people as whole human beings, from family to health. That warmth made his toughness credible and his teams loyal.",
+    "apply": "Learn one thing about a colleague's life outside work and follow up on it next time you speak."
+   }
+  ]
  }
 ]
