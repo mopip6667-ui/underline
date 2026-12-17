@@ -1279,5 +1279,90 @@
     "apply": "When a company reports a promo-driven sales spike, ask for post-promotion volumes and gross margin before calling it real growth."
    }
   ]
+ },
+ {
+  "id": "the-right-stuff-2026121715",
+  "title": "The Right Stuff",
+  "author": "Tom Wolfe",
+  "color": "#4a3a14",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 640,
+  "source": "hourly",
+  "createdAt": 1797540806129,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The right stuff is never defined, only proven again",
+    "meaning": "Wolfe argues test and fighter pilots shared an unspoken code: the quality that let a man risk his life in a machine and keep his nerve. Nobody named it, and it had to be shown again on every flight, so status was always provisional.",
+    "apply": "Name the unspoken standard your team judges people by this week. Write it down so new hires can aim at it instead of guessing."
+   },
+   {
+    "type": "idea",
+    "text": "Climb the ziggurat: each level weeds out more people",
+    "meaning": "Wolfe pictures flying as a pyramid of tests. Every step, from flight school to carrier landings to test flying, eliminated some men, and those who kept climbing felt chosen. Selection pressure, not a single talent, built the elite.",
+    "apply": "Map the real filters on your career ladder: which tests actually move people up? Pick the next one and prepare for it on purpose."
+   },
+   {
+    "type": "idea",
+    "text": "Danger was routine, so the men stopped talking about it",
+    "meaning": "Wolfe reports that young naval aviators faced a startling chance of dying in crashes over a career, yet funerals were treated as bad luck rather than a reason to quit. Denial was part of the culture that kept them flying.",
+    "apply": "Look for a risk your team has normalised because it is familiar. Put a number on it in your next review instead of shrugging."
+   },
+   {
+    "type": "idea",
+    "text": "Yeager broke the sound barrier with two broken ribs",
+    "meaning": "In October 1947 Chuck Yeager flew the Bell X-1 past Mach 1 over the Mojave, days after cracking ribs in a riding accident. He hid the injury and used a broom handle to latch the hatch. Wolfe makes him the purest example of the code.",
+    "apply": "When a key deliverable is due and conditions are bad, look for the small workaround that gets it done, then fix the root problem after."
+   },
+   {
+    "type": "idea",
+    "text": "The calm cockpit drawl came from one West Virginian",
+    "meaning": "Wolfe claims the relaxed, folksy voice airline captains use when things go wrong spread outward from Yeager's style at Edwards. Calm on the radio became a signal of competence that trickled down the whole profession.",
+    "apply": "In your next tense meeting or client call, slow your voice and keep it level. Composure is contagious and reads as control."
+   },
+   {
+    "type": "idea",
+    "text": "Push the outside of the envelope, one notch at a time",
+    "meaning": "Test pilots probed the edge of what an aircraft could do, then nudged it a little further and came back with data. Wolfe shows progress at Edwards came from disciplined increments, not single heroic leaps.",
+    "apply": "Pick one process or model you rely on and stress-test it slightly past normal limits. Record where it breaks before the market finds out."
+   },
+   {
+    "type": "idea",
+    "text": "Sputnik turned spaceflight into Cold War single combat",
+    "meaning": "After the 1957 Soviet launch, Wolfe says Americans saw the space race as a duel between champions, like ancient warriors fighting for their armies. The astronauts became national heroes before they had flown at all.",
+    "apply": "Notice when a project at work has become symbolic rather than practical. Decide consciously whether the symbolism justifies the cost."
+   },
+   {
+    "type": "idea",
+    "text": "The Mercury Seven were famous before they did anything",
+    "meaning": "NASA picked seven military test pilots in 1959 and the press treated them as heroes from day one. Wolfe shows how public expectations ran ahead of achievement and created enormous pressure to perform.",
+    "apply": "If you inherit early praise for a role, set private milestones you must hit to earn it, and track them honestly."
+   },
+   {
+    "type": "idea",
+    "text": "Spam in a can: test pilots mocked the early capsules",
+    "meaning": "Edwards pilots, Yeager among them, sneered that Mercury astronauts were passengers, since early flights needed little piloting and a chimpanzee flew first. The astronauts heard it and wanted real control of the craft.",
+    "apply": "If your role risks looking automated, find the decisions only you can make and make them visible to your stakeholders."
+   },
+   {
+    "type": "idea",
+    "text": "The astronauts fought NASA for a window and the controls",
+    "meaning": "Wolfe describes the seven pushing engineers to add a window, an escape hatch they could open and manual override. They used their fame as leverage to turn a canister into a spacecraft they could fly.",
+    "apply": "Use any goodwill you have earned this quarter to negotiate one change that gives you more control over your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Glenn backed his wife against the vice president",
+    "meaning": "When Lyndon Johnson wanted to bring TV cameras into Annie Glenn's home before a launch, she refused, and John Glenn told NASA he supported her completely. Wolfe shows the most polished astronaut drawing a firm personal line.",
+    "apply": "Decide in advance which personal boundaries you will hold even under pressure from senior people, so you are not deciding in the moment."
+   },
+   {
+    "type": "idea",
+    "text": "Yeager's code endured even as the spotlight moved on",
+    "meaning": "The book closes with Yeager pushing an NF-104 to extreme altitude in 1963 and ejecting from a flat spin, badly burned but alive. Wolfe suggests the code lived on in men far from the cameras.",
+    "apply": "Recognise one quiet high performer on your team this week, privately or publicly. The people outside the spotlight often carry the culture."
+   }
+  ]
  }
 ]
