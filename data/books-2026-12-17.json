@@ -769,5 +769,90 @@
     "apply": "Hold two framings of the same investment case side by side and note where each points next."
    }
   ]
+ },
+ {
+  "id": "the-master-switch-2026121709",
+  "title": "The Master Switch",
+  "author": "Tim Wu",
+  "color": "#4d1f24",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 634,
+  "source": "hourly",
+  "createdAt": 1797519194051,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every information industry follows the Cycle: open, then closed.",
+    "meaning": "Wu argues that the telephone, radio, film and television each began as an open frontier of tinkerers and small firms, then hardened into a closed empire run by one company or cartel. He calls this recurring pattern \"the Cycle.\"",
+    "apply": "Place a sector you cover on the open-to-closed arc: crowded experimenters, or a few entrenched gatekeepers?"
+   },
+   {
+    "type": "idea",
+    "text": "Incumbents try to eat new rivals, like Kronos eating his children.",
+    "meaning": "Wu's \"Kronos effect\" is named for the Titan who swallowed his offspring to avoid being overthrown. Dominant firms try to absorb, starve or kill threatening technologies early, before they grow strong enough to compete.",
+    "apply": "List a dominant company's recent small acquisitions and ask which were bought to grow and which to neutralise a threat."
+   },
+   {
+    "type": "idea",
+    "text": "AT&T turned a patent lead into a government-blessed monopoly.",
+    "meaning": "Under Theodore Vail, AT&T bought or squeezed independent phone companies and sold one unified national system as a public good. Washington accepted regulated monopoly in exchange for universal service.",
+    "apply": "When a company argues its dominance serves customers, write down what customers would lose and gain if it had real rivals."
+   },
+   {
+    "type": "idea",
+    "text": "Monopolists shelve inventions that threaten their core business.",
+    "meaning": "Wu recounts how Bell Labs built a working magnetic-tape answering machine in the 1930s, and AT&T buried it, fearing recording would make people wary of the phone. Protecting today's revenue can delay a whole technology for decades.",
+    "apply": "Ask your team which idea was dropped because it threatened current revenue, and whether a competitor could build it."
+   },
+   {
+    "type": "idea",
+    "text": "Radio's amateur frontier was captured by networks and RCA.",
+    "meaning": "Early radio was a hobbyist's medium full of small stations. By the late 1920s, NBC, CBS and David Sarnoff's RCA dominated, helped by federal licensing rules that favoured large broadcasters.",
+    "apply": "Check whether a fast-growing market you follow is drifting toward licensing or rules that big players can meet and small ones can't."
+   },
+   {
+    "type": "idea",
+    "text": "Armstrong's superior FM radio was stalled by the firms it threatened.",
+    "meaning": "Edwin Armstrong invented FM, which sounded far better than AM. RCA, invested in AM and preparing to launch television, resisted it, and a 1945 FCC spectrum move made early FM sets obsolete. Better technology does not automatically win.",
+    "apply": "Before betting on a superior product, map who loses if it succeeds and how much power they hold over its distribution."
+   },
+   {
+    "type": "idea",
+    "text": "Hollywood closed too: studios owned the films and the theaters.",
+    "meaning": "Independent filmmakers escaped Edison's patent trust, but a handful of studios soon controlled production, distribution and cinemas, with the Production Code policing content. The 1948 Paramount ruling forced them to sell their theaters.",
+    "apply": "Look for vertical integration in a sector you follow: who owns both the product and the shelf it is sold on?"
+   },
+   {
+    "type": "idea",
+    "text": "Regulators often end up protecting the monopolies they oversee.",
+    "meaning": "Wu shows the FCC repeatedly shielding incumbents, such as AT&T and the broadcast networks, from upstarts like cable TV. Capture need not involve corruption; regulators can simply come to share the incumbent's view of the world.",
+    "apply": "When a regulation is pending, note which existing players lobby hardest for it and what it would cost a newcomer to comply."
+   },
+   {
+    "type": "idea",
+    "text": "A plastic cup and a radio link cracked open Bell's network.",
+    "meaning": "AT&T banned \"foreign attachments\" on its lines, even the Hush-A-Phone, a cup clipped to the mouthpiece. A 1956 court ruling and the FCC's 1968 Carterfone decision let outside devices connect, paving the way for modems.",
+    "apply": "Find one rule in your workplace that blocks outside tools for no real reason, and make the case to lift it."
+   },
+   {
+    "type": "idea",
+    "text": "Breaking up a monopoly can release decades of innovation.",
+    "meaning": "The 1984 breakup of AT&T split long-distance from the regional Baby Bells and opened telecom to new entrants. Wu argues this openness helped the internet grow, though many Bells later recombined.",
+    "apply": "In a spin-off or breakup you analyse, estimate what the freed units can now do that the parent would never allow."
+   },
+   {
+    "type": "idea",
+    "text": "The internet is the newest test of the Cycle.",
+    "meaning": "Wu asks whether the open internet will follow the old path toward closure, pointing to walled ecosystems like Apple's, carrier power over networks, and media mega-mergers such as the failed AOL-Time Warner deal.",
+    "apply": "For a tech platform you use or own, ask: is it getting more open to outsiders each year, or less?"
+   },
+   {
+    "type": "idea",
+    "text": "Wu's remedy: separate those who create, carry and control information.",
+    "meaning": "Instead of trusting regulators, Wu proposes a \"Separations Principle\": keep content makers, network owners and gatekeepers of access apart, so no single firm controls the whole chain. Wu also coined the term \"net neutrality.\"",
+    "apply": "When assessing a platform, check if it both runs the marketplace and competes in it, a conflict that invites regulators."
+   }
+  ]
  }
 ]
