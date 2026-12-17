@@ -83,5 +83,96 @@
     "apply": "For any rule you've committed to, ask what it will cost to keep in a bad year. A rule you'll abandon under stress isn't really a rule."
    }
   ]
+ },
+ {
+  "id": "the-guns-of-august-2026121701",
+  "title": "The Guns of August",
+  "author": "Barbara W. Tuchman",
+  "color": "#2f3a1e",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 626,
+  "source": "hourly",
+  "createdAt": 1797490398008,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A royal funeral was the old order's last parade",
+    "meaning": "Tuchman opens in May 1910, as nine kings ride behind Edward VII's coffin. The dynasties look permanent, yet within a decade most of them would be gone. It frames the book: confidence in a stable world is often highest just before it breaks.",
+    "apply": "Write down one assumption about your market you treat as permanent. Ask what it would take to break it within five years."
+   },
+   {
+    "type": "idea",
+    "text": "Germany planned to beat France fast by marching through Belgium",
+    "meaning": "The Schlieffen Plan sent a massive right wing wheeling through neutral Belgium to envelop the French army in about six weeks, before Russia could mobilise. Everything rested on speed and on rivals behaving as the plan assumed.",
+    "apply": "For your biggest plan this quarter, list the assumptions about competitors it depends on. Mark which ones you have actually tested."
+   },
+   {
+    "type": "idea",
+    "text": "Plans built on timetables become traps",
+    "meaning": "German mobilisation ran on rigid railway schedules. Tuchman tells how, when the Kaiser asked on 1 August to send the army east instead, Moltke said the deployment could not be changed. A plan too detailed to alter left leaders unable to choose.",
+    "apply": "Check one key process or model for flexibility: could you change direction in a week? If not, build in a decision point now."
+   },
+   {
+    "type": "idea",
+    "text": "France bet everything on the spirit of the attack",
+    "meaning": "French doctrine prized the offensive à outrance and élan over firepower. Plan XVII hurled troops, many still in red trousers, at German positions in the Battle of the Frontiers, at staggering cost. Belief in morale had blinded planners to machine guns and artillery.",
+    "apply": "Find one belief your team holds as doctrine. Ask for the evidence behind it, not the enthusiasm."
+   },
+   {
+    "type": "idea",
+    "text": "Belgium chose to fight rather than give way",
+    "meaning": "Germany demanded free passage; King Albert refused. The forts of Liège delayed the advance, and the invasion of a neutral country helped bring Britain into the war. A small actor's refusal changed the strategic math for everyone.",
+    "apply": "When pressed to concede on a principle, weigh the long-term reputation cost of giving in, not just the short-term pain of saying no."
+   },
+   {
+    "type": "idea",
+    "text": "Burning Louvain cost Germany the world's sympathy",
+    "meaning": "German reprisals against Belgian civilians, including the burning of Louvain and its university library, turned neutral opinion sharply against Germany. Tuchman shows how brutality aimed at quick obedience produced lasting moral damage.",
+    "apply": "Before a hard-line move with a counterparty, ask how it will look to everyone watching, not just the party in front of you."
+   },
+   {
+    "type": "idea",
+    "text": "Almost everyone expected a short war",
+    "meaning": "Leaders and crowds alike assumed the war would be over within months. Kitchener was a rare voice warning Britain to prepare for years of fighting and to raise a mass army. The consensus forecast was badly wrong.",
+    "apply": "When everyone on a deal or forecast agrees on a quick outcome, model the slow, painful case too and size your exposure to survive it."
+   },
+   {
+    "type": "idea",
+    "text": "One escaped warship helped pull Turkey into the war",
+    "meaning": "The German battlecruiser Goeben slipped past the British Mediterranean fleet and reached Constantinople. Its arrival helped tip the Ottoman Empire toward Germany, with consequences stretching far beyond the Mediterranean. Small tactical failures can have strategic results.",
+    "apply": "Review a recent small slip in your work. Trace what second-order effects it could have had, and close the gap that allowed it."
+   },
+   {
+    "type": "idea",
+    "text": "Russia attacked early and paid at Tannenberg",
+    "meaning": "To relieve France, Russia invaded East Prussia before it was ready. Its two armies failed to coordinate and sent orders by uncoded radio, which the Germans read. Samsonov's army was destroyed and he took his own life. Loyalty to allies outran readiness.",
+    "apply": "Before committing to help a partner on a tight timeline, confirm your own team has the basics in place to deliver."
+   },
+   {
+    "type": "idea",
+    "text": "Moltke weakened his key wing at the worst moment",
+    "meaning": "Alarmed by Russia's advance, Moltke moved two corps from the west to the east. They arrived after Tannenberg was won, while their absence thinned the right wing that was meant to win in France. Reacting to headlines diluted the main effort.",
+    "apply": "When a side issue alarms you this week, ask whether moving resources to it will starve the thing that actually decides the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Joffre's calm let France recover from disaster",
+    "meaning": "After the frontier battles failed, Joffre stayed steady, removed failing generals and shifted troops by rail toward Paris. Meanwhile Kluck's army turned east of the capital and exposed its flank. Composure under pressure created the chance for a counterstroke.",
+    "apply": "After a setback, take a calm hour to reassess and reallocate before reacting. Replace what is failing rather than defending it."
+   },
+   {
+    "type": "idea",
+    "text": "The Marne ended hope of a quick victory",
+    "meaning": "The French and British counterattack on the Marne in September forced the Germans to fall back. With the plan for a swift win broken, both sides dug in and the war settled into years of trench stalemate. The first month shaped everything after.",
+    "apply": "Identify the first-month decisions on your current project. Give them extra scrutiny, since early choices tend to lock in the path."
+   },
+   {
+    "type": "idea",
+    "text": "Kennedy read it during the Cuban Missile Crisis",
+    "meaning": "The book won a Pulitzer in 1963. President Kennedy admired it and drew on its lesson that leaders can stumble into war through misjudgment and rigid plans, a point he raised during the 1962 crisis. It remains a study in how not to escalate.",
+    "apply": "In your next tense negotiation, give the other side room to back down without losing face. Avoid moves that leave no exit."
+   }
+  ]
  }
 ]
