@@ -1194,5 +1194,90 @@
     "apply": "Pick one competitor practice that keeps beating you and test adopting it this month."
    }
   ]
+ },
+ {
+  "id": "how-brands-grow-2026121714",
+  "title": "How Brands Grow",
+  "author": "Byron Sharp",
+  "color": "#3d1f4a",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 639,
+  "source": "hourly",
+  "createdAt": 1797537208107,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Brands grow by winning more buyers, not deeper loyalty",
+    "meaning": "Sharp's Ehrenberg-Bass data show bigger brands differ from smaller ones mainly in how many people buy them, not how often each buyer returns. Growth is a penetration story far more than a loyalty story.",
+    "apply": "Pull a portfolio company's growth bridge this week and split volume growth into new buyers versus purchase frequency."
+   },
+   {
+    "type": "idea",
+    "text": "Double jeopardy: small brands get fewer buyers who buy less",
+    "meaning": "Across categories, a smaller brand suffers twice: it has far fewer customers, and those customers are also slightly less loyal. Loyalty metrics mostly track size, so they are rarely a separate lever to pull.",
+    "apply": "Before praising a niche brand's 'loyal base', compare its repeat rate with peers of similar share. Expect it to sit below the leaders."
+   },
+   {
+    "type": "idea",
+    "text": "Most of your customers are light buyers",
+    "meaning": "Purchase frequency follows a skewed pattern: a huge tail of people buy a brand only once or twice a year. Sharp argues the 80/20 rule overstates reality; the top 20% of buyers often deliver closer to half of sales.",
+    "apply": "Ask for a customer frequency distribution on the next consumer name you cover, and check what share of revenue the lightest half brings."
+   },
+   {
+    "type": "idea",
+    "text": "Ignoring light buyers caps your growth",
+    "meaning": "Because heavy buyers already buy a lot, growth usually comes from nudging the many light and non-buyers. Marketing aimed only at loyalists preaches to people who were going to buy anyway.",
+    "apply": "Review one campaign or sales plan and estimate how much of its reach goes to existing heavy users versus lapsed or new buyers."
+   },
+   {
+    "type": "idea",
+    "text": "Loyalty is real, but it is divided",
+    "meaning": "Customers are 'polygamous': nearly all buyers of a brand also buy its rivals. Brand-loyal monogamists are rare in most categories, so a brand's buyers are really the category's buyers who sometimes choose it.",
+    "apply": "When modelling customer lifetime value, assume shared wallets. Haircut any churn or retention case that treats buyers as exclusive."
+   },
+   {
+    "type": "idea",
+    "text": "Rivals share customers in line with their size",
+    "meaning": "The duplication-of-purchase law says a brand shares buyers with each competitor roughly in proportion to that competitor's penetration. Big rivals share the most customers with everyone, regardless of positioning.",
+    "apply": "In your next competitive analysis, check whether customer overlap simply tracks market share before claiming a real segment exists."
+   },
+   {
+    "type": "idea",
+    "text": "Competing brands sell to remarkably similar people",
+    "meaning": "Sharp finds the buyer profiles of rival brands in a category look much alike in age, income and attitudes. Tight segmentation and 'our customer is different' stories usually fail the data test.",
+    "apply": "Ask the marketing team for buyer demographics of your brand and two rivals side by side. Look for real gaps before funding segment plays."
+   },
+   {
+    "type": "idea",
+    "text": "Mental availability: be easy to think of",
+    "meaning": "A brand wins when it comes to mind in the many buying situations of a category, which Sharp's colleagues call category entry points. Breadth of memory links matters more than depth of devotion.",
+    "apply": "List five moments when a customer might need what you sell, then check whether your messaging is linked to each one."
+   },
+   {
+    "type": "idea",
+    "text": "Physical availability: be easy to buy",
+    "meaning": "Distribution, shelf presence, opening hours and checkout ease decide whether a remembered brand actually gets bought. Many share gaps between brands are distribution gaps in disguise.",
+    "apply": "For a consumer or retail investment, compare distribution reach or store count against market share. Mismatches often explain the story."
+   },
+   {
+    "type": "idea",
+    "text": "Distinctiveness beats differentiation",
+    "meaning": "Buyers rarely see big functional differences between brands, Sharp argues. What matters is being instantly recognisable through consistent colours, logos, shapes and characters: distinctive assets that build memory.",
+    "apply": "Audit your own deck, report or product for one consistent visual cue that makes it unmistakably yours, and keep using it."
+   },
+   {
+    "type": "idea",
+    "text": "Advertising mostly refreshes memories",
+    "meaning": "Sharp sees most advertising as reminding and reinforcing memory structures rather than persuading people to switch. That makes continuous, broad reach more valuable than bursts aimed at narrow targets.",
+    "apply": "Check one ad or content budget for gaps in the calendar. Ask whether spreading spend more evenly would keep the brand top of mind."
+   },
+   {
+    "type": "idea",
+    "text": "Price promotions rarely create lasting growth",
+    "meaning": "Temporary discounts mostly reach existing buyers who would have purchased anyway, and sales snap back when promotions end. They can also train buyers to wait for deals, eroding margin.",
+    "apply": "When a company reports a promo-driven sales spike, ask for post-promotion volumes and gross margin before calling it real growth."
+   }
+  ]
  }
 ]
