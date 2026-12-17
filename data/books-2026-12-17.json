@@ -344,5 +344,90 @@
     "apply": "Learn one thing about a colleague's life outside work and follow up on it next time you speak."
    }
   ]
+ },
+ {
+  "id": "the-seven-sisters-2026121704",
+  "title": "The Seven Sisters",
+  "author": "Anthony Sampson",
+  "color": "#2b2418",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 629,
+  "source": "hourly",
+  "createdAt": 1797501188353,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Seven companies once ran the world's oil like one club",
+    "meaning": "Sampson profiles the 'Seven Sisters' – Exxon, Mobil, Socal (Chevron), Texaco, Gulf, BP and Shell – which for decades controlled most oil outside the US and USSR. Their power came from owning the whole chain, from wellhead to petrol pump.",
+    "apply": "Pick one company you follow and map how much of its value chain it controls. Note where it depends on others."
+   },
+   {
+    "type": "idea",
+    "text": "The nickname came from a rival who hated the cartel",
+    "meaning": "Enrico Mattei, head of Italy's state oil company ENI, coined 'the seven sisters' as he tried to break in. He offered producers better terms than the majors, showing how outsiders win by changing the deal, not the product.",
+    "apply": "When analysing a new entrant, ask what terms it offers suppliers or customers that incumbents won't. That is often its real edge."
+   },
+   {
+    "type": "idea",
+    "text": "Achnacarry: rivals agreed in a Scottish castle to stop competing",
+    "meaning": "In 1928 the heads of Exxon's forerunner, Shell and Anglo-Persian met at Achnacarry and agreed to keep market shares 'as is'. Price wars had hurt them all, so they chose to manage supply and split markets instead.",
+    "apply": "Look for signs of tacit coordination in an industry you cover: stable shares, matched prices, no price wars. Ask how long it can last."
+   },
+   {
+    "type": "idea",
+    "text": "A red line on a map carved up the Middle East",
+    "meaning": "Also in 1928, partners in the Iraq Petroleum Company agreed not to develop oil independently inside a large area of the old Ottoman empire, marked by a red line. The deal shaped who could drill where for decades.",
+    "apply": "In any joint venture you study, read the non-compete clauses. They often decide future growth more than the headline economics."
+   },
+   {
+    "type": "idea",
+    "text": "Integration let the majors hide profit where tax was lowest",
+    "meaning": "Because the majors sold oil to themselves, they could set internal 'posted prices' and choose where profits appeared. Sampson shows how this blurred the line between commerce, tax policy and foreign policy.",
+    "apply": "When a company trades heavily with its own subsidiaries, check where profits are booked and what tax rate applies. Flag the risk of rule changes."
+   },
+   {
+    "type": "idea",
+    "text": "Fifty-fifty profit sharing reset the bargain with producers",
+    "meaning": "Venezuela pushed for an even split of oil profits in the 1940s, and Saudi Arabia won a similar deal with Aramco around 1950. Once the host countries took half, they began asking why not more.",
+    "apply": "Revisit any contract where the counterparty's bargaining power has grown. Model what happens if they demand a bigger share next renewal."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting posted prices without asking gave birth to OPEC",
+    "meaning": "In 1959–60 the majors cut posted prices, slashing producer governments' income without consulting them. Angry exporters met in Baghdad in 1960 and founded OPEC, turning scattered grievances into a united bloc.",
+    "apply": "Before cutting a price that hurts partners, ask whether it could push them to band together. Talk to them first."
+   },
+   {
+    "type": "idea",
+    "text": "Small independents broke the sisters' grip on supply",
+    "meaning": "Newer firms such as Occidental, with big concessions in Libya, depended on a single country. That made them easy targets, and Sampson shows how their entry weakened the majors' control of global output.",
+    "apply": "Check customer and supplier concentration in your portfolio. A business tied to one country or client has little power in a dispute."
+   },
+   {
+    "type": "idea",
+    "text": "Libya showed producers could pick off the weakest company",
+    "meaning": "After 1969, Qaddafi's government pressed Occidental for higher prices and won, then used that deal to push everyone else. Divide and conquer turned the balance of power toward producing countries.",
+    "apply": "In a negotiation with many counterparties, identify the weakest link. Expect the other side to start there, and plan your defence."
+   },
+   {
+    "type": "idea",
+    "text": "Tehran and Tripoli 1971 marked the shift of power",
+    "meaning": "The 1971 Tehran and Tripoli agreements raised prices and taxes, ending the era when the companies set terms. Sampson presents them as the point where oil power moved from boardrooms to governments.",
+    "apply": "Track who sets prices in your sector today: buyers, sellers or regulators. A shift there should change your valuation assumptions."
+   },
+   {
+    "type": "idea",
+    "text": "The 1973 embargo turned companies into rationing agents",
+    "meaning": "During the 1973 Arab oil embargo the majors had to allocate scarce supply between countries, including their own home nations. They found they served producers and consumers at once and fully pleased neither.",
+    "apply": "For any firm caught between two powerful stakeholders, list what each could demand in a crisis. Stress-test results against both."
+   },
+   {
+    "type": "idea",
+    "text": "Corporate power and national interest were never truly separate",
+    "meaning": "Sampson's larger point is that oil firms acted like private foreign ministries, and governments relied on them while distrusting them. Energy businesses always carry political risk alongside commodity risk.",
+    "apply": "Add a political-risk line to your next energy or commodities model: which governments could change your cash flows, and how fast?"
+   }
+  ]
  }
 ]
