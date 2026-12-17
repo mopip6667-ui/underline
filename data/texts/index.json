@@ -41,7 +41,8 @@
   "phaedrus-2026121414": "phaedrus.json",
   "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json",
   "crito-2026121518": "crito.json",
-  "the-federalist-papers-2026121607": "the-federalist-papers.json"
+  "the-federalist-papers-2026121607": "the-federalist-papers.json",
+  "common-sense-2026121710": "common-sense.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -90,7 +91,8 @@
   "phaedrus": "phaedrus.json",
   "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json",
   "crito": "crito.json",
-  "federalistpapers": "the-federalist-papers.json"
+  "federalistpapers": "the-federalist-papers.json",
+  "commonsense": "common-sense.json"
  },
  "meta": {
   "apology.json": {
@@ -322,6 +324,11 @@
    "title": "The Federalist Papers",
    "author": "Alexander Hamilton, James Madison & John Jay",
    "chapters": 87
+  },
+  "common-sense.json": {
+   "title": "Common Sense",
+   "author": "Thomas Paine",
+   "chapters": 6
   }
  }
 }

@@ -854,5 +854,90 @@
     "apply": "When assessing a platform, check if it both runs the marketplace and competes in it, a conflict that invites regulators."
    }
   ]
+ },
+ {
+  "id": "common-sense-2026121710",
+  "title": "Common Sense",
+  "author": "Thomas Paine",
+  "color": "#3a2a1c",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 635,
+  "source": "hourly",
+  "createdAt": 1797522813157,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "A long habit of not thinking a thing wrong, gives it a superficial appearance of being right",
+    "meaning": "Paine opens by warning that custom disguises itself as truth. People defend arrangements simply because they are familiar, so a new argument must first get past the outcry that habit raises.",
+    "apply": "Pick one process your team follows 'because we always have'. Ask what problem it solves today, and drop or fix it if nobody can say."
+   },
+   {
+    "type": "quote",
+    "text": "Time makes more converts than reason.",
+    "meaning": "Paine admits arguments rarely win instantly. Ideas that sound radical gain ground as people live with them and see the evidence, so persistence matters as much as logic.",
+    "apply": "If a proposal of yours was rejected, don't re-argue it louder. Put it back on the agenda in a month with one new data point."
+   },
+   {
+    "type": "idea",
+    "text": "Society is a blessing; government is a necessary evil",
+    "meaning": "Paine separates society, which grows from our wants and cooperation, from government, which exists to restrain our vices. Government is justified only by the security it provides, so it should be as simple and cheap as possible.",
+    "apply": "Audit one approval layer in your work. Ask whether its cost in time is justified by the risk it actually prevents."
+   },
+   {
+    "type": "quote",
+    "text": "Government, like dress, is the badge of lost innocence",
+    "meaning": "If people always followed conscience, no lawgiver would be needed. Rules exist because we fall short, which is why Paine judges every government by how well it protects freedom and security at least cost.",
+    "apply": "When you write a new rule or policy, add one line stating the failure it prevents. If you can't name it, don't ship the rule."
+   },
+   {
+    "type": "idea",
+    "text": "Complex systems hide who is to blame",
+    "meaning": "Paine praises simple government because when it fails, the fault is easy to find and fix. He attacks the English constitution as so tangled that people suffer for years without knowing which part is broken.",
+    "apply": "Map who owns each step of one messy process you rely on. Give every step a single named owner."
+   },
+   {
+    "type": "idea",
+    "text": "Hereditary rule is a bet that talent is inherited",
+    "meaning": "Paine argues that even if a first king earned his crown, no one could bind future generations to his heirs. He mocks how often nature gives 'mankind an ass for a lion', proof that merit does not pass by birth.",
+    "apply": "Review who holds key roles because of tenure rather than results. Make one decision this week on performance alone."
+   },
+   {
+    "type": "quote",
+    "text": "Of more worth is one honest man to society and in the sight of God, than all the crowned ruffians that ever lived.",
+    "meaning": "Paine strips kings of their mystique: a title adds nothing to a person's worth. He measures people by what they contribute, not by rank, which made the pamphlet explosive in a deferential age.",
+    "apply": "In your next meeting, weigh the strongest argument, not the most senior voice. Ask the quietest expert for their view first."
+   },
+   {
+    "type": "quote",
+    "text": "I offer nothing more than simple facts, plain arguments, and common sense",
+    "meaning": "Paine wrote in plain English for farmers and artisans, not lawyers. That choice of audience is a big reason the pamphlet sold so widely in 1776 and moved opinion toward independence.",
+    "apply": "Rewrite your next memo so a smart outsider could follow it. Cut jargon and lead with the conclusion."
+   },
+   {
+    "type": "quote",
+    "text": "There is something very absurd, in supposing a continent to be perpetually governed by an island.",
+    "meaning": "Paine uses scale as an argument: a vast, growing America would be ruled from across an ocean by a far smaller power. Arrangements that once made sense, he says, have a proper time to end.",
+    "apply": "List one partnership or setup you've outgrown. Decide whether to renegotiate it before it becomes a drag."
+   },
+   {
+    "type": "quote",
+    "text": "Now is the seed time of continental union, faith and honor.",
+    "meaning": "Paine stresses timing: small cracks made now will widen like a name cut into a young oak's bark. Founding choices compound, so the moment to get them right is at the start.",
+    "apply": "If you're starting a project, settle its roles and decision rules this week, before habits harden."
+   },
+   {
+    "type": "idea",
+    "text": "America can afford its own defense, Paine calculates",
+    "meaning": "He tallies the cost of a navy against England's national debt and argues America, then debt-free, could build a fleet. Turning a moral case into a practical budget made independence sound achievable, not just right.",
+    "apply": "Back your next big proposal with a one-page cost estimate. Show the numbers make it feasible, not just desirable."
+   },
+   {
+    "type": "quote",
+    "text": "We have it in our power to begin the world over again.",
+    "meaning": "Paine ends on hope: a rare chance to design a government from first principles rather than inherit one. The line captures the pamphlet's power to turn grievance into a positive vision.",
+    "apply": "Spend 20 minutes redesigning one workflow from a blank page, ignoring how it's done now. Keep the best idea."
+   }
+  ]
  }
 ]
