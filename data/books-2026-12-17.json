@@ -684,5 +684,90 @@
     "apply": "At your next check-up, ask for the benefit of a suggested test in absolute numbers, such as 1 in 1,000."
    }
   ]
+ },
+ {
+  "id": "the-character-of-physical-law-2026121708",
+  "title": "The Character of Physical Law",
+  "author": "Richard Feynman",
+  "color": "#1f3550",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 633,
+  "source": "hourly",
+  "createdAt": 1797515608502,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "One simple law explains falling apples and orbiting moons",
+    "meaning": "Feynman opens with gravitation: a single rule, force falling off with the square of distance, accounts for Kepler's planets, tides and Cavendish's lab measurement. Nature's laws are few and simple, yet their consequences are endlessly rich.",
+    "apply": "Pick one messy problem at work and ask: what single underlying rule would explain most of what I'm seeing?"
+   },
+   {
+    "type": "quote",
+    "text": "Nature uses only the longest threads to weave her patterns.",
+    "meaning": "Feynman's point is that any small piece of nature reveals the structure of the whole tapestry. The same patterns recur at every scale, so studying one thing deeply teaches you about everything else.",
+    "apply": "Study one company or deal in real depth this week; note which lessons transfer to others you follow."
+   },
+   {
+    "type": "idea",
+    "text": "Mathematics is the language nature speaks",
+    "meaning": "Feynman argues physical laws can only be fully stated in mathematics, not words. Those who skip the maths miss the real beauty and reach of the laws, because the reasoning connecting them lives in equations.",
+    "apply": "Turn one verbal claim you rely on into a simple formula or model, and see what it predicts."
+   },
+   {
+    "type": "idea",
+    "text": "Physicists reason like Babylonians, not like Greek axiom-builders",
+    "meaning": "Instead of deriving everything from one set of axioms, physicists keep many connected facts in mind and can rebuild any one from the others. If part of the structure fails, they can reason around it.",
+    "apply": "Keep several independent ways to check a key number, so one broken assumption can't sink your analysis."
+   },
+   {
+    "type": "idea",
+    "text": "Energy, momentum and charge are never created or lost",
+    "meaning": "The great conservation laws say certain quantities stay constant whatever happens. Feynman stresses that charge is conserved locally: it cannot vanish here and reappear far away without flowing in between.",
+    "apply": "Reconcile one balance this week: track where every dollar or hour went, and look for anything unaccounted for."
+   },
+   {
+    "type": "idea",
+    "text": "Laws stay the same when you move, turn or wait",
+    "meaning": "Symmetry means physical laws don't change with position, direction or time. Feynman notes these symmetries are tied to the conservation laws, and that some expected symmetries, like mirror symmetry, turned out to fail.",
+    "apply": "Test a rule you use in one context against another market or team, and see if it still holds."
+   },
+   {
+    "type": "idea",
+    "text": "Size matters: scaled-up things don't behave the same",
+    "meaning": "Laws are not symmetric under a change of scale. Feynman recalls Galileo's insight that a giant animal can't just be a scaled-up small one, because weight grows faster than bone strength.",
+    "apply": "Before scaling a process or business that works small, list which constraints grow faster than the output."
+   },
+   {
+    "type": "idea",
+    "text": "Why we remember the past but not the future",
+    "meaning": "The basic laws run equally well backwards, yet daily life clearly has a direction. Feynman explains the arrow of time as order decaying into disorder, which implies the universe began in a highly ordered state.",
+    "apply": "Spend 20 minutes restoring order to one system that is drifting into mess, before decay compounds."
+   },
+   {
+    "type": "idea",
+    "text": "Electrons act like neither particles nor waves",
+    "meaning": "Using the two-slit experiment, Feynman shows electrons arrive as lumps but their pattern of arrival behaves like interfering waves. Nature at small scales follows rules unlike anything in everyday experience.",
+    "apply": "When data contradicts your mental model, record it plainly instead of forcing it into a familiar category."
+   },
+   {
+    "type": "quote",
+    "text": "I think I can safely say that nobody understands quantum mechanics.",
+    "meaning": "Feynman means no one can explain quantum behaviour in terms of familiar pictures, yet the theory predicts with stunning accuracy. He urges readers to accept nature as it is rather than as we'd like it to be.",
+    "apply": "Separate 'does this model predict well?' from 'does it feel intuitive?' when judging a forecast this week."
+   },
+   {
+    "type": "idea",
+    "text": "Find new laws by guessing, then testing ruthlessly",
+    "meaning": "Feynman's method: guess a law, compute its consequences, compare with experiment. However elegant the guess or famous its author, if it disagrees with experiment it is wrong.",
+    "apply": "Write down one testable prediction from your current thesis and set a date to check it against reality."
+   },
+   {
+    "type": "idea",
+    "text": "You can prove a theory wrong, never finally right",
+    "meaning": "A theory that survives tests is only not yet disproved. Feynman adds that equivalent theories with different pictures are worth keeping, since one may suggest the next better guess.",
+    "apply": "Hold two framings of the same investment case side by side and note where each points next."
+   }
+  ]
  }
 ]
