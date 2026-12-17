@@ -1704,5 +1704,90 @@
     "apply": "If you lead a team, ask what would keep running if you vanished tomorrow. Hand one decision process to others this week."
    }
   ]
+ },
+ {
+  "id": "security-analysis-2026121620",
+  "title": "Security Analysis",
+  "author": "Benjamin Graham & David Dodd",
+  "color": "#4a3b14",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 621,
+  "source": "hourly",
+  "createdAt": 1797472386359,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Investment means safety of principal plus an adequate return",
+    "meaning": "Graham and Dodd define an investment operation as one that, on thorough analysis, promises safety of principal and a satisfactory return. Anything failing that test is speculation, however respectable the security looks.",
+    "apply": "Label each position you hold or cover as 'investment' or 'speculation' using their test, and size the speculative ones accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Analysis is fact-finding first, opinion second",
+    "meaning": "The analyst's job is to gather and verify the facts, apply sound standards, and only then reach a conclusion. The book warns that conclusions built on unverified management claims or market sentiment are worthless.",
+    "apply": "Before writing your next recommendation, list the three key facts it rests on and check each against a primary filing."
+   },
+   {
+    "type": "idea",
+    "text": "Price and value are different things",
+    "meaning": "A security has an intrinsic value justified by its assets, earnings and dividends, which the market often ignores for long stretches. The analyst only needs to judge whether value is clearly above or below price, not pin it down exactly.",
+    "apply": "For one stock you follow, write a rough value range and note how far today's price sits outside it."
+   },
+   {
+    "type": "idea",
+    "text": "The market is a voting machine, not a weighing machine",
+    "meaning": "Graham and Dodd say the market's short-run verdicts reflect votes driven by emotion and fashion rather than careful weighing of value. Over time, though, prices tend to gravitate toward what the business is worth.",
+    "apply": "When a holding drops sharply this week, separate what changed in the business from what changed in the mood."
+   },
+   {
+    "type": "idea",
+    "text": "Judge bonds by the issuer's ability to pay in bad times",
+    "meaning": "A senior security is only as safe as the company's earning power through a depression, not its legal claims. A bond's covenants and mortgage matter far less than whether interest is covered with a wide margin.",
+    "apply": "Check interest coverage for a credit you own under a recession case, not just last year's numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Demand a margin of safety above the minimum",
+    "meaning": "For bonds and preferred stock, earnings should cover fixed charges several times over, so that a decline still leaves payments safe. This cushion, not forecasting skill, is what protects the investor.",
+    "apply": "Set a minimum coverage ratio for any income security you'd buy, and reject anything below it without debate."
+   },
+   {
+    "type": "idea",
+    "text": "Reported earnings need adjusting before they mean anything",
+    "meaning": "The authors devote long sections to how accounting choices, nonrecurring items, reserves and depreciation policy can flatter or hide true earning power. The analyst must restate the figures on a consistent basis.",
+    "apply": "Strip out one-off gains and charges from a company's last five years and see how its 'normal' earnings look."
+   },
+   {
+    "type": "idea",
+    "text": "Use average earnings over many years, not one good year",
+    "meaning": "Because a single year can mislead, Graham and Dodd prefer an average of earnings over perhaps seven to ten years to gauge earning power. Valuing a cyclical company on peak profits is a classic error.",
+    "apply": "Recompute a P/E you rely on using a multi-year average EPS and compare it with the headline multiple."
+   },
+   {
+    "type": "idea",
+    "text": "The balance sheet is a check on the income statement",
+    "meaning": "Asset values, working capital and debt reveal whether earnings are real and whether the company can survive a bad patch. A stock trading below net current assets can be a bargain the market overlooks.",
+    "apply": "Calculate net current asset value for one small-cap you watch and compare it with its market cap."
+   },
+   {
+    "type": "idea",
+    "text": "Beware paying for growth that is only projected",
+    "meaning": "The authors were skeptical of valuations that rest on confident forecasts of future growth, having watched the 1920s 'new era' thinking collapse in 1929. Projections are a speculative element, not analysis.",
+    "apply": "In your next model, show the value with zero growth beside your base case so readers see what growth adds."
+   },
+   {
+    "type": "idea",
+    "text": "Capital structure changes what each security is worth",
+    "meaning": "How a company is financed, with bonds, preferreds and common, affects the risk and value of every layer. The analyst should value the whole enterprise and then see what is left for each class.",
+    "apply": "For a leveraged company you cover, map enterprise value down through each claim to see what common holders really own."
+   },
+   {
+    "type": "idea",
+    "text": "Discrepancies between price and value tend to correct",
+    "meaning": "The book's core bet is that markets eventually recognise value, though the timing is uncertain and patience is required. Analysis earns its returns by acting on mispricings before that correction happens.",
+    "apply": "Write down the catalyst and the timeframe you expect for one undervalued idea, and review it in six months."
+   }
+  ]
  }
 ]
