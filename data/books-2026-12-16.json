@@ -1789,5 +1789,90 @@
     "apply": "Write down the catalyst and the timeframe you expect for one undervalued idea, and review it in six months."
    }
   ]
+ },
+ {
+  "id": "the-age-of-wonder-2026121621",
+  "title": "The Age of Wonder",
+  "author": "Richard Holmes",
+  "color": "#3b2a5a",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 622,
+  "source": "hourly",
+  "createdAt": 1797475986083,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Science once felt like a romantic adventure, not a profession",
+    "meaning": "Holmes calls the decades around 1770–1830 the 'Age of Wonder', when discovery stirred poets as much as scientists. Wonder, not just method, drove people to look harder at the world.",
+    "apply": "Pick one question in your field you find genuinely fascinating and spend an hour on it this week with no deliverable attached."
+   },
+   {
+    "type": "idea",
+    "text": "Joseph Banks learned that exploration means living among the people",
+    "meaning": "As a young naturalist on Cook's Endeavour voyage, Banks spent months in Tahiti recording plants, customs and language. Immersion taught him far more than collecting specimens from the ship.",
+    "apply": "Before judging a company or market, visit it: walk a store, sit with a customer team, or tour a property in person."
+   },
+   {
+    "type": "idea",
+    "text": "Banks became the great connector of British science",
+    "meaning": "As President of the Royal Society for over four decades, Banks funded voyages, placed young talent and linked scientists across Europe. His power was in networks more than in his own discoveries.",
+    "apply": "Introduce two people in your network who should know each other, with one line on why each will benefit."
+   },
+   {
+    "type": "idea",
+    "text": "William Herschel turned a music career into mapping the heavens",
+    "meaning": "A German-born musician in Bath, Herschel ground his own telescope mirrors and in 1781 found Uranus, the first planet discovered since antiquity. Obsessive amateur craft beat official institutions.",
+    "apply": "Build one tool yourself this week, a model, a screener, a template, instead of relying on someone else's version."
+   },
+   {
+    "type": "idea",
+    "text": "Caroline Herschel proved herself an astronomer in her own right",
+    "meaning": "Starting as William's assistant, Caroline discovered several comets and compiled star catalogues, becoming one of the first women paid for scientific work. Holmes rescues her from the footnotes.",
+    "apply": "Credit a teammate's specific contribution by name in your next meeting or report."
+   },
+   {
+    "type": "idea",
+    "text": "Herschel's 'deep space' revealed a universe vast in time",
+    "meaning": "Herschel's sweeps of nebulae suggested that looking far out means looking back in time, and that the heavens evolve. The cosmos stopped being a fixed clockwork and became a story.",
+    "apply": "When analysing a business, ask where it sits in its own life cycle, not just how it looks today."
+   },
+   {
+    "type": "idea",
+    "text": "Ballooning made the sky a public spectacle of science",
+    "meaning": "The first balloon flights of 1783 drew huge crowds in France and Britain. They showed how a dramatic demonstration could capture public imagination and money for new ideas.",
+    "apply": "Turn your next key finding into one striking chart or demo rather than a dense page of text."
+   },
+   {
+    "type": "idea",
+    "text": "Humphry Davy was chemist, showman and poet at once",
+    "meaning": "Davy experimented with nitrous oxide, isolated sodium and potassium by electrolysis, and lectured to packed audiences at the Royal Institution. He mixed rigorous experiment with a poet's flair.",
+    "apply": "Practise explaining one technical idea from your work to a non-expert in under two minutes."
+   },
+   {
+    "type": "idea",
+    "text": "The miner's safety lamp showed science serving ordinary lives",
+    "meaning": "After deadly pit explosions, Davy designed a lamp in 1815 whose wire gauze kept flame from igniting firedamp. He refused to patent it, and it saved many miners' lives.",
+    "apply": "Look for one small fix in your workflow that would remove a recurring risk for your whole team, and propose it."
+   },
+   {
+    "type": "idea",
+    "text": "Poets like Coleridge and Keats wrestled with science's wonder",
+    "meaning": "Coleridge attended Davy's lectures and befriended him, while Keats worried science might 'unweave a rainbow'. Holmes shows the two cultures were in close, uneasy dialogue.",
+    "apply": "Read something far outside your field this week and note one idea you can borrow for your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Discovery carried personal costs of rivalry and burnout",
+    "meaning": "Davy's later years were marked by jealousy toward his protégé Michael Faraday and declining health. The book shows brilliance does not protect anyone from ego or exhaustion.",
+    "apply": "Notice any rivalry with a junior colleague and deliberately help them on one task this week."
+   },
+   {
+    "type": "idea",
+    "text": "The era ended as science became a profession",
+    "meaning": "By the 1830s, societies, journals and the very word 'scientist' (coined 1833) formalised the field. Holmes suggests something of the old amateur wonder was lost as discipline was gained.",
+    "apply": "Keep one corner of your week for curiosity-driven exploration that isn't measured or reviewed."
+   }
+  ]
  }
 ]
