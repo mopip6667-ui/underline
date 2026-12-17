@@ -1534,5 +1534,90 @@
     "apply": "Set a 10-year milestone for your investing plan and one action to take each quarter. Put the next one in your calendar today."
    }
   ]
+ },
+ {
+  "id": "rationality-2026121718",
+  "title": "Rationality",
+  "author": "Steven Pinker",
+  "color": "#26305c",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 643,
+  "source": "hourly",
+  "createdAt": 1797551559789,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rationality means using knowledge to reach your goals",
+    "meaning": "Pinker defines rationality as the ability to use knowledge to attain goals, where knowledge is belief that is both true and justified. It is not coldness or a lack of feeling; it is a toolkit for getting what you actually want.",
+    "apply": "Write down the one goal behind a decision you face this week, then check whether your plan really serves it."
+   },
+   {
+    "type": "idea",
+    "text": "Humans aren't hopelessly irrational, just mismatched to modern problems",
+    "meaning": "Pinker points to the San hunter-gatherers of the Kalahari, whose tracking relies on careful inference and skepticism. Our minds reason well about familiar, concrete problems and stumble on abstract, unfamiliar formats.",
+    "apply": "When a problem feels confusing, restate it in concrete terms: real people, real money, real dates."
+   },
+   {
+    "type": "idea",
+    "text": "A valid argument can still lead to a false conclusion",
+    "meaning": "Logic checks whether a conclusion follows from premises, not whether the premises are true. Formal logic is content-blind, which is its power and its danger: a tidy chain of reasoning built on a bad assumption is still wrong.",
+    "apply": "Pick one model or memo you rely on and list its key assumptions before trusting the conclusion."
+   },
+   {
+    "type": "idea",
+    "text": "Base rates matter more than vivid stories",
+    "meaning": "People judge likelihood by how easily examples come to mind, which inflates rare but dramatic risks. Pinker urges starting from how often something happens in general before adjusting for the specifics of a case.",
+    "apply": "Before forecasting a deal or project, find the base rate: how often do similar ones succeed?"
+   },
+   {
+    "type": "idea",
+    "text": "Update your beliefs in proportion to the evidence",
+    "meaning": "Bayesian reasoning combines a prior belief with how much more likely the evidence is if the belief is true. A positive test for a rare disease can still mean you probably don't have it, because the prior was so low.",
+    "apply": "When new data arrives this week, ask: how likely would I see this if I were wrong?"
+   },
+   {
+    "type": "idea",
+    "text": "Extraordinary claims need extraordinary evidence",
+    "meaning": "This old maxim is Bayes in plain words: a claim with a very low prior needs very strong evidence to become believable. Pinker uses it to explain why skepticism toward miracles and miracle cures is reasonable, not closed-minded.",
+    "apply": "Hold any 'too good to be true' pitch to a higher evidence bar before you act on it."
+   },
+   {
+    "type": "idea",
+    "text": "Every yes-or-no judgment trades misses for false alarms",
+    "meaning": "Signal detection theory shows that sorting signal from noise forces a choice of threshold. Lower it and you catch more real cases but cry wolf more; raise it and you miss more. Where to set it depends on what each error costs.",
+    "apply": "For one screening decision you make (hires, leads, stocks), ask which error is costlier and set your bar accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Choices under risk should weigh odds and payoffs together",
+    "meaning": "Expected utility theory says a rational chooser weighs each outcome by its probability and its value. Pinker shows how framing the same choice as a gain or a loss can flip people's preferences, which violates this logic.",
+    "apply": "Reframe one decision both as gains and as losses; if your answer flips, slow down."
+   },
+   {
+    "type": "idea",
+    "text": "What's rational for each can be ruinous for all",
+    "meaning": "Game theory reveals traps like the Prisoner's Dilemma and the tragedy of the commons, where individuals acting sensibly produce a worse result for everyone. Escaping them takes enforceable rules, reputation and repeated cooperation.",
+    "apply": "Spot one team or market situation where everyone's incentives clash with the group's, and propose a shared rule."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation is not causation, so look for the third factor",
+    "meaning": "Two things can move together because one causes the other, because the arrow runs the other way, or because a hidden factor drives both. Randomized experiments are the cleanest way to tell these apart.",
+    "apply": "Take one 'X drives Y' claim in a report this week and name a confounder that could explain it."
+   },
+   {
+    "type": "idea",
+    "text": "Myside bias is the most pervasive bias of all",
+    "meaning": "People of every political stripe judge evidence and arguments more favorably when they support their own side. Pinker notes that high intelligence doesn't protect you, since clever people are better at rationalizing.",
+    "apply": "Write the strongest case against a position you hold before defending it in a meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Reason is the engine of moral and material progress",
+    "meaning": "Pinker argues that people who reason better tend to make better life choices, and that advances like the abolition of slavery and the spread of rights were driven partly by arguments. Rationality is a public good, built through institutions such as science and free debate.",
+    "apply": "Back one decision this week with evidence you can show others, and invite them to challenge it."
+   }
+  ]
  }
 ]
