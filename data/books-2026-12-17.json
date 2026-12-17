@@ -939,5 +939,90 @@
     "apply": "Spend 20 minutes redesigning one workflow from a blank page, ignoring how it's done now. Keep the best idea."
    }
   ]
+ },
+ {
+  "id": "strategy-beyond-the-hockey-stick-2026121711",
+  "title": "Strategy Beyond the Hockey Stick",
+  "author": "Chris Bradley, Martin Hirt & Sven Smit",
+  "color": "#1e4a4f",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 636,
+  "source": "hourly",
+  "createdAt": 1797526387315,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The hockey stick plan almost never arrives",
+    "meaning": "Most business plans show a dip next year and then a steep climb. The authors found these forecasts recur year after year while actual results stay flat, so the stick's blade keeps sliding into the future.",
+    "apply": "Pull your last three forecasts for one business you cover and lay them over actuals. If the 'turn' keeps moving right, discount the new one."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is a social game, not just analysis",
+    "meaning": "In the strategy room, managers sandbag targets, protect budgets and favour their own inside view. The authors argue these incentives and biases shape plans more than the spreadsheets do.",
+    "apply": "Before your next planning meeting, list who gains from each assumption being optimistic. Challenge the ones with the most self-interest behind them."
+   },
+   {
+    "type": "idea",
+    "text": "Use the outside view to judge your odds",
+    "meaning": "Instead of asking whether a plan feels convincing, ask how often companies starting from a similar position actually achieved it. Base rates from many firms beat the confidence of one team.",
+    "apply": "For a target you're asked to sign off on, find how many peers ever grew that fast from a similar size. Treat the plan as a bet with those odds."
+   },
+   {
+    "type": "idea",
+    "text": "Economic profit follows a steep power curve",
+    "meaning": "Measuring profit after the cost of capital across thousands of large firms, the authors found the top fifth capture the vast majority of it. The middle earns roughly nothing; the bottom fifth destroys value.",
+    "apply": "When screening stocks, rank holdings by return on capital minus cost of capital, not just earnings growth. Ask which quintile each company truly sits in."
+   },
+   {
+    "type": "idea",
+    "text": "Climbing the curve is rare",
+    "meaning": "Over a decade, only about one in twelve companies in the middle of the curve made it to the top fifth. Most firms end where they started, despite ambitious plans.",
+    "apply": "Pick one company you think is 'about to break out' and write down what is different this time. If you can't name it, lower your expectations."
+   },
+   {
+    "type": "idea",
+    "text": "Your industry matters as much as your skill",
+    "meaning": "Where a company sits on the curve depends heavily on its industry's economics. An average firm in a great industry often beats a great firm in a poor one.",
+    "apply": "Before backing a turnaround story, check the median return on capital of its industry over ten years. A rising tide does much of the work."
+   },
+   {
+    "type": "idea",
+    "text": "Odds depend on endowment, trends and moves",
+    "meaning": "The authors model a company's chance of rising as three forces: what it starts with (size, debt, past investment), the industry and geographic trends it rides, and the moves it makes.",
+    "apply": "Score one business you analyse on each of the three. Note which one carries the bull case, and whether management actually controls it."
+   },
+   {
+    "type": "idea",
+    "text": "Ride the right trends at a granular level",
+    "meaning": "Growth often comes from being in the right sub-markets and regions rather than the right broad sector. Trends look different when you break a business into small pieces.",
+    "apply": "Split one company's revenue by segment and geography. Find where the growth really comes from, and whether capital is flowing there."
+   },
+   {
+    "type": "idea",
+    "text": "Five big moves shift the odds",
+    "meaning": "The authors identify five moves that raise a firm's chances: steady programmatic M&A, dynamic reallocation of resources, strong capital investment, superior productivity gains and improving differentiation.",
+    "apply": "Check a company's last five years against these five moves. Note which ones it made big enough to matter compared with its peers."
+   },
+   {
+    "type": "idea",
+    "text": "Moves only count if they are big versus peers",
+    "meaning": "A move helps only when it is large relative to the industry, roughly in the top fifth of peers. Doing what everyone else does keeps you in the middle.",
+    "apply": "Compare a firm's capex or productivity gains with its peer median, not its own history. 'More than last year' is not a big move."
+   },
+   {
+    "type": "idea",
+    "text": "Big moves compound when combined",
+    "meaning": "Companies that make several big moves at once have much better odds than those that make one or none. Timid incrementalism tends to leave firms right where they are.",
+    "apply": "In your next strategy discussion, ask which two moves the team would make together. A single initiative rarely changes a company's position."
+   },
+   {
+    "type": "idea",
+    "text": "Stop spreading resources like peanut butter",
+    "meaning": "Budgets tend to repeat last year's split across units, starving the best opportunities. The authors urge treating resources as liquid and reallocating them toward the best odds.",
+    "apply": "Look at how your team's time or budget split compares with last year. Move at least one meaningful chunk to the highest-return area this week."
+   }
+  ]
  }
 ]
