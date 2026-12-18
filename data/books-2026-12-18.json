@@ -514,5 +514,90 @@
   "shelf": "rome",
   "source": "hourly",
   "title": "Cicero"
+ },
+ {
+  "id": "the-rise-and-fall-of-american-growth-2026121806",
+  "title": "The Rise and Fall of American Growth",
+  "author": "Robert J. Gordon",
+  "color": "#1d3d36",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 655,
+  "source": "hourly",
+  "createdAt": 1797594775319,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "One special century reshaped how Americans live",
+    "meaning": "Gordon argues the century from 1870 to 1970 produced a revolution in living standards never seen before or since. Food, housing, health, transport and communication all changed beyond recognition within a single lifetime.",
+    "apply": "When you model long-run growth for any company or market, ask whether past rates came from a one-time shift that cannot repeat."
+   },
+   {
+    "type": "idea",
+    "text": "Some inventions only happen once",
+    "meaning": "Electricity, the internal combustion engine, running water, modern chemicals and the telephone were 'great inventions' with vast spillovers. Gordon's point is that you can only electrify a home or replace the horse once, so their gains were not a repeatable trend.",
+    "apply": "List the key growth driver in one investment you follow and ask honestly: is it a repeatable engine or a one-off adoption wave?"
+   },
+   {
+    "type": "idea",
+    "text": "The networked home changed daily life most",
+    "meaning": "Between roughly 1870 and 1940 urban homes were wired into electricity, gas, telephone, water and sewer lines. That freed households, especially women, from hauling water, coal and waste, and it set the base for everything that followed.",
+    "apply": "Look for the 'plumbing' in your industry: the boring shared infrastructure that quietly enables every product built on top of it."
+   },
+   {
+    "type": "idea",
+    "text": "GDP misses much of what really improved",
+    "meaning": "Gordon stresses that official output figures understate progress, because they barely capture new products, better quality, longer lives or less back-breaking work. The real gain in welfare over the special century was larger than the numbers show.",
+    "apply": "When comparing returns or prices over decades, note what quality changes the headline figure fails to capture before drawing conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "Clean water saved more lives than early medicine",
+    "meaning": "Much of the huge fall in infant mortality and rise in life expectancy came from public health: filtered water, sewers and safer food. Antibiotics and modern medicine added to gains later, but sanitation did much of the early heavy lifting.",
+    "apply": "In any healthcare or infrastructure analysis, separate gains from cheap systemic fixes versus expensive treatments; the first often matter more."
+   },
+   {
+    "type": "idea",
+    "text": "The Depression and war accelerated productivity",
+    "meaning": "Gordon finds a puzzling surge in productivity between the late 1920s and 1950. He credits New Deal reforms, a pent-up backlog of innovations, and wartime production that forced factories to learn mass-efficiency methods quickly.",
+    "apply": "In a downturn, track which firms use the pressure to redesign processes; crises often produce lasting efficiency gains for the survivors."
+   },
+   {
+    "type": "idea",
+    "text": "After 1970, progress narrowed to screens",
+    "meaning": "Since about 1970 innovation has centred on entertainment, communication and information technology. These matter, but Gordon argues they touch fewer parts of daily life than electricity, cars and plumbing did, so they lift overall productivity less.",
+    "apply": "Test a tech thesis by asking how many hours of ordinary life the product truly changes, not just how exciting it looks."
+   },
+   {
+    "type": "idea",
+    "text": "The digital boost was real but brief",
+    "meaning": "Gordon shows that the computer and internet revolution did raise productivity growth, mainly from the mid-1990s to the mid-2000s. Then the effect faded, suggesting the biggest IT gains were already harvested.",
+    "apply": "When a sector shows a burst of margin or productivity gains, ask whether it is a step change already priced in rather than a new trend."
+   },
+   {
+    "type": "idea",
+    "text": "Four headwinds hold back future growth",
+    "meaning": "Gordon names four forces dragging on growth for most Americans: rising inequality, a plateau in educational attainment, an ageing population working fewer hours, and growing government debt.",
+    "apply": "Pick one headwind relevant to a market you cover and sketch how it might hit demand or margins over the next ten years."
+   },
+   {
+    "type": "idea",
+    "text": "Average growth can hide a stagnant middle",
+    "meaning": "Because gains have flowed disproportionately to the top, Gordon argues that growth for the median household is weaker than the averages suggest. Rising inequality means the typical family feels less progress than headline GDP implies.",
+    "apply": "For consumer stocks, check whether the business depends on median incomes or top earners, and whose spending is actually growing."
+   },
+   {
+    "type": "idea",
+    "text": "Gordon is a sceptic of the robot revolution",
+    "meaning": "Gordon doubts that AI, robotics or 3-D printing will match the impact of the great inventions. Techno-optimists strongly disagree, and the debate is unresolved, but his challenge is to show the gains in measured productivity.",
+    "apply": "When you hear a bold tech productivity claim this week, ask for the specific metric where its impact should show up and check it."
+   },
+   {
+    "type": "idea",
+    "text": "Policy can soften the headwinds",
+    "meaning": "Gordon cannot restore the special century, but he suggests reforms to ease the drag, such as better early-childhood education, tax reform and immigration of skilled workers. Growth is not destiny; choices shape who shares in it.",
+    "apply": "Identify one skill investment in yourself or your team that would raise output this year, and schedule the first step."
+   }
+  ]
  }
 ]
