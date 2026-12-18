@@ -253,5 +253,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "empires-of-light-2026121803",
+  "title": "Empires of Light",
+  "author": "Jill Jonnes",
+  "color": "#3d2f0f",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 652,
+  "source": "hourly",
+  "createdAt": 1797583975939,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Edison sold a system, not a light bulb",
+    "meaning": "Edison's real breakthrough was the whole network: generators, wiring, meters, fuses and sockets designed to work together. A bulb with nowhere to plug in was worthless, so he built the infrastructure that made it useful.",
+    "apply": "For the next product you analyse, list every piece the customer needs for it to work. Who owns the missing pieces?"
+   },
+   {
+    "type": "idea",
+    "text": "Pearl Street turned electricity into a utility business",
+    "meaning": "In 1882 Edison's Pearl Street station began supplying direct current to paying customers in lower Manhattan, backed by J.P. Morgan's circle. It proved light could be sold like gas: by the meter, from a central plant.",
+    "apply": "When a company claims a new business model, find its 'Pearl Street': the first unit that earns money from real customers."
+   },
+   {
+    "type": "idea",
+    "text": "Direct current's short reach was a hidden cost",
+    "meaning": "Edison's low-voltage DC could only travel about a mile before losses mounted, so it needed a power station in every dense neighbourhood. That capital burden capped how far and how cheaply the system could spread.",
+    "apply": "Check how a business's unit costs change as it covers more distance or customers. Does scale help it or hurt it?"
+   },
+   {
+    "type": "idea",
+    "text": "Westinghouse bet on transformers and alternating current",
+    "meaning": "George Westinghouse, already rich from the railway air brake, bought rights to European transformer designs. With William Stanley he showed AC could be stepped up for long-distance transmission and stepped down for homes.",
+    "apply": "Look for an outsider in your sector importing a technology proven elsewhere. Note what incumbents are dismissing."
+   },
+   {
+    "type": "idea",
+    "text": "Tesla's motor gave alternating current its missing piece",
+    "meaning": "AC could light lamps, but industry needed motors. Nikola Tesla's polyphase induction motor patents of 1888 filled that gap, and Westinghouse licensed them, making AC a complete system for both light and power.",
+    "apply": "Identify the one component that would make a rival technology complete. Track who controls it."
+   },
+   {
+    "type": "idea",
+    "text": "Edison fought AC with fear instead of economics",
+    "meaning": "Edison's camp publicised the dangers of high-voltage AC, including animal electrocutions staged by Harold Brown. The campaign helped bring AC into the first electric-chair execution in 1890, which Westinghouse opposed.",
+    "apply": "When a company attacks a rival on safety or fear rather than cost, ask whether it is losing on price."
+   },
+   {
+    "type": "idea",
+    "text": "A genius can be the biggest obstacle to his own company",
+    "meaning": "Edison stayed loyal to DC long after its limits were clear, partly from pride and his investment in it. His stubbornness cost him ground in the very industry he had founded.",
+    "apply": "Write down one belief your team holds mainly because it built the current product. Test it against fresh data."
+   },
+   {
+    "type": "idea",
+    "text": "Financiers, not inventors, decided who owned the industry",
+    "meaning": "In 1892 bankers merged Edison General Electric with Thomson-Houston to form General Electric, and Edison's name left the company. Capital and consolidation shaped the industry as much as invention did.",
+    "apply": "In any industry you cover, map who funds the major players. Ask what the money wants, not just the founders."
+   },
+   {
+    "type": "idea",
+    "text": "Chicago's 1893 fair was AC's public showcase",
+    "meaning": "Westinghouse underbid General Electric to light the World's Columbian Exposition. Millions of visitors saw a vast AC installation work reliably, a demonstration that did more than any pamphlet war.",
+    "apply": "Find a visible, low-margin project that could prove your idea to many buyers at once. Price it to win."
+   },
+   {
+    "type": "idea",
+    "text": "Niagara Falls proved power could travel far from its source",
+    "meaning": "Westinghouse won the contract for the Niagara generators, and in 1896 AC power reached Buffalo over 20 miles away. Generation could now sit at the cheapest source and serve distant cities, the model grids still use.",
+    "apply": "Ask where the cheapest input for your business sits. Could you separate production from the customer?"
+   },
+   {
+    "type": "idea",
+    "text": "Winning the technology war didn't make Westinghouse safe",
+    "meaning": "Expansion left Westinghouse's firm heavily indebted, and financial panics hit it hard. In the book's telling Tesla gave up his royalty deal to help; Westinghouse ultimately lost control of his company after the Panic of 1907.",
+    "apply": "Pair every growth story you model with its balance sheet. Stress test it for a credit crunch."
+   },
+   {
+    "type": "idea",
+    "text": "Standards wars end with one system and many casualties",
+    "meaning": "AC became the standard, yet each of the three men paid a price: Edison lost his company, Westinghouse lost control of his, and Tesla died poor in 1943. Being right about the future did not guarantee anyone the spoils.",
+    "apply": "When backing a winning technology, separate the technology from the company. Which firm actually captures the value?"
+   }
+  ]
  }
 ]
