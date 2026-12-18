@@ -1449,5 +1449,90 @@
     "apply": "When reading any memoir or management case study, note where the author benefits from the story they are telling."
    }
   ]
+ },
+ {
+  "id": "a-short-history-of-nearly-everything-2026121817",
+  "author": "Bill Bryson",
+  "cards": [
+   {
+    "apply": "Pick one number you rely on at work and trace where it really comes from, down to the original source or method.",
+    "meaning": "Bryson set out after realising he knew almost nothing about the planet he lived on, or how anyone had worked it out. The book is less a list of facts than a history of how those facts were won, often slowly and against resistance.",
+    "text": "Ask how scientists actually know what they claim.",
+    "type": "idea"
+   },
+   {
+    "apply": "When data looks like noise, check whether it is a signal before you scrub it out. Revisit one anomaly you dismissed recently.",
+    "meaning": "The Big Bang was not an explosion into empty space but the expansion of space itself. Bryson stresses how strange and recent this picture is: the cosmic background radiation that confirmed it was found by accident in the 1960s by two Bell Labs radio astronomers.",
+    "text": "The universe began unimaginably small and has been expanding ever since.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before presenting a chart, check whether its scale tells the truth. Fix one axis or diagram that exaggerates or hides proportions.",
+    "meaning": "Textbook pictures squeeze the planets together so they fit on a page. Drawn to true scale, the solar system is almost entirely empty, and even reaching its edge would take a human lifetime at our fastest speeds.",
+    "text": "Space is far emptier and bigger than any classroom diagram suggests.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break one 'unmeasurable' question at work into a smaller quantity you can measure this week, and measure it.",
+    "meaning": "In 1797–98 the painfully shy Cavendish used a delicate torsion balance to measure the faint pull between lead balls, and from it worked out Earth's density. Bryson uses him to show how patient precision can answer questions that seem impossible.",
+    "text": "Henry Cavendish weighed the Earth from a shed.",
+    "type": "idea"
+   },
+   {
+    "apply": "When experts disagree, list what evidence would settle it. Do this for one live debate in your team before taking a side.",
+    "meaning": "Estimates swung from a few thousand years to many millions. Geologists like James Hutton and Charles Lyell argued for slow change over vast time; in 1953 Clair Patterson used lead isotopes in meteorites to fix the figure at about 4.5 billion years.",
+    "text": "Getting Earth's age right took two centuries of argument.",
+    "type": "idea"
+   },
+   {
+    "apply": "Note who funds the research behind a claim you rely on. Check one study's funding source this week.",
+    "meaning": "Measuring lead for his dating work, Patterson discovered it everywhere, largely from leaded petrol. He spent years battling industry-funded scientists who denied the harm, and leaded petrol was eventually phased out in the US.",
+    "text": "Clair Patterson found lead pollution, then fought to ban it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Give one unpopular idea from a junior colleague a fair hearing: ask them for the evidence rather than judging the source.",
+    "meaning": "Bryson keeps returning to the unlucky: Gideon Mantell, who found early dinosaur fossils and was pushed aside by the powerful Richard Owen, and Alfred Wegener, whose continental drift was ridiculed for decades before plate tectonics proved him broadly right.",
+    "text": "Brilliant ideas are often ignored, mocked or stolen.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one low-probability, high-impact risk to your portfolio or project and one cheap step that limits the damage.",
+    "meaning": "Bryson describes Yellowstone as sitting on a giant volcanic hotspot that has erupted catastrophically in the past, and notes how little warning we might get of big quakes or asteroid strikes. Stability is an illusion of short human timescales.",
+    "text": "Earth is restless: volcanoes, quakes and impacts are normal.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a model works but feels counterintuitive, test it against results instead of gut feel. Back-test one assumption you trust by instinct.",
+    "meaning": "Particles act as waves, can't be pinned down exactly in position and momentum, and seem to influence each other at a distance. Bryson admits even physicists find it baffling, yet quantum theory is among the most accurately tested ideas in science.",
+    "text": "The quantum world refuses to behave like everyday things.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the small, unglamorous processes that actually keep your business running, and thank or support the people behind one of them.",
+    "meaning": "Bacteria thrive in boiling vents, deep rock and radioactive waste, and they vastly outnumber us. Bryson reminds readers that we live in a world run by microbes, which recycle nutrients and make much of the oxygen we breathe.",
+    "text": "Life is astonishingly tough, and mostly microscopic.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a success, separate skill from luck. For one recent win, write down what went right that you didn't control.",
+    "meaning": "Every one of your forebears survived long enough to reproduce, through ice ages, predators and disease. Bryson uses this to convey how improbable any individual life is, and how much luck sits beneath the history of our species.",
+    "text": "You exist because every ancestor beat long odds.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one decision this week where long-term stewardship conflicts with short-term gain, and make the long-term case explicitly.",
+    "meaning": "Bryson closes on extinction, from the dodo to the many species lost since humans spread across the globe. We are unusually capable of damage, he argues, but also the only creatures able to understand it and choose to care for the planet.",
+    "text": "Humans are the first species able to wreck or protect life.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d1f4d",
+  "createdAt": 1797634380713,
+  "library": "science",
+  "order": 666,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "A Short History of Nearly Everything"
  }
 ]
