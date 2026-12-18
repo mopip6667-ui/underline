@@ -599,5 +599,90 @@
     "apply": "Identify one skill investment in yourself or your team that would raise output this year, and schedule the first step."
    }
   ]
+ },
+ {
+  "id": "expert-political-judgment-2026121807",
+  "title": "Expert Political Judgment",
+  "author": "Philip E. Tetlock",
+  "color": "#24384a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 656,
+  "source": "hourly",
+  "createdAt": 1797598369660,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Tetlock kept score on the experts for nearly two decades",
+    "meaning": "Starting in the 1980s, Philip Tetlock collected tens of thousands of probability forecasts from hundreds of political and economic experts, then checked them against what actually happened. Almost nobody had measured pundit accuracy this rigorously before.",
+    "apply": "Pick one recurring forecast you make at work, such as a quarterly estimate, and log it with a probability so you can grade it later."
+   },
+   {
+    "type": "idea",
+    "text": "Most experts barely beat chance on long-range calls",
+    "meaning": "On average, the specialists did only slightly better than random guessing, and they lost to simple statistical rules such as 'assume the recent trend continues'. Confident analysis was not the same thing as accurate prediction.",
+    "apply": "Before trusting a forecast in a research note, compare it with a dumb baseline: last year's number or the trend line."
+   },
+   {
+    "type": "idea",
+    "text": "Simple formulas outperformed thoughtful human judgment",
+    "meaning": "Crude extrapolation models and base rates consistently beat the humans. People overweighted vivid stories and their own theories, while the formulas never got bored, excited or attached to a narrative.",
+    "apply": "For your next valuation or budget, write down the base rate for similar cases before reading any management story."
+   },
+   {
+    "type": "idea",
+    "text": "Foxes, who know many little things, out-predict hedgehogs",
+    "meaning": "Borrowing Isaiah Berlin's image from the Greek poet Archilochus, Tetlock split experts by thinking style. Hedgehogs force events into one big theory; foxes draw on many ideas and doubt their own. Foxes were consistently better calibrated.",
+    "apply": "When you catch yourself explaining everything with one theme, list two rival explanations before you decide."
+   },
+   {
+    "type": "idea",
+    "text": "How you think matters more than what you believe",
+    "meaning": "Accuracy barely depended on whether experts were left or right, optimists or pessimists, or which field they came from. The strongest predictor was cognitive style: self-critical, eclectic thinkers did better than ideological ones.",
+    "apply": "In your next team debate, judge arguments by how well they handle counter-evidence, not by which side they land on."
+   },
+   {
+    "type": "idea",
+    "text": "Fame and confidence often travel with worse forecasts",
+    "meaning": "The experts most in demand by the media tended to be hedgehogs with bold, quotable views, and they were less accurate. Audiences reward certainty and a clean story, which pushes visible experts toward overconfidence.",
+    "apply": "Discount the most confident voice in a meeting until they show a track record or a range of outcomes."
+   },
+   {
+    "type": "idea",
+    "text": "Deep specialists did little better than well-read generalists",
+    "meaning": "Beyond a basic level of knowledge, extra expertise added surprisingly little accuracy. Specialists predicting in their own field did about as well as informed outsiders, since knowing more mostly let them build more elaborate stories.",
+    "apply": "Ask a smart colleague outside your sector to sanity-check your thesis; fresh eyes can spot what depth hides."
+   },
+   {
+    "type": "idea",
+    "text": "Experts defend wrong calls instead of updating",
+    "meaning": "When predictions failed, many experts reached for excuses: the timing was off, an unforeseeable shock intervened, it almost happened, or they were wrong for the right reasons. These defences let them keep beliefs that the evidence had undercut.",
+    "apply": "When a call of yours misses, write one sentence on what you'd change in your reasoning, not why the world misbehaved."
+   },
+   {
+    "type": "idea",
+    "text": "Hindsight quietly rewrites what we thought we knew",
+    "meaning": "When Tetlock asked experts to recall their earlier forecasts, many remembered being closer to the actual outcome than they had been. Without written records, people cannot learn from mistakes they no longer remember making.",
+    "apply": "Keep a decision journal: record your forecast, reasons and confidence before results arrive, then reread it afterwards."
+   },
+   {
+    "type": "idea",
+    "text": "Hedgehogs update their beliefs too little on new evidence",
+    "meaning": "Measured against Bayesian standards, the hedgehogs shifted their views less than they should have when surprising evidence arrived. Foxes moved more readily, which helped them stay closer to reality as events unfolded.",
+    "apply": "When new data arrives on an investment, ask: how much would this have moved me if I held the opposite view?"
+   },
+   {
+    "type": "idea",
+    "text": "Calibration: your 70% calls should come true 70% of the time",
+    "meaning": "Tetlock graded experts on calibration (do stated probabilities match outcome frequencies?) and discrimination (do they assign higher odds to things that happen?). Vague words like 'could' or 'possible' escape this test entirely.",
+    "apply": "Replace 'might' and 'likely' in your next memo with explicit percentages so they can be scored later."
+   },
+   {
+    "type": "idea",
+    "text": "Public accountability is the cure for bad punditry",
+    "meaning": "Tetlock argued that forecasting would only improve if experts kept score in public and were judged on track records. That idea later grew into his Good Judgment Project and the book Superforecasting.",
+    "apply": "Propose a simple shared scorecard for your team's forecasts this quarter and review it together at the end."
+   }
+  ]
  }
 ]
