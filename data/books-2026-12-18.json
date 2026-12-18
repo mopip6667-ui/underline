@@ -83,5 +83,90 @@
    }
   ],
   "id": "everybody-lies-2026121800"
+ },
+ {
+  "id": "expectations-investing-2026121801",
+  "title": "Expectations Investing",
+  "author": "Michael Mauboussin & Alfred Rappaport",
+  "color": "#1f3b5c",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 650,
+  "source": "hourly",
+  "createdAt": 1797576794259,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stop forecasting the stock. Read what the price already assumes.",
+    "meaning": "Mauboussin and Rappaport argue that investors waste effort building their own DCF forecasts. Every share price already embeds a set of expectations about future cash flows. The real job is to uncover those expectations and judge whether they are likely to be revised.",
+    "apply": "Pick one stock you own and write down, in one line, what growth and margins its current price seems to assume."
+   },
+   {
+    "type": "idea",
+    "text": "Run the DCF backwards to find price-implied expectations.",
+    "meaning": "Instead of solving for value, they solve for the assumptions. Hold the price fixed and ask what sales growth, margins and investment would justify it. This reverse DCF turns a vague price into concrete, testable claims about the business.",
+    "apply": "Build a simple reverse DCF for one holding this week and note the sales growth needed to justify today's price."
+   },
+   {
+    "type": "idea",
+    "text": "Markets look further ahead than investors think.",
+    "meaning": "The book introduces the market-implied forecast period: how many years of value creation the price assumes before returns fall to the cost of capital. For strong franchises this horizon is often long, which undercuts the idea that markets are purely short-term.",
+    "apply": "Estimate how many years of above-cost-of-capital returns your favourite stock's price implies, and ask if that is realistic."
+   },
+   {
+    "type": "idea",
+    "text": "Value rests on a few drivers: growth, margins, investment.",
+    "meaning": "Shareholder value comes from sales growth, operating profit margin and incremental investment, discounted at the cost of capital over a forecast period. Keeping attention on these few drivers stops analysis drowning in line items that do not move value.",
+    "apply": "On your next model, highlight the three drivers that matter most and cut anything that doesn't feed them."
+   },
+   {
+    "type": "idea",
+    "text": "Earnings and P/E ratios are shorthand, not valuation.",
+    "meaning": "Accounting earnings ignore the cost of capital and the investment needed for growth, and can be shaped by accounting choices. A P/E multiple is a shortcut that hides the assumptions behind it. Cash flow and the returns on investment are what drive value.",
+    "apply": "Next time you quote a P/E, also write the free cash flow yield and the reinvestment it assumes."
+   },
+   {
+    "type": "idea",
+    "text": "Expectations shift through value triggers: sales, costs, investment.",
+    "meaning": "The authors build an expectations infrastructure. External triggers such as sales, operating costs and investment change the value drivers. Tracing how one trigger flows through the drivers shows which news should actually move a stock.",
+    "apply": "Map one company's latest guidance change to sales, costs or investment, then trace its effect on value."
+   },
+   {
+    "type": "idea",
+    "text": "Six value factors explain how triggers move margins.",
+    "meaning": "Volume, price and mix, operating leverage, economies of scale, cost efficiencies and investment efficiencies link the triggers to margins and capital needs. Thinking this way explains why the same sales surprise helps one firm far more than another.",
+    "apply": "For a company you cover, rank which of the six value factors gives it the most margin upside."
+   },
+   {
+    "type": "idea",
+    "text": "Find the turbo trigger, the one that matters most.",
+    "meaning": "Not every trigger counts equally. The authors suggest focusing on the turbo trigger, the source of expectations revision with the biggest effect on value, which is usually sales. Concentrating research there gives the best return on analytical time.",
+    "apply": "List your top three research questions on one stock and drop any not tied to its turbo trigger."
+   },
+   {
+    "type": "idea",
+    "text": "Use competitive strategy to judge if expectations will change.",
+    "meaning": "Numbers alone cannot tell you whether expectations are too high or low. Industry analysis, competitive advantage and the firm's position in its value chain help judge whether the market's assumptions are likely to rise or fall.",
+    "apply": "Before raising estimates, write two sentences on what competitive edge would let the company beat the implied forecast."
+   },
+   {
+    "type": "idea",
+    "text": "Buy on an expectations gap, with a margin of safety.",
+    "meaning": "An opportunity appears when your well-founded view of likely revisions differs from what the price implies. The authors frame the decision in expected-value terms across scenarios and want a clear margin between price and expected value before acting.",
+    "apply": "For your next idea, set out bull, base and bear values with rough odds and compare the weighted value to the price."
+   },
+   {
+    "type": "idea",
+    "text": "Stocks react to revisions, not to good or bad news.",
+    "meaning": "A company can report strong results and see its shares fall, because what counts is the change in expectations. Results that merely meet what was already priced in add no value. This explains many puzzling moves after earnings.",
+    "apply": "After the next earnings report you follow, ask what changed versus expectations rather than whether results were good."
+   },
+   {
+    "type": "idea",
+    "text": "Buybacks and deals only create value against expectations.",
+    "meaning": "The book applies the same lens to management. Repurchases create value for continuing holders only when shares trade below expected value. In acquisitions, paying in stock rather than cash can signal that managers think their shares are richly priced.",
+    "apply": "Check one company's recent buyback: was it bought below a reasonable estimate of value, or just to offset dilution?"
+   }
+  ]
  }
 ]
