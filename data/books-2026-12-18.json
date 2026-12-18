@@ -1279,5 +1279,90 @@
   "shelf": "tech",
   "source": "hourly",
   "title": "Hackers: Heroes of the Computer Revolution"
+ },
+ {
+  "title": "Hit Makers",
+  "author": "Derek Thompson",
+  "color": "#5c1a33",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 664,
+  "source": "hourly",
+  "createdAt": 1797627182900,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Hits are made, not born: distribution beats pure quality",
+    "meaning": "Thompson argues that great work rarely wins on merit alone. What audiences come to love depends heavily on what they are exposed to, how often, and through which channels. Quality is necessary, but exposure decides most outcomes.",
+    "apply": "Pick one piece of work you shipped this quarter and list every channel it reached. Add one new channel this week."
+   },
+   {
+    "type": "idea",
+    "text": "We like what feels familiar, and exposure builds familiarity",
+    "meaning": "Psychologist Robert Zajonc's 'mere exposure' research found people warm to shapes, words and faces simply by seeing them more. Familiarity feels like fluency, and fluency feels like liking. Repetition quietly shapes taste.",
+    "apply": "Before a big pitch, share the core idea with the decision-maker twice in small doses so it feels familiar on the day."
+   },
+   {
+    "type": "idea",
+    "text": "The Impressionist canon owes a lot to one bequest",
+    "meaning": "Researcher James Cutting traced the famous Impressionists partly to Gustave Caillebotte's collection, left to the French state and shown repeatedly. Paintings that were seen more became 'classics'. Canon formation is partly an exposure story.",
+    "apply": "When you rank 'best-in-class' companies or assets, ask which ones you simply hear about most. Add one overlooked name to your screen."
+   },
+   {
+    "type": "idea",
+    "text": "MAYA: Most Advanced Yet Acceptable",
+    "meaning": "Industrial designer Raymond Loewy's rule: people want novelty, but only up to the edge of what they already understand. Push too far and the new thing feels alien. The sweet spot is a bold idea in a familiar frame.",
+    "apply": "Frame your next new proposal by comparing it to something your audience already uses, then show the one big difference."
+   },
+   {
+    "type": "idea",
+    "text": "The best hits are familiar surprises",
+    "meaning": "Thompson sums up the tension: to sell something surprising, make it familiar; to sell something familiar, make it surprising. Audiences crave both comfort and discovery. Winning products resolve that tension.",
+    "apply": "Review a stale deck or memo. Keep the familiar structure but add one surprising data point on the first page."
+   },
+   {
+    "type": "idea",
+    "text": "Repetition is the engine of music and rhetoric",
+    "meaning": "Choruses repeat, and memorable speeches lean on repeated structures like antimetabole ('ask not what your country can do for you...'). Repetition makes a message easier to process and recall, which makes it feel truer and more pleasing.",
+    "apply": "Choose the one sentence you want people to remember from your next meeting and say it three times, at the start, middle and end."
+   },
+   {
+    "type": "idea",
+    "text": "Stories that last share a familiar skeleton",
+    "meaning": "George Lucas drew on Joseph Campbell's 'hero's journey' for Star Wars. Thompson argues the myth feels new on the surface but follows an ancient arc audiences already know. Novel settings ride on familiar structures.",
+    "apply": "Structure your next investment or project update as a story: the setup, the obstacle, the turning point, and the result."
+   },
+   {
+    "type": "idea",
+    "text": "Virality is mostly a myth; broadcasts drive most spread",
+    "meaning": "Research on online sharing by Duncan Watts, Sharad Goel and colleagues found that most big cascades came from one large broadcast, not long chains of person-to-person sharing. Few things truly go 'viral' like a disease.",
+    "apply": "Stop counting on organic sharing. Identify the one or two 'broadcasters' (a newsletter, a key client, an influencer) who could amplify your work."
+   },
+   {
+    "type": "idea",
+    "text": "Social proof makes hits unpredictable",
+    "meaning": "In the MusicLab experiment, Matthew Salganik, Peter Dodds and Duncan Watts let listeners see download counts. Different 'worlds' produced different hits from the same songs. Early luck compounds, so success is hard to forecast.",
+    "apply": "When a product or stock is 'winning', ask how much is early momentum versus durable quality. Write down what would prove you wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Dark broadcasters spread ideas through private networks",
+    "meaning": "Thompson notes that some hits travel through 'dark' channels, like word of mouth, private messages and reading groups, which are hard to see. Books like Fifty Shades of Grey grew through communities before mainstream media noticed.",
+    "apply": "Ask three customers or colleagues where they actually heard about a product they love. Map the private channels you are missing."
+   },
+   {
+    "type": "idea",
+    "text": "Fashion runs in cycles of imitation and differentiation",
+    "meaning": "Sociologists such as Stanley Lieberson studied baby names and found tastes shift without ads: people adopt what feels fresh, then abandon it once it gets common. Popularity eventually kills cool.",
+    "apply": "For a consumer holding, check whether its brand is still rising with early adopters or already saturated. Note where it sits in the cycle."
+   },
+   {
+    "type": "idea",
+    "text": "Hit-driven businesses manage a portfolio, not a single bet",
+    "meaning": "Because hits are uncertain, studios, labels and publishers spread bets and lean on proven franchises. Thompson shows how media firms trade off safety against the need for surprise to keep audiences engaged.",
+    "apply": "Review your pipeline or portfolio: how many bets are safe sequels versus genuine experiments? Aim for a deliberate mix."
+   }
+  ],
+  "id": "hit-makers-2026121815"
  }
 ]
