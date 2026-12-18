@@ -769,5 +769,90 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "Effortless"
+ },
+ {
+  "id": "saudi-inc-2026121809",
+  "title": "Saudi, Inc.",
+  "author": "Ellen R. Wald",
+  "color": "#0f3d4a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 658,
+  "source": "hourly",
+  "createdAt": 1797605568457,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A kingdom and a company grew up together",
+    "meaning": "Wald argues you can't understand Saudi Arabia without Aramco, or Aramco without the royal family. The company's history is the state's history: its revenues built the government, and the government steered the company.",
+    "apply": "When you analyse a state-linked company this week, map who really sets its priorities before you model its margins."
+   },
+   {
+    "type": "idea",
+    "text": "A cash-poor king sold a desert gamble",
+    "meaning": "In 1933 Ibn Saud, short of money, granted an oil concession to Standard Oil of California for a modest upfront payment in gold. Nobody yet knew whether the eastern desert held commercial oil.",
+    "apply": "Look at one deal you are weighing and ask what the other side's urgent need is; it often sets the price more than the asset does."
+   },
+   {
+    "type": "idea",
+    "text": "Persistence paid off at Dammam No. 7",
+    "meaning": "Years of dry or disappointing wells nearly ended the venture. In 1938 Dammam No. 7, pushed deeper on geologist Max Steineke's conviction, finally flowed in commercial quantities.",
+    "apply": "Before killing a struggling project, check whether the evidence says 'wrong' or just 'not yet' and set a clear test."
+   },
+   {
+    "type": "idea",
+    "text": "American partners were brought in for scale",
+    "meaning": "The venture became Aramco in 1944, and Exxon's and Mobil's forerunners bought in by 1948. Saudi oil needed huge capital and access to world markets that one company could not supply.",
+    "apply": "When a project outgrows your balance sheet, list partners who bring markets or capital, not just money."
+   },
+   {
+    "type": "idea",
+    "text": "Ghawar turned a good bet into a giant",
+    "meaning": "The Ghawar field, found in 1948, proved to be the largest conventional oil field ever discovered. A resource that size gave Aramco extraordinarily low production costs for decades.",
+    "apply": "In any resource or commodity name you cover, rank its assets by cost curve position; the low-cost producer survives every downturn."
+   },
+   {
+    "type": "idea",
+    "text": "The kingdom renegotiated, step by step",
+    "meaning": "In 1950 the Saudis won a 50/50 profit split, copying Venezuela's deal. Wald shows a pattern: the government kept pressing for a bigger share while keeping the Americans in place to run operations.",
+    "apply": "In a long relationship with a partner, push for terms in small steps that keep the relationship working."
+   },
+   {
+    "type": "idea",
+    "text": "Oil became a political weapon in 1973",
+    "meaning": "During the 1973 Arab–Israeli war, Arab producers cut output and embargoed the US. Aramco, still American-run, had to carry out the kingdom's orders against its own home country.",
+    "apply": "When you assess political risk, ask whose orders a company must follow in a crisis, not who owns its shares."
+   },
+   {
+    "type": "idea",
+    "text": "Nationalisation by purchase, not seizure",
+    "meaning": "Unlike Iran or Libya, Saudi Arabia took over Aramco gradually, buying stakes through the 1970s until it held full ownership by 1980. The Americans stayed on as contractors and the oil kept flowing.",
+    "apply": "If you need to take control of a business or team, plan a staged transition that keeps the people who run it."
+   },
+   {
+    "type": "idea",
+    "text": "Saudis rose to run their own company",
+    "meaning": "Aramco invested heavily in training Saudi engineers. Ali al-Naimi, who began as an office boy, became its first Saudi president in 1984 and later the long-serving oil minister.",
+    "apply": "Identify one junior person on your team with high potential and give them a stretch assignment this month."
+   },
+   {
+    "type": "idea",
+    "text": "The swing producer shapes global prices",
+    "meaning": "With vast spare capacity, Saudi Arabia can raise or cut output to steer oil prices. Wald shows these choices often served the royal family's political and budget aims as much as market logic.",
+    "apply": "Track OPEC+ spare capacity alongside inventories when you form a view on oil prices or energy equities."
+   },
+   {
+    "type": "idea",
+    "text": "Saudi Aramco: a state champion, renamed",
+    "meaning": "The company became Saudi Aramco in 1988 and expanded into refining, chemicals and overseas joint ventures. It grew from an oil producer into an integrated national champion.",
+    "apply": "Check whether a company you follow is moving up or down its value chain, and what that does to its earnings cyclicality."
+   },
+   {
+    "type": "idea",
+    "text": "An IPO plan exposed old tensions",
+    "meaning": "The book ends with Crown Prince Mohammed bin Salman's 2016 plan to list Aramco. A listing demanded disclosure and outside scrutiny of a company that had always served the state first.",
+    "apply": "Before investing in a state-controlled listing, read how minority holders are protected and how dividends are set."
+   }
+  ]
  }
 ]
