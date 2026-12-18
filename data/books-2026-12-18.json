@@ -429,5 +429,90 @@
     "apply": "Split one mixed meeting into a short tactical check-in and a separate session for one strategic topic."
    }
   ]
+ },
+ {
+  "id": "cicero-2026121805",
+  "author": "Anthony Everitt",
+  "cards": [
+   {
+    "apply": "Write down the one skill that most reliably earns you trust at work, then block two hours this week to sharpen it deliberately.",
+    "meaning": "Cicero was a 'new man' from Arpinum with no consuls in his family. Everitt shows how he climbed Rome's ladder of offices on talent, hard study and courtroom fame alone, reaching the consulship in 63 BC at the minimum legal age.",
+    "text": "A small-town outsider talked his way to the top of Rome",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big presentation, rehearse it aloud twice and cut the weakest third. Polish shows only when practice is invisible.",
+    "meaning": "Cicero spent years studying law, philosophy and rhetoric, including a long stay in Athens and Rhodes to rebuild his voice and delivery. His later fluency looked effortless because the preparation was hidden.",
+    "text": "He trained like an athlete before he ever spoke in public",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one problem everyone at work avoids naming. Raise it this week with facts, framed around the shared goal rather than blame.",
+    "meaning": "Defending Sextus Roscius on a murder charge, young Cicero exposed a scheme involving Chrysogonus, a powerful freedman of Sulla. Taking the case was risky, but winning it made his name as an advocate with nerve.",
+    "text": "His first big case meant defying the dictator's circle",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next pitch or memo, lead with the three strongest pieces of evidence and trim the commentary. Let the data argue first.",
+    "meaning": "Prosecuting the corrupt governor Verres in 70 BC, Cicero skipped long speeches and rushed witnesses and documents before the court. The case collapsed, Verres fled, and Cicero overtook Hortensius as Rome's leading advocate.",
+    "text": "Against Verres, evidence beat eloquence",
+    "type": "idea"
+   },
+   {
+    "apply": "When a standard is slipping on your team, name it specifically and early, before it becomes the norm.",
+    "meaning": "Cicero's line from his first speech against Catiline in 63 BC, condemning a senator plotting revolution in plain sight. Everitt treats the Catilinarian affair as the high point of his career and the source of his later troubles.",
+    "text": "O tempora, o mores! (Oh the times, oh the customs!)",
+    "type": "quote"
+   },
+   {
+    "apply": "Before a fast decision under pressure, ask: will this hold up when the crisis has passed? Write down the process you followed.",
+    "meaning": "As consul Cicero had five captured conspirators executed without trial, backed by a Senate vote. He was hailed 'father of his country', but the act gave enemies like Clodius the weapon that drove him into exile in 58 BC.",
+    "text": "Saving the Republic without a trial came back to haunt him",
+    "type": "idea"
+   },
+   {
+    "apply": "Celebrate your wins briefly and credit others generously. Self-promotion that is too frequent erodes the influence it seeks.",
+    "meaning": "A line from Cicero's own poem on his consulship, meaning civil authority should rule over soldiers. It was his creed, and also much mocked: his habit of praising himself grated on allies and enemies alike.",
+    "text": "Cedant arma togae: let arms yield to the toga.",
+    "type": "quote"
+   },
+   {
+    "apply": "Set a deadline for one decision you keep postponing. List the two options, pick one by Friday and commit to it.",
+    "meaning": "When Caesar and Pompey went to war in 49 BC, Cicero agonised for months before joining Pompey, then accepted Caesar's pardon. Everitt sees a principled man undone by indecision in a world run by armies.",
+    "text": "Brilliant with words, hesitant when sides had to be chosen",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a short weekly note of what you decided and why. It sharpens thinking now and gives you an honest record later.",
+    "meaning": "Hundreds of Cicero's letters survive, many to his friend Atticus, never meant for publication. Everitt draws on them to show his fears, vanity, money worries and humour, making him the best-documented person of antiquity.",
+    "text": "His letters are the most intimate record of Roman life",
+    "type": "idea"
+   },
+   {
+    "apply": "When you're blocked on one front, invest in a long-term project you control: a course, a write-up, a skill you've deferred.",
+    "meaning": "Sidelined by Caesar and shattered by the death of his daughter Tullia in 45 BC, Cicero wrote a burst of works on ethics, duty, friendship and old age, bringing Greek philosophy into Latin for later Europe.",
+    "text": "Grief and exile turned him into Rome's great philosopher",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing a partner or ally, write down what they want, not what you hope they'll do for you. Plan around their incentives.",
+    "meaning": "After Caesar's murder, Cicero attacked Mark Antony in a series of fierce speeches and backed young Octavian, hoping to use and then discard him. He misjudged the heir, who allied with Antony instead.",
+    "text": "The Philippics were his last, all-in gamble",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one principle you'd defend even at personal cost. Act on it in a small, concrete way this week.",
+    "meaning": "Proscribed by the triumvirs, Cicero was killed in December 43 BC; Antony had his head and hands displayed in the Forum. Yet his prose shaped Latin style and his ideas on law and liberty inspired later republics.",
+    "text": "He died for his words, and the words outlived his killers",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b2347",
+  "createdAt": 1797591168237,
+  "library": "history",
+  "order": 654,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Cicero"
  }
 ]
