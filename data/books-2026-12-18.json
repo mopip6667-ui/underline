@@ -1109,5 +1109,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "The Discipline of Market Leaders"
+ },
+ {
+  "id": "discourse-on-the-method-2026121813",
+  "title": "Discourse on the Method",
+  "author": "René Descartes",
+  "color": "#5a2410",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 662,
+  "source": "hourly",
+  "createdAt": 1797619990836,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Good sense is, of all things among men, the most equally distributed",
+    "meaning": "Descartes opens with irony: everyone thinks they have enough judgment. His real point follows: differences in opinion come not from unequal intelligence but from how we direct our thinking.",
+    "apply": "Next time you disagree with a smart colleague, compare your reasoning steps, not your IQs. Ask: what did we each assume?"
+   },
+   {
+    "type": "quote",
+    "text": "Those who travel very slowly may yet make far greater progress, provided they keep always to the straight road",
+    "meaning": "A good mind is not enough; method matters more than speed. Descartes says he never thought himself brighter than others, only luckier in finding a path that lets ordinary minds advance steadily.",
+    "apply": "Pick one recurring task, like a valuation or a report, and write down a fixed sequence of steps you will follow every time."
+   },
+   {
+    "type": "idea",
+    "text": "Leave the books and read the great book of the world",
+    "meaning": "Disappointed that his schooling left him with doubts, not certainty, Descartes spent years traveling, visiting courts and armies and meeting people. Seeing other customs taught him not to treat his own as the only reasonable ones.",
+    "apply": "This week, spend an hour with someone from a different team or industry and ask how they would solve your current problem."
+   },
+   {
+    "type": "idea",
+    "text": "One architect builds better than a committee of renovators",
+    "meaning": "Buildings planned by a single mind are more coherent than old walls patched by many hands. Descartes applies this to his own beliefs: rather than patch inherited opinions, he would examine them all and rebuild on solid ground.",
+    "apply": "Audit one model or process you inherited. List each assumption in it and keep only those you can justify yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Rule one: accept nothing as true you don't clearly know",
+    "meaning": "The first of his four rules: avoid haste and prejudice, and judge only what is presented so clearly and distinctly that no ground for doubt remains. Doubt here is a tool for reaching certainty, not an end in itself.",
+    "apply": "Before your next big decision, mark each key claim as 'verified' or 'assumed', and check the assumed ones first."
+   },
+   {
+    "type": "idea",
+    "text": "Rule two: split every difficulty into as many parts as needed",
+    "meaning": "Big problems feel unsolvable because they are tangled. Descartes's second rule is to divide each difficulty into as many parts as needed to solve it, so each piece becomes something the mind can actually handle.",
+    "apply": "Take your hardest open problem and break it into at least five smaller questions, each answerable on its own."
+   },
+   {
+    "type": "idea",
+    "text": "Rule three: start with the simplest, then climb step by step",
+    "meaning": "His third rule is to order your thoughts, beginning with the simplest and easiest things to know and rising little by little to the complex. He even imposes an order where none exists naturally, because order is what makes progress possible.",
+    "apply": "When learning a new sector or skill, master its simplest building block first, such as one key metric, before the full picture."
+   },
+   {
+    "type": "idea",
+    "text": "Rule four: list everything, then review so nothing is missed",
+    "meaning": "The last rule is to make enumerations so complete and reviews so general that nothing is left out. Long chains of reasoning, like those of geometers, only hold if no link is skipped.",
+    "apply": "Turn your next analysis into a checklist and review it once at the end, ticking every item before you send it."
+   },
+   {
+    "type": "idea",
+    "text": "Live in a temporary house while you rebuild your beliefs",
+    "meaning": "Doubting everything could paralyze action, so Descartes adopted a provisional moral code: obey local laws and customs, and once you choose a path, stick to it like a traveler lost in a forest who walks straight rather than wandering.",
+    "apply": "If you are stuck between two reasonable options, set a deadline, choose one, and commit fully until new facts arrive."
+   },
+   {
+    "type": "quote",
+    "text": "My third maxim was to endeavor always to conquer myself rather than fortune",
+    "meaning": "He continues: change your desires rather than the order of the world. Except for our own thoughts, little is truly in our power. The idea echoes the Stoics and protects calm judgment from frustration.",
+    "apply": "Write down one outcome you've been fretting about, then separate the part you control from the part you don't. Act only on the first."
+   },
+   {
+    "type": "quote",
+    "text": "I think, hence I am",
+    "meaning": "In Part IV, doubting all else, Descartes finds one thing he cannot doubt: that he, the doubter, exists. The French reads 'je pense, donc je suis'; the Latin 'cogito, ergo sum' comes from his later writings.",
+    "apply": "Find the one fact in your current project you are certain of, and build your argument outward from it."
+   },
+   {
+    "type": "quote",
+    "text": "Render ourselves the lords and possessors of nature",
+    "meaning": "Descartes ends by arguing knowledge should be practical, not speculative debate. Understanding how nature works, as artisans understand their crafts, could improve life and above all health. He also asks readers for experiments and criticism.",
+    "apply": "Turn one idea you've read recently into a small test this week, and invite a colleague to poke holes in the result."
+   }
+  ]
  }
 ]
