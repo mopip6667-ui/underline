@@ -1959,5 +1959,90 @@
    }
   ],
   "id": "spillover-2026121722"
+ },
+ {
+  "id": "breakfast-with-seneca-2026121723",
+  "title": "Breakfast with Seneca",
+  "author": "David Fideler",
+  "color": "#2e2450",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 648,
+  "source": "hourly",
+  "createdAt": 1797569585145,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Philosophy is a practice for living, not a subject to study",
+    "meaning": "Fideler reads Seneca as a coach rather than a theorist. Seneca's letters to Lucilius aim at changing how you live day to day, and he mocks learning that only decorates the mind.",
+    "apply": "Pick one Stoic idea from this deck and test it in a real situation this week, then note what changed."
+   },
+   {
+    "type": "idea",
+    "text": "Build an inner citadel that circumstances cannot storm",
+    "meaning": "Seneca says your judgments and character are the one place fortune cannot reach. Wealth, status and health can be taken; how you respond to losing them stays yours.",
+    "apply": "Before your next tense meeting, write down what is in your control and what is not. Spend your energy only on the first list."
+   },
+   {
+    "type": "quote",
+    "text": "We suffer more often in imagination than in reality.",
+    "meaning": "From Seneca's Letter 13 (Gummere translation). Most of our fear is aimed at things that may never happen, and Fideler uses it to show how rehearsed worries drain energy that real problems need.",
+    "apply": "When a worry spikes, ask: has this actually happened yet? If not, write the first step you'd take if it did, then drop it."
+   },
+   {
+    "type": "idea",
+    "text": "Rehearse hardship so it loses its power over you",
+    "meaning": "Seneca recommends imagining setbacks in advance and even living simply for a few days on purpose. Fideler presents this as training: what you have practised facing no longer terrifies you.",
+    "apply": "Run a quick premortem on a current project: list three ways it could fail and one safeguard for each."
+   },
+   {
+    "type": "idea",
+    "text": "Anger is a temporary madness that wrecks judgment",
+    "meaning": "Drawing on Seneca's On Anger, Fideler shows anger as a choice that follows a judgment of being wronged. Delay, reframing and remembering everyone's flaws let you act firmly without rage.",
+    "apply": "If an email makes you angry, wait at least an hour before replying. Reread it assuming the sender meant well."
+   },
+   {
+    "type": "idea",
+    "text": "Friendship is one of life's greatest goods",
+    "meaning": "Seneca prized friends chosen for character, not usefulness, and wrote that a true friend is a second self. Fideler stresses that the letters themselves are an act of friendship aimed at mutual growth.",
+    "apply": "Message a friend or colleague you respect but rarely see and set a time to talk, with no agenda but catching up."
+   },
+   {
+    "type": "idea",
+    "text": "Time is the only thing that is truly yours",
+    "meaning": "The book returns to Seneca's warning that we guard money but give away time freely. Life is long enough if used well; it feels short because we waste it on busy distraction.",
+    "apply": "Track where your hours go for two workdays. Cut or delegate one recurring task that adds little value."
+   },
+   {
+    "type": "idea",
+    "text": "Wealth is fine to have, dangerous to need",
+    "meaning": "Seneca was very rich, and Fideler doesn't hide the tension. His point is that money should be held loosely: enjoy it, but never let your peace depend on keeping it.",
+    "apply": "Review one investment position and ask whether you could lose it without losing sleep. If not, resize it."
+   },
+   {
+    "type": "idea",
+    "text": "Grief deserves tears, but not endless ones",
+    "meaning": "In his letters and consolations Seneca allows natural sorrow but warns against nursing it. Fideler shows him turning grief into gratitude for the time we had with those we lost.",
+    "apply": "When a loss or setback hits a teammate, acknowledge it plainly before moving to fixes. Presence matters more than advice."
+   },
+   {
+    "type": "idea",
+    "text": "Retreat inward to guard your mind from the crowd",
+    "meaning": "Seneca warns that crowds and constant company pull us toward their vices and noise. Fideler pairs this with modern overload: protecting solitude is how you keep your own judgment.",
+    "apply": "Block a phone-free hour this week to think through one important decision on paper."
+   },
+   {
+    "type": "idea",
+    "text": "See yourself as part of nature's larger whole",
+    "meaning": "Like other Stoics, Seneca viewed humans as part of a rational cosmos and a shared human community. Fideler argues this wider view shrinks petty concerns and grounds kindness to others.",
+    "apply": "Before reacting to a small irritation, ask how much it will matter in a year. Let the answer set your response."
+   },
+   {
+    "type": "idea",
+    "text": "Facing death clearly frees you to live fully",
+    "meaning": "Seneca urges us to rehearse mortality so that each day counts as complete. For Fideler this is the book's core: the aim isn't gloom but living each day as if it could be the whole.",
+    "apply": "End each day this week by writing one thing you did that mattered. Reshape tomorrow if the list stays empty."
+   }
+  ]
  }
 ]
