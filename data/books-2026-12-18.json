@@ -1024,5 +1024,90 @@
   "source": "hourly",
   "title": "Ending Medical Reversal",
   "id": "ending-medical-reversal-2026121811"
+ },
+ {
+  "id": "the-discipline-of-market-leaders-2026121812",
+  "author": "Michael Treacy & Fred Wiersema",
+  "cards": [
+   {
+    "apply": "List what your team or company is trying to be best at. If there are more than one or two items, flag the list for your next planning talk.",
+    "meaning": "Treacy and Wiersema argue that customers' expectations have risen so far that spreading effort across every dimension leaves a firm mediocre at all of them. Market leaders narrow their focus to deliver one kind of value better than anyone.",
+    "text": "No company wins by trying to be everything to everyone.",
+    "type": "idea"
+   },
+   {
+    "apply": "Classify three companies you follow, as an investor or competitor, into one discipline each, and note the evidence.",
+    "meaning": "The authors name operational excellence (best total cost), product leadership (best product) and customer intimacy (best total solution). Each reflects a different kind of customer and a different way of winning.",
+    "text": "There are three value disciplines: cost, product, intimacy.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your own product or service, write which discipline you lead in and where you are merely 'good enough'. Check none is below par.",
+    "meaning": "Leaders pick one discipline to dominate while staying at an acceptable threshold on the others. Being average everywhere is a trap, but falling below the industry standard on any dimension also loses customers.",
+    "text": "Excel in one discipline; hold the line on the other two.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one promise your team makes and trace which process, metric and habit actually delivers it. Fix the weakest link.",
+    "meaning": "The book separates what you promise customers from the machine that keeps the promise: processes, structure, management systems and culture. A discipline is only real when the whole operating model is built around it.",
+    "text": "A value proposition is a promise; the operating model delivers it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one workflow you own end to end and remove a single step that adds cost or delay without adding value.",
+    "meaning": "These firms are not necessarily cheapest on the price tag. They minimise the customer's overall cost, including time, errors and inconvenience, through standardised, tightly run processes.",
+    "text": "Operational excellence means the lowest total cost and least hassle.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one custom request or exception you routinely accommodate and test whether a standard option would serve most cases.",
+    "meaning": "To run lean, operationally excellent companies offer narrower ranges, simple transactions and consistent execution. Variety and customisation add cost they deliberately refuse to carry.",
+    "text": "Efficiency leaders standardise ruthlessly and limit choice.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose your most important client or stakeholder and write down a problem of theirs you could solve beyond what they currently buy from you.",
+    "meaning": "Customer-intimate firms tailor what they offer to specific clients and accept higher costs to do it. They judge success by the lifetime value of a relationship rather than profit on a single sale.",
+    "text": "Customer intimacy sells the best total solution, not a transaction.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask a client-facing colleague which approval slows them most, and see whether you can delegate it.",
+    "meaning": "Tailoring requires judgment at the front line, so these firms give staff close to clients the authority and expertise to adapt. Rigid central rules would undo the very flexibility customers pay for.",
+    "text": "Intimate firms push decisions to people close to the customer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Note which of your offerings would most likely be disrupted next, and sketch the upgrade you would launch first.",
+    "meaning": "Product leadership means continually pushing performance beyond the current best, even if that cannibalises existing sales. Waiting for a rival to leapfrog you is worse than doing it yourself.",
+    "text": "Product leaders keep making their own products obsolete.",
+    "type": "idea"
+   },
+   {
+    "apply": "Shorten one decision cycle this week: set a deadline to ship a small test instead of waiting for a perfect plan.",
+    "meaning": "Their operating model favours loose, fast-moving structures that turn ideas into launches quickly. They tolerate experiments that fail because the winners repay the misses.",
+    "text": "Product leaders reward speed, creativity and bold bets.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your customers now take for granted that once impressed them. Decide your next step up in your chosen discipline.",
+    "meaning": "Leaders keep raising what customers expect, so yesterday's differentiator turns into the industry threshold. Firms that stop improving their chosen discipline find their edge has quietly become table stakes.",
+    "text": "Today's standout service becomes tomorrow's minimum.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short 'we will not' list for your team based on your chosen discipline and share it at the next meeting.",
+    "meaning": "The authors warn that leaders falter when they drift toward a different discipline or try to add all three. Sustained leadership comes from reinforcing one focus year after year.",
+    "text": "Choosing a discipline means saying no, and staying focused.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2a14",
+  "createdAt": 1797616368942,
+  "library": "business",
+  "order": 661,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "The Discipline of Market Leaders"
  }
 ]
