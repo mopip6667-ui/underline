@@ -854,5 +854,90 @@
     "apply": "Before investing in a state-controlled listing, read how minority holders are protected and how dividends are set."
    }
   ]
+ },
+ {
+  "title": "Islam and Science: Religious Orthodoxy and the Battle for Rationality",
+  "author": "Pervez Hoodbhoy",
+  "color": "#40243f",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 659,
+  "source": "hourly",
+  "createdAt": 1797609180762,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A physicist asks why Muslim science stalled for centuries",
+    "meaning": "Pervez Hoodbhoy, a physicist in Islamabad, wrote this 1991 book to ask why a civilisation that once led the world in science fell so far behind. Nobel laureate Abdus Salam wrote its foreword.",
+    "apply": "Pick one area where your team used to lead and now lags. Write down three honest reasons why before anyone proposes a fix."
+   },
+   {
+    "type": "idea",
+    "text": "The golden age ran on curiosity and borrowed books",
+    "meaning": "Hoodbhoy credits the Abbasid flowering to openness: caliphs like al-Ma'mun funded the translation of Greek, Persian and Indian works, and scholars built freely on them.",
+    "apply": "This week, read one serious piece from a field outside your own and note one idea you could borrow for your work."
+   },
+   {
+    "type": "idea",
+    "text": "Rationalist theology gave reason room to breathe",
+    "meaning": "He links the high point of Muslim science to the Mu'tazilites, who held that reason could judge questions alongside revelation. That stance made investigating nature feel legitimate.",
+    "apply": "In your next debate at work, ask for the evidence and reasoning behind a claim, not just who is making it."
+   },
+   {
+    "type": "idea",
+    "text": "When orthodoxy won, inquiry lost its footing",
+    "meaning": "Hoodbhoy argues the triumph of Ash'arite orthodoxy, which stressed divine will over natural law, weakened the case for studying a regular, predictable world.",
+    "apply": "Notice one rule in your organisation that nobody may question. Ask politely what problem it solves today."
+   },
+   {
+    "type": "idea",
+    "text": "Al-Ghazali's attack on causality cast a long shadow",
+    "meaning": "Al-Ghazali argued that fire does not burn cotton by its own nature; God creates the burning each time. Hoodbhoy sees this denial of necessary causes as hostile to science, though he notes other causes of decline too.",
+    "apply": "When a result surprises you, trace the actual cause step by step instead of filing it under luck or fate."
+   },
+   {
+    "type": "idea",
+    "text": "Decline had many causes, not just theology",
+    "meaning": "Hoodbhoy does not blame religion alone. Invasions, the Mongol sack of Baghdad, shifting trade and weak institutions all played parts, but he insists ideas about knowledge mattered.",
+    "apply": "For your next post-mortem, list causes across people, process and environment before naming a single culprit."
+   },
+   {
+    "type": "idea",
+    "text": "There is no Islamic physics, only physics",
+    "meaning": "His central claim: science is universal. Its methods and results do not change with the faith of the scientist, so a separate 'Islamic science' is a category error.",
+    "apply": "Judge the next proposal you review by its data and logic alone, setting aside who wrote it or where they come from."
+   },
+   {
+    "type": "idea",
+    "text": "Reading modern science into scripture helps no one",
+    "meaning": "He criticises the 'scientific miracles' trend, popularised by Maurice Bucaille, which claims the Quran foretold modern discoveries. Such readings, he argues, distort both science and faith.",
+    "apply": "Beware of fitting new facts into an old conclusion. Before your next forecast, write what evidence would prove you wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Sacred science and ethical science get the same scrutiny",
+    "meaning": "Hoodbhoy also rejects Seyyed Hossein Nasr's 'sacred science' and Ziauddin Sardar's ethics-led version, arguing both blur method with values and give no testable alternative.",
+    "apply": "Separate 'is it true?' from 'should we do it?' in your next decision memo, and answer each on its own terms."
+   },
+   {
+    "type": "idea",
+    "text": "State-sponsored pseudoscience wastes scarce talent",
+    "meaning": "Under Zia ul-Haq's Islamisation drive, Pakistani conferences heard proposals such as harnessing jinn for energy. Hoodbhoy documents these episodes as a warning about politics steering research.",
+    "apply": "Audit one funded project on your plate. Is it backed by evidence, or by who championed it?"
+   },
+   {
+    "type": "idea",
+    "text": "Rote learning starves a scientific culture",
+    "meaning": "He blames classrooms that reward memorising and obedience over questioning. Without students who doubt and test, no amount of funding produces real science.",
+    "apply": "In your next one-on-one, ask a junior colleague to challenge one assumption in your plan, and thank them for it."
+   },
+   {
+    "type": "idea",
+    "text": "Revival needs reason, freedom and open debate",
+    "meaning": "Hoodbhoy's prescription is to keep religion and science in separate domains, protect free inquiry, and rebuild education around evidence. He argues Muslim societies can lead again.",
+    "apply": "Set up one small, low-stakes way for your team to question decisions openly, such as a monthly 'what are we wrong about' meeting."
+   }
+  ],
+  "id": "islam-and-science-2026121810"
  }
 ]
