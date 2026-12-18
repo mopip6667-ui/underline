@@ -19,8 +19,8 @@
        "t": "Quality of Earnings"
       },
       {
-       "t": "Expectations Investing",
-       "a": "Michael Mauboussin & Alfred Rappaport"
+       "a": "Michael Mauboussin & Alfred Rappaport",
+       "t": "Expectations Investing"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "The Master Switch",
-       "a": "Tim Wu"
+       "t": "Hackers: Heroes of the Computer Revolution",
+       "a": "Steven Levy"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Kochland",
-       "a": "Christopher Leonard"
+       "t": "Empires of Light",
+       "a": "Jill Jonnes"
       }
      ]
     },
@@ -73,8 +73,8 @@
        "t": "The Jet Sex"
       },
       {
-       "t": "Aloft",
-       "a": "William Langewiesche"
+       "a": "William Langewiesche",
+       "t": "Aloft"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "a": "Anthony Sampson",
-       "t": "The Seven Sisters"
+       "t": "Saudi, Inc.",
+       "a": "Ellen R. Wald"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "a": "John W. Schaub",
-       "t": "Building Wealth One House at a Time"
+       "t": "Value Investing in Real Estate",
+       "a": "Gary W. Eldred"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "F.I.A.S.C.O."
       },
       {
-       "t": "Other People's Money",
-       "a": "John Kay"
+       "t": "Fault Lines",
+       "a": "Raghuram G. Rajan"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "How Brands Grow",
-       "a": "Byron Sharp"
+       "t": "Hit Makers",
+       "a": "Derek Thompson"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "t": "Overdiagnosed",
-       "a": "H. Gilbert Welch"
+       "t": "Ending Medical Reversal",
+       "a": "Vinayak K. Prasad & Adam S. Cifu"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "The Great Rebalancing",
-       "a": "Michael Pettis"
+       "a": "Michael Pettis",
+       "t": "The Great Rebalancing"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "The Discoverers"
       },
       {
-       "t": "The Character of Physical Law",
-       "a": "Richard Feynman"
+       "t": "A Short History of Nearly Everything",
+       "a": "Bill Bryson"
       }
      ]
     },
@@ -221,12 +221,12 @@
        "t": "Islamic Science: An Illustrated Study"
       },
       {
-       "a": "Michael Hamilton Morgan",
-       "t": "Lost History"
+       "a": "Nidhal Guessoum",
+       "t": "Islam's Quantum Question"
       },
       {
-       "t": "Islam's Quantum Question",
-       "a": "Nidhal Guessoum"
+       "t": "Islam and Science: Religious Orthodoxy and the Battle for Rationality",
+       "a": "Pervez Hoodbhoy"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Life on the Edge"
       },
       {
-       "t": "Spillover",
-       "a": "David Quammen"
+       "t": "Improbable Destinies",
+       "a": "Jonathan B. Losos"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Emperor of Rome"
       },
       {
-       "t": "Cicero",
-       "a": "Anthony Everitt"
+       "a": "Anthony Everitt",
+       "t": "Cicero"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "a": "William Dalrymple",
-       "t": "The Last Mughal"
+       "t": "The Ottoman Centuries",
+       "a": "Lord Kinross"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Nelson: Britannia's God of War"
       },
       {
-       "t": "The Guns of August",
-       "a": "Barbara Tuchman"
+       "t": "The Rommel Papers",
+       "a": "Erwin Rommel, ed. B. H. Liddell Hart"
       }
      ]
     },
@@ -319,12 +319,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Myke Cole",
-       "t": "Legion versus Phalanx"
+       "a": "Timothy May",
+       "t": "The Mongol Art of War"
       },
       {
-       "t": "The Mongol Art of War",
-       "a": "Timothy May"
+       "t": "The Templars",
+       "a": "Dan Jones"
       }
      ]
     }
@@ -350,7 +350,7 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Protagoras",
+       "t": "Theaetetus",
        "a": "Plato",
        "free": true
       }
@@ -361,16 +361,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "David Fideler",
-       "t": "Breakfast with Seneca"
-      },
-      {
        "a": "Emily Wilson",
        "t": "The Greatest Empire"
       },
       {
-       "t": "Epictetus: A Stoic and Socratic Guide to Life",
-       "a": "A. A. Long"
+       "a": "A. A. Long",
+       "t": "Epictetus: A Stoic and Socratic Guide to Life"
+      },
+      {
+       "t": "A Handbook for New Stoics",
+       "a": "Massimo Pigliucci & Gregory Lopez"
       }
      ]
     },
@@ -389,8 +389,8 @@
        "t": "On the Nature of Things"
       },
       {
-       "t": "Common Sense",
-       "a": "Thomas Paine",
+       "t": "Discourse on the Method",
+       "a": "René Descartes",
        "free": true
       }
      ]
@@ -416,8 +416,8 @@
        "t": "The Hidden Brain"
       },
       {
-       "t": "Everybody Lies",
-       "a": "Seth Stephens-Davidowitz"
+       "t": "How We Know What Isn't So",
+       "a": "Thomas Gilovich"
       }
      ]
     },
@@ -434,8 +434,8 @@
        "t": "Safe Haven"
       },
       {
-       "a": "Mark Spitznagel",
-       "t": "The Dao of Capital"
+       "t": "Expert Political Judgment",
+       "a": "Philip E. Tetlock"
       }
      ]
     },
@@ -452,8 +452,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Rationality",
-       "a": "Steven Pinker"
+       "t": "Decisive",
+       "a": "Chip Heath & Dan Heath"
       }
      ]
     }
@@ -478,8 +478,8 @@
        "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "Strategy Beyond the Hockey Stick",
-       "a": "Chris Bradley, Martin Hirt & Sven Smit"
+       "t": "The Discipline of Market Leaders",
+       "a": "Michael Treacy & Fred Wiersema"
       }
      ]
     },
@@ -492,12 +492,12 @@
        "t": "Founders at Work"
       },
       {
-       "a": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle",
-       "t": "Trillion Dollar Coach"
+       "a": "Matt Mochary",
+       "t": "The Great CEO Within"
       },
       {
-       "t": "The Great CEO Within",
-       "a": "Matt Mochary"
+       "t": "The Advantage",
+       "a": "Patrick Lencioni"
       }
      ]
     }
@@ -514,16 +514,16 @@
      "name": "Habits & Discipline",
      "suggest": [
       {
-       "a": "Jeff Olson",
-       "t": "The Slight Edge"
-      },
-      {
        "a": "Steven Kotler",
        "t": "The Art of Impossible"
       },
       {
-       "t": "The Practicing Mind",
-       "a": "Thomas M. Sterner"
+       "a": "Thomas M. Sterner",
+       "t": "The Practicing Mind"
+      },
+      {
+       "t": "Make It Stick",
+       "a": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel"
       }
      ]
     },
@@ -532,16 +532,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Daniel Goleman",
-       "t": "Focus: The Hidden Driver of Excellence"
-      },
-      {
        "a": "Amishi Jha",
        "t": "Peak Mind"
       },
       {
-       "t": "The Distracted Mind",
-       "a": "Adam Gazzaley & Larry Rosen"
+       "a": "Adam Gazzaley & Larry Rosen",
+       "t": "The Distracted Mind"
+      },
+      {
+       "t": "Effortless",
+       "a": "Greg McKeown"
       }
      ]
     }

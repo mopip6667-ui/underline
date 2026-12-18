@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Everybody Lies",
+  "author": "Seth Stephens-Davidowitz",
+  "color": "#6b2a1e",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 649,
+  "source": "hourly",
+  "createdAt": 1797573198329,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Google searches are a digital truth serum.",
+    "meaning": "People shade the truth to pollsters, friends and even themselves, but alone with a search box they type their real worries. Stephens-Davidowitz argues these searches reveal fears and desires that surveys miss.",
+    "apply": "Before trusting a survey or interview this week, find one behavioural source (usage logs, renewals, churn) and check whether it agrees."
+   },
+   {
+    "type": "idea",
+    "text": "People shade survey answers, even anonymous ones.",
+    "meaning": "Social desirability bias pushes answers toward what sounds respectable. The book shows reported voting, giving and other sensitive behaviour drifting well away from what records and searches show people actually do.",
+    "apply": "Treat any self-reported metric in your next deck as an upper bound, and note what hard data would confirm it."
+   },
+   {
+    "type": "idea",
+    "text": "Hidden prejudice showed up in searches, not polls.",
+    "meaning": "Areas with more racially charged Google searches saw Obama do worse in 2008 than a typical Democrat would have, a pattern the polls largely missed. Stated attitudes and private ones can differ sharply.",
+    "apply": "When a forecast rests on what people say they'll do, ask what private, unfiltered signal could test it."
+   },
+   {
+    "type": "idea",
+    "text": "Big data's power is new kinds of data, not size.",
+    "meaning": "He names four powers: new types of data, honest data, the ability to zoom in on small groups, and cheap causal experiments. Sheer volume, by itself, is overrated.",
+    "apply": "For your current analysis, ask which new data type (text, location, clicks, filings) could answer the question better than more rows."
+   },
+   {
+    "type": "idea",
+    "text": "A racehorse's heart beat its pedigree.",
+    "meaning": "Adviser Jeff Seder found pedigree barely predicted racing success, but the size of a horse's left ventricle, measured by ultrasound, did. That data flagged American Pharoah, who went on to win the Triple Crown.",
+    "apply": "Ask what overlooked 'heart size' variable in your field everyone ignores because the conventional signal (brand, pedigree) is easier."
+   },
+   {
+    "type": "idea",
+    "text": "Zoom in: averages hide the stories that matter.",
+    "meaning": "Rich data lets you study a single county or a narrow group. He cites Raj Chetty's work showing a poor child's chance of rising depends heavily on where they grow up, a fact national averages blur.",
+    "apply": "Break one headline number you report (margin, growth, NPS) into segments and look for the one that tells a different story."
+   },
+   {
+    "type": "idea",
+    "text": "Statistical lookalikes beat broad averages.",
+    "meaning": "To predict one case, find its closest doppelgangers and see what happened to them. He describes Nate Silver's baseball system, which projected players by comparing them with similar past players.",
+    "apply": "Value your next company or property by its five truest comparables, and write why each one actually resembles it."
+   },
+   {
+    "type": "idea",
+    "text": "A/B tests turn hunches into answers.",
+    "meaning": "Online firms run thousands of randomised experiments. Obama's 2008 campaign tested versions of its sign-up page, and the winner, which staff had not expected, lifted sign-ups substantially.",
+    "apply": "Pick one recurring decision, such as an email subject line, and run a simple split test instead of debating it."
+   },
+   {
+    "type": "idea",
+    "text": "Natural experiments reveal causes for free.",
+    "meaning": "When chance splits people into groups, compare them. Students just above and just below the cutoff for New York's elite Stuyvesant High ended up with similar outcomes, suggesting the school itself added little.",
+    "apply": "Look for a cutoff or rule change in your data that split similar cases by chance, and compare what happened on each side."
+   },
+   {
+    "type": "idea",
+    "text": "Test enough variables and some will fool you.",
+    "meaning": "The curse of dimensionality: check thousands of correlations and some look predictive by pure chance. He notes early links between specific genes and IQ, and search-based stock signals, that failed to hold up.",
+    "apply": "Before acting on a backtested signal, test it on data you held back, and count how many signals you tried."
+   },
+   {
+    "type": "idea",
+    "text": "Predictive power raises hard ethical questions.",
+    "meaning": "Words in online loan applications turned out to predict default. He warns that judging individuals by patterns in their group's data can be unfair, and urges caution about firms and governments acting on such predictions.",
+    "apply": "Review one model or screen your team uses and ask whether any input could unfairly penalise someone for their group."
+   },
+   {
+    "type": "idea",
+    "text": "Most readers quit books early, and the data shows it.",
+    "meaning": "He closes by noting that e-book data suggests many readers abandon nonfiction partway through, so he keeps his conclusion short. It is a last lesson in trusting behaviour over claims.",
+    "apply": "Put the key point of your next memo in the first paragraph; assume most readers will stop there."
+   }
+  ],
+  "id": "everybody-lies-2026121800"
+ }
+]
