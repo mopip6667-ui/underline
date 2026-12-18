@@ -1874,5 +1874,90 @@
     "apply": "Count your own commitments. Drop or delegate one where you hold authority but can't give real attention."
    }
   ]
+ },
+ {
+  "title": "Spillover",
+  "author": "David Quammen",
+  "color": "#2d3a1a",
+  "library": "science",
+  "shelf": "life",
+  "order": 647,
+  "source": "hourly",
+  "createdAt": 1797565970623,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most new human diseases jump to us from animals.",
+    "meaning": "Quammen's starting point is zoonosis: infections that live in animals and spill over into people. Around 60 percent of human infectious diseases are zoonotic, including most of the frightening new ones, so understanding animals and ecology is central to public health.",
+    "apply": "When you assess any risk this week, ask where it lives when it isn't hurting you. Map the hidden reservoir, not just the visible outbreak."
+   },
+   {
+    "type": "idea",
+    "text": "Hendra: a horse trainer's death led back to fruit bats.",
+    "meaning": "In 1994 a virus killed horses and their trainer near Brisbane. Investigators eventually traced it to flying foxes, which carry it without falling ill. The case shows how a mystery outbreak is solved by finding the animal that quietly hosts the pathogen.",
+    "apply": "Pick one recurring problem at work and trace it to its source system, not the place where it shows up."
+   },
+   {
+    "type": "idea",
+    "text": "Every spillover pathogen hides in a reservoir host.",
+    "meaning": "A reservoir is the species a pathogen lives in long term, usually without causing much harm. Finding the reservoir is hard detective work but essential: you can't predict or prevent spillover if you don't know where the virus waits between outbreaks.",
+    "apply": "Identify the 'reservoir' of a chronic issue in your portfolio or team: the quiet source that keeps re-seeding the problem."
+   },
+   {
+    "type": "idea",
+    "text": "Ebola is feared, yet its natural home is still uncertain.",
+    "meaning": "Quammen follows Ebola outbreaks in Central Africa, including ones that killed gorillas and villagers in Gabon. Despite decades of searching, scientists had not confirmed its reservoir; bats are the leading suspect. Deep uncertainty can sit behind even famous threats.",
+    "apply": "Write down one 'known' risk you track and list what you truly don't know about it. Size your confidence honestly."
+   },
+   {
+    "type": "idea",
+    "text": "Malaria crossed from monkeys to people in Borneo.",
+    "meaning": "Researchers in Malaysian Borneo found that many cases diagnosed as an ordinary malaria were actually Plasmodium knowlesi, a parasite of macaques. Misdiagnosis had hidden a spillover in plain sight for years.",
+    "apply": "Re-check one category you label by habit. Look for cases that were filed under a familiar name but behave differently."
+   },
+   {
+    "type": "idea",
+    "text": "SARS showed how markets and travel amplify a jump.",
+    "meaning": "SARS emerged in southern China in 2002–03, linked to civets sold in wildlife markets, with bats as the deeper reservoir. A single infected traveller in a Hong Kong hotel seeded outbreaks abroad. Close animal contact plus air travel turns local spillover global.",
+    "apply": "For one exposure you hold, ask how fast a local shock could spread through your network of suppliers or counterparties."
+   },
+   {
+    "type": "idea",
+    "text": "Disrupting ecosystems pushes viruses toward us.",
+    "meaning": "Logging, roads, mining and bushmeat hunting bring people into contact with wild animals and their microbes. Quammen argues spillovers are rising not by bad luck but because human activity keeps breaching the habitats where these pathogens used to stay.",
+    "apply": "When modelling a project, list the second-order effects of 'breaking into' a new market or region, not just the direct returns."
+   },
+   {
+    "type": "idea",
+    "text": "Lyme disease is an ecology problem, not just a tick problem.",
+    "meaning": "Drawing on ecologists like Richard Ostfeld, Quammen shows that Lyme risk depends on forest fragments, mice, acorn crops and the diversity of hosts. Simpler, fragmented ecosystems can raise infection risk because the best carriers thrive.",
+    "apply": "Before blaming one cause for a result, sketch the whole system around it: inputs, cycles and the players that buffer or amplify it."
+   },
+   {
+    "type": "idea",
+    "text": "HIV began with a chimp virus in southeastern Cameroon.",
+    "meaning": "Genetic work traced the pandemic strain of HIV-1 to chimpanzees in southeastern Cameroon. Researchers date the jump to around the early 1900s, likely through hunting and butchering, after which the virus moved down rivers to colonial Léopoldville, now Kinshasa.",
+    "apply": "Look for a slow-burning trend you dismissed because it was small. Ask what would happen if it compounds quietly for years."
+   },
+   {
+    "type": "idea",
+    "text": "The worst pandemics spread before symptoms appear.",
+    "meaning": "Quammen stresses that what makes a virus dangerous is transmissibility, especially spread before people feel sick. SARS was containable partly because patients became infectious after symptoms; a virus that spreads silently is far harder to stop.",
+    "apply": "Find a risk in your work that would show up only after the damage is done, and add an early indicator to watch."
+   },
+   {
+    "type": "idea",
+    "text": "Humans are an outbreak population, like insects before a crash.",
+    "meaning": "Near the end, Quammen compares humanity to forest insects whose booming numbers are cut down by viruses. Our vast, dense, connected population is exactly what a well-adapted pathogen exploits. Scale and connection are strengths that also create fragility.",
+    "apply": "Review one area where growth has made you more concentrated or connected. Decide on one buffer against a sudden shock."
+   },
+   {
+    "type": "idea",
+    "text": "Prepare by watching animals, not just hospitals.",
+    "meaning": "Quammen's practical lesson is that the next big outbreak will likely come from a known pattern: an animal virus, human disruption and rapid travel. Surveillance in wildlife and at the human–animal edge gives warning before cases fill hospitals.",
+    "apply": "Set up one leading indicator for your sector or role, so you see trouble upstream instead of reacting to the headline."
+   }
+  ],
+  "id": "spillover-2026121722"
  }
 ]
