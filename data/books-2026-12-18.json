@@ -684,5 +684,90 @@
     "apply": "Propose a simple shared scorecard for your team's forecasts this quarter and review it together at the end."
    }
   ]
+ },
+ {
+  "id": "effortless-2026121808",
+  "author": "Greg McKeown",
+  "cards": [
+   {
+    "apply": "Pick the task you dread most this week and write down the easiest possible way to get it done. Do that version first.",
+    "meaning": "McKeown's central move is inversion. Instead of assuming important work must be hard, he asks what the easiest path to the same result would be. Hard and important are not the same thing, and treating them as linked wastes energy.",
+    "text": "Ask: what if this could be easy?",
+    "type": "idea"
+   },
+   {
+    "apply": "Attach one routine chore, like expense reports or model updates, to something you enjoy, such as a favourite playlist or a coffee spot.",
+    "meaning": "Tedious but necessary work gets done more reliably when it is joined to something you like: music, company, a game, a better setting. Fun is not the enemy of serious work; it is a way to make it sustainable.",
+    "text": "Pair the essential with the enjoyable.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one grievance that keeps returning to your mind at work, decide what if anything to do about it, then deliberately drop the rest.",
+    "meaning": "Grudges, old frustrations and stale assumptions drain attention long after they stop being useful. McKeown argues that releasing them, including forgiving people, frees energy for the work that matters now.",
+    "text": "Put down the burdens you keep carrying.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule two real breaks into tomorrow's calendar and stop work at a set time, even if you could keep going.",
+    "meaning": "Pushing through fatigue feels virtuous but lowers the quality of thinking and output. McKeown urges doing less than you can on a given day so you can keep going tomorrow, and treating sleep and breaks as fuel.",
+    "text": "Rest is part of the work, not a reward.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next important meeting, take two minutes with no screen to note what the other person most needs from it.",
+    "meaning": "An effortless state depends on clear attention. When the mind is cluttered by worry, we misread people and situations. Pausing to be fully present helps you see the simplest route to a goal.",
+    "text": "Notice what is actually in front of you.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one open project, write a one-line definition of done, such as 'memo sent with three recommendations', and share it.",
+    "meaning": "Many projects drag because no one decided when they are finished. A concrete finish line turns vague effort into a task you can complete and stops endless polishing.",
+    "text": "Define what done looks like before you start.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take your stuck goal and write the single next action that takes under ten minutes. Do it today.",
+    "meaning": "Big goals stall when the next step is fuzzy. McKeown recommends naming the very first concrete, physical action and doing it, which builds momentum far better than more planning.",
+    "text": "Find the first obvious action.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one recurring workflow, like a weekly report, and remove every step no one would miss.",
+    "meaning": "Instead of trimming a complicated process, imagine it with no steps at all, then add back only what is truly needed. Most processes carry steps that exist only out of habit.",
+    "text": "Simplify by starting from zero steps.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write an ugly first draft of a deliverable in one short session, then improve it in a second pass.",
+    "meaning": "Perfectionism makes starting painful. Early drafts are supposed to be rough; their job is to exist so they can be improved. Small, cheap failures teach faster than delayed perfect attempts.",
+    "text": "Give yourself permission to produce rubbish.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a daily range for your key work, such as at least one and at most three focused hours, and stick to it for a week.",
+    "meaning": "Steady pace beats bursts followed by burnout. McKeown suggests a range: never less than a minimum, never more than a maximum, so good days do not borrow from tomorrow's energy.",
+    "text": "Set an upper bound, not just a lower one.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one task you do every week into a template, checklist or automated rule so future you does less.",
+    "meaning": "Effortless results come from leverage: learning core principles, building checklists and automating repeat decisions. One-time effort that keeps producing results beats repeating the same work.",
+    "text": "Do things once that keep paying off.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one recurring fire at work and spend thirty minutes this week on a fix that stops it happening again.",
+    "meaning": "Low trust forces checking, rework and politics; high trust lets work flow. McKeown also urges solving problems before they start, because prevention is usually far cheaper than repair.",
+    "text": "Trust and prevention remove friction.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a2a",
+  "createdAt": 1797601963723,
+  "library": "work",
+  "order": 657,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "Effortless"
  }
 ]
