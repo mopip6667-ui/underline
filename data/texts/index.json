@@ -42,7 +42,8 @@
   "meditations-on-first-philosophy-2026121508": "meditations-on-first-philosophy.json",
   "crito-2026121518": "crito.json",
   "the-federalist-papers-2026121607": "the-federalist-papers.json",
-  "common-sense-2026121710": "common-sense.json"
+  "common-sense-2026121710": "common-sense.json",
+  "protagoras-2026121719": "protagoras.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -92,7 +93,8 @@
   "meditationsonfirstphilosophy": "meditations-on-first-philosophy.json",
   "crito": "crito.json",
   "federalistpapers": "the-federalist-papers.json",
-  "commonsense": "common-sense.json"
+  "commonsense": "common-sense.json",
+  "protagoras": "protagoras.json"
  },
  "meta": {
   "apology.json": {
@@ -328,6 +330,11 @@
   "common-sense.json": {
    "title": "Common Sense",
    "author": "Thomas Paine",
+   "chapters": 6
+  },
+  "protagoras.json": {
+   "title": "Protagoras",
+   "author": "Plato",
    "chapters": 6
   }
  }
