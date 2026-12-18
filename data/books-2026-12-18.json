@@ -168,5 +168,90 @@
     "apply": "Check one company's recent buyback: was it bought below a reasonable estimate of value, or just to offset dilution?"
    }
   ]
+ },
+ {
+  "id": "the-ottoman-centuries-2026121802",
+  "title": "The Ottoman Centuries",
+  "author": "Lord Kinross",
+  "color": "#4a1f2e",
+  "library": "history",
+  "shelf": "islamic-empire",
+  "order": 651,
+  "source": "hourly",
+  "createdAt": 1797580376146,
+  "cards": [
+   {
+    "apply": "List the people outside your team whose goals overlap with yours. Bring one into your project this week instead of competing with them.",
+    "meaning": "Kinross starts with Osman, a minor chief on the Byzantine frontier around 1300. His successors won as much by recruiting Christian lords, Turkish warriors and local officials as by battle, turning a border band into a state.",
+    "text": "A frontier emirate grew by absorbing, not just conquering",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one customer, market or asset that would anchor your business line. Put this week's best hours into winning it.",
+    "meaning": "Orhan's capture of Bursa in 1326 gave the Ottomans a capital, trade revenue and a base for administration. Holding a real economic centre turned raiding into government.",
+    "text": "Capture the right city and the state follows",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whose incentives actually tie them to your success. Align one key person's rewards directly with the outcome you need.",
+    "meaning": "Through the devshirme, Christian boys were taken, converted and trained as the sultan's own soldiers and officials. Owing everything to the ruler, they gave him a disciplined force free of the old noble families.",
+    "text": "The Janissaries: loyalty built by design",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test your plan against one stronger competitor appearing. Write down what you would cut first if it happened.",
+    "meaning": "In 1402 Bayezid I, who had pushed hard in both Europe and Anatolia, was crushed and captured by Timur. A decade of civil war among his sons followed, and the state almost broke apart.",
+    "text": "Overreach at Ankara nearly ended everything",
+    "type": "idea"
+   },
+   {
+    "apply": "When a problem seems blocked head-on, look for your 'ships over the hill' route. Sketch one unconventional path around your current obstacle.",
+    "meaning": "Mehmed II took Constantinople in 1453 using huge cannon, a fleet hauled overland into the Golden Horn and a long siege. The city became Istanbul, the empire's capital for centuries.",
+    "text": "Constantinople fell to new technology and patience",
+    "type": "idea"
+   },
+   {
+    "apply": "Give one team or partner more autonomy on how they hit an agreed result. Set the outcome, then step back from the method.",
+    "meaning": "Under the millet system, Orthodox, Armenian and Jewish communities ran much of their own religious and legal life. This made a vast, diverse empire cheaper to govern and more stable than forced uniformity.",
+    "text": "Tolerance as a governing tool",
+    "type": "idea"
+   },
+   {
+    "apply": "Review where your biggest revenue really comes from. Ask if one move could add a new core market rather than another small one.",
+    "meaning": "Selim I defeated the Mamluks in 1516–17, taking Syria, Egypt and the holy cities of Mecca and Medina. The empire gained huge revenues and became the leading power of the Sunni Muslim world.",
+    "text": "Selim's conquests remade the empire's centre",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair every growth push with a system that holds it together. Write down one process your expansion now needs.",
+    "meaning": "Europeans called him the Magnificent; Ottomans called him Kanuni, the Lawgiver. He won at Mohács in 1526 and besieged Vienna in 1529, while codifying law and administration across the realm.",
+    "text": "Suleiman: magnificence abroad, law at home",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your best results rest on one person or one past win. Name a successor or backup for that dependency.",
+    "meaning": "Kinross shows how, after Suleiman, power drifted to the harem, viziers and Janissaries. Sultans raised in confinement had little experience, and the machine kept running on momentum.",
+    "text": "The peak hides the start of decline",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide in advance your exit point on a risky bet. Write the loss limit at which you stop adding resources.",
+    "meaning": "The second siege of Vienna failed when a relief army led by Poland's Jan Sobieski broke the Ottoman camp. Treaties that followed gave up Hungary, and the empire never again advanced deep into Europe.",
+    "text": "Vienna 1683 marked the turn of the tide",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one old habit or rule your team protects that slows change. Propose retiring it, with a clear replacement.",
+    "meaning": "Selim III's new army was blocked by the Janissaries, who helped topple him. Mahmud II destroyed the corps in 1826, clearing the way for the Tanzimat reforms that began in 1839.",
+    "text": "Reformers fought the institutions they inherited",
+    "type": "idea"
+   },
+   {
+    "apply": "Scan your industry or portfolio for a slow decline nobody is acting on. Write the trigger that would make you move.",
+    "meaning": "Called the 'sick man of Europe', the empire lingered through the nineteenth century as outside powers took its lands. Defeat in the First World War ended it; the sultanate was abolished in 1922.",
+    "text": "Empires end slowly, then suddenly",
+    "type": "idea"
+   }
+  ]
  }
 ]
