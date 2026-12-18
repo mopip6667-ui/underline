@@ -1194,5 +1194,90 @@
     "apply": "Turn one idea you've read recently into a small test this week, and invite a colleague to poke holes in the result."
    }
   ]
+ },
+ {
+  "id": "hackers-2026121814",
+  "author": "Steven Levy",
+  "cards": [
+   {
+    "apply": "Pick one tool you use daily and spend 30 minutes this week tinkering with it purely to see what it can do.",
+    "meaning": "Levy opens in the late 1950s at MIT's Tech Model Railroad Club, whose members wired elaborate relay systems for fun. Their word 'hack' meant a clever, elegant project done for its own sake, and that spirit moved straight onto the first computers they could reach.",
+    "text": "Hacking began as play in an MIT model-railroad club",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the slowest feedback loop in your work, like a weekly report or review, and test whether it can run daily.",
+    "meaning": "IBM mainframes were run by a 'priesthood' who took your punch cards and returned results hours later. The TX-0 and later the PDP-1 let hackers sit at the machine and get instant feedback, which changed how fast they could learn and invent.",
+    "text": "Hands-on access beat waiting in line for a batch mainframe",
+    "type": "idea"
+   },
+   {
+    "apply": "Share one useful template or model you built with your team this week instead of keeping it in your own folder.",
+    "meaning": "This is a tenet of what Levy calls the Hacker Ethic, distilled from how the MIT hackers behaved rather than any written code. Free flow of information let anyone improve a program, which made the whole system better faster.",
+    "text": "All information should be free.",
+    "type": "quote"
+   },
+   {
+    "apply": "List one approval step in your process that adds delay but little protection, and propose dropping or delegating it.",
+    "meaning": "Hackers saw bureaucracies as obstacles to the free exchange of information. Levy shows them picking locks to reach tools and routing around rules that kept people from the machine, valuing open systems over gatekeepers.",
+    "text": "Mistrust Authority—Promote Decentralization.",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next hiring or staffing call, ask for a work sample or past output before looking at titles and schools.",
+    "meaning": "In Levy's account, a teenager who wrote brilliant code earned more respect than a professor without it. Degrees, age and position mattered less than demonstrated work, an early version of the meritocracy tech culture still claims.",
+    "text": "Judge people by their hacking, not their credentials",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one model or memo you wrote and rewrite it to be half as long while saying the same thing.",
+    "meaning": "Hackers prized programs that did a lot with very few instructions, treating tight code like poetry. Levy shows them competing to shave a few instructions off a routine, caring about the craft as much as the result.",
+    "text": "You can create art and beauty on a computer.",
+    "type": "quote"
+   },
+   {
+    "apply": "Notice what colleagues use 'just for fun' at work; ask whether that behaviour hints at a product or process people would value.",
+    "meaning": "In 1962 Steve Russell and fellow hackers built Spacewar! on the PDP-1, two ships dueling around a star. It spread to other machines because the code was shared, and it hinted at the huge future market for interactive software.",
+    "text": "Spacewar! showed computers could be for fun, not just math",
+    "type": "idea"
+   },
+   {
+    "apply": "Join or start one informal group this month where people in your field share what they're building.",
+    "meaning": "Levy's second part moves to California in the mid-1970s, where hobbyists met in Silicon Valley to swap parts and ideas after the Altair 8800 kit appeared. Members like Steve Wozniak built machines and gave away designs freely.",
+    "text": "The Homebrew Computer Club brought hacking to ordinary people",
+    "type": "idea"
+   },
+   {
+    "apply": "When evaluating a startup, ask who on the team is the builder and who is the seller; strong companies usually need both.",
+    "meaning": "Levy portrays Wozniak as a pure hardware hacker who designed elegant boards to show at Homebrew. Steve Jobs saw a business in them, and the tension between sharing and selling ran through the birth of the personal computer industry.",
+    "text": "Wozniak built the Apple I to impress his friends",
+    "type": "idea"
+   },
+   {
+    "apply": "When you analyze a software company, check how it protects revenue from copying: licences, cloud delivery or network effects.",
+    "meaning": "In 1976 Bill Gates wrote an 'Open Letter to Hobbyists' complaining that people copied his Altair BASIC without paying. To many hackers it broke the ethic; to Gates it was the only way to fund good software. Both views shaped the industry.",
+    "text": "Gates' open letter drew the line between sharing and selling",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask yourself which values in your team are slipping as it grows, and name one habit worth protecting on purpose.",
+    "meaning": "The third part follows early-1980s game makers like Sierra On-Line, founded by Ken and Roberta Williams. As money, deadlines and secrecy arrived, young programmers became employees, and the free-sharing culture gave way to business pressures.",
+    "text": "Commercial success slowly diluted the original hacker ethic",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one open-source tool your firm relies on and consider how you could contribute back, even with a bug report.",
+    "meaning": "Levy closes with Stallman, who watched the MIT AI Lab's sharing culture break up as hackers left for companies with proprietary code. He set out to rebuild it with free software, keeping the original ethic alive.",
+    "text": "Richard Stallman: the last of the true hackers",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b3f12",
+  "createdAt": 1797623585096,
+  "library": "finance",
+  "order": 663,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Hackers: Heroes of the Computer Revolution"
  }
 ]
