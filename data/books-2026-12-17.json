@@ -1789,5 +1789,90 @@
     "apply": "Spend two minutes each evening this week noting one thing you moved forward and one you let slip."
    }
   ]
+ },
+ {
+  "id": "other-peoples-money-2026121721",
+  "title": "Other People's Money",
+  "author": "Louis D. Brandeis",
+  "color": "#1c3a3a",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 646,
+  "source": "hourly",
+  "createdAt": 1797562522332,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The real power sits with the investment bankers",
+    "meaning": "Brandeis argues that a few investment banking houses, not the railroads or factories, dominated American business in 1914. Their grip came from combining underwriting with control of corporations, insurers and commercial banks under one roof.",
+    "apply": "Pick one company you follow and map who underwrites its debt, sits on its board and holds its deposits. Note any name that shows up twice."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers rule by using other people's money",
+    "meaning": "The oligarchy's strength came less from its own capital than from deposits and insurance reserves it controlled. Savers' money was steered into deals that paid the bankers fees, often without savers knowing.",
+    "apply": "Check where your firm's or family's idle cash is held and who decides how it is lent or invested. Ask for that in writing."
+   },
+   {
+    "type": "quote",
+    "text": "The practice of interlocking directorates is the root of many evils.",
+    "meaning": "The Pujo Committee found Morgan partners and allies held 341 directorships in 112 corporations. Brandeis says shared directors let one group sit on both sides of every deal, so competition and honest bargaining quietly disappear.",
+    "apply": "On your next deal or vendor review, list each director or adviser with ties to both sides. Flag them before terms are set."
+   },
+   {
+    "type": "idea",
+    "text": "The endless chain: every deal pays the same few",
+    "meaning": "Brandeis traces a single bond sale through a Morgan bank, an insurer, U.S. Steel, General Electric and back to Morgan's firm. Each link was a controlled company, so fees and favors circled within one group.",
+    "apply": "Follow one transaction in your work end to end and count how many hands take a fee. Ask which links truly add value."
+   },
+   {
+    "type": "idea",
+    "text": "No man can serve two masters",
+    "meaning": "A director is a trustee for the company. When he also profits from the contracts it signs, his judgment is bought. Brandeis wants common directors at competing firms and self-interested contracts banned outright, not just disclosed.",
+    "apply": "If you sit on any board or committee, write down every interest you hold in its counterparties. Recuse yourself where one exists."
+   },
+   {
+    "type": "quote",
+    "text": "Sunlight is said to be the best of disinfectants; electric light the most efficient policeman.",
+    "meaning": "Brandeis's most famous line opens his chapter on publicity. Forcing disclosure of fees and syndicate members, he argues, would curb abuses better than endless regulation, because bankers would not dare charge what they must print.",
+    "apply": "Before approving any offering or fund, find the total fees in dollars, not percent. If you can't find them easily, treat that as a warning."
+   },
+   {
+    "type": "idea",
+    "text": "Print the commission in large type on every offering",
+    "meaning": "His concrete remedy: every securities offering should state, in plain view, what the bankers earned and who was in the syndicate. Investors could not waive this, since the protection was public as well as private.",
+    "apply": "When you pitch or present an investment this week, put fees and conflicts on the first page, not in an appendix."
+   },
+   {
+    "type": "quote",
+    "text": "Bankers carry the bonds with other people’s money, not with their own.",
+    "meaning": "For state and city bonds, Brandeis shows bankers often took a toll for little risk. Cities like Baltimore and Philadelphia sold bonds straight to small investors and did fine without the middleman.",
+    "apply": "Look at one recurring cost in your work paid to an intermediary. Price out going direct and compare."
+   },
+   {
+    "type": "idea",
+    "text": "Great industries were built without the great bankers",
+    "meaning": "The telephone, harvester, steel and other industries began with inventors and local backers. The big houses arrived later to combine and refinance them, collecting huge fees such as Morgan's $3 million for the harvester merger.",
+    "apply": "When screening a stock, ask whether its value came from building something or from a merger. Weigh the deal fees against real gains."
+   },
+   {
+    "type": "quote",
+    "text": "the mistaken belief that efficiency grows with size.",
+    "meaning": "In the chapter A Curse of Bigness, Brandeis attacks size reached by combination, not natural growth. He shows railroad deals that shifted hundreds of millions in securities among owners while adding nothing to service.",
+    "apply": "For any acquisition you analyse, list the specific synergies and who captures them. Treat 'scale' alone as an unproven claim."
+   },
+   {
+    "type": "idea",
+    "text": "The New Haven railroad: a monument to banker management",
+    "meaning": "Under Morgan's influence the New Haven's capital rose from $25 million in 1892 to about $426 million in 1913 while its mileage stayed near 2,000. Over $200 million went buying 121 other companies, and the road stumbled.",
+    "apply": "Compare a company's growth in debt and share count to growth in real output. When capital far outpaces the business, dig in."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers lack the time to run what they control",
+    "meaning": "Morgan, George Baker and Rockefeller each sat on dozens of boards at once. Brandeis says no one can oversee so many businesses well. Cooperatives in England and Germany showed ownership could stay close to members.",
+    "apply": "Count your own commitments. Drop or delegate one where you hold authority but can't give real attention."
+   }
+  ]
  }
 ]
