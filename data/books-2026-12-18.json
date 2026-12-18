@@ -1534,5 +1534,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "A Short History of Nearly Everything"
+ },
+ {
+  "id": "the-templars-2026121818",
+  "title": "The Templars",
+  "author": "Dan Jones",
+  "color": "#123d3a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 667,
+  "source": "hourly",
+  "createdAt": 1797637979076,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Nine knights, one road, and a mission to guard pilgrims",
+    "meaning": "Around 1120, Hugh de Payns and a handful of companions pledged to protect Christian pilgrims on the dangerous roads to Jerusalem. Jones shows how a tiny, improvised band grew into one of the richest institutions of medieval Europe.",
+    "apply": "Name one small, unglamorous problem your team keeps tolerating. Volunteer to own it this week; big franchises often start that way."
+   },
+   {
+    "type": "idea",
+    "text": "The name came from their headquarters on the Temple Mount",
+    "meaning": "King Baldwin II of Jerusalem gave the knights quarters in the Al-Aqsa mosque, which crusaders called the Temple of Solomon. The address became the brand: the Poor Fellow-Soldiers of Christ and the Temple of Solomon.",
+    "apply": "Ask what your team's name or title signals to outsiders. If it undersells the work, propose a sharper one at your next meeting."
+   },
+   {
+    "type": "idea",
+    "text": "A new kind of man: half monk, half soldier",
+    "meaning": "The Council of Troyes in 1129 gave the order a Rule, and Bernard of Clairvaux championed it. Templars took vows of poverty, chastity and obedience yet carried swords, a combination that many contemporaries found startling.",
+    "apply": "Write down the two roles you blend at work, like analyst and salesperson. Decide which habits from each make you stronger."
+   },
+   {
+    "type": "idea",
+    "text": "Answerable only to the pope",
+    "meaning": "In 1139 the papal bull Omne Datum Optimum freed the Templars from the authority of local bishops and let them keep the spoils of war. That independence powered their growth, and it also bred envy and suspicion.",
+    "apply": "List who your projects truly answer to. Where autonomy is high, add one voluntary check-in so freedom doesn't turn into distrust."
+   },
+   {
+    "type": "idea",
+    "text": "Donations built a network of farms across Europe",
+    "meaning": "Nobles gave land, mills and churches to earn spiritual credit. The Templars ran these as preceptories that produced cash, horses and recruits for the East, a supply chain that stretched from England and Iberia to Syria.",
+    "apply": "Map where your unit's resources really come from. Identify the single feeder you'd miss most and check on it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Pilgrims could deposit money in Paris and draw it in Jerusalem",
+    "meaning": "Because their houses spanned Christendom, the Templars could hold deposits and issue letters of credit, so travellers need not carry coin. Jones presents this as one of the early international banking systems of medieval Europe.",
+    "apply": "When judging a business, ask what its network lets it do that a single location can't. Note that edge in your next memo."
+   },
+   {
+    "type": "idea",
+    "text": "Kings handed them the keys to the treasury",
+    "meaning": "The Paris Temple held royal funds and the Templars handled finances for French kings, while also lending to monarchs and nobles. Trust earned in war turned into deep financial influence, and dangerous exposure to powerful debtors.",
+    "apply": "Review your biggest client or counterparty. If one relationship dominates your revenue or funding, sketch a plan to diversify it."
+   },
+   {
+    "type": "idea",
+    "text": "Disciplined cavalry charges won battles like Montgisard",
+    "meaning": "In 1177 a small force including Templars helped defeat Saladin's much larger army at Montgisard. Their famous discipline, keeping formation and obeying the banner, made them some of the most feared troops in the crusader states.",
+    "apply": "Pick one team routine, like a weekly review, and run it with real discipline for a month. Consistency beats brilliance under pressure."
+   },
+   {
+    "type": "idea",
+    "text": "Hattin showed the cost of a reckless decision",
+    "meaning": "In 1187 the crusader army marched across waterless ground and was destroyed by Saladin at Hattin. Captured Templars and Hospitallers were executed, and Jerusalem fell months later, a blow the order never fully recovered from.",
+    "apply": "Before a big commitment, ask what happens if your supply of cash, time or people runs dry midway. Plan for that case first."
+   },
+   {
+    "type": "idea",
+    "text": "Rivalry with the Hospitallers weakened both orders",
+    "meaning": "The Templars and the Knights Hospitaller often competed for land, influence and the ear of kings rather than coordinating. Jones shows how that rivalry hurt the crusader states as they lost ground and finally Acre in 1291.",
+    "apply": "Find a peer team you compete with internally. Propose one shared goal this week where cooperation clearly beats rivalry."
+   },
+   {
+    "type": "idea",
+    "text": "Friday the 13th, 1307: a king turns on his creditors",
+    "meaning": "Philip IV of France, deep in debt and having already squeezed Jews and Lombard bankers, ordered mass arrests of Templars. They were charged with heresy and idolatry, and many confessed under torture to crimes historians widely doubt.",
+    "apply": "In any credit analysis, ask what a powerful borrower could do to avoid repaying. Counterparty power is a real risk; price it."
+   },
+   {
+    "type": "idea",
+    "text": "Losing their purpose left them defenceless",
+    "meaning": "Pope Clement V dissolved the order in 1312 and gave most of its assets to the Hospitallers; Jacques de Molay was burned in 1314. With the Holy Land gone, the Templars had wealth but no mission anyone would fight to protect.",
+    "apply": "Write one sentence on why your role matters now, not five years ago. If it's hard to write, start reshaping your work around it."
+   }
+  ]
  }
 ]
