@@ -338,5 +338,96 @@
     "apply": "When backing a winning technology, separate the technology from the company. Which firm actually captures the value?"
    }
   ]
+ },
+ {
+  "id": "the-advantage-2026121804",
+  "title": "The Advantage",
+  "author": "Patrick Lencioni",
+  "color": "#4a2c1a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 653,
+  "source": "hourly",
+  "createdAt": 1797587565975,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Organizational health beats being smart",
+    "meaning": "Lencioni splits success into two halves: being smart (strategy, finance, marketing, technology) and being healthy (minimal politics and confusion, high morale and productivity). Most leaders obsess over the first, yet health is the bigger, cheaper and more neglected advantage.",
+    "apply": "List your team's last five problems. Mark each as a 'smart' gap or a 'health' gap such as politics or confusion, and see which dominates."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders ignore health because it feels soft",
+    "meaning": "He argues executives skip health not because it lacks value, but because it seems unmeasurable, slow and uncomfortable. Analysis feels safer than confronting behaviour, so the most powerful lever sits unused in plain sight.",
+    "apply": "Name one people issue on your team you've been treating as 'soft'. Put it on the agenda of your next team meeting as a real business item."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline one: build a cohesive leadership team",
+    "meaning": "Health starts at the top. If the small group running an organisation isn't cohesive, its dysfunction cascades down as silos and mixed messages. The leadership team must behave as one team, not a collection of department heads.",
+    "apply": "Ask yourself which team is your 'first team': your peers or your own reports. Spend more time this week aligning with peers."
+   },
+   {
+    "type": "idea",
+    "text": "Trust means being vulnerable, not predictable",
+    "meaning": "The base of a cohesive team is vulnerability-based trust: members comfortably admit mistakes, weaknesses and the need for help. Without it, people protect themselves and energy goes into politics instead of results.",
+    "apply": "In your next team meeting, openly admit one mistake you made recently and what you learned. Model the behaviour first."
+   },
+   {
+    "type": "idea",
+    "text": "Fear of conflict produces artificial harmony",
+    "meaning": "Teams that trust each other can argue productively about ideas. Teams that avoid conflict get polite meetings, then hallway complaints and weak decisions. Lencioni treats healthy debate as a duty, not a breakdown of manners.",
+    "apply": "When a decision feels too easy, ask the room: 'What's the strongest argument against this?' Wait until someone answers."
+   },
+   {
+    "type": "idea",
+    "text": "Without debate, there is no real commitment",
+    "meaning": "People rarely need their way, but they need to be heard. When views get aired, members can commit to a decision even if they disagreed. Skipping conflict yields fake buy-in that quietly unravels later.",
+    "apply": "End your next decision meeting by asking each person aloud whether they can commit, even if they argued otherwise."
+   },
+   {
+    "type": "idea",
+    "text": "Peers must hold each other accountable",
+    "meaning": "On healthy teams, accountability isn't only the boss's job. Peers call out behaviours that hurt the team, because they're committed to the same clear decisions. Avoiding these talks lets standards slide.",
+    "apply": "Pick one peer whose recent behaviour undercut a team agreement. Raise it with them directly and kindly this week."
+   },
+   {
+    "type": "idea",
+    "text": "Collective results beat individual scorekeeping",
+    "meaning": "The final dysfunction is caring more about status, ego or one's own department than the team's shared results. Cohesive leaders keep their eyes on common goals and sacrifice their area's resources when the whole needs it.",
+    "apply": "Ask whether your department's goals help or compete with the company's top priority. Offer to give up one resource if needed."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline two: create clarity with six questions",
+    "meaning": "Leaders must agree on answers to six questions: Why do we exist? How do we behave? What do we do? How will we succeed? What is most important, right now? Who must do what? Clarity removes most confusion that breeds politics.",
+    "apply": "Write your own one-line answer to each of the six questions for your team, then compare with a colleague's answers."
+   },
+   {
+    "type": "idea",
+    "text": "Pick one thematic goal for right now",
+    "meaning": "Lencioni calls the answer to 'what is most important, right now' the thematic goal: a single, temporary, qualitative rallying cry, set over months, that everyone on the leadership team owns. Too many priorities equal none.",
+    "apply": "Name the one thing your team must accomplish in the next three to six months. Test whether others would name the same thing."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline three: overcommunicate clarity",
+    "meaning": "Once leaders agree, they must repeat the message far more than feels necessary. Employees only believe it after hearing it many times from several leaders. Lencioni urges cascading communication right after every leadership meeting.",
+    "apply": "After your next key meeting, agree with attendees on what to tell staff, and each tell your teams within 24 hours."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline four: reinforce clarity through systems",
+    "meaning": "Clarity must be built into hiring, onboarding, performance management, rewards and firing. Keep these 'human systems' simple and tied to the six answers, so the culture runs on more than speeches.",
+    "apply": "Check one hiring question or review form against your team's values. Rewrite one item so it reflects them directly."
+   },
+   {
+    "type": "idea",
+    "text": "Meetings are where health lives or dies",
+    "meaning": "Lencioni argues that meetings are the center of organizational health. He recommends separating short tactical meetings from longer strategic ones, so urgent issues don't crowd out big decisions and passionate debate happens where it belongs.",
+    "apply": "Split one mixed meeting into a short tactical check-in and a separate session for one strategic topic."
+   }
+  ]
  }
 ]
