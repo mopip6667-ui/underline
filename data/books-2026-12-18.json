@@ -939,5 +939,90 @@
    }
   ],
   "id": "islam-and-science-2026121810"
+ },
+ {
+  "author": "Vinayak K. Prasad & Adam S. Cifu",
+  "cards": [
+   {
+    "apply": "List one standard practice in your field adopted without a proper test, and ask what evidence would prove it wrong.",
+    "meaning": "Prasad and Cifu define reversal as an established treatment that a better study later shows is no better, or worse, than what it replaced. It differs from progress, where a good therapy is simply beaten by a better one.",
+    "text": "Reversal: a standard practice later proven not to work.",
+    "type": "idea"
+   },
+   {
+    "apply": "Assume a big share of your team's 'best practices' are unproven. Pick one and look for the evidence behind it.",
+    "meaning": "In a review of a decade of New England Journal of Medicine papers, the authors found that 146 of 363 studies testing an established practice reversed it. Reversal is common, not a rare embarrassment.",
+    "text": "About 40% of tested standard practices failed their test.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a fix 'obviously' works because it unblocks something, ask for outcome data, not just the mechanism.",
+    "meaning": "Stenting stable coronary blockages made intuitive sense and became routine, yet the COURAGE trial found it did not reduce deaths or heart attacks versus good medication. Only some symptom relief remained.",
+    "text": "Stents for stable heart disease didn't prevent heart attacks or deaths.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before crediting a change for a result, ask what a 'do-nothing' comparison group would have shown.",
+    "meaning": "Arthroscopic knee surgery for osteoarthritis and vertebroplasty for spinal fractures did no better than fake procedures in placebo-controlled trials. Patients felt better, but so did those who got the sham.",
+    "text": "Sham-surgery trials exposed popular knee and spine operations.",
+    "type": "idea"
+   },
+   {
+    "apply": "Label your most confident causal story this week as a hypothesis and name the test that would confirm it.",
+    "meaning": "Many reversed practices rested on sound-seeming mechanisms from lab or physiology studies. The body is complex enough that a logical mechanism can still fail to help real patients.",
+    "text": "Biological plausibility is a hypothesis, not proof.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your KPI is the goal itself or a proxy. If a proxy, confirm it still tracks the real outcome.",
+    "meaning": "Drugs often win approval by moving markers like blood sugar or cholesterol. Yet some lowered the number without cutting deaths or strokes, and a few raised harm. Intensive glucose control in the ACCORD trial was one such case.",
+    "text": "Improving a surrogate number doesn't mean improving lives.",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat correlation-based findings in your data as leads. Design a small controlled test before scaling the decision.",
+    "meaning": "Observational studies suggested hormone replacement protected women's hearts, and it was widely prescribed. The Women's Health Initiative trial found no heart benefit and some added risks, overturning years of practice.",
+    "text": "Hormone therapy was reversed after a massive randomized trial.",
+    "type": "idea"
+   },
+   {
+    "apply": "Estimate what one unproven process in your organization costs per year. That number makes the case for testing it.",
+    "meaning": "Each reversed practice means years of people exposed to risk and cost for no benefit. When reversals surface, patients also start doubting the advice that does work.",
+    "text": "Reversal harms patients, wastes money and erodes trust.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a review date for a past decision of yours and commit to changing course if new data contradicts it.",
+    "meaning": "The authors show that reversed treatments often linger for years because of habit, training, payment incentives and the discomfort of admitting past advice was wrong.",
+    "text": "Doctors cling to practices after the evidence turns.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next rollout, run a pilot with a control group first; it's far cheaper than unwinding a full launch.",
+    "meaning": "Their core remedy is to require solid randomized evidence on meaningful outcomes before adoption. Testing later is harder because a practice has become entrenched and trials seem 'unethical'.",
+    "text": "Test new treatments rigorously before they spread, not after.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what your incentives reward: activity or results. Adjust one metric so it rewards proven outcomes.",
+    "meaning": "Prasad and Cifu argue that payment for procedures, industry funding and approval on weak endpoints all push untested care. Reforming them, plus teaching doctors to read trials critically, reduces reversal.",
+    "text": "Fix incentives so evidence, not volume, drives care.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big purchase or vendor decision, ask the seller for outcome evidence from customers like you.",
+    "meaning": "The book urges patients to ask whether a treatment improves real outcomes in good trials, and what happens if they wait. Healthy skepticism protects against reversals in progress.",
+    "text": "Ask: what evidence shows this helps people like me?",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a3a4d",
+  "createdAt": 1797612774119,
+  "library": "finance",
+  "order": 660,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Ending Medical Reversal",
+  "id": "ending-medical-reversal-2026121811"
  }
 ]
