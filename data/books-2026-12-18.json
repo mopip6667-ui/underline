@@ -1364,5 +1364,90 @@
    }
   ],
   "id": "hit-makers-2026121815"
+ },
+ {
+  "id": "the-rommel-papers-2026121816",
+  "title": "The Rommel Papers",
+  "author": "Erwin Rommel, ed. B. H. Liddell Hart",
+  "color": "#1f3a4a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 665,
+  "source": "hourly",
+  "createdAt": 1797630790449,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A general's own notes, assembled after his death",
+    "meaning": "Rommel kept notes and letters intending to write a book on the war. After his forced suicide in 1944, Liddell Hart edited them with his family and his staff officer Fritz Bayerlein, publishing them in 1953.",
+    "apply": "Keep a short decision journal this week: what you chose, why, and what you expected. Your future self is the best reviewer you have."
+   },
+   {
+    "type": "idea",
+    "text": "In 1940, speed itself became the weapon",
+    "meaning": "Leading the 7th Panzer Division through France, Rommel moved so fast that his own high command often lost track of him, earning the 'Ghost Division' nickname. Reaching a position before the enemy expected meant it was often taken with little fighting.",
+    "apply": "Pick one deal or project where a competitor is moving slowly. Ask what you could ship or decide in days rather than weeks."
+   },
+   {
+    "type": "idea",
+    "text": "Lead from the front, where you can actually see",
+    "meaning": "Rommel insisted a commander must go forward to read the battle himself, not rely on stale reports at headquarters. It let him seize fleeting chances, though it also left his staff struggling to reach him.",
+    "apply": "Spend an hour this week where the work happens: a site visit, a customer call, or a sit-in with the team doing the job."
+   },
+   {
+    "type": "idea",
+    "text": "The desert was war at sea, fought on sand",
+    "meaning": "Rommel saw open desert as the purest form of mobile warfare: few obstacles, open flanks, and constant movement, much like ships manoeuvring. Positions mattered less than the destruction of the enemy's forces and supply.",
+    "apply": "In an open market with no moats, focus less on defending a position and more on staying mobile and well supplied."
+   },
+   {
+    "type": "idea",
+    "text": "Concentrate your strength; split the enemy's",
+    "meaning": "Among his rules of desert warfare, Rommel argued for keeping one's own forces together while trying to divide the opponent's, so each piece could be beaten in turn. Dispersed strength gets defeated one piece at a time.",
+    "apply": "List your team's current priorities. Cut or pause the bottom third so the remaining ones get real force."
+   },
+   {
+    "type": "idea",
+    "text": "Supply decides the battle before it starts",
+    "meaning": "Rommel's notes return again and again to fuel, ammunition and transport. Without enough supplies, he wrote, bravery alone could not win, and many of his setbacks traced back to convoys sunk in the Mediterranean.",
+    "apply": "Before committing to a plan, check its 'supply line': cash runway, staffing and data. Fix the weakest one first."
+   },
+   {
+    "type": "idea",
+    "text": "Cut the enemy's lifeline instead of hitting his strength",
+    "meaning": "Rommel believed striking an opponent's lines of communication could paralyse him more surely than attacking his main force head-on. An army without supplies is beaten without a decisive battle.",
+    "apply": "When analysing a competitor, map what they depend on most: a key supplier, channel or customer. That is where pressure works."
+   },
+   {
+    "type": "idea",
+    "text": "Information is only useful if it arrives fast",
+    "meaning": "He stressed that reconnaissance reports must reach the commander immediately, and that he should act on them at once. A perfect picture that arrives late is worth less than a rough one that arrives in time.",
+    "apply": "Shorten one reporting loop this week: ask for a quick daily note instead of a polished weekly summary."
+   },
+   {
+    "type": "idea",
+    "text": "Air superiority overturned everything he knew",
+    "meaning": "After El Alamein, Rommel concluded that an army facing an enemy who controlled the skies could barely move or be supplied, however skilled its troops. Brilliant tactics could not overcome that structural disadvantage.",
+    "apply": "Ask what the 'air power' is in your industry: a structural edge like scale or cost of capital that tactics cannot beat."
+   },
+   {
+    "type": "idea",
+    "text": "He defied a 'victory or death' order at Alamein",
+    "meaning": "In November 1942 Hitler ordered him to hold at all costs. Rommel saw it meant destroying his army for nothing and, after first complying, began withdrawing, a clash that soured his trust in the leadership.",
+    "apply": "If an instruction from above clearly destroys value, raise it quickly with evidence rather than following it silently."
+   },
+   {
+    "type": "idea",
+    "text": "In Normandy, he wanted to stop the enemy on the beaches",
+    "meaning": "Expecting Allied air power to prevent reserves from moving, Rommel argued the invasion had to be defeated at the shoreline within the first day. Other commanders preferred holding tanks back, and the compromise satisfied no one.",
+    "apply": "When a plan blends two rival strategies, ask whether the compromise keeps the strengths of either or only their weaknesses."
+   },
+   {
+    "type": "idea",
+    "text": "Read the papers as a skilled commander's case for himself",
+    "meaning": "The book is a vivid account of mobile warfare, but it is Rommel's own view, written partly to explain his defeats. Historians note he often outran his supplies, and that his skill served a criminal regime.",
+    "apply": "When reading any memoir or management case study, note where the author benefits from the story they are telling."
+   }
+  ]
  }
 ]
