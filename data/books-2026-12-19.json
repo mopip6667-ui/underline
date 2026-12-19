@@ -1528,5 +1528,90 @@
     "apply": "Rewrite one document you own so a newcomer could learn from it without you. Structure is what makes knowledge last."
    }
   ]
+ },
+ {
+  "id": "the-campaigns-of-napoleon-2026121918",
+  "title": "The Campaigns of Napoleon",
+  "author": "David G. Chandler",
+  "color": "#3d0f1f",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 691,
+  "source": "hourly",
+  "createdAt": 1797724380219,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Napoleon's genius stood on reforms he inherited",
+    "meaning": "Chandler shows that Guibert's ideas on mobility, Bourcet's divided marches and Gribeauval's lighter artillery were already in place before 1796. Napoleon's gift was combining existing tools ruthlessly, not inventing them from scratch.",
+    "apply": "Before building something new, list three tools or ideas already sitting unused in your team. Ask which ones could be combined this week."
+   },
+   {
+    "type": "idea",
+    "text": "The army corps: small armies that can fight alone",
+    "meaning": "Napoleon organised his forces into self-contained corps with their own infantry, cavalry and guns. Each could hold off a much larger enemy for a day until neighbours marched to its aid, which let him spread out to move and concentrate to fight.",
+    "apply": "Structure your next project into self-sufficient workstreams that can make progress without waiting on each other, but agree how they'll converge."
+   },
+   {
+    "type": "idea",
+    "text": "March divided, fight united",
+    "meaning": "Moving on separate roads made the army faster and easier to feed; converging on the day of battle gave it crushing local superiority. Chandler sees this rhythm of dispersal and concentration as the core of the system.",
+    "apply": "Spread your research wide early in the week, then pick one day to concentrate every resource on the single decision that matters."
+   },
+   {
+    "type": "idea",
+    "text": "Get between two enemies and beat them one at a time",
+    "meaning": "The strategy of the central position: facing two allied armies, Napoleon drove into the gap, held one with a small force and struck the other with most of his. He used it in Italy in 1796 and tried it again in the Waterloo campaign of 1815.",
+    "apply": "When two problems hit at once, contain one with minimum effort and throw your full weight at the other. Don't split attention evenly."
+   },
+   {
+    "type": "idea",
+    "text": "Pin them in front, strike their line of supply",
+    "meaning": "The manoeuvre on the rear fixed the enemy with a frontal force while the main army swung round onto its communications. At Ulm in 1805 it trapped an entire Austrian army that was facing the wrong way and forced its surrender.",
+    "apply": "In a competitive analysis, ask where a rival's 'supply line' is: key supplier, channel or funding. That's often the real vulnerability."
+   },
+   {
+    "type": "idea",
+    "text": "Advance in a box so any corps can become the vanguard",
+    "meaning": "In 1806 the corps moved in a loose diamond within a day's march of one another. Whichever unit met the enemy pinned it while the others wheeled in, letting Napoleon move fast even without knowing exactly where the Prussians were.",
+    "apply": "Plan your week so that if one priority suddenly becomes urgent, the others can pause and support it without a full reshuffle."
+   },
+   {
+    "type": "idea",
+    "text": "Speed was his first weapon",
+    "meaning": "French armies carried little baggage and lived largely off the land, letting them outmarch opponents tied to slow supply convoys. Time won early often decided a campaign before the battle began.",
+    "apply": "Pick one approval or hand-off that routinely slows your team and cut it or pre-clear it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Austerlitz: offer a weakness, then punish the grab",
+    "meaning": "In 1805 Napoleon thinned his right and gave up the Pratzen Heights, tempting the allies to attack it. As they stripped their centre, French corps stormed the heights and split their army. Chandler treats it as his masterpiece.",
+    "apply": "In a negotiation, know in advance which point you're willing to concede and what you'll take in return the moment the other side leans in."
+   },
+   {
+    "type": "idea",
+    "text": "Battle as a sequence: fix, wear down, then break",
+    "meaning": "Napoleon's typical battle pinned the enemy, drew in their reserves with attacks across the line, then launched a massed reserve with concentrated artillery at the weakened point. The decisive blow only worked because of the grind before it.",
+    "apply": "Hold back your strongest argument in a pitch until objections have been raised and answered, then make it."
+   },
+   {
+    "type": "idea",
+    "text": "One brain ran everything, and that became the flaw",
+    "meaning": "Napoleon kept command so centralised that his marshals rarely learned independent judgement. When armies grew too large and fronts too many for one man, subordinates faltered, as in 1813 and in the Waterloo campaign.",
+    "apply": "Identify one decision only you currently make and teach someone else to make it, with written principles, this week."
+   },
+   {
+    "type": "idea",
+    "text": "Enemies learn: the system's edge eroded",
+    "meaning": "By 1809–13 Austria and Prussia had adopted corps, reformed their armies and fielded conscript masses, while French troop quality fell. A method that dominated in 1805 was ordinary by 1813.",
+    "apply": "Ask which of your competitive advantages a rival could copy in two years. Start investing in the next one now."
+   },
+   {
+    "type": "idea",
+    "text": "Scale broke the method in Russia",
+    "meaning": "In 1812 a force of over half a million could not live off a poor, vast land, and its supply system failed. Chandler shows that the speed-and-forage model which worked in rich central Europe collapsed beyond its natural limits.",
+    "apply": "Before scaling a strategy that worked small, write down the conditions it relied on and check if they still hold at ten times the size."
+   }
+  ]
  }
 ]
