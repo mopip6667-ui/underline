@@ -1103,5 +1103,90 @@
     "apply": "Write down how your portfolio or budget would cope with oil at half or double today's price, and note one hedge."
    }
   ]
+ },
+ {
+  "id": "the-healing-of-america-2026121913",
+  "title": "The Healing of America",
+  "author": "T. R. Reid",
+  "color": "#5c1f1f",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 686,
+  "source": "hourly",
+  "createdAt": 1797706391810,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every rich democracy but one covers everyone",
+    "meaning": "Reid frames his book around a simple observation: the other wealthy democracies all guarantee health care to every resident, usually at far lower cost. The U.S. spends the most yet leaves millions uninsured, which he treats as a choice, not a law of nature.",
+    "apply": "Pick one cost your team treats as unavoidable and find one peer that pays less for it. Ask what they chose differently."
+   },
+   {
+    "type": "idea",
+    "text": "One bad shoulder, many countries, many answers",
+    "meaning": "Reid uses his own old shoulder injury as a test case, seeking care for it in France, Germany, Japan, Britain, India and elsewhere. Seeing the same problem handled many ways makes the trade-offs between systems concrete instead of abstract.",
+    "apply": "Run one problem through three vendors or methods side by side this week and compare cost, speed and outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Almost every system fits one of four models",
+    "meaning": "Reid sorts the world's systems into four types: the Bismarck model (insurers funded by employers and workers), the Beveridge model (government runs and pays), national health insurance (single public payer, private providers), and plain out-of-pocket payment.",
+    "apply": "Map your own company's benefits or a stock's customers onto these four models to see who really pays."
+   },
+   {
+    "type": "idea",
+    "text": "America runs all four models at once",
+    "meaning": "Veterans get British-style government care, older Americans get Canadian-style Medicare, workers get German-style employer insurance, and the uninsured pay out of pocket like poor countries. Reid argues this patchwork explains much of the system's cost and complexity.",
+    "apply": "When analysing a U.S. health company, note which of the four 'systems' its revenue comes from. Each has different pricing power."
+   },
+   {
+    "type": "idea",
+    "text": "Germany: many insurers, but no profit on basics",
+    "meaning": "Germany's Bismarck system uses many competing nonprofit sickness funds. They must accept everyone and may not profit from basic coverage, so competition centres on service rather than avoiding sick customers.",
+    "apply": "Look at one market you invest in or sell to: does competition reward serving customers or selecting the easy ones?"
+   },
+   {
+    "type": "idea",
+    "text": "Japan sets one price list for everything",
+    "meaning": "Japan pairs heavy use of doctors with low spending by setting a national fee schedule that is renegotiated regularly. Prices, not access, are the lever Japan pulls to control costs.",
+    "apply": "Before cutting volume in a budget, check whether renegotiating unit prices would save more."
+   },
+   {
+    "type": "idea",
+    "text": "Britain pays for outcomes, not just visits",
+    "meaning": "In the NHS, government owns most hospitals and patients pay little at the point of care. Reid highlights reforms that paid family doctors extra for hitting quality targets, like controlling patients' blood pressure.",
+    "apply": "Tie one recurring payment you control to a measurable result rather than to hours or activity."
+   },
+   {
+    "type": "idea",
+    "text": "Canada trades queues for universal cover",
+    "meaning": "Canada's single public payer covers everyone and keeps administrative costs low, but Reid does not hide the long waits for some elective procedures. Every system makes trade-offs; the question is which ones a society accepts.",
+    "apply": "For your next decision, write down the trade-off you're choosing to accept, not just the benefit you want."
+   },
+   {
+    "type": "idea",
+    "text": "Taiwan copied the best ideas and built fast",
+    "meaning": "Taiwan studied systems around the world before launching national health insurance in the mid-1990s. Its smart-card records help keep paperwork and overhead very low compared with the U.S.",
+    "apply": "Before designing a process from scratch, spend an hour studying how two leaders already solved it."
+   },
+   {
+    "type": "idea",
+    "text": "Paperwork is a hidden health care cost",
+    "meaning": "Reid argues that America's many insurers, billing codes and claim fights create enormous administrative overhead. Simpler systems spend far less on billing and more on actual care.",
+    "apply": "Audit one workflow for steps that exist only to bill, approve or chase money. Cut or automate one."
+   },
+   {
+    "type": "idea",
+    "text": "Switzerland shows mandates can work",
+    "meaning": "Swiss reforms in the 1990s required everyone to buy coverage from regulated insurers that cannot profit on basic plans, with subsidies for those who need them. Reid presents it as proof a market-based system can still cover everyone.",
+    "apply": "When debating rules versus markets, look for a hybrid: a firm rule on outcomes with competition on how to get there."
+   },
+   {
+    "type": "idea",
+    "text": "At its core, the choice is moral",
+    "meaning": "Reid concludes that the deciding question isn't technical: it's whether a nation believes everyone should get care. Once that is settled, the other countries show there are many workable ways to deliver it.",
+    "apply": "Name the principle behind one big decision you face, then let it narrow the options before you crunch numbers."
+   }
+  ]
  }
 ]
