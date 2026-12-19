@@ -508,5 +508,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "Decisive"
+ },
+ {
+  "id": "the-lean-startup-2026121906",
+  "title": "The Lean Startup",
+  "author": "Eric Ries",
+  "color": "#5b1a2a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 679,
+  "source": "hourly",
+  "createdAt": 1797681170938,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A startup is defined by uncertainty, not by size or sector",
+    "meaning": "Ries defines a startup as a human institution creating a new product or service under extreme uncertainty. That includes a team inside a giant company. What makes it a startup is that nobody yet knows what customers want.",
+    "apply": "List one project you own where the customer need is still a guess, and treat it as a startup, not a plan to execute."
+   },
+   {
+    "type": "idea",
+    "text": "Entrepreneurship is a kind of management, not a lack of it",
+    "meaning": "Classic management assumes a known plan and forecast. Startups need a different discipline for working when the plan itself is unknown, rather than either chaos or rigid business plans.",
+    "apply": "Replace one fixed milestone date on an uncertain project with a question the team must answer by that date."
+   },
+   {
+    "type": "idea",
+    "text": "Progress is measured in validated learning",
+    "meaning": "At IMVU, Ries's team spent months building features customers didn't want. He argues the real unit of progress is learning proven by real customer behaviour, not code shipped or hours worked.",
+    "apply": "At Friday's review, report what you learned from customers this week, with evidence, instead of what you built."
+   },
+   {
+    "type": "idea",
+    "text": "Build, measure, learn, and shrink the time around the loop",
+    "meaning": "Every product is an experiment: build something, measure how people respond, learn whether to change course. The aim is to minimise the total time through this feedback loop, not to perfect any one step.",
+    "apply": "Pick one idea and design a test you can run and read within five working days."
+   },
+   {
+    "type": "idea",
+    "text": "Name your leap-of-faith assumptions before you build",
+    "meaning": "Every plan rests on a value hypothesis (does it deliver value to customers?) and a growth hypothesis (how will new customers find it?). These riskiest assumptions should be tested first.",
+    "apply": "For your next pitch or investment thesis, write the two assumptions that, if wrong, sink everything."
+   },
+   {
+    "type": "idea",
+    "text": "A minimum viable product exists to learn, not to impress",
+    "meaning": "The MVP is the version that starts the learning loop with the least effort. Dropbox tested demand with a demo video; Zappos's founder photographed shoes in local stores and bought them only when orders came in.",
+    "apply": "Find a way to test demand for one idea this week with a mock-up, landing page or manual service."
+   },
+   {
+    "type": "idea",
+    "text": "Vanity metrics flatter you; actionable metrics teach you",
+    "meaning": "Gross totals like cumulative sign-ups almost always go up and hide whether changes work. Ries prefers cohort analysis and split tests that tie cause to effect and show behaviour per customer group.",
+    "apply": "Swap one cumulative chart in your reporting for a cohort view, such as retention by month of sign-up."
+   },
+   {
+    "type": "idea",
+    "text": "Innovation accounting keeps uncertain work honest",
+    "meaning": "Ries proposes three steps: use an MVP to set a real baseline, tune the product to move it toward the ideal, then decide whether to pivot or persevere. It gives managers a way to hold teams accountable without a forecast.",
+    "apply": "Set a baseline number for your project's key behaviour now, so next month's results have something to beat."
+   },
+   {
+    "type": "idea",
+    "text": "A pivot changes strategy while keeping the vision",
+    "meaning": "A pivot is a structured course correction to test a new fundamental hypothesis. Ries catalogues types, like zooming in on one feature or switching customer segment. Staying too long in the land of the living dead wastes runway.",
+    "apply": "Schedule a recurring pivot-or-persevere meeting, and bring data that could change your mind."
+   },
+   {
+    "type": "idea",
+    "text": "Small batches beat big batches, even stuffing envelopes",
+    "meaning": "Working one item at a time end to end often beats doing each step in bulk, because problems surface after the first unit instead of the last. Ries applies this lean manufacturing lesson to shipping software and products.",
+    "apply": "Break one big deliverable into a small piece you can finish and show a user by Wednesday."
+   },
+   {
+    "type": "idea",
+    "text": "Growth comes from one of three engines",
+    "meaning": "Sustainable growth runs on a sticky engine (keep customers), a viral engine (customers bring customers) or a paid engine (revenue per customer beats acquisition cost). Focus on tuning one at a time.",
+    "apply": "Identify which engine drives the business you work on or invest in, and the one metric that shows it."
+   },
+   {
+    "type": "idea",
+    "text": "Ask why five times, then invest in proportion",
+    "meaning": "Borrowed from Toyota, the Five Whys traces a problem to its human root cause. Ries adds that the fix at each level should be proportional to the damage, so small problems get small investments.",
+    "apply": "After your next mistake or outage, ask why five times and make one small fix at each level you find."
+   }
+  ]
  }
 ]
