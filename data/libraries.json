@@ -19,8 +19,8 @@
        "t": "Quality of Earnings"
       },
       {
-       "a": "Michael Mauboussin & Alfred Rappaport",
-       "t": "Expectations Investing"
+       "t": "100 Baggers",
+       "a": "Christopher Mayer"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Hackers: Heroes of the Computer Revolution",
-       "a": "Steven Levy"
+       "t": "The PayPal Wars",
+       "a": "Eric M. Jackson"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Empires of Light",
-       "a": "Jill Jonnes"
+       "t": "Ford: The Men and the Machine",
+       "a": "Robert Lacey"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Saudi, Inc.",
-       "a": "Ellen R. Wald"
+       "t": "Crude Volatility",
+       "a": "Robert McNally"
       }
      ]
     },
@@ -109,8 +109,8 @@
        "t": "The Big Score"
       },
       {
-       "t": "Value Investing in Real Estate",
-       "a": "Gary W. Eldred"
+       "a": "Gary W. Eldred",
+       "t": "Value Investing in Real Estate"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "F.I.A.S.C.O."
       },
       {
-       "t": "Fault Lines",
-       "a": "Raghuram G. Rajan"
+       "a": "Raghuram G. Rajan",
+       "t": "Fault Lines"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "Hit Makers",
-       "a": "Derek Thompson"
+       "t": "Starbucked",
+       "a": "Taylor Clark"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "t": "Ending Medical Reversal",
-       "a": "Vinayak K. Prasad & Adam S. Cifu"
+       "t": "The Healing of America",
+       "a": "T. R. Reid"
       }
      ]
     },
@@ -207,8 +207,8 @@
        "t": "The Discoverers"
       },
       {
-       "t": "A Short History of Nearly Everything",
-       "a": "Bill Bryson"
+       "t": "The Clockwork Universe",
+       "a": "Edward Dolnick"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Islam's Quantum Question"
       },
       {
-       "t": "Islam and Science: Religious Orthodoxy and the Battle for Rationality",
-       "a": "Pervez Hoodbhoy"
+       "t": "The Canon of Medicine",
+       "a": "Ibn Sina (Avicenna)"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Life on the Edge"
       },
       {
-       "t": "Improbable Destinies",
-       "a": "Jonathan B. Losos"
+       "a": "Jonathan B. Losos",
+       "t": "Improbable Destinies"
       }
      ]
     }
@@ -269,8 +269,9 @@
        "t": "Emperor of Rome"
       },
       {
-       "a": "Anthony Everitt",
-       "t": "Cicero"
+       "t": "The Civil War",
+       "a": "Julius Caesar",
+       "free": true
       }
      ]
     },
@@ -287,8 +288,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Ottoman Centuries",
-       "a": "Lord Kinross"
+       "t": "Caliphate: The History of an Idea",
+       "a": "Hugh Kennedy"
       }
      ]
     },
@@ -305,8 +306,8 @@
        "t": "Nelson: Britannia's God of War"
       },
       {
-       "t": "The Rommel Papers",
-       "a": "Erwin Rommel, ed. B. H. Liddell Hart"
+       "t": "The Campaigns of Napoleon",
+       "a": "David G. Chandler"
       }
      ]
     },
@@ -323,8 +324,8 @@
        "t": "The Mongol Art of War"
       },
       {
-       "t": "The Templars",
-       "a": "Dan Jones"
+       "t": "Children of Ash and Elm",
+       "a": "Neil Price"
       }
      ]
     }
@@ -350,7 +351,7 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Theaetetus",
+       "t": "Euthyphro",
        "a": "Plato",
        "free": true
       }
@@ -369,8 +370,8 @@
        "t": "Epictetus: A Stoic and Socratic Guide to Life"
       },
       {
-       "t": "A Handbook for New Stoics",
-       "a": "Massimo Pigliucci & Gregory Lopez"
+       "a": "Massimo Pigliucci & Gregory Lopez",
+       "t": "A Handbook for New Stoics"
       }
      ]
     },
@@ -384,13 +385,13 @@
        "t": "The Praise of Folly"
       },
       {
-       "a": "Lucretius",
-       "free": true,
-       "t": "On the Nature of Things"
+       "t": "Ethics",
+       "a": "Baruch Spinoza",
+       "free": true
       },
       {
-       "t": "Discourse on the Method",
-       "a": "René Descartes",
+       "t": "An Enquiry Concerning Human Understanding",
+       "a": "David Hume",
        "free": true
       }
      ]
@@ -416,8 +417,8 @@
        "t": "The Hidden Brain"
       },
       {
-       "t": "How We Know What Isn't So",
-       "a": "Thomas Gilovich"
+       "t": "How Emotions Are Made",
+       "a": "Lisa Feldman Barrett"
       }
      ]
     },
@@ -434,8 +435,8 @@
        "t": "Safe Haven"
       },
       {
-       "t": "Expert Political Judgment",
-       "a": "Philip E. Tetlock"
+       "t": "Capital Ideas",
+       "a": "Peter L. Bernstein"
       }
      ]
     },
@@ -452,8 +453,8 @@
        "t": "Mindware"
       },
       {
-       "t": "Decisive",
-       "a": "Chip Heath & Dan Heath"
+       "a": "Chip Heath & Dan Heath",
+       "t": "Decisive"
       }
      ]
     }
@@ -478,8 +479,8 @@
        "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "The Discipline of Market Leaders",
-       "a": "Michael Treacy & Fred Wiersema"
+       "t": "The Lean Startup",
+       "a": "Eric Ries"
       }
      ]
     },
@@ -496,8 +497,8 @@
        "t": "The Great CEO Within"
       },
       {
-       "t": "The Advantage",
-       "a": "Patrick Lencioni"
+       "t": "The Making of a Manager",
+       "a": "Julie Zhuo"
       }
      ]
     }
@@ -522,8 +523,8 @@
        "t": "The Practicing Mind"
       },
       {
-       "t": "Make It Stick",
-       "a": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel"
+       "t": "Do Hard Things",
+       "a": "Steve Magness"
       }
      ]
     },
@@ -540,8 +541,8 @@
        "t": "The Distracted Mind"
       },
       {
-       "t": "Effortless",
-       "a": "Greg McKeown"
+       "t": "The Extended Mind",
+       "a": "Annie Murphy Paul"
       }
      ]
     }
