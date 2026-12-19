@@ -423,5 +423,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "decisive-2026121905",
+  "author": "Chip Heath & Dan Heath",
+  "cards": [
+   {
+    "apply": "Before your next big call this week, jot which of the four villains is most likely to fool you on it.",
+    "meaning": "The Heaths name narrow framing, confirmation bias, short-term emotion and overconfidence as the traps that sink choices. Knowing the enemy lets you design a process that counters each one, instead of hoping to be smarter next time.",
+    "text": "Decisions fail from four villains, not a lack of intelligence.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write W-R-A-P on a sticky note and walk one pending decision through all four steps before you commit.",
+    "meaning": "The book's process maps one step to each villain. Widen your options beats narrow framing; reality-test beats confirmation bias; distance beats short-term emotion; preparing to be wrong beats overconfidence.",
+    "text": "WRAP: Widen, Reality-test, Attain distance, Prepare to be wrong.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one yes/no question on your desk and turn it into at least three distinct options.",
+    "meaning": "Framing a choice as yes/no on one option hides every alternative. The Heaths cite Paul Nutt's research on organisational decisions: few considered more than one option, and whether-or-not choices failed far more often than those weighing several.",
+    "text": "Beware \"whether or not\" decisions.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a current problem, assume you can't pick any option you're considering and list two new ones.",
+    "meaning": "The vanishing options test forces your mind to search for new paths. When the obvious choices are off the table, you discover alternatives that were there all along but crowded out by the default.",
+    "text": "Imagine your current options vanished. What would you do?",
+    "type": "idea"
+   },
+   {
+    "apply": "Before designing a new process, spend 30 minutes finding who inside or outside your firm already does it well.",
+    "meaning": "Good options often exist elsewhere: a competitor, another team, a past project. The Heaths urge looking for 'bright spots' inside your own organisation and analogies from other fields before inventing from scratch.",
+    "text": "Find someone who has already solved your problem.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your favoured investment thesis or plan, write the three strongest facts that would prove it wrong.",
+    "meaning": "Confirmation bias makes us gather facts that flatter the choice we already like. Deliberately asking what would have to be true for the other option to win, or asking disconfirming questions, gives reality a vote.",
+    "text": "Consider the opposite: hunt for evidence you're wrong.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a forecast you're making, look up how comparable projects or companies actually performed.",
+    "meaning": "Your inside view is vivid but biased. Zooming out asks how similar situations usually turn out; zooming in means talking to customers or visiting the site to see texture that reports miss. Use both.",
+    "text": "Zoom out to base rates, zoom in for close-ups.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one big decision into a cheap two-week pilot with a clear success measure.",
+    "meaning": "Rather than predicting, test. Dipping a toe in, through a pilot, a prototype or a trial period, often beats analysis because it produces real data about whether something works.",
+    "text": "Ooch: run a small experiment before betting big.",
+    "type": "idea"
+   },
+   {
+    "apply": "When an emotional call comes up this week, answer the 10/10/10 question in writing before acting.",
+    "meaning": "Suzy Welch's tool asks how you'll feel about a choice in 10 minutes, 10 months and 10 years. Visceral feelings in the moment shrink when you picture the longer horizons, giving you distance.",
+    "text": "Use 10/10/10 to cool short-term emotion.",
+    "type": "idea"
+   },
+   {
+    "apply": "On a stuck project, ask: if I were replaced tomorrow, what would my successor do first?",
+    "meaning": "When Intel was losing in memory chips, Andy Grove asked Gordon Moore what a new CEO would do; the answer, exit memory, became their move. An outsider's view strips away sunk costs and attachment.",
+    "text": "Ask what your successor would do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching your next project, run a 15-minute premortem with the team: 'It's a year later and it failed. Why?'",
+    "meaning": "Overconfidence assumes one outcome. Plan for a range from very bad to very good, and use Gary Klein's premortem: imagine the decision failed and ask why. It surfaces risks people otherwise keep quiet.",
+    "text": "Bookend the future and run a premortem.",
+    "type": "idea"
+   },
+   {
+    "apply": "Attach one tripwire to a current commitment: a date or number that triggers a formal review.",
+    "meaning": "Once decided, we drift on autopilot. Tripwires, such as a deadline, a budget limit or a stop-loss, force a conscious re-decision. Van Halen's 'no brown M&Ms' clause was a tripwire for checking the rest of the contract.",
+    "text": "Set tripwires that snap you out of autopilot.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1d3f",
+  "createdAt": 1797677577235,
+  "library": "psych",
+  "order": 678,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Decisive"
  }
 ]
