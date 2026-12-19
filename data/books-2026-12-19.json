@@ -168,5 +168,90 @@
     "apply": "This week, replace one hour of market news with reading one company's annual letter end to end."
    }
   ]
+ },
+ {
+  "id": "life-on-the-edge-2026121902",
+  "title": "Life on the Edge",
+  "author": "Jim Al-Khalili and Johnjoe McFadden",
+  "color": "#0f3b4f",
+  "library": "science",
+  "shelf": "life",
+  "order": 675,
+  "source": "hourly",
+  "createdAt": 1797666787597,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Life runs partly on quantum rules, not just classical chemistry",
+    "meaning": "Al-Khalili and McFadden argue that some living processes exploit quantum effects like tunnelling, superposition and entanglement. That was long thought impossible in warm, wet, noisy cells, where such delicate states should vanish almost instantly.",
+    "apply": "When a field's 'impossible' assumption blocks an idea, write down the evidence behind it. Some taboos are just untested habits."
+   },
+   {
+    "type": "idea",
+    "text": "Schrödinger asked the question back in 1944",
+    "meaning": "In What Is Life?, physicist Erwin Schrödinger suggested that heredity depends on order at the scale of single molecules, where quantum rules apply. The authors treat his short book as the founding text of quantum biology.",
+    "apply": "Reread one old, foundational text in your field this week. Early thinkers often saw problems that later specialists stopped asking about."
+   },
+   {
+    "type": "idea",
+    "text": "Robins may navigate with a quantum compass in their eyes",
+    "meaning": "Experiments by Wolfgang and Roswitha Wiltschko showed European robins sense the angle of Earth's magnetic field, not its polarity, and need light to do it. The leading explanation is a 'radical pair' reaction in a protein called cryptochrome.",
+    "apply": "Notice when a system works in a way you can't explain. Ask what hidden mechanism would have to exist, then look for it."
+   },
+   {
+    "type": "idea",
+    "text": "Entangled electrons could turn a weak field into a signal",
+    "meaning": "In the radical pair idea, light creates two molecules with linked electron spins. Earth's faint magnetic field nudges how those spins evolve, changing the chemical products, which the bird may perceive as a pattern overlaid on its vision.",
+    "apply": "Look for small, steady signals your team ignores, like churn in one segment. Amplified correctly, a weak signal can guide big decisions."
+   },
+   {
+    "type": "idea",
+    "text": "Enzymes speed reactions by letting particles tunnel through barriers",
+    "meaning": "Enzymes accelerate reactions enormously. The authors describe evidence that some do it partly by letting protons and electrons tunnel through energy barriers instead of climbing over them, something classical physics forbids.",
+    "apply": "Find one process where everyone 'climbs the hill' the slow way. Ask whether a shortcut exists that removes the step entirely."
+   },
+   {
+    "type": "idea",
+    "text": "Photosynthesis may test many paths at once",
+    "meaning": "A 2007 study led by Greg Engel and Graham Fleming found signs of long-lived quantum coherence in a bacterial light-harvesting complex. The proposal is that energy explores several routes to the reaction centre simultaneously, which may help explain its high efficiency.",
+    "apply": "Before committing to one plan, sketch two or three routes in parallel for a day. Cheap exploration early beats expensive rework later."
+   },
+   {
+    "type": "idea",
+    "text": "Noise can help quantum effects, not just destroy them",
+    "meaning": "A surprising theme is that molecular vibrations, normally the enemy of quantum states, may be tuned to keep energy flowing. Life seems to operate on the edge between the quantum and classical worlds, using just enough noise.",
+    "apply": "Don't strip every bit of slack from your schedule or process. A little controlled noise often keeps systems adaptable."
+   },
+   {
+    "type": "idea",
+    "text": "Smell might read molecular vibrations, not only shape",
+    "meaning": "The standard 'lock and key' theory says receptors recognise a molecule's shape. The authors discuss Luca Turin's contested idea that receptors also detect vibrations via electron tunnelling. They present it as unproven but intriguing.",
+    "apply": "When a model explains most cases, list the cases it doesn't. Those exceptions are where the next insight usually hides."
+   },
+   {
+    "type": "idea",
+    "text": "Proton tunnelling may cause some DNA mutations",
+    "meaning": "Following Per-Olov Löwdin, the book explores whether protons in DNA's base pairs can tunnel to the wrong position, briefly changing a letter of the code during copying. If so, quantum effects would feed into evolution itself.",
+    "apply": "Track the tiny, recurring errors in your work, like small data entry slips. Over time they compound into big drift."
+   },
+   {
+    "type": "idea",
+    "text": "Order from order, not order from disorder",
+    "meaning": "The authors echo Schrödinger: life doesn't just build order by averaging billions of random collisions. Key steps are controlled by a few molecules, so their quantum behaviour can matter for the whole organism.",
+    "apply": "Identify the few people or processes that everything else depends on. Invest your attention where small units drive big outcomes."
+   },
+   {
+    "type": "idea",
+    "text": "Quantum minds remain a bold, open speculation",
+    "meaning": "The book ventures into origin of life and consciousness, including McFadden's own electromagnetic field theory of mind. The authors flag these chapters as far more speculative than the robin and enzyme evidence.",
+    "apply": "When you present ideas, label your confidence level for each one. Separating evidence from speculation builds trust."
+   },
+   {
+    "type": "idea",
+    "text": "Biology and physics need each other's toolkits",
+    "meaning": "Their closing case is that quantum biology is a young field needing physicists, chemists and biologists to work together. Progress, they argue, comes from experiments that cross the old boundaries between disciplines.",
+    "apply": "Invite someone from a different team to review a problem you're stuck on. An outsider's toolkit can reframe it quickly."
+   }
+  ]
  }
 ]
