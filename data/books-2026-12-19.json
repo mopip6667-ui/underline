@@ -83,5 +83,90 @@
     "apply": "Document one process improvement your team made by trial and error, so the lesson outlives the people."
    }
   ]
+ },
+ {
+  "id": "100-baggers-2026121901",
+  "title": "100 Baggers",
+  "author": "Christopher W. Mayer",
+  "color": "#5a2a0e",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 674,
+  "source": "hourly",
+  "createdAt": 1797663185869,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Hundred-fold winners are rarer than luck but not random",
+    "meaning": "Mayer builds on Thomas Phelps's 1972 book 100 to 1 in the Stock Market, studying US stocks that returned 100 times their price. He argues these winners share traits an investor can look for in advance, rather than being lottery tickets.",
+    "apply": "Pick one holding and write down what would have to be true for it to compound for 20 years. If you can't, it's a trade, not an investment."
+   },
+   {
+    "type": "idea",
+    "text": "You can't get 100x without enormous growth in earnings",
+    "meaning": "The core finding is that stock prices follow earnings over long periods. A business has to grow sales and profits many times over; cheapness alone rarely produces a hundred-bagger.",
+    "apply": "In your next screen, add a filter for long-run revenue and earnings growth, not just a low P/E. Note which names survive both."
+   },
+   {
+    "type": "idea",
+    "text": "The twin engines: rising earnings and a rising multiple",
+    "meaning": "The biggest winners combined profit growth with investors paying a higher multiple for those profits, an effect often called the Davis double play. Buying growth at a modest valuation lets both engines work for you.",
+    "apply": "For a stock you own, split its past return into earnings growth and change in P/E. Ask how much of the next leg depends on the multiple."
+   },
+   {
+    "type": "idea",
+    "text": "High returns on capital, reinvested, drive compounding",
+    "meaning": "A company that earns a high return on equity and can plough its profits back at similar rates compounds value internally. Mayer stresses that the reinvestment runway matters as much as today's return.",
+    "apply": "Check one company's return on equity and how much of its earnings it reinvests. A high ROE with nowhere to put cash will not compound."
+   },
+   {
+    "type": "idea",
+    "text": "Most hundred-baggers started small",
+    "meaning": "Many of the big winners began as small companies, because it is far easier to grow a modest business a hundredfold than a giant one. Size is a ceiling on future multiples.",
+    "apply": "Look at the market cap of your ideas. For a mega-cap, ask honestly what size it would need to reach to deliver a 10x."
+   },
+   {
+    "type": "idea",
+    "text": "Owner-operators tend to think like long-term shareholders",
+    "meaning": "Mayer favours firms run by founders or managers with large personal stakes. Their incentives align with outside owners, and they are more willing to make patient, long-horizon decisions.",
+    "apply": "Pull insider ownership for your top three holdings from the proxy. Flag any where management owns little and is paid mainly on short-term targets."
+   },
+   {
+    "type": "idea",
+    "text": "The coffee can: buy great businesses and leave them alone",
+    "meaning": "Mayer revisits Robert Kirby's coffee-can idea: put quality stocks away and do nothing for years. Inactivity forces you to let winners run and stops you trading them away too early.",
+    "apply": "Create a separate list of holdings you commit not to sell for five years barring a broken thesis. Review it once a year, not daily."
+   },
+   {
+    "type": "idea",
+    "text": "Time in the stock is the ingredient most investors lack",
+    "meaning": "A hundredfold return takes decades even at strong growth rates. The hardest part is holding through long stretches of boredom and many sharp drawdowns along the way.",
+    "apply": "Look up the worst drawdown your best long-term holding suffered. Decide now how you'll act the next time it drops that much."
+   },
+   {
+    "type": "idea",
+    "text": "Selling early is the most common way to miss a winner",
+    "meaning": "Mayer argues that investors often sell after a double or a triple, cutting off the long tail of compounding. Selling should follow a broken thesis, not a price gain or a scary headline.",
+    "apply": "Write a sell rule for each position tied to business facts, such as falling returns on capital, instead of to price targets."
+   },
+   {
+    "type": "idea",
+    "text": "Big winners suffered gut-wrenching drops on the way up",
+    "meaning": "Even the best hundred-baggers fell by half or more at points. Volatility is the price of admission, and expecting it makes it easier to hold through it.",
+    "apply": "Before adding a new position, size it so a 50% fall would not force you to sell. Adjust if it would."
+   },
+   {
+    "type": "idea",
+    "text": "Buybacks help when bought cheap, hurt when bought dear",
+    "meaning": "Share repurchases can boost per-share growth, but only if management buys below intrinsic value. Mayer looks for capital allocators who are disciplined about price, not those who buy back to prop up earnings per share.",
+    "apply": "Compare a company's buyback spending with its share price history. Did it buy more when cheap or when expensive?"
+   },
+   {
+    "type": "idea",
+    "text": "Focus on what can grow, and ignore the forecasts",
+    "meaning": "Mayer advises spending less time on macro predictions and market timing and more on finding businesses with long growth runways. The return comes from the company's results, not from guessing the economy.",
+    "apply": "This week, replace one hour of market news with reading one company's annual letter end to end."
+   }
+  ]
  }
 ]
