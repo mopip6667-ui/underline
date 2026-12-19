@@ -44,7 +44,8 @@
   "the-federalist-papers-2026121607": "the-federalist-papers.json",
   "common-sense-2026121710": "common-sense.json",
   "protagoras-2026121719": "protagoras.json",
-  "discourse-on-the-method-2026121813": "discourse-on-the-method.json"
+  "discourse-on-the-method-2026121813": "discourse-on-the-method.json",
+  "theaetetus-2026121822": "theaetetus.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -96,7 +97,8 @@
   "federalistpapers": "the-federalist-papers.json",
   "commonsense": "common-sense.json",
   "protagoras": "protagoras.json",
-  "discourseonthemethod": "discourse-on-the-method.json"
+  "discourseonthemethod": "discourse-on-the-method.json",
+  "theaetetus": "theaetetus.json"
  },
  "meta": {
   "apology.json": {
@@ -343,6 +345,11 @@
    "title": "Discourse on the Method",
    "author": "René Descartes",
    "chapters": 7
+  },
+  "theaetetus.json": {
+   "title": "Theaetetus",
+   "author": "Plato",
+   "chapters": 13
   }
  }
 }

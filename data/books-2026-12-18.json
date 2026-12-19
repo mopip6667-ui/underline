@@ -1874,5 +1874,102 @@
     "apply": "For your next big decision, write down what evidence would change your mind before you look at the data."
    }
   ]
+ },
+ {
+  "id": "theaetetus-2026121822",
+  "title": "Theaetetus",
+  "author": "Plato",
+  "color": "#3a1f52",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 671,
+  "source": "hourly",
+  "createdAt": 1797652488182,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Start with the question: what is knowledge, really?",
+    "meaning": "Socrates asks the young mathematician Theaetetus a deceptively simple question. Listing examples of knowledge, like geometry or shoemaking, is not an answer; Socrates wants the one thing all of them share.",
+    "apply": "Pick a term your team uses loosely, like 'quality' or 'risk', and write a one-sentence definition before your next meeting."
+   },
+   {
+    "type": "quote",
+    "text": "“Wonder is the feeling of a philosopher, and philosophy begins in wonder.”",
+    "meaning": "Socrates says this when Theaetetus admits the puzzles make him dizzy. Confusion is not a sign of failure; it is the starting point of real inquiry.",
+    "apply": "When a problem baffles you this week, write down exactly what puzzles you before reaching for an answer."
+   },
+   {
+    "type": "idea",
+    "text": "Socrates calls himself a midwife for other people's ideas",
+    "meaning": "His mother was a midwife, and he says his art is similar: he has no theories to give, but helps young minds deliver theirs and then tests whether each is a true birth or a 'wind-egg'.",
+    "apply": "In your next review, ask questions that draw out a colleague's reasoning instead of offering your own conclusion first."
+   },
+   {
+    "type": "quote",
+    "text": "“Like the midwives, I am barren.”",
+    "meaning": "Socrates admits he produces no wisdom of his own and only examines others' thoughts. His humility is the method: by claiming nothing, he can test everything without defending a pet theory.",
+    "apply": "Before judging a proposal, set aside your preferred answer and list what evidence would prove the proposer right."
+   },
+   {
+    "type": "idea",
+    "text": "First attempt: knowledge is simply perception",
+    "meaning": "Theaetetus proposes that to know something is to perceive it. Socrates links this to Protagoras and to Heraclitus' view that everything is in flux, then follows where it leads.",
+    "apply": "Notice one judgment this week you made purely on first impression, and check it against data before acting."
+   },
+   {
+    "type": "quote",
+    "text": "“Man, he says, is the measure of all things.”",
+    "meaning": "Socrates quotes Protagoras' famous claim that how things seem to each person is how they are for that person. If true, no one's view could ever be more correct than anyone else's.",
+    "apply": "When two forecasts conflict, ask which one can be checked against outcomes rather than treating both as equally valid."
+   },
+   {
+    "type": "idea",
+    "text": "If everyone is right, Protagoras' critics are right too",
+    "meaning": "Socrates turns the doctrine on itself: if every belief is true for its holder, then the belief that Protagoras is wrong is also true. A theory that cannot exclude its own refutation undermines itself.",
+    "apply": "Test your next strategy claim: what result would prove it wrong? If nothing could, sharpen the claim."
+   },
+   {
+    "type": "idea",
+    "text": "Expertise shows up in predicting the future",
+    "meaning": "Socrates argues that even if present sensations are private, judgments about what will happen are not equal. The doctor knows better than the patient whether a fever will come; the expert's forecasts are better.",
+    "apply": "Keep a simple log of your predictions for the next month and compare them with what actually happens."
+   },
+   {
+    "type": "quote",
+    "text": "“The lawyer is always in a hurry; there is the water of the clepsydra driving him on.”",
+    "meaning": "In a famous digression, Socrates contrasts the courtroom speaker, timed by a water clock, with the philosopher who has leisure to follow an argument wherever it goes. Rushed thinking serves masters, not truth.",
+    "apply": "Block one unhurried hour this week to think through a hard problem with no deadline attached."
+   },
+   {
+    "type": "idea",
+    "text": "Thales fell into a well while watching the stars",
+    "meaning": "Socrates retells the jest of a Thracian servant girl who laughed at Thales for missing what lay at his feet. He accepts that philosophers look foolish in practical life, yet argues they see what matters more.",
+    "apply": "Balance big-picture thinking with ground truth: pair your next strategic idea with one concrete operational check."
+   },
+   {
+    "type": "idea",
+    "text": "False belief is like a smudged mark on a wax tablet",
+    "meaning": "Trying to explain error, Socrates imagines memory as a block of wax holding impressions. Mistakes happen when a new perception is matched to the wrong imprint, like putting a foot in the wrong shoe.",
+    "apply": "When you misjudge something, ask which past pattern you wrongly matched it to, and note the difference."
+   },
+   {
+    "type": "idea",
+    "text": "Owning knowledge is not the same as having it in hand",
+    "meaning": "In the aviary image, the mind is a cage of birds: you may possess knowledge yet grab the wrong bird when you need it. Error can come from retrieving the wrong thing you already know.",
+    "apply": "Build a quick checklist for recurring decisions so you retrieve the right knowledge at the right moment."
+   },
+   {
+    "type": "idea",
+    "text": "True belief plus an account still falls short",
+    "meaning": "The last definition is true opinion with a rational explanation. Socrates tests several meanings of 'explanation' and finds each fails, so the dialogue ends without a definition of knowledge.",
+    "apply": "For a key belief about your market, write the reasons behind it; ask if those reasons would convince a sceptic."
+   },
+   {
+    "type": "quote",
+    "text": "“Too modest to fancy that you know what you do not know.”",
+    "meaning": "Socrates closes by saying the failed search still helps: Theaetetus will be gentler and humbler. Then he leaves to answer the indictment that leads to his trial, linking this dialogue to the Apology.",
+    "apply": "End your next analysis by listing clearly what you still don't know and how you would find out."
+   }
+  ]
  }
 ]
