@@ -1443,5 +1443,90 @@
     "apply": "Ask how you want colleagues to describe the way you handled your hardest moment, and act toward that next time."
    }
   ]
+ },
+ {
+  "id": "the-canon-of-medicine-2026121917",
+  "title": "The Canon of Medicine",
+  "author": "Ibn Sina (Avicenna)",
+  "color": "#1d4a3a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 690,
+  "source": "hourly",
+  "createdAt": 1797720796953,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "One book to organise all of medicine",
+    "meaning": "Ibn Sina finished the Canon around 1025 as a single, ordered system: five books moving from general principles to drugs, diseases and compound remedies. Its value was structure, turning scattered Greek, Persian and Indian knowledge into something a student could learn in sequence.",
+    "apply": "Sketch your field's key knowledge as five chapters, general to specific. The gaps you find are what to study next."
+   },
+   {
+    "type": "idea",
+    "text": "Medicine is about health first, not just cure",
+    "meaning": "The Canon opens by defining medicine as knowing the body's states in health and sickness, how health is lost and how it is kept or restored. Preserving health gets as much attention as treating disease.",
+    "apply": "Pick one habit that protects your output this week, like sleep or a walk, and treat it as part of the job, not a reward."
+   },
+   {
+    "type": "idea",
+    "text": "Synthesis beats starting from scratch",
+    "meaning": "Ibn Sina built on Hippocrates, Galen and Aristotle, reconciling physicians and philosophers where they disagreed. His originality lay in testing, organising and judging between sources rather than ignoring them.",
+    "apply": "Before building a new model or memo, collect the three best existing takes and write where each one is right."
+   },
+   {
+    "type": "idea",
+    "text": "Regimen: the daily levers that shape health",
+    "meaning": "Following Galen, the Canon treats air, food and drink, movement and rest, sleep and waking, retention and evacuation, and the emotions as factors we control. Adjusting these comes before drugs.",
+    "apply": "Audit one of these levers for your workweek, such as sleep timing, and change just that one for seven days."
+   },
+   {
+    "type": "idea",
+    "text": "Different lives need different regimens",
+    "meaning": "Book I gives separate guidance for infants, adults and the elderly, and adjusts for temperament and season. One rule for everyone ignores how bodies and circumstances differ.",
+    "apply": "When giving advice to your team, ask about the person's situation first, then tailor it instead of reusing a script."
+   },
+   {
+    "type": "idea",
+    "text": "Read the pulse closely and systematically",
+    "meaning": "The Canon classifies the pulse by size, strength, speed, rhythm and more, and links changes to illness and even emotion. Careful, structured observation was the physician's main instrument.",
+    "apply": "Pick one recurring metric you check, like a KPI, and define in advance which changes would signal trouble."
+   },
+   {
+    "type": "idea",
+    "text": "Emotions show up in the body",
+    "meaning": "Ibn Sina treated grief, fear, anger and lovesickness as real causes of physical change. Later stories describe him diagnosing lovesickness by feeling a patient's pulse as names were spoken.",
+    "apply": "Notice when stress is driving a bad decision; take ten minutes away before replying to a tense email."
+   },
+   {
+    "type": "idea",
+    "text": "Hundreds of simple drugs, catalogued",
+    "meaning": "Book II lists roughly 800 simple remedies from plants, minerals and animals, describing their properties and effects. A clear reference lets a practitioner choose rather than guess.",
+    "apply": "Build a one-page reference of the tools you reach for most, with when each works and when it fails."
+   },
+   {
+    "type": "idea",
+    "text": "Seven rules for testing a remedy",
+    "meaning": "Ibn Sina set conditions for judging a drug: it must be pure, tested on a simple disease, compared across cases, matched in strength, timed, repeatable, and tried on humans, not just animals. It reads like an early clinical-trial checklist.",
+    "apply": "Before trusting a new tactic, check it on a clean case, more than once, and in the setting where you'll really use it."
+   },
+   {
+    "type": "idea",
+    "text": "Diseases organised from head to toe",
+    "meaning": "Book III covers illnesses organ by organ, starting at the head and moving down the body, each with causes, signs and treatment. A consistent map makes vast material searchable.",
+    "apply": "Organise your next due-diligence checklist in a fixed order, such as top line to balance sheet, so nothing gets skipped."
+   },
+   {
+    "type": "idea",
+    "text": "Some diseases spread from person to person",
+    "meaning": "The Canon recognises that conditions like phthisis (tuberculosis) can pass between people and that air and water may carry illness. The claim often made that he prescribed a 40-day quarantine is debated by historians.",
+    "apply": "Think about which problems in your team spread by contact, like unclear priorities, and fix the source, not each symptom."
+   },
+   {
+    "type": "idea",
+    "text": "A textbook that lasted six centuries",
+    "meaning": "Translated into Latin by Gerard of Cremona in the 12th century, the Canon became a standard medical text in European universities into the 1600s. Clear organisation helped it outlive many rivals.",
+    "apply": "Rewrite one document you own so a newcomer could learn from it without you. Structure is what makes knowledge last."
+   }
+  ]
  }
 ]
