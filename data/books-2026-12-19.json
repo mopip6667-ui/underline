@@ -593,5 +593,90 @@
     "apply": "After your next mistake or outage, ask why five times and make one small fix at each level you find."
    }
   ]
+ },
+ {
+  "id": "the-civil-war-2026121907",
+  "title": "The Civil War",
+  "author": "Julius Caesar",
+  "color": "#4d1a1a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 680,
+  "source": "hourly",
+  "createdAt": 1797684831820,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Caesar wrote his own war in the third person",
+    "meaning": "The Civil War narrates 49–48 BC as 'Caesar did this', never 'I'. The cool, detached voice makes partisan claims read like neutral report, which is exactly why it persuaded Roman readers and still shapes how the war is remembered.",
+    "apply": "Reread your next status update: are you stating facts, or framing them? Separate the two for the reader."
+   },
+   {
+    "type": "idea",
+    "text": "He frames the war as defending the tribunes",
+    "meaning": "Book 1 opens with the Senate ignoring Caesar's offer, passing its emergency decree and driving out the tribunes Antony and Cassius. Caesar casts himself as protecting their sacred rights and his own dignity, not seizing power.",
+    "apply": "Before you push back on a decision, name the principle you're defending, not just what you want."
+   },
+   {
+    "type": "idea",
+    "text": "The Rubicon is never mentioned",
+    "meaning": "The most famous moment of the war, crossing into Italy with an army, is simply absent. Caesar moves straight from Ravenna to his troops' loyalty and onward to Ariminum. What a narrator leaves out can matter as much as what he includes.",
+    "apply": "When reading a company's annual letter this week, list what it doesn't talk about."
+   },
+   {
+    "type": "idea",
+    "text": "Clemency at Corfinium was strategy, not softness",
+    "meaning": "When Domitius Ahenobarbus surrendered Corfinium, Caesar released him and the senators with him unharmed. Mercy turned a civil war into a contest of reputations and made surrender to Caesar far less frightening than resistance.",
+    "apply": "Handle a mistake on your team with visible fairness this week; others are watching how you treat the first one."
+   },
+   {
+    "type": "idea",
+    "text": "Pompey gave up Italy to fight from the sea",
+    "meaning": "Pompey withdrew to Brundisium and shipped his forces to Greece, betting on his fleet and the eastern provinces. Caesar, with no ships to follow, could not stop him and turned first to clear Pompey's legions out of Spain.",
+    "apply": "If you can't win the main fight yet, ask which smaller front you can close now."
+   },
+   {
+    "type": "idea",
+    "text": "At Ilerda he won by cutting supply, not by slaughter",
+    "meaning": "In Spain, Caesar outmanoeuvred Afranius and Petreius, cutting them off from water and food until they surrendered. He stresses that he chose not to spill citizens' blood when hunger would finish the job.",
+    "apply": "Find a negotiation where changing the other side's alternatives beats arguing harder."
+   },
+   {
+    "type": "idea",
+    "text": "Soldiers fraternised across the lines",
+    "meaning": "Caesar describes men from both armies mingling and seeking out friends between the camps at Ilerda, until Petreius forcibly broke it up. It shows how thin the line was between enemies who were all Romans.",
+    "apply": "Remember rivals' staff are future colleagues or clients; keep competition clean."
+   },
+   {
+    "type": "idea",
+    "text": "Curio's confidence destroyed him in Africa",
+    "meaning": "Caesar's young lieutenant Curio, flushed with early success, was lured into battle by King Juba's forces and his army was wiped out; he died fighting. Caesar treats it as a lesson in how youth, hope and past luck breed rashness.",
+    "apply": "After a win, write down one assumption you haven't tested before making the next bet."
+   },
+   {
+    "type": "idea",
+    "text": "Dyrrachium was Caesar's near disaster",
+    "meaning": "Trying to wall Pompey in on the Adriatic coast, Caesar stretched his lines too thin, and Pompey broke through. Caesar admits the defeat and rallies his men by blaming fortune, not their courage, before slipping away to Thessaly.",
+    "apply": "When a project fails, separate bad luck from bad design in the post-mortem, out loud."
+   },
+   {
+    "type": "idea",
+    "text": "Pompey's camp quarrelled over offices before the battle",
+    "meaning": "Caesar mocks Pompey's allies for arguing over priesthoods and consulships, and for decorating their tents with luxury, as if victory were certain. Overconfidence had them dividing the spoils before Pharsalus.",
+    "apply": "Don't spend a deal's fees, or plan the promotion, before the deal closes."
+   },
+   {
+    "type": "idea",
+    "text": "A hidden fourth line won Pharsalus",
+    "meaning": "Expecting Pompey's big cavalry to hit his flank, Caesar pulled cohorts into a reserve line. When the horsemen charged, these men attacked them head on and drove them off, then turned the battle. Reading the enemy's plan was the victory.",
+    "apply": "Ask: what's the rival's most likely move, and what's my one specific counter?"
+   },
+   {
+    "type": "idea",
+    "text": "The story ends with Pompey's murder in Egypt",
+    "meaning": "Pompey fled to Egypt seeking refuge and was killed on landing by agents of the boy king Ptolemy's court. Caesar followed and the narrative breaks off as he is trapped in Alexandria, a reminder that winning the battle didn't end the war.",
+    "apply": "After closing a big milestone, list what could still go wrong next before you celebrate."
+   }
+  ]
  }
 ]
