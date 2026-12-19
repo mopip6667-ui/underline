@@ -1188,5 +1188,90 @@
     "apply": "Name the principle behind one big decision you face, then let it narrow the options before you crunch numbers."
    }
   ]
+ },
+ {
+  "id": "the-making-of-a-manager-2026121914",
+  "title": "The Making of a Manager",
+  "author": "Julie Zhuo",
+  "color": "#4a2c14",
+  "library": "business",
+  "shelf": "operators",
+  "order": 687,
+  "source": "hourly",
+  "createdAt": 1797709983280,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Management is a new job, not a reward for good work",
+    "meaning": "Zhuo, who became a manager at Facebook at 25, argues that leading a team is a career change. The skills that made you a strong individual contributor matter less than your ability to help others succeed.",
+    "apply": "Write down which of your old tasks you must now let go of, and hand one of them to someone on your team this week."
+   },
+   {
+    "type": "idea",
+    "text": "Your job: better outcomes from people working together",
+    "meaning": "A manager is judged by what the team achieves, not by personal output. The core question shifts from 'what did I do?' to 'what did we accomplish, and how could we do better?'",
+    "apply": "Rate your team's results this quarter against its goals, not your own workload, and note the biggest gap."
+   },
+   {
+    "type": "idea",
+    "text": "Three levers: purpose, people and process",
+    "meaning": "Zhuo says managers improve outcomes through purpose (why the team exists), people (who does the work and how well) and process (how they work together). Most problems trace back to one of the three.",
+    "apply": "Take your team's current biggest problem and label it purpose, people or process before choosing a fix."
+   },
+   {
+    "type": "idea",
+    "text": "How you became manager shapes your first months",
+    "meaning": "She describes different starting points: learning under a manager, pioneering a new team, succeeding a beloved leader, or reforming a struggling group. Each brings different pitfalls and needs a different approach.",
+    "apply": "Name which situation you are in, or your boss is in, and list the one risk that comes with it."
+   },
+   {
+    "type": "idea",
+    "text": "Trust comes before everything else",
+    "meaning": "People do their best work for managers they believe have their backs. Without trust, feedback sounds like criticism and goals sound like orders, so building it is the first task.",
+    "apply": "Ask each direct report this week: 'What is one thing I could do to support you better?' Then act on one answer."
+   },
+   {
+    "type": "idea",
+    "text": "One-on-ones belong to the report, not the manager",
+    "meaning": "A good one-on-one is not a status update. It covers the other person's top priorities, mutual feedback and how they are really doing, and they should help set the agenda.",
+    "apply": "Before your next one-on-one, ask the other person to bring the one topic that matters most to them."
+   },
+   {
+    "type": "idea",
+    "text": "Feedback should be frequent, specific and early",
+    "meaning": "Zhuo urges setting expectations up front, giving task-level feedback soon after the work and sharing broader behavioural feedback regularly. Surprises at review time mean the manager failed earlier.",
+    "apply": "Give one piece of specific feedback today on a piece of work finished this week, naming what to keep or change."
+   },
+   {
+    "type": "idea",
+    "text": "Build on strengths, don't only fix weaknesses",
+    "meaning": "People grow fastest by doing more of what they are already good at. A manager who only corrects weaknesses produces cautious, average work instead of exceptional contributions.",
+    "apply": "Pick one report's standout strength and find a project this month that leans on it."
+   },
+   {
+    "type": "idea",
+    "text": "When someone struggles, ask: skill or motivation?",
+    "meaning": "Underperformance usually comes from not knowing how to do the work or not wanting to. The first calls for coaching and support, the second for clearer purpose or a different role.",
+    "apply": "For one stalled task, decide whether the blocker is skill or will before you choose how to intervene."
+   },
+   {
+    "type": "idea",
+    "text": "Every meeting needs a clear purpose",
+    "meaning": "Zhuo sorts meetings into types such as decision-making, sharing information, generating ideas and building the team. A meeting without a defined outcome wastes everyone's time.",
+    "apply": "Add a one-line 'by the end we will have…' outcome to each meeting you own this week; cancel any you can't fill in."
+   },
+   {
+    "type": "idea",
+    "text": "Hire people who raise the bar",
+    "meaning": "Building a great team is one of a manager's highest-leverage jobs. That means designing a deliberate hiring process, selling the role honestly and holding out for candidates who would make the team stronger.",
+    "apply": "Write the three things a new hire must be better at than the current team before your next interview."
+   },
+   {
+    "type": "idea",
+    "text": "Managing yourself is part of managing others",
+    "meaning": "Self-doubt is common for new managers. Zhuo recommends knowing your strengths and triggers, asking for help and treating mistakes as lessons, because a manager's mood and confidence spread through the team.",
+    "apply": "Ask a peer or mentor for one honest observation about how you show up when you're under pressure."
+   }
+  ]
  }
 ]
