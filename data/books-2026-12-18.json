@@ -1789,5 +1789,90 @@
     "apply": "Pick the one initiative on your plate most likely to succeed and give it the resources instead of spreading them thin."
    }
   ]
+ },
+ {
+  "id": "how-we-know-what-isnt-so-2026121821",
+  "title": "How We Know What Isn't So",
+  "author": "Thomas Gilovich",
+  "color": "#4a1640",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 670,
+  "source": "hourly",
+  "createdAt": 1797648786299,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Random data looks streaky, so we invent patterns.",
+    "meaning": "Gilovich shows that genuinely random sequences contain more runs and clusters than people expect. So we read meaning into coin-flip streaks, lucky runs and 'hot' performers, when chance alone would produce the same picture.",
+    "apply": "Before crediting a fund manager or salesperson for a hot streak, ask how often pure luck would produce a run that long."
+   },
+   {
+    "type": "idea",
+    "text": "The 'hot hand' in basketball was mostly an illusion.",
+    "meaning": "With Vallone and Tversky, Gilovich found players were no likelier to hit a shot after a make than after a miss, though fans and players were sure they were. Later work found a small streak effect, but far smaller than people believe.",
+    "apply": "Review your last few 'on a roll' calls at work and check whether results actually differed from your base rate."
+   },
+   {
+    "type": "idea",
+    "text": "Extreme results drift back toward average on their own.",
+    "meaning": "Regression to the mean explains why stellar seasons are followed by ordinary ones, the so-called cover jinx. When we miss it, we invent causes: praise seems to backfire and criticism seems to work, though both just ride the drift.",
+    "apply": "When a metric jumps or crashes, wait for another data point before attributing it to the latest change you made."
+   },
+   {
+    "type": "idea",
+    "text": "We count the hits and forget the misses.",
+    "meaning": "Beliefs feel confirmed because we notice cases that fit and ignore the ones that don't. To test whether X predicts Y, you need all four cells: X with Y, X without Y, Y without X, and neither. Most of us only look at the first.",
+    "apply": "Pick one rule of thumb you use and list the times it failed, not just when it worked."
+   },
+   {
+    "type": "idea",
+    "text": "Missing data can make bad decisions look smart.",
+    "meaning": "Often we never see what would have happened otherwise: we don't learn how rejected job candidates would have performed. Those we picked do fine, so our judgment looks validated, even if the rejected ones would have done just as well.",
+    "apply": "For one hiring or investment filter you use, find a way to track some of the people or deals you passed on."
+   },
+   {
+    "type": "idea",
+    "text": "Expectations quietly shape what we observe.",
+    "meaning": "Ambiguous evidence gets read to fit what we already believe, and self-fulfilling prophecies can create the very results we expected. The belief then appears to have been confirmed by the world, not by our own interpretation.",
+    "apply": "Before reviewing a teammate's work this week, note your expectation, then look deliberately for evidence against it."
+   },
+   {
+    "type": "idea",
+    "text": "'Can I believe this?' versus 'Must I believe this?'",
+    "meaning": "Gilovich argues we ask friendly evidence whether we can believe it, a low bar, but ask unwelcome evidence whether we must, a high one. We rarely reject facts outright; we just scrutinise the inconvenient ones far harder.",
+    "apply": "On your current thesis, apply the same level of scrutiny to a supporting data point as to the one that worries you most."
+   },
+   {
+    "type": "idea",
+    "text": "Memorable events skew what we think is common.",
+    "meaning": "One-sided events, like a dream that comes true or a phone call from the friend you were thinking of, stand out, while countless non-events vanish. That lopsided memory makes coincidences feel like proof.",
+    "apply": "When an anecdote convinces you, ask how many times the same thing happened and nobody noticed."
+   },
+   {
+    "type": "idea",
+    "text": "We believe flattering things about ourselves.",
+    "meaning": "Most people rate themselves above average on desirable traits, a statistical impossibility. Motivation does not make us believe anything at all, but it tilts which evidence we seek and how hard we look.",
+    "apply": "Ask a colleague you trust to rate one of your skills honestly, then compare it with your own rating."
+   },
+   {
+    "type": "idea",
+    "text": "Secondhand stories get sharper and less accurate.",
+    "meaning": "As information passes from person to person, details that complicate the story are dropped and striking ones are exaggerated, partly to inform and partly to entertain. News and gossip travel in this distorted form.",
+    "apply": "Before acting on a striking claim you heard indirectly, trace it to the original source or data."
+   },
+   {
+    "type": "idea",
+    "text": "We overestimate how many people agree with us.",
+    "meaning": "The false consensus effect leads us to assume our views and choices are typical. Because we tend to mix with like-minded people and others rarely voice disagreement, our beliefs face less challenge than we think.",
+    "apply": "In your next meeting, explicitly ask who sees it differently, and give them room before you argue."
+   },
+   {
+    "type": "idea",
+    "text": "The cure is a scientific habit of mind.",
+    "meaning": "Gilovich closes by urging the habits of science: ask 'compared to what?', look for the missing data, distrust secondhand reports, and consider how else a result might arise. Training in probability and research methods helps.",
+    "apply": "For your next big decision, write down what evidence would change your mind before you look at the data."
+   }
+  ]
  }
 ]
