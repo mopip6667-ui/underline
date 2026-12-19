@@ -1704,5 +1704,90 @@
     "apply": "Identify one junior colleague whose talent is underused. Give them a stretch assignment and back them up."
    }
   ]
+ },
+ {
+  "id": "walkable-city-2026121820",
+  "title": "Walkable City",
+  "author": "Jeff Speck",
+  "color": "#4a3a12",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 669,
+  "source": "hourly",
+  "createdAt": 1797645186786,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Walkability is an economic strategy, not a nice-to-have.",
+    "meaning": "Speck argues that walkable downtowns win the competition for talent and investment, cut household transport costs, improve public health and lower emissions. He frames walking as the thread that ties a city's prosperity together.",
+    "apply": "When you evaluate a city or submarket this week, add walkability to your checklist alongside jobs, supply and rent growth."
+   },
+   {
+    "type": "idea",
+    "text": "A good walk is useful, safe, comfortable and interesting.",
+    "meaning": "This is Speck's General Theory of Walkability. People choose to walk only when a trip serves a real purpose, they feel protected from traffic, the street feels like an outdoor room, and the frontages offer something to look at. Miss one and they drive.",
+    "apply": "Score one street near your office on all four tests and note which one fails first."
+   },
+   {
+    "type": "idea",
+    "text": "Walkable places earn a measurable price premium.",
+    "meaning": "Speck cites research linking higher Walk Scores to higher home values and stronger rents for walkable offices and retail. Demand for walkable neighbourhoods, especially from younger workers and empty-nesters, has outrun supply.",
+    "apply": "Pull Walk Scores for your last few comps or holdings and check whether they explain part of the price gap."
+   },
+   {
+    "type": "idea",
+    "text": "Car dependence is a hidden tax on households.",
+    "meaning": "In driving-only suburbs, families spend a large share of income on owning and running cars, and much of that money leaves the local economy. In walkable places it can go to housing, savings or local businesses.",
+    "apply": "Total what your household spends on cars per year and compare it with your housing cost."
+   },
+   {
+    "type": "idea",
+    "text": "Step 1: put cars in their place.",
+    "meaning": "Traffic engineers long designed streets for speed and flow. Speck explains induced demand: widening roads tends to invite more driving until congestion returns, so adding lanes rarely fixes traffic for long.",
+    "apply": "When a project promises to ease congestion with more lanes, ask what happened to traffic in similar cases after five years."
+   },
+   {
+    "type": "idea",
+    "text": "Mix the uses so daily needs sit within a walk.",
+    "meaning": "Housing, jobs, shops, schools and parks need to be close together for walking to be useful. Speck stresses that downtowns especially need residents, since a place that empties at 6 pm cannot sustain street life.",
+    "apply": "Map what you can reach on foot within ten minutes of home and list the one missing use that would change your routine."
+   },
+   {
+    "type": "idea",
+    "text": "Get the parking right.",
+    "meaning": "Drawing on Donald Shoup, Speck shows how minimum parking requirements and free curb parking subsidise driving, inflate building costs and spread places apart. Pricing curb parking to keep a few spaces open fixes cruising and frees land.",
+    "apply": "On your next development or acquisition model, cost out the parking separately and test a lower-parking scenario."
+   },
+   {
+    "type": "idea",
+    "text": "Let transit work, because every ride starts on foot.",
+    "meaning": "Transit and walkability depend on each other: riders walk to and from stops, so good transit needs walkable streets and enough density around stations. Speck urges cities to invest where both can reinforce each other.",
+    "apply": "Look at a property near a transit stop and check how pleasant the walk from the station actually is."
+   },
+   {
+    "type": "idea",
+    "text": "Protect the pedestrian by slowing the cars.",
+    "meaning": "Speck argues that wide lanes invite speeding, and speed is what makes streets deadly. He favours narrower lanes, converting one-way streets to two-way, fewer turn lanes, and on-street parking that buffers the sidewalk.",
+    "apply": "Next time you cross a wide arterial, notice the lane widths and traffic speed, and how comfortable you feel."
+   },
+   {
+    "type": "idea",
+    "text": "Welcome bikes as part of a walkable city.",
+    "meaning": "Cyclists add life and customers to streets without the space demands of cars. Speck makes the case for protected bike lanes and connected networks, noting that cities that build them tend to see riding rise.",
+    "apply": "Try one short errand this week by bike or on foot instead of driving and note the time difference."
+   },
+   {
+    "type": "idea",
+    "text": "Shape the spaces and plant the trees.",
+    "meaning": "People feel comfortable in streets with a sense of enclosure, where buildings frame the space rather than sitting behind parking lots. Street trees add shade, slow drivers, and raise nearby property values.",
+    "apply": "When underwriting a retail or residential asset, check the streetscape: frontage, trees and how the building meets the sidewalk."
+   },
+   {
+    "type": "idea",
+    "text": "Make friendly faces and pick your winners.",
+    "meaning": "Blank walls and garages kill walks, while active ground floors keep them going. Because money is limited, Speck advises concentrating effort on a few streets where walkability can succeed, an approach he calls urban triage.",
+    "apply": "Pick the one initiative on your plate most likely to succeed and give it the resources instead of spreading them thin."
+   }
+  ]
  }
 ]
