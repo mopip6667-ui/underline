@@ -933,5 +933,90 @@
     "apply": "Block 12 minutes on your calendar for the next five workdays and protect it like a client meeting."
    }
   ]
+ },
+ {
+  "id": "capital-ideas-2026121911",
+  "title": "Capital Ideas",
+  "author": "Peter L. Bernstein",
+  "color": "#2a1f4a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 684,
+  "source": "hourly",
+  "createdAt": 1797699190427,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Prices may move randomly, and that's a clue, not chaos",
+    "meaning": "Bernstein opens with Louis Bachelier, whose 1900 thesis modelled French bond prices as a random walk. Ignored for decades, it planted the idea that if price changes are unpredictable, markets may already be digesting information well.",
+    "apply": "Pull one stock you follow and ask: what do I know that the price doesn't already reflect? Write it in one line."
+   },
+   {
+    "type": "idea",
+    "text": "Test the forecasters before trusting them",
+    "meaning": "Alfred Cowles, burned by the 1929 crash, checked thousands of market forecasts in a 1933 study and found no reliable skill. Measuring results, not reputations, became a founding habit of modern finance.",
+    "apply": "Score one source you rely on: list its last five calls and how they actually turned out."
+   },
+   {
+    "type": "idea",
+    "text": "Judge a holding by what it does to the whole portfolio",
+    "meaning": "Harry Markowitz's 1952 paper argued investors should weigh return against risk, measured as variance, and that what matters is how assets move together. A risky asset can lower total risk if it zigs when others zag.",
+    "apply": "For your next idea, note how it would behave in the scenario where your biggest position falls."
+   },
+   {
+    "type": "idea",
+    "text": "Diversification is the closest thing to a free lunch",
+    "meaning": "Combining assets that aren't perfectly correlated cuts risk without cutting expected return in proportion. Markowitz turned this from folk wisdom into math, and an efficient frontier of best possible mixes.",
+    "apply": "Check your two largest exposures: are they truly different bets, or the same bet in two forms?"
+   },
+   {
+    "type": "idea",
+    "text": "Pick the best risky mix, then dial risk with cash",
+    "meaning": "James Tobin showed the choice splits in two: find one optimal risky portfolio, then set your risk by blending it with safe assets or leverage. How bold you are shouldn't change what you own, only how much.",
+    "apply": "Separate two questions this week: what is the best mix of assets, and how much risk can I actually stomach?"
+   },
+   {
+    "type": "idea",
+    "text": "Markets only pay you for risk you can't diversify away",
+    "meaning": "William Sharpe's capital asset pricing model split risk into market risk, measured by beta, and company-specific risk. Since the second can be diversified away for free, the model says it earns no extra return.",
+    "apply": "Look up the beta of a stock you hold and ask whether its expected return justifies the market risk it adds."
+   },
+   {
+    "type": "idea",
+    "text": "Capital structure alone doesn't create value",
+    "meaning": "Modigliani and Miller showed in 1958 that, in a world without taxes or frictions, how a firm splits debt and equity doesn't change its total value. The real-world exceptions, like taxes and distress costs, are where value hides.",
+    "apply": "When a deal claims leverage creates value, name the specific friction (tax, cost of distress) that makes it true."
+   },
+   {
+    "type": "idea",
+    "text": "In an efficient market, news is priced almost instantly",
+    "meaning": "Eugene Fama and others argued that competition among informed investors pushes prices to reflect available information. Paul Samuelson added that properly anticipated prices should fluctuate randomly. Beating the market needs an edge others lack.",
+    "apply": "Before acting on a headline, ask how many professionals read it before you, and what you see that they missed."
+   },
+   {
+    "type": "idea",
+    "text": "Options can be priced by building a riskless hedge",
+    "meaning": "Fischer Black, Myron Scholes and Robert Merton showed an option's value can be derived by combining it with the stock to cancel risk. Their 1973 work turned options from gambling into a priced, tradable tool.",
+    "apply": "Next time you see an option-like payoff, such as an earn-out or warrant, sketch who holds the upside and the downside."
+   },
+   {
+    "type": "idea",
+    "text": "Indexing turned theory into a product",
+    "meaning": "If few managers beat the market after costs, owning the market cheaply makes sense. Bernstein traces how Wells Fargo built early index portfolios for institutions in the early 1970s, and how John Bogle's Vanguard brought indexing to the public.",
+    "apply": "Compare one actively managed fund's 10-year return after fees with its index. Note the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Academics and Wall Street resisted each other for years",
+    "meaning": "Practitioners first dismissed the professors as ivory-tower theorists, while academics doubted that stock pickers had skill. The ideas won slowly, as pension funds and banks found they worked in practice.",
+    "apply": "Pick one idea you've dismissed as too academic and spend 20 minutes testing it against your own data."
+   },
+   {
+    "type": "idea",
+    "text": "A model is only as safe as the assumptions behind it",
+    "meaning": "Bernstein also covers the 1987 crash, when portfolio insurance, a strategy built on option theory, added to the selling. Models assume smooth, liquid markets; when everyone uses the same one, those assumptions break.",
+    "apply": "List the one assumption your main model depends on most, and what happens to your position if it fails."
+   }
+  ]
  }
 ]
