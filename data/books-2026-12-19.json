@@ -848,5 +848,90 @@
     "apply": "Before trusting a macro thesis this week, check that it balances savings, investment and trade."
    }
   ]
+ },
+ {
+  "id": "peak-mind-2026121910",
+  "title": "Peak Mind",
+  "author": "Amishi P. Jha",
+  "color": "#1f3d2e",
+  "library": "work",
+  "shelf": "focus",
+  "order": 683,
+  "source": "hourly",
+  "createdAt": 1797695585410,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Attention is a superpower, and it is under constant attack",
+    "meaning": "Neuroscientist Amishi Jha argues attention is the brain's leader: it decides what gets processed, remembered and acted on. Because it is limited, everything competing for it, from phones to worry, quietly shapes how well we think and live.",
+    "apply": "Pick your most important task this week and note each time your attention is pulled away from it."
+   },
+   {
+    "type": "idea",
+    "text": "Your mind wanders roughly half of your waking hours",
+    "meaning": "Jha cites research showing people are off-task about half the time, often without noticing. Mind wandering is not a moral failing but a default brain mode, and the cost is missed information, errors and lost moments.",
+    "apply": "Set three random phone alarms tomorrow; at each, jot whether you were on-task or drifting."
+   },
+   {
+    "type": "idea",
+    "text": "Attention works like a flashlight, a floodlight and a juggler",
+    "meaning": "Jha describes three subsystems: the flashlight orients and selects, the floodlight stays alert and broad, and the juggler (executive control) manages goals and behaviour. Each can be trained, and each fails in its own way.",
+    "apply": "Before a meeting, decide which mode you need: narrow focus, broad alertness, or managing several threads."
+   },
+   {
+    "type": "idea",
+    "text": "Stress, threat and bad mood drain attention fastest",
+    "meaning": "Her research with soldiers, firefighters and students found that high-demand periods degrade attention and working memory. Precisely when we need focus most, pressure erodes it, so training ahead of crunch time matters.",
+    "apply": "Look at your calendar for the next high-pressure stretch and start a short daily practice two weeks before it."
+   },
+   {
+    "type": "idea",
+    "text": "Working memory is a whiteboard that wipes itself clean",
+    "meaning": "Working memory holds what you are thinking about for seconds at a time. Distraction and rumination crowd the whiteboard, so there is less room for the task in hand, which is why stressed people forget and misread things.",
+    "apply": "Externalise open loops: write tomorrow's top three items on paper before ending each workday."
+   },
+   {
+    "type": "idea",
+    "text": "Fighting distraction by suppressing thoughts usually backfires",
+    "meaning": "Trying to push thoughts away or fixating harder spends the very resource you are trying to protect. Jha's approach is noticing what is happening and gently redirecting, rather than gritting your teeth.",
+    "apply": "When you catch yourself distracted, label it ('planning', 'worrying') and return to the task without self-criticism."
+   },
+   {
+    "type": "idea",
+    "text": "Mindfulness is attention training, not relaxation",
+    "meaning": "Jha frames mindfulness as observing present-moment experience without editorialising. In her studies it worked like exercise for attention, protecting performance under stress rather than just making people feel calm.",
+    "apply": "Treat a short daily practice like a workout: same time, logged, tracked for one month."
+   },
+   {
+    "type": "idea",
+    "text": "Find your flashlight: the core breath practice",
+    "meaning": "The foundational exercise is resting attention on breath sensations, noticing when it wanders, and returning it. The noticing and returning is the repetition that builds the muscle, not some state of perfect stillness.",
+    "apply": "Do five minutes of breath focus before opening email each morning this week."
+   },
+   {
+    "type": "idea",
+    "text": "Meta-awareness lets you catch the drift sooner",
+    "meaning": "Beyond focusing, Jha stresses meta-awareness: knowing what your mind is doing while it does it. Catching yourself drifting sooner shortens the time lost, and keeps errors from snowballing in complex work.",
+    "apply": "During a long analysis session, pause hourly and ask: what has my mind actually been doing?"
+   },
+   {
+    "type": "idea",
+    "text": "Decentering: watch thoughts pass instead of riding them",
+    "meaning": "Practices like imagining thoughts as a river or passing clouds train you to see thoughts as mental events, not facts or commands. This loosens rumination and makes reactive spirals less likely.",
+    "apply": "Next time a harsh email lands, note 'this is a thought about the email' before drafting any reply."
+   },
+   {
+    "type": "idea",
+    "text": "Attention is also the basis of connection with others",
+    "meaning": "Jha extends training to relationships: listening fully and offering goodwill to others are attention skills too. Being truly present in a conversation is rarer, and more valued, than most people assume.",
+    "apply": "In your next one-on-one, close the laptop and summarise the other person's point before giving yours."
+   },
+   {
+    "type": "idea",
+    "text": "About 12 minutes a day was enough to see benefits",
+    "meaning": "Across her studies, Jha found that roughly 12 minutes of practice a day, most days, protected attention in high-stress groups. The lesson is consistency over intensity: a small dose done regularly beats occasional marathons.",
+    "apply": "Block 12 minutes on your calendar for the next five workdays and protect it like a client meeting."
+   }
+  ]
  }
 ]
