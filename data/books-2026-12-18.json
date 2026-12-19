@@ -1971,5 +1971,102 @@
     "apply": "End your next analysis by listing clearly what you still don't know and how you would find out."
    }
   ]
+ },
+ {
+  "id": "make-it-stick-2026121823",
+  "title": "Make It Stick",
+  "author": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel",
+  "color": "#2a3d14",
+  "library": "work",
+  "shelf": "habits",
+  "order": 672,
+  "source": "hourly",
+  "createdAt": 1797655988642,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rereading feels like learning but mostly isn't",
+    "meaning": "The most popular study habits, rereading and highlighting, make material feel familiar. The authors show that this fluency is an illusion: familiarity with the text is mistaken for mastery, and little is retained a few weeks later.",
+    "apply": "Next time you review a report or course, close it after one read and write down what you remember instead of rereading."
+   },
+   {
+    "type": "quote",
+    "text": "Learning is deeper and more durable when it's effortful.",
+    "meaning": "This is the book's central claim. Easy learning fades quickly, while the strain of recalling, reconstructing and applying knowledge is what makes it last and makes it usable later.",
+    "apply": "Pick one skill you're building and swap a comfortable review session for a harder one: a self-test or explaining it from scratch."
+   },
+   {
+    "type": "idea",
+    "text": "Test yourself: retrieval is the strongest study tool",
+    "meaning": "Recalling information from memory strengthens it far more than reviewing it again. Quizzes, flashcards and practice questions work best when used as learning tools, not just as grades.",
+    "apply": "Turn this week's key material into 10 questions and answer them from memory on Friday before checking your notes."
+   },
+   {
+    "type": "idea",
+    "text": "Space it out; cramming fades fast",
+    "meaning": "Massed practice gives quick gains that feel productive but are soon forgotten. Spacing sessions apart lets some forgetting happen, so each retrieval takes effort and rebuilds the memory more firmly.",
+    "apply": "Schedule three short reviews of something important: tomorrow, in three days, and next week."
+   },
+   {
+    "type": "idea",
+    "text": "Mix problem types instead of drilling one at a time",
+    "meaning": "Interleaving different kinds of problems feels slower and messier than blocked practice. But it trains you to spot which approach fits which problem, a skill that blocked drills never build.",
+    "apply": "When practising valuation or modelling, alternate between different company types rather than doing five of the same in a row."
+   },
+   {
+    "type": "idea",
+    "text": "Varied practice beats repeating the exact same move",
+    "meaning": "In one study cited in the book, children who practised beanbag tosses at two and four feet beat those who practised only at three feet, when tested at three feet. Variation builds broader, more adaptable skill.",
+    "apply": "Practise a key skill, like a pitch or a presentation, under different conditions: new audience, shorter time, tougher questions."
+   },
+   {
+    "type": "idea",
+    "text": "Some difficulties are desirable",
+    "meaning": "Borrowing psychologist Robert Bjork's term, the authors argue that obstacles which demand more effort, like spacing, interleaving and testing, improve long-term learning. Difficulty is only harmful when you lack the background to overcome it.",
+    "apply": "When a learning task feels hard, don't switch to something easier; ask whether the struggle is building the skill you need."
+   },
+   {
+    "type": "idea",
+    "text": "Try to solve it before you're shown how",
+    "meaning": "Generation means attempting an answer or solution before being given it. Even wrong attempts make the correct answer stick better, because your mind is primed to understand why it works.",
+    "apply": "Before reading the answer to a problem at work, write down your own best attempt first, then compare."
+   },
+   {
+    "type": "idea",
+    "text": "Connect new ideas to what you already know",
+    "meaning": "Elaboration is explaining new material in your own words and linking it to prior knowledge. The more connections you build, the more ways you have to retrieve it later and apply it in new situations.",
+    "apply": "After learning a new concept, explain it to a colleague using an example from your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Reflect after doing: what happened and what would I change?",
+    "meaning": "Reflection combines retrieval, generation and elaboration. The book profiles a neurosurgeon who reviews each operation afterwards, asking what went well and what he would do differently, turning experience into improvement.",
+    "apply": "After your next meeting or deal, spend five minutes writing what worked, what didn't, and one change for next time."
+   },
+   {
+    "type": "idea",
+    "text": "Calibrate your judgment with objective checks",
+    "meaning": "People routinely overestimate what they know, and the least skilled are often the most confident. Tests and feedback reveal the gap between what you think you know and what you can actually do.",
+    "apply": "Before claiming you know a topic, take a quiz or do a practice problem under real conditions and grade yourself honestly."
+   },
+   {
+    "type": "idea",
+    "text": "Matching teaching to 'learning styles' lacks evidence",
+    "meaning": "The popular idea that people learn best in their preferred style, visual or auditory for example, is not supported by rigorous studies. It matters more to match the method to the content and to use effortful strategies.",
+    "apply": "Stop limiting yourself to one format; learn new material through whichever mode suits it, then test yourself on it."
+   },
+   {
+    "type": "idea",
+    "text": "Extract the underlying rules, not just the examples",
+    "meaning": "Strong learners pull out key principles and build mental models that organise new facts. This structure building helps you transfer knowledge to unfamiliar problems instead of only recognising familiar ones.",
+    "apply": "After reading a case study, write one sentence stating the general principle it illustrates."
+   },
+   {
+    "type": "idea",
+    "text": "Your abilities can grow with effortful learning",
+    "meaning": "Drawing on research on the brain and on Carol Dweck's work on mindset, the authors argue that intellectual abilities are not fixed. Effortful learning changes the brain and expands what you can do.",
+    "apply": "Pick one skill you've written off as 'not your thing' and commit to two weeks of deliberate, tested practice."
+   }
+  ]
  }
 ]
