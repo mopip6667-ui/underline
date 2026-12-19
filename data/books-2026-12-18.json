@@ -1619,5 +1619,90 @@
     "apply": "Write one sentence on why your role matters now, not five years ago. If it's hard to write, start reshaping your work around it."
    }
   ]
+ },
+ {
+  "id": "wind-sand-and-stars-2026121819",
+  "title": "Wind, Sand and Stars",
+  "author": "Antoine de Saint-Exupéry",
+  "color": "#1c2f5e",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 668,
+  "source": "hourly",
+  "createdAt": 1797641597268,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The earth teaches us more than books, because it resists.",
+    "meaning": "The book opens with the idea that we discover who we are by struggling against real obstacles. For Saint-Exupéry, flying the mail over mountains, sea and desert was the hard test that showed him what people are made of.",
+    "apply": "Pick the task you have been avoiding because it pushes back. Do it first this week and note what it teaches you."
+   },
+   {
+    "type": "idea",
+    "text": "Learn the terrain from someone who has flown it.",
+    "meaning": "Before his first mail run over Spain, the veteran pilot Henri Guillaumet briefed him with a map. He skipped the big towns and pointed out a hidden stream, a farm and three orange trees that could make or wreck a forced landing.",
+    "apply": "Before a new deal or project, ask a veteran for the small local hazards they know. Write down the three details no manual mentions."
+   },
+   {
+    "type": "idea",
+    "text": "The mail must go through: duty creates the pilot.",
+    "meaning": "On the Aéropostale line between France, Africa and South America, pilots flew in fog and darkness with crude instruments. The rule that the mail came first gave their risky work purpose and turned ordinary men into a tight craft.",
+    "apply": "Name the one commitment your team must never miss. Protect it in your calendar before anything optional."
+   },
+   {
+    "type": "idea",
+    "text": "Mermoz: the pioneer who kept opening new routes.",
+    "meaning": "Jean Mermoz scouted night routes and Atlantic crossings for the line. He was lost at sea in 1936, and Saint-Exupéry writes of mourning a friend who would never come back, and of how slowly such losses sink in.",
+    "apply": "Thank a colleague who blazed the trail you now use. Credit them by name in your next update."
+   },
+   {
+    "type": "idea",
+    "text": "Guillaumet in the Andes: just take the next step.",
+    "meaning": "After crashing in the winter Andes in 1930, Guillaumet walked for days through snow. He survived by refusing to think about the whole distance and focusing on the next step, then the next.",
+    "apply": "When a project feels impossible, shrink it to the next concrete action. Do only that today."
+   },
+   {
+    "type": "idea",
+    "text": "To be a man is to be responsible.",
+    "meaning": "Guillaumet kept walking partly because he knew his comrades and his wife were counting on him. Saint-Exupéry argues that our dignity comes from feeling responsible for others, for our work, and for our small part of the world.",
+    "apply": "Pick one outcome you own fully this week. Tell your team you own it, and report back without excuses."
+   },
+   {
+    "type": "idea",
+    "text": "The one true luxury is human relationships.",
+    "meaning": "Comradeship among pilots, built through shared danger, mattered more to him than money or comfort. He warns that chasing only material reward leaves us with nothing that can't be bought.",
+    "apply": "Schedule coffee with a colleague you value but rarely see. Leave the laptop and agenda behind."
+   },
+   {
+    "type": "idea",
+    "text": "Perfection comes when there's nothing left to take away.",
+    "meaning": "In his chapter on the airplane as a tool, he observes that good design grows simpler, not more complex. The best machine becomes so refined that it disappears, like a pebble polished by the sea.",
+    "apply": "Take one model, memo or slide deck and cut 20% of it. Keep only what changes the reader's decision."
+   },
+   {
+    "type": "idea",
+    "text": "Love means looking outward together in the same direction.",
+    "meaning": "He writes that love is not two people staring at each other but sharing a common goal. The same holds for teams: people bond when they face the same horizon, not when they focus inward.",
+    "apply": "Open your next team meeting by restating the shared goal in one sentence. Tie every agenda item back to it."
+   },
+   {
+    "type": "idea",
+    "text": "Crash in the Libyan desert: thirst strips life bare.",
+    "meaning": "In 1935, trying to set a Paris–Saigon record, he and his mechanic André Prévot crashed in the Libyan desert. For days they walked without water, chasing mirages, before a Bedouin found them and saved their lives.",
+    "apply": "Stress-test your plans for the worst case: what if cash, data or a key person ran out? Write one backup step for each."
+   },
+   {
+    "type": "idea",
+    "text": "Water is not necessary to life; it is life.",
+    "meaning": "Rescued by a nomad who gave them water, he writes a famous hymn to water itself. Near death, he learned how much we take for granted until it's gone, and how a stranger's simple kindness can mean everything.",
+    "apply": "List three basics your work depends on that you never think about. Check one this week, such as backups or a key supplier."
+   },
+   {
+    "type": "idea",
+    "text": "In each person sleeps a murdered Mozart.",
+    "meaning": "On a train with exhausted Polish workers, he sees a sleeping child and fears that poverty and neglect will crush his gifts. What troubles him is not hardship itself but wasted human potential.",
+    "apply": "Identify one junior colleague whose talent is underused. Give them a stretch assignment and back them up."
+   }
+  ]
  }
 ]
