@@ -763,5 +763,90 @@
     "type": "idea"
    }
   ]
+ },
+ {
+  "id": "the-great-rebalancing-2026121909",
+  "title": "The Great Rebalancing",
+  "author": "Michael Pettis",
+  "color": "#14324a",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 682,
+  "source": "hourly",
+  "createdAt": 1797691992085,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Trade imbalances start at home, in savings and investment",
+    "meaning": "Pettis argues a country's trade surplus or deficit is the mirror image of the gap between what it saves and what it invests. Tariffs and currency rows treat the symptom; the cause lies in domestic policies that shape who earns and who spends.",
+    "apply": "When you read a trade headline this week, ask what is driving that country's savings rate, not just its exports."
+   },
+   {
+    "type": "idea",
+    "text": "Savings rates are set by policy, not national character",
+    "meaning": "High savings are often explained by culture or thrift. Pettis says they mostly reflect how income is split: when households get a small share of GDP, they consume little, and the nation saves a lot by default.",
+    "apply": "Look up household income as a share of GDP for one economy you follow and compare it to its savings rate."
+   },
+   {
+    "type": "idea",
+    "text": "China's growth model quietly taxed its households",
+    "meaning": "Low deposit rates, an undervalued currency and wages lagging productivity moved income from households to companies and the state. That funded a huge investment boom but held consumption to an unusually small share of the economy.",
+    "apply": "Map who pays the hidden costs in one business model you cover: customers, workers, savers or taxpayers."
+   },
+   {
+    "type": "idea",
+    "text": "Financial repression turns savers into subsidizers",
+    "meaning": "When banks pay depositors less than inflation and lend cheaply to favored borrowers, interest is effectively transferred from savers to borrowers. Pettis sees this as the core engine of China's investment-led growth.",
+    "apply": "Compare your cash yield with inflation this week; if it's negative, you are funding someone else's borrowing."
+   },
+   {
+    "type": "idea",
+    "text": "Investment booms eventually build what nobody needs",
+    "meaning": "Early investment in roads, ports and factories pays off. Keep pushing and returns fall, until projects are financed mainly by new debt. Pettis warns that GDP keeps looking strong while bad debt piles up underneath.",
+    "apply": "For one capital-heavy company, check whether return on invested capital is falling as capex rises."
+   },
+   {
+    "type": "idea",
+    "text": "One country's surplus must be someone else's deficit",
+    "meaning": "Globally, surpluses and deficits net to zero. If China, Germany and others save more than they invest, the excess must flow abroad, usually into the US, which then runs a deficit through higher spending or higher unemployment.",
+    "apply": "Sketch the other side of one big surplus: which country absorbs it, and through what asset purchases?"
+   },
+   {
+    "type": "idea",
+    "text": "Capital inflows can force deficits on the receiving country",
+    "meaning": "Pettis flips the usual story: the US is not simply a spendthrift borrowing from thrifty Asia. Foreign purchases of US assets push the dollar up and savings down, so American deficits are partly a result of choices made abroad.",
+    "apply": "Next time someone blames a deficit on one country's habits, ask what capital flows made it possible."
+   },
+   {
+    "type": "idea",
+    "text": "Germany's austerity helped cause Europe's debt crisis",
+    "meaning": "Wage restraint in Germany boosted its surplus, and German savings flowed into Spain, Ireland and Greece, inflating credit booms there. Pettis says the crisis was a shared imbalance, not just southern profligacy.",
+    "apply": "In any lender-borrower dispute you study, weigh the lender's role in creating the boom too."
+   },
+   {
+    "type": "idea",
+    "text": "Rebalancing means households must get a bigger slice",
+    "meaning": "For China to consume more, household income must grow faster than GDP. That means higher wages, higher deposit rates, a stronger currency or transferring state assets to households, each of which hurts powerful interests.",
+    "apply": "When a company or country promises 'rebalancing', list who must lose income for it to happen."
+   },
+   {
+    "type": "idea",
+    "text": "Healthy rebalancing means slower headline growth",
+    "meaning": "Pettis predicted, against the consensus of 2013, that China's GDP growth would slow sharply, to roughly 3–4% a year over the decade. Even a successful shift to consumption would come with lower growth for years.",
+    "apply": "Stress-test one forecast you rely on: what happens to your model if growth runs at half the expected rate?"
+   },
+   {
+    "type": "idea",
+    "text": "Debt limits force adjustment, chosen or not",
+    "meaning": "Imbalances can't last forever because the debt financing them can't grow faster than debt capacity. Countries either rebalance through policy or have it imposed by a crisis, which is usually far more painful.",
+    "apply": "Identify one balance sheet you track where debt is growing faster than income, and set a review trigger."
+   },
+   {
+    "type": "idea",
+    "text": "Watch the accounting identities, not the rhetoric",
+    "meaning": "The book's lasting tool is simple: savings minus investment equals the current account. Any story about trade, currencies or growth must add up under that identity, which exposes many popular arguments as incomplete.",
+    "apply": "Before trusting a macro thesis this week, check that it balances savings, investment and trade."
+   }
+  ]
  }
 ]
