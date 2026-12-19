@@ -1018,5 +1018,90 @@
     "apply": "List the one assumption your main model depends on most, and what happens to your position if it fails."
    }
   ]
+ },
+ {
+  "id": "crude-volatility-2026121912",
+  "title": "Crude Volatility",
+  "author": "Robert McNally",
+  "color": "#2f2f0f",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 685,
+  "source": "hourly",
+  "createdAt": 1797702773363,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Oil prices swing because nobody can react quickly",
+    "meaning": "McNally's core point: in the short run, people barely cut oil use when prices rise, and producers can't add barrels fast. With both sides inflexible, a small surplus or shortage forces a huge price move to clear the market.",
+    "apply": "Pick one commodity input in a company you cover and note how fast its buyers and suppliers can actually respond to price."
+   },
+   {
+    "type": "idea",
+    "text": "The first oil boom was also the first oil bust",
+    "meaning": "After Drake's 1859 well in Pennsylvania, prices lurched from boom to collapse as wildcatters rushed in. McNally treats this as oil's natural state: without someone controlling supply, the market overshoots in both directions.",
+    "apply": "Look at a hot sector you follow and list how quickly new supply could flood in if prices stay high."
+   },
+   {
+    "type": "idea",
+    "text": "Rockefeller tamed prices by controlling the pipes, not the wells",
+    "meaning": "Standard Oil dominated refining and transport, which let it discipline the chaotic drillers and steady prices for decades. Stability came from a private chokepoint, and it ended when the trust was broken up in 1911.",
+    "apply": "Map the chokepoint in one value chain you study: who controls transport or processing, and how much pricing power that gives them."
+   },
+   {
+    "type": "idea",
+    "text": "East Texas proved what happens when nobody is in charge",
+    "meaning": "The giant East Texas discovery in 1930 flooded a market already hit by the Depression, and prices fell to pennies a barrel. The crash showed that oil's boom-bust cycle returns as soon as supply discipline disappears.",
+    "apply": "Stress-test one producer you follow: what happens to its cash flow if prices halve for two years?"
+   },
+   {
+    "type": "idea",
+    "text": "Texas regulators quietly ran the world oil price",
+    "meaning": "The Texas Railroad Commission set production quotas, called prorationing, and Washington backed it by banning out-of-state 'hot oil' sales. By holding spare capacity in reserve, Texas kept prices remarkably stable for about four decades.",
+    "apply": "Find out who holds the spare capacity in a market you watch. That player usually sets the ceiling on prices."
+   },
+   {
+    "type": "idea",
+    "text": "The Seven Sisters managed supply abroad",
+    "meaning": "Outside the US, a handful of big Western oil companies controlled most production and coordinated how much to bring to market. Together with Texas prorationing, this kept international prices calm through the postwar decades.",
+    "apply": "When you study a stable industry, ask whether calm prices come from fundamentals or from a few players coordinating supply."
+   },
+   {
+    "type": "idea",
+    "text": "Stability ended when spare capacity ran out",
+    "meaning": "By the early 1970s Texas was producing flat out, so it could no longer cushion shortages. With the buffer gone, control passed to OPEC, and the 1973 embargo showed how powerful that new position was.",
+    "apply": "Check one market you follow for its buffer: inventory, spare plants or reserves. Thin buffers mean bigger price moves ahead."
+   },
+   {
+    "type": "idea",
+    "text": "OPEC is a weak cartel with real limits",
+    "meaning": "McNally shows OPEC struggled to hold quotas because members cheat and depend on oil revenue. Saudi Arabia often carried the burden as swing producer, but it abandoned that role in the mid-1980s and prices collapsed.",
+    "apply": "When a cartel or a dominant firm props up prices, estimate how long it can bear the cost before it gives up."
+   },
+   {
+    "type": "idea",
+    "text": "Periods of calm are the exception, not the rule",
+    "meaning": "Looking across 150 years, McNally argues that stable oil prices only happened when someone managed supply. Treating the calm decades as normal leads investors and policymakers to underestimate how violent swings can be.",
+    "apply": "Review a model you use and replace a flat price assumption with a high and low case drawn from history."
+   },
+   {
+    "type": "idea",
+    "text": "2014 marked a return to boom and bust",
+    "meaning": "When OPEC declined to cut output in late 2014 despite a glut, McNally saw it as the end of active price management. Without a willing swing producer, he argues oil has re-entered an era of sharp, unmanaged swings.",
+    "apply": "Look back at how a company you follow handled 2014–16. Its behaviour then is a guide for the next bust."
+   },
+   {
+    "type": "idea",
+    "text": "Shale reacts fast, but it is not a stabiliser",
+    "meaning": "US shale can ramp up or down in months rather than years, which shortens cycles. But drillers respond to their own profits, not to market stability, so shale adds supply after prices rise rather than holding spare capacity.",
+    "apply": "For a shale producer you study, find how quickly it says it can cut or add rigs, and what price triggers each move."
+   },
+   {
+    "type": "idea",
+    "text": "Plan for volatility instead of hoping it goes away",
+    "meaning": "McNally's conclusion is that consumers, companies and governments should prepare for large price swings rather than expect anyone to tame them. Hedging, stockpiles and flexible plans matter more than forecasts.",
+    "apply": "Write down how your portfolio or budget would cope with oil at half or double today's price, and note one hedge."
+   }
+  ]
  }
 ]
