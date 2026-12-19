@@ -253,5 +253,90 @@
     "apply": "Invite someone from a different team to review a problem you're stuck on. An outsider's toolkit can reframe it quickly."
    }
   ]
+ },
+ {
+  "id": "fault-lines-2026121903",
+  "title": "Fault Lines",
+  "author": "Raghuram G. Rajan",
+  "color": "#123f36",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 676,
+  "source": "hourly",
+  "createdAt": 1797670365233,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Crises grow from fault lines, not just greedy bankers.",
+    "meaning": "Rajan argues the 2008 crash came from deep stresses in the economy and politics, not only Wall Street misconduct. Blaming a few villains lets the underlying fractures survive into the next cycle.",
+    "apply": "When reviewing a failure this week, list the structural pressures behind it before naming any individual mistake."
+   },
+   {
+    "type": "idea",
+    "text": "Rising inequality met a political answer: easy credit.",
+    "meaning": "As middle-class incomes stagnated, Rajan says US politicians found it easier to expand housing credit than fix skills and education. He calls this the 'Let Them Eat Credit' response, the title of his first chapter.",
+    "apply": "Check whether a client's or company's revenue growth depends on customers borrowing more rather than earning more."
+   },
+   {
+    "type": "idea",
+    "text": "Housing policy pushed lending to people who couldn't repay.",
+    "meaning": "Government goals for Fannie Mae, Freddie Mac and the FHA encouraged loans to lower-income borrowers. Rajan argues this added fuel to subprime lending, though he stresses it was one cause among several.",
+    "apply": "In any real estate deal, stress-test the buyer pool: who is financing them, and what happens if that credit tightens?"
+   },
+   {
+    "type": "idea",
+    "text": "Export-led nations leaned on the over-borrowed American consumer.",
+    "meaning": "Germany, Japan and China grew by selling abroad while keeping domestic demand weak. That only worked because the US spent and borrowed, creating global imbalances that tied everyone to one fragile buyer.",
+    "apply": "For a company you follow, map how much of its demand comes from one customer or country, and price that concentration risk."
+   },
+   {
+    "type": "idea",
+    "text": "A thin safety net makes jobless recoveries politically explosive.",
+    "meaning": "With short unemployment benefits and health insurance tied to jobs, Rajan says US job losses hurt fast. That pressures governments and the Fed to stimulate hard and long after every downturn.",
+    "apply": "When forecasting policy, ask how long voters can tolerate unemployment; that sets how aggressive stimulus will be."
+   },
+   {
+    "type": "idea",
+    "text": "The Fed held rates too low, for too long.",
+    "meaning": "After the 2001 recession, Rajan argues, the Fed kept money cheap to fight a jobless recovery. Cheap money pushed investors toward riskier assets and inflated housing.",
+    "apply": "Add a line to your models showing how valuations would change if rates rose 2 points from today's level."
+   },
+   {
+    "type": "idea",
+    "text": "Markets came to expect rescues: the 'Greenspan put'.",
+    "meaning": "Investors believed the Fed would cut rates whenever markets fell. That belief encouraged more risk-taking, since the downside seemed partly insured by the central bank.",
+    "apply": "Identify one position you hold that only works if policymakers step in, and decide if you'd keep it without that support."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers chased 'fake alpha' by selling hidden tail risk.",
+    "meaning": "Rajan describes traders earning steady returns by taking risks that rarely blow up, like writing disaster insurance. Pay rewarded the good years while the rare losses fell on shareholders and taxpayers.",
+    "apply": "Ask of any too-smooth return stream: what rare event would wipe this out, and who absorbs the loss?"
+   },
+   {
+    "type": "idea",
+    "text": "He warned of this risk back in 2005.",
+    "meaning": "At the 2005 Jackson Hole conference, Rajan asked whether financial development had made the world riskier. He was widely criticised at the time; the crisis later made the talk famous.",
+    "apply": "Write down one unpopular risk you see in your sector now, with the evidence, so you can revisit it in a year."
+   },
+   {
+    "type": "idea",
+    "text": "Different financial systems clashed when money flowed freely.",
+    "meaning": "Relationship-based systems in emerging economies met arm's-length US markets. Rajan argues mixing them through volatile capital flows magnified booms and busts on both sides.",
+    "apply": "When investing abroad, note how local banks and governments lend; that shapes how a downturn there will unfold."
+   },
+   {
+    "type": "idea",
+    "text": "Real fixes are slow: skills, safety nets, sound incentives.",
+    "meaning": "Rajan's remedies include better education and training, a sturdier safety net that reduces panic stimulus, and making financiers bear more of their losses. He favours fixing causes over quick bailouts.",
+    "apply": "Pick one skill that raises your long-term earning power and schedule two hours for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "The fractures he described have not fully closed.",
+    "meaning": "The book's subtitle says hidden fractures 'still' threaten the economy. Rajan's point is that without structural reform, cheap credit and rescues will keep being the default response to pain.",
+    "apply": "Review your portfolio for exposure to a world where credit is cheap forever, and hedge one assumption."
+   }
+  ]
  }
 ]
