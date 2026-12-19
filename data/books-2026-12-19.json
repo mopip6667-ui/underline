@@ -338,5 +338,90 @@
     "apply": "Review your portfolio for exposure to a world where credit is cheap forever, and hedge one assumption."
    }
   ]
+ },
+ {
+  "id": "ford-the-men-and-the-machine-2026121904",
+  "title": "Ford: The Men and the Machine",
+  "author": "Robert Lacey",
+  "color": "#2e2a4f",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 677,
+  "source": "hourly",
+  "createdAt": 1797673985637,
+  "cards": [
+   {
+    "apply": "Write down what went wrong in your last failed project and one condition you'd insist on next time.",
+    "meaning": "Henry Ford left two car ventures before founding Ford Motor Company in 1903; the second was reorganised as Cadillac after he walked out. Lacey shows a stubborn mechanic who learned that he needed backers who would let him build his own way.",
+    "text": "A tinkerer failed twice before Ford Motor finally stuck",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one product or service you cover and ask: what would happen to demand if its price fell by half?",
+    "meaning": "The 1908 Model T was rugged, high-riding and easy to repair on farm roads. Ford kept cutting its price as volume grew, turning the car from a rich man's toy into everyday equipment for millions.",
+    "text": "Build one simple car the whole country can afford",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one recurring process you run and time each step; cut or automate the slowest hand-off first.",
+    "meaning": "At Highland Park in 1913 Ford brought the work to the worker on a moving line, borrowing ideas from meatpacking and mill conveyors. Chassis assembly time fell dramatically, and every cost saving went into lower prices.",
+    "text": "The moving line turned hours of work into minutes",
+    "type": "idea"
+   },
+   {
+    "apply": "Estimate what staff turnover really costs in a business you analyse: hiring, training and lost output.",
+    "meaning": "In 1914 Ford roughly doubled daily pay. Line work was so monotonous that turnover was crippling; higher wages bought a stable, trained workforce and brilliant publicity, and the costs were covered by productivity.",
+    "text": "The $5 day was a business decision, not charity",
+    "type": "idea"
+   },
+   {
+    "apply": "When you design an incentive, list the behaviours it rewards and the ones it quietly polices. Drop any you couldn't defend openly.",
+    "meaning": "To qualify for the $5 day, workers faced checks by Ford's Sociological Department, which visited homes to judge thrift, sobriety and family life. Lacey shows paternalism and control living inside the same policy.",
+    "text": "Generous pay came with intrusive strings attached",
+    "type": "idea"
+   },
+   {
+    "apply": "For one industrial company, sketch its value chain and mark which steps it owns versus buys. Ask why.",
+    "meaning": "Ford's vast Rouge complex took in iron ore, coal and rubber at one end and shipped finished cars at the other. Vertical integration gave control and scale, but also locked huge capital into one way of doing things.",
+    "text": "River Rouge: own every step from ore to car",
+    "type": "idea"
+   },
+   {
+    "apply": "List the assumptions behind your best-selling product or thesis. Which one would hurt most if customers changed?",
+    "meaning": "Ford refused to update the Model T while General Motors offered colours, credit and yearly models for every budget. By 1927 sales had collapsed and Ford shut his plants for months to retool for the Model A, ceding leadership.",
+    "text": "Loyalty to one winning product became a trap",
+    "type": "idea"
+   },
+   {
+    "apply": "If you manage people, give one capable report a decision this week that you won't reverse.",
+    "meaning": "Edsel Ford became president in 1919, yet his father overruled and belittled him, often through enforcer Harry Bennett. Edsel had real taste in design, but he never ran the company freely and died in 1943, aged 49.",
+    "text": "A founder who would not let his heir lead",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask your team anonymously what problem they're afraid to raise. Fix one item visibly.",
+    "meaning": "Harry Bennett's Service Department spied on and intimidated workers. In the 1937 Battle of the Overpass his men beat UAW organisers, and Ford became the last big Detroit carmaker to recognise the union, in 1941.",
+    "text": "Fear became a management system at Ford",
+    "type": "idea"
+   },
+   {
+    "apply": "When assessing a founder-led company, add key-person and reputation risk to your notes, not just strategy.",
+    "meaning": "Ford's newspaper, the Dearborn Independent, published antisemitic attacks in the 1920s. Lacey treats this as part of the story: the man's private obsessions carried his public authority and harmed people and the brand.",
+    "text": "The founder's prejudices stained the company's name",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one business line you track and check whether its unit economics are actually measured, or just assumed.",
+    "meaning": "Henry Ford II took control in 1945 of a company with chaotic accounts. He fired Bennett, hired GM veteran Ernest Breech and the 'Whiz Kids', including Robert McNamara, and installed modern financial controls.",
+    "text": "A 28-year-old rebuilt Ford with numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next launch or pitch, talk to three real customers and write down what surprised you.",
+    "meaning": "The heavily researched Edsel car of 1958 flopped, while Lee Iacocca's Mustang of 1964 became a hit by reading young buyers well. Lacey's long view: Ford thrived when it understood customers, and stumbled when it served itself.",
+    "text": "Data can't save a product nobody asked for",
+    "type": "idea"
+   }
+  ]
  }
 ]
