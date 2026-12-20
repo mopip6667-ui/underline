@@ -1273,5 +1273,90 @@
     "apply": "Before attributing a company's success to one input, list the non-energy factors, like management and culture, that also drove it."
    }
   ]
+ },
+ {
+  "id": "radical-candor-2026122015",
+  "title": "Radical Candor",
+  "author": "Kim Scott",
+  "color": "#3a2a5c",
+  "library": "business",
+  "shelf": "operators",
+  "order": 712,
+  "source": "hourly",
+  "createdAt": 1797799989141,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Great bosses care personally and challenge directly",
+    "meaning": "Kim Scott, who managed teams at Google and Apple, defines Radical Candor as doing both at once. Caring without challenging leaves people uninformed; challenging without caring leaves them hurt and defensive.",
+    "apply": "Pick one colleague you manage or work with closely and note one thing you value about them and one thing they could do better."
+   },
+   {
+    "type": "idea",
+    "text": "Four quadrants: candor, aggression, empathy, insincerity",
+    "meaning": "Plotting care against challenge gives four zones: Radical Candor, Obnoxious Aggression (challenge without care), Ruinous Empathy (care without challenge) and Manipulative Insincerity (neither). Most of us drift between them daily.",
+    "apply": "After your next feedback conversation, name which quadrant you landed in and what would have moved you toward candor."
+   },
+   {
+    "type": "idea",
+    "text": "Ruinous empathy is the most common failure",
+    "meaning": "Scott says most managers err by being too nice: they soften or skip criticism to spare feelings. She tells of an employee she never told the truth to, who was blindsided when she finally had to fire him.",
+    "apply": "List one piece of criticism you have been sitting on for over a month and schedule a short private talk to deliver it."
+   },
+   {
+    "type": "idea",
+    "text": "Ask for criticism before you give it",
+    "meaning": "Feedback works best when it starts with the boss. Asking your team to criticise you shows you can take it, teaches you what they see, and builds the trust that makes your own criticism easier to hear.",
+    "apply": "Ask a direct report what you could do, or stop doing, to make working with you easier, then stay silent until they answer."
+   },
+   {
+    "type": "idea",
+    "text": "Embrace the discomfort of the silence",
+    "meaning": "When you ask for feedback, people often deflect at first. Scott advises tolerating the awkward pause and counting quietly rather than filling it, because the real answer usually comes after the silence.",
+    "apply": "Next time you ask for input in a meeting, wait a full ten seconds before speaking again."
+   },
+   {
+    "type": "idea",
+    "text": "Reward the candor you receive, or it stops",
+    "meaning": "How you react to criticism decides whether you get more. Defensiveness shuts people down; thanking them and visibly acting on a point proves that speaking up is safe.",
+    "apply": "Take one piece of feedback you got recently and make a visible change this week, then tell the person who raised it."
+   },
+   {
+    "type": "idea",
+    "text": "Feedback is measured at the listener's ear",
+    "meaning": "What counts is not what you meant but what the other person heard. Scott urges checking how your words landed instead of assuming good intentions were enough.",
+    "apply": "After giving feedback, ask the person to sum up what they took from it, and correct any gap on the spot."
+   },
+   {
+    "type": "idea",
+    "text": "Keep it humble, helpful, immediate and in person",
+    "meaning": "Scott's guidance for criticism: offer it humbly, aim to help, give it soon after the event, say it face to face, and praise in public but criticise in private. Address the work, never the person's personality.",
+    "apply": "Give one piece of feedback within a day of the moment it relates to, in a two-minute private conversation."
+   },
+   {
+    "type": "idea",
+    "text": "Praise must be as specific as criticism",
+    "meaning": "Vague praise like 'great job' teaches nothing. Specific, sincere praise shows people exactly what to repeat and makes your criticism more credible, because they know you notice the good too.",
+    "apply": "Send one teammate a note naming the exact thing they did well this week and why it mattered."
+   },
+   {
+    "type": "idea",
+    "text": "Rock stars and superstars need different things",
+    "meaning": "Scott contrasts people on a steady growth path (rock stars), who want stability and mastery, with those on a steep path (superstars), who want new challenges. Both are vital, and the labels describe a season, not a fixed identity.",
+    "apply": "For each person you work with, note whether they want growth or stability right now, and check it in your next one-on-one."
+   },
+   {
+    "type": "idea",
+    "text": "Career talks start with a person's life story",
+    "meaning": "Her 'career conversations' move from life story to future dreams to an 18-month plan. Knowing what drives someone lets you give work that moves them toward their goals.",
+    "apply": "In your next one-on-one, ask a colleague what they would want to be doing in five years, and listen for the motive."
+   },
+   {
+    "type": "idea",
+    "text": "Get stuff done: listen, debate, decide, then learn",
+    "meaning": "Scott's 'Get Stuff Done Wheel' runs from listening and clarifying ideas, through debating and deciding, to persuading, executing and learning. Skipping steps, especially debate, leads to poor decisions or weak buy-in.",
+    "apply": "Before your team's next big decision, set aside a separate meeting just to debate options, with the decision made afterwards."
+   }
+  ]
  }
 ]
