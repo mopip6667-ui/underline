@@ -848,5 +848,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "1453"
+ },
+ {
+  "id": "the-distracted-mind-2026122010",
+  "title": "The Distracted Mind",
+  "author": "Adam Gazzaley & Larry D. Rosen",
+  "color": "#4a1d3a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 707,
+  "source": "hourly",
+  "createdAt": 1797781988457,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Our ancient brains are stuck in a high-tech world.",
+    "meaning": "Gazzaley, a neuroscientist, and Rosen, a psychologist, argue that distraction is not a modern character flaw. It comes from a brain built for goal pursuit meeting an environment engineered to pull attention away from those goals.",
+    "apply": "Notice one moment today when you drift from a task. Write down what pulled you: a device, a person or your own thoughts."
+   },
+   {
+    "type": "idea",
+    "text": "We set big goals, but our control to reach them lags.",
+    "meaning": "The book calls this the goal-interference problem. The prefrontal cortex lets us set complex, long-range goals, yet the cognitive control needed to carry them out has not evolved as far. The gap between the two is where distraction lives.",
+    "apply": "Pick your one most important goal for this week. Ask which of your daily habits most often interferes with it."
+   },
+   {
+    "type": "idea",
+    "text": "Cognitive control has three parts: attention, working memory, goal management.",
+    "meaning": "Attention lets us select and sustain focus; working memory holds information in mind; goal management lets us juggle and switch tasks. Each has firm capacity limits, and understanding them explains why we feel overloaded.",
+    "apply": "Before a deep task, clear working memory by writing down open loops on paper so your mind isn't holding them."
+   },
+   {
+    "type": "idea",
+    "text": "Interference comes as distractions or as interruptions.",
+    "meaning": "Distractions are irrelevant inputs we try to ignore, like a ping or a nearby conversation. Interruptions happen when we deliberately pursue a second goal at the same time, such as answering a message mid-report. Both degrade performance.",
+    "apply": "For one afternoon, tally each break in focus as either a distraction (it came to you) or an interruption (you chose it)."
+   },
+   {
+    "type": "idea",
+    "text": "Multitasking is really rapid task switching, and every switch costs.",
+    "meaning": "The brain cannot fully run two demanding tasks in parallel. It toggles between them, and each switch has a cost in time and accuracy as it reloads the rules and context of the other task.",
+    "apply": "Batch similar work: answer all emails in two set windows today instead of checking them between other tasks."
+   },
+   {
+    "type": "idea",
+    "text": "We forage for information like animals forage for food.",
+    "meaning": "The authors borrow the marginal value theorem from ecology: an animal leaves a food patch when its returns fall below what it expects elsewhere. We do the same with information, and technology makes the next patch only a tap away.",
+    "apply": "When you feel the urge to switch tabs, ask whether the current task has truly run dry or just got hard."
+   },
+   {
+    "type": "idea",
+    "text": "Easy access to new patches makes us leave tasks too soon.",
+    "meaning": "When moving to a fresh source of information costs almost nothing, foraging logic tells us to hop more often. Phones and browsers have lowered the travel time between patches to near zero, so we switch constantly.",
+    "apply": "Add friction: log out of one distracting site or move a social app off your home screen this week."
+   },
+   {
+    "type": "idea",
+    "text": "Boredom and anxiety push us to switch, not just novelty.",
+    "meaning": "Internal states drive much of our foraging. Boredom with the current task makes the next one look better, and anxiety about missing messages pulls us back to our devices. Rewards from new information reinforce the loop.",
+    "apply": "When you reach for your phone, name the feeling first: bored, anxious or curious. Naming it gives you a moment to choose."
+   },
+   {
+    "type": "idea",
+    "text": "Cognitive control matures late and declines with age.",
+    "meaning": "The prefrontal systems behind control keep developing into young adulthood and weaken in later life. Gazzaley's lab found older adults focus on relevant information about as well as younger ones but struggle more to suppress irrelevant input.",
+    "apply": "When designing work for a mixed-age team, cut background noise and interruptions; it helps everyone, but some more than others."
+   },
+   {
+    "type": "idea",
+    "text": "Driving while on the phone is interference at its most dangerous.",
+    "meaning": "The authors use driving to show that the limits of control are real, not theoretical. Even hands-free conversations draw on the same attention needed for the road, so the danger isn't only in your hands.",
+    "apply": "Make a rule for this week: no calls or messages while driving, hands-free included. Set an auto-reply if needed."
+   },
+   {
+    "type": "idea",
+    "text": "Control can be trained, including with purpose-built games.",
+    "meaning": "Gazzaley's team built NeuroRacer, a driving game demanding multitasking. Older adults who trained on it improved at the game, and the gains carried over to untrained measures of working memory and sustained attention.",
+    "apply": "Treat focus like fitness: schedule one daily session of single-tasking and gradually extend its length."
+   },
+   {
+    "type": "idea",
+    "text": "Change your habits: tech breaks, nature, exercise and sleep.",
+    "meaning": "The authors recommend cutting access to distractions, and Rosen's tech breaks: check your device briefly, then put it away for a set stretch. Time in nature, physical exercise, meditation and good sleep all support cognitive control.",
+    "apply": "Try tech breaks today: check your phone for a minute, then set a timer for 15 minutes of focused work and repeat."
+   }
+  ]
  }
 ]
