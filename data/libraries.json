@@ -19,8 +19,8 @@
        "t": "Quality of Earnings"
       },
       {
-       "t": "100 Baggers",
-       "a": "Christopher Mayer"
+       "t": "What I Learned About Investing from Darwin",
+       "a": "Pulak Prasad"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "The PayPal Wars",
-       "a": "Eric M. Jackson"
+       "t": "Power and Progress",
+       "a": "Daron Acemoglu & Simon Johnson"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "American Steel"
       },
       {
-       "t": "Ford: The Men and the Machine",
-       "a": "Robert Lacey"
+       "t": "Steel Titan",
+       "a": "Robert Hessen"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Crude Volatility",
-       "a": "Robert McNally"
+       "t": "Energy and Civilization",
+       "a": "Vaclav Smil"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "F.I.A.S.C.O."
       },
       {
-       "a": "Raghuram G. Rajan",
-       "t": "Fault Lines"
+       "t": "On the Brink",
+       "a": "Henry M. Paulson Jr."
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "Starbucked",
-       "a": "Taylor Clark"
+       "t": "In-N-Out Burger",
+       "a": "Stacy Perman"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Never Pay the First Bill"
       },
       {
-       "t": "The Healing of America",
-       "a": "T. R. Reid"
+       "t": "Doctored",
+       "a": "Charles Piller"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "a": "Michael Pettis",
-       "t": "The Great Rebalancing"
+       "t": "Golden Fetters",
+       "a": "Barry Eichengreen"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "The Discoverers"
       },
       {
-       "t": "The Clockwork Universe",
-       "a": "Edward Dolnick"
+       "a": "Edward Dolnick",
+       "t": "The Clockwork Universe"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Islam's Quantum Question"
       },
       {
-       "t": "The Canon of Medicine",
-       "a": "Ibn Sina (Avicenna)"
+       "t": "The Map of Knowledge",
+       "a": "Violet Moller"
       }
      ]
     },
@@ -239,12 +239,12 @@
        "t": "Life's Greatest Secret"
       },
       {
-       "a": "Jim Al-Khalili & Johnjoe McFadden",
-       "t": "Life on the Edge"
-      },
-      {
        "a": "Jonathan B. Losos",
        "t": "Improbable Destinies"
+      },
+      {
+       "t": "Life's Edge",
+       "a": "Carl Zimmer"
       }
      ]
     }
@@ -269,9 +269,8 @@
        "t": "Emperor of Rome"
       },
       {
-       "t": "The Civil War",
-       "a": "Julius Caesar",
-       "free": true
+       "t": "Hadrian",
+       "a": "Anthony Everitt"
       }
      ]
     },
@@ -288,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "Caliphate: The History of an Idea",
-       "a": "Hugh Kennedy"
+       "t": "1453",
+       "a": "Roger Crowley"
       }
      ]
     },
@@ -306,8 +305,8 @@
        "t": "Nelson: Britannia's God of War"
       },
       {
-       "t": "The Campaigns of Napoleon",
-       "a": "David G. Chandler"
+       "t": "Masters of Command",
+       "a": "Barry Strauss"
       }
      ]
     },
@@ -320,12 +319,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Timothy May",
-       "t": "The Mongol Art of War"
+       "a": "Neil Price",
+       "t": "Children of Ash and Elm"
       },
       {
-       "t": "Children of Ash and Elm",
-       "a": "Neil Price"
+       "t": "The Western Way of War",
+       "a": "Victor Davis Hanson"
       }
      ]
     }
@@ -351,7 +350,7 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Euthyphro",
+       "t": "Timaeus",
        "a": "Plato",
        "free": true
       }
@@ -362,16 +361,16 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "Emily Wilson",
-       "t": "The Greatest Empire"
-      },
-      {
        "a": "A. A. Long",
        "t": "Epictetus: A Stoic and Socratic Guide to Life"
       },
       {
        "a": "Massimo Pigliucci & Gregory Lopez",
        "t": "A Handbook for New Stoics"
+      },
+      {
+       "t": "Stoicism and Emotion",
+       "a": "Margaret Graver"
       }
      ]
     },
@@ -385,14 +384,14 @@
        "t": "The Praise of Folly"
       },
       {
-       "t": "Ethics",
        "a": "Baruch Spinoza",
-       "free": true
+       "free": true,
+       "t": "Ethics"
       },
       {
-       "t": "An Enquiry Concerning Human Understanding",
        "a": "David Hume",
-       "free": true
+       "free": true,
+       "t": "An Enquiry Concerning Human Understanding"
       }
      ]
     }
@@ -417,8 +416,8 @@
        "t": "The Hidden Brain"
       },
       {
-       "t": "How Emotions Are Made",
-       "a": "Lisa Feldman Barrett"
+       "a": "Lisa Feldman Barrett",
+       "t": "How Emotions Are Made"
       }
      ]
     },
@@ -435,8 +434,8 @@
        "t": "Safe Haven"
       },
       {
-       "t": "Capital Ideas",
-       "a": "Peter L. Bernstein"
+       "t": "A Demon of Our Own Design",
+       "a": "Richard Bookstaber"
       }
      ]
     },
@@ -453,8 +452,8 @@
        "t": "Mindware"
       },
       {
-       "a": "Chip Heath & Dan Heath",
-       "t": "Decisive"
+       "t": "Sources of Power",
+       "a": "Gary Klein"
       }
      ]
     }
@@ -479,8 +478,8 @@
        "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "The Lean Startup",
-       "a": "Eric Ries"
+       "t": "Crossing the Chasm",
+       "a": "Geoffrey A. Moore"
       }
      ]
     },
@@ -497,8 +496,8 @@
        "t": "The Great CEO Within"
       },
       {
-       "t": "The Making of a Manager",
-       "a": "Julie Zhuo"
+       "t": "Radical Candor",
+       "a": "Kim Scott"
       }
      ]
     }
@@ -523,8 +522,8 @@
        "t": "The Practicing Mind"
       },
       {
-       "t": "Do Hard Things",
-       "a": "Steve Magness"
+       "t": "Hidden Potential",
+       "a": "Adam Grant"
       }
      ]
     },
@@ -533,16 +532,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Amishi Jha",
-       "t": "Peak Mind"
-      },
-      {
        "a": "Adam Gazzaley & Larry Rosen",
        "t": "The Distracted Mind"
       },
       {
-       "t": "The Extended Mind",
-       "a": "Annie Murphy Paul"
+       "a": "Annie Murphy Paul",
+       "t": "The Extended Mind"
+      },
+      {
+       "t": "Irresistible",
+       "a": "Adam Alter"
       }
      ]
     }
