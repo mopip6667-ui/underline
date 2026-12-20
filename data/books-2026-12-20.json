@@ -423,5 +423,90 @@
   "shelf": "banking",
   "source": "hourly",
   "title": "On the Brink"
+ },
+ {
+  "id": "power-play-2026122005",
+  "title": "Power Play",
+  "author": "Tim Higgins",
+  "color": "#4a0f0f",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 702,
+  "source": "hourly",
+  "createdAt": 1797763987312,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Tesla was founded by two engineers, not by Musk",
+    "meaning": "Martin Eberhard and Marc Tarpenning started Tesla in 2003. Elon Musk led the 2004 funding round and became chairman. Higgins shows how the founding story became contested, and how control followed the person writing the cheques.",
+    "apply": "Before your next deal or project, write down who holds the decision rights, not just who has the idea."
+   },
+   {
+    "type": "idea",
+    "text": "The Roadster's cost blew up before it shipped",
+    "meaning": "The first car paired a Lotus Elise-based body with a pack of thousands of laptop-style lithium-ion cells. Engineering changes and supplier problems pushed costs far above the planned price, and Eberhard was pushed out in 2007.",
+    "apply": "Rebuild the unit cost of one product you sell or cover from the bottom up, and compare it with the price."
+   },
+   {
+    "type": "idea",
+    "text": "A 'secret master plan' funded the future",
+    "meaning": "Musk's 2006 plan was simple: sell an expensive, low-volume car, use the money to build a cheaper one, then a mass-market one. The Roadster mattered less as a product than as a step to fund the next car.",
+    "apply": "For a growth company you follow, map which current product is paying for the next one, and test that the cash really flows."
+   },
+   {
+    "type": "idea",
+    "text": "In late 2008 Tesla nearly ran out of cash",
+    "meaning": "As the financial crisis hit, Musk took over as CEO and, with the company close to bankruptcy, pushed through a funding round in December 2008 that kept the company alive. Survival depended on investors deciding to keep going rather than on the business model.",
+    "apply": "Check one holding's cash runway: months of cash divided by monthly burn. Know the number before a crisis tests it."
+   },
+   {
+    "type": "idea",
+    "text": "Partners and a federal loan bought time",
+    "meaning": "A Daimler investment in 2009 and a $465 million Department of Energy loan gave Tesla breathing room. Toyota's investment came with the old NUMMI plant in Fremont, bought cheaply, which gave Tesla a real car factory.",
+    "apply": "List the strategic partners behind a company you analyse and ask what each one gets out of the deal."
+   },
+   {
+    "type": "idea",
+    "text": "Selling direct meant fighting the dealers",
+    "meaning": "Tesla skipped franchised dealers and opened its own stores, often in malls, to control the pitch and the price. That brought legal fights with dealer groups state by state, but it let Tesla own the customer relationship.",
+    "apply": "Identify the middleman in your industry and estimate the margin you could keep, and the fights you'd start, by going direct."
+   },
+   {
+    "type": "idea",
+    "text": "The Model S proved electric cars could be the best cars",
+    "meaning": "Launched in 2012, the Model S won major awards and showed EVs could be fast and desirable, not just worthy. Yet the company still faced cash crunches as it scaled service, stores and charging at once.",
+    "apply": "Separate 'great product' from 'great business' in your next pitch: check margins and capital needs, not just reviews."
+   },
+   {
+    "type": "idea",
+    "text": "Feature ambition made the Model X late",
+    "meaning": "The Model X's falcon-wing doors and other showpiece features caused long delays and quality problems. Higgins presents it as a case of design flair outrunning what the factory could build reliably.",
+    "apply": "Before adding one more feature to your project, ask what it does to the delivery date and the defect rate."
+   },
+   {
+    "type": "idea",
+    "text": "Model 3 'production hell' nearly broke the company",
+    "meaning": "Tesla promised a mass-market car and took huge reservations, then struggled to build it in 2017 and 2018. Over-automated lines failed, and Tesla even set up an extra assembly line under a tent at Fremont to hit targets.",
+    "apply": "When a company guides to a steep production ramp, model a slower one and see what it does to cash."
+   },
+   {
+    "type": "idea",
+    "text": "Musk later admitted too much automation was a mistake",
+    "meaning": "After the ramp stalled, Musk said publicly that excessive automation had been his error and that people were underrated. Robots worked best once the process was stable; before that, flexible humans fixed problems faster.",
+    "apply": "Automate a work process only after doing it by hand enough times to know where it breaks."
+   },
+   {
+    "type": "idea",
+    "text": "One tweet about 'funding secured' cost him the chair",
+    "meaning": "In August 2018 Musk tweeted that he had funding secured to take Tesla private at $420 a share. The SEC sued; the settlement fined Musk and Tesla $20 million each and made him step down as chairman.",
+    "apply": "Treat public statements about deals as binding. Run anything market-moving past someone else before you send it."
+   },
+   {
+    "type": "idea",
+    "text": "The bet paid off, but burned through people",
+    "meaning": "By 2020 Tesla was profitable, had built a Shanghai factory at speed, and its shares soared. Higgins counts the cost too: a long line of executives and engineers who left exhausted, and a company tied tightly to one leader.",
+    "apply": "Add key-person risk to your next company review: what happens to the thesis if the founder steps away?"
+   }
+  ]
  }
 ]
