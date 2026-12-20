@@ -1358,5 +1358,90 @@
     "apply": "Before your team's next big decision, set aside a separate meeting just to debate options, with the decision made afterwards."
    }
   ]
+ },
+ {
+  "id": "golden-fetters-2026122016",
+  "title": "Golden Fetters",
+  "author": "Barry Eichengreen",
+  "color": "#5c3a14",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 713,
+  "source": "hourly",
+  "createdAt": 1797803580891,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The gold standard ran on credibility and cooperation, not autopilot",
+    "meaning": "Eichengreen argues the classical gold standard never worked automatically. It held because markets believed governments would defend convertibility, and because central banks helped each other in a crisis.",
+    "apply": "Pick one 'automatic' rule in your portfolio or business and write down what really keeps it working."
+   },
+   {
+    "type": "idea",
+    "text": "Before 1914, markets trusted that gold came first",
+    "meaning": "With limited suffrage and weak labour movements, governments could raise rates and accept unemployment to defend gold. Because investors expected this, capital flowed in to stabilise a weak currency rather than fleeing.",
+    "apply": "When you assess a peg or a policy promise, ask who bears the pain of keeping it and whether they can resist."
+   },
+   {
+    "type": "idea",
+    "text": "In a crisis, central banks quietly lent each other gold",
+    "meaning": "In the 1890 Baring crisis the Bank of England borrowed gold from the Banque de France and Russia. Eichengreen shows such collaboration was the hidden backstop that let the system survive shocks.",
+    "apply": "Map who would backstop your key counterparties in a stress event, and what happens if they refuse."
+   },
+   {
+    "type": "idea",
+    "text": "World War I broke both pillars at once",
+    "meaning": "The war politicised monetary policy, as wider voting rights and organised labour made deflation costly. War debts and reparations also poisoned relations, so the cooperation of the prewar era vanished.",
+    "apply": "List the regime changes since your key investment thesis was written and test whether its assumptions still hold."
+   },
+   {
+    "type": "idea",
+    "text": "The rebuilt 1920s system was a fragile imitation",
+    "meaning": "Countries returned to gold, often stretching reserves with foreign currencies in a gold-exchange standard. Britain went back in 1925 at its prewar parity, an overvalued rate that forced painful deflation.",
+    "apply": "Check whether any asset you own is priced off a 'return to normal' level that may no longer fit today's economy."
+   },
+   {
+    "type": "idea",
+    "text": "Surplus countries hoarded gold; deficit countries paid the price",
+    "meaning": "The US and France piled up gold but sterilised it instead of expanding credit. The burden of adjustment fell on deficit countries, which had to contract, pushing deflation across the world.",
+    "apply": "In any trade or partnership imbalance you study, ask who is forced to adjust and who can simply wait."
+   },
+   {
+    "type": "idea",
+    "text": "Gold turned a downturn into a global depression",
+    "meaning": "This is the book's core claim: the gold standard transmitted and amplified the shock after 1929. To defend their gold, central banks raised rates and cut credit just when economies needed the opposite.",
+    "apply": "When you model a recession, add a line for policy constraints that could make authorities tighten instead of ease."
+   },
+   {
+    "type": "idea",
+    "text": "Defending gold meant central banks couldn't rescue their banks",
+    "meaning": "Acting as lender of last resort risked draining reserves and signalling doubt about convertibility. So during banking panics, central banks were tied by the very rule meant to give confidence.",
+    "apply": "Look at a bank or lender you follow and ask what would stop its backstop from acting in a run."
+   },
+   {
+    "type": "idea",
+    "text": "1931: from a Vienna bank to Britain leaving gold",
+    "meaning": "The failure of Austria's Creditanstalt in May 1931 set off runs that spread to Germany and then to sterling. In September 1931 Britain suspended convertibility, and the system began to unravel.",
+    "apply": "Trace one chain of contagion from a small failure to a big one in a market you cover, and note the weak links."
+   },
+   {
+    "type": "idea",
+    "text": "Leave gold sooner, recover sooner",
+    "meaning": "Eichengreen, building on his work with Jeffrey Sachs, shows that countries that dropped gold early, like Britain in 1931, recovered faster. France and the 'gold bloc' held on until 1936 and suffered longest.",
+    "apply": "Compare two firms that faced the same shock: note how quickly each cut a losing commitment and how they fared."
+   },
+   {
+    "type": "idea",
+    "text": "Devaluation freed countries to expand, not just to steal trade",
+    "meaning": "Critics called devaluation beggar-thy-neighbour. Eichengreen argues its main benefit was releasing monetary policy, so if everyone had devalued together, all could have reflated.",
+    "apply": "Before calling a rival's move zero-sum, ask whether it also expands the market you both compete in."
+   },
+   {
+    "type": "idea",
+    "text": "Mindsets kept the fetters locked",
+    "meaning": "Policymakers treated gold as the foundation of sound money and feared inflation even amid deflation. Eichengreen shows ideas, not just mechanics, kept them shackled long after the system had failed.",
+    "apply": "Name one belief your team treats as sacred and ask what evidence would make you drop it."
+   }
+  ]
  }
 ]
