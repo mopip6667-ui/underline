@@ -338,5 +338,90 @@
     "apply": "Pick one report you rely on and ask: is it built on numbers or on real evidence? If neither, stop leaning on it."
    }
   ]
+ },
+ {
+  "id": "on-the-brink-2026122004",
+  "author": "Henry M. Paulson Jr.",
+  "cards": [
+   {
+    "apply": "For each lender or REIT you follow, compare short-term debt maturing within a year to its liquid assets. Flag any where the gap would force asset sales.",
+    "meaning": "Paulson shows that Bear Stearns, Lehman and others funded long-dated, hard-to-sell assets with overnight repo. When lenders doubted the collateral, funding vanished in days. Solvency questions became liquidity crises faster than anyone could analyse the books.",
+    "text": "Leverage plus short-term funding lights every panic",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one counterparty your firm relies on and write down what happens to your trades, deposits or credit lines if it fails over a weekend.",
+    "meaning": "In March 2008 JPMorgan bought Bear with the New York Fed taking on about $29 billion of its riskier assets. Paulson argues letting Bear fail chaotically would have spread to every firm it traded with, though critics say it taught markets to expect bailouts.",
+    "text": "Bear Stearns fell in a week and set the template",
+    "type": "idea"
+   },
+   {
+    "apply": "When you negotiate a backstop, covenant or credit line, ask for more capacity than your base case needs. Credibility often comes from visible size.",
+    "meaning": "Seeking emergency powers over Fannie Mae and Freddie Mac in mid-2008, Paulson argued that broad, credible authority would calm markets more than a small fix. Weeks later Treasury still had to use it, placing both firms in conservatorship in September.",
+    "text": "Ask for a bazooka so you never fire it",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing any company, list which of its advantages depend on an implied government backstop, and ask how the thesis holds if that backstop is withdrawn.",
+    "meaning": "The two mortgage giants held or guaranteed trillions in mortgages with thin capital, and investors worldwide assumed Washington stood behind them. Paulson describes that implicit guarantee as a flaw that turned their losses into a national emergency.",
+    "text": "Fannie and Freddie were private profits on a public guarantee",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the decision chain on your biggest pending deal. Identify which outside approver could block it at the last minute, and contact them early.",
+    "meaning": "Paulson says the government lacked authority to take over and wind down a failing investment bank, and no buyer would close without a guarantee. Barclays' deal collapsed when British regulators would not approve it in time, leaving bankruptcy.",
+    "text": "Lehman failed partly because no one had the tools",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a holding's top customers, lenders and counterparties. Note where trouble at one of them would directly hit the company you own.",
+    "meaning": "The day after Lehman's bankruptcy, AIG needed an $85 billion Fed loan because it had sold credit protection to banks worldwide. A money market fund holding Lehman paper also broke the buck, sparking runs on funds thought to be as safe as cash.",
+    "text": "One failure exposed the whole web of hidden links",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you ask for a large budget or approval, add the oversight, limits and reporting that sceptics will demand. Draft it as if your harshest critic will read it.",
+    "meaning": "Treasury's first TARP request was very short and gave the Secretary sweeping discretion. Paulson admits it read like a blank cheque, and the House rejected an expanded version on September 29, 2008, before a revised bill passed days later.",
+    "text": "A three-page plan for $700 billion lost the room",
+    "type": "idea"
+   },
+   {
+    "apply": "When a decision needs several stakeholders, list each one's personal risk in saying yes. Address that risk directly rather than repeating your own urgency.",
+    "meaning": "Paulson recounts pleading with congressional leaders, at one point literally kneeling before Speaker Pelosi, to keep the deal alive. Markets wanted action within hours, while lawmakers faced angry voters who saw a Wall Street bailout.",
+    "text": "Politics moves at its own speed, even in a crisis",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit one plan you committed to this quarter. Ask whether its core assumption still holds and, if not, write down the faster alternative.",
+    "meaning": "TARP was sold as a way to buy toxic mortgage assets, but pricing them proved slow and complex. As conditions worsened, Paulson switched to injecting capital directly into banks, accepting criticism for reversing himself publicly.",
+    "text": "Change the plan when the facts change",
+    "type": "idea"
+   },
+   {
+    "apply": "When rolling out an unpopular but necessary change, start with your most respected teams so others do not read adoption as a sign of weakness.",
+    "meaning": "On October 13, 2008, Paulson summoned the heads of nine major banks and had them accept $125 billion in government capital together. Including healthy banks removed the stigma, so no single bank looked weak for taking money.",
+    "text": "Nine bankers, one room, one afternoon",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next post-mortem, separate two questions: who caused the problem, and what limits the damage now. Solve the second before debating the first.",
+    "meaning": "Paulson hated rescuing firms that had taken reckless risks and worried it would encourage more. He concludes that in a true panic, preventing a systemic collapse that hurts ordinary people has to come before punishing those responsible.",
+    "text": "Moral hazard is real, but so is a collapse",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-page plan for how your team or portfolio would cope with a sudden 30% drop in funding or revenue, while things are calm.",
+    "meaning": "Paulson closes by urging stronger capital and liquidity rules, oversight of systemic risk, and a legal way to wind down big nonbanks. Many of these ideas shaped the 2010 Dodd-Frank Act, though debate continues over whether it went far enough.",
+    "text": "Fix the system before the next crisis, not during it",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a2e4a",
+  "createdAt": 1797760407122,
+  "library": "finance",
+  "order": 701,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "On the Brink"
  }
 ]
