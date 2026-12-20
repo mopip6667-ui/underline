@@ -593,5 +593,90 @@
     "apply": "Pick one judgment you make often, log your prediction each time, and compare it with the result a month later."
    }
   ]
+ },
+ {
+  "id": "quality-of-earnings-2026122007",
+  "title": "Quality of Earnings",
+  "author": "Thornton L. O'glove",
+  "color": "#2a3a1e",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 704,
+  "source": "hourly",
+  "createdAt": 1797771191671,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Earnings are an opinion; their quality is the real question",
+    "meaning": "O'glove argues that reported profit reflects many management choices about timing and estimates. Two companies with the same earnings can differ hugely in how sustainable and cash-backed those earnings are.",
+    "apply": "Pick one holding and list three accounting choices that could move its reported earnings without changing its cash."
+   },
+   {
+    "type": "idea",
+    "text": "Skip the glossy letter; start with the notes",
+    "meaning": "The chairman's letter is marketing. The footnotes, accounting-policy notes and detailed schedules are where changes in estimates and one-off items get disclosed, often quietly.",
+    "apply": "Next time you read an annual report, read the accounting-policy note and the notes on income before the CEO letter."
+   },
+   {
+    "type": "idea",
+    "text": "Receivables outrunning sales is a red flag",
+    "meaning": "When accounts receivable grow much faster than revenue, a company may be loosening credit terms or booking sales early. The profit is on paper; the cash has not arrived and may never.",
+    "apply": "Compare receivables growth with revenue growth over the last four quarters for a company you follow. Flag any big gap."
+   },
+   {
+    "type": "idea",
+    "text": "Swelling inventories often foreshadow trouble",
+    "meaning": "Inventory piling up faster than sales can mean weak demand, future markdowns, or overproduction that spreads fixed costs and flatters margins today. Each can hit earnings later.",
+    "apply": "Calculate days of inventory for one company over three years. Ask why it moved before trusting the margin trend."
+   },
+   {
+    "type": "idea",
+    "text": "Strip out one-time gains before judging growth",
+    "meaning": "Asset sales, settlements and other nonrecurring items can make a weak year look strong. O'glove insists on separating earnings from ongoing operations from these one-offs.",
+    "apply": "Rebuild last year's EPS for one company excluding every gain labelled unusual or nonrecurring. Compare growth rates."
+   },
+   {
+    "type": "idea",
+    "text": "Changed estimates can manufacture profits",
+    "meaning": "Lengthening depreciation lives, changing inventory methods or adjusting reserves can lift earnings with no change in the business. A switch that helps profit deserves extra scrutiny.",
+    "apply": "Search a company's filings for 'change in estimate' or 'change in accounting' and quantify the earnings effect."
+   },
+   {
+    "type": "idea",
+    "text": "A falling tax rate is not operating growth",
+    "meaning": "Earnings per share can rise simply because the effective tax rate fell. O'glove treats tax-driven gains as lower quality because they rarely repeat or reflect better operations.",
+    "apply": "Look at pre-tax income growth alongside net income growth for one stock. If they diverge, find out why."
+   },
+   {
+    "type": "idea",
+    "text": "Watch what management stops spending",
+    "meaning": "Cutting advertising, research or maintenance can boost this year's profit while weakening the business. Earnings that rise as discretionary spending falls deserve caution.",
+    "apply": "Track R&D and marketing as a percentage of sales for a company you cover. Note any sharp drops near earnings targets."
+   },
+   {
+    "type": "idea",
+    "text": "Capitalized costs push today's expenses into tomorrow",
+    "meaning": "When a company records spending as an asset rather than an expense, current profit rises. If those costs never produce future revenue, the bill arrives later as a write-off.",
+    "apply": "Check whether a company's capitalized costs are growing faster than revenue. Treat rapid growth as a warning."
+   },
+   {
+    "type": "idea",
+    "text": "Pension assumptions can quietly inflate profit",
+    "meaning": "Raising the assumed return on pension assets or the discount rate can cut reported pension expense. The real obligation does not shrink; only the accounting does.",
+    "apply": "For a firm with a large pension, compare its assumed return on plan assets with peers. Higher-than-peer means lower quality."
+   },
+   {
+    "type": "idea",
+    "text": "Earnings without cash flow are suspect",
+    "meaning": "Over time, operating cash flow should roughly track net income. A persistent gap where profits rise but cash does not often means earnings are being stretched.",
+    "apply": "Chart net income against operating cash flow for five years for one stock. Investigate any widening gap."
+   },
+   {
+    "type": "idea",
+    "text": "Dividends must be covered by real cash",
+    "meaning": "O'glove checks whether dividends are paid from cash generated by operations or from borrowing and asset sales. A dividend funded by debt is a warning, not a sign of strength.",
+    "apply": "Divide free cash flow by dividends paid for one income stock. Below 1.0 for several years warrants a closer look."
+   }
+  ]
  }
 ]
