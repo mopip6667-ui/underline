@@ -763,5 +763,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Crossing the Chasm"
+ },
+ {
+  "id": "1453-2026122009",
+  "author": "Roger Crowley",
+  "cards": [
+   {
+    "apply": "List one asset you rely on mainly for its past reputation. Ask what it would actually be worth if tested tomorrow.",
+    "meaning": "Crowley opens with Constantinople in decline: a shrunken capital of perhaps fifty thousand people, still guarded by the land walls built under Theodosius II. Its prestige far outweighed its real strength, and both sides knew it.",
+    "text": "A city of a thousand years, defended by memory and walls",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the single objective that would matter most to your year. Check whether this week's calendar actually serves it.",
+    "meaning": "Mehmed II was about twenty-one when he besieged the city. Crowley shows him as secretive, studious and obsessed with taking Constantinople, a goal earlier Muslim armies had failed to reach for centuries.",
+    "text": "A young sultan who wanted one prize above all",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big negotiation or bid, map who controls the inputs your counterparty depends on. Leverage often sits upstream.",
+    "meaning": "In 1452 Mehmed built the fortress of Rumeli Hisarı on the European shore of the Bosphorus, opposite an older Ottoman fort. With cannon on both banks he could stop ships reaching the city from the Black Sea.",
+    "text": "Cut the supply line before you strike",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one skilled person or vendor you might be underpaying or ignoring. Ask what happens if a rival hires them.",
+    "meaning": "Orban, a Hungarian gun founder, first offered his services to Constantine XI, who could not pay him. He went to Mehmed instead and cast huge bronze bombards that battered walls once thought unbreakable.",
+    "text": "The cannon maker the emperor could not afford",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one moat in a business you follow that predates a new technology. Test whether it still holds against that technology.",
+    "meaning": "The Theodosian walls had beaten sieges for a thousand years, but they were built before gunpowder. Crowley treats the siege as a turning point where artillery began to make medieval fortifications obsolete.",
+    "text": "Old defences meet a new technology",
+    "type": "idea"
+   },
+   {
+    "apply": "If you're counting on outside support for a project, get it confirmed in writing this week rather than assuming it.",
+    "meaning": "Constantine accepted union with the Latin Church to win Western aid, which angered many of his own people. In the end only small groups of Venetians, Genoese and others came, and the defenders were badly outnumbered.",
+    "text": "A divided Christendom sent almost no help",
+    "type": "idea"
+   },
+   {
+    "apply": "Put your most capable person on the single most critical point of a project, not spread across everything.",
+    "meaning": "Giovanni Giustiniani Longo arrived with several hundred soldiers and was given command of the land walls. His skill at repairing breaches overnight kept the city alive for weeks against far larger forces.",
+    "text": "A Genoese professional led the defence",
+    "type": "idea"
+   },
+   {
+    "apply": "When you're outgunned, look for the one structural edge you have, such as quality, speed or expertise, and fight on that ground.",
+    "meaning": "On 20 April a handful of large Christian ships with supplies fought their way past the Ottoman navy into the harbour. The defeat humiliated Mehmed and showed that higher ships and experienced crews could beat numbers.",
+    "text": "Four ships broke through the whole Ottoman fleet",
+    "type": "idea"
+   },
+   {
+    "apply": "When the obvious path is blocked, list three routes nobody considers practical. Cost one of them properly before dismissing it.",
+    "meaning": "A boom across the Golden Horn kept the Ottoman fleet out. Mehmed had dozens of ships hauled on rollers over the hill behind Galata and launched them into the harbour, forcing the defenders to stretch thin.",
+    "text": "When the harbour was chained, Mehmed moved ships over land",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what risk in your work is invisible from the surface. Set up one simple check that would reveal it early.",
+    "meaning": "Ottoman miners tunnelled toward the walls, and the defenders dug countermines to find and destroy them. Crowley credits an engineer named John Grant with leading this hidden fight, though little is known about him.",
+    "text": "A siege fought underground as well as on the walls",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one role in your team or portfolio that depends on a single person. Write down who steps in if they're gone tomorrow.",
+    "meaning": "In the final assault on 29 May, Giustiniani was badly wounded and carried from the walls. His departure spread panic, the Janissaries pushed through, and Constantine XI died fighting; his body was never identified.",
+    "text": "One wounded commander, and the line collapsed",
+    "type": "idea"
+   },
+   {
+    "apply": "After any major win, plan the integration as carefully as the deal itself. Draft the first 90 days before you celebrate.",
+    "meaning": "Mehmed made the city his capital, repopulated it and styled himself heir to the Roman emperors. Crowley argues 1453 shaped how Islam and the West saw each other for centuries afterwards.",
+    "text": "Conquest ended one empire and remade another",
+    "type": "idea"
+   }
+  ],
+  "color": "#5a3a12",
+  "createdAt": 1797778371638,
+  "library": "history",
+  "order": 706,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "1453"
  }
 ]
