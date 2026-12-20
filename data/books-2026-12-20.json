@@ -1528,5 +1528,90 @@
     "apply": "Share one cost-saving tactic that worked for you with a colleague or friend facing a large medical bill."
    }
   ]
+ },
+ {
+  "id": "the-map-of-knowledge-2026122018",
+  "title": "The Map of Knowledge",
+  "author": "Violet Moller",
+  "color": "#5a1f3d",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 715,
+  "source": "hourly",
+  "createdAt": 1797810783209,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Knowledge survives by travelling, not by staying put.",
+    "meaning": "Moller follows three bodies of Greek learning, Euclid's geometry, Ptolemy's astronomy and Galen's medicine, from about 500 to 1500. They survived because people kept carrying, copying and translating them from city to city.",
+    "apply": "Pick one key document or model on your team that lives in one person's head or folder and share a copy with a colleague this week."
+   },
+   {
+    "type": "idea",
+    "text": "Alexandria built the first great machine for collecting ideas.",
+    "meaning": "The Ptolemies' Museum and Library gathered scholars and scrolls from across the Mediterranean. Euclid worked there, and Ptolemy and Galen drew on its culture, making the city the starting point of the book's journey.",
+    "apply": "Set up one shared place (a folder, a wiki page) where your team's best research and models are collected and easy to find."
+   },
+   {
+    "type": "idea",
+    "text": "Libraries die slowly, through neglect more than one great fire.",
+    "meaning": "Moller stresses that Alexandria's library faded over centuries of political turmoil and declining support. Knowledge is lost less by single disasters than by people ceasing to copy, fund and use it.",
+    "apply": "Look for one valuable process at work that nobody maintains anymore and either update it or write down how it works."
+   },
+   {
+    "type": "idea",
+    "text": "Baghdad turned translation into a state project.",
+    "meaning": "Under the Abbasid caliphs, especially al-Mamun, patrons paid handsomely for Greek works to be rendered into Arabic. The House of Wisdom became the symbol of a movement that preserved and extended ancient science.",
+    "apply": "If your team relies on knowledge in another 'language' (code, legal, a foreign market), fund one person's time to translate it for everyone."
+   },
+   {
+    "type": "idea",
+    "text": "Translators were scholars, not mere copyists.",
+    "meaning": "Hunayn ibn Ishaq rendered much of Galen into Syriac and Arabic, comparing manuscripts to fix errors. Thinkers like al-Khwarizmi built new mathematics on top, so the Arabic tradition improved what it received.",
+    "apply": "When you inherit a model or report, don't just reuse it: check one assumption against the source and note an improvement."
+   },
+   {
+    "type": "idea",
+    "text": "Córdoba made al-Andalus a gateway between worlds.",
+    "meaning": "The Umayyad rulers of Spain built Córdoba into a rich capital whose libraries, above all al-Hakam II's, became famous. Learning from the East flowed here, setting up its later passage into Latin Europe.",
+    "apply": "Find a colleague in a different region or function and swap the single most useful thing each of you has learned this year."
+   },
+   {
+    "type": "idea",
+    "text": "Toledo's conquest opened Arabic science to Latin Europe.",
+    "meaning": "After Christian forces took Toledo in 1085, its Arabic libraries drew translators from across Europe. Gerard of Cremona came for the Almagest and translated dozens of works from Arabic into Latin.",
+    "apply": "Treat a merger, reorg or new hire as a chance to absorb knowledge: ask what the other side does better and write it down."
+   },
+   {
+    "type": "idea",
+    "text": "Salerno shows how practice and books reinforce each other.",
+    "meaning": "Southern Italy's medical school combined hands-on healing with texts. Constantine the African's Latin versions of Arabic medical works, made at nearby Monte Cassino, fed its teaching and spread Galenic medicine.",
+    "apply": "Pair one piece of reading this week with a real task, and apply the idea the same day you read it."
+   },
+   {
+    "type": "idea",
+    "text": "Palermo thrived because many cultures shared one court.",
+    "meaning": "Norman Sicily mixed Greek, Arabic and Latin speakers, and its rulers patronised scholars from all three. A Latin Almagest was made there directly from the Greek, showing how a tolerant hub multiplies routes for ideas.",
+    "apply": "Invite someone with a very different background into your next planning discussion and ask them to challenge the plan."
+   },
+   {
+    "type": "idea",
+    "text": "Venice's printers made ideas cheap, fixed and abundant.",
+    "meaning": "By the late 1400s Venice was a centre of the new printing trade. Erhard Ratdolt's 1482 edition was the first printed Euclid, and presses like Aldus Manutius's spread classical texts far faster than scribes ever could.",
+    "apply": "Turn one piece of know-how you repeat often into a template or checklist others can reuse without you."
+   },
+   {
+    "type": "idea",
+    "text": "Cities matter more than lone geniuses in this story.",
+    "meaning": "Moller's heroes are networks: patrons, libraries, trade routes and communities of scholars. Each city mattered because it gathered money, manuscripts and talent in one place at the right moment.",
+    "apply": "Map who in your network funds, connects and challenges your work, and reach out to one of them this week."
+   },
+   {
+    "type": "idea",
+    "text": "Europe's Renaissance stood on a long Arabic bridge.",
+    "meaning": "The book's larger point is that the knowledge Renaissance Europe celebrated had been preserved, corrected and enlarged for centuries in the Islamic world. The 'rebirth' was really a hand-off across cultures.",
+    "apply": "When crediting an idea or success, trace its full history and name the earlier contributors, not just the final team."
+   }
+  ]
  }
 ]
