@@ -1698,5 +1698,90 @@
     "apply": "Ask how your brand would look to its harshest critic at ten times its size, and address one weakness now."
    }
   ]
+ },
+ {
+  "id": "the-mongol-art-of-war-2026121920",
+  "title": "The Mongol Art of War",
+  "author": "Timothy May",
+  "color": "#5a3a12",
+  "library": "history",
+  "shelf": "warrior",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The Mongol army was a system, not a horde",
+    "meaning": "May argues the Mongols won not through sheer numbers but through organisation, training and discipline. They were often outnumbered, yet beat larger armies across Asia and into Europe.",
+    "apply": "Pick one result your team gets and map the system behind it, not the heroes. Note which step would break if one person left."
+   },
+   {
+    "type": "idea",
+    "text": "Decimal units: tens, hundreds, thousands, ten-thousands",
+    "meaning": "Chinggis Khan organised troops into arbans (10), jaguns (100), mingghans (1,000) and tumens (10,000). Each level had a clear commander, so orders moved fast and units could be combined or split at will.",
+    "apply": "Check your team's structure: does every person know exactly who they report to and who reports to them? Fix one fuzzy line this week."
+   },
+   {
+    "type": "idea",
+    "text": "Breaking tribes to build loyalty to the state",
+    "meaning": "Units were deliberately mixed so soldiers from rival tribes served together. Loyalty shifted from clan chiefs to Chinggis Khan and his family, which cut the feuds that had long split the steppe.",
+    "apply": "On your next cross-team project, mix people from different groups on purpose and give them one shared goal to own."
+   },
+   {
+    "type": "idea",
+    "text": "The great hunt was a training ground for war",
+    "meaning": "The nerge, a huge ring hunt, drilled warriors in coordination, signals and holding a line across vast distances. Peacetime hunting kept the army practised between campaigns.",
+    "apply": "Turn a routine task into a rehearsal: run a short drill of a process you'll need under pressure, like a quarter-end close."
+   },
+   {
+    "type": "idea",
+    "text": "Every rider brought several spare horses",
+    "meaning": "Each warrior led a string of remounts, switching to fresh horses so the army could cover long distances quickly. Mobility let them choose where and when to fight.",
+    "apply": "Build slack into a key resource: name a backup for one critical person, supplier or data source you rely on."
+   },
+   {
+    "type": "idea",
+    "text": "Feigned retreat lured enemies into traps",
+    "meaning": "A favourite tactic was to fake a rout, draw pursuers into a stretched-out chase, then turn and surround them. It worked because Mongol units were disciplined enough to retreat in order.",
+    "apply": "Before chasing a 'sure thing' that looks too easy, ask what you'd see if it were a trap. Write that down first."
+   },
+   {
+    "type": "idea",
+    "text": "Arrows first, close combat last",
+    "meaning": "Horse archers wore enemies down from range with the composite bow, and heavier cavalry charged only once the foe was weakened and disordered. Mongols preferred not to trade blows on even terms.",
+    "apply": "Soften a hard decision before the big meeting: share data and pre-wire key people so the final push is easy."
+   },
+   {
+    "type": "idea",
+    "text": "Spies and scouts came before soldiers",
+    "meaning": "The Mongols gathered intelligence through merchants, scouts and envoys before invading, learning roads, politics and weak points. Screens of scouts ranged far ahead of the main army.",
+    "apply": "Before your next pitch or investment, spend an hour on primary research: talk to one customer, supplier or ex-employee."
+   },
+   {
+    "type": "idea",
+    "text": "The yam relay carried orders across an empire",
+    "meaning": "The yam was a network of relay stations with fresh horses and supplies. Messengers could cross huge distances quickly, keeping a vast empire informed and commanded.",
+    "apply": "Shorten one slow information loop: set up a weekly one-line update from the people closest to the work."
+   },
+   {
+    "type": "idea",
+    "text": "They borrowed siege skills from the people they beat",
+    "meaning": "Steppe horsemen had no siege tradition, so the Mongols recruited Chinese and Muslim engineers to build catapults and other engines. Absorbing outside talent let them take walled cities.",
+    "apply": "Name a skill gap your team keeps working around, and find one outside expert or hire who can fill it."
+   },
+   {
+    "type": "idea",
+    "text": "Terror was used as a deliberate weapon",
+    "meaning": "Cities that resisted were often destroyed, and news of it spread to persuade others to surrender without a fight. May treats this as calculated strategy, while noting its enormous human cost.",
+    "apply": "Notice how reputation does your negotiating for you. Ask what one past action is signalling to your counterparties now."
+   },
+   {
+    "type": "idea",
+    "text": "Rivals eventually copied the Mongol way",
+    "meaning": "Neighbours such as the Mamluks, Muscovy and later steppe powers adopted Mongol methods and organisation. An edge that works gets copied, so it fades unless renewed.",
+    "apply": "List one competitive advantage your firm or a stock you own relies on, and estimate how long before rivals copy it."
+   }
+  ],
+  "order": 693,
+  "createdAt": 1797731579176
  }
 ]
