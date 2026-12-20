@@ -678,5 +678,90 @@
     "apply": "Divide free cash flow by dividends paid for one income stock. Below 1.0 for several years warrants a closer look."
    }
   ]
+ },
+ {
+  "id": "crossing-the-chasm-2026122008",
+  "author": "Geoffrey A. Moore",
+  "cards": [
+   {
+    "apply": "Pick one product or idea you're backing and write down which adopter group its current buyers belong to.",
+    "meaning": "Moore builds on the technology adoption life cycle: innovators, early adopters, early majority, late majority and laggards. Each group buys for different reasons, so a pitch that wins one group can fail with the next.",
+    "text": "Markets adopt new technology in five distinct groups",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a company you cover: is its growth coming from enthusiasts or from mainstream buyers? Check customer lists for the answer.",
+    "meaning": "Small cracks separate every group, but the chasm lies between early adopters and the early majority. Many tech companies stall here: early sales look strong, then growth suddenly dries up.",
+    "text": "The deadliest gap sits between visionaries and pragmatists",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite your next pitch twice: once as a leap forward, once as a low-risk upgrade. Use the version that fits the listener.",
+    "meaning": "Early adopters want a breakthrough that gives them a leap over rivals and will tolerate rough edges. Pragmatists want a safe, proven productivity gain with minimal disruption to how they already work.",
+    "text": "Visionaries buy a revolution; pragmatists buy an improvement",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next proposal, find one reference from someone in the buyer's own industry, not just an impressive name.",
+    "meaning": "Mainstream buyers want to see peers in their own industry using the product first. That creates a catch-22: you can't win them without references, and you can't get references without winning them.",
+    "text": "Pragmatists only trust references from other pragmatists",
+    "type": "idea"
+   },
+   {
+    "apply": "List your targets this quarter and cut them to the one segment where you could realistically become the leader.",
+    "meaning": "Moore's D-Day analogy: concentrate all your force on a single niche segment you can dominate, rather than spreading thin across the whole market. Winning one niche creates the references pragmatists need.",
+    "text": "Cross the chasm by storming one narrow beachhead",
+    "type": "idea"
+   },
+   {
+    "apply": "For a business you analyse, map which adjacent segment its strongest niche could unlock next, and why.",
+    "meaning": "In the bowling-alley model, a dominant position in one segment becomes the launch point for adjacent segments that share customers or uses. Each win makes the next one easier.",
+    "text": "Win one niche, then knock over the next pin",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask three customers or stakeholders what problem would make them act this month, not someday.",
+    "meaning": "A beachhead segment should have real, urgent pain that current options don't solve. Nice-to-have value won't move cautious mainstream buyers to change vendors or habits.",
+    "text": "Target customers with a compelling reason to buy",
+    "type": "idea"
+   },
+   {
+    "apply": "For one offering you sell or evaluate, list every extra piece a buyer needs to actually get the result. Mark the gaps.",
+    "meaning": "The core product is rarely enough. Mainstream buyers need everything required to get the promised result: integration, support, training, partners and standards. Gaps in that whole product kill adoption.",
+    "text": "Pragmatists buy the whole product, not the gadget",
+    "type": "idea"
+   },
+   {
+    "apply": "Describe your product or idea in one line using two familiar comparisons: what it replaces and what it resembles.",
+    "meaning": "Pragmatists struggle to evaluate something with no category. Moore advises naming a market alternative buyers already spend on and a product alternative with similar technology, positioning yourself between them.",
+    "text": "Create the competition so buyers can place you",
+    "type": "idea"
+   },
+   {
+    "apply": "Fill in Moore's template for a current project and test it on a colleague. If they can't repeat it, simplify.",
+    "meaning": "Moore offers a template: for a target customer with a specific need, the product is a category offering a key benefit; unlike the main alternative, it provides a key differentiator. Clarity beats cleverness.",
+    "text": "Compress positioning into a two-sentence claim",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next stock or vendor review, identify who leads each niche, not just who has the biggest total revenue.",
+    "meaning": "Pragmatists favour the leader because it brings a safer whole product, more partners and lower risk. That's why dominating a small segment beats being a minor player in a big one.",
+    "text": "Mainstream buyers prefer to buy from the market leader",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your team's goals still reward early-stage heroics. Adjust one metric toward repeatable mainstream wins.",
+    "meaning": "Crossing the chasm shifts a company from pioneering to serving mainstream customers. Moore notes that pioneers who thrived on novelty may chafe at the discipline settlers need, and incentives must change too.",
+    "text": "The team that built the early market may need to change",
+    "type": "idea"
+   }
+  ],
+  "color": "#0e3d3d",
+  "createdAt": 1797774779832,
+  "library": "business",
+  "order": 705,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Crossing the Chasm"
  }
 ]
