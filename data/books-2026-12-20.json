@@ -253,5 +253,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "The Clockwork Universe"
+ },
+ {
+  "id": "an-enquiry-concerning-human-understanding-2026122003",
+  "title": "An Enquiry Concerning Human Understanding",
+  "author": "David Hume",
+  "color": "#3b2a1a",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 700,
+  "source": "hourly",
+  "createdAt": 1797756790969,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Be a philosopher; but, amidst all your philosophy, be still a man.",
+    "meaning": "Hume opens by warning against thinking cut off from life. Abstract reasoning is worth doing, but it must stay connected to action, company and common sense, or it turns into gloomy, useless speculation.",
+    "apply": "Before presenting your next big analysis, ask one non-specialist colleague whether its conclusion makes practical sense."
+   },
+   {
+    "type": "idea",
+    "text": "Every idea is a faded copy of an impression",
+    "meaning": "Hume splits perceptions into vivid impressions (what we see and feel) and fainter ideas (what we think). Any idea we can't trace back to an impression, he suggests, is probably an empty word.",
+    "apply": "Pick one buzzword in your team's plans and ask: what concrete observation does it stand for? If none, drop it."
+   },
+   {
+    "type": "idea",
+    "text": "The mind links thoughts by resemblance, nearness and cause",
+    "meaning": "Hume names three principles that connect ideas: resemblance, contiguity in time or place, and cause and effect. They explain why one thought leads to another, in memory, stories and daydreams.",
+    "apply": "When a pitch or memo feels disjointed, reorder it so each point follows from the last by cause and effect."
+   },
+   {
+    "type": "idea",
+    "text": "Two kinds of knowledge: logic, and matters of fact",
+    "meaning": "Relations of ideas, like maths, are certain because denying them is a contradiction. Matters of fact can always be otherwise. Later writers call this split 'Hume's fork'.",
+    "apply": "Sort the claims in your next model into 'true by definition' and 'depends on the world'. Stress-test only the second group."
+   },
+   {
+    "type": "quote",
+    "text": "That the sun will not rise tomorrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise.",
+    "meaning": "Hume's point: no fact about the world can be proven by logic alone. We expect sunrise because of experience, not because its failure is unthinkable. That gap is the heart of his scepticism.",
+    "apply": "Find one assumption in your forecasts treated as certain, such as rates or demand, and write down what would happen if it broke."
+   },
+   {
+    "type": "idea",
+    "text": "Cause and effect is learned only by experience",
+    "meaning": "Looking at an object for the first time, no amount of reasoning tells you its effects; Adam, Hume says, couldn't infer that water would drown him. Every causal belief rests on observed past cases.",
+    "apply": "Before trusting a new strategy's 'obvious' effect, look for a past case where something similar was actually tried."
+   },
+   {
+    "type": "idea",
+    "text": "Nothing in reason guarantees the future will resemble the past",
+    "meaning": "All our inferences from experience assume nature is uniform, but that assumption can't be proven without circular reasoning. This is the 'problem of induction', still debated by philosophers of science.",
+    "apply": "When a backtest looks great, ask what changed in the market structure that could make the past a bad guide."
+   },
+   {
+    "type": "quote",
+    "text": "Custom, then, is the great guide of human life.",
+    "meaning": "Hume's 'sceptical solution': we don't reason our way to expecting the future, habit does it for us. After seeing two things joined many times, the mind simply expects one when it sees the other.",
+    "apply": "List three habits of judgement you rely on at work and check whether the conditions that formed them still hold."
+   },
+   {
+    "type": "idea",
+    "text": "We never see causation, only one thing following another",
+    "meaning": "Hume looks for the 'necessary connection' between cause and effect and finds no impression of it. What we have is constant conjunction plus the mind's felt expectation, which we project onto the world.",
+    "apply": "In your next data review, label which links are measured correlations and which are causal stories you're adding."
+   },
+   {
+    "type": "idea",
+    "text": "Free will and necessity are compatible",
+    "meaning": "Human actions are as regular as physical events, Hume argues, which is why we can predict behaviour. Liberty just means acting according to our own will, not being constrained, so it fits with necessity.",
+    "apply": "When predicting a client or rival, base it on their incentives and track record rather than what they say they'll do."
+   },
+   {
+    "type": "quote",
+    "text": "A wise man, therefore, proportions his belief to the evidence.",
+    "meaning": "In 'Of Miracles' Hume argues testimony for a miracle must be weighed against the uniform experience of nature's laws. A miracle is credible only if the testimony being false would be even more miraculous.",
+    "apply": "Rate your confidence in one bold claim from a vendor or report from 1 to 10, then list the evidence that justifies the number."
+   },
+   {
+    "type": "quote",
+    "text": "Commit it then to the flames: for it can contain nothing but sophistry and illusion.",
+    "meaning": "Hume closes with 'mitigated scepticism': keep inquiry to maths and to reasoning from experience. A book offering neither, he says, deserves burning. It's a rhetorical test that inspired later empiricists.",
+    "apply": "Pick one report you rely on and ask: is it built on numbers or on real evidence? If neither, stop leaning on it."
+   }
+  ]
  }
 ]
