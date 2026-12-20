@@ -1783,5 +1783,90 @@
   ],
   "order": 693,
   "createdAt": 1797731579176
+ },
+ {
+  "id": "fly-by-wire-2026121921",
+  "title": "Fly by Wire",
+  "author": "William Langewiesche",
+  "color": "#0e3d3d",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 694,
+  "source": "hourly",
+  "createdAt": 1797735188229,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The Miracle on the Hudson was engineered, not just piloted",
+    "meaning": "Langewiesche retells US Airways Flight 1549, which lost both engines to Canada geese after leaving LaGuardia in January 2009. He argues the happy ending owed as much to the Airbus A320's design as to the crew.",
+    "apply": "Next time a project succeeds, list the systems and tools that made it possible, not just the people who got credit."
+   },
+   {
+    "type": "idea",
+    "text": "Ordinary seconds can become the whole test",
+    "meaning": "The geese hit less than two minutes after takeoff, at roughly 2,800 feet. The glide to the river lasted only a few minutes, leaving no time for anything but trained instinct and fast triage.",
+    "apply": "Pick one high-stakes situation at work and rehearse your first three moves so they are automatic under pressure."
+   },
+   {
+    "type": "idea",
+    "text": "Fly-by-wire puts a computer between pilot and wings",
+    "meaning": "In the A320, stick inputs go to flight computers that move the control surfaces. It was the first airliner to use this system, and it reshaped how pilots and machines share control of the airplane.",
+    "apply": "Map where software already sits between your decisions and their results, and check you know what it does on its own."
+   },
+   {
+    "type": "idea",
+    "text": "Airbus built limits the pilot cannot break",
+    "meaning": "Airbus's envelope protection stops the airplane from stalling or overstressing itself, however hard the pilot pulls. Langewiesche credits engineer Bernard Ziegler as the driving force behind this philosophy.",
+    "apply": "Add one hard guardrail to a process this week, such as a position limit or a required second sign-off."
+   },
+   {
+    "type": "idea",
+    "text": "Boeing and Airbus disagree about who gets the final word",
+    "meaning": "Boeing traditionally left the pilot with ultimate authority, while Airbus trusted the computer to override dangerous inputs. The book uses Flight 1549 to show what each philosophy is betting on.",
+    "apply": "When designing a team rule, decide openly whether people may override it and when, rather than leaving it vague."
+   },
+   {
+    "type": "idea",
+    "text": "Protection lets the pilot fly right at the edge",
+    "meaning": "During the flare over the water, Sullenberger could pull for maximum lift while the computers held the plane just short of a stall. The system let a human use all the performance without falling off the cliff.",
+    "apply": "Find a safety net that would let your team take bolder bets, such as a stop-loss or a staged rollout."
+   },
+   {
+    "type": "idea",
+    "text": "Sullenberger's genius was a fast, honest judgment call",
+    "meaning": "Returning to LaGuardia or diverting to Teterboro was tempting, but Sullenberger judged he could not reach either runway. Choosing the river early, rather than hoping, gave the glide its best chance.",
+    "apply": "When a plan is failing, set a short deadline to choose the realistic option instead of the hoped-for one."
+   },
+   {
+    "type": "idea",
+    "text": "Checklists and crews divide the cognitive load",
+    "meaning": "First Officer Jeff Skiles worked the engine-restart checklist while Sullenberger flew. The procedure was built for higher altitudes, but splitting tasks kept both men focused on what only they could do.",
+    "apply": "In your next crisis meeting, assign one person to run the checklist and one to make the calls."
+   },
+   {
+    "type": "idea",
+    "text": "The hero story hides the system",
+    "meaning": "Langewiesche argues the media cast Sullenberger as a lone savior, which flattered the public but misread how modern aviation works. Skill mattered, yet so did engineers, training, and a crew working in sync.",
+    "apply": "In your next postmortem, give credit and blame to process and design as well as individuals."
+   },
+   {
+    "type": "idea",
+    "text": "Bird strikes were a known and growing risk",
+    "meaning": "The book shows that collisions with birds were common and that geese populations had grown around airports. Engines were certified to survive some birds, but not a flock of large geese.",
+    "apply": "Review one risk you have filed as rare and check whether the data say it is actually becoming more frequent."
+   },
+   {
+    "type": "idea",
+    "text": "Automation makes accidents rarer and stranger",
+    "meaning": "As computers take over routine flying, remaining failures tend to be unusual events the designers never fully foresaw. That makes deep human skill more valuable, not less, for the rare moments it counts.",
+    "apply": "Practise the manual version of one automated task, so you can still do it when the tool fails."
+   },
+   {
+    "type": "idea",
+    "text": "Everyone survived because many small things went right",
+    "meaning": "All 155 people aboard lived: the ditching, ferries and rescue boats nearby, cabin crew, and the airplane itself. Langewiesche's point is that resilience comes from layers, not a single brilliant act.",
+    "apply": "Count how many independent layers protect your most important project, and add one if there is only one."
+   }
+  ]
  }
 ]
