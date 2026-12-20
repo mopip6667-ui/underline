@@ -168,5 +168,90 @@
     "apply": "In hiring or reviews, base decisions on documented behaviour and outcomes, not your read of someone's apparent feelings."
    }
   ]
+ },
+ {
+  "id": "the-clockwork-universe-2026122002",
+  "author": "Edward Dolnick",
+  "cards": [
+   {
+    "apply": "When your team faces chaos, pick one process and write down its rules this week. Order starts small.",
+    "meaning": "Dolnick opens in 1660s London, where the Great Plague of 1665 and the Great Fire of 1666 made life feel random and doomed. Against that chaos, a handful of thinkers set out to show the universe ran on precise, knowable laws.",
+    "text": "Modern science was born in a city of plague and fire",
+    "type": "idea"
+   },
+   {
+    "apply": "Before accepting a key number in a deck or model, ask to see the source data behind it.",
+    "meaning": "Founded in 1660, the Royal Society adopted the motto Nullius in verba. Its members ran experiments in front of witnesses and argued from evidence, not authority, which was a radical break from deferring to Aristotle and the ancients.",
+    "text": "The Royal Society made 'take nobody's word for it' a method",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the core belief that drives your work. Knowing your 'why' explains which problems you choose to chase.",
+    "meaning": "The pioneers were deeply religious. They hunted for mathematical laws because they believed a rational Creator had written the world in the language of geometry, so finding the equations meant reading His mind.",
+    "text": "Early scientists believed God was a mathematician",
+    "type": "idea"
+   },
+   {
+    "apply": "List one assumption in your current thesis. Ask what data would force you to drop it, then go look.",
+    "meaning": "Kepler spent years forcing Mars's orbit into circles before accepting the data: planets move in ellipses. Abandoning a beautiful assumption because eight minutes of arc wouldn't fit was a turning point for science.",
+    "text": "Kepler traded perfect circles for ellipses after years of failure",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the simple ratio under a noisy metric you track, like revenue per customer instead of total sales.",
+    "meaning": "Galileo found that falling bodies cover distances in proportion to the square of the time elapsed. Simple rules hid beneath messy motion, and he insisted the book of nature is written in mathematics.",
+    "text": "Galileo showed nature obeys mathematics, even when falling",
+    "type": "idea"
+   },
+   {
+    "apply": "Track the rate of change, not just the level: chart month-over-month growth for one key figure.",
+    "meaning": "Newton and Leibniz independently invented calculus, a tool for describing things in constant motion by slicing change into infinitely small steps. It let them calculate orbits, speeds and curves that earlier math couldn't handle.",
+    "text": "Calculus gave thinkers a way to tame change itself",
+    "type": "idea"
+   },
+   {
+    "apply": "Write up and share your good ideas early, with a date. Unpublished work is easy to lose credit for.",
+    "meaning": "Newton developed calculus first but kept it private; Leibniz published first. The priority dispute turned vicious, and Newton, as Royal Society president, steered the committee that judged in his own favour.",
+    "text": "Newton and Leibniz waged a bitter war over who came first",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one sharp question of the smartest quiet person you know this week, then help them finish the work.",
+    "meaning": "In 1684 Halley asked Newton what orbit an inverse-square force would produce. Newton said an ellipse, that he'd calculated it, and then spent the next years writing the Principia, which Halley championed and helped pay to publish.",
+    "text": "Halley's single question unlocked the Principia",
+    "type": "idea"
+   },
+   {
+    "apply": "Credit the people whose work you build on in your next memo. It costs nothing and builds trust.",
+    "meaning": "Newton wrote this to Robert Hooke in 1676; the image is older, going back to Bernard of Chartres. Some historians read it as a backhanded jab at Hooke, a rival who was short and stooped, though that reading is debated.",
+    "text": "If I have seen further it is by standing on ye sholders of Giants.",
+    "type": "quote"
+   },
+   {
+    "apply": "Hunt for one principle that explains two problems you've been treating separately, and solve them together.",
+    "meaning": "Newton's great leap was that the same force pulls an apple to the ground and keeps the Moon in orbit. One universal law replaced the old split between earthly and heavenly physics.",
+    "text": "Gravity: one law for falling apples and orbiting moons",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next analysis, separate what the data shows from your story about why. Label each clearly.",
+    "meaning": "From the 1713 General Scholium of the Principia (Hypotheses non fingo). Critics like Leibniz said gravity acting at a distance was occult. Newton replied that he described how gravity works, not why, and refused to guess.",
+    "text": "I frame no hypotheses.",
+    "type": "quote"
+   },
+   {
+    "apply": "Turn one vague 'why is this happening?' at work into a measurable 'how much, how fast?' question.",
+    "meaning": "Dolnick's closing theme is that the new science gave up asking why the world exists and settled for describing how it behaves, precisely. That trade gave humans unprecedented power to predict, even as it left a stranger, colder cosmos.",
+    "text": "Science swapped the question 'why' for 'how'",
+    "type": "idea"
+   }
+  ],
+  "color": "#24402e",
+  "createdAt": 1797753195396,
+  "library": "science",
+  "order": 699,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "The Clockwork Universe"
  }
 ]
