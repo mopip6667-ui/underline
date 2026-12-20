@@ -933,5 +933,90 @@
     "apply": "Try tech breaks today: check your phone for a minute, then set a timer for 15 minutes of focused work and repeat."
    }
   ]
+ },
+ {
+  "id": "improbable-destinies-2026122011",
+  "title": "Improbable Destinies",
+  "author": "Jonathan B. Losos",
+  "color": "#4a3a0e",
+  "library": "science",
+  "shelf": "life",
+  "order": 708,
+  "source": "hourly",
+  "createdAt": 1797785588994,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A thought experiment: what if dinosaurs had never died out?",
+    "meaning": "Losos opens with the 'dinosauroid', a speculative upright, big-brained dinosaur imagined by palaeontologist Dale Russell in 1982. It frames the book's question: is evolution's outcome predictable, or could things have gone very differently?",
+    "apply": "Pick one forecast your team treats as inevitable. Write down what would have to be true for it to turn out completely differently."
+   },
+   {
+    "type": "idea",
+    "text": "Gould said replay life's tape and you'd get a different world",
+    "meaning": "Stephen Jay Gould argued in Wonderful Life that history is contingent: tiny early accidents compound, so a rerun would almost never produce humans. Simon Conway Morris countered that convergence makes the broad outcome far more predictable.",
+    "apply": "In your next post-mortem, separate what was luck or path-dependence from what any competent team would have reached anyway."
+   },
+   {
+    "type": "idea",
+    "text": "Convergence is everywhere: nature keeps reinventing the same answers",
+    "meaning": "Dolphins and extinct ichthyosaurs share a streamlined shape; the Tasmanian thylacine looked strikingly like a wolf; eyes evolved independently many times. Similar problems often push unrelated lineages toward similar solutions.",
+    "apply": "When analysing a new market, look for a business in another industry that faced the same constraint. Its solution is a strong hint."
+   },
+   {
+    "type": "idea",
+    "text": "Yet many lineages are one-offs with no evolutionary twin",
+    "meaning": "Against the convergence list stand true originals: the platypus, the kiwi and its relatives, and humans themselves. Losos notes that whole islands, like mammal-poor New Zealand, evolved communities unlike anything found elsewhere.",
+    "apply": "List what is genuinely unique about your company or holding. Ask whether that uniqueness is a moat or just an untested oddity."
+   },
+   {
+    "type": "idea",
+    "text": "Caribbean anoles: the same lizard types evolved on each island",
+    "meaning": "On Cuba, Hispaniola, Jamaica and Puerto Rico, anoles independently evolved much the same set of 'ecomorphs': trunk-ground, twig, grass-bush, crown giants and more. Each island ran its own replay and got a strikingly similar result.",
+    "apply": "Compare two similar firms in different regions. Where their structures match, you have found a pattern worth trusting in your model."
+   },
+   {
+    "type": "idea",
+    "text": "Evolution can be fast enough to watch within a career",
+    "meaning": "Darwin assumed change was too slow to observe. Field studies now show measurable evolution in just a few years or decades, which turned the question of predictability into something scientists could test directly.",
+    "apply": "Re-check one assumption you set more than three years ago, such as a growth rate or customer mix. Update it if the evidence moved."
+   },
+   {
+    "type": "idea",
+    "text": "Moving lizards onto tiny islands produced predictable leg changes",
+    "meaning": "Brown anoles introduced to small Bahamian islands with scrubbier vegetation evolved shorter legs, as Losos and colleagues predicted. Later adding a predatory lizard pushed survivors up into the bushes, again shifting traits in the expected direction.",
+    "apply": "Before your next decision, write down a specific predicted outcome and a date. Check it later to measure your own forecasting."
+   },
+   {
+    "type": "idea",
+    "text": "Guppies change colour depending on who is hunting them",
+    "meaning": "In Trinidad's streams, male guppies are drab where predators are common and showy where they are rare. John Endler and David Reznick moved guppies between pools and saw colour and life history evolve as predicted within years.",
+    "apply": "Ask what 'predator' shapes your team's behaviour: an audit, a key client, a boss. Check whether it rewards the traits you actually want."
+   },
+   {
+    "type": "idea",
+    "text": "Lenski's flasks: twelve identical bacteria lines, run for decades",
+    "meaning": "Richard Lenski's long-term experiment, begun in 1988, tracks twelve E. coli populations from one ancestor. All grew fitter in broadly similar ways, but they diverged in the details, giving a rare controlled replay of evolution.",
+    "apply": "Run a small parallel test: two teams or two versions tackling the same task. Compare where results converge and where they split."
+   },
+   {
+    "type": "idea",
+    "text": "One flask did something unique: it learned to eat citrate",
+    "meaning": "After roughly 31,000 generations, one population evolved the ability to use citrate, something E. coli normally can't do in oxygen. Replays from frozen samples showed it depended on earlier, chance 'potentiating' mutations.",
+    "apply": "Look for capabilities your team built by accident. Write down the earlier steps that made them possible before that history is forgotten."
+   },
+   {
+    "type": "idea",
+    "text": "Similar starting points plus similar pressures equals repeat outcomes",
+    "meaning": "Losos's synthesis: convergence is most likely among close relatives facing similar environments, because they share the same genetic raw material. The more distant the starting points, the more history and chance take over.",
+    "apply": "When using comparables in valuation, weight peers by how close their starting point is, not only by sector label."
+   },
+   {
+    "type": "idea",
+    "text": "Humans were not inevitable; we are probably a fluke",
+    "meaning": "No other lineage has evolved anything like human intelligence, despite many chances. Losos concludes that on a rerun of Earth, or on another planet, a humanoid would be very unlikely, so our existence owes much to luck.",
+    "apply": "Note one success you credit to skill alone. Write down the luck involved too, and plan as if that luck won't repeat."
+   }
+  ]
  }
 ]
