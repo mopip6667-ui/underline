@@ -1018,5 +1018,90 @@
     "apply": "Note one success you credit to skill alone. Write down the luck involved too, and plan as if that luck won't repeat."
    }
   ]
+ },
+ {
+  "id": "epictetus-a-stoic-and-socratic-guide-to-life-2026122012",
+  "title": "Epictetus: A Stoic and Socratic Guide to Life",
+  "author": "A. A. Long",
+  "color": "#213d4f",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 709,
+  "source": "hourly",
+  "createdAt": 1797789197801,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Epictetus was a Socratic first, a Stoic second",
+    "meaning": "Long argues Epictetus modelled himself on Socrates more than on any Stoic founder. His teaching style, questioning students until their confusions surfaced, is Socratic method revived in a Roman classroom.",
+    "apply": "In your next 1:1, ask three questions before offering any advice. Let the other person find the gap in their own reasoning."
+   },
+   {
+    "type": "idea",
+    "text": "A former slave taught that freedom is internal",
+    "meaning": "Epictetus was born a slave and later freed, then exiled from Rome to Nicopolis, where he ran his school. Long shows how his own life made the claim that no master can own your judgments more than a slogan.",
+    "apply": "Name one situation at work where you feel trapped. Write down which part of it is actually your choice of response."
+   },
+   {
+    "type": "idea",
+    "text": "Everything hinges on what is up to us",
+    "meaning": "The core division: our judgments, intentions, desires and aversions are ours; body, property, reputation and office are not. Long treats this as the hinge on which every other Epictetan idea turns.",
+    "apply": "Before a stressful meeting, list what you control and what you don't. Spend your preparation time only on the first list."
+   },
+   {
+    "type": "idea",
+    "text": "Prohairesis: your volition is your true self",
+    "meaning": "Long highlights prohairesis, roughly the faculty of choice or will, as Epictetus's key term. You are not your body or status but your capacity to judge and choose; harm can only touch that by your consent.",
+    "apply": "When criticised this week, ask: has this damaged my ability to choose well? If not, treat it as information, not injury."
+   },
+   {
+    "type": "idea",
+    "text": "Impressions must be tested before you assent",
+    "meaning": "Every event arrives as an impression, and we instantly add a judgment like 'this is terrible'. Epictetus trains students to pause and examine impressions, granting assent only to what holds up.",
+    "apply": "When a market drop or bad email jolts you, write the raw fact in one line, then the story you added. Act on the fact."
+   },
+   {
+    "type": "idea",
+    "text": "People are upset by judgments, not by things",
+    "meaning": "This Epictetan theme sits at the root of the book: distress comes from our opinions about events. Long notes how directly it anticipates modern cognitive therapy, which credits Epictetus as an influence.",
+    "apply": "Catch one irritation today and rephrase it as 'I judge that...'. Notice whether owning the judgment softens it."
+   },
+   {
+    "type": "idea",
+    "text": "Philosophy begins with noticing your own conflict",
+    "meaning": "For Epictetus, a student starts by seeing that their beliefs contradict each other: they want to be good yet chase things that undercut it. Exposing that inner conflict is the Socratic starting point.",
+    "apply": "Write down one goal and one habit that works against it. Pick which one you will act on this week."
+   },
+   {
+    "type": "idea",
+    "text": "We are fragments of a rational universe",
+    "meaning": "Long stresses that Epictetus's ethics rests on theology: human reason is a share of the divine reason ordering the cosmos. Living well means living in agreement with that order, not merely managing moods.",
+    "apply": "Spend five minutes thinking about the larger system your work serves. Let that frame one decision you are stuck on."
+   },
+   {
+    "type": "idea",
+    "text": "Your roles tell you what your duties are",
+    "meaning": "Epictetus asks students to work out duties from their roles: human, citizen, child, parent, sibling. Long shows how these relationships give Stoic ethics concrete, everyday content instead of abstract rules.",
+    "apply": "List your three main roles this week (e.g. manager, partner, analyst). Write one duty each role asks of you, and do it."
+   },
+   {
+    "type": "idea",
+    "text": "Training means daily practice, not admiring theory",
+    "meaning": "Epictetus mocked students who could quote Chrysippus but stayed anxious and greedy. Long emphasises askesis, deliberate exercise, as the point: reading philosophy is worthless unless it changes conduct.",
+    "apply": "Choose one Stoic exercise, such as reviewing your day each evening, and do it for seven nights straight."
+   },
+   {
+    "type": "idea",
+    "text": "Desire, action and assent form three disciplines",
+    "meaning": "Long sets out the three areas of training found in the Discourses: managing desires and aversions, acting rightly toward others, and reaching sound judgments. Together they cover feeling, doing and thinking.",
+    "apply": "Rate yourself 1–5 on each discipline after work on Friday. Target the weakest one next week."
+   },
+   {
+    "type": "idea",
+    "text": "Epictetus remains a guide to life, not a relic",
+    "meaning": "Long closes by arguing the Discourses still speak to modern readers, having shaped Marcus Aurelius and many later thinkers. Its tools for freedom under pressure transfer well beyond ancient Rome.",
+    "apply": "Reread the Enchiridion's first chapter this week and pick one line to keep visible at your desk."
+   }
+  ]
  }
 ]
