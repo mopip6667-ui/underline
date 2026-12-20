@@ -1613,5 +1613,90 @@
     "apply": "Before scaling a strategy that worked small, write down the conditions it relied on and check if they still hold at ten times the size."
    }
   ]
+ },
+ {
+  "id": "starbucked-2026121919",
+  "title": "Starbucked",
+  "author": "Taylor Clark",
+  "color": "#2f3e46",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 692,
+  "source": "hourly",
+  "createdAt": 1797727979361,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Starbucks began by selling beans, not drinks",
+    "meaning": "Founded in Seattle in 1971 and inspired by Alfred Peet, the original Starbucks sold whole-bean coffee to brew at home. Clark shows the café chain we know was a later reinvention, not the founders' plan.",
+    "apply": "Write down what your company sold at its start versus now, and ask which original strength is being underused."
+   },
+   {
+    "type": "idea",
+    "text": "Schultz saw a café culture where others saw a bean shop",
+    "meaning": "After a 1983 trip to Milan's espresso bars, Howard Schultz pushed to serve drinks. When the owners hesitated, he started Il Giornale and later bought Starbucks itself in 1987.",
+    "apply": "Note one idea you've seen work in another market or industry, and sketch how it could be tested in yours."
+   },
+   {
+    "type": "idea",
+    "text": "The product is the experience around the coffee",
+    "meaning": "Clark argues people pay Starbucks prices for consistency, comfort and a ritual as much as for the drink. The cup is a small, repeatable treat that feels like a status signal.",
+    "apply": "When analysing a consumer brand, separate what the customer pays for the product from what they pay for the experience."
+   },
+   {
+    "type": "idea",
+    "text": "An affordable luxury beats a rare splurge",
+    "meaning": "A few dollars for a latte lets millions of people feel indulgent every day. Clark shows how this small, frequent premium built a huge business that a costly occasional luxury never could.",
+    "apply": "Look for a small, repeatable premium you could offer clients, rather than one big upsell they'll only buy once."
+   },
+   {
+    "type": "idea",
+    "text": "Make ordering a language and customers feel like insiders",
+    "meaning": "Tall, grande, venti and endless custom options can confuse newcomers, but once learned they make regulars feel fluent. Clark sees the jargon as part of the brand's pull.",
+    "apply": "Check whether your product's terminology welcomes newcomers or rewards regulars, and decide which you need more."
+   },
+   {
+    "type": "idea",
+    "text": "The 'third place' pitch outran the reality",
+    "meaning": "Schultz framed Starbucks as a 'third place' between home and work, borrowing sociologist Ray Oldenburg's idea. Clark questions how much it lives up to that, since so much of the trade is grab-and-go.",
+    "apply": "Compare your company's mission statement with what customers actually do with the product, and note the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Saturate the map, even at the cost of your own stores",
+    "meaning": "Starbucks clustered stores close together, accepting that new ones would take some sales from old ones. Clark explains the logic: owning the block keeps rivals out and makes the brand unavoidable.",
+    "apply": "For a retailer you follow, check same-store sales against new-store openings to see if growth is cannibalising itself."
+   },
+   {
+    "type": "idea",
+    "text": "Real estate was a core weapon",
+    "meaning": "Clark describes Starbucks competing hard for the best corners and paying up for prime sites. For a chain built on convenience, location was strategy, not an afterthought.",
+    "apply": "When reviewing a retail or REIT holding, ask which tenants pay for location and how much their rents depend on footfall."
+   },
+   {
+    "type": "idea",
+    "text": "The giant often helped the little coffee shop",
+    "meaning": "Contrary to the popular story, Clark argues that Starbucks expanded the market for good coffee, and many independents did well near it. A category leader can grow demand for everyone.",
+    "apply": "Before assuming a big entrant will crush small players in a market, check whether it is likely to grow total demand."
+   },
+   {
+    "type": "idea",
+    "text": "The Frappuccino came through an acquisition",
+    "meaning": "Starbucks bought Boston's Coffee Connection in 1994 and with it the Frappuccino idea, which became a huge seller. A sweet, cold drink broadened the brand far beyond coffee purists.",
+    "apply": "List the products driving your company's growth today and how many came from outside your core team."
+   },
+   {
+    "type": "idea",
+    "text": "Ethical sourcing is more tangled than the slogans",
+    "meaning": "Clark looks at the hard economics of coffee farming, where volatile world prices squeeze growers. He finds both critics and Starbucks's own claims simplify a complicated supply chain.",
+    "apply": "Pick one supplier claim your company makes, such as 'ethically sourced', and find the evidence that backs it."
+   },
+   {
+    "type": "idea",
+    "text": "Ubiquity breeds both loyalty and backlash",
+    "meaning": "Being everywhere made Starbucks a daily habit for millions and a symbol of sameness for its critics. Clark shows scale turning a brand into a cultural lightning rod.",
+    "apply": "Ask how your brand would look to its harshest critic at ten times its size, and address one weakness now."
+   }
+  ]
  }
 ]
