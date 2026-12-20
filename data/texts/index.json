@@ -45,7 +45,8 @@
   "common-sense-2026121710": "common-sense.json",
   "protagoras-2026121719": "protagoras.json",
   "discourse-on-the-method-2026121813": "discourse-on-the-method.json",
-  "theaetetus-2026121822": "theaetetus.json"
+  "theaetetus-2026121822": "theaetetus.json",
+  "euthyphro-2026121923": "euthyphro.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -98,7 +99,8 @@
   "commonsense": "common-sense.json",
   "protagoras": "protagoras.json",
   "discourseonthemethod": "discourse-on-the-method.json",
-  "theaetetus": "theaetetus.json"
+  "theaetetus": "theaetetus.json",
+  "euthyphro": "euthyphro.json"
  },
  "meta": {
   "apology.json": {
@@ -350,6 +352,11 @@
    "title": "Theaetetus",
    "author": "Plato",
    "chapters": 13
+  },
+  "euthyphro.json": {
+   "title": "Euthyphro",
+   "author": "Plato",
+   "chapters": 4
   }
  }
 }

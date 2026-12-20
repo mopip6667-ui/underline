@@ -1953,5 +1953,90 @@
     "apply": "Set a date to make your first offer, or to finish one full analysis, in a market outside your own."
    }
   ]
+ },
+ {
+  "id": "euthyphro-2026121923",
+  "author": "Plato",
+  "cards": [
+   {
+    "apply": "Before your next hard call, write down what you're certain of and why. Note which parts rest on evidence and which on conviction.",
+    "meaning": "Plato sets the scene just before Socrates' trial in 399 BC. Socrates meets Euthyphro, a seer charging his own father with murder: a labourer who had killed a servant was left bound in a ditch and died before word came back from Athens.",
+    "text": "A son prosecutes his father, sure the gods agree",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next review meeting, ask the most confident voice to define their key term. See whether the definition holds up.",
+    "meaning": "Euthyphro says his exact knowledge of the divine is what sets him apart from other men. Socrates, the one actually on trial for impiety, plays the eager student, and the conversation slowly shows that confidence and understanding are different things.",
+    "text": "The most certain man in the room may understand the least",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one 'we know it when we see it' judgment on your team, like a good hire or a good deal, with written criteria.",
+    "meaning": "Euthyphro's first answer is just his own case: piety is prosecuting wrongdoers, as I am doing. Socrates wants the common feature that makes every pious act pious, a standard to measure any action against.",
+    "text": "I did not ask you to give me two or three examples of piety, but to explain the general idea which makes all pious things to be pious.",
+    "type": "quote"
+   },
+   {
+    "apply": "Check whether a goal your team uses means different things to different stakeholders. Get them to agree on one meaning before acting on it.",
+    "meaning": "Euthyphro tries again: piety is what is dear to the gods. But by his own stories the gods quarrel, so one act could please Zeus and offend Cronos. A definition that lets a thing be holy and unholy at once defines nothing.",
+    "text": "If gods disagree, one act is both pious and impious",
+    "type": "idea"
+   },
+   {
+    "apply": "When a debate stalls, ask: is this a measurable disagreement? If so, go get the number instead of arguing.",
+    "meaning": "Disputes about quantity, size or weight end quickly with counting, measuring or a scale. The quarrels that turn people into enemies are about justice, goodness and honour, where there is no agreed instrument to settle them.",
+    "text": "We settle numbers by measuring; we fight over right and wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next conflict, separate the principle everyone accepts from the facts in dispute. Then focus on the facts.",
+    "meaning": "Socrates notes that people in court deny their guilt rather than claim wrongdoers deserve no punishment. Gods and men alike agree on the principle and fight over particulars: who did what, and whether this act was just.",
+    "text": "Nobody defends guilt; people argue about the facts",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one company rule you follow. Ask whether it is right because it is a rule, or a rule because it is right. If you can't say why, find out.",
+    "meaning": "This is the famous Euthyphro dilemma. Is something good because an authority approves it, or does the authority approve it because it is good? Philosophers still debate it in ethics and theology.",
+    "text": "whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.",
+    "type": "quote"
+   },
+   {
+    "apply": "When describing your product, write what it is and does, not just who likes it. Customer love is a result, not a definition.",
+    "meaning": "Euthyphro finally says piety is what all the gods love. Socrates replies that this only tells us something that happens to piety, not what it is. Being approved of is a reaction to a thing's nature, not that nature itself.",
+    "text": "Divine approval is a trait of piety, not its essence",
+    "type": "idea"
+   },
+   {
+    "apply": "If your team keeps reopening the same decision, write down the reasoning and the definitions it rests on so it stops drifting.",
+    "meaning": "Frustrated, Euthyphro compares their arguments to the moving statues of Daedalus. Socrates jokes that he would gladly trade such skill for arguments that stay fixed. Shaky definitions keep sliding away because they were never pinned down.",
+    "text": "our arguments, on whatever ground we rest them, seem to turn round and walk away from us.",
+    "type": "quote"
+   },
+   {
+    "apply": "Map one fuzzy concept at work, like quality, as a part of something larger. Say what sets it apart from the rest.",
+    "meaning": "Socrates offers help: where there is reverence there is fear, but not all fear is reverence. Odd numbers are a part of number in the same way. Perhaps piety is the part of justice concerned with the gods, so what part is it?",
+    "text": "Piety may be part of justice, like reverence within fear",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at one ritual in your week, such as a status meeting or report. Ask who actually benefits; if no one does, change it.",
+    "meaning": "Euthyphro lands on prayer and sacrifice: asking and giving. Socrates calls this a kind of business between gods and men, then asks what the gods get out of it. Euthyphro's reply, that gifts please them, brings the circle back to his old definition.",
+    "text": "If piety is trade, what do the gods gain?",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one question you've been avoiding because it's hard. Block 30 minutes this week to stay with it instead of leaving.",
+    "meaning": "The dialogue ends without an answer. Euthyphro leaves, and Socrates goes on to the trial that ends in his death. Plato leaves the reader with the question and the clear lesson that knowing you don't know beats false certainty.",
+    "text": "Another time, Socrates; for I am in a hurry, and must go now.",
+    "type": "quote"
+   }
+  ],
+  "color": "#5a2340",
+  "createdAt": 1797742445781,
+  "library": "mind",
+  "order": 696,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Euthyphro"
  }
 ]
