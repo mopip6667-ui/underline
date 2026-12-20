@@ -508,5 +508,90 @@
     "apply": "Add key-person risk to your next company review: what happens to the thesis if the founder steps away?"
    }
   ]
+ },
+ {
+  "id": "sources-of-power-2026122006",
+  "title": "Sources of Power",
+  "author": "Gary Klein",
+  "color": "#3a2050",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 703,
+  "source": "hourly",
+  "createdAt": 1797767582960,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Real experts rarely compare options side by side",
+    "meaning": "Klein set out to study how fireground commanders weighed alternatives. He found they mostly didn't. Under time pressure they sized up the situation and acted, often without considering a second option at all.",
+    "apply": "Notice the next decision you make fast this week. Write down whether you actually compared options or simply recognised what to do."
+   },
+   {
+    "type": "idea",
+    "text": "Recognition comes first, then action",
+    "meaning": "His Recognition-Primed Decision model says experienced people match a situation to patterns they have seen before. The match brings a likely course of action with it, so the work is recognising, not calculating.",
+    "apply": "Before a meeting on a tough call, ask: what does this situation remind me of, and what did we do last time?"
+   },
+   {
+    "type": "idea",
+    "text": "Seeing a situation also tells you what to expect",
+    "meaning": "Recognising a type of situation brings four things: sensible goals, the cues worth watching, what should happen next, and the typical actions. That bundle is what lets experts move quickly and still act well.",
+    "apply": "For one live project, list the three cues that would tell you it is going off track, and check them on Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Test one option by running it in your head",
+    "meaning": "Instead of scoring options, experts imagine a single plan unfolding step by step. If the mental movie works, they act; if it snags, they patch it or move to the next idea. It is satisficing, not optimising.",
+    "apply": "Take a plan you are about to approve and narrate it out loud from day one to done. Fix the first step where the story breaks."
+   },
+   {
+    "type": "idea",
+    "text": "The floor that was too quiet",
+    "meaning": "In one case a commander pulled his crew out of a burning house without knowing why. The floor collapsed soon after; the fire was in the basement. The room was hotter and quieter than a kitchen fire should be.",
+    "apply": "When something feels off but you can't say why, pause and name what is different from normal before you push ahead."
+   },
+   {
+    "type": "idea",
+    "text": "Intuition is experience you can't yet put into words",
+    "meaning": "Klein treats the expert's sixth sense as pattern recognition built from many cases, not magic. The commander felt a mismatch because his expectations were violated, even before he could explain it.",
+    "apply": "Ask a senior colleague to talk through a recent gut call and press for the specific cues they noticed."
+   },
+   {
+    "type": "idea",
+    "text": "Experts notice what didn't happen",
+    "meaning": "Part of expertise is spotting missing signals and anomalies: the event that should have occurred but didn't. Novices only react to what is in front of them, so they miss the absence of an expected cue.",
+    "apply": "When reviewing a report or model, list one thing you expected to see but didn't, and chase down why."
+   },
+   {
+    "type": "idea",
+    "text": "Nurses spotted infections before the tests did",
+    "meaning": "Klein describes neonatal intensive care nurses who could tell an infant was developing sepsis before lab results confirmed it. They read subtle combinations of cues that were hard to teach from a textbook.",
+    "apply": "Write down the faint early signals you use to spot a problem in your field, so juniors can learn them faster."
+   },
+   {
+    "type": "idea",
+    "text": "Comparing options has its place",
+    "meaning": "Klein doesn't dismiss analysis. Weighing options side by side suits novices, unfamiliar problems, decisions that must be justified to others, and disputes among stakeholders. It suits time pressure badly.",
+    "apply": "Sort your open decisions into familiar and unfamiliar. Use a formal comparison only for the unfamiliar ones."
+   },
+   {
+    "type": "idea",
+    "text": "Stories are how experience travels",
+    "meaning": "Experts reason from analogues: earlier cases that resemble the current one. Stories pack cues, causes and outcomes together, which is why case-based learning builds judgment faster than rules alone.",
+    "apply": "Share one short war story from a past deal or project with your team, including what you'd do differently."
+   },
+   {
+    "type": "idea",
+    "text": "Errors often come from explaining away warning signs",
+    "meaning": "Mistakes tend to come from thin experience, missing information, or brushing off cues that don't fit your current story. Each odd signal gets a small excuse until the picture is badly wrong.",
+    "apply": "If you've dismissed two odd signals on the same project, stop and ask whether your whole read of it is wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Build intuition with practice and fast feedback",
+    "meaning": "Since intuition grows from experience, Klein argues you can speed it up: realistic scenarios, honest reviews of decisions, and many repetitions with feedback. Rules alone won't make someone an expert.",
+    "apply": "Pick one judgment you make often, log your prediction each time, and compare it with the result a month later."
+   }
+  ]
  }
 ]
