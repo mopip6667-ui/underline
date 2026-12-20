@@ -1103,5 +1103,90 @@
     "apply": "Reread the Enchiridion's first chapter this week and pick one line to keep visible at your desk."
    }
   ]
+ },
+ {
+  "id": "a-demon-of-our-own-design-2026122013",
+  "title": "A Demon of Our Own Design",
+  "author": "Richard Bookstaber",
+  "color": "#3b1f1f",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 710,
+  "source": "hourly",
+  "createdAt": 1797792769733,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Wall Street's crises are mostly self-inflicted.",
+    "meaning": "Bookstaber, a risk manager at Morgan Stanley, Salomon Brothers and hedge funds, argues the worst market blowups come not from outside shocks but from the structure the industry built: leverage, complexity and speed.",
+    "apply": "Write down the three ways your own portfolio or business could hurt itself, not the outside events you fear most."
+   },
+   {
+    "type": "idea",
+    "text": "Portfolio insurance helped turn 1987 into a crash.",
+    "meaning": "Bookstaber helped develop portfolio insurance. When markets fell in October 1987, its rules told everyone to sell futures at once, and the selling fed on itself, driving the Dow down about 23% in a single day.",
+    "apply": "Check whether your stop-losses or rebalancing rules would make you sell at the same moment as everyone else."
+   },
+   {
+    "type": "idea",
+    "text": "A strategy everyone runs stops being a hedge.",
+    "meaning": "A rule that protects one investor can be safe. When the same rule is used across the market, it becomes a source of the very move it was meant to protect against.",
+    "apply": "Ask of any crowded trade you hold: if all holders hit the exit together, who is left to buy?"
+   },
+   {
+    "type": "idea",
+    "text": "Liquidity vanishes exactly when you need it most.",
+    "meaning": "In a crisis, the traders who usually provide liquidity are hit by the same losses and margin calls. Buyers step back, prices gap, and forced sellers push prices lower still.",
+    "apply": "Stress-test one position this week assuming you must sell it in two days at a 20% worse price."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage turns a price drop into a forced sale.",
+    "meaning": "Borrowed money means a falling price triggers margin calls, which force selling, which lowers prices again. Bookstaber shows this feedback loop behind episodes from 1987 to LTCM.",
+    "apply": "Calculate how far your largest leveraged holding can fall before you'd be forced to cut it."
+   },
+   {
+    "type": "idea",
+    "text": "LTCM's genius models missed the crowd it traded with.",
+    "meaning": "Long-Term Capital's trades were sound in isolation, but others held the same positions. When Salomon's arbitrage desk was wound down in 1998 and Russia defaulted, everyone sold together.",
+    "apply": "Find out who else owns your favourite stock or deal, and what pressures they face."
+   },
+   {
+    "type": "idea",
+    "text": "Tight coupling means one failure cascades fast.",
+    "meaning": "Borrowing from Charles Perrow's study of industrial accidents, Bookstaber says markets are tightly coupled: events move faster than people can react, and a small error spreads before it can be stopped.",
+    "apply": "Map one process at work where a single delay stops everything, then add a buffer to it."
+   },
+   {
+    "type": "idea",
+    "text": "Complexity hides risks no one can see.",
+    "meaning": "Layers of derivatives and structured products make it impossible to trace who owes what. Interactions nobody planned produce what Perrow called normal accidents, failures built into the system.",
+    "apply": "Pick one product you invest in and explain in two sentences how it makes money. If you can't, reduce it."
+   },
+   {
+    "type": "idea",
+    "text": "Financial innovation keeps adding fuel to the fire.",
+    "meaning": "Each new instrument promises to spread risk, but it also adds leverage, links and complexity. Bookstaber argues innovation often makes the overall system more fragile, not less.",
+    "apply": "Before buying a new financial product, ask what crisis it has not yet lived through."
+   },
+   {
+    "type": "idea",
+    "text": "More rules can make a complex system worse.",
+    "meaning": "Regulation layered onto a complex market adds its own interactions and surprises. Bookstaber prefers reducing complexity and coupling over adding detailed new rules.",
+    "apply": "When fixing a problem at work, try removing a step before adding a new control."
+   },
+   {
+    "type": "idea",
+    "text": "Be the cockroach: simple and robust beats optimal.",
+    "meaning": "The cockroach survives with a crude escape rule that works in almost any setting. Bookstaber argues that coarse, robust strategies outlast finely tuned ones built for one world.",
+    "apply": "Replace one finely tuned assumption in your models with a rule that still works if conditions change."
+   },
+   {
+    "type": "idea",
+    "text": "Plan to survive the crisis, not to predict it.",
+    "meaning": "Since the next crisis will come from somewhere unexpected, the goal is staying power: less leverage, more liquidity and simpler holdings that let you act when others are forced to sell.",
+    "apply": "Set aside a cash or liquid reserve you could deploy if markets fell 30% tomorrow."
+   }
+  ]
  }
 ]
