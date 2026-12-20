@@ -1188,5 +1188,90 @@
     "apply": "Set aside a cash or liquid reserve you could deploy if markets fell 30% tomorrow."
    }
   ]
+ },
+ {
+  "id": "energy-and-civilization-2026122014",
+  "title": "Energy and Civilization",
+  "author": "Vaclav Smil",
+  "color": "#1f3d2a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 711,
+  "source": "hourly",
+  "createdAt": 1797796391071,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Energy is the only universal currency.",
+    "meaning": "Smil opens with this idea: every action, from a cell dividing to a city running, requires converting one form of energy into another. Seeing history through energy flows reveals constraints that economics or politics alone can miss.",
+    "apply": "This week, list the three biggest energy inputs behind a company you cover, and how exposed its costs are to each."
+   },
+   {
+    "type": "idea",
+    "text": "History is a series of energy transitions.",
+    "meaning": "Societies moved from foraging to farming to fossil fuels, and each shift changed how many people the land could feed and how much work one person could command. Smil traces this arc across ten thousand years.",
+    "apply": "When you assess a long-term thesis, ask which energy regime it assumes, and what happens if that regime shifts."
+   },
+   {
+    "type": "idea",
+    "text": "Foragers lived within tight energy limits.",
+    "meaning": "Hunting and gathering yields depended on what nature offered, so most foraging groups stayed small and mobile. Rich environments, like coasts with abundant fish, could support denser and more settled communities.",
+    "apply": "Identify one hard resource ceiling in your work, like headcount or capital, and plan around it instead of hoping it lifts."
+   },
+   {
+    "type": "idea",
+    "text": "Farming fed more people, at the cost of harder labor.",
+    "meaning": "Traditional agriculture supported far more people per hectare than foraging, but demanded long hours of human toil. Crop rotations, manuring and irrigation slowly raised yields over centuries.",
+    "apply": "Look for a process where higher output came with hidden labor costs, and measure both before calling it progress."
+   },
+   {
+    "type": "idea",
+    "text": "Draft animals multiplied human muscle.",
+    "meaning": "Oxen and later horses supplied far more power than people could, especially once better harnesses and feeding let horses work hard. Animals made larger farms and heavier hauling possible, but had to be fed from the same land.",
+    "apply": "When you add capacity, count its upkeep too: what does each new asset consume just to keep running?"
+   },
+   {
+    "type": "idea",
+    "text": "Prime movers define what an era can do.",
+    "meaning": "Smil tracks the converters that turn energy into motion: muscles, waterwheels, windmills, steam engines, internal combustion engines, turbines and electric motors. Each jump in their power and efficiency opened new industries.",
+    "apply": "Pick one sector you follow and name its key prime mover today; ask what an efficiency jump there would disrupt."
+   },
+   {
+    "type": "idea",
+    "text": "Pre-industrial civilisations ran on wood and charcoal.",
+    "meaning": "Biomass heated homes, fired kilns and smelted metals for most of history. Charcoal-based iron making consumed huge forest areas, so fuel supply capped how much metal a society could produce.",
+    "apply": "Check whether a supplier you rely on depends on a scarce input that could cap its growth, as charcoal once capped iron."
+   },
+   {
+    "type": "idea",
+    "text": "Fossil fuels unlocked concentrated, abundant energy.",
+    "meaning": "Coal, then oil and natural gas, stored ancient sunlight at high energy density and could be extracted from small areas. This made the modern economy of mass production, cheap transport and fast population growth possible.",
+    "apply": "Model how a commodity-heavy company's margins would move if its main fuel cost doubled, then halved."
+   },
+   {
+    "type": "idea",
+    "text": "Electricity is the most flexible form of energy.",
+    "meaning": "Electricity can be generated from many sources and delivered instantly to lights, motors and electronics. Smil treats electrification as one of the most transformative changes of the twentieth century.",
+    "apply": "Find one task at work still done by hand or on paper that a simple electric or digital tool could take over."
+   },
+   {
+    "type": "idea",
+    "text": "Energy transitions take decades, not years.",
+    "meaning": "Moving from one dominant fuel to another has historically taken generations, because infrastructure, machines and habits are expensive to replace. Smil warns against forecasts that assume rapid, painless shifts.",
+    "apply": "Stress-test any forecast you see that relies on a fast transition: what if adoption takes twice as long?"
+   },
+   {
+    "type": "idea",
+    "text": "Power density shapes the energy future.",
+    "meaning": "Fossil fuels are produced at very high power densities from small sites, while solar, wind and biomass collect energy over far larger areas. Replacing fossil fuels therefore means big changes in land use and infrastructure.",
+    "apply": "For any energy or real estate project, ask how much land or space each unit of output needs and price that in."
+   },
+   {
+    "type": "idea",
+    "text": "Energy enables history but does not dictate it.",
+    "meaning": "Smil rejects simple energy determinism: abundant energy makes things possible, but culture, politics and choices decide how it is used. Beyond a certain level of use per person, gains in wellbeing also flatten.",
+    "apply": "Before attributing a company's success to one input, list the non-energy factors, like management and culture, that also drove it."
+   }
+  ]
  }
 ]
