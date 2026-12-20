@@ -83,5 +83,90 @@
     "apply": "This week, pair one high expectation you give a colleague with a concrete offer of help to meet it."
    }
   ]
+ },
+ {
+  "id": "how-emotions-are-made-2026122001",
+  "title": "How Emotions Are Made",
+  "author": "Lisa Feldman Barrett",
+  "color": "#6b2d1f",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 698,
+  "source": "hourly",
+  "createdAt": 1797749563343,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Emotions aren't hardwired reactions waiting to be triggered.",
+    "meaning": "Barrett challenges the 'classical view' that anger, fear and joy are built-in circuits that fire automatically. Decades of studies, she argues, never found a consistent facial, bodily or brain 'fingerprint' for any single emotion.",
+    "apply": "Next time you say 'that made me angry', pause and ask what you actually felt in your body and what story you attached to it."
+   },
+   {
+    "type": "idea",
+    "text": "Your brain constructs emotions in the moment.",
+    "meaning": "Her theory of constructed emotion holds that the brain builds each emotional instance from bodily sensations, past experience and context. Anger in a traffic jam and anger in a negotiation can look and feel very different.",
+    "apply": "When a meeting leaves you rattled, write down the context, your body state and the label you chose. Notice how much was interpretation."
+   },
+   {
+    "type": "idea",
+    "text": "The brain is a prediction machine, not a reactor.",
+    "meaning": "Rather than waiting for the world and reacting, your brain constantly predicts what will happen next and what your body will need, then corrects with incoming data. Much of what you perceive is the brain's best guess.",
+    "apply": "Before a high-stakes call, notice your predictions about how it will go. Ask which are based on evidence and which on habit."
+   },
+   {
+    "type": "idea",
+    "text": "Affect is the basic feeling of pleasant, unpleasant, calm or jittery.",
+    "meaning": "Barrett separates affect, a simple summary of your body's state along valence and arousal, from emotions, which are richer constructions. Affect is always present; emotions are how we make meaning of it.",
+    "apply": "Twice a day this week, rate yourself on two scales: pleasant–unpleasant and calm–agitated. It's a fast check before you react."
+   },
+   {
+    "type": "idea",
+    "text": "Your brain runs a budget for your body.",
+    "meaning": "She calls the brain's management of energy, water, salt and other resources 'body budgeting'. When the budget is strained by poor sleep, hunger or illness, the brain often reads the resulting discomfort as a problem out in the world.",
+    "apply": "Before blaming a colleague for your irritation, check the basics: sleep, food, water, movement. Fix those, then revisit."
+   },
+   {
+    "type": "idea",
+    "text": "Concepts turn bodily sensations into emotions.",
+    "meaning": "The brain uses learned emotion concepts to categorise sensations: a racing heart can become excitement, dread or simply too much coffee. Without the concept, she argues, you would feel the sensation but not the emotion.",
+    "apply": "When you feel nervous before presenting, deliberately relabel the arousal as readiness or energy and see if it changes your delivery."
+   },
+   {
+    "type": "idea",
+    "text": "Emotional granularity is a learnable skill.",
+    "meaning": "People who distinguish finely between feelings, such as irritated, disappointed or resentful rather than just 'bad', tend to regulate emotions better. Barrett cites research linking higher granularity with better coping and fewer impulsive responses.",
+    "apply": "Learn three new emotion words this week and use them in a journal entry to describe one tough moment precisely."
+   },
+   {
+    "type": "idea",
+    "text": "Facial expressions are not a universal language.",
+    "meaning": "Barrett critiques classic studies that showed posed faces with a short list of emotion words. When researchers, including her team working with the Himba in Namibia, removed those cues, agreement on 'universal' expressions dropped sharply.",
+    "apply": "Don't assume a client's neutral face means disinterest. Ask a direct question instead of reading their expression."
+   },
+   {
+    "type": "idea",
+    "text": "Emotions are social reality, shaped by culture.",
+    "meaning": "Like money or borders, emotion concepts exist because groups agree on them. Different cultures carve feelings differently, and some have emotion words with no neat English equivalent.",
+    "apply": "On a cross-cultural team, ask how people prefer to give and receive feedback rather than assuming your emotional norms are shared."
+   },
+   {
+    "type": "idea",
+    "text": "You are more an architect of your experience than you think.",
+    "meaning": "Because the brain constructs emotion from predictions and concepts, changing your experiences, habits and vocabulary changes future emotions. Barrett frames this as responsibility, not blame.",
+    "apply": "Pick one recurring stressor at work and redesign your routine around it, such as prep time or a walk before, rather than just enduring it."
+   },
+   {
+    "type": "idea",
+    "text": "Misreading emotion has real costs in medicine.",
+    "meaning": "Barrett describes how symptoms can be misread through emotion concepts, such as women's heart-attack symptoms being dismissed as anxiety. Assumptions about what feelings look like can bias diagnosis.",
+    "apply": "When judging someone's distress, ask what else could explain it before settling on the first emotional label."
+   },
+   {
+    "type": "idea",
+    "text": "The law assumes emotions work in ways science doubts.",
+    "meaning": "She questions legal ideas such as crimes of passion or reading remorse from a defendant's face, since jurors and judges are constructing perceptions too. Treating emotions as uncontrollable or visible can mislead judgment.",
+    "apply": "In hiring or reviews, base decisions on documented behaviour and outcomes, not your read of someone's apparent feelings."
+   }
+  ]
  }
 ]
