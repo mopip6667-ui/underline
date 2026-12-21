@@ -848,5 +848,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Blitzscaling"
+ },
+ {
+  "author": "Desiderius Erasmus",
+  "cards": [
+   {
+    "apply": "When you need to raise an awkward truth this week, try framing it lightly first, then follow with the concrete ask.",
+    "meaning": "Erasmus wrote it in 1509 while staying with Thomas More, and the Greek title Moriae Encomium puns on More's name. He frames it as light play, which let him say sharp things about powerful people in a form they could laugh off.",
+    "text": "A satire written as a joke for a friend",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one memo or pitch this week asking who is speaking and what they gain; separate the voice from the claim.",
+    "meaning": "The whole book is a mock oration by the goddess Folly, who boasts that she, not wisdom, keeps the world running. Because a fool is speaking, readers must keep asking when she is joking and when Erasmus means it.",
+    "text": "Folly gives her own speech in her own praise",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big purchase or bet, ask whether easy money or overconfidence is doing the deciding.",
+    "meaning": "Folly says her father is Plutus, god of riches, and her mother a nymph named Youth; she was nursed by Drunkenness and Ignorance. The family tree is the joke: money and youthful heedlessness breed most foolishness.",
+    "text": "Folly's parents are Wealth and Youth",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice one place where praise you received may be flattery, and ask a blunt colleague for the real view.",
+    "meaning": "Her attendants include Self-love, Flattery, Forgetfulness, Laziness and Pleasure. Erasmus suggests these small vices are what make people content with themselves and with each other, for better and worse.",
+    "text": "Self-love and Flattery are her closest companions",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one long-term commitment you keep deferring and list what a purely cautious analysis is missing.",
+    "meaning": "Folly claims that no sober person weighing the costs would ever wed or raise a family, so the human race depends on a dose of blindness. It is a comic way of saying big commitments rarely survive pure calculation.",
+    "text": "Without folly, no one would marry or have children",
+    "type": "idea"
+   },
+   {
+    "apply": "Let one minor irritation with a coworker go this week, and spend that energy on what they do well.",
+    "meaning": "Friends and spouses stay together, Folly argues, because they wink at each other's flaws or even mistake them for virtues. Strict judgment of everyone around us would leave us alone.",
+    "text": "Friendship survives by overlooking faults",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, translate one expert point into plain terms the decision-makers can act on.",
+    "meaning": "Folly mocks the wise man who cannot join a party, strike a deal or sit through a vote without spoiling it. Erasmus is needling scholars whose learning has no feel for ordinary life and people.",
+    "text": "The pure sage is useless at dinner and in business",
+    "type": "idea"
+   },
+   {
+    "apply": "Before calling out a polite fiction at work, ask whether exposing it helps the outcome or just your ego.",
+    "meaning": "Folly says that tearing the masks off actors mid-play would ruin the show, and that life works the same way: everyone plays a role. Insisting on bare truth at every moment can be its own kind of foolishness.",
+    "text": "Life is a play, and masks keep it going",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one belief about your career or portfolio that feels good, and look for evidence that would change it.",
+    "meaning": "Folly argues that a person who is happily deceived is better off than one who sees clearly and suffers. Erasmus half means it and half warns us: comforting illusions feel good but can be steering us.",
+    "text": "Happiness depends more on opinion than on facts",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one process you own: which rules exist for their own sake, and which serve the people they were meant for?",
+    "meaning": "The satire turns sharp against scholastic theologians who argue endless fine points while ignoring the simple teaching of the Gospels. It made Erasmus enemies, and it foreshadows the reform debates soon to come.",
+    "text": "Theologians tie themselves in knots over trivia",
+    "type": "idea"
+   },
+   {
+    "apply": "If you lead anyone, compare how you spend your week with the duties your role exists to serve.",
+    "meaning": "Folly lists rulers who live in luxury and war while neglecting their duty, and church leaders who act like princes. Erasmus contrasts their pomp with the humble example they claim to follow.",
+    "text": "Popes, princes and courtiers get the hardest blows",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one value you hold that looks irrational to others, and decide how to act on it deliberately this week.",
+    "meaning": "The book ends with a turn: true Christians look foolish to the world, scorning wealth and status, and the deepest piety is a kind of holy madness. Satire gives way to Erasmus's sincere ideal of simple faith.",
+    "text": "The highest folly is the folly of the cross",
+    "type": "idea"
+   }
+  ],
+  "color": "#24463a",
+  "createdAt": 1797868726672,
+  "library": "mind",
+  "order": 731,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "The Praise of Folly",
+  "id": "the-praise-of-folly-2026122110"
  }
 ]
