@@ -1528,5 +1528,90 @@
     "apply": "Ask your pharmacist which manufacturer made your next prescription, and note it so you can switch if problems appear."
    }
   ]
+ },
+ {
+  "id": "stabilizing-an-unstable-economy-2026122118",
+  "title": "Stabilizing an Unstable Economy",
+  "author": "Hyman Minsky",
+  "color": "#3f4a14",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 739,
+  "source": "hourly",
+  "createdAt": 1797897192666,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Instability comes from inside capitalism, not outside it",
+    "meaning": "Minsky argues that an economy with sophisticated banks and debt generates its own booms and busts. Crises are not just bad luck or outside shocks; they grow out of how firms and banks finance investment during good times.",
+    "apply": "Next time a market wobbles, ask what in the financing itself, not the headlines, made it fragile."
+   },
+   {
+    "type": "idea",
+    "text": "The 1966-82 near-crises were contained, not avoided",
+    "meaning": "The book opens with the credit crunches of 1966, 1970, 1974-75 and the early 1980s. Each could have spiralled into a 1930s-style collapse, but Minsky shows how government spending and Federal Reserve rescues stopped the slide.",
+    "apply": "Pick one past downturn in your sector and note what stopped it getting worse: policy, refinancing, or luck."
+   },
+   {
+    "type": "idea",
+    "text": "Big Government props up profits when private spending falls",
+    "meaning": "Using the Kalecki profit equation, Minsky shows that business profits track investment plus the government deficit. When investment collapses, a large deficit keeps aggregate profits up, so firms can keep paying their debts.",
+    "apply": "When modelling a recession case, include how fiscal support changes your company's revenue, not just private demand."
+   },
+   {
+    "type": "idea",
+    "text": "Rescues stop panics but reward risky finance",
+    "meaning": "The Fed acting as lender of last resort halts runs, but it also validates the borrowing that caused the trouble. Each successful rescue teaches banks and firms they can take on more debt, setting up the next, larger crisis.",
+    "apply": "List the backstops your portfolio quietly relies on, and ask how it fares if one is not there."
+   },
+   {
+    "type": "idea",
+    "text": "Hedge finance: cash flows repay interest and principal",
+    "meaning": "Minsky sorts borrowers into three types. Hedge units earn enough from operations to meet every payment on their debt, so they can survive tighter credit or higher rates without needing new loans.",
+    "apply": "Check whether the companies you own can cover both interest and scheduled principal from operating cash flow."
+   },
+   {
+    "type": "idea",
+    "text": "Speculative finance: cover interest, roll over principal",
+    "meaning": "Speculative units can pay interest from income but must refinance maturing debt. They are fine while credit flows freely, but a rise in rates or a shut credit market can turn them insolvent quickly.",
+    "apply": "Map the debt maturity schedule of one holding against the next two years of credit conditions."
+   },
+   {
+    "type": "idea",
+    "text": "Ponzi finance needs rising prices just to pay interest",
+    "meaning": "Ponzi units cannot even meet interest from income. They survive only by borrowing more or selling assets at higher prices. Once asset prices stop rising, they are forced to sell, which pushes prices down for everyone.",
+    "apply": "Flag any investment whose returns depend mainly on asset prices rising rather than on cash it produces."
+   },
+   {
+    "type": "idea",
+    "text": "Long calm pushes the economy from hedge toward Ponzi",
+    "meaning": "Success breeds confidence: lenders relax standards and borrowers take on more debt, so the share of speculative and Ponzi finance grows. Stability itself becomes destabilising, because it encourages the fragility that ends it.",
+    "apply": "When everyone around you says risk is low, raise your own margin of safety rather than lowering it."
+   },
+   {
+    "type": "idea",
+    "text": "Two prices drive investment: assets and current output",
+    "meaning": "Minsky separates the price of capital assets, set by expected profits and financing conditions, from the price of new output, set by costs. Investment booms when asset prices run well above what it costs to build new capital.",
+    "apply": "Compare a sector's market value of assets to their replacement cost before betting on a building boom."
+   },
+   {
+    "type": "idea",
+    "text": "Bankers are innovators who outrun their regulators",
+    "meaning": "Banks are not passive pipes for savings. They are profit-seeking firms that keep inventing new instruments and ways around rules, so regulation that fit yesterday's system steadily leaks as finance changes.",
+    "apply": "When a new financing product spreads fast, read how it actually earns its yield before you invest in or beside it."
+   },
+   {
+    "type": "idea",
+    "text": "Prefer guaranteed jobs to open-ended transfer payments",
+    "meaning": "Minsky's reform agenda keeps Big Government but changes its shape. He favours the state acting as an employer of last resort, offering work to anyone willing, over transfer payments that he thought fuel inflation without adding output.",
+    "apply": "In your next policy discussion, ask whether support builds productive capacity or only adds spending."
+   },
+   {
+    "type": "idea",
+    "text": "A Minsky moment is a later label, not Minsky's phrase",
+    "meaning": "The term was coined by economist Paul McCulley in the late 1990s, after Minsky's death in 1996. The book was reissued in 2008 as the financial crisis made his ideas famous, decades after it first appeared in 1986.",
+    "apply": "Read one Minsky-inspired risk report this week and test whether it applies his three-way debt framework."
+   }
+  ]
  }
 ]
