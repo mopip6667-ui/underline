@@ -1188,5 +1188,90 @@
     "apply": "Next time you weigh a 'local vs. offshore' decision, price in the hidden risks of not controlling it."
    }
   ]
+ },
+ {
+  "id": "bernoullis-fallacy-2026122114",
+  "author": "Aubrey Clayton",
+  "cards": [
+   {
+    "apply": "Next time a report says a result is 'significant', ask: how likely is the claim itself, given everything we know?",
+    "meaning": "Clayton argues standard methods tell you how likely the data are if a hypothesis were true. What we actually want is how likely the hypothesis is given the data. Treating one as the other is what he calls Bernoulli's fallacy.",
+    "text": "Most statistics answers the wrong question.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next forecast, write down the information your estimate rests on, so others can see why their number differs.",
+    "meaning": "Following physicist E. T. Jaynes, Clayton treats probability as an extension of logic: a measure of how plausible something is given your information. Two people with different information can rightly assign different probabilities.",
+    "text": "Probability measures what you know, not a property of things.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a small sample looks convincing, ask what you believed before seeing it and how far it should really move you.",
+    "meaning": "In Ars Conjectandi (1713), Bernoulli showed that sample frequencies tend toward the true rate in large samples. Clayton argues that later thinkers slid from 'the sample is probably near the truth' to 'given this sample, the truth is probably near it', a step that needs a prior.",
+    "text": "Jacob Bernoulli planted the confusion with the law of large numbers.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one open decision, list two rival explanations and rate how well each fits the facts you have.",
+    "meaning": "Thomas Bayes and later Pierre-Simon Laplace worked out inverse probability: start with how plausible each hypothesis is, then weigh how well each explains the data. Laplace applied it to birth ratios, astronomy and the reliability of testimony.",
+    "text": "Bayes and Laplace showed how to reason backward from evidence.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before acting on a screen or red flag this week, check how common the underlying problem actually is.",
+    "meaning": "A test that is 99% accurate for a rare condition still produces mostly false positives, because true cases are so few. Clayton uses examples like this to show that the chance of the evidence given a hypothesis can't stand in for the reverse.",
+    "text": "Ignore base rates and good tests give bad verdicts.",
+    "type": "idea"
+   },
+   {
+    "apply": "When someone cites a tiny probability as proof, ask what the odds are under the alternative explanation too.",
+    "meaning": "Clayton discusses Sally Clark, a British mother convicted in 1999 after an expert put the odds of two cot deaths in one family at 1 in 73 million. The figure was flawed and was also confused with the chance she was innocent. Her conviction was overturned in 2003.",
+    "text": "The prosecutor's fallacy can convict the innocent.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where your team hides judgement inside a 'neutral' method, and state the assumption openly instead.",
+    "meaning": "From the 19th century, thinkers such as Boole and Venn attacked priors as subjective. Probability was redefined as long-run frequency, so only repeatable data counted and prior knowledge was pushed out of the calculation.",
+    "text": "Frequentism rose partly to make science look objective.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you inherit a standard metric, spend ten minutes learning why it was created and what it was meant to prove.",
+    "meaning": "Clayton traces how Francis Galton, Karl Pearson and Ronald Fisher built core tools of modern statistics while promoting eugenics. He argues their wish for methods that looked purely objective helped drive the rejection of priors.",
+    "text": "Modern statistics was built by eugenicists.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite one claim in a deck or memo so it states what the data show, not just that a result passed a threshold.",
+    "meaning": "A p-value says how surprising the data would be if there were no real effect. It says nothing directly about how plausible the effect is, yet it is routinely read that way, with 0.05 treated as a bright line.",
+    "text": "A p-value is not the chance you're wrong.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one 'proven' finding your work relies on and check whether it has been independently replicated.",
+    "meaning": "Clayton links the failure of many published findings to replicate, in psychology, medicine and beyond, to significance testing. Daryl Bem's 2011 paper reporting evidence for precognition passed standard tests, showing how the method can certify implausible claims.",
+    "text": "The replication crisis is the fallacy's bill coming due.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next debate over a forecast, ask each side to state their starting assumption before arguing over the data.",
+    "meaning": "In a Bayesian analysis, a very low prior for something like ESP means one positive study barely shifts belief. Making priors explicit puts disagreements in the open, where they can be argued over, instead of buried in method choices.",
+    "text": "Stated priors make extraordinary claims face the right hurdle.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one investment or project thesis, note how new data would change your confidence, rather than a yes/no call.",
+    "meaning": "Clayton calls for abandoning 'statistically significant' as a pass-or-fail stamp and teaching probability as reasoning under uncertainty. Studies should show how the data shift the odds between competing hypotheses.",
+    "text": "Drop significance verdicts and reason about evidence directly.",
+    "type": "idea"
+   }
+  ],
+  "color": "#46301a",
+  "createdAt": 1797882815213,
+  "library": "psych",
+  "order": 735,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "Bernoulli's Fallacy"
  }
 ]
