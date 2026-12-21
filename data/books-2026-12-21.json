@@ -1443,5 +1443,90 @@
     "apply": "Ask how your portfolio would fare in a severe downturn. Cut any position whose failure could take you out of the game."
    }
   ]
+ },
+ {
+  "id": "bottle-of-lies-2026122117",
+  "title": "Bottle of Lies",
+  "author": "Katherine Eban",
+  "color": "#1e3b4a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 738,
+  "source": "hourly",
+  "createdAt": 1797893621232,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Generics fill about nine in ten US prescriptions",
+    "meaning": "Eban opens with the scale of the bet: most Americans' medicine is generic, and much of it is made in India and China. Patients and doctors assume a generic is identical to the brand, but that assumption rests on trusting factories few people ever see.",
+    "apply": "List the five medicines your household or team relies on most and check who actually manufactures each one."
+   },
+   {
+    "type": "idea",
+    "text": "Hatch-Waxman made copying cheap, and trust the shortcut",
+    "meaning": "The 1984 Hatch-Waxman Act let generic makers skip full clinical trials by showing bioequivalence to the brand. It cut drug prices sharply, but it also made the whole system depend on the honesty of the data each company submits.",
+    "apply": "When a process relies on self-reported data, identify one point where you could verify it independently this week."
+   },
+   {
+    "type": "idea",
+    "text": "Ranbaxy's own staff found the fraud",
+    "meaning": "In 2004 Dinesh Thakur and his team at Ranbaxy, then India's biggest drugmaker, traced data for products sold worldwide and found much of it fabricated or missing. Their findings went to the board, and nothing fundamental changed.",
+    "apply": "Ask one supplier or portfolio company to show you the underlying records behind a headline claim, not just the summary."
+   },
+   {
+    "type": "idea",
+    "text": "Results were engineered backwards from the answer",
+    "meaning": "The book describes test data produced to match what regulators expected, rather than the outcome of real experiments. Once the target number drives the paperwork, the documents look perfect while saying nothing about the drug.",
+    "apply": "Be suspicious of metrics that are always exactly on target; ask to see the misses and how they were handled."
+   },
+   {
+    "type": "idea",
+    "text": "A whistleblower pays a heavy personal price",
+    "meaning": "Thakur resigned, reported Ranbaxy to the FDA and spent years in fear and limbo. His case ended with Ranbaxy pleading guilty in 2013 and paying $500 million, and he received a large whistleblower award, but only after nearly a decade.",
+    "apply": "Make sure your team knows exactly how to raise a serious concern, and respond visibly the next time someone does."
+   },
+   {
+    "type": "idea",
+    "text": "Announced inspections invite theatre",
+    "meaning": "Overseas FDA inspections were usually scheduled weeks ahead, giving plants time to clean up, rehearse and hide records. US plants, by contrast, could be visited without warning, so the rules were tougher at home than abroad.",
+    "apply": "When you do due diligence, include at least one unscheduled check, call or site visit instead of only the planned tour."
+   },
+   {
+    "type": "idea",
+    "text": "Investigator Peter Baker read the computers, not the binders",
+    "meaning": "FDA investigator Peter Baker found deleted and repeated test runs hidden in lab software audit trails, evidence that firms tested until they got a passing result. Electronic metadata told a different story from the tidy paper files.",
+    "apply": "Ask for raw logs or version history on one important report, and compare them with the polished version."
+   },
+   {
+    "type": "idea",
+    "text": "Doctors noticed before regulators did",
+    "meaning": "Eban describes clinicians, including Cleveland Clinic cardiologist Harry Lever, who saw patients relapse or react badly after switching to certain generics. Their reports were often dismissed because the drugs had officially passed equivalence tests.",
+    "apply": "Treat repeated frontline complaints as data; log them and look for a pattern before dismissing them as anecdotes."
+   },
+   {
+    "type": "idea",
+    "text": "Passing the test is not the same as working",
+    "meaning": "Bioequivalence studies compare a few batches under controlled conditions. If later commercial batches are made differently or poorly, the approved paperwork no longer reflects what patients swallow, and the system rarely notices.",
+    "apply": "Check whether your quality controls test ongoing output, or only the first sample that won approval."
+   },
+   {
+    "type": "idea",
+    "text": "Price pressure squeezes out quality",
+    "meaning": "Buyers, insurers and governments push generic prices toward the floor, and the book argues that relentless cost cutting rewards plants that skip expensive quality steps. Cheap is only a bargain if the product does what it claims.",
+    "apply": "In your next purchasing or investing decision, price the cost of a quality failure alongside the unit cost."
+   },
+   {
+    "type": "idea",
+    "text": "Supply chains hide risk in their distance",
+    "meaning": "With active ingredients concentrated in a few overseas regions, a single plant's failure can trigger recalls or shortages across many brands. Distance makes oversight harder and makes buyers lean on trust they cannot easily check.",
+    "apply": "Map one critical input in your business or a company you cover back to its original source, and note any single point of failure."
+   },
+   {
+    "type": "idea",
+    "text": "Transparency is the cure the book prescribes",
+    "meaning": "Eban's conclusion is that patients and doctors cannot judge drugs they cannot trace. She argues for unannounced inspections, clearer labelling of where drugs are made, and real penalties, so quality is measured, not assumed.",
+    "apply": "Ask your pharmacist which manufacturer made your next prescription, and note it so you can switch if problems appear."
+   }
+  ]
  }
 ]
