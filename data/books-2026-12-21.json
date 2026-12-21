@@ -933,5 +933,90 @@
   "source": "hourly",
   "title": "The Praise of Folly",
   "id": "the-praise-of-folly-2026122110"
+ },
+ {
+  "id": "the-extended-mind-2026122111",
+  "title": "The Extended Mind",
+  "author": "Annie Murphy Paul",
+  "color": "#1f3d5c",
+  "library": "work",
+  "shelf": "focus",
+  "order": 732,
+  "source": "hourly",
+  "createdAt": 1797871989232,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stop trying to think harder inside your head.",
+    "meaning": "Paul argues our culture is 'brainbound': we treat the brain as a sealed computer and push it harder. She says we think better when we draw on resources outside the skull: the body, our surroundings and other people.",
+    "apply": "This week, when stuck on a hard problem, stop staring at the screen. Change one outside input instead: move, change rooms or talk it through."
+   },
+   {
+    "type": "idea",
+    "text": "The mind extends into tools, bodies and people.",
+    "meaning": "The book builds on the 'extended mind' thesis philosophers Andy Clark and David Chalmers put forward in 1998: notebooks, tools and others can become part of how we think. Intelligence is about how well we use these extras, not only what the brain holds.",
+    "apply": "List the three outside aids you lean on most (notes, whiteboard, a colleague) and make each easier to reach."
+   },
+   {
+    "type": "idea",
+    "text": "Your body's signals carry real information.",
+    "meaning": "Interoception, the sense of what is going on inside the body, gives us gut feelings built from past experience. Paul cites research on financial traders where those better at sensing their own heartbeat tended to do better.",
+    "apply": "Before a big call this week, pause for 30 seconds and notice what your body is signalling. Write it down next to your reasoning."
+   },
+   {
+    "type": "idea",
+    "text": "Light movement sharpens thinking.",
+    "meaning": "Paul reviews evidence that gentle physical activity, such as walking, helps attention and creative thinking, while sitting still for hours works against how the brain evolved. Brief bursts of activity can also lift focus afterwards.",
+    "apply": "Take your next one-on-one or brainstorm as a walking meeting, and bring a phone to capture ideas."
+   },
+   {
+    "type": "idea",
+    "text": "Gestures help you think, not just talk.",
+    "meaning": "Research by psychologist Susan Goldin-Meadow and others shows gesture lightens the load on memory and can show understanding before words can. Children who gesture while learning maths often learn more.",
+    "apply": "When explaining a complex model or deal this week, use your hands and sketch shapes in the air, and let your listeners do the same."
+   },
+   {
+    "type": "idea",
+    "text": "Nature restores a tired mind.",
+    "meaning": "Drawing on attention restoration theory, Paul explains that natural settings hold our attention gently, letting the effortful focus we use at work recover. Even short time in green space, or a view of it, can help.",
+    "apply": "Spend 20 minutes outdoors in green space before a deep-work block, without your phone."
+   },
+   {
+    "type": "idea",
+    "text": "Your workspace shapes how well you think.",
+    "meaning": "Built spaces matter: Paul argues people think better with some control over their surroundings and cues that remind them of their goals and abilities. Open-plan offices full of interruptions tend to drain attention.",
+    "apply": "Personalize your desk with one object tied to your goals, and claim a quiet spot for focused work."
+   },
+   {
+    "type": "idea",
+    "text": "Get ideas out of your head and onto a surface.",
+    "meaning": "Working memory is small. Putting thoughts onto paper, whiteboards or sticky notes lets you see, rearrange and compare them, the way artists and scientists use sketches. Paul calls these 'idea spaces'.",
+    "apply": "For your next analysis, map the drivers on a whiteboard or big sheet of paper before building the spreadsheet."
+   },
+   {
+    "type": "idea",
+    "text": "Learn by watching experts think aloud.",
+    "meaning": "Expert knowledge is often hidden even from the expert. Paul stresses imitation and apprenticeship: watching skilled people closely, and asking them to say their reasoning out loud, passes on know-how that manuals miss.",
+    "apply": "Ask a senior colleague to talk through how they would review one deal or report, step by step, while you take notes."
+   },
+   {
+    "type": "idea",
+    "text": "Teaching and arguing make thinking stronger.",
+    "meaning": "Paul shows that explaining material to peers deepens understanding, and that people reason better in debate than alone. Our minds seem built to test ideas against other people.",
+    "apply": "Before finalizing a thesis, explain it to a peer and ask them to argue the other side for ten minutes."
+   },
+   {
+    "type": "idea",
+    "text": "Groups think better when in sync.",
+    "meaning": "Shared experiences, synchrony and a sense of being one group help teams pool what they know. Paul argues group intelligence comes from how members interact, not just how smart each one is.",
+    "apply": "Start your next team meeting with a shared activity, like reviewing the same chart together, before splitting up the work."
+   },
+   {
+    "type": "idea",
+    "text": "Design your surroundings so thinking comes easier.",
+    "meaning": "Paul's closing message is practical: instead of relying on willpower and raw brainpower, build habits and places that bring in the body, space and people. Thinking well becomes a skill of arranging the world around you.",
+    "apply": "Pick one recurring task and redesign its setting: where you do it, what you use and who you do it with."
+   }
+  ]
  }
 ]
