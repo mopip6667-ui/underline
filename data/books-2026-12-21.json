@@ -77,5 +77,90 @@
   "shelf": "aviation",
   "source": "hourly",
   "title": "Stick and Rudder"
+ },
+ {
+  "id": "the-new-geography-of-jobs-2026122101",
+  "title": "The New Geography of Jobs",
+  "author": "Enrico Moretti",
+  "color": "#4a2440",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 722,
+  "source": "hourly",
+  "createdAt": 1797835972506,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "America's cities are splitting into winners and laggards.",
+    "meaning": "Moretti calls it the Great Divergence: since about 1980, a handful of brain hubs have pulled away from old manufacturing towns in wages, education and growth. Where you live now shapes your income almost as much as what you know.",
+    "apply": "Pull up wage and population growth for the three metros you invest or work in and rank them against the national average."
+   },
+   {
+    "type": "idea",
+    "text": "Factory jobs left; innovation jobs replaced them in few cities.",
+    "meaning": "Globalisation and automation hollowed out manufacturing employment, while the new growth came from software, biotech and design. Unlike factories, those jobs cluster tightly in a small number of places.",
+    "apply": "Check what share of your city's jobs sit in tradable, innovative sectors versus local services before betting on its growth."
+   },
+   {
+    "type": "idea",
+    "text": "Each new high-tech job creates about five more local jobs.",
+    "meaning": "Moretti's estimate of the local multiplier: innovative workers spend on doctors, lawyers, baristas and builders, so one tech job supports roughly five service jobs nearby. Manufacturing has a multiplier too, but a much smaller one.",
+    "apply": "When a big employer announces a campus near an asset you track, model the knock-on demand for housing and retail, not just headcount."
+   },
+   {
+    "type": "idea",
+    "text": "Innovation clusters because talent attracts talent.",
+    "meaning": "Three forces keep hubs together: thick labour markets that match skills to jobs, an ecosystem of specialised suppliers and investors, and knowledge spillovers between people who meet. Leaving a hub means losing all three.",
+    "apply": "List the suppliers, investors and peers that make your work easier where you are; that list is your cluster's moat."
+   },
+   {
+    "type": "idea",
+    "text": "Your postcode can matter as much as your résumé.",
+    "meaning": "Workers with the same education earn very different pay depending on the city. A worker in a hub benefits from smarter colleagues and denser networks, not just from higher living costs.",
+    "apply": "Compare salary data for your role across two or three metros, adjusted for housing costs, to see what your location is worth."
+   },
+   {
+    "type": "idea",
+    "text": "Educated neighbours raise the wages of everyone around them.",
+    "meaning": "Moretti finds that workers without a college degree earn more in cities with many graduates. Graduates make each other and the less educated more productive, so education pays off socially, not just privately.",
+    "apply": "When screening a market, add the share of adults with a degree to your checklist; it tends to predict rent growth."
+   },
+   {
+    "type": "idea",
+    "text": "Seattle's rise began when Microsoft moved there in 1979.",
+    "meaning": "Seattle was a struggling city when Gates and Allen moved Microsoft from Albuquerque. The firm drew talent, which drew more firms, and Seattle became a hub while Albuquerque did not, a story of path dependence.",
+    "apply": "Ask what single anchor employer or institution drives demand in a market you follow, and what happens if it leaves."
+   },
+   {
+    "type": "idea",
+    "text": "Once a hub takes off, success feeds on itself.",
+    "meaning": "Clusters are self-reinforcing: more talent attracts more firms, which attracts more talent. That makes divergence hard to reverse, and late arrivals struggle to catch up even with subsidies.",
+    "apply": "Favour markets already showing momentum in skilled-job growth over cheap markets hoping for a turnaround."
+   },
+   {
+    "type": "idea",
+    "text": "High housing costs eat into the hub wage premium.",
+    "meaning": "Brain hubs pay more but cost more, mostly through housing. Where supply is restricted, rising rents capture much of the gain and price out less-skilled workers who would benefit from moving.",
+    "apply": "Compare permit issuance with job growth in your target metro; jobs outrunning permits usually means rising rents."
+   },
+   {
+    "type": "idea",
+    "text": "Less-educated workers are the least likely to move for jobs.",
+    "meaning": "College graduates relocate readily toward opportunity; workers without degrees tend to stay put even as local jobs vanish. That immobility locks in regional gaps.",
+    "apply": "If you manage people, budget for relocation help when hiring outside hubs; it widens your talent pool cheaply."
+   },
+   {
+    "type": "idea",
+    "text": "Building a hub from scratch rarely works.",
+    "meaning": "Many places have tried to copy Silicon Valley with incentives and research parks, and most failed. Moretti argues policy works better when it builds on an existing strength than when it starts from nothing.",
+    "apply": "Be sceptical of development pitches built on tax breaks alone; look for an existing university or employer base."
+   },
+   {
+    "type": "idea",
+    "text": "National prosperity rests on human capital and research.",
+    "meaning": "Moretti's prescription is to invest in education, basic research and skilled immigration, the inputs that create innovative jobs. Those jobs then spread wealth to local service workers through the multiplier.",
+    "apply": "Spend an hour this week on a skill that moves you toward the innovative, tradable side of your industry."
+   }
+  ]
  }
 ]
