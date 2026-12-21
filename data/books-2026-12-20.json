@@ -1868,5 +1868,90 @@
     "apply": "When facing a hard problem, ask whether a direct confrontation or a slower approach fits better. Choose deliberately."
    }
   ]
+ },
+ {
+  "id": "in-n-out-burger-2026122022",
+  "author": "Stacy Perman",
+  "cards": [
+   {
+    "apply": "List everything your team offers. Pick one item you would cut so the rest gets better, and make the case to your manager.",
+    "meaning": "Harry and Esther Snyder opened the first In-N-Out in Baldwin Park, California, in 1948. Perman shows the short menu of burgers, fries and drinks barely changed for decades, so every store could master a few things instead of chasing trends.",
+    "text": "Keep the menu tiny and make every item excellent.",
+    "type": "idea"
+   },
+   {
+    "apply": "Time one routine process your clients rely on. Remove one step that adds delay without adding quality.",
+    "meaning": "The first stand was a tiny drive-thru where customers ordered through a two-way speaker box, an early use of the idea in California. Snyder bet that drivers in the booming car culture wanted fast food that was still fresh.",
+    "text": "Speed was built into the format from day one.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a quality promise your firm makes. Write down the constraint it imposes and check that this year's growth plan respects it.",
+    "meaning": "In-N-Out uses no freezers or microwaves, cuts potatoes in each store and makes its own patties. That promise dictates everything else: suppliers, staffing and how far from its own facilities a store can be built.",
+    "text": "Fresh, never frozen is an operating system, not a slogan.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a company you follow, find the real bottleneck to growth. Ask management whether it's demand, capacity or quality control.",
+    "meaning": "Long after rivals spread nationwide, In-N-Out stayed mostly in California, expanding only where its own distribution could reach. Perman frames the slow rollout as deliberate: demand was never the limit, quality control was.",
+    "text": "Growth is paced by supply lines, not demand.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you value a roll-up or franchisor, compare unit economics and standards across owned versus franchised locations.",
+    "meaning": "Every In-N-Out is company-owned. Franchising would have raised cash and speed, but the Snyders feared losing control of standards, so they accepted slower growth in exchange for consistency in every store.",
+    "text": "Refusing to franchise kept control in the family.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one junior colleague ready for more responsibility. Give them a real stretch assignment this week.",
+    "meaning": "In-N-Out paid above the going rate for fast food and trained managers through its own In-N-Out University. Store managers were mostly promoted from the counter, which kept turnover low and the culture intact.",
+    "text": "Pay people well and promote from within.",
+    "type": "idea"
+   },
+   {
+    "apply": "For a company you cover, check how much growth came from internal cash versus borrowing, and what that leverage forced it to do.",
+    "meaning": "The family funded growth largely from its own cash flow and repeatedly turned down offers to sell, franchise or go public. Independence let them stick to slow, careful decisions that outside investors might have rejected.",
+    "text": "Avoid debt and you never answer to Wall Street.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one thing your best clients love that newcomers don't know about. Make it easier for them to tell others.",
+    "meaning": "Off-menu orders like Animal Style spread by word of mouth rather than big ad campaigns. Customers who knew the codes felt like insiders, and their enthusiasm did much of the marketing work for the chain.",
+    "text": "A secret menu turns customers into evangelists.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the three values your team actually acts on, not the ones on the wall. Check one recent decision against them.",
+    "meaning": "Rich Snyder began printing small Bible verse references on cups and wrappers in the 1980s. Perman uses the detail to show how the family's beliefs shaped the company, from how it treated staff to what it refused to do.",
+    "text": "The founders' values became part of the brand.",
+    "type": "idea"
+   },
+   {
+    "apply": "If you or a key colleague left tomorrow, who would take over? Write a one-page handover note for your most critical work.",
+    "meaning": "Harry died in 1976 and his son Rich ran the chain until he was killed in a 1993 plane crash. His brother Guy died in 1999, leaving Esther in charge and granddaughter Lynsi as the eventual heir.",
+    "text": "Succession is the hardest test for a family firm.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review who holds decision rights on your key project. Make one unclear responsibility explicit in writing.",
+    "meaning": "In the mid-2000s Lynsi Snyder and longtime executive Rich Boyd traded lawsuits over control of the company and her trust. Perman shows how quickly governance gaps in a private firm can turn personal and public.",
+    "text": "Boardroom fights can threaten even a beloved brand.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short 'won't do' list for your work this quarter, and share it with your manager to protect your focus.",
+    "meaning": "No franchising, no menu sprawl, no public listing, no fast national rollout. Perman's lesson is that In-N-Out's cult status and strong per-store sales came from a long list of tempting things it chose not to do.",
+    "text": "Saying no is the strategy.",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f4a45",
+  "createdAt": 1797825203665,
+  "library": "finance",
+  "order": 719,
+  "shelf": "consumer",
+  "source": "hourly",
+  "title": "In-N-Out Burger"
  }
 ]
