@@ -247,5 +247,90 @@
     "apply": "Schedule three short walks or workouts into the days you expect the heaviest desk work."
    }
   ]
+ },
+ {
+  "id": "hidden-potential-2026122103",
+  "author": "Adam Grant",
+  "cards": [
+   {
+    "apply": "When you assess a candidate or analyst this week, note the obstacles they overcame, not just their polish.",
+    "meaning": "Grant argues we overrate early talent and underrate the character skills that let people grow. Hidden potential is the distance someone travels, which is why late bloomers so often get missed.",
+    "text": "Potential is how far you climb, not where you start",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one situation this week where your default reaction hurts you and rehearse the response you want instead.",
+    "meaning": "Traits describe your default tendencies; character skills are learned capacities to act against them when it counts. Proactivity, discipline and prosocial behaviour can be built, so they are where growth really happens.",
+    "text": "Character skills matter more than character traits",
+    "type": "idea"
+   },
+   {
+    "apply": "Use a skill you are weak at in a real setting this week, such as presenting a model you would normally just send.",
+    "meaning": "Learners who improve fastest seek out the awkward stage instead of waiting until they feel ready. Grant's example is language learners who speak from day one, accepting mistakes as the price of faster progress.",
+    "text": "Get comfortable being uncomfortable",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask three colleagues how they approach one task you find hard, then keep only the one idea you will try.",
+    "meaning": "Growth needs a steady intake of new information, but sponges also choose what to soak up. The skill is taking in widely and keeping what actually helps you improve.",
+    "text": "Be a sponge: absorb, then filter",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next deliverable, ask your manager: what is one thing I could do differently next time?",
+    "meaning": "Feedback invites people to judge what you did; advice invites them to coach what you could do next. Grant notes that asking for advice tends to produce more specific, forward-looking suggestions.",
+    "text": "Ask for advice, not feedback",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide which two parts of your current project must be excellent, and ship the rest at good enough.",
+    "meaning": "Perfectionists avoid hard challenges, hide mistakes and polish details that do not matter. Grant urges aiming for excellence on what counts and accepting imperfection elsewhere.",
+    "text": "Perfectionism quietly caps your growth",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one skill you have today that you lacked a year ago, and one you want to add by next year.",
+    "meaning": "Comparing yourself with the best people around you can make real gains feel like failure. Tracking your own improvement keeps motivation alive through long learning curves.",
+    "text": "Judge your progress against your own past, not others",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn a routine task into a game: set a time target or a quality score and try to beat it twice this week.",
+    "meaning": "Repetitive drills breed boredom and burnout. Grant shows how adding challenge, novelty and game-like goals keeps practice demanding while making it more enjoyable, so people stick with it longer.",
+    "text": "Turn grinding practice into deliberate play",
+    "type": "idea"
+   },
+   {
+    "apply": "If you are stuck on a problem, return to a simpler version you can solve, then rebuild toward the hard case.",
+    "meaning": "Progress is rarely a straight climb. Grant describes detours, backtracking and switching approaches as normal routes around plateaus, rather than signs of failure.",
+    "text": "When stuck, sometimes you must step back to move forward",
+    "type": "idea"
+   },
+   {
+    "apply": "Walk a junior colleague through a model or method you use this week and note where you struggled to explain it.",
+    "meaning": "Explaining a concept forces you to organise it and exposes gaps in your own understanding. Grant highlights learning by teaching as a way to build both skill and confidence.",
+    "text": "Teaching others is one of the fastest ways to learn",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at how your team hands out stretch work and give one under-noticed person a real chance this month.",
+    "meaning": "Grant points to schools, like Finland's, that invest in every student rather than sorting early winners. Opportunity systems unlock potential that individual grit alone cannot.",
+    "text": "Build systems that give everyone a chance to grow",
+    "type": "idea"
+   },
+   {
+    "apply": "Revisit one person or idea you dismissed early and ask what new evidence would change your mind.",
+    "meaning": "Astronaut José Hernández was rejected by NASA many times before being selected and flying in space. Grant uses stories like his to show how single-shot evaluations miss people still on the rise.",
+    "text": "Don't let one gate decide someone's ceiling",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e4a1f",
+  "createdAt": 1797843182685,
+  "library": "work",
+  "order": 724,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "Hidden Potential"
  }
 ]
