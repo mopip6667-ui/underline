@@ -508,5 +508,90 @@
    }
   ],
   "id": "fiasco-2026122105"
+ },
+ {
+  "id": "galileos-daughter-2026122106",
+  "title": "Galileo's Daughter",
+  "author": "Dava Sobel",
+  "color": "#2b2350",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 727,
+  "source": "hourly",
+  "createdAt": 1797853983189,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A father's genius, told through a daughter's letters",
+    "meaning": "Sobel builds the book around 124 surviving letters from Galileo's eldest child, Suor Maria Celeste, which Sobel translated herself. His replies are lost, so we see the great scientist reflected through the person who loved him most.",
+    "apply": "Ask someone close to your work how it looks from their side this week. The view from beside a project often reveals what the view from the top hides."
+   },
+   {
+    "type": "idea",
+    "text": "Born outside marriage, sent to a convent at thirteen",
+    "meaning": "Galileo never married Marina Gamba, the mother of his three children. Seeing poor marriage prospects for illegitimate daughters, he placed both girls in the poor Clares' convent of San Matteo in Arcetri, where Virginia took the name Maria Celeste.",
+    "apply": "Notice one decision you made for someone 'for their own good'. Ask them, plainly, how it actually landed."
+   },
+   {
+    "type": "idea",
+    "text": "A telescope turned upward changed the heavens",
+    "meaning": "In 1610 Galileo's Starry Messenger reported mountains on the Moon, countless new stars and four moons circling Jupiter. Later he saw the phases of Venus, evidence that fit a Sun-centred system far better than Ptolemy's.",
+    "apply": "Point a familiar tool at an unfamiliar problem. Run the model you use for one sector against a different one and see what it shows."
+   },
+   {
+    "type": "idea",
+    "text": "Naming the moons after patrons bought him freedom",
+    "meaning": "Galileo called Jupiter's moons the Medicean stars, honouring the Medici. The gesture won him the post of court mathematician in Florence, freeing him from teaching to pursue research full time.",
+    "apply": "Link your best work to what your sponsor cares about. Frame one proposal this week in terms of the decision-maker's goals."
+   },
+   {
+    "type": "idea",
+    "text": "The convent's quiet engine: care, craft and copying",
+    "meaning": "Maria Celeste ran the convent apothecary, made remedies, baked for her father, mended his linens and copied his manuscripts. Sobel shows her intelligence flowing into the only channels her world allowed.",
+    "apply": "Thank someone whose behind-the-scenes work makes yours possible, and be specific about what they did."
+   },
+   {
+    "type": "idea",
+    "text": "The 1616 warning: teach Copernicus as a hypothesis",
+    "meaning": "In 1616 the Church declared the Sun-centred view contrary to Scripture, and Cardinal Bellarmine warned Galileo not to hold or defend it. The line between presenting an idea and advocating it would decide his fate.",
+    "apply": "Write down the formal constraints on your current project, including the unwritten ones. Know where the line is before you test it."
+   },
+   {
+    "type": "idea",
+    "text": "A friend becomes Pope, and hope runs ahead of caution",
+    "meaning": "When Maffeo Barberini, an admirer, became Urban VIII in 1623, Galileo felt free to write on the world systems, provided he treated them hypothetically. Personal goodwill felt like protection.",
+    "apply": "Don't treat a supportive boss as a permanent shield. Make sure your work would still stand if the sponsor changed their mind."
+   },
+   {
+    "type": "idea",
+    "text": "The Dialogue's wit put the Pope's words in a fool's mouth",
+    "meaning": "Galileo's 1632 Dialogue Concerning the Two Chief World Systems argued brilliantly for Copernicus. Giving the Pope's favoured argument to the character Simplicio was read as mockery, and the former friend turned against him.",
+    "apply": "Before sending a persuasive memo, reread it as your toughest critic. Cut any line that scores a point but costs an ally."
+   },
+   {
+    "type": "idea",
+    "text": "Tried at seventy, he knelt and abjured",
+    "meaning": "In 1633 the Inquisition found him 'vehemently suspected of heresy'. He recanted, the Dialogue was banned, and he was sentenced to house arrest for life. The famous 'And yet it moves' is almost certainly a later legend.",
+    "apply": "When you must concede in public, separate what you give up from what you keep. Protect the work that can outlast the dispute."
+   },
+   {
+    "type": "idea",
+    "text": "She offered to carry his penance for him",
+    "meaning": "His sentence included reciting the seven penitential psalms weekly. Maria Celeste obtained permission to say them in his place, while plague raged in Tuscany and she sent him remedies and news of home.",
+    "apply": "Offer to take one recurring burden off a colleague under pressure this week. Small, concrete help travels further than sympathy."
+   },
+   {
+    "type": "idea",
+    "text": "Her death in 1634 left him in grief, then work",
+    "meaning": "Allowed to live at his villa near her convent, Galileo had only months with her before she died at thirty-three. Sobel shows him sinking into grief, then turning back to the physics he had set aside for decades.",
+    "apply": "When a setback hits, pick the one piece of deep work only you can do and schedule a first hour for it."
+   },
+   {
+    "type": "idea",
+    "text": "From confinement came Two New Sciences",
+    "meaning": "Barred from astronomy, he wrote on the strength of materials and the motion of falling bodies, smuggled to Leiden and printed in 1638. Nearly blind by then, he produced the work that laid foundations for modern mechanics.",
+    "apply": "List what you're still free to do inside a constraint. Then build your next project from that list, not from what was taken away."
+   }
+  ]
  }
 ]
