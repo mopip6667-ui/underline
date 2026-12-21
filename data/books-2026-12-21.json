@@ -678,5 +678,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "The Arabs"
+ },
+ {
+  "id": "the-path-between-the-seas-2026122108",
+  "title": "The Path Between the Seas",
+  "author": "David McCullough",
+  "color": "#52311f",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 729,
+  "source": "hourly",
+  "createdAt": 1797861201740,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A hero's past success became the project's biggest blind spot",
+    "meaning": "Ferdinand de Lesseps had built the Suez Canal, so France trusted him to repeat it in Panama. But Suez was flat, dry desert. Panama had jungle, mountains, floods and disease, and his confidence kept him from seeing the difference.",
+    "apply": "Before reusing a playbook that worked before, list three ways this situation differs from the last one."
+   },
+   {
+    "type": "idea",
+    "text": "Insisting on a sea-level canal doomed the French effort",
+    "meaning": "De Lesseps wanted a canal with no locks, like Suez. That meant digging through the continental divide at Culebra, where landslides kept refilling the cut. Engineers urged locks; he held out until the money was nearly gone.",
+    "apply": "Name the one design choice in your current project nobody is allowed to question, and test it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Disease, not rock, was the real enemy",
+    "meaning": "Yellow fever and malaria killed workers by the thousands during the French years, with deaths estimated at over 20,000. Nobody yet knew mosquitoes carried them, so hospitals unknowingly bred mosquitoes in water dishes set under bed legs to stop ants.",
+    "apply": "Ask what hidden cost is quietly draining your team, beyond the obvious technical problem."
+   },
+   {
+    "type": "idea",
+    "text": "A failed megaproject left a trail of bribery and ruin",
+    "meaning": "The French company collapsed in 1889, wiping out the savings of hundreds of thousands of small investors. The Panama scandal that followed exposed payments to journalists and politicians to keep money flowing.",
+    "apply": "When a project needs ever more capital to survive, check whether reporting is still honest before funding more."
+   },
+   {
+    "type": "idea",
+    "text": "One lobbyist moved a nation's choice of route",
+    "meaning": "Philippe Bunau-Varilla, a French engineer, fought for Panama over Nicaragua. After a deadly 1902 volcanic eruption in Martinique, he sent senators Nicaraguan stamps showing a smoking volcano to underline the risk.",
+    "apply": "Find one vivid, concrete image that makes your key point instead of another page of data."
+   },
+   {
+    "type": "idea",
+    "text": "Panama's independence came wrapped in American gunboats",
+    "meaning": "When Colombia rejected the canal treaty, a revolt in Panama in 1903 was protected by U.S. warships. Bunau-Varilla, not a Panamanian, then signed the treaty giving the U.S. control of a canal zone, a deal Panamanians long resented.",
+    "apply": "In any deal you study, ask who actually signed for each side and whose interests they represented."
+   },
+   {
+    "type": "idea",
+    "text": "Roosevelt treated the canal as a test of national will",
+    "meaning": "Theodore Roosevelt saw the canal as proof the U.S. could act as a great power. His push gave the project urgency, but it also bred early chaos: committees in Washington slowed purchases while workers waited for supplies.",
+    "apply": "If you sponsor a project, cut one approval step that sits far from the people doing the work."
+   },
+   {
+    "type": "idea",
+    "text": "Stevens stopped the digging to build the system first",
+    "meaning": "Chief engineer John Stevens, a railroad man, paused excavation to build housing, water, sewers and a rebuilt railroad to haul spoil. Digging only scaled once the logistics underneath it worked.",
+    "apply": "Before speeding up output, fix the bottleneck that moves work away from the people producing it."
+   },
+   {
+    "type": "idea",
+    "text": "Gorgas beat yellow fever by fighting mosquitoes",
+    "meaning": "Building on Walter Reed's and Carlos Finlay's mosquito theory, Dr. William Gorgas fumigated, screened and drained breeding sites. Yellow fever was gone from the Zone by late 1905, which made the rest of the project possible.",
+    "apply": "Put real resources behind the unglamorous enabling work that everything else depends on."
+   },
+   {
+    "type": "idea",
+    "text": "Locks and a dammed lake replaced the sea-level dream",
+    "meaning": "The U.S. chose a lock canal. Damming the Chagres River at Gatun created Gatun Lake, then the largest artificial lake, which lifted ships over the divide. It tamed the flooding river instead of fighting it.",
+    "apply": "Look for a solution that turns your biggest obstacle into part of the design."
+   },
+   {
+    "type": "idea",
+    "text": "Goethals finished it with discipline and fairness",
+    "meaning": "Army engineer George Goethals took over in 1907 and ran the Zone like a firm commander, but held open Sunday hearings where any worker could bring a complaint. Order and access went together.",
+    "apply": "Set a regular open slot where anyone on your team can raise a problem directly with you."
+   },
+   {
+    "type": "idea",
+    "text": "A triumph built on unequal labour opened to little notice",
+    "meaning": "Most labourers were West Indians, paid on a lower 'silver roll' than white Americans on the 'gold roll'. The canal opened on August 15, 1914, just as World War I began, so the world barely looked up.",
+    "apply": "When you celebrate a big result, credit the people whose work was least visible."
+   }
+  ]
  }
 ]
