@@ -1273,5 +1273,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "Bernoulli's Fallacy"
+ },
+ {
+  "id": "the-eighth-day-of-creation-2026122115",
+  "title": "The Eighth Day of Creation",
+  "author": "Horace Freeland Judson",
+  "color": "#1d3f3a",
+  "library": "science",
+  "shelf": "life",
+  "order": 736,
+  "source": "hourly",
+  "createdAt": 1797886394350,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Biology's biggest revolution was made by a few dozen people",
+    "meaning": "Judson tells how molecular biology was built between the 1940s and 1970s by a small, tightly connected circle of scientists. Drawing on long interviews with them, he shows a revolution made through conversations, rivalries and a handful of labs.",
+    "apply": "Map the 10–15 people who really shape your field or sector. Pick one you don't know and set up a conversation this week."
+   },
+   {
+    "type": "idea",
+    "text": "Outsiders from physics asked biology's simplest, hardest question",
+    "meaning": "Physicists like Max Delbrück, and readers of Schrödinger's 'What Is Life?', came to biology asking how genes store and copy information. Their outsider framing, focused on information rather than chemistry, opened a new field.",
+    "apply": "Take a problem you're stuck on and ask how someone from a totally different discipline would frame it. Write their version down."
+   },
+   {
+    "type": "idea",
+    "text": "The evidence for DNA came early; belief came late",
+    "meaning": "Oswald Avery's 1944 work showed DNA was the 'transforming principle' that carries heredity, yet many still assumed genes were protein. The Hershey–Chase experiment of 1952 helped tip opinion. Strong evidence can sit ignored when it clashes with the consensus.",
+    "apply": "List one piece of data in your work that contradicts the prevailing view. Ask what it would take for you to take it seriously."
+   },
+   {
+    "type": "idea",
+    "text": "The double helix came from models, borrowed data and nerve",
+    "meaning": "In 1953 Watson and Crick built their DNA model by combining Rosalind Franklin's X-ray evidence, Chargaff's base ratios and physical model-building. Judson shows how synthesis of other people's results, done quickly, beat slower, more careful approaches.",
+    "apply": "Pull together three existing reports or datasets your team already has. See whether combining them answers a question none answers alone."
+   },
+   {
+    "type": "idea",
+    "text": "A good structure explains how the thing works",
+    "meaning": "Base pairing in the double helix immediately suggested how DNA copies itself: each strand serves as a template for the other. The model mattered because it turned a static picture into a mechanism.",
+    "apply": "When you analyse a business or process, don't stop at describing it. Write one sentence on the mechanism that makes it run."
+   },
+   {
+    "type": "idea",
+    "text": "Elegant experiments settle arguments that theory cannot",
+    "meaning": "In 1958 Meselson and Stahl used heavy nitrogen to show DNA copies itself semi-conservatively, each new molecule keeping one old strand. One clean, decisive test ended years of debate between competing models.",
+    "apply": "Find a recurring debate on your team and design the simplest test that would settle it. Run it instead of arguing again."
+   },
+   {
+    "type": "idea",
+    "text": "Clever theories of the genetic code were mostly wrong",
+    "meaning": "After 1953, physicists and theorists including George Gamow proposed ingenious codes linking DNA bases to amino acids. Crick's own elegant 'comma-free' code turned out false. Beauty and logic were no substitute for data.",
+    "apply": "Pick a forecast or model you find elegant. Check it against what has actually happened before you rely on it again."
+   },
+   {
+    "type": "idea",
+    "text": "The code was cracked in a test tube, not on paper",
+    "meaning": "In 1961 Marshall Nirenberg and Heinrich Matthaei fed an artificial RNA of repeated uracil into a cell-free system and got a protein made only of phenylalanine. Biochemistry, not theory, began reading the code word by word.",
+    "apply": "Replace one debate about what customers or clients want with a small, direct experiment that reveals it."
+   },
+   {
+    "type": "idea",
+    "text": "Genes are read in three-letter words",
+    "meaning": "Also in 1961, Crick, Brenner and colleagues used mutations that added or removed bases in a virus gene to show the code is read in triplets from a fixed starting point. Genetics and biochemistry converged on the same answer.",
+    "apply": "When two independent methods point to the same conclusion, act on it with more confidence. Look for a second method to check a key assumption."
+   },
+   {
+    "type": "idea",
+    "text": "Information flows from DNA to RNA to protein",
+    "meaning": "Crick's 'central dogma' held that sequence information passes from nucleic acid to protein but never back from protein. The discovery of messenger RNA by Brenner, Jacob and Meselson supplied the missing courier between gene and protein.",
+    "apply": "Trace how information actually flows through your team, from source to decision. Find the missing 'messenger' where things get lost."
+   },
+   {
+    "type": "idea",
+    "text": "Cells switch genes on and off as needed",
+    "meaning": "At the Pasteur Institute, François Jacob and Jacques Monod showed how bacteria turn on genes for digesting lactose only when it's present, controlled by a repressor. Regulation, not just coding, explains how one genome runs a living cell.",
+    "apply": "Identify one activity your team runs constantly that should only switch on when a specific signal appears. Set that trigger."
+   },
+   {
+    "type": "idea",
+    "text": "Decades of patient work cracked protein structure",
+    "meaning": "Max Perutz began studying hemoglobin by X-ray crystallography in the late 1930s and only solved its structure around 1959; John Kendrew solved myoglobin first. Their persistence opened the field of protein structure and won the 1962 Nobel Prize.",
+    "apply": "Name one long-horizon project worth years of effort. Block a recurring weekly slot for it, even if progress is slow."
+   }
+  ]
  }
 ]
