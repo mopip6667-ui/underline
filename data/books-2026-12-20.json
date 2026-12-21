@@ -1698,5 +1698,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Nelson: Britannia's God of War"
+ },
+ {
+  "id": "power-and-progress-2026122020",
+  "title": "Power and Progress",
+  "author": "Daron Acemoglu & Simon Johnson",
+  "color": "#2b2b52",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 717,
+  "source": "hourly",
+  "createdAt": 1797817987774,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Progress is a choice, not a law of nature.",
+    "meaning": "Acemoglu and Johnson argue that new technology does not automatically make most people better off. Who gains depends on which technologies get built and how the gains are shared, and both are decided by people with power.",
+    "apply": "In your next tech-adoption discussion, ask out loud: who captures the gains from this, and who bears the costs?"
+   },
+   {
+    "type": "idea",
+    "text": "Beware the productivity bandwagon.",
+    "meaning": "The comforting belief that rising productivity always lifts wages only holds under conditions. Machines must raise what an extra worker adds, and workers need enough bargaining power to claim a share of the gains.",
+    "apply": "When a company touts productivity gains, check whether wages and headcount rose with them or margins captured it all."
+   },
+   {
+    "type": "idea",
+    "text": "A powerful vision can blind its own champion.",
+    "meaning": "Ferdinand de Lesseps, fresh from triumph at Suez, insisted on a sea-level canal in Panama and ignored engineers' warnings. Thousands died and the project collapsed. Past success made his vision unaccountable.",
+    "apply": "Before committing to a plan that resembles your last win, list three ways the new situation differs from the old one."
+   },
+   {
+    "type": "idea",
+    "text": "Medieval innovation fed lords, not peasants.",
+    "meaning": "Better ploughs, crop rotation and windmills raised farm output in medieval Europe. The authors argue the surplus went largely to the church and nobility, funding cathedrals, while peasant living standards barely moved.",
+    "apply": "Map where the surplus from your industry's latest efficiency gain actually landed: customers, workers or owners."
+   },
+   {
+    "type": "idea",
+    "text": "Early factories made workers poorer for decades.",
+    "meaning": "Britain's early industrial revolution brought huge output gains, yet real wages stagnated for decades while hours got longer and cities grew deadly. Growth alone did not deliver broad prosperity.",
+    "apply": "When modelling a disruptive company, separate aggregate output growth from who actually earns more."
+   },
+   {
+    "type": "idea",
+    "text": "Shared prosperity needs countervailing power.",
+    "meaning": "Gains spread in the later 1800s and after 1945 because workers organised, voting rights widened and regulation followed. Institutions that balanced the power of employers turned productivity into higher wages.",
+    "apply": "Identify one stakeholder whose voice is missing from a decision you're making this week and invite their input."
+   },
+   {
+    "type": "idea",
+    "text": "New tasks, not just automation, raise wages.",
+    "meaning": "Automation replaces people in existing work; technologies that create new tasks give workers new things to do and raise demand for labour. The postwar boom combined both, so jobs grew as machines spread.",
+    "apply": "For any automation project, pair it with one new task or role it makes possible for the people affected."
+   },
+   {
+    "type": "idea",
+    "text": "So-so automation is the worst of both worlds.",
+    "meaning": "Self-checkout kiosks and automated phone menus replace workers but barely raise productivity. They shift work to customers and cut labour costs without creating the big gains that could fund higher wages elsewhere.",
+    "apply": "Audit one automated process: if it saves little but frustrates customers, measure its true cost before expanding it."
+   },
+   {
+    "type": "idea",
+    "text": "Marginal, not average, productivity drives pay.",
+    "meaning": "Output per worker can soar while wages stall if machines make each extra worker less needed. What matters for pay is how much an additional worker contributes, which depends on the technology's direction.",
+    "apply": "When analysing a sector, track labour's share of income, not just output per employee."
+   },
+   {
+    "type": "idea",
+    "text": "Since 1980, digital tech has widened inequality.",
+    "meaning": "The authors argue that computers and the internet, steered by a narrow vision and weak labour power, mostly automated work and boosted skilled workers and capital owners, while many non-college wages stagnated.",
+    "apply": "Look at which of your firm's roles have seen real pay growth since digitising, and which haven't."
+   },
+   {
+    "type": "idea",
+    "text": "Aim for machine usefulness, not machine intelligence.",
+    "meaning": "Rather than chasing AI that imitates and replaces humans, the authors urge tools that make people more capable: better information for workers, new tasks, and decisions kept in human hands.",
+    "apply": "Pick one AI tool you use and redesign how you use it so it augments your judgement rather than replacing it."
+   },
+   {
+    "type": "idea",
+    "text": "Redirecting technology takes policy and pressure.",
+    "meaning": "Their remedies include equalising tax on labour and capital, taxing digital advertising, funding human-complementary research, breaking up dominant platforms and strengthening worker voice. Narratives must change first.",
+    "apply": "Write a one-paragraph view on how your industry's next technology could share gains more widely, and discuss it with your team."
+   }
+  ]
  }
 ]
