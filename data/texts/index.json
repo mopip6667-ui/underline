@@ -47,7 +47,8 @@
   "discourse-on-the-method-2026121813": "discourse-on-the-method.json",
   "theaetetus-2026121822": "theaetetus.json",
   "euthyphro-2026121923": "euthyphro.json",
-  "an-enquiry-concerning-human-understanding-2026122003": "an-enquiry-concerning-human-understanding.json"
+  "an-enquiry-concerning-human-understanding-2026122003": "an-enquiry-concerning-human-understanding.json",
+  "timaeus-2026122102": "timaeus.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -102,7 +103,8 @@
   "discourseonthemethod": "discourse-on-the-method.json",
   "theaetetus": "theaetetus.json",
   "euthyphro": "euthyphro.json",
-  "anenquiryconcerninghumanunderstanding": "an-enquiry-concerning-human-understanding.json"
+  "anenquiryconcerninghumanunderstanding": "an-enquiry-concerning-human-understanding.json",
+  "timaeus": "timaeus.json"
  },
  "meta": {
   "apology.json": {
@@ -364,6 +366,11 @@
    "title": "An Enquiry Concerning Human Understanding",
    "author": "David Hume",
    "chapters": 19
+  },
+  "timaeus.json": {
+   "title": "Timaeus",
+   "author": "Plato",
+   "chapters": 7
   }
  }
 }

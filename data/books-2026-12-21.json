@@ -162,5 +162,90 @@
     "apply": "Spend an hour this week on a skill that moves you toward the innovative, tradable side of your industry."
    }
   ]
+ },
+ {
+  "id": "timaeus-2026122102",
+  "title": "Timaeus",
+  "author": "Plato",
+  "color": "#1f3a4f",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 723,
+  "source": "hourly",
+  "createdAt": 1797839629062,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "An Egyptian priest tells Solon the Greeks have forgotten their past",
+    "meaning": "The dialogue opens with Critias retelling Solon's visit to Egypt, where a priest says floods and fires keep wiping out Greek memory. It is also where the Atlantis story first appears, framed as ancient Athens defeating an aggressive island empire.",
+    "apply": "Before a big decision this week, pull up what your team decided the last time this came up and why."
+   },
+   {
+    "type": "quote",
+    "text": "O Solon, Solon, you Hellenes are never anything but children.",
+    "meaning": "The priest means the Greeks have no 'hoary' tradition: each catastrophe resets their records, so they mistake recent memory for the whole story. Plato is warning that a culture without long records keeps relearning old lessons.",
+    "apply": "Pick one market or sector you cover and read about its last full cycle, not just the past five years."
+   },
+   {
+    "type": "idea",
+    "text": "Being is permanent; becoming is always changing",
+    "meaning": "Timaeus starts by splitting what always is, grasped by reason, from what is always coming to be, grasped by opinion and the senses. The visible world belongs to becoming, so knowledge of it can never be as exact as knowledge of eternal forms.",
+    "apply": "Label each claim in your next memo as either a durable principle or a current observation that could change."
+   },
+   {
+    "type": "idea",
+    "text": "Accounts of the physical world are only 'likely stories'",
+    "meaning": "Because the cosmos is a copy, Timaeus says words about it can only be probable, not certain. He asks his listeners to accept a tale as likely as any other and not demand more precision than the subject allows.",
+    "apply": "In your next forecast, give a range and state your confidence instead of a single point estimate."
+   },
+   {
+    "type": "quote",
+    "text": "He was good, and the good can never have any jealousy of anything.",
+    "meaning": "This is Timaeus's answer to why the world exists: a good maker, free of envy, wanted everything to be as like himself as possible. Creation flows from generosity, not need, and order is the gift a good mind gives to chaos.",
+    "apply": "Share one piece of hard-won know-how with a junior colleague this week instead of keeping it as your edge."
+   },
+   {
+    "type": "idea",
+    "text": "The craftsman shaped the world by looking at an eternal model",
+    "meaning": "The divine craftsman, the Demiurge, does not create from nothing; he brings disordered material into order by copying an unchanging pattern. Good work, in Plato's view, means fixing your eye on the ideal form, not on other copies.",
+    "apply": "Before your next deliverable, find the best example of that work you know and use it as your model."
+   },
+   {
+    "type": "idea",
+    "text": "Proportion is the strongest bond between parts",
+    "meaning": "To join fire and earth, Timaeus says, you need a mean term, and proportion binds things most completely. That is why he uses air and water as middle terms. Harmony comes from well-designed ratios, not simply from adding more pieces.",
+    "apply": "Check one model or budget for a ratio that's out of line with its peers, and fix the relationship, not just the number."
+   },
+   {
+    "type": "quote",
+    "text": "He resolved to have a moving image of eternity... and this image we call time.",
+    "meaning": "Time is created along with the heavens, measured by the motions of the sun, moon and planets. Eternity rests in unity; time is its moving copy, counted out in days, months and years. It is one of the most quoted lines in Western philosophy.",
+    "apply": "Block a recurring weekly slot for review; regular cycles are how you make long-term goals measurable."
+   },
+   {
+    "type": "quote",
+    "text": "Philosophy, than which no greater good ever was or will be given by the gods to mortal man.",
+    "meaning": "The greatest gift of sight, Timaeus says, is that watching day, night and the seasons gave us number, time and the urge to ask about the universe. Observation leads to measurement, and measurement leads to understanding.",
+    "apply": "Turn one thing you notice repeatedly at work into a number you track for a month."
+   },
+   {
+    "type": "idea",
+    "text": "Mind persuaded necessity to make the world as good as possible",
+    "meaning": "Not everything follows reason: there is also 'necessity', the stubborn behaviour of matter in a formless receptacle. The cosmos is a mix, where intelligence coaxes raw material toward good ends but cannot fully control it.",
+    "apply": "Separate the constraints you can't change from the ones you can, and spend your effort persuading the second group."
+   },
+   {
+    "type": "idea",
+    "text": "The elements are built from triangles and regular solids",
+    "meaning": "Timaeus builds fire, air, water and earth from two kinds of triangle, forming the tetrahedron, octahedron, icosahedron and cube. It was one of the first attempts to explain matter by mathematical structure, an idea Kepler and later physicists admired.",
+    "apply": "Break one messy problem into its smallest repeatable units, then see what simple pieces build it."
+   },
+   {
+    "type": "quote",
+    "text": "We should not move the body without the soul or the soul without the body.",
+    "meaning": "Plato closes on health: disproportion between a strong mind and a weak body, or the reverse, causes disease. He tells the mathematician to exercise, and the athlete to study, so each part stays balanced.",
+    "apply": "Schedule three short walks or workouts into the days you expect the heaviest desk work."
+   }
+  ]
  }
 ]
