@@ -1103,5 +1103,90 @@
     "apply": "Make a short checklist of five concepts from this book and keep it beside your desk."
    }
   ]
+ },
+ {
+  "id": "the-rare-metals-war-2026122113",
+  "title": "The Rare Metals War",
+  "author": "Guillaume Pitron",
+  "color": "#2f3a46",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 734,
+  "source": "hourly",
+  "createdAt": 1797879203500,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The green transition swaps oil dependence for metal dependence",
+    "meaning": "Pitron argues that wind turbines, EVs, solar panels and smartphones all rely on rare metals such as rare earths, cobalt, gallium and indium. Moving off fossil fuels does not end resource dependence; it shifts it to a new set of minerals with their own geopolitics.",
+    "apply": "In your next clean-energy or EV thesis, list which metals the product needs and who supplies them."
+   },
+   {
+    "type": "idea",
+    "text": "Clean technology has a dirty upstream",
+    "meaning": "Extracting and refining rare metals takes huge amounts of ore, water, energy and chemicals and leaves toxic, sometimes radioactive waste. A product that looks green at the point of use can carry a heavy footprint at the mine and refinery.",
+    "apply": "When a company touts a green product, ask for its supply-chain emissions and waste data, not just use-phase numbers."
+   },
+   {
+    "type": "idea",
+    "text": "The West offshored its pollution, and its power with it",
+    "meaning": "From the 1980s, Western countries let mining and refining move to China, where costs were lower and environmental rules looser. Pitron's point is that rich nations kept clean consumption while exporting the damage, and in doing so gave up control of critical supply.",
+    "apply": "Map one key input in your sector: where is it actually processed? Note any single-country concentration."
+   },
+   {
+    "type": "idea",
+    "text": "China built a near-monopoly on rare earth refining",
+    "meaning": "Through cheap production and state strategy, China came to dominate rare earth mining and especially refining and magnet making. Pitron shows how this let Beijing set prices and squeeze out Western rivals.",
+    "apply": "Add 'share of supply from one country' as a standing risk line in your company or portfolio reviews."
+   },
+   {
+    "type": "idea",
+    "text": "'The Middle East has oil, China has rare earths'",
+    "meaning": "This line is widely attributed to Deng Xiaoping, though the exact wording and date are hard to verify. Pitron uses it to show that China saw rare metals as a strategic lever decades before the West did.",
+    "apply": "Identify one resource your industry takes for granted that a rival could treat as a strategic weapon."
+   },
+   {
+    "type": "idea",
+    "text": "Supply can be cut off as a political weapon",
+    "meaning": "Pitron recounts the 2010 dispute with Japan, after which Chinese rare earth shipments to Japan were disrupted and prices spiked. It showed buyers that a cheap supplier can become a coercive one overnight.",
+    "apply": "Stress-test one supplier: what happens to margins if their deliveries stop for three months?"
+   },
+   {
+    "type": "idea",
+    "text": "Control raw materials, then demand the factories",
+    "meaning": "Pitron describes how China used its hold on metals to pull downstream industries, such as magnet and battery manufacturing, onto its soil. Firms that wanted secure supply were pushed to relocate production and technology.",
+    "apply": "When valuing a manufacturer, check whether its input access depends on moving operations to the supplier's country."
+   },
+   {
+    "type": "idea",
+    "text": "Western mines closed when prices collapsed",
+    "meaning": "Mountain Pass in California was once a major rare earth source, but it lost out to cheaper Chinese supply and its later owner Molycorp went bankrupt in 2015. Rebuilding such capacity takes many years and patient capital.",
+    "apply": "Be wary of 'new supplier' stories in commodities: check cost curves and whether the incumbent can undercut them."
+   },
+   {
+    "type": "idea",
+    "text": "Modern weapons run on rare metals too",
+    "meaning": "Pitron notes that guided missiles, fighter jets and military electronics rely on rare earth magnets and other critical metals. That makes supply security a defence issue, not only an industrial one.",
+    "apply": "If you cover defence or aerospace, track government stockpiling and sourcing rules as catalysts."
+   },
+   {
+    "type": "idea",
+    "text": "Recycling cannot fill the gap any time soon",
+    "meaning": "Only a tiny fraction of rare metals is recovered today, because they are used in small amounts and blended into complex products. Pitron argues that recycling helps but cannot replace new mining while demand keeps rising.",
+    "apply": "Treat 'circular economy' claims skeptically: ask what percentage of input actually comes from recycled material."
+   },
+   {
+    "type": "idea",
+    "text": "The hunt moves to the seabed and beyond",
+    "meaning": "Pitron describes the push toward deep-sea mining and even talk of asteroids as land deposits are fought over. New frontiers bring fresh environmental risks and legal battles over who owns them.",
+    "apply": "Note which frontier-resource projects your sector depends on and what regulation could delay them."
+   },
+   {
+    "type": "idea",
+    "text": "Mine at home to face the true cost",
+    "meaning": "Pitron's provocative conclusion is that rich countries should reopen mines under strict rules. Seeing the damage locally would push for cleaner methods and more sober consumption, instead of hiding it abroad.",
+    "apply": "Next time you weigh a 'local vs. offshore' decision, price in the hidden risks of not controlling it."
+   }
+  ]
  }
 ]
