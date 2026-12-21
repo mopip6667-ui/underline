@@ -1358,5 +1358,90 @@
     "apply": "Name one long-horizon project worth years of effort. Block a recurring weekly slot for it, even if progress is slow."
    }
   ]
+ },
+ {
+  "id": "what-i-learned-about-investing-from-darwin-2026122116",
+  "title": "What I Learned About Investing from Darwin",
+  "author": "Pulak Prasad",
+  "color": "#2a3d1c",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 737,
+  "source": "hourly",
+  "createdAt": 1797890001802,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Nature rewards survivors, not the boldest bets.",
+    "meaning": "Prasad, who runs Nalanda Capital, argues evolution is a long experiment in staying alive. Species that last are the ones that avoid fatal mistakes, and investors who compound for decades work the same way.",
+    "apply": "Before your next buy, write down the one way this position could cause a permanent loss, not just a dip."
+   },
+   {
+    "type": "idea",
+    "text": "Missing a winner is cheaper than owning a loser.",
+    "meaning": "He separates two errors: passing on a great company, and buying a bad one. The first costs only an opportunity; the second costs capital. So he accepts many misses to avoid costly mistakes.",
+    "apply": "Review last year's passes and buys. Count which error actually cost you money, and tighten the filter that would have stopped it."
+   },
+   {
+    "type": "idea",
+    "text": "Rule out big risks before you look for upside.",
+    "meaning": "His first step is elimination. Businesses that could blow up, such as heavily indebted firms, turnarounds or companies in fast-shifting industries, are dropped before any valuation work begins.",
+    "apply": "Make a short 'never' list (e.g. high leverage, turnarounds) and screen your watchlist against it before modelling anything."
+   },
+   {
+    "type": "idea",
+    "text": "Management integrity is a filter, not a factor.",
+    "meaning": "Prasad treats doubtful governance or poor treatment of minority shareholders as disqualifying. No price is low enough to make up for owners who may not act in your interest.",
+    "apply": "For one holding, read five years of related-party disclosures and capital decisions. Ask if management treats you as a partner."
+   },
+   {
+    "type": "idea",
+    "text": "Prefer businesses in slow-changing habitats.",
+    "meaning": "In stable environments, well-adapted species can thrive for ages. Likewise, companies in industries with little disruption can keep their edge, while fast-moving sectors constantly reset winners.",
+    "apply": "Score your holdings on how different their industry will look in ten years. Trim exposure where you can't answer confidently."
+   },
+   {
+    "type": "idea",
+    "text": "Look for a long record of high returns on capital.",
+    "meaning": "He seeks firms that have earned strong returns on capital for many years. A long, proven record is evidence of fitness; a promising story is only a hypothesis.",
+    "apply": "When screening, require at least ten years of return-on-capital data and drop names that only look good in the forecast."
+   },
+   {
+    "type": "idea",
+    "text": "Buy quality at a fair price, not junk at a bargain.",
+    "meaning": "A cheap price can't fix a weak business. Prasad would rather pay a reasonable multiple for an excellent company than buy a mediocre one that only looks inexpensive.",
+    "apply": "Pick one 'cheap' stock you own and ask: would I hold it at a fair price? If not, the discount may be the trap."
+   },
+   {
+    "type": "idea",
+    "text": "Don't be lazy. Be very lazy.",
+    "meaning": "Once he owns a great business, his default is to do nothing. Long holding periods let compounding work and avoid the costs and errors of frequent trading.",
+    "apply": "Check your portfolio turnover for the year. Set a rule that any sale needs a written reason tied to the business, not the price."
+   },
+   {
+    "type": "idea",
+    "text": "Forecasts fail; adaptability lasts.",
+    "meaning": "Evolution is contingent and nobody predicted its outcomes. Prasad is sceptical of detailed long-range forecasts and leans instead on businesses resilient enough to handle many futures.",
+    "apply": "Replace one point forecast in your model with three scenarios, and favour the investment that holds up across all of them."
+   },
+   {
+    "type": "idea",
+    "text": "Panics are when fair prices for great firms appear.",
+    "meaning": "Because he waits for quality at a sensible price, market sell-offs matter. Broad fear can briefly put excellent businesses on sale that rarely trade cheaply otherwise.",
+    "apply": "Keep a ranked list of great companies with the price you'd pay, so you can act calmly when markets fall."
+   },
+   {
+    "type": "idea",
+    "text": "Sell when the business changes, not the quote.",
+    "meaning": "Selling is rare and driven by a broken thesis: weakening quality, worse governance or bad capital decisions. Price swings alone are noise.",
+    "apply": "For each holding, write the two business facts that would make you sell. Revisit them instead of the daily chart."
+   },
+   {
+    "type": "idea",
+    "text": "Survival first, then compounding does the rest.",
+    "meaning": "The book's thread is that avoiding ruin matters more than being brilliant. Steady returns sustained over decades beat spectacular gains interrupted by a single disaster.",
+    "apply": "Ask how your portfolio would fare in a severe downturn. Cut any position whose failure could take you out of the game."
+   }
+  ]
  }
 ]
