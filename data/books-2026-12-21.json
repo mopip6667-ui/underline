@@ -763,5 +763,90 @@
     "apply": "When you celebrate a big result, credit the people whose work was least visible."
    }
   ]
+ },
+ {
+  "id": "blitzscaling-2026122109",
+  "author": "Reid Hoffman & Chris Yeh",
+  "cards": [
+   {
+    "apply": "For one project this week, write down which matters more: speed or efficiency. Make your decisions match that answer.",
+    "meaning": "Hoffman and Yeh define blitzscaling as deliberately prioritising growth speed over efficiency when the outcome is uncertain. You accept waste and risk because, in winner-take-most markets, being slow is the bigger danger.",
+    "text": "Blitzscaling means choosing speed over efficiency under uncertainty",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging a company, ask who is scaling fastest in its market, not who started first.",
+    "meaning": "The authors argue the prize goes to the first company to reach scale, not the first mover. Google, Facebook and Amazon all entered markets that already had pioneers, then outgrew them.",
+    "text": "Be the first to scale, not the first to arrive",
+    "type": "idea"
+   },
+   {
+    "apply": "Score one business you follow on those four factors, 1 to 5 each. The weakest score is your key risk.",
+    "meaning": "They name four growth factors: a big market, distribution that rides existing networks, high gross margins, and network effects. A strong business model needs these before speed is worth buying.",
+    "text": "Market size, distribution, margins and network effects drive growth",
+    "type": "idea"
+   },
+   {
+    "apply": "Before pushing for growth on anything, check for real pull: repeat use, referrals or retention.",
+    "meaning": "Growth stalls if customers don't truly want the product, or if the company can't operate at the new size. Pouring money in before solving both just burns it faster.",
+    "text": "Product-market fit and operations are the two growth limiters",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next company analysis, ask whether value per user rises with more users, and find the evidence.",
+    "meaning": "When each new user makes the product more valuable to others, the leader pulls further ahead. The book treats this as the core reason markets tip to one or two winners.",
+    "text": "Network effects are the strongest moat in a digital business",
+    "type": "idea"
+   },
+   {
+    "apply": "Name which stage your team or company is in, and one habit from the earlier stage it has outgrown.",
+    "meaning": "The book sorts scale-ups by headcount: Family (under 10), Tribe (tens), Village (hundreds), City (thousands) and Nation (tens of thousands). Each stage needs different management, communication and leaders.",
+    "text": "Companies pass through Family, Tribe, Village, City and Nation",
+    "type": "idea"
+   },
+   {
+    "apply": "Ship one draft this week before it feels ready, and ask two people for blunt feedback.",
+    "meaning": "Hoffman's well-known advice, repeated in the book, is that a launch you aren't embarrassed by came too late. Learning from real users beats polishing in private.",
+    "text": "Launch early enough that the first version embarrasses you",
+    "type": "idea"
+   },
+   {
+    "apply": "List your open problems and mark the two that could truly hurt you. Defer the rest on purpose.",
+    "meaning": "In hypergrowth, problems arrive faster than anyone can fix them. Leaders must decide which fires can safely burn, such as clumsy internal tools, and which could kill the company, like a failing core product.",
+    "text": "Let some fires burn while you fight the deadly ones",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one manual workaround you rely on and set a date to automate or delegate it.",
+    "meaning": "Early on, manual hacks like founders personally recruiting users are fine. The trick is knowing these are temporary and rebuilding them before growth breaks them.",
+    "text": "Do things that don't scale, then replace them",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your role in a year will need skills you lack. Pick one to start building now.",
+    "meaning": "Blitzscaling companies often hire people right for the current stage, knowing some won't fit the next. Roles and leaders change quickly, and pretending otherwise causes pain.",
+    "text": "Hire for today's needs, accept tomorrow's turnover",
+    "type": "idea"
+   },
+   {
+    "apply": "For any investment or company you follow, check its cash runway against its burn rate.",
+    "meaning": "Because speed costs money and markets can shut suddenly, the authors favour raising a large cushion while capital is available. Running out of cash mid-sprint ends the race.",
+    "text": "Raise more money than you think you need",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next fast decision, ask who outside your team could be hurt and how you'd spot it early.",
+    "meaning": "The closing chapters warn that moving fast can cause real harm to users and society. They urge founders to fix problems as soon as they appear and to slow down when the risks to others grow.",
+    "text": "Blitzscale responsibly or the damage outlasts the wins",
+    "type": "idea"
+   }
+  ],
+  "color": "#123f4a",
+  "createdAt": 1797864780838,
+  "library": "business",
+  "order": 730,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Blitzscaling"
  }
 ]
