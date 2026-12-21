@@ -1,0 +1,81 @@
+[
+ {
+  "id": "stick-and-rudder-2026122100",
+  "author": "Wolfgang Langewiesche",
+  "cards": [
+   {
+    "apply": "List one instinct in your job you've never questioned, like cutting price when sales slow. Write down when it would backfire.",
+    "meaning": "Langewiesche argued that a pilot's gut reactions, carried over from driving and walking, are often exactly wrong in the air. His goal was to explain why the airplane behaves as it does so that correct reactions become second nature.",
+    "text": "Good flying means unlearning instincts that feel natural",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the one hidden variable that drives your key metric, such as occupancy behind rental income, and track it directly this week.",
+    "meaning": "The angle at which the wing meets the oncoming air governs lift, speed and stalling. The book's central claim is that pilots should think in angle of attack, even though most early aircraft had no gauge for it.",
+    "text": "Angle of attack is the master variable of flight",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether a rule of thumb you rely on, like 'cheap means low P/E', confuses a symptom with the real cause.",
+    "meaning": "A wing stalls when its angle of attack gets too steep, and that can happen at any speed or attitude. Thinking 'stall equals slow' leaves pilots blind to stalls in steep turns or sharp pull-ups.",
+    "text": "A stall is about angle, not airspeed",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which levers in your project change speed and which change direction. Stop pulling the wrong one when results lag.",
+    "meaning": "Pulling back on the elevator mainly raises the nose and slows the airplane; adding power is what makes it climb. Langewiesche argued that misunderstanding this pairing is behind many approach and landing errors.",
+    "text": "The stick controls speed; the throttle controls climb",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal or deadline goes wrong, pause before the reflex fix. Ask whether it pushes you closer to the limit you fear.",
+    "meaning": "When the ground looms, the natural urge is to haul the nose up. Low and slow, that raises the angle of attack until the wing stalls, often with no room to recover. The safer move can feel counterintuitive: lower the nose.",
+    "text": "Pulling up near the ground is the deadliest instinct",
+    "type": "idea"
+   },
+   {
+    "apply": "In your team, separate the people who move outcomes from those who keep things smooth. Credit both, but don't confuse their roles.",
+    "meaning": "An airplane turns because the bank tilts the wing's lift sideways. The rudder doesn't do the turning; it counters yaw and keeps the turn coordinated instead of skidding or slipping.",
+    "text": "Banking turns the airplane; the rudder only keeps it tidy",
+    "type": "idea"
+   },
+   {
+    "apply": "Set one default, like an automatic weekly portfolio review, so the system holds course without daily tinkering.",
+    "meaning": "Stable aircraft settle back to the speed they're trimmed for. The book urges pilots to set the trim and let the machine work, rather than fighting it with constant small inputs.",
+    "text": "A well-trimmed airplane wants to fly itself",
+    "type": "idea"
+   },
+   {
+    "apply": "Before reacting to a market move, ask what it is relative to. Separate true performance from the backdrop everyone shares.",
+    "meaning": "Inside a steady wind, the airplane flies relative to the air, not the ground. Langewiesche debunked the 'downwind turn' myth: turning downwind doesn't rob the wing of lift, though the changing groundspeed can fool the eye.",
+    "text": "Wind moves the whole air mass, not the airplane within it",
+    "type": "idea"
+   },
+   {
+    "apply": "Project your current pace forward. Ask where this quarter actually lands if nothing changes, not where you hope it lands.",
+    "meaning": "On a steady glide, the point on the ground that neither rises nor sinks in the windshield is where the airplane is headed. Points above it are beyond reach; points below it you will overshoot.",
+    "text": "The spot that stays still is where you'll land",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one judgment you make by feel, like sizing a position, and practise it against data until your eye is calibrated.",
+    "meaning": "The final flare depends on judging height and sink rate by looking at the ground, especially out to the side and ahead. The book treats this as a trainable perception rather than a gift.",
+    "text": "Landing is judgment by eye, not by instruments",
+    "type": "idea"
+   },
+   {
+    "apply": "For one procedure you follow at work, write a single sentence explaining why it exists. If you can't, find out.",
+    "meaning": "Langewiesche wrote for pilots who had learned procedures without the reasons behind them. Decades later, Stick and Rudder is still widely recommended to student pilots for that reason.",
+    "text": "Understanding beats memorised rules",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a3a12",
+  "createdAt": 1797832434988,
+  "library": "finance",
+  "order": 721,
+  "shelf": "aviation",
+  "source": "hourly",
+  "title": "Stick and Rudder"
+ }
+]

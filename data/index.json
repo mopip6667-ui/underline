@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "files": [
   "books-core.json",
   "books-2026-11-23.json",
@@ -30,6 +30,7 @@
   "books-2026-12-17.json",
   "books-2026-12-18.json",
   "books-2026-12-19.json",
-  "books-2026-12-20.json"
+  "books-2026-12-20.json",
+  "books-2026-12-21.json"
  ]
 }
