@@ -332,5 +332,96 @@
   "shelf": "habits",
   "source": "hourly",
   "title": "Hidden Potential"
+ },
+ {
+  "id": "irrationality-2026122104",
+  "title": "Irrationality",
+  "author": "Stuart Sutherland",
+  "color": "#5a2318",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 725,
+  "source": "hourly",
+  "createdAt": 1797846789933,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Irrational thinking is the normal state, even for experts",
+    "meaning": "Sutherland defines irrationality as reaching a conclusion the evidence you have doesn't support. His point is that it isn't rare or confined to the foolish: doctors, judges, generals and engineers all do it, in systematic and predictable ways.",
+    "apply": "Pick one recent call you made with confidence and write down the evidence you actually had. Note where you filled gaps with assumption."
+   },
+   {
+    "type": "idea",
+    "text": "Vivid and recent events crowd out the real odds",
+    "meaning": "The availability error: we judge how likely something is by how easily examples come to mind. A dramatic plane crash or a friend's bad experience outweighs dull statistics, so we fear the wrong risks and chase the wrong opportunities.",
+    "apply": "Before your next forecast or investment call, look up the base rate for that kind of outcome first, then adjust from it."
+   },
+   {
+    "type": "idea",
+    "text": "We obey authority far further than we'd predict",
+    "meaning": "Drawing on Milgram's experiments, Sutherland shows ordinary people will act against their own judgment when someone in charge tells them to. In hospitals, cockpits and offices, deference to rank lets obvious errors go unchallenged.",
+    "apply": "In your next review, ask the most junior person for their view first, before the senior people speak and anchor the room."
+   },
+   {
+    "type": "idea",
+    "text": "The group's view quietly becomes your own",
+    "meaning": "Conformity studies like Asch's show people will deny what they see to agree with the group. Committees then make it worse: like-minded members polarise, suppress doubt and talk themselves into decisions none would take alone.",
+    "apply": "Assign one person to argue the opposite case before your team signs off on a major decision this week."
+   },
+   {
+    "type": "idea",
+    "text": "Commitment breeds stubbornness, not wisdom",
+    "meaning": "Once we have invested money, effort or reputation, we keep going to justify past choices rather than judge the future on its merits. Sutherland calls this misplaced consistency, the engine behind failing projects that never get killed.",
+    "apply": "List your ongoing projects and ask of each: if I were starting today, would I fund this? Flag any where the honest answer is no."
+   },
+   {
+    "type": "idea",
+    "text": "Rewards can kill the motivation they aim to buy",
+    "meaning": "Sutherland reviews research showing that paying people for a task they already enjoy can reduce their interest once the reward stops. Crude incentives also push people to game the measure, and punishment breeds resentment more than improvement.",
+    "apply": "Review one incentive or KPI you use. Ask what behaviour it rewards if someone games it, and whether it crowds out pride in the work."
+   },
+   {
+    "type": "idea",
+    "text": "Strong emotion and stress narrow what you can see",
+    "meaning": "Under fear, anger or time pressure, attention tunnels onto a few cues and people grab the first option that seems to work. Many disasters he describes came from capable people deciding in a hurry while stressed.",
+    "apply": "When a decision feels urgent and heated, set a short delay rule: sleep on it or take a written pause before committing."
+   },
+   {
+    "type": "idea",
+    "text": "We look for proof, never for disproof",
+    "meaning": "In tests like Wason's card task, most people check evidence that could confirm their idea and ignore what could refute it. So beliefs feel well supported because we never ran the test that might have broken them.",
+    "apply": "For your current main thesis, write down the one fact that would prove it wrong, then go and check that fact first."
+   },
+   {
+    "type": "idea",
+    "text": "Beliefs survive even after their evidence collapses",
+    "meaning": "People discount evidence that clashes with what they believe and read ambiguous data as support. Sutherland shows that impressions often persist even after people are told the original evidence was false.",
+    "apply": "When new data contradicts your view, write it down in full before explaining it away. Re-read it a day later with fresh eyes."
+   },
+   {
+    "type": "idea",
+    "text": "Illusory correlation: seeing links that aren't there",
+    "meaning": "Sutherland describes studies where clinicians 'saw' patterns in projective tests that matched their expectations but not the data. To know whether two things are linked you need all four cells: both, neither, and each without the other.",
+    "apply": "Test a pattern you believe in with a simple 2x2 table of cases, including the ones where it didn't show up."
+   },
+   {
+    "type": "idea",
+    "text": "A simple formula often beats expert judgment",
+    "meaning": "He cites research going back to Paul Meehl showing that basic statistical rules predict outcomes such as patient prognosis or job success as well as, or better than, experienced experts, who are swayed by irrelevant detail and inconsistency.",
+    "apply": "Turn one recurring judgment, like screening deals or candidates, into a short weighted checklist and score cases against it."
+   },
+   {
+    "type": "idea",
+    "text": "Confidence is a poor guide to being right",
+    "meaning": "People are routinely more confident than their accuracy warrants, and hindsight makes past outcomes look obvious. Since we rarely record forecasts, we never learn how often we were wrong, so overconfidence goes unchecked.",
+    "apply": "Start a decision log: write each key prediction with a probability and a date, then score it when the outcome arrives."
+   },
+   {
+    "type": "idea",
+    "text": "Thinking well takes deliberate habits, not good intentions",
+    "meaning": "Sutherland closes with remedies: seek evidence against your view, consider alternatives, distrust vivid single cases, avoid deciding under stress, and use basic probability. Knowing the biases is not enough; you need procedures that catch them.",
+    "apply": "Pick two of these habits and build them into your team's decision template or meeting agenda this week."
+   }
+  ]
  }
 ]
