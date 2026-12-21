@@ -423,5 +423,90 @@
     "apply": "Pick two of these habits and build them into your team's decision template or meeting agenda this week."
    }
   ]
+ },
+ {
+  "title": "F.I.A.S.C.O.",
+  "author": "Frank Partnoy",
+  "color": "#3a1428",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 726,
+  "source": "hourly",
+  "createdAt": 1797850391962,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Wall Street named its derivatives desk party after a disaster.",
+    "meaning": "F.I.A.S.C.O. was the Fixed Income Annual Sporting Clays Outing, a Morgan Stanley shooting event. Partnoy uses it as a symbol of a culture that treated clients as targets and found the joke funny.",
+    "apply": "Notice the jokes your team tells about clients. They reveal what people really believe about who you serve."
+   },
+   {
+    "type": "idea",
+    "text": "Complexity was the product, not a side effect.",
+    "meaning": "Partnoy argues many structured notes were built to be hard to price. The harder a client found it to compare, the more fee the bank could hide inside the deal.",
+    "apply": "Before buying any product you can't price yourself, ask the seller for the bid they'd pay you tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "Derivatives let buyers bet on things their rules forbade.",
+    "meaning": "Insurers and funds barred from risky assets could buy highly rated notes whose payoffs secretly hinged on currencies or rate moves. The label passed the rulebook; the risk did not.",
+    "apply": "Look through the wrapper of one holding this week: what actually drives its payoff?"
+   },
+   {
+    "type": "idea",
+    "text": "A AAA rating can be manufactured.",
+    "meaning": "Partnoy describes repackaging risky exposures into trusts that agencies rated highly. Investors relied on the letter grade instead of the cash flows underneath.",
+    "apply": "Treat a rating as one input. Write down in a sentence what has to go wrong for the investment to lose money."
+   },
+   {
+    "type": "idea",
+    "text": "The peso trade showed how hidden bets explode.",
+    "meaning": "His desk sold notes whose returns were tied to the Mexican peso. When Mexico devalued in December 1994, buyers learned how much currency risk they had quietly owned.",
+    "apply": "List the exposures in your portfolio or model that only show up in a crisis, then size them as if it's happening."
+   },
+   {
+    "type": "idea",
+    "text": "1994 was the year the hidden leverage surfaced.",
+    "meaning": "When the Fed began raising rates in February 1994, bond markets fell and clients holding leveraged rate bets took heavy losses. Procter & Gamble and Gibson Greetings sued over swaps sold by Bankers Trust.",
+    "apply": "Stress test your assumptions for a sudden 2-point rate rise, not just the gentle path in the base case."
+   },
+   {
+    "type": "idea",
+    "text": "Orange County went bankrupt betting that rates would stay low.",
+    "meaning": "Treasurer Robert Citron borrowed heavily to buy structured notes like inverse floaters. When rates rose in 1994 the fund lost about $1.6 billion and the county filed for bankruptcy.",
+    "apply": "Be most suspicious of the manager with years of easy outperformance. Ask what bet is producing it."
+   },
+   {
+    "type": "idea",
+    "text": "Bonuses rewarded the sale, not the outcome.",
+    "meaning": "Salespeople and traders were paid on fees booked that year. If a client blew up later, the bonus had already been banked, so incentives pushed toward one more aggressive deal.",
+    "apply": "When you judge a recommendation, ask how the adviser gets paid and when, and what they lose if it fails."
+   },
+   {
+    "type": "idea",
+    "text": "Regulators were outgunned and a step behind.",
+    "meaning": "Partnoy shows how products were designed around accounting, tax and capital rules faster than officials could revise them. Each new rule invited the next workaround.",
+    "apply": "When a deal's main appeal is how it is treated under a rule, assume the rule will change and value it without that."
+   },
+   {
+    "type": "idea",
+    "text": "Clients were often willing accomplices.",
+    "meaning": "Some buyers wanted products that let them report higher yields or hide losses from their bosses. The bank's predation met a client's desire to look good this quarter.",
+    "apply": "Ask whether a choice helps the real result or just the reported number. Kill the ones that only polish the report."
+   },
+   {
+    "type": "idea",
+    "text": "The young were hired to sell what they didn't fully grasp.",
+    "meaning": "Partnoy, a recent law graduate, describes being trained quickly and rewarded for volume. Culture, not a few bad actors, shaped how products were pitched.",
+    "apply": "If you lead people, check what new hires learn is praised in their first 90 days. That is your real culture."
+   },
+   {
+    "type": "idea",
+    "text": "Opacity is the warning sign that ties it all together.",
+    "meaning": "His closing message: when profits depend on others not understanding a product, the losses eventually land somewhere, often on pensioners and taxpayers. Transparency is the best defence.",
+    "apply": "Adopt a rule: if you can't explain an investment's risk to a colleague in two minutes, don't own it."
+   }
+  ],
+  "id": "fiasco-2026122105"
  }
 ]
