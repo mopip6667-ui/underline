@@ -1953,5 +1953,90 @@
   "shelf": "consumer",
   "source": "hourly",
   "title": "In-N-Out Burger"
+ },
+ {
+  "id": "emperor-of-rome-2026122023",
+  "author": "Mary Beard",
+  "cards": [
+   {
+    "apply": "Write down what your role demands no matter who holds it. That list is where most of your real impact lies.",
+    "meaning": "Beard studies Roman emperors from Julius Caesar to Alexander Severus, about three centuries. Her claim is that the role and its routines shaped these rulers more than their famous personalities did.",
+    "text": "The job mattered more than the man in it",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a story about a former boss or CEO, ask who told it, when, and what they gained by telling it that way.",
+    "meaning": "Much of what we 'know' comes from senators who wrote after an emperor died, praising friends of the new regime and blackening its enemies. A 'monster' was often just a ruler who lost the succession game.",
+    "text": "Good and bad emperors were often labels written later",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one business you follow: is there a named successor and a clear process? Treat the lack of one as a real risk.",
+    "meaning": "There was no fixed rule of succession. Adoption, family ties, the army and the guard all competed, so nearly every handover was risky and many ended in murder or civil war.",
+    "text": "Rome never solved who comes next",
+    "type": "idea"
+   },
+   {
+    "apply": "When a dramatic narrative fits too neatly, look for the dull primary evidence before you repeat it.",
+    "meaning": "Accounts of emperors' deaths repeat the same motifs: omens, poison, plotting wives, last words. Beard warns that the pattern tells us how Romans imagined power, not exactly what happened.",
+    "text": "Assassination stories follow a template",
+    "type": "idea"
+   },
+   {
+    "apply": "Track for one week how much of your time goes to reacting versus deciding. Block time for the second.",
+    "meaning": "Emperors spent huge time replying to petitions, letters and disputes from across the empire. Pliny's letters to Trajan show governors asking about everything from fire brigades to Christians.",
+    "text": "Much of ruling was answering mail",
+    "type": "idea"
+   },
+   {
+    "apply": "Hold one open slot this week where anyone on your team can raise an issue directly with you.",
+    "meaning": "A famous tale says a woman told Hadrian, who claimed he had no time for her, to stop being emperor then; he heard her out. True or not, it shows what Romans expected of a ruler.",
+    "text": "The emperor had to be seen to listen",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice who sits where and who gets heard at your next team meal or offsite; it maps the real hierarchy.",
+    "meaning": "Imperial banquets were where favour was shown and rank displayed. Stories of extravagant or menacing dinners, like Domitian's all-black feast, are really stories about power and fear at the table.",
+    "text": "Dinner was politics by other means",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the gatekeepers in your organisation, such as assistants and ops staff, and treat them as the key people they are.",
+    "meaning": "Behind the emperor stood a large staff of enslaved and freed workers, some very powerful. Their influence angered senators, who saw it as power flowing to the wrong people.",
+    "text": "The palace ran on slaves and freedmen",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit the message your public profile sends. Is it consistent across the places people actually see you?",
+    "meaning": "Emperors' portraits spread across the empire on coins and statues, and old heads were sometimes recut into new rulers. The face of power was as much a product as a person.",
+    "text": "Image was built from interchangeable parts",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a sense of humour about status. Leaders who can laugh at the trappings of rank are easier to work with.",
+    "meaning": "Suetonius reports the dying Vespasian quipping that he thought he was turning into a god. Deification after death was routine, and Beard shows Romans could treat it with wit as well as awe.",
+    "text": "Even the emperor joked about becoming a god",
+    "type": "idea"
+   },
+   {
+    "apply": "Visit a site, client or team you usually only see on screens. Note one thing you couldn't learn remotely.",
+    "meaning": "Emperors like Hadrian toured provinces, inspected armies and built monuments such as his wall in Britain. Being present on the ground made distant power feel real.",
+    "text": "Travel was a way of governing",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who your key decision really depends on. Power you hold on paper still needs support from others to work.",
+    "meaning": "Emperors depended on the army, the elite and public opinion. Beard's portrait is of men constrained by expectations, rituals and fear, not free-acting tyrants.",
+    "text": "Absolute power still had limits",
+    "type": "idea"
+   }
+  ],
+  "color": "#3d1a4a",
+  "createdAt": 1797828778617,
+  "library": "history",
+  "order": 720,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "Emperor of Rome"
  }
 ]
