@@ -1018,5 +1018,90 @@
     "apply": "Pick one recurring task and redesign its setting: where you do it, what you use and who you do it with."
    }
   ]
+ },
+ {
+  "id": "mindware-2026122112",
+  "title": "Mindware",
+  "author": "Richard E. Nisbett",
+  "color": "#4d1f2a",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 733,
+  "source": "hourly",
+  "createdAt": 1797875598412,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Reasoning tools can be taught, and they stick",
+    "meaning": "Nisbett, a social psychologist, argues that a handful of concepts from statistics, economics, logic and psychology work like mental software. His research found that even brief training in them changes how people reason about everyday problems.",
+    "apply": "Pick one concept from this book and deliberately use it on a real work decision this week."
+   },
+   {
+    "type": "idea",
+    "text": "The situation shapes behaviour more than we think",
+    "meaning": "We tend to explain what people do by their character and underrate the pressures of their circumstances. Psychologists call this the fundamental attribution error, and Nisbett treats it as one of the most costly mistakes in judging others.",
+    "apply": "Before blaming a colleague for a missed deadline, list three situational factors that might explain it."
+   },
+   {
+    "type": "idea",
+    "text": "Your unconscious mind does much of your thinking",
+    "meaning": "Nisbett stresses that we have little direct access to the processes behind our judgments. Perceptions and choices are steered by cues we never notice, so our stated reasons are often after-the-fact stories.",
+    "apply": "Load a hard problem into your head, then step away for a day and see what your mind produces."
+   },
+   {
+    "type": "idea",
+    "text": "Count opportunity costs, ignore sunk costs",
+    "meaning": "Economists judge a choice by what you give up to make it, not by what you've already spent. Money or time already gone is unrecoverable, so it shouldn't keep you in a bad project or investment.",
+    "apply": "Review one project or position you're holding mainly because of past effort, and ask if you'd start it today."
+   },
+   {
+    "type": "idea",
+    "text": "Small samples lie more often than you expect",
+    "meaning": "The law of large numbers says estimates become reliable only with enough observations. People routinely draw firm conclusions from a few cases, a single quarter, or one memorable story.",
+    "apply": "Before acting on a trend, check how many data points sit behind it and whether a bigger sample exists."
+   },
+   {
+    "type": "idea",
+    "text": "Extreme results tend to drift back toward average",
+    "meaning": "Regression to the mean means unusually good or bad performances are partly luck, so the next one is usually less extreme. Mistaking this for cause and effect leads to false lessons about praise, punishment and fixes.",
+    "apply": "When a fund or employee has a standout year, expect some reversion before you extrapolate it."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation is a clue, not a conclusion",
+    "meaning": "Two things moving together may share a hidden cause or be linked by chance. Nisbett urges readers to ask what else could produce the relationship before assuming one thing drives the other.",
+    "apply": "For one correlation in a report you read this week, write down two alternative explanations."
+   },
+   {
+    "type": "idea",
+    "text": "Real experiments beat clever statistical controls",
+    "meaning": "Nisbett is sharply critical of relying on multiple regression to infer causes from observational data, because unmeasured factors can distort the results. Randomised experiments, where feasible, give far more trustworthy answers.",
+    "apply": "If you can test a change cheaply, such as an A/B test or pilot, do that instead of arguing over historical data."
+   },
+   {
+    "type": "idea",
+    "text": "Interviews predict job performance poorly",
+    "meaning": "Nisbett cites evidence that unstructured interviews correlate only weakly with later performance, yet people trust them heavily. A brief impression feels rich but is a tiny, noisy sample of behaviour.",
+    "apply": "Weight work samples, references and track records above your gut feel from a single interview."
+   },
+   {
+    "type": "idea",
+    "text": "Logic tests structure; dialectics handle contradiction",
+    "meaning": "Formal logic checks whether conclusions follow from premises. Nisbett, drawing on his cross-cultural research, also values East Asian-style dialectical thinking, which accepts change and seeks the truth in opposing views.",
+    "apply": "In your next disagreement, state the strongest point in the other side's view before arguing yours."
+   },
+   {
+    "type": "idea",
+    "text": "Good theories must be falsifiable and simple",
+    "meaning": "Nisbett borrows from philosophy of science: prefer the simplest explanation that fits, and distrust theories that can explain any outcome. If no evidence could prove an idea wrong, it isn't telling you much.",
+    "apply": "For your current investment thesis, write down what result would prove you wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Better thinking is a habit, not a talent",
+    "meaning": "Nisbett's overall message is that reasoning well is less about raw intelligence than about routinely applying the right tools. The concepts are simple; the hard part is remembering to use them under pressure.",
+    "apply": "Make a short checklist of five concepts from this book and keep it beside your desk."
+   }
+  ]
  }
 ]
