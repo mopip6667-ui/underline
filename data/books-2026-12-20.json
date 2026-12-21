@@ -1613,5 +1613,90 @@
     "apply": "When crediting an idea or success, trace its full history and name the earlier contributors, not just the final team."
    }
   ]
+ },
+ {
+  "id": "nelson-britannias-god-of-war-2026122019",
+  "author": "Andrew Lambert",
+  "cards": [
+   {
+    "apply": "Name one sponsor who could open a door for you, then ask for a specific stretch assignment this week.",
+    "meaning": "Horatio Nelson was born in 1758 at Burnham Thorpe in Norfolk and joined the navy in 1771 through his uncle, Captain Maurice Suckling. Patronage opened the door, but relentless sea time made him a post-captain at just twenty.",
+    "text": "A parson's son who went to sea at twelve",
+    "type": "idea"
+   },
+   {
+    "apply": "When you study a famous investor or CEO, separate what they actually did from the story later told about them.",
+    "meaning": "Lambert, a naval historian, treats Nelson both as a working admiral and as a national symbol. He shows how Nelson's methods won battles and how Britain later shaped his memory into a myth of duty and victory.",
+    "text": "Lambert's lens: the man and the legend he became",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one setback from this year and the single next move it points you toward. Then take that move.",
+    "meaning": "Nelson lost the sight of his right eye at the siege of Calvi in 1794 and his right arm in the failed attack on Santa Cruz de Tenerife in 1797. He returned to duty each time, his ambition undimmed.",
+    "text": "Lost an eye at Calvi, an arm at Tenerife",
+    "type": "idea"
+   },
+   {
+    "apply": "If a plan is clearly failing, act on its intent rather than its letter, and tell your boss exactly why you did.",
+    "meaning": "In February 1797 Nelson pulled his ship out of the line without orders to block the Spanish fleet's escape, then boarded and took two enemy ships. Admiral Jervis backed him, and the risk became his making.",
+    "text": "Cape St Vincent: initiative when the plan is failing",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next pitch or deal, define what a decisive result looks like, not just a respectable one.",
+    "meaning": "At Aboukir Bay in August 1798, British ships slipped inside the anchored French line and attacked it from both sides. The French flagship L'Orient blew up and nearly the whole fleet was taken or destroyed.",
+    "text": "The Nile: aim to annihilate, not merely to win",
+    "type": "idea"
+   },
+   {
+    "apply": "Explain the why behind your team's current priority so people can make the right call when you're not around.",
+    "meaning": "Nelson called his captains a 'band of brothers', a phrase from Shakespeare's Henry V. He briefed them openly and often, so in the smoke of battle they could act on his intent without waiting for signals.",
+    "text": "A band of brothers: captains who knew his mind",
+    "type": "idea"
+   },
+   {
+    "apply": "Before ignoring an instruction, be sure you see the battlefield better than the person who sent it.",
+    "meaning": "At Copenhagen in 1801 Nelson ignored a signal to break off and pressed on to victory. The story of raising his telescope to his blind eye comes from eyewitness accounts; its exact words vary between versions.",
+    "text": "Copenhagen and the famous telescope to the blind eye",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one area outside your core work where poor judgment could undo the reputation your best work built.",
+    "meaning": "His affair with Emma Hamilton scandalised society, and his harsh conduct at Naples in 1799, including the hanging of Admiral Caracciolo, stained his record. Lambert shows the genius and the faults together.",
+    "text": "Brilliant at sea, flawed ashore",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn your next project plan into one page with a clear default rule for when things get confusing.",
+    "meaning": "Before Trafalgar, Nelson explained his plan to his captains: attack in columns to cut the enemy line. His memorandum said no captain could go far wrong by laying his ship alongside an enemy's.",
+    "text": "The Nelson touch: a simple plan shared in advance",
+    "type": "idea"
+   },
+   {
+    "apply": "Make your team's core expectation short enough to remember and repeat in a single sentence.",
+    "meaning": "Nelson's signal before Trafalgar on 21 October 1805. He first proposed 'Nelson confides'; his officers suggested 'England', and 'expects' replaced 'confides' because it could be signalled with a single flag group.",
+    "text": "England expects that every man will do his duty.",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what your organisation would need to keep winning if you were gone tomorrow, and write it down.",
+    "meaning": "Nelson was shot by a musket from the French ship Redoutable and died aboard HMS Victory as the battle was won. No British ship was lost, and Britain's command of the sea went largely unchallenged for a century.",
+    "text": "Trafalgar: decisive victory paid for with his life",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one story your team tells about its past and check whether it still teaches the right lesson.",
+    "meaning": "Nelson received a state funeral at St Paul's in 1806, and Nelson's Column later rose in Trafalgar Square. Lambert shows how his memory became a model of naval leadership that Britain used for generations.",
+    "text": "A nation needs its heroes and builds them",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a4f",
+  "createdAt": 1797814401419,
+  "library": "history",
+  "order": 716,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Nelson: Britannia's God of War"
  }
 ]
