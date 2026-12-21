@@ -593,5 +593,90 @@
     "apply": "List what you're still free to do inside a constraint. Then build your next project from that list, not from what was taken away."
    }
   ]
+ },
+ {
+  "id": "the-arabs-2026122107",
+  "author": "Eugene Rogan",
+  "cards": [
+   {
+    "apply": "Map who really sets the rules in your industry or firm. Name one decision you could take back into your own hands.",
+    "meaning": "Rogan tells five centuries of Arab history through one thread: Arabs living inside systems run by others, from the Ottomans to European empires to Cold War superpowers. Each era is a new bid for sovereignty and dignity.",
+    "text": "Modern Arab history is a long fight to rule themselves.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a market leader you cover. Ask what single decisive event locked in its position, and what it would take to undo it.",
+    "meaning": "Sultan Selim I crushed the Mamluks at Marj Dabiq and outside Cairo, bringing Syria, Egypt and the holy cities of Arabia under Ottoman rule. That order lasted roughly four hundred years.",
+    "text": "In 1516 and 1517, the Ottomans swallowed the Arab heartlands.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your team relies on a few local power holders. Write down what happens if one of them goes their own way.",
+    "meaning": "Istanbul governed through governors, notables and garrisons who kept much local power. When the centre weakened in the 1700s, ambitious local strongmen tested how far they could push their own autonomy.",
+    "text": "Ottoman rule worked by letting local elites run things.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one competitor whose capability you dismissed. Spend an hour this week studying what they now do better.",
+    "meaning": "French forces beat the Mamluk cavalry with ease, exposing how far European armies and states had pulled ahead. The shock pushed Arab and Ottoman leaders to rethink how to defend themselves.",
+    "text": "Napoleon's 1798 landing in Egypt was a brutal wake-up call.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big transformation, list which outside players could stop it. Plan how you will handle each one.",
+    "meaning": "The Ottoman governor of Egypt built a conscript army, state factories and schools, and sent students to Europe. His reforms made Egypt a regional power, until European states forced him to scale back.",
+    "text": "Muhammad Ali tried to modernise Egypt fast and from the top.",
+    "type": "idea"
+   },
+   {
+    "apply": "On any leveraged company you review, ask who takes control if it misses payments. Read the covenants, not just the coupon.",
+    "meaning": "Egypt and Tunisia ran up huge debts to European lenders for canals, railways and palaces. Default led to foreign debt commissions, then to a French protectorate in Tunisia in 1881 and British occupation of Egypt in 1882.",
+    "text": "Borrowing to modernise opened the door to foreign control.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a deal sounds too good, ask what the other side has promised to someone else. Get key commitments in writing.",
+    "meaning": "Britain encouraged the Arab Revolt with promises of independence to Sharif Hussein, while secretly agreeing to split the region with France in the Sykes-Picot deal and backing a Jewish national home in Palestine.",
+    "text": "In the First World War, Britain promised the same land twice.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you inherit a structure, from org charts to deal terms, ask who drew it and why. Old lines often explain current friction.",
+    "meaning": "Instead of independence, Britain and France took mandates over Iraq, Syria, Lebanon, Transjordan and Palestine. Many states and frontiers drawn in this period still shape conflicts in the region today.",
+    "text": "After 1918, new borders and new masters replaced the Ottomans.",
+    "type": "idea"
+   },
+   {
+    "apply": "After a major failure, look past the obvious loss to the trust it cost. Plan how you will rebuild credibility, not just results.",
+    "meaning": "The creation of Israel and the defeat of Arab armies saw hundreds of thousands of Palestinians flee or be driven from their homes. The failure discredited Arab governments and fed the coups that followed.",
+    "text": "1948 was a catastrophe Arabs still call the Nakba.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice when a political or market win is mostly about narrative. Separate the story from the underlying economics.",
+    "meaning": "Egypt's leader nationalised the Suez Canal, survived an Anglo-French-Israeli attack, and emerged a hero across the Arab world. For a time, pan-Arab unity looked like the path to real independence.",
+    "text": "Nasser turned Suez 1956 into a triumph for Arab nationalism.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test a strategy you believe in. Ask what one crushing setback would make your team abandon it.",
+    "meaning": "In six days Israel defeated Egypt, Syria and Jordan, taking Sinai, Gaza, the West Bank, East Jerusalem and the Golan. The humiliation drained support for secular nationalism and opened space for Islamist movements.",
+    "text": "The 1967 defeat broke faith in the nationalist dream.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a commodity-rich company or country, ask where the cash goes and who answers for it. Governance drives long-run returns.",
+    "meaning": "The 1973 oil embargo showed Arab producers could move the world economy, and oil money transformed the Gulf. Yet rents also let rulers govern without consent, a pattern later protests challenged.",
+    "text": "Oil brought leverage and wealth, but not freedom.",
+    "type": "idea"
+   }
+  ],
+  "color": "#5c3a12",
+  "createdAt": 1797857597808,
+  "library": "history",
+  "order": 728,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "The Arabs"
  }
 ]
