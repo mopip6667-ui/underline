@@ -593,5 +593,90 @@
     "apply": "Ask how a joke or rumour about your firm might sound to an outsider. Correct one misleading impression this week."
    }
   ]
+ },
+ {
+  "author": "Paul Blustein",
+  "cards": [
+   {
+    "apply": "Pick one market call you made this year with confidence. Write down what you actually knew versus what you assumed.",
+    "meaning": "Paul Blustein, a Washington Post economics reporter, traces the 1997-98 crises in Thailand, Indonesia, South Korea, Russia and Brazil. His theme is that the officials fighting them were often improvising, far less in control than they looked.",
+    "text": "A reporter's inside account of the crisis that humbled the IMF.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the holdings in your portfolio that share one hidden funding risk, such as dollar debt or short-term borrowing.",
+    "meaning": "Thailand defended its dollar peg until reserves ran thin, then floated the baht in July 1997. Investors who had lent freely to the region suddenly asked which country was next, and money fled economies with very different problems.",
+    "text": "Thailand's baht peg broke, and the panic spread across Asia.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one company you cover for debt in a currency it doesn't earn in, and how soon that debt comes due.",
+    "meaning": "Banks and firms in Asia had borrowed in dollars for short terms and lent locally for long ones. That worked while lenders kept rolling the loans over; once they stopped, a currency fall turned manageable debts into crushing ones.",
+    "text": "Cheap foreign short-term loans built a hidden fault line.",
+    "type": "idea"
+   },
+   {
+    "apply": "When an asset you own drops on news about a neighbor, ask whether its own fundamentals changed before you act.",
+    "meaning": "Blustein shows how lenders and investors piled in during the boom and rushed out together in the bust. The speed and scale of these flows were new, and the IMF's playbook, built for slower crises, struggled to keep up.",
+    "text": "Global capital moved like a herd, faster than any rescue could.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next deal or model, separate committed capital from promised capital and stress the case where promises slip.",
+    "meaning": "Headline bailout numbers were meant to convince markets that money would not run out. When investors doubted the money was really available, or the conditions would work, the packages failed to stop the bleeding.",
+    "text": "Rescue packages run on confidence, and confidence can fail.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before announcing a tough fix at work, ask who will react out of fear and what will reassure them on day one.",
+    "meaning": "In Indonesia, the shutdown of sixteen banks in late 1997, without broad protection for depositors, led savers to pull money from other banks too. A move meant to show resolve deepened the panic.",
+    "text": "Closing banks without a safety net can spark a run.",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut your current plan to the three changes that matter most. Park the rest until those are done.",
+    "meaning": "Indonesia's program came to include a long list of structural demands, from monopolies to pet projects linked to Suharto's circle. Blustein shows how the sprawl blurred priorities and fed doubts about whether anything would be carried out.",
+    "text": "Too many conditions can bury the core fix.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run one rate-shock scenario on a leveraged holding, at plus 200 basis points, and note what breaks first.",
+    "meaning": "The IMF pushed for higher rates to stop currencies from collapsing; critics said this crushed already indebted firms. Blustein lays out both sides and shows that even insiders were unsure which harm was greater.",
+    "text": "High interest rates: a defense of the currency or a noose?",
+    "type": "idea"
+   },
+   {
+    "apply": "Map who funds your firm or a firm you cover, and how quickly each could pull out.",
+    "meaning": "Even a huge package did not stop Korea's reserves from draining in December 1997. Things turned only when the US Treasury and other governments pressed big creditor banks to keep lending and stretch out maturities instead of fleeing.",
+    "text": "Korea's rescue hinged on getting banks to roll over loans.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask of any risky position you hold: am I being paid for this risk, or counting on someone to cover it?",
+    "meaning": "If lenders expect to be rescued, they lend carelessly again. Blustein shows officials torn between stopping an immediate panic and teaching investors to bear their losses, a tension with no clean answer.",
+    "text": "Bailouts raise the moral hazard question every time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one bet in your book that depends on a policymaker stepping in, and size it as if they won't.",
+    "meaning": "In August 1998 Russia devalued and defaulted on domestic debt, despite IMF support. Investors who had bet on a rescue took heavy losses, and the shock rippled into markets worldwide, helping bring down Long-Term Capital Management.",
+    "text": "Russia's default showed markets the safety net had limits.",
+    "type": "idea"
+   },
+   {
+    "apply": "End this week by writing one belief about markets you'd change your mind on, and the evidence that would change it.",
+    "meaning": "Blustein's title is his verdict: the crisis chastened the IMF and the US Treasury. They saved some economies and hurt others, and the episode exposed how little anyone understood about a world of fast, borderless capital.",
+    "text": "The lesson is humility about managing global finance.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1a4a",
+  "createdAt": 1797943992378,
+  "library": "finance",
+  "order": 752,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "The Chastening",
+  "id": "the-chastening-2026122207"
  }
 ]
