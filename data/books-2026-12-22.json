@@ -1273,5 +1273,90 @@
     "apply": "Pick a question you care about, gather three sources on it, and chart where they agree and disagree."
    }
   ]
+ },
+ {
+  "id": "utilitarianism-2026122215",
+  "author": "John Stuart Mill",
+  "cards": [
+   {
+    "apply": "Before your next big decision, write down the one criterion you are actually using to judge it, then check others agree.",
+    "meaning": "Mill opens by noting that after two thousand years, thinkers still dispute the foundation of right and wrong. He argues every ethical system quietly leans on consequences anyway, so it is better to name the standard openly.",
+    "text": "Moral philosophy still can't agree on its first principle.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a team policy you follow by habit. Ask who it makes better or worse off, and whether a change would help more people.",
+    "meaning": "This is Mill's Greatest Happiness Principle. Right and wrong are judged by results, measured in happiness: pleasure and the absence of pain, for everyone affected rather than just you.",
+    "text": "Actions are right in proportion as they tend to promote happiness.",
+    "type": "quote"
+   },
+   {
+    "apply": "Swap one hour of passive scrolling this week for something harder that you'd rather have done: reading, writing or deep practice.",
+    "meaning": "Critics called utilitarianism a 'doctrine worthy only of swine.' Mill replies that pleasures of the intellect, feeling and imagination count for more than bodily ones, so seeking happiness need not mean seeking cheap thrills.",
+    "text": "Some pleasures are higher in quality, not just quantity.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice where you've settled for comfortable but small. Name one stretch goal that would make you uneasy, and take its first step.",
+    "meaning": "Mill's most famous line. Nobody who has known both kinds of pleasure would trade their mind for an animal's contentment, so a discontented but fuller life beats a narrow, easy one. He adds: better Socrates dissatisfied than a fool satisfied.",
+    "text": "It is better to be a human being dissatisfied than a pig satisfied.",
+    "type": "quote"
+   },
+   {
+    "apply": "When choosing between two options, consult someone who has actually tried both before deciding, not just people with opinions.",
+    "meaning": "How do we rank pleasures? Mill says ask those who have experienced both. Their informed preference is the only test available, which is why he trusts experience over theory.",
+    "text": "Let competent judges decide which pleasure is better.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next negotiation or allocation, list every party affected and weigh their outcome as seriously as your own team's.",
+    "meaning": "Utilitarianism is not selfishness dressed up. Mill insists the standard counts your happiness exactly as much as anyone else's, no more, asking you to be an impartial, benevolent spectator.",
+    "text": "Not the agent's own happiness, but that of all concerned.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before sending a tough email this week, reread it as the recipient. Rewrite anything you wouldn't want said to you.",
+    "meaning": "Mill answers critics who called utility godless. Doing as you would be done by, and loving your neighbour as yourself, are for him the ideal of utilitarian morality, not its opposite.",
+    "text": "In the golden rule of Jesus of Nazareth, we read the complete spirit of the ethics of utility.",
+    "type": "quote"
+   },
+   {
+    "apply": "Write down three team rules you follow. For each, note the consequence it protects against, so you know when an exception is justified.",
+    "meaning": "Critics said nobody has time to calculate consequences before acting. Mill replies that mankind has been learning the effects of actions for all of history, and common moral rules store those lessons for daily use.",
+    "text": "Rules of thumb carry humanity's accumulated experience.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one commitment you keep only because someone checks. Decide whether you'd keep it unobserved, and act on that answer.",
+    "meaning": "Why obey any moral standard? Beyond outside pressures like law and opinion, Mill points to conscience: a feeling of pain at violating duty. It can be cultivated to attach to utility as much as any other creed.",
+    "text": "The internal sanction of duty... is one and the same—a feeling in our own mind.",
+    "type": "quote"
+   },
+   {
+    "apply": "Share credit publicly for one colleague's work this week. Watch how cooperation shifts when gains feel shared.",
+    "meaning": "Mill believes our desire to be in unity with fellow humans grows as society advances. Over time, people come to see others' good as their own, giving utilitarian morality a strong natural root.",
+    "text": "Social feeling makes concern for others feel natural.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask your clients or customers what they actually want, and test it against what your team assumes they want.",
+    "meaning": "Mill admits first principles can't be proven like theorems. Just as the proof something is visible is that people see it, the evidence that happiness is good is that each person actually desires their own.",
+    "text": "The only proof that happiness is desirable: people desire it.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a rule feels 'unfair', spell out which security or right it protects, then debate that interest directly rather than the label.",
+    "meaning": "Mill's final chapter tackles the strongest objection: our sense of justice feels separate from consequences. He argues justice names the social utilities that matter most, like security, so its demands feel uniquely strict.",
+    "text": "Justice is utility's most binding part, not its rival.",
+    "type": "idea"
+   }
+  ],
+  "color": "#14405e",
+  "createdAt": 1797972829527,
+  "library": "mind",
+  "order": 760,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "Utilitarianism"
  }
 ]
