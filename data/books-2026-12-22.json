@@ -83,5 +83,90 @@
     "apply": "Pick one messy document your team relies on and rewrite it so a newcomer could follow it without asking questions."
    }
   ]
+ },
+ {
+  "id": "pompeii-2026122201",
+  "title": "Pompeii",
+  "author": "Mary Beard",
+  "color": "#3a2f2a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 746,
+  "source": "hourly",
+  "createdAt": 1797922395472,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A city caught mid-repair, not frozen in time",
+    "meaning": "Beard argues the 'frozen moment' image misleads. Pompeii was still patching damage from the big earthquake of AD 62 or 63 when Vesuvius erupted, and many residents had likely fled before the end. The ruins show a town in flux.",
+    "apply": "Look at one project you report as 'steady state'. List the repairs still in progress so your picture is honest."
+   },
+   {
+    "type": "idea",
+    "text": "Even the eruption's date is up for debate",
+    "meaning": "Pliny the Younger's letters are usually read as giving 24 August AD 79. Beard notes that autumn fruit, braziers and warmer clothing found on site have led scholars to argue for a later date, perhaps October. Sources get copied and miscopied.",
+    "apply": "Before quoting a key date or figure this week, trace it to the original source rather than the summary."
+   },
+   {
+    "type": "idea",
+    "text": "The site we visit was shaped by its diggers",
+    "meaning": "Excavation began in 1748, and centuries of digging, restoration, theft and even Allied bombing in 1943 changed what survives. What looks like ancient Pompeii is partly the work of the people who uncovered it.",
+    "apply": "When you inherit a dataset or model, ask who cleaned or edited it before you, and what they might have changed."
+   },
+   {
+    "type": "idea",
+    "text": "A Samnite town turned into a Roman colony",
+    "meaning": "Pompeii was an Oscan-speaking Italian town long before Rome took control. After it sided against Rome in the Social War, Sulla planted a colony of veterans there around 80 BC, and Latin and Roman institutions gradually took over.",
+    "apply": "When a firm is acquired, note which old habits survive the new owner. They often explain what the numbers miss."
+   },
+   {
+    "type": "idea",
+    "text": "Ruts and stepping stones reveal the traffic rules",
+    "meaning": "Deep cart ruts, high pavements and stepping stones across the streets suggest heavy wheeled traffic and messy roads. Patterns of wear have led scholars to argue some streets ran one way, though the evidence is debated.",
+    "apply": "Study how a property's tenants actually move through it. Wear and foot traffic often show what the floor plan does not."
+   },
+   {
+    "type": "idea",
+    "text": "Rich and poor lived side by side",
+    "meaning": "Pompeii had no neat zoning. Grand houses sat next to shops, bars and workshops, and many big houses rented out street-front rooms as businesses. Wealth and commerce were mixed on the same block.",
+    "apply": "When valuing a building or neighbourhood, map the mixed uses on the ground rather than relying on the zoning label."
+   },
+   {
+    "type": "idea",
+    "text": "The house was a stage for status",
+    "meaning": "Beard shows how the atrium house worked as a public space. Visitors could look through from the front door to rooms and gardens decorated to impress, and the owner received clients there. Privacy as we know it barely existed.",
+    "apply": "Walk through your office or website as a first-time visitor would. Fix the first thing that sends the wrong signal."
+   },
+   {
+    "type": "idea",
+    "text": "Walls were the town's social media",
+    "meaning": "Painted election notices and scratched graffiti cover Pompeii's walls. They endorse candidates, advertise shows, insult rivals and record love affairs, giving rare glimpses of ordinary voices alongside the local elite.",
+    "apply": "Read the informal channels this week, such as reviews or forum posts about a company you follow, not just its filings."
+   },
+   {
+    "type": "idea",
+    "text": "Freed slaves could become very rich",
+    "meaning": "Some of Pompeii's wealthiest households were probably run by ex-slaves. The House of the Vettii is often linked to two freedmen brothers, and freedmen show up across trade. Yet their status still limited them in public office.",
+    "apply": "Look for capable people your organisation overlooks because of background. Give one of them a stretch assignment."
+   },
+   {
+    "type": "idea",
+    "text": "A riot at the games got the town punished",
+    "meaning": "In AD 59 a brawl between Pompeians and visitors from nearby Nuceria at the amphitheatre left many dead. Tacitus says the Roman Senate banned such shows in Pompeii for ten years, and a fresco of the riot survives.",
+    "apply": "Check whether a local dispute in a market you cover could draw a regulator's attention. Price that risk in."
+   },
+   {
+    "type": "idea",
+    "text": "Be wary of counting brothels",
+    "meaning": "Earlier scholars claimed Pompeii had dozens of brothels based on erotic art or graffiti. Beard argues only one building is clearly purpose-built for the trade, and that loose criteria inflated the count. Evidence should be read carefully.",
+    "apply": "Before accepting a striking statistic, ask how each item was classified. Loose definitions can inflate any count."
+   },
+   {
+    "type": "idea",
+    "text": "The casts are both evidence and artefact",
+    "meaning": "In the 1860s Giuseppe Fiorelli poured plaster into the hollows left by bodies in the ash, creating the famous casts. Beard notes they are powerful but also partly modern creations, sometimes reworked and posed for display.",
+    "apply": "When a single vivid example drives a decision, separate the raw data from how it has been framed and presented."
+   }
+  ]
  }
 ]
