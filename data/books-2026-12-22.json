@@ -1,0 +1,87 @@
+[
+ {
+  "id": "nasir-al-din-al-tusi-2026122200",
+  "title": "Nasir al-Din al-Tusi",
+  "author": "Life and work",
+  "color": "#1a2f5a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 745,
+  "source": "hourly",
+  "createdAt": 1797918841028,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A scholar from Tus who served three masters",
+    "meaning": "Nasir al-Din al-Tusi was born in Tus, Khorasan, in 1201 and died in Baghdad in 1274. He worked under the Nizari Ismailis, then the Mongol conqueror Hulagu, and wrote across astronomy, mathematics, ethics, philosophy and theology.",
+    "apply": "Write down the three skills you could carry to any employer. Spend an hour this week sharpening the weakest one."
+   },
+   {
+    "type": "idea",
+    "text": "Decades of study inside mountain fortresses",
+    "meaning": "For roughly two decades Tusi lived in Ismaili strongholds such as Alamut, with access to their libraries. Much of his early major work, including his ethics, was written there, far from the turmoil outside.",
+    "apply": "Block one protected half-day this week with no meetings or messages, and use it for the hardest project on your list."
+   },
+   {
+    "type": "idea",
+    "text": "Ethics that run from the self to the state",
+    "meaning": "His Nasirean Ethics (Akhlaq-i Nasiri) built on Miskawayh's moral philosophy, then extended it to running a household and governing a city. Character, family management and politics were treated as one connected subject.",
+    "apply": "Pick one personal habit that also affects your team, such as replying late, and fix it at the personal level first."
+   },
+   {
+    "type": "idea",
+    "text": "When the Mongols came, he changed patrons",
+    "meaning": "When Hulagu's army took the Ismaili fortresses in 1256, Tusi entered Mongol service as an adviser and was present at the conquest of Baghdad in 1258. It remains a controversial chapter, but it gave him resources few scholars ever had.",
+    "apply": "If your organisation is reorganising, list what the new leaders need most. Offer one concrete thing you can deliver for them."
+   },
+   {
+    "type": "idea",
+    "text": "He sold a conqueror on an observatory",
+    "meaning": "Tusi persuaded Hulagu to fund an observatory at Maragha, begun in 1259. Part of the pitch was better astronomical tables, which rulers then valued for calendars and astrology. A patron's own priorities paid for real science.",
+    "apply": "Rewrite your next funding or budget request in terms of the decision-maker's goal, not yours, before you send it."
+   },
+   {
+    "type": "idea",
+    "text": "Maragha was a research institute, not just a telescope",
+    "meaning": "Maragha gathered instruments, a large library and a team including Mu'ayyad al-Din al-Urdi and Qutb al-Din al-Shirazi. It is often seen as a model for later observatories such as Ulugh Beg's in Samarkand.",
+    "apply": "Identify two colleagues whose skills complement yours. Propose a short joint project instead of working on the problem alone."
+   },
+   {
+    "type": "idea",
+    "text": "Twelve years of observation, one set of tables",
+    "meaning": "The team's work produced the Zij-i Ilkhani, astronomical tables completed around 1272 and dedicated to the Ilkhanid rulers. Such tables let users compute planetary positions and were copied and used for generations.",
+    "apply": "Turn one recurring calculation you do by hand into a reusable template or model, and share it with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Two circles that make a straight line",
+    "meaning": "In his Tadhkira of 1261, Tusi showed that a small circle rolling inside a circle twice its size makes a point move back and forth in a straight line. This 'Tusi couple' produced straight motion from circles alone.",
+    "apply": "When a rule seems to force an ugly workaround, ask whether two simple parts combined could do the job instead."
+   },
+   {
+    "type": "idea",
+    "text": "Fixing Ptolemy without breaking physics",
+    "meaning": "Ptolemy's model used the equant, a device that conflicted with the principle of uniform circular motion. Tusi and the Maragha astronomers built alternatives that matched the data while staying physically consistent.",
+    "apply": "Find one model or forecast you use that fits the numbers but rests on an assumption you can't defend. Write down a better one."
+   },
+   {
+    "type": "idea",
+    "text": "A device that later appears in Copernicus",
+    "meaning": "Copernicus used a mechanism equivalent to the Tusi couple in De revolutionibus (1543). Historians still debate how the idea travelled from Maragha to Europe, but the parallel is widely accepted as more than coincidence.",
+    "apply": "Before building something new, spend 30 minutes checking whether another field has already solved a similar problem."
+   },
+   {
+    "type": "idea",
+    "text": "Trigonometry stands on its own",
+    "meaning": "In his Treatise on the Quadrilateral, Tusi treated trigonometry as a discipline in its own right rather than a tool inside astronomy. He gathered and systematised plane and spherical results, including the sine theorem.",
+    "apply": "Take a skill you use only as a side tool, like spreadsheets, and give it one dedicated hour of study this week."
+   },
+   {
+    "type": "idea",
+    "text": "Editing the classics so others could learn",
+    "meaning": "Tusi wrote careful recensions (tahrir) of Euclid's Elements, Ptolemy's Almagest and other Greek works, and defended Ibn Sina's philosophy in a major commentary. Clear editions spread knowledge as much as discoveries did.",
+    "apply": "Pick one messy document your team relies on and rewrite it so a newcomer could follow it without asking questions."
+   }
+  ]
+ }
+]

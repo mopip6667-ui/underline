@@ -15,12 +15,12 @@
        "t": "The Joys of Compounding"
       },
       {
-       "a": "Pulak Prasad",
-       "t": "What I Learned About Investing from Darwin"
+       "a": "Adam Smith",
+       "t": "The Money Game"
       },
       {
-       "t": "The Money Game",
-       "a": "Adam Smith"
+       "t": "What Works on Wall Street",
+       "a": "James O'Shaughnessy"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "The Dream Machine",
-       "a": "M. Mitchell Waldrop"
+       "t": "Breakneck",
+       "a": "Dan Wang"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "Steel Titan"
       },
       {
-       "t": "The Path Between the Seas",
-       "a": "David McCullough"
+       "t": "Concrete Planet",
+       "a": "Robert Courland"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "The Rare Metals War",
-       "a": "Guillaume Pitron"
+       "t": "Hot Commodities",
+       "a": "Jim Rogers"
       }
      ]
     },
@@ -123,12 +123,12 @@
        "t": "The Money Machine"
       },
       {
-       "a": "Frank Partnoy",
-       "t": "F.I.A.S.C.O."
+       "a": "Philip Augar",
+       "t": "The Bank That Lived a Little"
       },
       {
-       "t": "The Bank That Lived a Little",
-       "a": "Philip Augar"
+       "t": "The Chastening",
+       "a": "Paul Blustein"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "Deluxe",
-       "a": "Dana Thomas"
+       "t": "Positioning",
+       "a": "Al Ries & Jack Trout"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Doctored"
       },
       {
-       "t": "Bottle of Lies",
-       "a": "Katherine Eban"
+       "t": "The Patient Will See You Now",
+       "a": "Eric Topol"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Stabilizing an Unstable Economy",
-       "a": "Hyman Minsky"
+       "t": "Money: The True Story of a Made-Up Thing",
+       "a": "Jacob Goldstein"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "The Discoverers"
       },
       {
-       "t": "Galileo's Daughter",
-       "a": "Dava Sobel"
+       "t": "A Brief History of Time",
+       "a": "Stephen Hawking"
       }
      ]
     },
@@ -225,8 +225,8 @@
        "t": "Islam's Quantum Question"
       },
       {
-       "t": "The Book of Optics",
-       "a": "Ibn al-Haytham"
+       "a": "Ibn al-Haytham",
+       "t": "The Book of Optics"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Life's Edge"
       },
       {
-       "t": "The Eighth Day of Creation",
-       "a": "Horace Freeland Judson"
+       "t": "The Hidden Life of Trees",
+       "a": "Peter Wohlleben"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Hadrian"
       },
       {
-       "t": "Pompeii",
-       "a": "Mary Beard"
+       "a": "Mary Beard",
+       "t": "Pompeii"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Arabs",
-       "a": "Eugene Rogan"
+       "t": "The Great Caliphs",
+       "a": "Amira K. Bennison"
       }
      ]
     },
@@ -305,8 +305,8 @@
        "t": "Masters of Command"
       },
       {
-       "t": "The Face of Battle",
-       "a": "John Keegan"
+       "t": "Defeat into Victory",
+       "a": "William Slim"
       }
      ]
     },
@@ -323,8 +323,8 @@
        "t": "Children of Ash and Elm"
       },
       {
-       "t": "The Book of Chivalry",
-       "a": "Geoffroi de Charny"
+       "a": "Geoffroi de Charny",
+       "t": "The Book of Chivalry"
       }
      ]
     }
@@ -350,9 +350,9 @@
        "t": "The Trial of Socrates"
       },
       {
-       "a": "Plato",
-       "free": true,
-       "t": "Timaeus"
+       "t": "The Clouds",
+       "a": "Aristophanes",
+       "free": true
       }
      ]
     },
@@ -369,7 +369,7 @@
        "t": "Stoicism and Emotion"
       },
       {
-       "t": "That One Should Disdain Hardships",
+       "t": "Lectures and Sayings",
        "a": "Musonius Rufus"
       }
      ]
@@ -379,18 +379,18 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "a": "Erasmus",
-       "free": true,
-       "t": "The Praise of Folly"
-      },
-      {
        "a": "Baruch Spinoza",
        "free": true,
        "t": "Ethics"
       },
       {
-       "t": "The Problems of Philosophy",
        "a": "Bertrand Russell",
+       "free": true,
+       "t": "The Problems of Philosophy"
+      },
+      {
+       "t": "Utilitarianism",
+       "a": "John Stuart Mill",
        "free": true
       }
      ]
@@ -408,16 +408,16 @@
      "name": "Behavioral Science",
      "suggest": [
       {
-       "a": "Stuart Sutherland",
-       "t": "Irrationality"
-      },
-      {
        "a": "Shankar Vedantam",
        "t": "The Hidden Brain"
       },
       {
-       "t": "Subliminal",
-       "a": "Leonard Mlodinow"
+       "a": "Leonard Mlodinow",
+       "t": "Subliminal"
+      },
+      {
+       "t": "Blink",
+       "a": "Malcolm Gladwell"
       }
      ]
     },
@@ -434,8 +434,8 @@
        "t": "Safe Haven"
       },
       {
-       "t": "Bernoulli's Fallacy",
-       "a": "Aubrey Clayton"
+       "t": "The Laws of Trading",
+       "a": "Agustin Lebron"
       }
      ]
     },
@@ -448,12 +448,12 @@
        "t": "Unfair Advantage"
       },
       {
-       "a": "Richard E. Nisbett",
-       "t": "Mindware"
+       "a": "D. Q. McInerny",
+       "t": "Being Logical"
       },
       {
-       "t": "Being Logical",
-       "a": "D. Q. McInerny"
+       "t": "How to Read a Book",
+       "a": "Mortimer J. Adler"
       }
      ]
     }
@@ -478,8 +478,8 @@
        "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "Blitzscaling",
-       "a": "Reid Hoffman and Chris Yeh"
+       "t": "Business Adventures",
+       "a": "John Brooks"
       }
      ]
     },
@@ -488,16 +488,16 @@
      "name": "Founders & Operators",
      "suggest": [
       {
-       "a": "Jessica Livingston",
-       "t": "Founders at Work"
-      },
-      {
        "a": "Matt Mochary",
        "t": "The Great CEO Within"
       },
       {
-       "t": "An Elegant Puzzle",
-       "a": "Will Larson"
+       "a": "Will Larson",
+       "t": "An Elegant Puzzle"
+      },
+      {
+       "t": "The Coaching Habit",
+       "a": "Michael Bungay Stanier"
       }
      ]
     }
@@ -522,8 +522,8 @@
        "t": "The Practicing Mind"
       },
       {
-       "a": "Adam Grant",
-       "t": "Hidden Potential"
+       "t": "The Motivation Myth",
+       "a": "Jeff Haden"
       }
      ]
     },
@@ -532,16 +532,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Annie Murphy Paul",
-       "t": "The Extended Mind"
-      },
-      {
        "a": "Adam Alter",
        "t": "Irresistible"
       },
       {
-       "t": "Single Tasking",
-       "a": "Devora Zack"
+       "a": "Devora Zack",
+       "t": "Single Tasking"
+      },
+      {
+       "t": "The Myth of Multitasking",
+       "a": "Dave Crenshaw"
       }
      ]
     }
