@@ -933,5 +933,90 @@
     "apply": "Separate an institution's brand from its actual control. In any company you study, ask who truly holds the levers today."
    }
   ]
+ },
+ {
+  "id": "american-steel-2026122211",
+  "title": "American Steel",
+  "author": "Richard Preston",
+  "color": "#2c2f45",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 756,
+  "source": "hourly",
+  "createdAt": 1797958388044,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A bet-the-company steel mill built in an Indiana cornfield",
+    "meaning": "Richard Preston follows Nucor as it builds a new mill in Crawfordsville, Indiana, in the late 1980s. The aim was to make thin sheet steel in a mini-mill, a market then owned by the big integrated mills. Failure would have badly hurt the company.",
+    "apply": "Name the one big bet your team or a company you follow is making. Write down what has to go right for it to pay off."
+   },
+   {
+    "type": "idea",
+    "text": "Mini-mills turned scrap into steel and undercut the giants",
+    "meaning": "Nucor melted scrap in electric arc furnaces instead of making iron from ore in blast furnaces. That needed far less capital and labour, so it could sell cheaper. It is a classic case of a low-cost entrant climbing up from the bottom of a market.",
+    "apply": "In a sector you cover, find the low-cost entrant serving the cheapest customers. Ask what stops it moving up to the profitable end."
+   },
+   {
+    "type": "idea",
+    "text": "Thin-slab casting: the untested machine at the heart of the bet",
+    "meaning": "The plan rested on a German caster from SMS that poured steel into slabs about two inches thick instead of the usual eight or more. Thinner slabs meant far less rolling, but no one had run it at commercial scale. Nucor took the technology risk on itself.",
+    "apply": "When a plan depends on new technology, list who carries the risk if it fails: you, the vendor or the customer. Renegotiate if it's all you."
+   },
+   {
+    "type": "idea",
+    "text": "Ken Iverson ran a giant company with a tiny head office",
+    "meaning": "Nucor's CEO kept a famously small headquarters and very few layers between the CEO and the mill floor. Plant managers had real authority and acted fast. Preston shows how that lean structure let a big decision move quickly.",
+    "apply": "Count the sign-offs a routine decision needs on your team. Remove one that adds delay but rarely changes the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Pay tied to output made workers act like owners",
+    "meaning": "Nucor's non-union workers earned modest base wages plus large weekly bonuses based on how much good steel their crew shipped. Crews pushed hard, fixed problems themselves and policed slackers. The flip side was that a bad week hit their paychecks.",
+    "apply": "Look at how your team is rewarded. Is anyone paid for effort rather than results? Suggest one metric that ties reward to real output."
+   },
+   {
+    "type": "idea",
+    "text": "Hire raw talent for attitude, then teach the trade",
+    "meaning": "Many Crawfordsville workers came from farms and small-town jobs rather than old steel towns. Nucor wanted people who were willing to work hard and learn, without old habits. Training them was cheaper than unlearning a rigid culture.",
+    "apply": "In your next hiring discussion, ask which skills can be taught in three months. Weight attitude and learning speed for those."
+   },
+   {
+    "type": "idea",
+    "text": "On a new mill, nothing works the first time",
+    "meaning": "The new caster broke, leaked and stalled for months after start-up. Engineers and crews improvised fixes on the spot, often working brutal hours. Preston captures how big industrial projects are won through grinding troubleshooting, not a clean launch.",
+    "apply": "Pad your next project plan with a ramp-up phase. Model the first quarter of any new plant or product at well below full capacity."
+   },
+   {
+    "type": "idea",
+    "text": "Molten steel is unforgiving: danger is part of the job",
+    "meaning": "Preston describes breakouts, where liquid steel escapes the caster, and the burns, explosions and deaths that steelmaking can bring. The pressure to produce sits right next to the need for safety. That tension runs through the whole book.",
+    "apply": "Ask where speed and safety pull against each other in your work. Make sure the incentive plan doesn't quietly reward cutting corners."
+   },
+   {
+    "type": "idea",
+    "text": "Keith Busse: a manager who led from the mill floor",
+    "meaning": "The project was driven by plant leaders such as Keith Busse, who pushed crews hard and made quick calls on site. Preston shows managers sleeping little and living inside the problem. Leadership here meant being present where the work happens.",
+    "apply": "Spend an hour this week where your team's real work happens: the floor, the call queue or the codebase. Listen before you suggest anything."
+   },
+   {
+    "type": "idea",
+    "text": "Being first is costly, but the lead can be huge",
+    "meaning": "Crawfordsville proved a mini-mill could make flat-rolled steel, and Nucor went on to build more thin-slab mills. Others copied the approach. The early, painful work bought years of cost advantage over integrated rivals.",
+    "apply": "For a company you follow, estimate how long its lead will last before rivals copy it. Value the edge for that window, not forever."
+   },
+   {
+    "type": "idea",
+    "text": "Capital intensity punishes idle plants",
+    "meaning": "A steel mill has huge fixed costs, so profit depends on running it near full capacity. Every hour the caster was down burned money. That is why Nucor obsessed over uptime and tons per hour.",
+    "apply": "When analysing a capital-heavy business, find its break-even utilisation rate. Check how close it runs to that in a downturn."
+   },
+   {
+    "type": "idea",
+    "text": "Culture is the real moat, not the machine",
+    "meaning": "SMS could in time sell similar casters to others. What competitors found harder to copy was Nucor's mix of lean management, bonus pay and a bias to act. The lasting edge came from how the company was run.",
+    "apply": "When someone says a company's edge is its technology, ask if a rival could buy the same kit. If yes, look for the edge in its culture."
+   }
+  ]
  }
 ]
