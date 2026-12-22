@@ -423,5 +423,90 @@
     "apply": "Gamify one dull recurring task with a visible score, a streak or a small reward with a colleague."
    }
   ]
+ },
+ {
+  "id": "fate-is-the-hunter-2026122205",
+  "title": "Fate Is the Hunter",
+  "author": "Ernest K. Gann",
+  "color": "#4a3a12",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 750,
+  "source": "hourly",
+  "createdAt": 1797936789329,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "In the air, luck matters as much as skill.",
+    "meaning": "Gann, an airline captain from the late 1930s, saw better pilots than himself die while he lived. His title names the force he couldn't explain: chance, which neither talent nor care fully controls.",
+    "apply": "List one recent win you credit to skill. Write down honestly how much luck played a part."
+   },
+   {
+    "type": "idea",
+    "text": "Early airline flying was improvised at the edge.",
+    "meaning": "He joined American Airlines in the DC-2 and DC-3 era, when pilots navigated weather with crude radio beams and little de-icing. Much that later became routine was then learned by trial and loss.",
+    "apply": "Name a process in your team that still runs on improvisation. Write the first draft of a checklist for it."
+   },
+   {
+    "type": "idea",
+    "text": "Weather is the enemy you can't argue with.",
+    "meaning": "Ice, fog and thunderstorms appear again and again as the real threat. Gann shows how pressure to keep the schedule tempted crews to press on into conditions they should have avoided.",
+    "apply": "Before your next big decision, ask what the 'weather' is: the outside condition you can't change, only respect."
+   },
+   {
+    "type": "idea",
+    "text": "Get-there-itis kills more pilots than broken machines.",
+    "meaning": "Many of the near-disasters he recounts start with a small yes: one more leg, a heavier load, a lower approach. Each seems reasonable until the margins run out together.",
+    "apply": "Pick a deadline you're pushing toward. Decide now the condition under which you'd stop or delay it."
+   },
+   {
+    "type": "idea",
+    "text": "Margins disappear quietly, then all at once.",
+    "meaning": "Overloaded wartime aircraft, marginal runways and tired crews stack small risks. Gann describes takeoffs that cleared obstacles by feet, where any one extra factor would have been fatal.",
+    "apply": "In a deal model or plan, find where three 'slightly worse' assumptions coincide. Price that scenario."
+   },
+   {
+    "type": "idea",
+    "text": "War flying turned airline pilots into explorers.",
+    "meaning": "In the Second World War, Gann flew military transport routes for the Air Transport Command across oceans and remote regions. Crews flew unfamiliar routes with poor maps, weather and support.",
+    "apply": "When you enter a new market or role, assume your old maps are wrong. Find one local expert to brief you."
+   },
+   {
+    "type": "idea",
+    "text": "Learn a machine's moods before they surprise you.",
+    "meaning": "He writes about aircraft almost as characters, each with quirks that could betray an inattentive crew. Knowing a machine's limits deeply was a survival skill, not a hobby.",
+    "apply": "Spend an hour learning the failure modes of a tool or system you rely on daily."
+   },
+   {
+    "type": "idea",
+    "text": "Fear is information, not shame.",
+    "meaning": "Gann is candid about being frightened, and about colleagues who hid fear behind bravado. He treats honest fear as a signal that something deserves attention.",
+    "apply": "Next time a project makes you uneasy, write down exactly why before dismissing the feeling."
+   },
+   {
+    "type": "idea",
+    "text": "Remember the people the odds took.",
+    "meaning": "The book is partly a memorial to fellow airmen who died, many of them skilled and careful. Their stories keep him humble about why he survived.",
+    "apply": "Review one failure in your field, a busted deal or project, and note what would have saved it."
+   },
+   {
+    "type": "idea",
+    "text": "Experience is a library of close calls.",
+    "meaning": "Each scare taught Gann something he carried into the next flight. He argues the best pilots are those who learned from narrow escapes without growing either reckless or paralysed.",
+    "apply": "Start a near-miss log: after each close call at work, record what happened and the lesson."
+   },
+   {
+    "type": "idea",
+    "text": "Judgment means knowing when to say no.",
+    "meaning": "Some of his most important decisions were refusals: not taking off, turning back, diverting. Saying no carried a cost in pride and schedule but kept the aircraft whole.",
+    "apply": "Identify one request this week you should decline. Say no clearly, with your reason."
+   },
+   {
+    "type": "idea",
+    "text": "Respect chance, but don't surrender to it.",
+    "meaning": "Gann never claims skill is useless; he flew carefully for decades. His point is that you do everything right and still accept that the outcome isn't fully yours.",
+    "apply": "Separate one recent decision's quality from its outcome. Judge yourself on the process, not the result."
+   }
+  ]
  }
 ]
