@@ -1188,5 +1188,90 @@
     "apply": "When you feel impatient on a task this week, name where you wish you were, then bring your focus back to the step at hand."
    }
   ]
+ },
+ {
+  "id": "how-to-read-a-book-2026122214",
+  "title": "How to Read a Book",
+  "author": "Mortimer J. Adler & Charles Van Doren",
+  "color": "#3a2257",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 759,
+  "source": "hourly",
+  "createdAt": 1797969186400,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Reading to understand beats reading for information",
+    "meaning": "Adler and Van Doren separate reading that adds facts from reading that lifts your understanding. Only a book slightly above your level, which you must work to grasp, actually makes you smarter.",
+    "apply": "Pick one book this week that feels a little over your head and give it 30 focused minutes a day."
+   },
+   {
+    "type": "idea",
+    "text": "There are four levels of reading, each built on the last",
+    "meaning": "Elementary reading decodes the words. Inspectional reading gets the most from a book in limited time. Analytical reading is thorough, unhurried study. Syntopical reading compares many books on one subject.",
+    "apply": "Before opening your next book or report, decide which level it deserves and budget your time to match."
+   },
+   {
+    "type": "idea",
+    "text": "Skim systematically before you commit",
+    "meaning": "Inspectional reading starts with the title, preface, contents page and index, then the blurb, the key chapters and a few pages dipped into here and there. In minutes you learn what kind of book it is and whether it merits more.",
+    "apply": "Spend 10 minutes inspecting the next industry report or 10-K before reading it: contents, summary, conclusions, a few key pages."
+   },
+   {
+    "type": "idea",
+    "text": "On a first read, push through what you don't understand",
+    "meaning": "Stopping at every hard passage stalls you and hides the big picture. Reading straight through once, then going back, makes the difficult parts far easier to grasp.",
+    "apply": "Read your next dense paper in one pass without stopping, circling hard bits, then reread only those."
+   },
+   {
+    "type": "idea",
+    "text": "An active reader asks four questions",
+    "meaning": "What is the book about as a whole? What is being said in detail, and how? Is it true, in whole or part? What of it? The authors argue every serious reader should be able to answer all four.",
+    "apply": "After finishing your next article or memo, write one line answering each of the four questions."
+   },
+   {
+    "type": "idea",
+    "text": "Write in your books",
+    "meaning": "Marking a book keeps you awake, turns thoughts into words, and leaves a record of what you thought. Underlining, margin notes, numbering an argument's steps and cross-references are all ways to talk back to the author.",
+    "apply": "Read your next book with a pen: underline key claims and write a one-line note at the end of each chapter."
+   },
+   {
+    "type": "idea",
+    "text": "Name the book's unity in a sentence",
+    "meaning": "Analytical reading starts by classifying the book and stating what it is about as briefly as you can. Then you outline its major parts and how they relate, and pin down the problems the author is trying to solve.",
+    "apply": "Summarise the last book you read in one sentence, then list its three to five main parts."
+   },
+   {
+    "type": "idea",
+    "text": "Come to terms with the author",
+    "meaning": "You must find the key words and work out exactly how the author uses them; ordinary words often carry special meanings. Then you can locate the leading propositions and the arguments that support them.",
+    "apply": "When reading a pitch or analyst note, list its key terms and check you know precisely how each is defined."
+   },
+   {
+    "type": "idea",
+    "text": "Understand before you judge",
+    "meaning": "You have no right to agree or disagree until you can honestly say you understand the book. Criticising what you haven't grasped is just reacting to your own misreading.",
+    "apply": "Before rebutting a colleague's proposal, restate their argument back to them until they say you've got it."
+   },
+   {
+    "type": "idea",
+    "text": "Disagree with reasons, not contention",
+    "meaning": "The authors want disagreement aimed at truth, not at winning. Treat disagreement as something that can be resolved, and separate knowledge from mere personal opinion.",
+    "apply": "In your next debate, give the evidence behind your objection rather than just stating that you disagree."
+   },
+   {
+    "type": "idea",
+    "text": "There are only four fair grounds for criticism",
+    "meaning": "A reader may show the author is uninformed, misinformed, illogical, or that the analysis is incomplete. If you can't show one of these, you are obliged to accept at least part of the conclusion.",
+    "apply": "Test your next critique of an investment thesis: is it missing data, wrong data, bad logic, or incomplete?"
+   },
+   {
+    "type": "idea",
+    "text": "Syntopical reading builds your own view across many books",
+    "meaning": "At the highest level you read several books on one subject and put them in conversation. You set neutral terms, frame questions each author answers, and map the issues where they disagree.",
+    "apply": "Pick a question you care about, gather three sources on it, and chart where they agree and disagree."
+   }
+  ]
  }
 ]
