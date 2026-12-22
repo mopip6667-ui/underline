@@ -1018,5 +1018,90 @@
     "apply": "When someone says a company's edge is its technology, ask if a rival could buy the same kit. If yes, look for the edge in its culture."
    }
   ]
+ },
+ {
+  "id": "business-adventures-2026122212",
+  "title": "Business Adventures",
+  "author": "John Brooks",
+  "color": "#1e3d32",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 757,
+  "source": "hourly",
+  "createdAt": 1797962044945,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Markets panic fast, and the ticker often can't keep up",
+    "meaning": "Brooks opens with the 1962 market break, when a sudden sell-off swamped the ticker tape and investors traded on stale prices. Fear fed on the lag itself, and within days much of the drop had reversed.",
+    "apply": "Next time a holding plunges on the news, wait until you have current prices and the facts before you trade."
+   },
+   {
+    "type": "idea",
+    "text": "The Edsel shows market research can't rescue a late product",
+    "meaning": "Ford spent years researching and styling the Edsel, launched in 1957, yet buyers had already turned toward smaller cars. Ford dropped it in 1959 after one of the costliest flops in corporate history.",
+    "apply": "Before backing a big launch this week, ask what has changed in customer demand since the plan was made."
+   },
+   {
+    "type": "idea",
+    "text": "The tax code is far less progressive than its rates suggest",
+    "meaning": "Brooks examines how deductions, exemptions and special treatment of capital gains meant wealthy taxpayers often paid well below the headline rates. Complexity itself was a benefit to those who could afford advice.",
+    "apply": "When modelling returns, use the effective tax rate a company or investor actually pays, not the statutory rate."
+   },
+   {
+    "type": "idea",
+    "text": "Texas Gulf Sulphur drew the line on insider trading",
+    "meaning": "After a huge ore find in Ontario in 1963–64, company insiders bought shares and options before the public knew. The SEC sued, and the courts ruled that people with material inside information must disclose it or stay out.",
+    "apply": "Check your firm's blackout and pre-clearance rules, and log any non-public information you've received this quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Xerox bet the company on an invention nobody wanted",
+    "meaning": "Chester Carlson invented xerography in 1938, and big firms passed on it. Little Haloid in Rochester spent years and much of its money developing it until the 914 copier of 1959 made the company enormous.",
+    "apply": "Pick one idea your team dismissed as too odd and spend an hour asking what would have to be true for it to win."
+   },
+   {
+    "type": "idea",
+    "text": "Wall Street rescued strangers' customers to save its own trust",
+    "meaning": "When the salad oil swindle sank the brokerage Ira Haupt & Co. in 1963, other NYSE members put up money so Haupt's customers were repaid. They acted out of self-interest: a loss of public faith would have hurt every firm.",
+    "apply": "Identify one counterparty whose failure would hurt you, and note what you'd do if they collapsed tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "GE's price-fixing scandal began with messages nobody trusted",
+    "meaning": "In the electrical price-fixing cases of the early 1960s, GE managers said they took written antitrust orders as winks from bosses who wanted results. Brooks shows how muddled communication let a conspiracy grow.",
+    "apply": "When you set a rule for your team, say plainly that you mean it and how it will be checked."
+   },
+   {
+    "type": "idea",
+    "text": "Clarence Saunders cornered Piggly Wiggly stock and still lost",
+    "meaning": "In 1923 the founder of the Piggly Wiggly grocery chain bought up nearly all its floating shares to crush short sellers. The exchange suspended trading and let shorts deliver late, and Saunders lost his fortune.",
+    "apply": "Before a concentrated bet, list the rule changes or outside actors that could change the game mid-play."
+   },
+   {
+    "type": "idea",
+    "text": "Moving from public service to business is a second life",
+    "meaning": "Brooks profiles David Lilienthal, former head of the TVA and the Atomic Energy Commission, as he took up a business career. He found private enterprise demanding and absorbing in ways he hadn't expected.",
+    "apply": "Ask someone who switched sectors what surprised them most, and note what skills carried over."
+   },
+   {
+    "type": "idea",
+    "text": "Annual meetings expose who really holds power in a company",
+    "meaning": "Brooks attends shareholder meetings where persistent gadfly investors grill executives. The rituals reveal how little ordinary owners usually influence management, and how much they can still embarrass it.",
+    "apply": "Read the latest proxy statement for one stock you own and note pay, board ties and any shareholder proposals."
+   },
+   {
+    "type": "idea",
+    "text": "Who owns what an employee knows?",
+    "meaning": "When engineer Donald Wohlgemuth left B.F. Goodrich for a rival making spacesuits, Goodrich sued over trade secrets. The court let him take the job but barred him from revealing secrets, a line between skill and confidential knowledge.",
+    "apply": "Review your own employment agreement this week and note exactly what it says about confidentiality and non-competes."
+   },
+   {
+    "type": "idea",
+    "text": "Defending sterling took central bankers acting in concert",
+    "meaning": "In 1964 Britain's pound came under heavy attack. Central banks, with the New York Fed prominent, assembled a multibillion-dollar credit line within a day to defend it, a show of cooperation that held, for a time.",
+    "apply": "For any foreign holding, note its currency exposure and how a sudden devaluation would hit your returns."
+   }
+  ]
  }
 ]
