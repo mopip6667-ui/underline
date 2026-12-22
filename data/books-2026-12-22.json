@@ -1443,5 +1443,90 @@
     "apply": "In your next investment memo, add a section on the worst-case drawdown and how the position would be protected."
    }
   ]
+ },
+ {
+  "id": "hot-commodities-2026122217",
+  "title": "Hot Commodities",
+  "author": "Jim Rogers",
+  "color": "#5a240a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 762,
+  "source": "hourly",
+  "createdAt": 1797980044666,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Commodities move in long bull and bear cycles",
+    "meaning": "Rogers argues raw materials run in super-cycles lasting well over a decade, often alternating with long runs in stocks. Writing in 2004, he said a new commodity bull market had begun around 1999 after two decades of neglect.",
+    "apply": "Chart a commodity you care about over 40 years, not 4. Mark where you think we are in its long cycle before forming a view."
+   },
+   {
+    "type": "idea",
+    "text": "Low prices plant the seeds of shortage",
+    "meaning": "Years of low prices starve producers of capital: mines close, exploration stops and talent leaves. When demand returns, supply cannot respond, so prices must rise until new capacity is built.",
+    "apply": "Check capex trends in one sector you cover. Falling investment today is a clue to tight supply years from now."
+   },
+   {
+    "type": "idea",
+    "text": "New supply takes years, not quarters",
+    "meaning": "Opening a mine or developing an oil field can take a decade from discovery to production. That long lag is why commodity bull markets last so long once they start.",
+    "apply": "When modeling a producer, write down realistic lead times for new capacity instead of assuming supply adjusts within a year."
+   },
+   {
+    "type": "idea",
+    "text": "Supply and demand is the whole story",
+    "meaning": "Rogers insists commodities are simpler to analyse than companies: there is no management to mislead you, just how much is produced and how much is used. Understanding that balance is the core skill.",
+    "apply": "For one commodity, find the latest global production and consumption figures and note whether inventories are rising or falling."
+   },
+   {
+    "type": "idea",
+    "text": "Oil reserves were not keeping up",
+    "meaning": "He pointed out that major new oil fields had become rare and many big fields were maturing. With demand still growing, he expected higher prices to be needed to ration and to fund new supply.",
+    "apply": "Look up the reserve life and replacement ratio of an energy company you follow. Ask whether it is finding as much as it pumps."
+   },
+   {
+    "type": "idea",
+    "text": "China and India rewrite demand",
+    "meaning": "Rogers saw billions of people in Asia moving into cities and buying cars, appliances and better diets. That shift, he argued, would pull on metals, energy and food for years.",
+    "apply": "Pick one input (copper, steel, soybeans) and read how much of global demand now comes from emerging Asia."
+   },
+   {
+    "type": "idea",
+    "text": "Commodities can zig when stocks zag",
+    "meaning": "He cites research showing commodity futures delivered stock-like long-run returns while often moving differently from equities and bonds. That makes them a diversifier, not just a gamble.",
+    "apply": "Review your portfolio's real-asset exposure. Note what would hold up if inflation and stock prices moved in opposite directions."
+   },
+   {
+    "type": "idea",
+    "text": "Futures are a contract, not a mystery",
+    "meaning": "Rogers walks readers through futures basics: a promise to buy or sell a set amount at a set date and price. Leverage cuts both ways, so most investors should start with an index rather than single bets.",
+    "apply": "Read the contract spec for one futures market, including size and margin, so you know what one contract really controls."
+   },
+   {
+    "type": "idea",
+    "text": "Buy the whole basket through an index",
+    "meaning": "He created the Rogers International Commodity Index to give broad, passive exposure to energy, metals and agriculture. For most people, he argues, an index beats trying to time individual markets.",
+    "apply": "Compare two broad commodity funds on fees, weights and how they roll contracts before buying either."
+   },
+   {
+    "type": "idea",
+    "text": "Every commodity tells a story about the world",
+    "meaning": "Chapters on oil, metals, sugar, coffee and more show how weather, politics and technology move prices. Reading the news through a supply-chain lens reveals opportunities others miss.",
+    "apply": "Next time a headline mentions a drought, strike or export ban, trace which raw material it hits and who pays more."
+   },
+   {
+    "type": "idea",
+    "text": "Commodity booms lift whole economies",
+    "meaning": "Rising raw material prices tend to help producer countries and resource companies, from Canada to Brazil to Australia. Investors can play the theme through currencies, equities and property, not just futures.",
+    "apply": "Screen for one resource-linked stock or market you understand and note how its earnings react to the commodity price."
+   },
+   {
+    "type": "idea",
+    "text": "Bull markets end when supply finally arrives",
+    "meaning": "Rogers stresses no cycle lasts forever: high prices eventually bring new mines, substitutes and conservation. The skill is recognising when capacity has caught up and the trend is turning.",
+    "apply": "Set one signal (inventory build, capex surge, falling backlog) that would tell you a commodity theme has peaked."
+   }
+  ]
  }
 ]
