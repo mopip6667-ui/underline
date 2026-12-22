@@ -1698,5 +1698,90 @@
     "apply": "Before choosing the easy path on a task this week, ask which outcome you'll still have a month from now."
    }
   ]
+ },
+ {
+  "id": "founders-at-work-2026122120",
+  "title": "Founders at Work",
+  "author": "Jessica Livingston",
+  "color": "#4a1f2b",
+  "library": "business",
+  "shelf": "operators",
+  "order": 741,
+  "source": "hourly",
+  "createdAt": 1797904385213,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Startups are won by determination more than brilliance",
+    "meaning": "Livingston interviewed dozens of founders and concluded the trait that mattered most was not genius but sheer persistence. Most companies nearly died several times; the ones that made it simply refused to quit.",
+    "apply": "Pick the stalled project you've quietly given up on. Write down the one next step that would revive it and do it before Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Great products often began as side projects",
+    "meaning": "Many of the book's companies started as something the founder built for themselves, often while holding another job. Steve Wozniak designed the Apple I while still working at HP.",
+    "apply": "Keep a running list of tools you wish existed at work. Build a rough version of one this week, even a spreadsheet."
+   },
+   {
+    "type": "idea",
+    "text": "Build what you yourself need",
+    "meaning": "Founders repeatedly describe scratching their own itch: they understood the problem deeply because they lived it. That insider knowledge let them spot gaps established firms missed.",
+    "apply": "When screening an idea or a company, ask: does the founder personally suffer the problem they solve? Weight that heavily."
+   },
+   {
+    "type": "idea",
+    "text": "The first idea is rarely the one that works",
+    "meaning": "Flickr grew out of tools built for an online game, Game Neverending, and PayPal began as cryptography software for PalmPilots. Founders who succeeded were willing to drop the plan and follow what users actually wanted.",
+    "apply": "Look at where usage or interest is surprising you, not where you planned it. Shift one hour of effort toward that signal."
+   },
+   {
+    "type": "idea",
+    "text": "Investors will say no, often and confidently",
+    "meaning": "Nearly every founder tells of being turned down by people who later looked foolish. Rejection said more about how hard novel ideas are to judge than about the idea's merit.",
+    "apply": "Log every 'no' you get on a pitch or proposal with the stated reason. Look for patterns worth fixing; ignore the rest."
+   },
+   {
+    "type": "idea",
+    "text": "Fraud nearly killed PayPal, and fighting it became an edge",
+    "meaning": "Max Levchin describes losses from fraud that threatened the company. The tools PayPal built to detect it became a core advantage competitors struggled to copy.",
+    "apply": "Name the most painful operational problem in your business. Ask whether solving it well could become a moat rather than a cost."
+   },
+   {
+    "type": "idea",
+    "text": "Viral growth can be built into the product",
+    "meaning": "Hotmail added a line to every outgoing email inviting the recipient to get a free account, so each user advertised the service. Growth came from use itself rather than paid marketing.",
+    "apply": "Find one point where your work naturally reaches outsiders, such as a report or email, and add a clear, useful call to action."
+   },
+   {
+    "type": "idea",
+    "text": "Small, fast teams beat big, careful ones",
+    "meaning": "Founders stress how few people built the early products and how quickly they shipped. Speed let them learn from real users while larger rivals were still planning.",
+    "apply": "Cut one approval step or meeting from a project you lead and ship a first version to its users this week."
+   },
+   {
+    "type": "idea",
+    "text": "Launch early and let users steer",
+    "meaning": "Paul Graham's Viaweb and others released rough products and improved them based on customer feedback. Waiting for perfection risked building the wrong thing.",
+    "apply": "Share a half-finished draft of your current deliverable with its end user today and ask what's missing."
+   },
+   {
+    "type": "idea",
+    "text": "Founders rarely knew what they were doing at first",
+    "meaning": "Many interviewees admit they were inexperienced and learned business on the job. Naivety even helped, because they didn't know which things were supposed to be impossible.",
+    "apply": "Take on one task outside your expertise this week and learn it by doing, rather than waiting until you feel qualified."
+   },
+   {
+    "type": "idea",
+    "text": "Co-founder relationships make or break the company",
+    "meaning": "Several stories turn on how partners divided work, trusted each other and handled conflict. A strong partnership carried companies through crises that would have broken a lone founder.",
+    "apply": "Have a frank talk with your closest collaborator about who owns which decisions. Write the split down."
+   },
+   {
+    "type": "idea",
+    "text": "Big companies miss what looks small and odd",
+    "meaning": "The book shows incumbents dismissing new products as toys or niches. Startups thrived in the gap because outsiders could see opportunities that didn't fit insiders' plans.",
+    "apply": "List one trend your firm or sector dismisses as too small. Spend 30 minutes researching who is quietly winning there."
+   }
+  ]
  }
 ]
