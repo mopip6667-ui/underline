@@ -678,5 +678,90 @@
   "source": "hourly",
   "title": "The Chastening",
   "id": "the-chastening-2026122207"
+ },
+ {
+  "id": "a-brief-history-of-time-2026122208",
+  "author": "Stephen Hawking",
+  "cards": [
+   {
+    "apply": "Take one forecast your team relies on and write down the observation that would prove it wrong. Check whether that data is already in.",
+    "meaning": "Hawking opens by arguing that a scientific theory is just a model that links observations by a few simple rules. A good one explains a wide range of data and makes predictions that could prove it wrong. No theory is ever proven; it only survives tests so far.",
+    "text": "Our picture of the universe is a model, not reality itself.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one 'fixed' assumption in a model you use, such as a discount rate or growth rate. Run it at two other values and see what changes.",
+    "meaning": "Aristotle and Newton assumed a fixed backdrop of time that every observer shares. Einstein's relativity showed that observers moving relative to one another measure time differently, because the speed of light is the same for all of them. Space and time merge into one spacetime.",
+    "text": "Newton made space absolute; Einstein made time relative too.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a metric moves oddly, ask whether the 'force' is really the shape of the system, like incentives or pricing rules, rather than one actor's push.",
+    "meaning": "In general relativity, gravity is not a force pulling across space but the shape of spacetime itself. Planets follow the straightest possible paths through curved spacetime. Light bends around the sun and clocks run slower near massive bodies, both confirmed by experiment.",
+    "text": "Gravity is spacetime curved by mass and energy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Trace one current trend in your market backward to its starting point. Knowing where it began helps you judge how long it can run.",
+    "meaning": "Edwin Hubble found that distant galaxies are moving away from us, and the farther they are, the faster they recede. Run the film backward and everything meets in a hot, dense state, the big bang. That made the beginning of time a question physics could study.",
+    "text": "The universe is expanding, so it once had a beginning.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find where your favourite valuation model gives absurd answers, such as near-zero rates. Note that edge so you stop trusting it there.",
+    "meaning": "Hawking and Roger Penrose proved that if general relativity is correct, the universe began in a singularity where density and curvature become infinite. At that point the theory breaks down and cannot predict anything. Hawking treats this as a sign relativity is incomplete.",
+    "text": "Under relativity, the big bang and black holes are singularities.",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one point estimate in a plan this week with a range and probabilities. Decide what you would do at each end.",
+    "meaning": "Heisenberg showed you cannot measure both a particle's position and its speed precisely; sharpening one blurs the other. Quantum mechanics therefore predicts probabilities of outcomes, not single certain futures. This ended the dream of a perfectly predictable clockwork universe.",
+    "text": "The uncertainty principle puts a limit on prediction itself.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the four or five drivers that really move your business or portfolio. Drop the rest from your weekly dashboard.",
+    "meaning": "Matter is made of particles such as quarks and electrons, and they interact through four forces: gravity, electromagnetism, and the weak and strong nuclear forces. Physicists have partly unified the last three, but fitting gravity in with them remains the great open problem.",
+    "text": "Everything is built from a few particles and four forces.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spot one area where you only see a problem through its side effects. Pick the indirect signal you will track to measure it.",
+    "meaning": "When a big enough star collapses, gravity becomes so strong that nothing, not even light, can escape past a boundary called the event horizon. Hawking describes how astronomers find them indirectly, through their pull on nearby stars and the X-rays given off by matter falling in.",
+    "text": "Black holes are where gravity traps even light.",
+    "type": "idea"
+   },
+   {
+    "apply": "Question one 'permanent' moat you rely on in an investment. Ask what slow leak could erode it over ten years.",
+    "meaning": "Combining quantum theory with relativity, Hawking found that black holes should emit radiation and slowly lose mass, eventually evaporating. Now called Hawking radiation, it was the first major result to join gravity and quantum mechanics, though it has not yet been observed directly.",
+    "text": "Black holes ain't so black: they slowly glow and shrink.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a problem seems to need a special starting assumption, try reframing it so the assumption isn't needed. Test the reframe on one decision.",
+    "meaning": "With James Hartle, Hawking proposed that in imaginary time the universe could be finite but without boundary, like the surface of the Earth. There would be no singular starting point, so no special rule for how it began. He stresses this is a proposal, not an established result.",
+    "text": "The universe may have no edge and no boundary in time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule one hour this week to reduce disorder in a key system, such as a cluttered model or file share, before it compounds.",
+    "meaning": "We remember the past and not the future because entropy, or disorder, grows over time. Hawking links three arrows: the thermodynamic one, the psychological one of memory, and the cosmological one of expansion. They point the same way in the era when intelligent life can exist.",
+    "text": "Time's arrow points the way disorder increases.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one plain paragraph explaining your core thesis to a non-expert. If you can't, you don't yet understand it well enough.",
+    "meaning": "Hawking's closing line imagines a complete unified theory that anyone could understand in broad terms. He did not mean a religious claim; he later said he was an atheist. He meant that knowing why the universe exists would be the ultimate triumph of human reason.",
+    "text": "\"For then we would know the mind of God.\"",
+    "type": "quote"
+   }
+  ],
+  "color": "#14284a",
+  "createdAt": 1797947575999,
+  "library": "science",
+  "order": 753,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "A Brief History of Time"
  }
 ]
