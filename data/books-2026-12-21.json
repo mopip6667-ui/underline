@@ -1953,5 +1953,90 @@
     "apply": "Reserve a small slice of your time or budget this quarter for one long-horizon idea with no immediate payback. Review it in six months."
    }
   ]
+ },
+ {
+  "id": "deluxe-2026122123",
+  "title": "Deluxe",
+  "author": "Dana Thomas",
+  "color": "#4f1530",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 744,
+  "source": "hourly",
+  "createdAt": 1797915178755,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Luxury once meant rarity; now it means a mass market.",
+    "meaning": "Thomas argues that luxury used to be made by hand in small numbers for a tiny elite. From the 1980s, brands chased the global middle class, and luxury became a huge business selling the feeling of exclusivity to millions.",
+    "apply": "List one premium product you own and ask what you really paid for: craft, scarcity or the logo. Use that lens on one consumer stock."
+   },
+   {
+    "type": "idea",
+    "text": "Family ateliers became divisions of corporate conglomerates.",
+    "meaning": "Founding families sold out to groups like LVMH and what is now Kering, run by financiers rather than craftsmen. The new owners prized growth, margins and global reach, which changed how the goods were made and sold.",
+    "apply": "When you study a brand owner, map which houses it controls and who sets strategy: creative directors or the finance team."
+   },
+   {
+    "type": "idea",
+    "text": "Bernard Arnault built an empire by buying heritage.",
+    "meaning": "Arnault took control of Boussac, the owner of Dior, and then fought his way to control of LVMH in the late 1980s. His model was to buy historic names, keep their story and push them hard into new markets.",
+    "apply": "Pick one company you follow and ask whether its moat is a story it inherited or a product it keeps improving."
+   },
+   {
+    "type": "idea",
+    "text": "The brand story is the product being sold.",
+    "meaning": "Thomas shows houses leaning on founders' legends and old ateliers in their marketing even as production moved elsewhere. Heritage became an asset to be managed, separate from how today's goods are actually made.",
+    "apply": "Check one marketing claim your company makes about its history. Make sure today's product still earns it."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap entry products pay for the dream.",
+    "meaning": "Perfume, cosmetics, sunglasses and small leather goods let ordinary shoppers buy a piece of a famous name. These lines bring in much of the profit, while couture shows mostly serve as advertising.",
+    "apply": "In one brand's financials, find which product line carries the margin. Ask what happens if the halo product stops pulling."
+   },
+   {
+    "type": "idea",
+    "text": "The It bag became the industry's cash machine.",
+    "meaning": "Handbags fit every body, rarely go on sale and can be updated each season, so brands pushed a steady run of must-have bags. Thomas describes them as the profit engine of the modern luxury house.",
+    "apply": "Find the one product that drives most of your team's results this quarter. Protect its quality before adding new lines."
+   },
+   {
+    "type": "idea",
+    "text": "Licensing grows sales fast and cheapens the name.",
+    "meaning": "Pierre Cardin's name on thousands of products is the classic warning. Gucci later spent years buying back licenses to regain control after its logo had spread to cheap goods. Easy royalties can drain a brand's value.",
+    "apply": "Before you agree a partnership or white-label deal, write down what it would do to your brand if the partner cut corners."
+   },
+   {
+    "type": "idea",
+    "text": "Tom Ford and Domenico De Sole revived a fading Gucci.",
+    "meaning": "In the 1990s Ford brought sexy, tightly controlled design while De Sole cut licenses and restored control over distribution. The turnaround showed that a damaged luxury name can recover with focus and discipline.",
+    "apply": "If a project or product has drifted, list the side deals diluting it. Cut the weakest one this week."
+   },
+   {
+    "type": "idea",
+    "text": "Made in Italy can quietly mean made elsewhere.",
+    "meaning": "To protect margins, many houses moved some production to cheaper countries, sometimes finishing goods in Europe. Thomas questions whether shoppers paying luxury prices know where and how their goods are made.",
+    "apply": "Ask a supplier or portfolio company to walk you through where each step really happens. Note any gap with the label."
+   },
+   {
+    "type": "idea",
+    "text": "Counterfeits feed on the demand brands created.",
+    "meaning": "By making logos the main reason to buy, brands made themselves easy to copy. Thomas links the trade in fakes to organised crime and exploited workers, a hidden cost of the logo-driven boom.",
+    "apply": "When value rests mainly on a visible mark, ask what stops a copycat. Look for value a rival can't easily imitate."
+   },
+   {
+    "type": "idea",
+    "text": "Hermès shows that restraint can be a strategy.",
+    "meaning": "Thomas holds up Hermès as a house that kept artisans in-house, limited supply and avoided chasing every shopper. Its waiting lists and steady prices protect the sense of real rarity that others gave up.",
+    "apply": "Name one way your business could say no to easy growth to protect quality. Test it on a small product or client group."
+   },
+   {
+    "type": "idea",
+    "text": "True luxury survives in craft, time and care.",
+    "meaning": "The book closes with small makers who still work by hand and slowly. Thomas suggests real luxury lies in skill and time spent, not in a logo, and that some buyers are returning to that idea.",
+    "apply": "Spend money this week on one well-made item or service from a skilled maker. Notice what makes it worth the price."
+   }
+  ]
  }
 ]
