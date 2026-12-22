@@ -1103,5 +1103,90 @@
     "apply": "For any foreign holding, note its currency exposure and how a sudden devaluation would hit your returns."
    }
   ]
+ },
+ {
+  "id": "the-practicing-mind-2026122213",
+  "title": "The Practicing Mind",
+  "author": "Thomas M. Sterner",
+  "color": "#4a3410",
+  "library": "work",
+  "shelf": "habits",
+  "order": 758,
+  "source": "hourly",
+  "createdAt": 1797965604357,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Practice is a skill most of us were never taught.",
+    "meaning": "Sterner argues that staying patiently with a task is a learned ability, not a personality trait. A culture obsessed with quick results trains us to chase outcomes, so we rarely build the discipline of practicing itself.",
+    "apply": "Pick one skill you keep starting and abandoning. Schedule three short sessions this week whose only goal is showing up."
+   },
+   {
+    "type": "idea",
+    "text": "Focus on the process and the product takes care of itself.",
+    "meaning": "When attention is fixed on the finished result, every moment short of it feels like failure and frustration builds. Putting attention on the step in front of you makes the work calmer and, in the end, gets you to the result faster.",
+    "apply": "On your biggest deliverable, write today's single next step on a sticky note and work only on that until it's done."
+   },
+   {
+    "type": "idea",
+    "text": "Every activity is a chance to train your attention.",
+    "meaning": "Sterner treats ordinary chores as practice grounds. Doing the dishes or driving with full attention builds the same present-focused habit you need for a hard skill or demanding project.",
+    "apply": "Choose one routine task this week, like your commute or inbox clean-up, and do it with deliberate full attention."
+   },
+   {
+    "type": "idea",
+    "text": "A toddler learning to walk shows how learning should feel.",
+    "meaning": "A child who falls doesn't decide it is bad at walking; it simply gets up and tries again. Sterner uses this as the model: repetition without self-judgment is how every skill is naturally acquired.",
+    "apply": "Next time a new tool or model trips you up, note what happened factually and retry without commentary on your ability."
+   },
+   {
+    "type": "idea",
+    "text": "Labeling results good or bad slows your progress.",
+    "meaning": "Judgment drags in emotion, and emotion pulls attention away from the task. Sterner suggests treating outcomes as information about where you are, not as verdicts on who you are.",
+    "apply": "Review one recent piece of work this week using only neutral notes: what worked, what didn't, what to change."
+   },
+   {
+    "type": "idea",
+    "text": "Do, Observe, Correct: a simple loop for any skill.",
+    "meaning": "Sterner's DOC method is to act, watch the result as a detached observer, and adjust. Removing judgment from the middle step turns mistakes into fast, useful feedback.",
+    "apply": "Apply DOC to one recurring task, like a pitch or a model build: do it, jot what you observed, change one thing next time."
+   },
+   {
+    "type": "idea",
+    "text": "Be the observer of your mind, not its prisoner.",
+    "meaning": "Much of our inner chatter runs on autopilot. Sterner encourages stepping back to watch thoughts as they arise, which gives you a choice about whether to follow them back into worry or return to the task.",
+    "apply": "When you notice you've drifted during focused work, silently label it 'thinking' and return to the page."
+   },
+   {
+    "type": "idea",
+    "text": "Keep it Simple, Small, Short and Slow.",
+    "meaning": "Sterner's four S's: simplify the task, break it into small pieces, work in short sessions, and go slowly. Each one lowers resistance and keeps your attention in the present instead of on the mountain ahead.",
+    "apply": "Break a daunting project into chunks you could finish in 20 minutes, and start with the smallest one today."
+   },
+   {
+    "type": "idea",
+    "text": "Slowing down is often the fastest way forward.",
+    "meaning": "Rushing breeds errors and anxiety because the mind is already at the finish line. Working deliberately keeps quality high and removes the stress of racing, which usually saves time overall.",
+    "apply": "On your next detailed task, like checking a model or a contract, deliberately slow your pace and see if rework drops."
+   },
+   {
+    "type": "idea",
+    "text": "Use a goal to set direction, then let it go.",
+    "meaning": "Goals are useful for choosing a heading, but staring at them while you work only measures the gap. Sterner suggests checking the goal occasionally to stay on course and otherwise keeping your eyes on the present step.",
+    "apply": "Write your quarterly goal down once, then plan this week's actions from it and stop re-reading it daily."
+   },
+   {
+    "type": "idea",
+    "text": "Perfection is a horizon that keeps moving.",
+    "meaning": "However skilled you become, a better version of the skill always appears ahead. Sterner argues that accepting this frees you to enjoy the practice now instead of waiting for an arrival that never comes.",
+    "apply": "List three things you can do now that you couldn't a year ago, and let that replace one 'not good enough yet' thought."
+   },
+   {
+    "type": "idea",
+    "text": "Patience grows when you stop wanting to be elsewhere.",
+    "meaning": "Impatience, in Sterner's view, comes from wishing you were further along than you are. When attention rests fully on what you are doing, the urge to rush fades and work becomes lighter, even effortless.",
+    "apply": "When you feel impatient on a task this week, name where you wish you were, then bring your focus back to the step at hand."
+   }
+  ]
  }
 ]
