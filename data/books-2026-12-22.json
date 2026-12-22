@@ -763,5 +763,90 @@
   "shelf": "pioneers",
   "source": "hourly",
   "title": "A Brief History of Time"
+ },
+ {
+  "id": "blink-2026122209",
+  "author": "Malcolm Gladwell",
+  "cards": [
+   {
+    "apply": "Next time a deal or hire feels off at first glance, write down that reaction before the analysis starts, then check it against what diligence finds.",
+    "meaning": "The Getty Museum spent months on scientific tests before buying a Greek statue, yet several art experts sensed within seconds that something was wrong. Gladwell opens with this to show that a quick gut reaction can hold real knowledge the slow analysis missed.",
+    "text": "The Getty kouros: experts felt 'fake' before they could explain why",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring judgment in your job, like reading a pitch or a balance sheet, and list the 2–3 cues you actually rely on in the first minute.",
+    "meaning": "Gladwell's core idea is 'thin-slicing', the mind's ability to find patterns from very narrow slices of experience. Done by trained people in a familiar domain, these snap reads can rival long deliberation.",
+    "text": "Thin-slicing: small samples of behaviour can reveal big patterns",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next tense meeting, watch for contempt (eye-rolling, sneering) rather than raised voices; it is the sign the relationship needs repair.",
+    "meaning": "Psychologist John Gottman studied couples talking in his lab and found a few signals, especially contempt, predict whether a marriage lasts. Experts who know which cues matter can ignore the rest and still judge well.",
+    "text": "Gottman can predict divorce from minutes of conversation",
+    "type": "idea"
+   },
+   {
+    "apply": "When a position or deal makes you uneasy and you can't say why, set aside 15 minutes to name what changed; the feeling is often data.",
+    "meaning": "In the Iowa gambling experiment, people's palms began sweating at the risky card decks well before they could say which decks were rigged. Our adaptive unconscious picks up danger early, but quietly.",
+    "text": "Your body learns the pattern before your mind does",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat colleagues' confident explanations of their instincts with care; ask what they saw, not just what they concluded.",
+    "meaning": "Gladwell calls the part of the mind behind fast decisions a locked door. People often invent plausible reasons for choices that were really driven by cues they never noticed.",
+    "text": "We can't always explain our snap judgments, and that's normal",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at the first thing you read each morning before big decisions and ask whether it is framing your mood or market view.",
+    "meaning": "Gladwell describes priming studies in which exposure to certain words or images changed how people later behaved, without them noticing. Some of these specific findings have since struggled to replicate, so treat the effect sizes with caution.",
+    "text": "Small cues can quietly steer behaviour",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next interview or management meeting, score the person's track record before you note their presence or polish.",
+    "meaning": "Harding became U.S. president partly because he looked and sounded presidential, and his time in office is widely judged a failure. Gladwell uses him to show how thin-slicing goes wrong when we latch onto surface traits.",
+    "text": "The Warren Harding error: looking the part isn't being the part",
+    "type": "idea"
+   },
+   {
+    "apply": "Review who you defaulted to for your last three stretch assignments, and deliberately widen the pool on the next one.",
+    "meaning": "The Implicit Association Test shows many people link groups with good or bad traits faster than they would admit, even against their stated values. Gladwell argues these first impressions can be changed by changing our experiences.",
+    "text": "Hidden associations shape choices we think are fair",
+    "type": "idea"
+   },
+   {
+    "apply": "Cut your next investment memo or report down to the 3–4 variables that actually drive the outcome, and say why the rest don't.",
+    "meaning": "At Cook County Hospital, a simple rule using a few key factors sorted chest-pain patients better than doctors weighing everything. Gladwell's point: extra data often adds confidence, not accuracy.",
+    "text": "Too much information can make decisions worse",
+    "type": "idea"
+   },
+   {
+    "apply": "Give your team the goal and the limits on one task this week, then let them decide the steps without checking in every hour.",
+    "meaning": "In the 2002 Millennium Challenge exercise, Van Riper's red team beat a far bigger force run on data-heavy systems. He gave clear intent and let commanders act fast, rather than demanding constant reports.",
+    "text": "Van Riper won a war game by letting people improvise",
+    "type": "idea"
+   },
+   {
+    "apply": "When a product or idea gets a cold first reaction, ask whether it is bad or just unfamiliar before you kill it.",
+    "meaning": "Gladwell argues the Pepsi Challenge sip tests and some market research misjudged what customers would enjoy over time. People's first reactions to something new aren't always what they'll end up loving.",
+    "text": "Asking people to explain what they like can mislead you",
+    "type": "idea"
+   },
+   {
+    "apply": "Strip names and schools from the next batch of CVs or proposals you review, and judge the work samples first.",
+    "meaning": "When orchestras put candidates behind a screen, hiring decisions focused on the sound alone, and many more women were hired. Removing the information that biases a snap judgment can protect it.",
+    "text": "Blind auditions changed who orchestras hired",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f3d",
+  "createdAt": 1797951194897,
+  "library": "psych",
+  "order": 754,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Blink"
  }
 ]
