@@ -338,5 +338,90 @@
     "apply": "Check one assumption you hold about who does a role in your field. Look at the actual data before you repeat the stereotype."
    }
   ]
+ },
+ {
+  "id": "irresistible-2026122204",
+  "title": "Irresistible",
+  "author": "Adam Alter",
+  "color": "#3d2457",
+  "library": "work",
+  "shelf": "focus",
+  "order": 749,
+  "source": "hourly",
+  "createdAt": 1797933183166,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Addiction isn't only about substances anymore",
+    "meaning": "Alter argues behavioral addictions to screens, games, email and feeds work much like drug habits: something feels good short term, harms you long term, and is hard to stop. The difference is that these products are engineered and always within reach.",
+    "apply": "Name the one app you open most without deciding to. Check its weekly screen-time number on Friday."
+   },
+   {
+    "type": "idea",
+    "text": "The people who build tech often limit it at home",
+    "meaning": "Alter opens with Steve Jobs telling a reporter in 2010 that his kids hadn't used the new iPad. Many tech designers ration screens for their own children because they know how the products are built to hold attention.",
+    "apply": "Ask yourself what rules you'd set for a child on your favourite app, then try them on yourself for three days."
+   },
+   {
+    "type": "idea",
+    "text": "Environment drives addiction more than character",
+    "meaning": "Most US soldiers who used heroin in Vietnam stopped once home, a finding Alter uses to show that context, cues and stress matter enormously. Addiction is less a fixed flaw of certain people than a response to circumstances anyone can fall into.",
+    "apply": "Change one cue this week: charge your phone outside the bedroom or log out of the app that eats your evenings."
+   },
+   {
+    "type": "idea",
+    "text": "Six ingredients make an experience hard to quit",
+    "meaning": "Alter lists compelling goals, irresistible positive feedback, a sense of progress, escalating difficulty, unresolved tension, and social connection. Products that combine several of them become far stickier than any one feature could.",
+    "apply": "Audit the tool that distracts you most and tick which of the six ingredients it uses on you."
+   },
+   {
+    "type": "idea",
+    "text": "Goals you never finish keep you hooked",
+    "meaning": "Step counters, streaks and inbox counts create targets that reset the moment you reach them. A goal that always moves keeps you chasing, so achievement brings a brief high and then a new gap.",
+    "apply": "Replace one open-ended metric with a finish line, such as 'clear inbox by 11, then close it'."
+   },
+   {
+    "type": "idea",
+    "text": "Unpredictable rewards are the strongest hook",
+    "meaning": "Likes, notifications and slot machines pay off irregularly, which makes us check far more than steady rewards would. Alter shows slot machines even disguise losses as wins with lights and sounds to keep the feedback flowing.",
+    "apply": "Turn off badges and banners for every app except calls and messages from key people."
+   },
+   {
+    "type": "idea",
+    "text": "Progress and escalation keep games just hard enough",
+    "meaning": "Games like Tetris and World of Warcraft start easy, show steady progress, and raise difficulty gradually. You are always slightly stretched but rarely defeated, which makes one more round feel reasonable.",
+    "apply": "Borrow the pattern for good: break a dreaded project into levels and track visible progress daily."
+   },
+   {
+    "type": "idea",
+    "text": "Cliffhangers exploit our need to finish what we start",
+    "meaning": "The Zeigarnik effect says unfinished tasks nag at us more than finished ones. TV series and autoplay end on open questions so the tension carries you into the next episode before you decide.",
+    "apply": "Stop work mid-task on something you want to resume, and end evening shows at the start of an episode."
+   },
+   {
+    "type": "idea",
+    "text": "Products remove the cues that tell us to stop",
+    "meaning": "Chapters, newspaper endings and the end of a TV episode once gave natural stopping points. Infinite feeds and autoplay erase those cues, so the default becomes continuing rather than choosing.",
+    "apply": "Add your own stopping cue: set a timer before opening any feed and close the app when it rings."
+   },
+   {
+    "type": "idea",
+    "text": "Social feedback turns usage into identity",
+    "meaning": "Likes, followers and multiplayer teams tie our sense of status and belonging to the product. Leaving then feels like losing standing with friends, not just quitting an app.",
+    "apply": "Notice whose approval you're seeking online and reach out to one of them directly by call instead."
+   },
+   {
+    "type": "idea",
+    "text": "Prevention and design beat willpower",
+    "meaning": "Alter favours early habits, especially in children, and shaping environments so temptation is out of sight. Relying on moment-to-moment self-control fails because the product's designers have more resources than your willpower.",
+    "apply": "Make your worst distraction three steps harder to reach: delete it from your phone and use it only on a laptop."
+   },
+   {
+    "type": "idea",
+    "text": "The same hooks can be used for good",
+    "meaning": "Alter argues the ingredients of addictive design can make healthy or hard things engaging, through gamified learning, fitness or work. The tools themselves are neutral; the question is whose goals they serve.",
+    "apply": "Gamify one dull recurring task with a visible score, a streak or a small reward with a colleague."
+   }
+  ]
  }
 ]
