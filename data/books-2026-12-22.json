@@ -1358,5 +1358,90 @@
   "shelf": "classics",
   "source": "hourly",
   "title": "Utilitarianism"
+ },
+ {
+  "id": "safe-haven-2026122216",
+  "title": "Safe Haven",
+  "author": "Mark Spitznagel",
+  "color": "#4a2618",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 761,
+  "source": "hourly",
+  "createdAt": 1797976397106,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Risk mitigation should make you richer, not just calmer",
+    "meaning": "Spitznagel argues the only legitimate goal of hedging is to raise a portfolio's long-run compound growth. If protection lowers your terminal wealth, it was a cost dressed up as safety.",
+    "apply": "List every hedge or 'safe' asset you hold and ask what it has done to total portfolio CAGR, not its own return."
+   },
+   {
+    "type": "idea",
+    "text": "Your wealth compounds, so averages lie",
+    "meaning": "Investors live through one sequence of returns that multiply together. The arithmetic average of outcomes overstates what you actually keep; the geometric average is what builds wealth.",
+    "apply": "Recompute one strategy's track record as a geometric (compound) return and compare it to the simple average you usually quote."
+   },
+   {
+    "type": "idea",
+    "text": "Volatility is a tax on compounding",
+    "meaning": "Big swings drag the compound return below the average return. A 50% loss needs a 100% gain to recover, so steep drawdowns quietly erase years of growth.",
+    "apply": "For your largest position, calculate the gain needed to recover from a 30% and a 50% drop."
+   },
+   {
+    "type": "idea",
+    "text": "Play the game as if you'll repeat it forever",
+    "meaning": "Spitznagel borrows Nietzsche's demon of eternal return: imagine living the same bet over and over. Choices that look fine on average can still ruin you along the single path you actually travel.",
+    "apply": "Before a big bet this week, ask whether you'd happily make it every year for 20 years in a row."
+   },
+   {
+    "type": "idea",
+    "text": "You live one path, not the average of many",
+    "meaning": "A crowd of investors may earn the average, but each person experiences one sequence. One wipeout ends your game, so avoiding ruin outranks maximizing expected value.",
+    "apply": "Identify one scenario that would force you out of a position or plan, and size it so you'd survive it."
+   },
+   {
+    "type": "idea",
+    "text": "Judge a safe haven by its portfolio effect",
+    "meaning": "A protective asset can lose money most years and still be superb if its crash payoff lifts the whole portfolio's growth. Evaluating it alone misses the point.",
+    "apply": "When reviewing an asset, model it inside the full portfolio rather than reading its standalone return."
+   },
+   {
+    "type": "idea",
+    "text": "Three kinds of safe haven: store of value, alpha, insurance",
+    "meaning": "Store-of-value havens like cash barely lose but barely help. Alpha havens earn on their own. Insurance havens pay off explosively in crashes. Each trades cost against crash protection differently.",
+    "apply": "Label each defensive holding you own as store of value, alpha or insurance, and note what each costs you."
+   },
+   {
+    "type": "idea",
+    "text": "Insurance needs a big payoff in a small allocation",
+    "meaning": "A good insurance haven pays off so much in a crash that only a tiny slice of capital is needed. That frees the rest of the portfolio to stay invested in risk assets.",
+    "apply": "Check whether a hedge you rely on is large enough in a crash to matter, given how little you hold of it."
+   },
+   {
+    "type": "idea",
+    "text": "Diversification can be costly risk mitigation",
+    "meaning": "Spreading money into lower-returning assets dampens swings but often drags long-run growth. Spitznagel argues much conventional diversification reduces volatility while also reducing wealth.",
+    "apply": "Look at your lowest-return 'diversifier' and test whether removing it would have raised or lowered portfolio CAGR."
+   },
+   {
+    "type": "idea",
+    "text": "Gold and Treasuries are not reliable crash hedges",
+    "meaning": "Testing history, Spitznagel finds popular havens like gold and bonds protect inconsistently. They sometimes help in crashes and sometimes don't, so they cost-effectively mitigate risk less than assumed.",
+    "apply": "Pull how your bond or gold holdings actually behaved in 2008, 2020 and 2022 before trusting them as protection."
+   },
+   {
+    "type": "idea",
+    "text": "Forecasting crashes is not the point",
+    "meaning": "Safe haven investing doesn't need to predict when markets fall. A cost-effective haven is held all the time, so it works without timing skill or confident macro calls.",
+    "apply": "Replace one 'I'll hedge when trouble looks near' plan with a standing rule that doesn't depend on a forecast."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting losses beats chasing returns",
+    "meaning": "Because compounding punishes drawdowns so heavily, trimming the left tail often does more for terminal wealth than reaching for higher returns. Protection, done well, is offense.",
+    "apply": "In your next investment memo, add a section on the worst-case drawdown and how the position would be protected."
+   }
+  ]
  }
 ]
