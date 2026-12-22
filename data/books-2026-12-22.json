@@ -508,5 +508,90 @@
     "apply": "Separate one recent decision's quality from its outcome. Judge yourself on the process, not the result."
    }
   ]
+ },
+ {
+  "id": "the-clouds-2026122206",
+  "title": "The Clouds",
+  "author": "Aristophanes",
+  "color": "#5a1f2b",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 751,
+  "source": "hourly",
+  "createdAt": 1797940694445,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A father drowning in debt looks for a clever escape.",
+    "meaning": "The play opens at night with old Strepsiades unable to sleep, counting what he owes because his son Pheidippides spends on racehorses. His fix is not to cut spending but to find a trick that makes the debts go away.",
+    "apply": "List one problem you hope a clever trick will solve. Write the plain fix you are avoiding next to it."
+   },
+   {
+    "type": "idea",
+    "text": "He wants to learn to win arguments, not to be right.",
+    "meaning": "Strepsiades enrols at Socrates' 'Thinkery' because he hears they teach an argument that can win any case, just or unjust. Aristophanes is mocking a market for persuasion cut loose from truth.",
+    "apply": "Before your next pitch or memo, write one sentence on why your claim is true, not just why it will persuade."
+   },
+   {
+    "type": "idea",
+    "text": "Aristophanes' Socrates studies fleas and gnats.",
+    "meaning": "A student proudly reports the school's research: how far a flea jumps in its own feet, and whether a gnat hums from its mouth or its rear. The joke is learning that is precise, ingenious and useless.",
+    "apply": "Look at one metric your team tracks closely. Ask whether any decision has ever changed because of it."
+   },
+   {
+    "type": "idea",
+    "text": "Socrates hangs in a basket to think about the sky.",
+    "meaning": "Socrates first appears lifted above the stage, saying he must suspend his mind to study things on high. Comedy turns the thinker's detachment into a picture of a man literally out of touch with the ground.",
+    "apply": "Spend an hour this week with a customer or the front line before your next big analysis."
+   },
+   {
+    "type": "idea",
+    "text": "The Clouds are the new gods of airy talkers.",
+    "meaning": "Socrates calls on the Clouds, who form the chorus and patron goddesses of idle intellectuals and speechmakers. They take whatever shape they see, a sly image of rhetoric that mirrors its audience.",
+    "apply": "In your next meeting, notice when someone is shaping a view to match the room. Ask what they would say alone."
+   },
+   {
+    "type": "idea",
+    "text": "Zeus is dethroned and Vortex rules instead.",
+    "meaning": "Socrates tells Strepsiades that rain and thunder come from clouds, not Zeus, and that a cosmic whirl drives them. Aristophanes links new science to loss of faith, a charge that would follow the real Socrates.",
+    "apply": "When a new idea upends an old belief at work, name what the old belief was protecting before you discard it."
+   },
+   {
+    "type": "idea",
+    "text": "Strepsiades is too old and forgetful to learn.",
+    "meaning": "On a bug-infested bed, Strepsiades fails his lessons, forgetting everything and twisting each concept toward dodging creditors. He wants the payoff of education without doing any of the work.",
+    "apply": "Choose one skill you want and block two practice sessions in your calendar this week instead of buying another course."
+   },
+   {
+    "type": "idea",
+    "text": "Two Arguments fight over how to raise the young.",
+    "meaning": "The Stronger (or Just) Argument praises old discipline, modesty and hard training; the Weaker (or Unjust) Argument mocks it all and promises pleasure plus the wit to escape blame. The debate is the play's centre.",
+    "apply": "Write down the two values pulling at a decision you face. State each one at its strongest before choosing."
+   },
+   {
+    "type": "idea",
+    "text": "Clever talk wins by redefining shame.",
+    "meaning": "The Weaker Argument wins by getting his rival to admit that the audience and the leaders are all 'wide-arsed' rogues, so vice is normal. Change what counts as shameful, and any conduct can be defended.",
+    "apply": "When a deal or shortcut is justified with 'everyone does it', treat that as a red flag and check the rule itself."
+   },
+   {
+    "type": "idea",
+    "text": "The trick works, and then turns on its buyer.",
+    "meaning": "Pheidippides comes back from the Thinkery able to talk away debts, and then beats his father, proving with the same logic that it is just. The skill Strepsiades paid for is now aimed at him.",
+    "apply": "Before you teach your team a workaround, ask how it would look if someone used it against you or your client."
+   },
+   {
+    "type": "idea",
+    "text": "A ruined father burns the Thinkery down.",
+    "meaning": "Strepsiades, regretting what he chose, sets fire to Socrates' school as the play ends. The violent finish is comic, but it shows how quickly public resentment can turn on intellectuals.",
+    "apply": "If you cut a corner that is backfiring, own it today and fix the cause instead of blaming whoever showed you how."
+   },
+   {
+    "type": "idea",
+    "text": "This comedy helped shape Socrates' trial.",
+    "meaning": "First staged in 423 BC, where it came third, the play was revised later. In Plato's Apology, Socrates cites a comedy showing him swinging in the air as feeding the old prejudice that led to his trial in 399 BC.",
+    "apply": "Ask how a joke or rumour about your firm might sound to an outsider. Correct one misleading impression this week."
+   }
+  ]
  }
 ]
