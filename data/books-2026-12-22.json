@@ -168,5 +168,90 @@
     "apply": "When a single vivid example drives a decision, separate the raw data from how it has been framed and presented."
    }
   ]
+ },
+ {
+  "title": "The Hands-Off Investor",
+  "author": "Brian Burke",
+  "color": "#1f3d2b",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 747,
+  "source": "hourly",
+  "createdAt": 1797925983683,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Passive investing is not the same as no-work investing",
+    "meaning": "Burke's premise is that syndications let you own large apartment or commercial deals without managing tenants. But the work shifts from running the property to choosing the right people and deal. Your homework happens up front, before you wire money.",
+    "apply": "List the hours you'd spend vetting one deal versus owning a rental. Budget that diligence time before your next passive commitment."
+   },
+   {
+    "type": "idea",
+    "text": "Bet on the sponsor first, the deal second",
+    "meaning": "A good property run by a weak operator can still lose money, while a skilled sponsor can rescue a mediocre deal. Burke tells investors to study the sponsor's experience, track record through downturns, and how they behaved when things went wrong.",
+    "apply": "Ask one sponsor or fund manager this week: show me a deal that went badly and what you did about it."
+   },
+   {
+    "type": "idea",
+    "text": "Ask for full-cycle results, not projections",
+    "meaning": "Projected returns are marketing; realized returns from deals bought, run and sold are evidence. Burke stresses checking how many deals a sponsor has actually exited and how results compared with what they promised investors.",
+    "apply": "For one manager you follow, compare their pitched IRR on past deals with the realized IRR. Note the gap."
+   },
+   {
+    "type": "idea",
+    "text": "Understand the waterfall before the headline return",
+    "meaning": "Syndications split cash through a preferred return, then a split or 'promote' to the sponsor. The same property can pay investors very differently depending on these terms, so the structure matters as much as the asset.",
+    "apply": "Model one deal's waterfall in a spreadsheet: pref, split and promote. See how much of the upside you actually keep."
+   },
+   {
+    "type": "idea",
+    "text": "Fees are fine; misaligned fees are not",
+    "meaning": "Sponsors earn acquisition, asset management and other fees, which Burke sees as normal pay for real work. The warning sign is a sponsor who profits mainly from fees whether or not investors make money.",
+    "apply": "Total every fee in one offering as a share of equity raised. Ask whether the sponsor still wins if the deal loses."
+   },
+   {
+    "type": "idea",
+    "text": "The exit cap rate quietly drives the projection",
+    "meaning": "Many pitches assume the property sells at a cap rate equal to or lower than today's. Burke urges investors to check that assumption, because a small rise in the exit cap rate can wipe out much of the projected profit.",
+    "apply": "Rerun one deal model with the exit cap rate 50-100 basis points higher. Check whether the investment still works."
+   },
+   {
+    "type": "idea",
+    "text": "Rent growth assumptions should match the market",
+    "meaning": "Aggressive rent growth makes almost any deal look good on paper. Burke advises comparing the sponsor's assumed rents with what similar nearby properties actually achieve, and being wary of value-add stories without evidence.",
+    "apply": "Pull three comparable rents for a property you're analysing. Compare them with the pro forma's year-one and year-three rents."
+   },
+   {
+    "type": "idea",
+    "text": "Debt is where most deals die",
+    "meaning": "Burke highlights loan terms as a core risk: short maturities, floating rates and high leverage can force a sale at the worst time. Conservative debt gives a sponsor room to wait out a bad market.",
+    "apply": "Check one deal's loan maturity, rate type and rate cap. Ask what happens if rates rise 2 points at refinancing."
+   },
+   {
+    "type": "idea",
+    "text": "Stress-test for the downside, not just the base case",
+    "meaning": "A sound underwriting holds up if occupancy dips or costs rise. Burke encourages investors to ask how the deal performs in a downturn and how much cushion exists before distributions stop or capital is at risk.",
+    "apply": "Ask for a downside scenario on your next deal: lower occupancy, higher expenses. Find the break-even occupancy."
+   },
+   {
+    "type": "idea",
+    "text": "Read the offering documents, even the boring parts",
+    "meaning": "The private placement memorandum and operating agreement define your rights, the sponsor's powers, capital calls and how conflicts are handled. Burke says skipping them means investing on a slide deck instead of the legal reality.",
+    "apply": "Pick one section of an offering memo, such as capital calls or removal of the manager, and summarise it in three lines."
+   },
+   {
+    "type": "idea",
+    "text": "Match the deal to your liquidity and goals",
+    "meaning": "Syndication money is usually locked up for years with no easy exit. Burke reminds investors to commit only capital they won't need, and to choose deals whose hold period and cash flow fit their own plans.",
+    "apply": "Map your next five years of cash needs. Set a ceiling for illiquid investments before you look at any deal."
+   },
+   {
+    "type": "idea",
+    "text": "Diversify across sponsors, markets and timing",
+    "meaning": "Even good sponsors have bad deals. Spreading capital across several operators, property types and vintage years lowers the chance that one mistake or one market sets back your whole portfolio.",
+    "apply": "List your real estate exposure by sponsor, city and year. Flag any single name or market above a set share."
+   }
+  ],
+  "id": "the-hands-off-investor-2026122202"
  }
 ]
