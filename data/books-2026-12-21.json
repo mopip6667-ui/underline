@@ -1783,5 +1783,90 @@
     "apply": "List one trend your firm or sector dismisses as too small. Spend 30 minutes researching who is quietly winning there."
    }
   ]
+ },
+ {
+  "id": "the-face-of-battle-2026122121",
+  "title": "The Face of Battle",
+  "author": "John Keegan",
+  "color": "#5a3010",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 742,
+  "source": "hourly",
+  "createdAt": 1797907974442,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Military history usually forgets the soldier in the battle.",
+    "meaning": "Keegan argues the classic 'battle piece' tells a tidy story of generals, arrows and decisive moves. It skips what fighting was actually like for the men in the ranks, which is the question his book sets out to answer.",
+    "apply": "In your next post-mortem, ask what the front-line people experienced, not just what the plan said."
+   },
+   {
+    "type": "idea",
+    "text": "A historian who never fought should admit what he can't know.",
+    "meaning": "Keegan opens by confessing he taught officers at Sandhurst without ever being in a battle. That honesty shapes his method: careful reconstruction from evidence rather than heroic storytelling.",
+    "apply": "Before giving advice this week, state plainly where your knowledge stops and where you're inferring."
+   },
+   {
+    "type": "idea",
+    "text": "Pick three battles across five centuries to see what changes.",
+    "meaning": "He studies Agincourt (1415), Waterloo (1815) and the first day of the Somme (1916). Comparing them shows which parts of combat are timeless, like fear and cohesion, and which shift with weapons and scale.",
+    "apply": "Compare three past projects side by side to separate recurring problems from one-off ones."
+   },
+   {
+    "type": "idea",
+    "text": "At Agincourt, mud and crowding beat the French more than courage.",
+    "meaning": "French men-at-arms advanced across a narrow, rain-soaked field. Pressed together and slowed by mud, many could barely fight, and the dead and fallen piled up at the front of the press.",
+    "apply": "Look for the 'narrow field' in your plan: a bottleneck where more resources only make congestion worse."
+   },
+   {
+    "type": "idea",
+    "text": "Henry's order to kill prisoners shows battle's grim logic under fear.",
+    "meaning": "Fearing a renewed French attack while his men guarded many captives, Henry V ordered prisoners killed. Keegan uses the episode to show how panic and uncertainty drive decisions that look monstrous in hindsight.",
+    "apply": "When a decision feels urgent, write down the threat you fear and check whether it's real before acting."
+   },
+   {
+    "type": "idea",
+    "text": "Horses will not charge into a steady wall of bayonets.",
+    "meaning": "At Waterloo, French cavalry repeatedly swirled around British infantry squares but rarely broke them. Keegan explains that horses refuse to collide with a solid, unflinching obstacle, so a square held as long as nerve held.",
+    "apply": "Under pressure from a pushy counterpart, hold a calm, consistent position; steadiness often stops the charge."
+   },
+   {
+    "type": "idea",
+    "text": "Much of battle was enduring fire, not fighting back.",
+    "meaning": "Waterloo infantry spent hours standing under artillery fire with little to do but wait. Keegan shows that passive endurance, not heroic action, made up much of the soldier's experience and tested morale hardest.",
+    "apply": "Plan for the waiting periods in a long deal or project; set check-ins that keep the team steady through them."
+   },
+   {
+    "type": "idea",
+    "text": "Men stand and fight mainly for the comrades beside them.",
+    "meaning": "Across all three battles, Keegan finds small-group loyalty, leadership, discipline and sometimes drink kept men in line. Abstract causes mattered far less than not letting down those next to them.",
+    "apply": "Strengthen the small team: give each person a clear partner they're accountable to this week."
+   },
+   {
+    "type": "idea",
+    "text": "The Somme's first day was Britain's bloodiest single day of war.",
+    "meaning": "On 1 July 1916 the British Army suffered about 57,000 casualties, nearly 20,000 of them killed. Keegan uses it to show how industrial weapons overwhelmed men advancing in the open.",
+    "apply": "Stress-test your biggest assumption before committing everything to it in one go."
+   },
+   {
+    "type": "idea",
+    "text": "Once the attack began, commanders lost all control.",
+    "meaning": "With no radios, Somme generals could not learn what was happening or change the plan. Units followed rigid timetables even when the barrage had failed to cut the wire or silence the machine guns.",
+    "apply": "Build a fast feedback channel into any plan so you can change course once reality differs from the forecast."
+   },
+   {
+    "type": "idea",
+    "text": "The Pals battalions turned local friendship into local tragedy.",
+    "meaning": "Many British units were raised from the same towns and workplaces. Their cohesion was a strength, but when they were cut down together, whole communities lost their young men in a morning.",
+    "apply": "Avoid concentrating key knowledge in one tight group; cross-train so a single setback doesn't wipe it out."
+   },
+   {
+    "type": "idea",
+    "text": "Modern battle may be growing too impersonal for humans to bear.",
+    "meaning": "In his closing chapter, Keegan argues that rising firepower and distance have made battle ever more isolating and destructive. He asks whether people can still endure it, a question that still hangs over modern war.",
+    "apply": "Notice where remote work has removed personal contact; restore one face-to-face check-in with your team."
+   }
+  ]
  }
 ]
