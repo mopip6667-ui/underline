@@ -253,5 +253,90 @@
   "source": "hourly",
   "title": "The Annals",
   "id": "the-annals-2026122302"
+ },
+ {
+  "id": "the-thinking-machine-2026122303",
+  "title": "The Thinking Machine",
+  "author": "Stephen Witt",
+  "color": "#1a3a1f",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 772,
+  "source": "hourly",
+  "createdAt": 1798015964689,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A dishwasher's work ethic built a trillion-dollar company",
+    "meaning": "Witt traces Jensen Huang's drive to his youth: a Taiwanese-born immigrant boy sent to a rough Kentucky boarding school, then a teenager busing tables at Denny's. Huang credits that work with teaching him to take pride in any job and to stay calm under pressure.",
+    "apply": "Pick the least glamorous task on your list this week and do it to a standard you'd be proud to show your boss."
+   },
+   {
+    "type": "idea",
+    "text": "Nvidia began as a bet on 3D graphics for games",
+    "meaning": "Huang, Chris Malachowsky and Curtis Priem founded Nvidia in 1993, sketching the plan in a Denny's booth. Their wager was that PC gaming would demand specialised chips for rendering 3D worlds, a niche many investors doubted.",
+    "apply": "When screening a company, write one sentence on the niche it bet on early and whether that niche became a mass market."
+   },
+   {
+    "type": "idea",
+    "text": "The first product nearly killed the company",
+    "meaning": "Nvidia's debut chip, the NV1, backed a rendering approach the industry didn't adopt, and sales disappointed. Huang had to cut staff and stake what remained on a new design, a near-death experience that shaped his permanent sense of urgency.",
+    "apply": "List one assumption your current project depends on that the market could reject. Decide now what you'd do if it did."
+   },
+   {
+    "type": "idea",
+    "text": "Thirty days from going out of business",
+    "meaning": "Huang adopted the line that Nvidia was always about 30 days from bankruptcy. Witt shows it wasn't just a slogan: the company was genuinely close to failing in the 1990s, and the fear became a management tool to fight complacency.",
+    "apply": "Ask your team: if we had 30 days of runway, what would we stop doing tomorrow? Then stop one of those things."
+   },
+   {
+    "type": "idea",
+    "text": "Ship fast by simulating chips before building them",
+    "meaning": "To survive, Nvidia bought an expensive emulator so it could test the RIVA 128 design in software rather than wait for slow silicon revisions. Getting a working chip to market quickly saved the company.",
+    "apply": "Find one slow feedback loop in your work and spend money or time this week to shorten it."
+   },
+   {
+    "type": "idea",
+    "text": "Parallel processing was the hidden superpower",
+    "meaning": "Graphics chips perform thousands of simple calculations at once, unlike CPUs that run fewer complex ones in sequence. Witt explains how this parallel design, built for pixels, later proved ideal for scientific computing and neural networks.",
+    "apply": "When evaluating a tech company, ask what its core capability could do outside its current market, not just inside it."
+   },
+   {
+    "type": "idea",
+    "text": "CUDA was a decade-long bet Wall Street hated",
+    "meaning": "Starting around 2006, Nvidia spent heavily on CUDA, software letting researchers program GPUs for general computing. For years it weighed on margins and investors questioned it, but it built the developer ecosystem that later locked in Nvidia's lead.",
+    "apply": "In your models, flag one cost line that looks wasteful today but could be building a moat. Test it against customer lock-in."
+   },
+   {
+    "type": "idea",
+    "text": "AlexNet proved GPUs could power deep learning",
+    "meaning": "In 2012, Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton trained the AlexNet image-recognition network on two Nvidia gaming cards and won the ImageNet contest by a wide margin. It showed neural networks scale with compute.",
+    "apply": "Note one cheap experiment that could prove or kill an idea you've been debating, and run it before the next meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Huang pivoted the whole company toward AI",
+    "meaning": "Seeing what researchers were doing with GPUs, Huang redirected Nvidia toward AI years before the market rewarded it. Witt frames this as an unusual willingness to bet the company again on a hunch backed by early evidence.",
+    "apply": "Track one weak signal in your sector every week. Write down what you'd do if it became the dominant trend."
+   },
+   {
+    "type": "idea",
+    "text": "A flat organisation with dozens of direct reports",
+    "meaning": "Huang has kept around 60 people reporting to him and avoids routine one-on-ones, preferring to share information with everyone at once. Witt argues the structure keeps decisions fast and stops information getting filtered.",
+    "apply": "Share an update you'd normally give one-to-one with the whole team instead, so everyone works from the same facts."
+   },
+   {
+    "type": "idea",
+    "text": "Work at the speed of light",
+    "meaning": "Huang pushes teams to ask how fast a task could be done if only physics limited it, then work backward. The ideal becomes the benchmark, rather than last year's schedule or a competitor's pace.",
+    "apply": "Take one recurring process, estimate its theoretical minimum time, and identify the biggest gap between that and today."
+   },
+   {
+    "type": "idea",
+    "text": "Visionary and demanding are the same trait",
+    "meaning": "Witt doesn't sand down Huang's temper: he criticises people in public and sets punishing standards. The book presents his intensity as inseparable from Nvidia's success, while leaving readers to weigh its human cost.",
+    "apply": "When you admire a leader, list one trait you'd copy and one you wouldn't. Be honest about which you tend to imitate."
+   }
+  ]
  }
 ]
