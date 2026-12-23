@@ -19,8 +19,8 @@
        "t": "The Money Game"
       },
       {
-       "t": "What Works on Wall Street",
-       "a": "James O'Shaughnessy"
+       "t": "Quality Investing",
+       "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Breakneck",
-       "a": "Dan Wang"
+       "a": "Dan Wang",
+       "t": "Breakneck"
       }
      ]
     },
@@ -47,16 +47,16 @@
      "name": "Industrials",
      "suggest": [
       {
-       "a": "Richard Preston",
-       "t": "American Steel"
-      },
-      {
        "a": "Robert Hessen",
        "t": "Steel Titan"
       },
       {
-       "t": "Concrete Planet",
-       "a": "Robert Courland"
+       "a": "Robert Courland",
+       "t": "Concrete Planet"
+      },
+      {
+       "t": "The Great Bridge",
+       "a": "David McCullough"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Hot Commodities",
-       "a": "Jim Rogers"
+       "t": "Seven Elements That Changed the World",
+       "a": "John Browne"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "The Bank That Lived a Little"
       },
       {
-       "t": "The Chastening",
-       "a": "Paul Blustein"
+       "t": "The Warburgs",
+       "a": "Ron Chernow"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "Positioning",
-       "a": "Al Ries & Jack Trout"
+       "t": "Ogilvy on Advertising",
+       "a": "David Ogilvy"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Doctored"
       },
       {
-       "t": "The Patient Will See You Now",
-       "a": "Eric Topol"
+       "a": "Eric Topol",
+       "t": "The Patient Will See You Now"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Money: The True Story of a Made-Up Thing",
-       "a": "Jacob Goldstein"
+       "t": "Exorbitant Privilege",
+       "a": "Barry Eichengreen"
       }
      ]
     }
@@ -207,8 +207,8 @@
        "t": "The Discoverers"
       },
       {
-       "t": "A Brief History of Time",
-       "a": "Stephen Hawking"
+       "t": "Subtle Is the Lord",
+       "a": "Abraham Pais"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Life's Edge"
       },
       {
-       "t": "The Hidden Life of Trees",
-       "a": "Peter Wohlleben"
+       "t": "Lab Girl",
+       "a": "Hope Jahren"
       }
      ]
     }
@@ -269,8 +269,8 @@
        "t": "Hadrian"
       },
       {
-       "a": "Mary Beard",
-       "t": "Pompeii"
+       "t": "Rome: An Empire's Story",
+       "a": "Greg Woolf"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Great Caliphs",
-       "a": "Amira K. Bennison"
+       "t": "The Life and Legend of the Sultan Saladin",
+       "a": "Jonathan Phillips"
       }
      ]
     },
@@ -305,8 +305,9 @@
        "t": "Masters of Command"
       },
       {
-       "t": "Defeat into Victory",
-       "a": "William Slim"
+       "t": "On War",
+       "a": "Carl von Clausewitz",
+       "free": true
       }
      ]
     },
@@ -319,12 +320,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Neil Price",
-       "t": "Children of Ash and Elm"
-      },
-      {
        "a": "Geoffroi de Charny",
        "t": "The Book of Chivalry"
+      },
+      {
+       "t": "The Spartan Regime",
+       "a": "Paul A. Rahe"
       }
      ]
     }
@@ -350,8 +351,8 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "The Clouds",
-       "a": "Aristophanes",
+       "t": "Metaphysics",
+       "a": "Aristotle",
        "free": true
       }
      ]
@@ -369,8 +370,8 @@
        "t": "Stoicism and Emotion"
       },
       {
-       "t": "Lectures and Sayings",
-       "a": "Musonius Rufus"
+       "a": "Musonius Rufus",
+       "t": "Lectures and Sayings"
       }
      ]
     },
@@ -389,8 +390,8 @@
        "t": "The Problems of Philosophy"
       },
       {
-       "t": "Utilitarianism",
-       "a": "John Stuart Mill",
+       "t": "Discourse on Method",
+       "a": "René Descartes",
        "free": true
       }
      ]
@@ -416,8 +417,8 @@
        "t": "Subliminal"
       },
       {
-       "t": "Blink",
-       "a": "Malcolm Gladwell"
+       "t": "Pre-Suasion",
+       "a": "Robert Cialdini"
       }
      ]
     },
@@ -430,12 +431,12 @@
        "t": "Risk Intelligence"
       },
       {
-       "a": "Mark Spitznagel",
-       "t": "Safe Haven"
+       "a": "Agustin Lebron",
+       "t": "The Laws of Trading"
       },
       {
-       "t": "The Laws of Trading",
-       "a": "Agustin Lebron"
+       "t": "Expected Returns",
+       "a": "Antti Ilmanen"
       }
      ]
     },
@@ -452,8 +453,8 @@
        "t": "Being Logical"
       },
       {
-       "t": "How to Read a Book",
-       "a": "Mortimer J. Adler"
+       "t": "Lateral Thinking",
+       "a": "Edward de Bono"
       }
      ]
     }
@@ -478,8 +479,8 @@
        "t": "Hidden Champions of the Twenty-First Century"
       },
       {
-       "t": "Business Adventures",
-       "a": "John Brooks"
+       "t": "Seven Strategy Questions",
+       "a": "Robert Simons"
       }
      ]
     },
@@ -496,8 +497,8 @@
        "t": "An Elegant Puzzle"
       },
       {
-       "t": "The Coaching Habit",
-       "a": "Michael Bungay Stanier"
+       "t": "Team of Teams",
+       "a": "Stanley McChrystal"
       }
      ]
     }
@@ -518,12 +519,12 @@
        "t": "The Art of Impossible"
       },
       {
-       "a": "Thomas M. Sterner",
-       "t": "The Practicing Mind"
+       "a": "Jeff Haden",
+       "t": "The Motivation Myth"
       },
       {
-       "t": "The Motivation Myth",
-       "a": "Jeff Haden"
+       "t": "The War of Art",
+       "a": "Steven Pressfield"
       }
      ]
     },
@@ -532,16 +533,16 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "a": "Adam Alter",
-       "t": "Irresistible"
-      },
-      {
        "a": "Devora Zack",
        "t": "Single Tasking"
       },
       {
-       "t": "The Myth of Multitasking",
-       "a": "Dave Crenshaw"
+       "a": "Dave Crenshaw",
+       "t": "The Myth of Multitasking"
+      },
+      {
+       "t": "Solitude",
+       "a": "Anthony Storr"
       }
      ]
     }
