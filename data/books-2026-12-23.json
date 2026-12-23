@@ -338,5 +338,90 @@
     "apply": "When you admire a leader, list one trait you'd copy and one you wouldn't. Be honest about which you tend to imitate."
    }
   ]
+ },
+ {
+  "id": "the-patient-will-see-you-now-2026122304",
+  "title": "The Patient Will See You Now",
+  "author": "Eric Topol",
+  "color": "#0f3d3a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 773,
+  "source": "hourly",
+  "createdAt": 1798019576989,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Medicine is reaching its Gutenberg moment.",
+    "meaning": "Topol compares the smartphone to the printing press. Print took knowledge out of the hands of a narrow elite; mobile technology can do the same for medical information that doctors and hospitals have long controlled.",
+    "apply": "List one area of your work where an insider monopoly on information is breaking down, and note who gains if it does."
+   },
+   {
+    "type": "idea",
+    "text": "\"Doctor knows best\" is giving way to patient partnership.",
+    "meaning": "He argues medicine has been deeply paternalistic, keeping patients out of decisions and their own records. Cheap data and tools let people take part as informed partners rather than passive recipients.",
+    "apply": "Before your next appointment, write three questions and ask to see the underlying results, not just the summary."
+   },
+   {
+    "type": "idea",
+    "text": "You should own your medical data.",
+    "meaning": "Topol argues patients deserve full, easy access to their records, labs and scans. Data locked in hospital systems slows care, blocks second opinions and keeps people dependent on gatekeepers.",
+    "apply": "Request a copy of your latest lab results through your provider's portal and store them somewhere you control."
+   },
+   {
+    "type": "idea",
+    "text": "The smartphone becomes the hub of your health.",
+    "meaning": "Sensors and phone attachments can track heart rhythm, blood pressure, glucose and sleep. Topol sees the phone turning into a personal monitoring station that sends data to the patient first.",
+    "apply": "If you cover medtech, map which device makers are building for the phone as a platform and which still sell standalone hardware."
+   },
+   {
+    "type": "idea",
+    "text": "Build a high-resolution map of each person.",
+    "meaning": "He describes layering genome, sensor readings, imaging and environment, like a geographic information system for one human. The goal is to see each patient individually rather than as an average.",
+    "apply": "For one key client or company you follow, combine every data source you have into a single page and look for patterns."
+   },
+   {
+    "type": "idea",
+    "text": "Population averages fail the individual.",
+    "meaning": "Much care rests on trials that report average effects, so many people get treatments that do little for them. Topol pushes for medicine tuned to the individual's biology, including genomics.",
+    "apply": "Pick one rule of thumb you apply to every case at work and check where it fits poorly for a specific client."
+   },
+   {
+    "type": "idea",
+    "text": "Lab tests should be cheap, fast and patient-initiated.",
+    "meaning": "He argues testing could move from slow, costly labs to small samples, phones and direct-to-consumer services. Such claims deserve scrutiny, since some lab startups of that era failed to deliver.",
+    "apply": "When a company claims a cheaper diagnostic, ask for peer-reviewed validation before crediting it in a model or memo."
+   },
+   {
+    "type": "idea",
+    "text": "Hidden prices keep healthcare costly.",
+    "meaning": "Topol criticizes how US patients rarely see prices before care and get confusing bills afterwards. Without transparency, there is little competition on cost or quality.",
+    "apply": "Next time you face a medical or service bill, ask for the itemized price up front and compare it with one alternative."
+   },
+   {
+    "type": "idea",
+    "text": "Many office visits can become virtual.",
+    "meaning": "Video consults, remote monitoring and digital messaging can handle much routine care. Topol sees this saving time and money while letting doctors reach patients wherever they are.",
+    "apply": "Identify one recurring in-person meeting this week that would work as well as a short video call, and switch it."
+   },
+   {
+    "type": "idea",
+    "text": "Hospitals may shrink to intensive care.",
+    "meaning": "If patients can be monitored safely at home with sensors, Topol argues, most hospital rooms become unnecessary. He expects hospitals to focus on surgery and critical care.",
+    "apply": "If you analyze healthcare real estate, stress-test hospital assets against a shift of routine stays to home monitoring."
+   },
+   {
+    "type": "idea",
+    "text": "Privacy and security are the real risks.",
+    "meaning": "Topol acknowledges that more digital health data means more exposure to hacking, misuse and discrimination. Democratized medicine only works if people trust how their data is protected.",
+    "apply": "Review which apps hold your health data this week and delete or restrict any you no longer use."
+   },
+   {
+    "type": "idea",
+    "text": "Doctors become guides, not gatekeepers.",
+    "meaning": "As machines handle data collection and analysis, Topol argues physicians can focus on judgment, explanation and human connection. Their value shifts from controlling information to interpreting it.",
+    "apply": "Spend less time this week relaying information others can look up and more on judgment calls only you can make."
+   }
+  ]
  }
 ]
