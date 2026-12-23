@@ -1698,5 +1698,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "Money: The True Story of a Made-Up Thing"
+ },
+ {
+  "id": "what-works-on-wall-street-2026122220",
+  "title": "What Works on Wall Street",
+  "author": "James P. O'Shaughnessy",
+  "color": "#5a2a3a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 765,
+  "source": "hourly",
+  "createdAt": 1797990785786,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Simple rules beat expert judgment, again and again",
+    "meaning": "O'Shaughnessy leans on decades of research showing that consistent models outpredict human experts, who get swayed by stories, mood and recent news. Markets are no exception: a disciplined rule applied every time tends to beat clever case-by-case picking.",
+    "apply": "Write down the three criteria you actually use to pick an investment, then check your last ten decisions against them."
+   },
+   {
+    "type": "idea",
+    "text": "Test a strategy on decades of data, not a few years",
+    "meaning": "The book backtests dozens of factors over long histories of US stocks. Short track records are mostly noise; only long periods across many market regimes reveal whether a factor genuinely works or just got lucky.",
+    "apply": "Before adopting any screen or idea, ask how it did across at least one full cycle including a crash."
+   },
+   {
+    "type": "idea",
+    "text": "Expensive glamour stocks are a long-run losing bet",
+    "meaning": "Stocks with the highest price-to-earnings or price-to-sales ratios delivered some of the worst long-term returns in his tests. Investors overpay for exciting stories, and reality rarely lives up to the price.",
+    "apply": "For your most expensive holding, write the growth rate its valuation implies and judge if that's realistic."
+   },
+   {
+    "type": "idea",
+    "text": "Price-to-sales is a stubbornly powerful value signal",
+    "meaning": "In his research, low price-to-sales stocks beat high price-to-sales stocks by a wide margin. Sales are harder to manipulate than earnings, so the ratio stays useful even when profits are temporarily depressed.",
+    "apply": "Add price-to-sales next to P/E in your screening sheet and flag companies where the two disagree."
+   },
+   {
+    "type": "idea",
+    "text": "Blend several value ratios instead of trusting one",
+    "meaning": "Later editions combine price-to-earnings, book, sales, cash flow and EV/EBITDA into a single value composite. The blend beat any single ratio and was more consistent, because each measure covers the others' blind spots.",
+    "apply": "Rank your watchlist on three valuation ratios and average the ranks rather than relying on P/E alone."
+   },
+   {
+    "type": "idea",
+    "text": "Shareholder yield beats dividend yield alone",
+    "meaning": "Companies return cash through dividends and buybacks. Adding buyback yield to dividend yield gave a better signal of a firm that rewards owners, and high shareholder yield stocks outperformed in his tests.",
+    "apply": "For one dividend stock you own, add its net buyback yield and see how its total payout compares to peers."
+   },
+   {
+    "type": "idea",
+    "text": "Momentum is real: recent winners tend to keep winning",
+    "meaning": "Stocks with the strongest six- and twelve-month price gains kept outperforming, while the weakest kept lagging. Trends persist because investors adjust slowly to new information.",
+    "apply": "Check whether your sell decisions fight strong uptrends; note one case where you sold a winner too early."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap plus improving beats cheap alone",
+    "meaning": "Combining value with momentum, buying cheap stocks whose prices have started to rise, produced some of the book's best results. Value alone can trap you in stocks that are cheap for good reason.",
+    "apply": "From your cheapest-looking ideas, shortlist only those whose six-month price trend has turned positive."
+   },
+   {
+    "type": "idea",
+    "text": "Watch earnings quality, not just earnings",
+    "meaning": "Firms with high accruals or heavy external financing tended to underperform. Profits that aren't backed by cash, or growth funded by constant new debt and shares, are warning signs.",
+    "apply": "Compare net income to operating cash flow for a holding over three years; investigate any persistent gap."
+   },
+   {
+    "type": "idea",
+    "text": "Small-cap outperformance hides in untradeable microcaps",
+    "meaning": "Much of the small-stock premium in the data comes from tiny companies that are hard to buy in size. Strategies should be tested on stocks you could realistically trade.",
+    "apply": "Set a minimum market cap and liquidity floor for any screen you run before trusting its results."
+   },
+   {
+    "type": "idea",
+    "text": "Judge a strategy by base rates and worst drawdowns",
+    "meaning": "He reports how often each strategy beat the market over rolling periods and its worst decline. A great average return means little if you'd face years of losses you couldn't stomach.",
+    "apply": "For your own approach, estimate the worst year you'd tolerate and size positions so you could hold through it."
+   },
+   {
+    "type": "idea",
+    "text": "Human nature, not the model, is the weak link",
+    "meaning": "Even winning strategies trail the market for long stretches, and most investors abandon them right before they recover. Sticking with a sound process through bad periods is where the returns are earned.",
+    "apply": "Write a one-page investing policy now, including what you'll do after a bad year, and reread it when tempted to quit."
+   }
+  ]
  }
 ]
