@@ -593,5 +593,90 @@
     "apply": "Pick one principle you often state and check whether your calendar this week actually reflects it."
    }
   ]
+ },
+ {
+  "id": "arbitrary-lines-2026122307",
+  "title": "Arbitrary Lines",
+  "author": "M. Nolan Gray",
+  "color": "#4a3312",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 776,
+  "source": "hourly",
+  "createdAt": 1798030404393,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Zoning is younger than most people think",
+    "meaning": "Gray, a former New York City planner, notes that comprehensive zoning only began with New York's 1916 resolution and was upheld nationally in Euclid v. Ambler in 1926. It is a policy choice about a century old, not a law of nature.",
+    "apply": "Pull the zoning map for one property you own or follow and note the year its current rules were adopted."
+   },
+   {
+    "type": "idea",
+    "text": "A zoning map quietly decides what may be built everywhere",
+    "meaning": "Zoning goes far beyond keeping factories away from homes. It fixes uses, heights, densities, lot sizes, setbacks and parking for nearly every parcel, so most of a city's shape is set in advance by a code few residents ever read.",
+    "apply": "Before valuing a site, list its allowed use, height, FAR, minimum lot size and parking rule. That list caps what the land is worth."
+   },
+   {
+    "type": "idea",
+    "text": "Housing costs most where zoning blocks new supply",
+    "meaning": "In high-demand metros, density limits and single-family-only districts stop housing from growing with jobs. Prices then rise until people are priced out, so scarcity is partly a rule people wrote, not just land running out.",
+    "apply": "Compare permits issued per 1,000 residents across two markets you track. Low permits plus rising rents signal a supply-constrained market."
+   },
+   {
+    "type": "idea",
+    "text": "Zoning keeps workers out of the most productive cities",
+    "meaning": "Gray draws on economists' findings that when people cannot afford to move to high-wage cities, both their incomes and national growth suffer. Local rules on a few blocks add up to a drag on the whole economy.",
+    "apply": "When screening a market, weigh wage growth against housing supply growth. A wide gap means pent-up demand and political pressure to reform."
+   },
+   {
+    "type": "idea",
+    "text": "Single-family zoning carried on what racial zoning began",
+    "meaning": "After the Supreme Court struck down explicit racial zoning in 1917, many cities turned to large lots and single-family districts that excluded by price. Gray argues exclusion by income was often the point, not a side effect.",
+    "apply": "Read the history behind one exclusive district near you. Knowing why rules exist helps you predict which ones reform will target first."
+   },
+   {
+    "type": "idea",
+    "text": "Mandated sprawl is not the free market's choice",
+    "meaning": "Minimum lot sizes, wide setbacks and parking minimums force development to spread out and depend on cars. Gray says much suburban sprawl is required by code rather than chosen by buyers.",
+    "apply": "Check what share of a project's land goes to required parking. If it's large, a parking reform could unlock real value on that site."
+   },
+   {
+    "type": "idea",
+    "text": "Parking minimums make every building pay for cars",
+    "meaning": "Required spaces raise construction costs, eat land and make small infill projects unviable. Those costs get baked into rents and prices, even for residents who never drive.",
+    "apply": "Estimate the cost per required space on a deal you're looking at, then see how the numbers change if the requirement were dropped."
+   },
+   {
+    "type": "idea",
+    "text": "Houston shows a big city can work without zoning",
+    "meaning": "Houston has no conventional zoning and relies on deed restrictions and targeted rules instead. When it cut minimum lot sizes in its core in 1998, a wave of townhouses followed, adding homes without the chaos critics predict.",
+    "apply": "Study one market that loosened lot-size or density rules and track what got built afterward. It's a template for spotting the next one."
+   },
+   {
+    "type": "idea",
+    "text": "Discretionary review hands power to the loudest neighbors",
+    "meaning": "When projects need variances or hearings, a few organized opponents can delay or kill them. Gray favours clear rules that let compliant buildings be approved by right, so outcomes don't depend on who shows up.",
+    "apply": "For any development deal, map whether approvals are by right or discretionary, and price the delay risk into your timeline."
+   },
+   {
+    "type": "idea",
+    "text": "Abolish zoning rather than endlessly patching it",
+    "meaning": "Gray's central argument is that tweaks leave the core problem intact. He calls for replacing zoning with nuisance law and narrow rules aimed at real harms like heavy industry or pollution.",
+    "apply": "Ask of one rule that affects your work: what specific harm does this prevent? If you can't name one, treat it as a candidate for change."
+   },
+   {
+    "type": "idea",
+    "text": "Planners should plan infrastructure, not dictate every lot",
+    "meaning": "Freed from policing parcels, Gray argues planners could focus on streets, transit, parks and services that cities actually need to grow well. Public investment then shapes the city more than prohibitions do.",
+    "apply": "Track upcoming transit and infrastructure projects in a market you follow. Land near new public investment often reprices first."
+   },
+   {
+    "type": "idea",
+    "text": "The reform tide is already turning",
+    "meaning": "Gray points to Minneapolis ending single-family-only zoning and Oregon legalising duplexes in many cities as signs the politics is shifting. Pro-housing coalitions now win votes that once looked impossible.",
+    "apply": "Set an alert for zoning reform bills in your state. Upzoning news can change land values well before anything is built."
+   }
+  ]
  }
 ]
