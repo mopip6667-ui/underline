@@ -83,5 +83,90 @@
     "apply": "Write your answers to these questions for one product or service and share them with your team on Friday."
    }
   ]
+ },
+ {
+  "id": "ibn-al-nafis-2026122301",
+  "title": "Ibn al-Nafis",
+  "author": "Life and work",
+  "color": "#163a4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 770,
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "He overturned Galen's model of the heart after a millennium.",
+    "meaning": "Ibn al-Nafis (c. 1213–1288), trained in Damascus and later working in Cairo, described how blood passes from the right side of the heart to the left through the lungs. Europe credited this to Servetus and Colombo, writing some three centuries later.",
+    "apply": "Pick one assumption in your field everyone cites but nobody has checked. Spend an hour testing it against the evidence this week."
+   },
+   {
+    "type": "idea",
+    "text": "Trained in Damascus hospitals, he rose to lead physicians in Cairo.",
+    "meaning": "He studied medicine at the Nuri hospital in Damascus, then moved to Mamluk Cairo, where he practised and taught and became one of Egypt's leading doctors. He built his ideas inside working hospitals, not in isolation.",
+    "apply": "Put yourself where the real cases happen: sit in on a client call or site visit you'd normally skip."
+   },
+   {
+    "type": "idea",
+    "text": "His breakthrough came hidden inside a commentary.",
+    "meaning": "His heart discovery appears in his Commentary on the Anatomy of Avicenna's Canon. Writing commentary on a revered text was the normal scholarly form, and he used it to disagree openly with both Avicenna and Galen.",
+    "apply": "When you annotate a standard model or report, don't just summarise it. Add one line where you think it's wrong and why."
+   },
+   {
+    "type": "idea",
+    "text": "No hidden pores: the heart's middle wall is solid.",
+    "meaning": "Galen taught that blood seeps from the right ventricle to the left through invisible pores in the septum. Ibn al-Nafis said the septum is thick and has no passage, visible or invisible, so the blood had to take another route.",
+    "apply": "If an explanation relies on something nobody can see or measure, flag it. Ask what observable path would produce the same result."
+   },
+   {
+    "type": "idea",
+    "text": "Blood travels through the lungs to meet the air.",
+    "meaning": "He reasoned that blood goes from the right ventricle through the pulmonary artery into the lungs, mixes with air there, and returns by the pulmonary vein to the left ventricle. That is the pulmonary circulation, described correctly in outline.",
+    "apply": "Trace one process at work end to end, step by step, as a flow. Where the path is unclear is usually where the problem is."
+   },
+   {
+    "type": "idea",
+    "text": "The heart feeds itself through vessels in its own walls.",
+    "meaning": "Against Avicenna, who held that the heart drew nourishment from blood inside its chambers, Ibn al-Nafis argued it is nourished by vessels running through its muscle, anticipating the idea of coronary circulation.",
+    "apply": "Ask what keeps your own engine running: which team or system feeds the core business, and is it funded well enough?"
+   },
+   {
+    "type": "idea",
+    "text": "Logic did the work; how much he dissected is debated.",
+    "meaning": "In his commentary he says religious law and compassion kept him from dissection, yet some descriptions read like direct observation. Historians still argue how much came from the scalpel and how much from careful reasoning.",
+    "apply": "When data is scarce, write out your reasoning chain explicitly so others can check each link, not just your conclusion."
+   },
+   {
+    "type": "idea",
+    "text": "He planned a medical encyclopedia of hundreds of volumes.",
+    "meaning": "His Comprehensive Book on Medicine (al-Shamil) was reportedly planned at around 300 volumes, of which he completed a fraction before his death. Surviving manuscripts show how systematically he tried to organise all medical knowledge.",
+    "apply": "Start a running knowledge file for your coverage area. Add one well-sourced note a day; it compounds faster than you think."
+   },
+   {
+    "type": "idea",
+    "text": "He also wrote a philosophical novel about a self-taught man.",
+    "meaning": "In Theologus Autodidactus, a man arises alone on an island and reasons his way to knowledge of nature and faith. It answered Ibn Tufayl's Hayy ibn Yaqzan and is sometimes called an early work of science fiction.",
+    "apply": "Explain a hard idea from your work as a short story or analogy for a newcomer. If you can't, you don't own it yet."
+   },
+   {
+    "type": "idea",
+    "text": "He left his house and library to a public hospital.",
+    "meaning": "He is reported to have bequeathed his home and books to the Mansuri hospital in Cairo, a large public hospital founded by Sultan Qalawun. His knowledge was meant to serve the institution and its patients after him.",
+    "apply": "Document one thing only you know how to do and put it where your team can find it. Make your expertise outlast your tenure."
+   },
+   {
+    "type": "idea",
+    "text": "Lost for centuries, rediscovered in a Berlin library in 1924.",
+    "meaning": "The Egyptian physician Muhyo al-Deen al-Tatawi found the commentary in a Berlin manuscript and described it in his 1924 doctoral thesis. Until then, Western histories gave Ibn al-Nafis no credit for the pulmonary circulation.",
+    "apply": "Search old filings, archives or forgotten research for your current question. The answer may already exist, uncredited."
+   },
+   {
+    "type": "idea",
+    "text": "Whether Europe borrowed his idea remains an open question.",
+    "meaning": "Some of his writings were translated into Latin by Andrea Alpago in the 16th century, so a link to later European anatomists is possible. But no direct proof of transmission exists, and the question stays unsettled.",
+    "apply": "When two teams reach the same idea, don't assume copying. Separate what's proven from what's merely plausible in your write-up."
+   }
+  ],
+  "createdAt": 1798008797604
  }
 ]
