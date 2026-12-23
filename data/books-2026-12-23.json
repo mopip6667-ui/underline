@@ -678,5 +678,90 @@
     "apply": "Set an alert for zoning reform bills in your state. Upzoning news can change land values well before anything is built."
    }
   ]
+ },
+ {
+  "id": "the-field-guide-to-understanding-human-error-2026122308",
+  "title": "The Field Guide to Understanding 'Human Error'",
+  "author": "Sidney Dekker",
+  "color": "#4d1f2a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 777,
+  "source": "hourly",
+  "createdAt": 1798033992295,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Human error is where an investigation begins, not where it ends.",
+    "meaning": "Dekker contrasts the 'old view', which treats error as the cause of accidents, with the 'new view', which treats it as a symptom of trouble deeper in the system. Stopping at 'pilot error' explains nothing and fixes nothing.",
+    "apply": "Next time something goes wrong on your team, ban 'human error' as a root cause in the write-up. Ask what made the mistake easy to make."
+   },
+   {
+    "type": "idea",
+    "text": "Bad apples are rarely the real problem.",
+    "meaning": "Firing or retraining the person closest to a failure feels decisive, but the same tools, pressures and procedures stay in place for whoever comes next. Dekker argues the 'bad apple' theory mostly protects the organisation from looking at itself.",
+    "apply": "Pick one recurring mistake in your work, such as a model error or a missed filing. List the conditions that keep producing it, not the people involved."
+   },
+   {
+    "type": "idea",
+    "text": "People do what makes sense to them at the time.",
+    "meaning": "This is the principle of local rationality: nobody comes to work intending to fail. Their actions made sense given what they knew, what they were focused on and what their goals were in that moment.",
+    "apply": "When reviewing a colleague's bad call, reconstruct what they could actually see then. Write it down before you judge the decision."
+   },
+   {
+    "type": "idea",
+    "text": "Hindsight makes the right answer look obvious.",
+    "meaning": "After an outcome is known, the path to it looks like a straight line and the warning signs look glaring. Inside the situation, those cues were buried among many others that led nowhere.",
+    "apply": "In your next post-mortem on a deal or investment, hide the outcome first. Ask whether the decision was reasonable with only the information available then."
+   },
+   {
+    "type": "idea",
+    "text": "Get inside the tunnel, not above it.",
+    "meaning": "Dekker urges investigators to see events from the position of the people living through them, moving forward in time with partial information. Looking down from outside, with full knowledge, distorts everything.",
+    "apply": "Rebuild a timeline of one recent failure using only what each person knew at each moment. Note where information arrived late or not at all."
+   },
+   {
+    "type": "idea",
+    "text": "Counterfactuals describe what didn't happen, not why things did.",
+    "meaning": "Saying someone 'should have' or 'could have' acted differently only lists alternatives that were clear in hindsight. It says nothing about why the actual choice seemed sensible at the time.",
+    "apply": "Strike 'should have' and 'failed to' from your next incident note. Replace each with a sentence about what the person was dealing with."
+   },
+   {
+    "type": "idea",
+    "text": "Judging people creates silence, not safety.",
+    "meaning": "Blame teaches people to hide mistakes and near-misses, which removes exactly the information an organisation needs to learn. Aviation's reporting systems work because people can report problems without fear of punishment.",
+    "apply": "Share one of your own recent mistakes openly with your team this week. It makes it safer for others to surface theirs."
+   },
+   {
+    "type": "idea",
+    "text": "Safety is created by people, not just threatened by them.",
+    "meaning": "Systems are never perfectly designed, so people constantly adapt, catch problems and fill gaps. Dekker argues humans are a major source of resilience, not only the weak link to be engineered out.",
+    "apply": "Ask your team what workarounds they use daily to make a process function. Those gaps show where the design really fails."
+   },
+   {
+    "type": "idea",
+    "text": "Procedures alone can't guarantee safe work.",
+    "meaning": "Rules can't anticipate every situation, and real work always involves judgment about when and how to apply them. The gap between work as imagined and work as done deserves attention, not just enforcement.",
+    "apply": "Compare one written process, like a due-diligence checklist, with how it's actually done. Update whichever side is wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Systems drift into failure through small, normal steps.",
+    "meaning": "Under pressure for efficiency, organisations gradually accept smaller margins, each step seeming reasonable because nothing bad happened last time. Accidents often arrive at the end of that slow drift.",
+    "apply": "Identify one standard you've quietly relaxed over the past year, such as review depth or approval limits. Decide deliberately whether to keep it."
+   },
+   {
+    "type": "idea",
+    "text": "Real accountability means telling your story, then fixing the system.",
+    "meaning": "Dekker reframes accountability as forward-looking: people describe what happened and help improve things, rather than absorbing punishment. This links to his wider work on 'just culture'.",
+    "apply": "After your next mistake review, assign each lesson an owner and a date. Measure accountability by changes made, not people blamed."
+   },
+   {
+    "type": "idea",
+    "text": "Measure safety by capacity, not just by absence of errors.",
+    "meaning": "Low error counts can hide a fragile system where problems go unreported. Dekker suggests looking at how well people can raise concerns, adapt and recover when things go wrong.",
+    "apply": "Ask one team member this week: 'What worries you that nobody is talking about?' Treat the answer as data, not a complaint."
+   }
+  ]
  }
 ]
