@@ -423,5 +423,90 @@
     "apply": "Spend less time this week relaying information others can look up and more on judgment calls only you can make."
    }
   ]
+ },
+ {
+  "id": "the-war-of-art-2026122305",
+  "title": "The War of Art",
+  "author": "Steven Pressfield",
+  "color": "#3d1a1a",
+  "library": "work",
+  "shelf": "habits",
+  "order": 774,
+  "source": "hourly",
+  "createdAt": 1798023183185,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Resistance is the most toxic force on the planet.",
+    "meaning": "Pressfield's name for the invisible inner force that stops us doing creative or meaningful work. He treats it as an enemy, not a mood: impersonal, relentless and present in everyone who tries to start something that matters.",
+    "apply": "Name your Resistance this week: write down the one task you keep circling instead of doing, and label the avoidance for what it is."
+   },
+   {
+    "type": "idea",
+    "text": "The more a task matters, the harder Resistance pushes back.",
+    "meaning": "Pressfield argues Resistance is proportional to importance. The project that frightens you most is often the one that would do the most for your growth, so the strength of the urge to avoid it is itself a signal.",
+    "apply": "Rank this week's tasks by how much you want to avoid them. Schedule the top one first thing tomorrow morning."
+   },
+   {
+    "type": "idea",
+    "text": "Procrastination is Resistance's favourite and sneakiest disguise.",
+    "meaning": "We rarely tell ourselves we'll never do the work, only that we'll start tomorrow. That small, reasonable delay is how a lifetime of unrealised ambitions accumulates, one deferral at a time.",
+    "apply": "Replace 'tomorrow' with a calendar block: put a fixed 60-minute slot for your hardest project in your diary today."
+   },
+   {
+    "type": "idea",
+    "text": "Resistance hides behind excuses that sound completely reasonable.",
+    "meaning": "It recruits rationalisation: family duties, a busy quarter, needing more research first. The excuses may even be true, which is why they work. Pressfield's point is that they're still Resistance talking.",
+    "apply": "Write down your three favourite reasons for not starting. Next to each, write the smallest step you could still take anyway."
+   },
+   {
+    "type": "idea",
+    "text": "Fear isn't a stop sign; it points at your real work.",
+    "meaning": "Pressfield says feeling afraid of a project is a good sign: we don't fear what doesn't matter to us. The goal isn't to wait until the fear goes away, but to act while it's still there.",
+    "apply": "Pick the pitch, model or memo you're most nervous to share and send a draft to one trusted colleague by Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Resistance grows strongest right before the finish line.",
+    "meaning": "Pressfield notes that it peaks when the end is in sight, because finishing exposes the work to judgment. Many projects die at 90 per cent, abandoned or endlessly polished rather than shipped.",
+    "apply": "Find one nearly finished piece of work and set a hard ship date this week, even if it isn't perfect."
+   },
+   {
+    "type": "idea",
+    "text": "Amateurs wait for inspiration; professionals simply sit down daily.",
+    "meaning": "The book's turning point is 'turning pro': treating the work like a job you show up for, not a hobby that depends on mood. Pressfield tells of a writer who wrote only when inspired, and was inspired every morning at nine; the line is usually credited to Somerset Maugham.",
+    "apply": "Choose a fixed daily start time for your most important work and keep it for five straight days, mood or not."
+   },
+   {
+    "type": "idea",
+    "text": "The professional shows up no matter how he feels.",
+    "meaning": "Pressfield lists the traits of a pro: showing up every day, staying on the job all day, committing for the long haul, and accepting that the stakes are real. Consistency, not talent, is what defeats Resistance.",
+    "apply": "Track a simple daily streak for one meaningful habit this week and don't break the chain."
+   },
+   {
+    "type": "idea",
+    "text": "Don't take failure or criticism personally; it's about the work.",
+    "meaning": "A professional separates identity from output. Rejection of a draft isn't rejection of the person, so the pro can take feedback, fix the work and keep going without collapsing or getting defensive.",
+    "apply": "When you get critical feedback this week, write down one concrete change it suggests before you react to it."
+   },
+   {
+    "type": "idea",
+    "text": "Work for its own sake, not for others' approval.",
+    "meaning": "Pressfield contrasts the hierarchical orientation, constantly ranking ourselves against others, with the territorial one: a craft that sustains you whatever anyone thinks. Approval is fickle; the work itself can always be returned to.",
+    "apply": "Do one session of focused work this week that no one will see or praise, purely to get better at your craft."
+   },
+   {
+    "type": "idea",
+    "text": "Start the work and unseen help starts to arrive.",
+    "meaning": "In the book's final part Pressfield describes the Muse: ideas and solutions that seem to come from beyond us once we commit. Whatever one makes of the mystical framing, the practical claim is that momentum and insight follow action.",
+    "apply": "Start a stuck project with 25 minutes of rough work today and note any ideas that surface afterwards."
+   },
+   {
+    "type": "idea",
+    "text": "Your calling is a gift you owe to others.",
+    "meaning": "Pressfield closes by arguing that holding back your work isn't just a private loss. If you were meant to build, write or create something, failing to do it deprives everyone who would have benefited.",
+    "apply": "Ask who would benefit if your shelved project existed, then email one of them a progress update to create accountability."
+   }
+  ]
  }
 ]
