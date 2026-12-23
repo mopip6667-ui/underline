@@ -1953,5 +1953,90 @@
     "apply": "Map your competitor's true centre of gravity, the thing everything depends on, and aim there."
    }
   ]
+ },
+ {
+  "title": "The Coaching Habit",
+  "author": "Michael Bungay Stanier",
+  "color": "#1a3550",
+  "library": "business",
+  "shelf": "operators",
+  "order": 768,
+  "source": "hourly",
+  "createdAt": 1798001560008,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Coach a little every day, not in rare formal sessions",
+    "meaning": "Bungay Stanier argues coaching isn't a quarterly ritual but a way of talking in everyday conversations. Ten minutes of curiosity in a normal check-in beats an occasional big session.",
+    "apply": "In your next 1:1 this week, spend the first ten minutes only asking questions before you offer any view."
+   },
+   {
+    "type": "idea",
+    "text": "Too much advice traps managers in three vicious circles",
+    "meaning": "Overdependent teams lean on you, you get overwhelmed by work, and you drift from the work that matters. Staying a bit more curious and a bit slower to advise breaks all three.",
+    "apply": "List three decisions your team brought to you this week that they could have made themselves."
+   },
+   {
+    "type": "quote",
+    "text": "\"What's on your mind?\"",
+    "meaning": "The Kickstart Question opens a conversation without small talk or a narrow agenda. It's focused yet open, letting the other person pick what matters most to them right now.",
+    "apply": "Open your next check-in with exactly this question and resist steering the topic for the first few minutes."
+   },
+   {
+    "type": "quote",
+    "text": "\"And what else?\"",
+    "meaning": "Called the best coaching question in the world: the first answer is rarely the only or best one. Asking it again surfaces more options and keeps you from leaping to advise.",
+    "apply": "When a colleague brings you a problem, ask \"And what else?\" at least twice before suggesting anything."
+   },
+   {
+    "type": "idea",
+    "text": "Find the real challenge before solving the wrong problem",
+    "meaning": "The Focus Question, \"What's the real challenge here for you?\", slows the rush to fix the first issue raised. Adding \"for you\" makes it personal and keeps attention on the person, not the situation.",
+    "apply": "Before your next problem-solving meeting, ask the owner what the real challenge is for them and write it down."
+   },
+   {
+    "type": "idea",
+    "text": "Tame your Advice Monster",
+    "meaning": "Most of us leap to give advice because it feels useful and keeps us in control. But our advice is often aimed at the wrong problem and is less helpful than we think.",
+    "apply": "Notice each urge to give advice in one meeting this week and replace it with a question instead."
+   },
+   {
+    "type": "idea",
+    "text": "Ask what they want, and say what you want",
+    "meaning": "The Foundation Question, \"What do you want?\", cuts through confusion about what the person is actually after. Many tense conversations come from unspoken wants on both sides.",
+    "apply": "In a stuck negotiation or project, state plainly what you want and ask the other side for the same."
+   },
+   {
+    "type": "idea",
+    "text": "\"How can I help?\" makes people ask directly",
+    "meaning": "The Lazy Question stops you rescuing people by default. It forces a clear request and prevents you from taking on work nobody asked you to do.",
+    "apply": "When someone vents a problem, ask \"How can I help?\" before you volunteer to take anything on."
+   },
+   {
+    "type": "idea",
+    "text": "Every yes to one thing is a no to another",
+    "meaning": "The Strategic Question asks what you're saying no to if you say yes to this. Bungay Stanier says strategy only becomes real when the trade-off is explicit.",
+    "apply": "Before accepting your next new commitment, name one thing you'll drop or defer to make room for it."
+   },
+   {
+    "type": "idea",
+    "text": "Ask what was most useful so the lesson sticks",
+    "meaning": "The Learning Question closes a conversation by asking what was most useful. People don't learn much when you tell them; they learn when they recall and name the insight themselves.",
+    "apply": "End your next coaching chat or deal review by asking what was most useful and noting the answer."
+   },
+   {
+    "type": "idea",
+    "text": "Build habits: a trigger, an old habit, a new one",
+    "meaning": "The book's habit formula: \"When this happens, instead of [old habit], I will [new habit].\" A specific trigger and a tiny replacement action make new behaviour stick.",
+    "apply": "Write one line: when a colleague asks for help, instead of answering, I will ask a question first."
+   },
+   {
+    "type": "idea",
+    "text": "One question at a time, then stay quiet",
+    "meaning": "Ask a single question, skip disguised advice like \"Have you thought of...?\", and let silence do the work. Pausing gives the other person room to think rather than reply politely.",
+    "apply": "In your next meeting, after asking a question, count silently to five before you speak again."
+   }
+  ],
+  "id": "the-coaching-habit-2026122223"
  }
 ]
