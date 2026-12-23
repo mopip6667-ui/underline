@@ -1273,5 +1273,90 @@
     "apply": "When you hit the frustration wall on a hard problem, take a short walk instead of pushing. After a big push, schedule real rest."
    }
   ]
+ },
+ {
+  "author": "Bertrand Russell",
+  "cards": [
+   {
+    "apply": "Take one belief your current plan depends on and ask what would make you doubt it. Write the answer next to the plan.",
+    "meaning": "Russell opens with the question that drives the whole book. It sounds easy, he says, but it is one of the hardest that can be asked, and trying to answer it exposes how much of what we 'know' rests on untested assumptions.",
+    "text": "Is there any knowledge in the world which is so certain that no reasonable man could doubt it?",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next review, separate what you directly observed from what you inferred. Label each claim one or the other.",
+    "meaning": "A table's colour, shape and texture change with light and viewing angle, so what we directly perceive are 'sense-data', not the object itself. The gap between appearance and reality is the first problem of philosophy.",
+    "text": "The table you see is not the table that is.",
+    "type": "idea"
+   },
+   {
+    "apply": "When two explanations fit the facts, start with the simpler one and note what evidence would overturn it.",
+    "meaning": "Russell admits we cannot prove an outside world exists; our whole life could be a dream. But a real world causing our sense-data is the simplest hypothesis, and our instinctive belief in it should be kept unless something contradicts it.",
+    "text": "We believe in matter because it is the simplest explanation.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one company or market you follow, list what you know firsthand versus only through reports. Seek one firsthand data point.",
+    "meaning": "Knowledge by acquaintance is direct awareness, like the colour you see now. Knowledge by description reaches things through facts about them, like Bismarck as 'the first Chancellor of the German Empire'. Most of what we know about the world is by description.",
+    "text": "Knowing a thing directly differs from knowing about it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one trend you assume will continue at work or in a portfolio. Write down what would have to happen for it to stop.",
+    "meaning": "Russell's warning about induction: past regularity makes us expect it to continue, but that expectation can fail badly. He goes on to say induction cannot be proved by experience; it is a principle we must accept to reason from experience at all.",
+    "text": "The man who has fed the chicken every day throughout its life at last wrings its neck instead.",
+    "type": "quote"
+   },
+   {
+    "apply": "Check one forecast for basic arithmetic consistency: do the parts add to the total and the growth rates match the end numbers?",
+    "meaning": "Logic and arithmetic, like 'two and two are four', are known a priori: experience prompts them, but they do not rest on it. Russell argues such knowledge is about relations between universals, not about the particular things we happen to count.",
+    "text": "Some truths we know before any experience.",
+    "type": "idea"
+   },
+   {
+    "apply": "When defining a metric with your team, agree on what it means apart from any single example before arguing about the numbers.",
+    "meaning": "Following Plato, Russell argues that qualities and relations are not just ideas in our heads. 'Edinburgh is north of London' is true whether anyone thinks it or not, so the relation 'north of' belongs to a timeless world of universals.",
+    "text": "Universals, like 'whiteness' or 'north of', are real.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before trusting a tidy narrative in a pitch or memo, ask which single fact it corresponds to and go verify that fact.",
+    "meaning": "Russell defends a correspondence theory of truth. Coherence alone is not enough, since a well-told novel can be perfectly consistent and still false. Truth depends on how beliefs relate to things outside the mind.",
+    "text": "Thus a belief is true when there is a corresponding fact, and is false when there is no corresponding fact.",
+    "type": "quote"
+   },
+   {
+    "apply": "Look back at a call you got right this year. Was your reasoning sound or were you lucky? Note which.",
+    "meaning": "Russell's example: someone who thinks Balfour was the late Prime Minister believes, truly, that his name began with B, but it was Campbell Bannerman. Right by luck is not knowledge; that needs true belief on valid grounds.",
+    "text": "A true belief reached by bad reasoning is not knowledge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one strongly held work principle and test it against a case where it failed. Refine it instead of defending it.",
+    "meaning": "Russell rejects grand metaphysical systems, like Hegel's, that claim to deduce the nature of reality by pure reason. Philosophy's real job is criticism: examining our beliefs and keeping those that survive scrutiny.",
+    "text": "Philosophy cannot prove what the universe is as a whole.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next meeting, ask one question about an assumption everyone treats as obvious. Listen before answering it.",
+    "meaning": "Russell says people without philosophy live imprisoned in the prejudices of common sense and their age. By asking questions it cannot fully answer, philosophy frees us from the 'tyranny of custom' and shows that the familiar can be strange.",
+    "text": "The value of philosophy is, in fact, to be sought largely in its very uncertainty.",
+    "type": "quote"
+   },
+   {
+    "apply": "Block 30 minutes this week to read something far outside your field, with no goal except to widen your view.",
+    "meaning": "The book ends by arguing philosophy is studied for its questions, not definite answers. They enlarge our sense of what is possible, weaken dogmatism, and let the mind escape narrow personal concerns toward a kind of union with the universe.",
+    "text": "Contemplating the universe makes the mind itself larger.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b2350",
+  "createdAt": 1798059203976,
+  "library": "mind",
+  "order": 784,
+  "shelf": "classics",
+  "source": "hourly",
+  "title": "The Problems of Philosophy",
+  "id": "the-problems-of-philosophy-2026122315"
  }
 ]

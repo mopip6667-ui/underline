@@ -49,7 +49,8 @@
   "euthyphro-2026121923": "euthyphro.json",
   "an-enquiry-concerning-human-understanding-2026122003": "an-enquiry-concerning-human-understanding.json",
   "timaeus-2026122102": "timaeus.json",
-  "on-providence-2026122221": "on-providence.json"
+  "on-providence-2026122221": "on-providence.json",
+  "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -106,7 +107,8 @@
   "euthyphro": "euthyphro.json",
   "anenquiryconcerninghumanunderstanding": "an-enquiry-concerning-human-understanding.json",
   "timaeus": "timaeus.json",
-  "onprovidence": "on-providence.json"
+  "onprovidence": "on-providence.json",
+  "problemsofphilosophy": "the-problems-of-philosophy.json"
  },
  "meta": {
   "apology.json": {
@@ -378,6 +380,11 @@
    "title": "On Providence",
    "author": "Seneca",
    "chapters": 6
+  },
+  "the-problems-of-philosophy.json": {
+   "title": "The Problems of Philosophy",
+   "author": "Bertrand Russell",
+   "chapters": 17
   }
  }
 }
