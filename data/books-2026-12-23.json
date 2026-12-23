@@ -1103,5 +1103,90 @@
    }
   ],
   "createdAt": 1798048374528
+ },
+ {
+  "author": "Hermann Simon",
+  "cards": [
+   {
+    "apply": "List three niche suppliers inside a company you cover. Ask who leads each niche globally and whether that firm is private, public or a takeover target.",
+    "meaning": "Simon studies mid-sized companies that lead their global niche yet stay almost invisible to the public. Germany is home to more of them than any other country, and their quiet dominance helps explain its export strength.",
+    "text": "The world's best firms are often ones you've never heard of.",
+    "type": "idea"
+   },
+   {
+    "apply": "Screen a sector this week for companies with dominant niche share but little analyst coverage. Under-followed leaders are where mispricing tends to hide.",
+    "meaning": "A hidden champion ranks first, second or third in its global market (or first on its continent), has revenue of no more than a few billion, and is little known outside its industry. Fame is not the point; market position is.",
+    "text": "To qualify: top three in the world, modest size, low profile.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your team's one-line ambition in market-position terms (for example, best coverage of X in the firm), then check if this week's work moves you toward it.",
+    "meaning": "Most hidden champions set the explicit goal of becoming the world's number one, often decades before they get there. The ambition shapes every later choice, from hiring to how far abroad they sell.",
+    "text": "Ambition first: aim to lead the world in your market.",
+    "type": "idea"
+   },
+   {
+    "apply": "Redefine one thing you offer around a single customer need. Ask what share of that narrow market you could realistically own.",
+    "meaning": "Champions draw their own market boundaries tightly, around a specific customer need or technology, and accept that the niche is small. A narrow definition lets them reach very high shares and deep expertise instead of being a minor player in a broad market.",
+    "text": "Define your market narrowly, then own it.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company you analyse is niche, size its market globally, not domestically. Check how much revenue comes from abroad and through its own sales arms.",
+    "meaning": "Simon calls these the two pillars: stay narrow in product, go wide in geography. A niche that is tiny in one country becomes sizeable worldwide, so champions open their own subsidiaries abroad early instead of relying on distributors.",
+    "text": "Focus plus globalization turns a small niche into a big business.",
+    "type": "idea"
+   },
+   {
+    "apply": "Spend 30 minutes this week with an end user of your work, asking what frustrates them. Use their words, not a competitor's offer, to set your next fix.",
+    "meaning": "Champions rank customer intimacy as their key strength. Their staff, often engineers, deal directly with demanding buyers, so they understand problems early and solve them better than rivals who watch each other instead.",
+    "text": "Closeness to customers beats closeness to competitors.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one product you cover, estimate what the customer loses if it fails. If that loss dwarfs the price, the firm likely has pricing power worth modelling.",
+    "meaning": "Hidden champions rarely sell the cheapest product. They win on quality, service, reliability and advice, and they price for the value they deliver. Customers pay a premium because failure of a small component can be very costly.",
+    "text": "Compete on value, not on price.",
+    "type": "idea"
+   },
+   {
+    "apply": "Track one company's patent count or R&D intensity per employee against peers. Consistent investment through downturns is a sign of durable advantage.",
+    "meaning": "Champions file several times more patents per employee than large corporations, but most of their innovation is continuous improvement. Simon finds the best balance new technology with real customer demand rather than leaning on only one.",
+    "text": "Innovation is steady and driven by technology and customers together.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one task in your workflow that creates your edge. Keep it in-house and outsource or automate the rest.",
+    "meaning": "Many champions keep a deep value chain: they make key components and sometimes design the machines that make their products. This protects know-how that cannot be bought and makes them hard to copy.",
+    "text": "Do the critical things yourself, even building your own machines.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check the balance sheet of a niche leader you follow: low debt and self-funded growth often signal a firm that can outlast weaker rivals.",
+    "meaning": "Simon notes champions seldom depend on partnerships or outside capital. They finance growth largely from retained earnings and keep equity ratios high, which gives them independence and staying power in crises.",
+    "text": "Rely on your own strength; be wary of alliances.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what knowledge on your team would walk out if one person left. Write it down or train a backup this week.",
+    "meaning": "Employees at hidden champions stay far longer than average, many in small towns where the firm is the main employer. Loyalty means skills accumulate and are passed on rather than lost.",
+    "text": "Low turnover keeps hard-won know-how in the building.",
+    "type": "idea"
+   },
+   {
+    "apply": "When evaluating a company, note management tenure and ownership. Then ask whether incentives reward the next decade or the next quarter.",
+    "meaning": "Champion CEOs often hold the job for twenty years or more, sometimes as owners or family members. Simon describes them as authoritarian on core values yet flexible on details, and that long tenure supports long-term thinking.",
+    "text": "Leaders stay for decades and lead with both firmness and openness.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a2e",
+  "createdAt": 1798052003569,
+  "library": "business",
+  "order": 782,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Hidden Champions of the Twenty-First Century",
+  "id": "hidden-champions-of-the-twenty-first-century-2026122313"
  }
 ]
