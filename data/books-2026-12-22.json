@@ -1868,5 +1868,90 @@
     "apply": "Measure this week by how you acted, not by outcomes you couldn't control, like markets or approvals."
    }
   ]
+ },
+ {
+  "id": "defeat-into-victory-2026122222",
+  "title": "Defeat into Victory",
+  "author": "William Slim",
+  "color": "#4a2e1a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 767,
+  "source": "hourly",
+  "createdAt": 1797997975743,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Start with an honest account of your own defeat",
+    "meaning": "Slim opens with the 1942 retreat from Burma, roughly 900 miles to India, and he blames himself where he got it wrong. The candour is the point: a leader who can't study his own failures can't build an army that learns from them.",
+    "apply": "Write a one-page post-mortem on your last missed call: what you believed, what happened, what you'd change."
+   },
+   {
+    "type": "quote",
+    "text": "“Defeat is bitter. Bitter to the common soldier, but trebly bitter to his general.”",
+    "meaning": "Slim's reflection on the 1942 retreat. The soldier suffers the hardship, but the commander carries the knowledge that his decisions shaped the outcome. Ownership of results sits at the top.",
+    "apply": "When a project fails this week, take the blame publicly first, then dig into the causes privately."
+   },
+   {
+    "type": "idea",
+    "text": "After defeat, list the lessons before planning the next fight",
+    "meaning": "Back in India Slim and his staff boiled the retreat down into practical lessons: the jungle wasn't impassable, troops must be trained for it, and being cut off was not the same as being beaten. Rebuilding began with a clear diagnosis.",
+    "apply": "Turn your post-mortem into three rules your team will follow on the next attempt."
+   },
+   {
+    "type": "idea",
+    "text": "Morale rests on spirit, then mind, then material comfort",
+    "meaning": "Slim argued morale needs spiritual foundations (a cause worth fighting for), intellectual ones (belief the goal is achievable) and material ones (food, kit, mail). He put the spiritual first because only it holds under real strain.",
+    "apply": "Ask your team whether they know why the work matters and believe the plan can work. Fix the weaker answer."
+   },
+   {
+    "type": "idea",
+    "text": "Tell people the truth, face to face",
+    "meaning": "Slim toured his units constantly and spoke to soldiers plainly about the situation, the plan and their part in it. A forgotten army at the bottom of the supply list needed to hear from its commander directly.",
+    "apply": "Skip one status email this week and explain the plan in person, including the hard parts."
+   },
+   {
+    "type": "idea",
+    "text": "Sickness was beating the army more than the enemy",
+    "meaning": "Malaria and other diseases took far more men out of the line than Japanese action. Slim treated preventive medicine as a command duty, enforcing anti-malarial drugs and holding officers accountable when their units fell sick.",
+    "apply": "Find the unglamorous problem quietly draining your team's capacity and assign it a clear owner."
+   },
+   {
+    "type": "idea",
+    "text": "When cut off, stand firm and be supplied from the air",
+    "meaning": "The Japanese won in 1942 by slipping round flanks and setting roadblocks behind British units, which then retreated. Slim's answer was to hold fast in defended boxes and drop supplies by air, turning the encirclers into the encircled.",
+    "apply": "Next time a competitor outflanks you, ask whether holding your position is stronger than reacting."
+   },
+   {
+    "type": "idea",
+    "text": "The Admin Box proved the Japanese could be held",
+    "meaning": "In early 1944 in the Arakan, 7th Indian Division was surrounded but held its ground, supplied by air, until the attackers ran out of food and ammunition. It was the first major British success against a big Japanese offensive in Burma.",
+    "apply": "Look for a small, visible win that proves a new approach works before rolling it out widely."
+   },
+   {
+    "type": "idea",
+    "text": "Fight where the enemy's supply lines are longest",
+    "meaning": "At Imphal in 1944 Slim pulled his forces back onto the Imphal plain, making the Japanese attack across mountains at the end of their supply lines. The offensive collapsed with ruinous Japanese losses at Imphal and Kohima.",
+    "apply": "Before entering a contest, ask which side has the stretched supply line. Make the other side come to you."
+   },
+   {
+    "type": "idea",
+    "text": "Admit the misjudgement, then adapt fast",
+    "meaning": "Slim writes that he underestimated the force the Japanese could push toward Kohima, which nearly cut his lifeline. He reinforced by air and rail and recovered. He records the mistake plainly rather than hiding it.",
+    "apply": "In your next forecast, write down the one scenario you think impossible and a plan B if it happens."
+   },
+   {
+    "type": "idea",
+    "text": "Improvise when you are last in line for resources",
+    "meaning": "The 14th Army got low priority for supplies, so it built its own boats, roads and airstrips from local materials. Slim encouraged a spirit of doing without and making do rather than waiting for help that wasn't coming.",
+    "apply": "Pick one task blocked on budget or tooling and find a scrappy way to ship a version this week."
+   },
+   {
+    "type": "idea",
+    "text": "Feint at the obvious target, strike the vital one",
+    "meaning": "In 1945 Slim let the Japanese think his main blow would fall at Mandalay while a hidden corps crossed the Irrawaddy and seized Meiktila, their key supply hub. Cut off, the Japanese army in central Burma broke.",
+    "apply": "Map your competitor's true centre of gravity, the thing everything depends on, and aim there."
+   }
+  ]
  }
 ]
