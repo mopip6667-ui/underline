@@ -508,5 +508,90 @@
     "apply": "Ask who would benefit if your shelved project existed, then email one of them a progress update to create accountability."
    }
   ]
+ },
+ {
+  "id": "the-book-of-chivalry-2026122306",
+  "title": "The Book of Chivalry",
+  "author": "Geoffroi de Charny",
+  "color": "#2b2350",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 775,
+  "source": "hourly",
+  "createdAt": 1798026800101,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A working knight's manual, written by a man who fought.",
+    "meaning": "Geoffroi de Charny was a veteran French knight who wrote this around 1350, probably for King John II's new Company of the Star. It is not a romance but practical guidance on how a man-at-arms should live, written by someone who had been wounded and captured in war.",
+    "apply": "Before taking advice this week, check the source: has this person actually done the thing? Weight practitioners' views above theorists'."
+   },
+   {
+    "type": "idea",
+    "text": "He who does more is worth more.",
+    "meaning": "Charny's refrain, repeated through the book. Every honourable deed earns respect, but those who go further, take more risk and endure more deserve more honour. Worth is measured by what you do, not by birth or talk.",
+    "apply": "Pick one project where you'd normally do the minimum. Do one extra, visible step beyond the brief and note what it changes."
+   },
+   {
+    "type": "idea",
+    "text": "Jousting is good, the tournament better, real war best.",
+    "meaning": "He ranks deeds of arms in a ladder: single combat at jousts, then the group fighting of tournaments, then war at home, then campaigns in distant lands. Each rung asks more and so earns more. Practice matters, but the real test is the real thing.",
+    "apply": "Rank your own work: drills, internal projects, live client work. Move one hour this week from practice to the real arena."
+   },
+   {
+    "type": "idea",
+    "text": "Never despise small beginnings; every honourable deed counts.",
+    "meaning": "Despite the ladder, Charny praises anyone who starts. The young man at his first joust deserves credit, because doing something beats doing nothing. The point is to keep climbing, not to sneer at the lower rungs.",
+    "apply": "Encourage one junior colleague's first attempt at something this week, specifically and in public."
+   },
+   {
+    "type": "idea",
+    "text": "Prowess without good sense is dangerous.",
+    "meaning": "Charny admires boldness but warns that courage without judgment wastes lives and loses battles. The ideal man of worth joins bravery to wisdom, knowing when to press and when to hold. Recklessness is not the same as valour.",
+    "apply": "Before your next bold call, write the downside case in two lines. Act only if you can live with it."
+   },
+   {
+    "type": "idea",
+    "text": "The knight's life is harder than any monk's.",
+    "meaning": "He describes the hardships plainly: bad food, sleepless nights, cold, heat, fear, wounds and the risk of death or capture. He argues this order of chivalry demands more suffering than religious orders, so it should be lived with seriousness, not for show.",
+    "apply": "List the unglamorous parts of your role you resent. Choose one to do well this week without complaint."
+   },
+   {
+    "type": "idea",
+    "text": "Comfort and luxury soften a fighting man.",
+    "meaning": "Charny warns against loving soft beds, rich food and idle pleasure. Those who seek ease first will not bear hardship when it comes. Discipline in small comforts prepares a person for the moments that really test them.",
+    "apply": "Cut one easy comfort this week, like the snooze button or the afternoon scroll, and use the time on harder work."
+   },
+   {
+    "type": "idea",
+    "text": "Dress modestly; fine clothes don't make a worthy man.",
+    "meaning": "He criticises men-at-arms who spend on showy clothes and ornaments while neglecting their skill and equipment. Display is no substitute for substance, and vanity draws attention to the wrong things.",
+    "apply": "Audit where your effort goes: polish or substance? Shift an hour from presentation to the analysis underneath."
+   },
+   {
+    "type": "idea",
+    "text": "Honourable love can spur a man to greater deeds.",
+    "meaning": "Charny accepts that young men may love a lady, and says such love, kept honourable and discreet, can inspire them to win honour. Like his age, he treats love as a motive for excellence, not a distraction from it.",
+    "apply": "Write down who you're really working for, a family, a mentor, a cause. Keep it where you'll see it on hard days."
+   },
+   {
+    "type": "idea",
+    "text": "All prowess is a gift from God; claim no credit.",
+    "meaning": "Charny was deeply devout. He insists that strength, skill and victory come from God, so a man of worth should stay humble and thankful rather than boast. Pride, he warns, leads men to fall.",
+    "apply": "After your next win, credit the people and luck behind it before you mention your own part."
+   },
+   {
+    "type": "idea",
+    "text": "Those who lead must be the most worthy.",
+    "meaning": "He argues that kings, princes and great lords carry the heaviest duty: to rule justly, choose loyal and wise counsellors, and set the example. High rank demands more, not less, of the person who holds it.",
+    "apply": "If you manage anyone, ask yourself: would I want my team to copy how I worked this week? Fix one habit that fails the test."
+   },
+   {
+    "type": "idea",
+    "text": "He died as he wrote: carrying the Oriflamme at Poitiers.",
+    "meaning": "In 1356 Charny bore France's sacred battle standard at Poitiers and was killed defending the king. His death gave his book unusual authority: he had lived by the code of hardship and honour he described.",
+    "apply": "Pick one principle you often state and check whether your calendar this week actually reflects it."
+   }
+  ]
  }
 ]
