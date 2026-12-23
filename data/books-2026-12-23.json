@@ -1358,5 +1358,90 @@
   "source": "hourly",
   "title": "The Problems of Philosophy",
   "id": "the-problems-of-philosophy-2026122315"
+ },
+ {
+  "id": "ogilvy-on-advertising-2026122316",
+  "title": "Ogilvy on Advertising",
+  "author": "David Ogilvy",
+  "color": "#6a1e2c",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 785,
+  "source": "hourly",
+  "createdAt": 1798062795568,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "We sell — or else.",
+    "meaning": "Ogilvy's agency motto, and the spine of the book. An ad exists to move product, not to entertain, win awards or flatter its creators. He judged every campaign by what it sold.",
+    "apply": "Before your next pitch or memo, write one line: what should the reader do after seeing this? Cut anything that doesn't serve it."
+   },
+   {
+    "type": "idea",
+    "text": "Do your homework before writing a single word.",
+    "meaning": "Ogilvy insisted on studying the product, the buyers and the competition first. Most weak advertising, he argued, comes from people who skip the research and start being creative.",
+    "apply": "Spend an hour on primary sources for your current project: customer reviews, filings or call notes, before forming a view."
+   },
+   {
+    "type": "idea",
+    "text": "Positioning: decide what the product is, and for whom.",
+    "meaning": "He called positioning the most important decision. His example: Dove could have been a detergent bar for men's dirty hands, but was positioned as a toilet bar for women with dry skin, and it worked.",
+    "apply": "Write a one-sentence positioning for something you own or cover: what it does, for whom, versus what alternative."
+   },
+   {
+    "type": "idea",
+    "text": "Every ad is an investment in the brand's personality.",
+    "meaning": "Ogilvy argued a brand's image is built over years by everything it does. Cheap price promotions and inconsistent tone erode it, while a steady, distinctive personality earns loyalty and pricing power.",
+    "apply": "When analysing a consumer company, check whether its promotion intensity is rising. Heavy discounting can signal a weakening brand."
+   },
+   {
+    "type": "idea",
+    "text": "Without a big idea, an ad goes unnoticed.",
+    "meaning": "Research and discipline are necessary but not enough. A campaign needs one striking, simple idea that grabs attention and can run for years. Ogilvy admitted such ideas are rare.",
+    "apply": "Distil your current proposal into one memorable idea. If you can't state it in a sentence, keep working before you present."
+   },
+   {
+    "type": "idea",
+    "text": "Make the product the hero.",
+    "meaning": "Ogilvy distrusted ads where celebrities, jokes or scenery upstage what is being sold. The product and its benefit should be at the centre, shown clearly and plainly.",
+    "apply": "Review your last deck or report. Is the main finding on the first slide or page, or buried under background?"
+   },
+   {
+    "type": "idea",
+    "text": "Most people read only the headline, so make it sell.",
+    "meaning": "He reported that on average five times as many people read the headline as the body copy. A headline that doesn't promise a benefit wastes most of the money spent on the ad.",
+    "apply": "Rewrite the subject line of your next important email so it states the key point or ask on its own."
+   },
+   {
+    "type": "idea",
+    "text": "Specific facts persuade better than adjectives.",
+    "meaning": "His famous Rolls-Royce ad led with the line that at 60 mph the loudest noise was the electric clock, a fact taken from a motoring report. Concrete, checkable details beat vague superlatives.",
+    "apply": "Replace one adjective in your next write-up (strong, great, attractive) with the number or fact behind it."
+   },
+   {
+    "type": "idea",
+    "text": "Long copy can outsell short copy when it informs.",
+    "meaning": "Ogilvy found that readers interested in a product will read long, fact-filled ads, and that these often sell more. Length isn't the problem; dullness is.",
+    "apply": "Don't cut detail your audience needs to decide. Cut throat-clearing instead, and keep the substance."
+   },
+   {
+    "type": "idea",
+    "text": "Learn from direct response: it measures what sells.",
+    "meaning": "Mail-order advertisers know exactly which ads work, because sales come back coupon by coupon. Ogilvy urged general advertisers to study their methods instead of guessing.",
+    "apply": "Pick one recurring decision you make on instinct and set up a simple test or tracking sheet to see what actually works."
+   },
+   {
+    "type": "idea",
+    "text": "Don't drop a winning campaign because you're bored of it.",
+    "meaning": "Clients and agencies tire of ads long before the public does. Ogilvy urged repeating a successful campaign until it stops selling, since each new audience hasn't seen it yet.",
+    "apply": "Before changing a process or pitch that works, check the results, not your boredom. Keep it until the data says otherwise."
+   },
+   {
+    "type": "idea",
+    "text": "Never run an ad you wouldn't want your family to see.",
+    "meaning": "Ogilvy held that honesty was good business: deceptive ads betray consumers, damage the brand and invite regulation. He treated buyers as intelligent people, not dupes.",
+    "apply": "Read your next client-facing claim as a sceptical customer would. Remove anything you couldn't defend if questioned."
+   }
+  ]
  }
 ]
