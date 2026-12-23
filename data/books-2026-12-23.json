@@ -1528,5 +1528,90 @@
     "apply": "Schedule a 20-minute block this week to apply one technique (quota, reversal or random word) to a real problem."
    }
   ]
+ },
+ {
+  "id": "the-man-who-changed-everything-2026122318",
+  "title": "The Man Who Changed Everything",
+  "author": "Basil Mahon",
+  "color": "#1a2f55",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 787,
+  "source": "hourly",
+  "createdAt": 1798069975323,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Relentless curiosity starts with asking how things work",
+    "meaning": "As a boy at Glenlair, Maxwell pestered adults with \"What's the go o' that?\" Mahon shows that his genius grew from this habit of taking nothing for granted and demanding the mechanism behind everyday things.",
+    "apply": "Pick one process at work you use but don't understand, such as a pricing model or a data feed, and trace how it actually works."
+   },
+   {
+    "type": "idea",
+    "text": "Publish early: Maxwell's first paper came at fourteen",
+    "meaning": "His method for drawing oval curves was presented to the Royal Society of Edinburgh in 1846, read out by a professor because Maxwell was thought too young. Serious work does not have to wait for credentials.",
+    "apply": "Share one rough analysis with a senior colleague this week instead of polishing it until it feels safe."
+   },
+   {
+    "type": "idea",
+    "text": "Prove ideas in the real world, not just on paper",
+    "meaning": "Maxwell studied colour vision with spinning tops and colour boxes, and in 1861 helped make the first colour photograph, a tartan ribbon, using three filtered images. Theory and hands-on experiment fed each other.",
+    "apply": "Test one assumption in your current model against real data or a customer call before you rely on it."
+   },
+   {
+    "type": "idea",
+    "text": "Saturn's rings had to be countless tiny pieces",
+    "meaning": "In his 1859 Adams Prize essay Maxwell showed that solid or liquid rings would be unstable, so they must be made of many separate particles. The Voyager probes later confirmed it, more than a century on.",
+    "apply": "When an explanation seems obvious, ask what would make it physically impossible, and see what survives."
+   },
+   {
+    "type": "idea",
+    "text": "Average the crowd: physics goes statistical",
+    "meaning": "Maxwell described gas molecules not one by one but by a distribution of speeds. This was one of the first uses of statistics as a law of nature, the root of statistical mechanics.",
+    "apply": "Stop forecasting single outcomes; describe a range of results with rough odds for your next big estimate."
+   },
+   {
+    "type": "idea",
+    "text": "A strange prediction, checked in his own attic",
+    "meaning": "Kinetic theory implied a gas's viscosity does not depend on its pressure, which seemed absurd. Maxwell and his wife Katherine tested it at home and found it held. He trusted reasoning, then checked it.",
+    "apply": "Find one counterintuitive conclusion in your work and design a cheap test that could prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Faraday's intuition needed a translator",
+    "meaning": "Faraday pictured lines of force filling space but lacked advanced mathematics. Maxwell took those pictures seriously and turned them into equations, showing how one mind's intuition can become another's theory.",
+    "apply": "Pair with a colleague whose strengths differ from yours and turn one of their hunches into numbers."
+   },
+   {
+    "type": "idea",
+    "text": "A clumsy model led to a profound discovery",
+    "meaning": "In 1861–62 Maxwell imagined space as spinning vortices linked by \"idle wheels.\" The model was odd, but it predicted waves travelling at about the speed of light, so he concluded light is electromagnetic.",
+    "apply": "Build a rough, admittedly imperfect model of a problem you're stuck on; use it to generate predictions."
+   },
+   {
+    "type": "idea",
+    "text": "Then throw away the scaffolding",
+    "meaning": "In his 1865 paper on the electromagnetic field Maxwell dropped the mechanical gears and kept only the equations. Mahon shows his willingness to discard a beloved picture once the deeper structure was clear.",
+    "apply": "Review a process or thesis you built and strip out the parts that were only there to get you started."
+   },
+   {
+    "type": "idea",
+    "text": "The demon that made the second law a matter of odds",
+    "meaning": "Maxwell imagined a tiny being sorting fast and slow molecules to make heat flow backwards. The thought experiment showed the second law of thermodynamics is statistical, overwhelmingly likely rather than absolute.",
+    "apply": "Label which of your team's 'rules' are true laws and which are just very likely patterns that can break."
+   },
+   {
+    "type": "idea",
+    "text": "He also founded the science of feedback",
+    "meaning": "His 1868 paper \"On Governors\" analysed the devices that regulate steam engines and laid foundations for control theory. Mahon shows how wide Maxwell ranged, from colour to machines to the cosmos.",
+    "apply": "Map one feedback loop in your business, such as pricing to demand, and note where it could overshoot."
+   },
+   {
+    "type": "idea",
+    "text": "Build the lab that outlives you",
+    "meaning": "As first Cavendish Professor at Cambridge from 1871, Maxwell designed the Cavendish Laboratory, later home to the discovery of the electron. He died at 48 in 1879, before Hertz confirmed his waves.",
+    "apply": "Invest an hour this week in a tool, template or habit your team will still use after you move on."
+   }
+  ]
  }
 ]
