@@ -933,5 +933,90 @@
     "apply": "Ask whether your team would run well if you vanished for a month. Write down the one decision only you make and teach it to someone."
    }
   ]
+ },
+ {
+  "id": "pre-suasion-2026122311",
+  "title": "Pre-Suasion",
+  "author": "Robert Cialdini",
+  "color": "#24405a",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 780,
+  "source": "hourly",
+  "createdAt": 1798044819207,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Win the moment before the message, not just the message",
+    "meaning": "Cialdini's core claim is that what a communicator does just before delivering a request shapes how it is received. By arranging what the audience is thinking about first, you make them receptive before they've heard a single argument.",
+    "apply": "Before your next pitch or ask, decide what you want the listener thinking about in the minute beforehand, and open with that."
+   },
+   {
+    "type": "idea",
+    "text": "Whatever holds our attention seems to matter more",
+    "meaning": "When something is focal, we overrate its importance and assume it is a cause. Media shape what people think about simply by what they cover, and the same bias works in meetings, interviews and negotiations.",
+    "apply": "In your next memo, put the one factor you most want weighed first and give it the most space."
+   },
+   {
+    "type": "idea",
+    "text": "One opening question can tilt a whole decision",
+    "meaning": "In one study, people asked first whether they saw themselves as adventurous became much more willing to try a new product. The question pointed attention at a trait that fit the request, so saying yes felt consistent.",
+    "apply": "Before asking a colleague to take on a new project, ask what kind of challenges they enjoy most."
+   },
+   {
+    "type": "idea",
+    "text": "Background cues quietly set the buyer's priorities",
+    "meaning": "Shoppers on a furniture site with fluffy clouds in the background cared more about comfort; with coins in the background, more about price. Images and words prime certain concepts, and those concepts then steer choices.",
+    "apply": "Look at the cover slide and first image of your next deck. Ask which priority they prime, and change them if it's the wrong one."
+   },
+   {
+    "type": "idea",
+    "text": "Primed goals can make people work harder",
+    "meaning": "Cialdini reports that fundraising callers raised more when their call sheets showed a photo of a runner winning a race. Cues of achievement in the setting nudged them toward achievement goals without their noticing.",
+    "apply": "Put a visible reminder of your team's best result where people work, such as a chart of a past win."
+   },
+   {
+    "type": "idea",
+    "text": "Threat, sex and novelty grab attention automatically",
+    "meaning": "Some cues command attention because noticing them once mattered for survival. But they backfire when they don't fit the goal: fear appeals work best paired with a clear, doable fix.",
+    "apply": "If you warn a client about a risk, always attach one specific step they can take today to reduce it."
+   },
+   {
+    "type": "idea",
+    "text": "The self, the unfinished and the mysterious hold attention",
+    "meaning": "We stay focused on what is about us, on tasks left incomplete, and on puzzles we want solved. Framing a lesson or pitch as a mystery to unravel keeps an audience engaged to the end.",
+    "apply": "Open your next presentation with an unanswered question about the data, and resolve it near the end."
+   },
+   {
+    "type": "idea",
+    "text": "Admit a weakness early to earn trust",
+    "meaning": "Communicators who mention a drawback before their strongest points come across as more honest. That credibility then makes the strengths that follow more persuasive.",
+    "apply": "In your next investment write-up, state the biggest risk up front, then make your case."
+   },
+   {
+    "type": "idea",
+    "text": "Six principles of influence gain a seventh: unity",
+    "meaning": "Cialdini's earlier work named reciprocity, liking, social proof, authority, scarcity and consistency. Pre-Suasion adds unity: we say yes more readily to people we see as part of our own group.",
+    "apply": "Before a hard request, name one real group you share with the other person, such as a school, city or past project."
+   },
+   {
+    "type": "idea",
+    "text": "Unity grows from being together and acting together",
+    "meaning": "Shared identity comes from kinship and place, but also from doing things in sync: singing, marching, building something jointly. Coordinated action makes people feel like one unit and more willing to help.",
+    "apply": "Run your next team kickoff as a short joint working session rather than a slide presentation."
+   },
+   {
+    "type": "idea",
+    "text": "Ask for advice, not opinions, to build partnership",
+    "meaning": "When you ask someone for advice, they tend to step into your shoes and feel like a co-creator. Asking for an opinion or expectation keeps them a detached critic.",
+    "apply": "Send a draft to a key stakeholder this week asking, \"What advice would you give me on this?\""
+   },
+   {
+    "type": "idea",
+    "text": "Pre-suasion only pays off if it's ethical",
+    "meaning": "Cialdini warns that tricks which mislead may win once but cost far more later. He argues organisations that tolerate dishonest persuasion end up with staff who cheat the organisation too.",
+    "apply": "Review one sales or marketing script you use and cut any line that implies something you can't back up."
+   }
+  ]
  }
 ]
