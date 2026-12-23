@@ -1613,5 +1613,90 @@
   "shelf": "life",
   "source": "hourly",
   "title": "The Hidden Life of Trees"
+ },
+ {
+  "id": "money-2026122219",
+  "author": "Jacob Goldstein",
+  "cards": [
+   {
+    "apply": "List the assets in your portfolio whose value rests mainly on collective belief. Note what would break that belief for each.",
+    "meaning": "Goldstein's core claim: money is a shared fiction, like a language or a law. It isn't a natural fact but a set of human choices, and those choices can be redesigned, which is why its form keeps changing.",
+    "text": "Money works only because everyone agrees it does",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time you explain a market, start with who trusts whom. Credit and relationships usually come before cash.",
+    "meaning": "The classic story says people bartered until money solved the problem. Goldstein notes anthropologists have found little evidence of whole barter economies; communities relied on gifts, obligations and informal credit.",
+    "text": "Barter economies are mostly a textbook myth",
+    "type": "idea"
+   },
+   {
+    "apply": "Check one currency or asset you hold for the risk of over-issuance. Ask who controls supply and what restrains them.",
+    "meaning": "Merchants in Sichuan used paper notes, and the state took over issuing them under the Song. Later dynasties printed too much, inflation followed, and paper money eventually fell out of use there.",
+    "text": "China printed paper money centuries before Europe",
+    "type": "idea"
+   },
+   {
+    "apply": "When you read a bank's results, link loan growth to deposit growth. Lending is how banks expand the money supply.",
+    "meaning": "In 17th-century London, goldsmiths stored coins and issued receipts that began circulating as money. Lending out more than they held was the birth of fractional reserve banking: banks create money when they lend.",
+    "text": "Goldsmiths' receipts turned into bank money",
+    "type": "idea"
+   },
+   {
+    "apply": "Before buying a hot asset, ask whether its price relies on new money flowing in. Write the exit trigger in advance.",
+    "meaning": "Law persuaded France to adopt paper money through his bank and tied it to the Mississippi Company. Shares soared, then crashed in 1720. Goldstein argues some of Law's ideas about money were ahead of their time.",
+    "text": "John Law's paper money boom ended in a bubble",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your cash holdings against deposit insurance limits this week, and spread any excess across institutions.",
+    "meaning": "Because banks lend out most deposits, a rush of withdrawals can sink even a sound bank. Much of the history of money is about building backstops, like central banks and deposit insurance, to stop runs.",
+    "text": "Bank runs are what makes banking fragile",
+    "type": "idea"
+   },
+   {
+    "apply": "When markets panic, watch the central bank's lending facilities as closely as interest rates. They signal how far it'll go.",
+    "meaning": "Walter Bagehot's 19th-century rule for crises was to lend freely, at a high rate, against good collateral. That idea still guides how central banks halt panics.",
+    "text": "Central banks became lenders of last resort",
+    "type": "idea"
+   },
+   {
+    "apply": "In your macro notes, track how much policy freedom a country actually has. Fixed pegs trade flexibility for credibility.",
+    "meaning": "Gold limited how much money governments could create. Goldstein shows that countries that left gold earlier, like Britain in 1931, tended to recover sooner than those that clung on.",
+    "text": "The gold standard deepened the Great Depression",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat currency rules as reversible. Stress-test one investment for a sudden change in exchange or monetary policy.",
+    "meaning": "In 1933 the US stopped domestic gold convertibility and Roosevelt raised the gold price in small, sometimes arbitrary steps. The point landed: a government can change what a dollar is.",
+    "text": "FDR's gold experiment proved money was a policy choice",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a company in a currency union, check its exposure to a single member's fiscal stress, not just the euro.",
+    "meaning": "Countries shared a currency and central bank but kept separate budgets and banking systems. In the debt crisis, members like Greece couldn't devalue or print, which made adjustment brutal.",
+    "text": "The euro created one money without one government",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where a business gets its short-term funding. Anything that rolls over overnight can disappear in a panic.",
+    "meaning": "Much short-term funding had moved into repo markets and money market funds outside traditional banking rules. When trust broke, they suffered a classic run, and the Fed stepped in far beyond regular banks.",
+    "text": "2008 was a run on shadow banks",
+    "type": "idea"
+   },
+   {
+    "apply": "If you hold crypto, write down what has to stay true for others to keep trusting it. Revisit that list each quarter.",
+    "meaning": "Bitcoin tried to create money with no central bank, run by code and a fixed supply. Goldstein treats it as another test of the same old question: what will people trust enough to use as money?",
+    "text": "Bitcoin is the latest experiment in what money can be",
+    "type": "idea"
+   }
+  ],
+  "color": "#1f3a2a",
+  "createdAt": 1797987250517,
+  "library": "finance",
+  "order": 764,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Money: The True Story of a Made-Up Thing"
  }
 ]
