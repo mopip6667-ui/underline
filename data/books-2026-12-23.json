@@ -1443,5 +1443,90 @@
     "apply": "Read your next client-facing claim as a sceptical customer would. Remove anything you couldn't defend if questioned."
    }
   ]
+ },
+ {
+  "id": "lateral-thinking-2026122317",
+  "title": "Lateral Thinking",
+  "author": "Edward de Bono",
+  "color": "#3d2a14",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 786,
+  "source": "hourly",
+  "createdAt": 1798066381331,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Vertical thinking digs deeper; lateral thinking digs elsewhere.",
+    "meaning": "De Bono contrasts logical, step-by-step thinking, which develops one pattern, with lateral thinking, which moves sideways to find new patterns. Both are needed, but schools and offices train almost only the first.",
+    "apply": "Before refining your current plan this week, spend ten minutes asking what a completely different approach would look like."
+   },
+   {
+    "type": "idea",
+    "text": "The mind is a pattern-making system, and patterns trap us.",
+    "meaning": "He argues the brain organises information into stable patterns so we can act fast. The same efficiency makes it hard to see a situation any other way once a pattern has formed.",
+    "apply": "Pick one recurring problem at work and write down the assumption you always start from. Then list two other starting points."
+   },
+   {
+    "type": "idea",
+    "text": "Lateral thinking does not need every step to be right.",
+    "meaning": "Vertical thinking must be correct at each step. Lateral thinking may pass through wrong or absurd ideas on the way to a useful one, because the aim is movement, not judgment.",
+    "apply": "In your next brainstorm, ban the phrase \"that won't work\" for the first fifteen minutes."
+   },
+   {
+    "type": "idea",
+    "text": "Generate alternatives on purpose, even when one looks fine.",
+    "meaning": "De Bono suggests setting a quota: find, say, four ways of looking at something before choosing. The first adequate answer usually stops the search before the best one appears.",
+    "apply": "For one decision this week, force yourself to write four genuinely different options before you pick."
+   },
+   {
+    "type": "idea",
+    "text": "Challenge the way things are done, without attacking them.",
+    "meaning": "His \"challenge\" asks why something is done this way and whether it must be, not because it is wrong but because it may simply be habit. Many practices survive only because nobody questions them.",
+    "apply": "Choose one routine report or meeting and ask: why does it exist, and what would happen if it changed shape?"
+   },
+   {
+    "type": "idea",
+    "text": "Suspend judgment so weak ideas can grow into strong ones.",
+    "meaning": "Early evaluation kills ideas before they have been developed. De Bono advises delaying judgment so an idea can be used as a stepping stone, even if it is never adopted itself.",
+    "apply": "When a colleague floats an odd idea, ask \"what's useful in this?\" before saying what's wrong with it."
+   },
+   {
+    "type": "idea",
+    "text": "Name the dominant idea that is quietly running the show.",
+    "meaning": "Every situation has dominant ideas that organise how we see it. Spelling them out loosens their grip, and the \"crucial factors\" we assume must stay fixed are often less fixed than they seem.",
+    "apply": "Write a one-line statement of the dominant idea behind a project you're stuck on, then question it."
+   },
+   {
+    "type": "idea",
+    "text": "Break a problem into pieces and rearrange them.",
+    "meaning": "Fractionation splits a situation into parts so they can be recombined in new ways. The pieces need not be the natural ones; any useful split helps escape the original whole.",
+    "apply": "Break a stuck deal or project into five components, then sketch one alternative arrangement of them."
+   },
+   {
+    "type": "idea",
+    "text": "Turn the problem upside down and see what falls out.",
+    "meaning": "The reversal method flips a situation: instead of the police directing traffic, the traffic directs the police. Most reversals are silly, but they jolt the mind into a new position from which better ideas appear.",
+    "apply": "Restate one current goal in reverse (\"how could we lose this client?\") and note which answers reveal real risks."
+   },
+   {
+    "type": "idea",
+    "text": "A random word can open a door logic never would.",
+    "meaning": "De Bono's random entry technique picks an unrelated word and connects it to the problem. Because the brain is forced to link the two, it travels down paths it would never choose deliberately.",
+    "apply": "Open a book at random, take the first noun, and spend five minutes linking it to your hardest problem."
+   },
+   {
+    "type": "idea",
+    "text": "\"Po\" marks an idea as a provocation, not a proposal.",
+    "meaning": "He coined \"po\" to signal a statement offered to provoke movement rather than to be judged true or false. It gives permission to say something deliberately unreasonable and see where it leads.",
+    "apply": "Try one \"po\" statement in a meeting this week, clearly flagged as a provocation, and see what ideas it sparks."
+   },
+   {
+    "type": "idea",
+    "text": "Creativity is a skill you can practise, not a gift.",
+    "meaning": "The book's central claim is that lateral thinking can be taught with deliberate techniques, like any other thinking habit. Waiting for inspiration is optional once you have tools to produce it.",
+    "apply": "Schedule a 20-minute block this week to apply one technique (quota, reversal or random word) to a real problem."
+   }
+  ]
  }
 ]
