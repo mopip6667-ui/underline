@@ -168,5 +168,90 @@
    }
   ],
   "createdAt": 1798008797604
+ },
+ {
+  "author": "Tacitus",
+  "cards": [
+   {
+    "apply": "When you read a company's own account of its past, ask who could have contradicted it at the time. Seek one outside source before you rely on it.",
+    "meaning": "Tacitus opens by saying the record of the emperors was bent twice: by fear while they lived and by hatred after they died. He writes the Annals to fix both distortions, a warning that history written near power is rarely honest.",
+    "text": "The histories of Tiberius, Caius, Claudius, and Nero, while they were in power, were falsified through terror",
+    "type": "quote"
+   },
+   {
+    "apply": "Before your next recommendation, write down one fact that cuts against your view and say how it changes your conclusion.",
+    "meaning": "His famous promise (in Latin, sine ira et studio) is to judge the emperors on evidence, not grudges. He had no personal stake, he says, so he can be fair, an ideal every analyst claims and few keep.",
+    "text": "without either bitterness or partiality",
+    "type": "quote"
+   },
+   {
+    "apply": "Look at one incentive scheme at work and ask what each group is being paid in, money, comfort or status, and what they gave up for it.",
+    "meaning": "Augustus didn't abolish the Republic by force; he bought each group with what it wanted most. After decades of civil war, people traded freedom for peace and barely noticed the trade.",
+    "text": "Augustus won over the soldiers with gifts, the populace with cheap corn, and all men with the sweets of repose",
+    "type": "quote"
+   },
+   {
+    "apply": "In your next meeting, notice whether people are agreeing with the boss before the facts are in. Ask one honest question yourself.",
+    "meaning": "When Tiberius took power in AD 14, the elite rushed to flatter him. Tacitus's point is that tyranny is not only imposed from above; it is volunteered by those who fear losing their place.",
+    "text": "Meanwhile at Rome people plunged into slavery- consuls, senators, knights.",
+    "type": "quote"
+   },
+   {
+    "apply": "Audit one rule in your team that is vague enough to be used against anyone. Propose a clearer test for when it applies.",
+    "meaning": "Under Tiberius, charges of maiestas (offending the emperor's dignity) let informers win rewards by accusing the rich. Tacitus shows how vague rules plus paid accusers corrode trust across a whole society.",
+    "text": "Treason trials turned the law into a weapon",
+    "type": "idea"
+   },
+   {
+    "apply": "Watch for the person who controls access to a decision-maker. Make sure key information reaches leaders by more than one route.",
+    "meaning": "Sejanus, prefect of the Praetorian Guard, rose by flattering Tiberius while ruling others harshly. As Tiberius withdrew to Capri, Sejanus became the gatekeeper to power, until his sudden fall and execution in AD 31.",
+    "text": "He was as cringing as he was imperious",
+    "type": "quote"
+   },
+   {
+    "apply": "If you lead a rising star, make their success visibly yours to celebrate. Credit shared openly removes the rivalry others will imagine.",
+    "meaning": "Germanicus, Tiberius's adopted son, was loved by the army and people. His death in Syria in AD 19 led to the trial of the governor Piso, and Tacitus lets suspicion fall on Tiberius without proving it.",
+    "text": "A popular heir is a threat to a suspicious ruler",
+    "type": "idea"
+   },
+   {
+    "apply": "Before adding a new approval step, ask what trust failure it patches. Fix the cause if you can, and retire one old rule for each new one.",
+    "meaning": "Tacitus traces how Rome piled up laws as its virtue declined, many passed for individual cases. More rules, he suggests, are often a symptom of lost trust rather than a cure for it.",
+    "text": "laws were most numerous when the commonwealth was most corrupt.",
+    "type": "quote"
+   },
+   {
+    "apply": "Map who actually shapes your boss's or client's decisions. Build relationships with them, and be wary when one voice filters everything.",
+    "meaning": "Claudius appears ruled by his freedmen and wives, Messalina and then Agrippina, who used their closeness to grant favors and destroy rivals. Agrippina's maneuvering secured the throne for her son Nero.",
+    "text": "Whoever controls access controls the emperor",
+    "type": "idea"
+   },
+   {
+    "apply": "List the complaints your customers or staff have raised more than once. Address the oldest one this week before it compounds.",
+    "meaning": "After the Roman seizure of the Iceni kingdom and the abuse of its queen Boudica and her daughters, Britain rose in AD 60 or 61. Colchester, London and Verulamium were burned before Suetonius Paulinus crushed the revolt.",
+    "text": "Neglected grievances explode: Boudica's revolt",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project fails, check whether blame is landing on the easiest target rather than the real cause. Insist on a written root-cause review.",
+    "meaning": "After the great fire of AD 64, rumors blamed Nero, so he turned on the Christians, a group the crowd already disliked. Tacitus despises them yet sees the punishments as serving one man's cruelty, the classic scapegoat.",
+    "text": "not so much of the crime of firing the city, as of hatred against mankind.",
+    "type": "quote"
+   },
+   {
+    "apply": "Decide in advance one line you won't cross at work to please someone senior. Writing it down makes it easier to hold under pressure.",
+    "meaning": "After the failed Pisonian conspiracy of AD 65, Nero forced his old tutor Seneca to take his own life, and later Thrasea Paetus, whose quiet refusal to flatter was his crime. Tacitus honors integrity under tyranny.",
+    "text": "Dignified dissent: the deaths of Seneca and Thrasea",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e3a14",
+  "createdAt": 1798012473936,
+  "library": "history",
+  "order": 771,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "The Annals",
+  "id": "the-annals-2026122302"
  }
 ]
