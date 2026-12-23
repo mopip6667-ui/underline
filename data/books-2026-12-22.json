@@ -1783,5 +1783,90 @@
     "apply": "Write a one-page investing policy now, including what you'll do after a bad year, and reread it when tempted to quit."
    }
   ]
+ },
+ {
+  "id": "on-providence-2026122221",
+  "title": "On Providence",
+  "author": "Seneca",
+  "color": "#3a1f4a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 766,
+  "source": "hourly",
+  "createdAt": 1797994386720,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Hardship is training, not punishment",
+    "meaning": "Seneca answers Lucilius's question: why do bad things happen to good people? His reply is that a strict parent trains the child he expects most from. Difficulty is a sign you are being prepared, not abandoned.",
+    "apply": "Pick the hardest item on your list this week and treat it as deliberate practice, not bad luck."
+   },
+   {
+    "type": "quote",
+    "text": "It does not matter what you bear, but how you bear it.",
+    "meaning": "The core line of the essay. Events are outside our control; our response is not. The same setback breaks one person and strengthens another depending on how they meet it.",
+    "apply": "When something goes wrong this week, write one sentence on how you choose to respond before you react."
+   },
+   {
+    "type": "idea",
+    "text": "A strong mind colours events, not the reverse",
+    "meaning": "Seneca compares the brave mind to the sea: rivers and rain pour in without changing its taste. He doesn't deny the brave feel pain, but says their judgment stays steady and sets the tone for what happens.",
+    "apply": "Before a tough meeting, decide the tone you'll bring regardless of how others behave."
+   },
+   {
+    "type": "idea",
+    "text": "Strength needs an opponent to show itself",
+    "meaning": "Athletes ask sparring partners to hit hard, because strength fades without resistance. Seneca argues people are the same: ability you have never tested is only a guess.",
+    "apply": "Ask a sharp colleague to attack your current model or plan as hard as they can, then fix what breaks."
+   },
+   {
+    "type": "quote",
+    "text": "Unbroken prosperity cannot bear a single blow.",
+    "meaning": "Easy times leave you fragile. Someone who has never been knocked down has no practice getting up, so the first real setback hits hardest. Struggle builds a thicker skin.",
+    "apply": "Look at one part of your work that has only ever gone well, and stress-test it for a bad scenario."
+   },
+   {
+    "type": "quote",
+    "text": "No one seems to me more unhappy than the man whom no misfortune has ever befallen.",
+    "meaning": "Seneca quotes his friend, the Cynic Demetrius. A person spared every trial has never had the chance to find out what he is capable of, so his good luck is really a missed chance.",
+    "apply": "Recall a past setback and note one skill it forced you to build. Use that when facing the next one."
+   },
+   {
+    "type": "idea",
+    "text": "You can't know yourself without a test",
+    "meaning": "A pilot is judged in a storm, a soldier in battle. Seneca says we cannot know how we would bear poverty, criticism or loss while we sit comfortably among riches and applause.",
+    "apply": "Volunteer for one stretch assignment this month where the outcome is genuinely uncertain."
+   },
+   {
+    "type": "quote",
+    "text": "Misfortune is virtue's opportunity.",
+    "meaning": "Seneca reframes bad events as openings. Courage, patience and integrity only become visible when something pushes against them. Without the push, the virtue stays hidden even from you.",
+    "apply": "When a deal or project falls apart, list what it lets you show: candour, calm, follow-through."
+   },
+   {
+    "type": "idea",
+    "text": "Too much comfort is the most harmful excess",
+    "meaning": "Seneca warns that a life sheltered from every draft leaves you unable to bear the gentlest breeze. Excess comfort, he says, clouds judgment and blurs the line between true and false.",
+    "apply": "Drop one small comfort this week, like the taxi or the snooze button, to remind yourself you can manage."
+   },
+   {
+    "type": "idea",
+    "text": "Trees shaken by wind grow the deepest roots",
+    "meaning": "A tree that wind often blows against becomes firm and plants its roots more securely; ones grown in sheltered valleys are brittle. People who live with some stress learn to stay steady.",
+    "apply": "Don't shield your team from every hard client or problem; give them stretch exposure with support."
+   },
+   {
+    "type": "quote",
+    "text": "Fire tries gold, misfortune tries brave men.",
+    "meaning": "Like metal tested in the furnace, character is proven under heat. Seneca adds that virtue's path climbs steeply and has no safe route; difficulty is built into anything worth doing.",
+    "apply": "Expect friction on your most important goal and budget time for it instead of hoping it won't come."
+   },
+   {
+    "type": "quote",
+    "text": "It is your good fortune not to need any good fortune.",
+    "meaning": "In the closing chapter, God tells the good that their goods are within them. Outward wealth is a thin veneer that cracks when shaken, while inner qualities only grow when examined closely.",
+    "apply": "Measure this week by how you acted, not by outcomes you couldn't control, like markets or approvals."
+   }
+  ]
  }
 ]

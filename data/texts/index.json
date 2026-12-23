@@ -48,7 +48,8 @@
   "theaetetus-2026121822": "theaetetus.json",
   "euthyphro-2026121923": "euthyphro.json",
   "an-enquiry-concerning-human-understanding-2026122003": "an-enquiry-concerning-human-understanding.json",
-  "timaeus-2026122102": "timaeus.json"
+  "timaeus-2026122102": "timaeus.json",
+  "on-providence-2026122221": "on-providence.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -104,7 +105,8 @@
   "theaetetus": "theaetetus.json",
   "euthyphro": "euthyphro.json",
   "anenquiryconcerninghumanunderstanding": "an-enquiry-concerning-human-understanding.json",
-  "timaeus": "timaeus.json"
+  "timaeus": "timaeus.json",
+  "onprovidence": "on-providence.json"
  },
  "meta": {
   "apology.json": {
@@ -371,6 +373,11 @@
    "title": "Timaeus",
    "author": "Plato",
    "chapters": 7
+  },
+  "on-providence.json": {
+   "title": "On Providence",
+   "author": "Seneca",
+   "chapters": 6
   }
  }
 }
