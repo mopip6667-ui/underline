@@ -1358,5 +1358,90 @@
     "apply": "Pick one opportunity on your list that sits far from your strengths and decide this week to shelve it."
    }
   ]
+ },
+ {
+  "id": "the-talent-code-2026122416",
+  "title": "The Talent Code",
+  "author": "Daniel Coyle",
+  "color": "#2e3a12",
+  "library": "work",
+  "shelf": "habits",
+  "order": 809,
+  "source": "hourly",
+  "createdAt": 1798149193825,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Talent hotbeds are built, not born.",
+    "meaning": "Coyle visited small places that turn out huge numbers of stars, like Brazilian football, a Moscow tennis club and a music camp. He argues their edge is not genes but a repeatable mix of deep practice, ignition and master coaching.",
+    "apply": "Pick one skill your career depends on and ask: what would a hotbed for this look like? Note one element you could copy this week."
+   },
+   {
+    "type": "idea",
+    "text": "Deep practice means working at the edge of failure.",
+    "meaning": "Real skill grows when you struggle just beyond your ability, make mistakes, notice them and fix them. Easy, comfortable repetition feels productive but builds little; the useful zone is uncomfortable.",
+    "apply": "Choose one task this week you can do at about 70% and practise it on purpose, logging each mistake and its fix."
+   },
+   {
+    "type": "idea",
+    "text": "Errors are the raw material of skill.",
+    "meaning": "In deep practice a mistake is information, not a verdict. Each slip shows exactly which part of the circuit needs work, so the learner who notices and corrects errors quickly improves fastest.",
+    "apply": "After your next model, memo or presentation, list three specific errors and redo just those parts."
+   },
+   {
+    "type": "idea",
+    "text": "Chunk the skill, then link the chunks.",
+    "meaning": "Experts break complex skills into small pieces, master each one, then join them into larger units. Looking at the whole thing at once overwhelms; working piece by piece makes progress visible.",
+    "apply": "Split a skill like building a DCF or pitching a deal into 4–5 parts and drill the weakest part alone for 20 minutes."
+   },
+   {
+    "type": "idea",
+    "text": "Slow it down to see what you are doing.",
+    "meaning": "Coyle describes Spartak tennis players rehearsing strokes slowly without a ball. Slowing down lets you catch errors and feel the correct movement before speed hides the flaws.",
+    "apply": "Rehearse your next key presentation at half speed, aloud, focusing on one transition at a time."
+   },
+   {
+    "type": "idea",
+    "text": "Simulation lets you fail cheaply and often.",
+    "meaning": "Edwin Link's flight trainer let pilots practise instrument flying on the ground, crash safely and try again. Small-sided Brazilian futsal works the same way, packing many more touches and decisions into each minute.",
+    "apply": "Build a low-stakes rehearsal for a high-stakes task, like a mock IC meeting or a practice negotiation with a colleague."
+   },
+   {
+    "type": "idea",
+    "text": "Myelin is Coyle's model of how skill sticks.",
+    "meaning": "Coyle frames skill as insulated nerve circuits: repeated firing wraps them in myelin, making signals faster and more accurate. Neuroscientists see this as a simplified picture, but the practical lesson holds: focused repetition rewires you.",
+    "apply": "Repeat one precise skill daily this week, even 10 minutes, rather than one long session on Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Ignition: motivation starts with a signal.",
+    "meaning": "Deep practice is hard, so people need fuel. Coyle shows that a vivid cue, like a peer succeeding, can spark lasting effort: after Se Ri Pak won the 1998 US Women's Open, a wave of South Korean golfers followed.",
+    "apply": "Find one person slightly ahead of you in your field and study how they got there; let their path make yours feel possible."
+   },
+   {
+    "type": "idea",
+    "text": "Seeing yourself in the future speeds learning.",
+    "meaning": "Coyle cites Gary McPherson's study of young musicians: children who expected to play for many years improved far faster than others with the same practice time. Long-term identity turned practice into investment.",
+    "apply": "Write one sentence describing the professional you plan to be in ten years, and keep it where you work."
+   },
+   {
+    "type": "idea",
+    "text": "Praise effort, not innate ability.",
+    "meaning": "Drawing on Carol Dweck's research, Coyle notes that children praised for being smart avoided hard tasks, while those praised for effort sought challenges. Labels about talent can quietly stop deep practice.",
+    "apply": "In your next piece of feedback to a colleague, praise a specific choice or effort, not their intelligence."
+   },
+   {
+    "type": "idea",
+    "text": "Master coaches teach in short, precise bursts.",
+    "meaning": "Researchers who watched John Wooden found almost no speeches; he gave quick, specific instructions, often showing the right way and the wrong way and then the right way again. Great coaches are information machines.",
+    "apply": "When you coach someone this week, give one specific correction in under ten seconds, then let them try again."
+   },
+   {
+    "type": "idea",
+    "text": "The best coaches know the learner deeply.",
+    "meaning": "Coyle's master coaches are often older, quiet and highly perceptive. They have deep knowledge of the skill and adjust to each student, knowing exactly what that person needs next.",
+    "apply": "Ask a senior mentor to watch you do one real task and name the single next thing you should work on."
+   }
+  ]
  }
 ]
