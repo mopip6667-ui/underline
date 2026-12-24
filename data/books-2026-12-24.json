@@ -1188,5 +1188,90 @@
    }
   ],
   "createdAt": 1798138380716
+ },
+ {
+  "id": "phishing-for-phools-2026122414",
+  "title": "Phishing for Phools",
+  "author": "George A. Akerlof & Robert J. Shiller",
+  "color": "#4a3a12",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 807,
+  "source": "hourly",
+  "createdAt": 1798141967682,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Free markets sell us what we want, including our weaknesses.",
+    "meaning": "Akerlof and Shiller argue competition does not only serve our real interests. If profit can be made from our mistakes or temptations, some seller will step in, and rivals who refuse get undercut.",
+    "apply": "List one product your company sells that profits mainly from customer error or inertia. Ask whether it would survive full transparency."
+   },
+   {
+    "type": "idea",
+    "text": "A phishing equilibrium: manipulation persists because it pays.",
+    "meaning": "The authors borrow 'phish' from email scams to mean getting people to act in the phisher's interest, not their own. In a competitive market such tricks are not rare accidents but a stable outcome.",
+    "apply": "When a deal looks unusually sweet, ask who profits if you misjudge it. Write that answer down before you sign."
+   },
+   {
+    "type": "idea",
+    "text": "Phools come in two kinds: psychological and informational.",
+    "meaning": "Psychological phools are led by emotion or cognitive bias. Informational phools act on facts that were crafted to mislead them. Both kinds can be smart, educated people.",
+    "apply": "Before a big purchase this week, name which bias the seller is leaning on: urgency, anchoring, or social proof."
+   },
+   {
+    "type": "idea",
+    "text": "Everyone carries a monkey on their shoulder.",
+    "meaning": "The 'monkey' is the authors' image for the impulsive part of us that sellers target. Our real preferences say one thing; the monkey says another, and markets cater to whichever pays more.",
+    "apply": "Remove one trigger your own monkey falls for, such as saved card details on a shopping app."
+   },
+   {
+    "type": "idea",
+    "text": "Gym members routinely pay for visits they never make.",
+    "meaning": "Citing research by DellaVigna and Malmendier, the book notes many monthly members would have saved money paying per visit. Contracts are priced around our over-optimism about future behaviour.",
+    "apply": "Audit your subscriptions today. Cancel any where your actual use would be cheaper at a pay-per-use price."
+   },
+   {
+    "type": "idea",
+    "text": "Car lots, credit cards and mortgages are built to confuse.",
+    "meaning": "The book walks through how complex pricing, hidden fees and teaser rates shift value from buyer to seller. Complexity itself is often the product being sold.",
+    "apply": "When reviewing a contract or term sheet, compute the all-in cost in one number. Refuse to decide on the monthly figure alone."
+   },
+   {
+    "type": "idea",
+    "text": "The 2008 crisis was phishing at industrial scale.",
+    "meaning": "Lenders, securitisers and buyers of mortgage bonds each passed along products whose risks were obscured. The authors see the crash as many small deceptions adding up across the system.",
+    "apply": "In equity research, trace one revenue line back to the end customer. Ask whether that customer understood what they bought."
+   },
+   {
+    "type": "idea",
+    "text": "Ratings agencies mined their own reputations for profit.",
+    "meaning": "The book describes 'reputation mining': trading on a hard-won reputation for quality while lowering that quality. Agencies paid by issuers gave top ratings to securities that later collapsed.",
+    "apply": "Check who pays for the opinions you rely on: ratings, audits, appraisals. Discount any where the payer benefits from a good verdict."
+   },
+   {
+    "type": "idea",
+    "text": "Looting: some firms profit most by going bankrupt.",
+    "meaning": "Drawing on Akerlof and Romer's earlier work on the US savings and loan crisis, the book shows how owners can extract value before failure and leave losses to creditors or taxpayers.",
+    "apply": "When analysing a lender, look at how insiders are paid. Payouts tied to short-term booked profits are a warning sign."
+   },
+   {
+    "type": "idea",
+    "text": "Tobacco, alcohol and drugs show phishing can kill.",
+    "meaning": "The authors cover how firms marketed addictive or risky products and shaped the evidence around them. In health, the cost of being phished is measured in lives, not just dollars.",
+    "apply": "Before acting on a study that backs a product, check who funded it and whether independent work agrees."
+   },
+   {
+    "type": "idea",
+    "text": "Politics gets phished too, through money and spin.",
+    "meaning": "Campaign finance and lobbying let narrow interests win policy by exploiting voters' limited attention. Information is framed to tell a story rather than inform a choice.",
+    "apply": "Pick one policy claim you've repeated lately. Find the primary data behind it before repeating it again."
+   },
+   {
+    "type": "idea",
+    "text": "Heroes, standards and rules keep markets honest.",
+    "meaning": "The book credits regulators, product testers and campaigners, such as early US food and drug reformers, with taming phishing. Markets work best when someone is paid to check the sellers.",
+    "apply": "Name one standard or check your team skips because it slows things down. Restore it for the next decision that matters."
+   }
+  ]
  }
 ]
