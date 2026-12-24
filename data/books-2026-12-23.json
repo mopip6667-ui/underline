@@ -1698,5 +1698,90 @@
     "apply": "For one bet you're making on a new technology, write down its likely harm as well as its benefit. Decide how you'd respond."
    }
   ]
+ },
+ {
+  "title": "Expected Returns",
+  "author": "Antti Ilmanen",
+  "color": "#3a1430",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 789,
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rear-view returns are a poor guide to future returns",
+    "meaning": "Ilmanen's core warning: high past returns often came from valuations rising, which makes future returns lower, not higher. Investors who extrapolate history buy most when assets are dearest.",
+    "apply": "For one asset you own, split its last decade's return into income, growth and change in valuation. Only the first two can repeat."
+   },
+   {
+    "type": "idea",
+    "text": "Judge expected returns from several angles, not one",
+    "meaning": "He looks at every return source through four lenses: historical averages, financial theory, discretionary views and forward-looking indicators like yields. Each lens is flawed alone; together they give a sturdier estimate.",
+    "apply": "Before your next allocation call, write down what history, theory and current valuations each imply. Act only where they mostly agree."
+   },
+   {
+    "type": "idea",
+    "text": "Starting yield is the best single clue to future returns",
+    "meaning": "For bonds, today's yield roughly anchors the return you will earn. For equities, dividend and earnings yields plus realistic growth do the same job. Low starting yields mean modest returns, whatever recent history says.",
+    "apply": "Compute the earnings yield plus expected real growth for your main equity holding. Compare it with what you are implicitly assuming."
+   },
+   {
+    "type": "idea",
+    "text": "The equity premium is real but smaller than history suggests",
+    "meaning": "The 20th-century US equity premium was flattered by luck, survivorship and falling valuations. Ilmanen argues a forward-looking premium over bonds is likely a few percent, not the historical 5–7%.",
+    "apply": "Rerun one retirement or fund projection with equity returns 2 points lower than your default. See whether the plan still works."
+   },
+   {
+    "type": "idea",
+    "text": "Value, carry, momentum and defensive are style premia",
+    "meaning": "Beyond asset classes, Ilmanen catalogues styles that have earned returns across many markets: buying cheap assets, high-yielding ones, recent winners and low-risk ones. Their breadth across markets makes data-mining less likely.",
+    "apply": "Check which of these four styles your portfolio is quietly tilted toward. Name the tilt so you can judge it deliberately."
+   },
+   {
+    "type": "idea",
+    "text": "Premia exist as reward for risk or because of biases",
+    "meaning": "Some returns pay you for bearing bad-times risk; others come from investors' predictable mistakes. Ilmanen keeps both explanations open, since the answer shapes how durable a premium is likely to be.",
+    "apply": "For one strategy you like, write one sentence on who is on the other side and why they accept a worse return."
+   },
+   {
+    "type": "idea",
+    "text": "Investors overpay for lottery-like assets",
+    "meaning": "Assets with small chances of huge gains, like volatile small stocks or out-of-the-money options, tend to earn poor returns. People pay for the thrill of skewness, leaving dull, steady assets underpriced.",
+    "apply": "Look at your most speculative position. Ask whether you hold it for its expected return or for the chance of a jackpot."
+   },
+   {
+    "type": "idea",
+    "text": "Selling insurance pays, until the crash arrives",
+    "meaning": "Strategies like selling volatility or high-yield carry earn steady income most years, then lose heavily in crises. Their premium is real, but it is compensation for owning disaster risk at the worst moment.",
+    "apply": "Identify any position that earns steady income by implicitly selling protection. Size it for the crash year, not the average year."
+   },
+   {
+    "type": "idea",
+    "text": "Illiquidity premia are smaller than investors hope",
+    "meaning": "Private assets promise extra return for locking money up, but smoothed valuations hide their true risk. Ilmanen argues many investors overstate this premium and may even accept less return for the comfort of smooth marks.",
+    "apply": "Next time you review a private or illiquid deal, ask what return the same exposure earns in public markets. Demand a clear spread over it."
+   },
+   {
+    "type": "idea",
+    "text": "Expected returns change over time and are partly predictable",
+    "meaning": "Premia are higher after crashes and lower after booms. Valuation signals have some power over long horizons but little over months, so timing should be gentle and patient rather than bold.",
+    "apply": "Set a rule that tilts your allocation only modestly when valuations are extreme. Write it down before the next market move."
+   },
+   {
+    "type": "idea",
+    "text": "Diversify across return sources, not just asset labels",
+    "meaning": "Many portfolios are dominated by equity risk even when they hold many funds. Spreading risk across different premia, which do not all fail together, raises the return earned per unit of risk.",
+    "apply": "Estimate what share of your portfolio's risk comes from equities. If it is above 80%, list one return source that behaves differently."
+   },
+   {
+    "type": "idea",
+    "text": "Humility and costs decide what you actually keep",
+    "meaning": "Estimates of expected returns are noisy, and trading costs, fees and taxes eat a large share of any premium. Ilmanen urges modest forecasts, broad diversification and relentless cost control.",
+    "apply": "Total every fee and cost on your portfolio as a percentage of assets. Cut the largest one that buys you no clear edge."
+   }
+  ],
+  "createdAt": 1798077176825,
+  "id": "expected-returns-2026122320"
  }
 ]
