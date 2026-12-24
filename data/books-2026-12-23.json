@@ -1783,5 +1783,90 @@
   ],
   "createdAt": 1798077176825,
   "id": "expected-returns-2026122320"
+ },
+ {
+  "id": "exorbitant-privilege-2026122321",
+  "title": "Exorbitant Privilege",
+  "author": "Barry Eichengreen",
+  "color": "#2a3d22",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 790,
+  "source": "hourly",
+  "createdAt": 1798080768408,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The dollar's global role is a privilege, not natural law",
+    "meaning": "The phrase 'exorbitant privilege' was coined in the 1960s by French finance minister Valéry Giscard d'Estaing. Eichengreen uses it to ask how the dollar won its role, what it is worth to America, and whether it can last.",
+    "apply": "List which of your holdings or cash flows are priced in dollars, and note what a 20% dollar move would do to each."
+   },
+   {
+    "type": "idea",
+    "text": "Before 1914 the dollar played almost no international role",
+    "meaning": "Despite America's huge economy, it had no central bank and no market for trade bills, so even US trade was financed in London in sterling. Economic size alone did not make a currency international.",
+    "apply": "When judging a company's moat, separate sheer size from the infrastructure that actually locks customers in."
+   },
+   {
+    "type": "idea",
+    "text": "The Fed's creation in 1913 built the dollar's launchpad",
+    "meaning": "The Federal Reserve Act let US banks open foreign branches and the Fed bought trade acceptances, creating a deep, liquid market in dollar bills. Benjamin Strong pushed this deliberately to rival London.",
+    "apply": "Identify one piece of market plumbing (a platform, a clearing system) behind a business you cover and ask who built it and why."
+   },
+   {
+    "type": "idea",
+    "text": "By the mid-1920s the dollar already rivalled sterling",
+    "meaning": "Eichengreen argues the dollar overtook sterling as a reserve currency within roughly a decade, far faster than the old story says. Incumbency matters, but leadership can flip quickly once a rival is credible.",
+    "apply": "Revisit one 'unassailable' market leader in your coverage and write down what would let a challenger catch up fast."
+   },
+   {
+    "type": "idea",
+    "text": "Reserve currencies are not a natural monopoly",
+    "meaning": "In the 1920s sterling and the dollar shared the reserve role, which undercuts the idea that network effects allow only one winner. Several international currencies can coexist when each has deep, open markets.",
+    "apply": "In your next sector view, test whether you are assuming winner-take-all when the market can support two or three players."
+   },
+   {
+    "type": "idea",
+    "text": "Bretton Woods made the dollar the system's anchor",
+    "meaning": "After 1944 other currencies were pegged to the dollar, and the dollar to gold at $35 an ounce. With Europe and Japan devastated, the dollar was the only real game in town, and its dominance was largely a product of circumstance.",
+    "apply": "Ask whether a company's dominance comes from its own strengths or from rivals' temporary weakness, and how that might change."
+   },
+   {
+    "type": "idea",
+    "text": "The Triffin dilemma: the world's needs undermine the anchor",
+    "meaning": "Economist Robert Triffin warned that supplying the world with dollars meant US liabilities would outgrow its gold. The more the system relied on the dollar, the less credible the gold link became.",
+    "apply": "Look for one business whose growth depends on promises that grow faster than the assets backing them, and flag the risk."
+   },
+   {
+    "type": "idea",
+    "text": "Nixon closed the gold window, yet the dollar stayed king",
+    "meaning": "When the US suspended dollar-gold convertibility, many predicted the dollar's fall. Instead it remained dominant because there was no deep, liquid alternative. Lack of competition can sustain a leader long after its foundations crack.",
+    "apply": "For a leader you own, note whether customers stay out of loyalty or because they lack alternatives; the second is fragile."
+   },
+   {
+    "type": "idea",
+    "text": "The privilege pays: cheap borrowing and seigniorage",
+    "meaning": "Foreigners hold US Treasuries and hundreds of billions in cash, letting America borrow cheaply and earn on its foreign assets more than it pays on its debts. Eichengreen notes the gain is real but smaller than often claimed.",
+    "apply": "When valuing a company's 'cheap funding' advantage, put a number on it rather than assuming it is huge."
+   },
+   {
+    "type": "idea",
+    "text": "The euro and renminbi are rivals with real handicaps",
+    "meaning": "The euro lacks a single government bond market and fiscal union; the renminbi is held back by capital controls and an undeveloped financial system. Each could gain share, but neither could simply replace the dollar soon.",
+    "apply": "List the two biggest structural gaps holding back the challenger in a market you follow, and track whether they are closing."
+   },
+   {
+    "type": "idea",
+    "text": "The real danger to the dollar is made in America",
+    "meaning": "Eichengreen argues a dollar crash is unlikely to come from China dumping its reserves, which would hurt China too. The greater risk is US fiscal mismanagement or political dysfunction eroding confidence in its own currency.",
+    "apply": "In your risk register, rank self-inflicted risks alongside external threats; incumbents usually lose from their own mistakes."
+   },
+   {
+    "type": "idea",
+    "text": "Expect a multipolar currency world, not a sudden collapse",
+    "meaning": "The book's forecast is a gradual shift to several international currencies, with the dollar still first among them. Planning for slow erosion is wiser than betting on either permanent dominance or a dramatic crash.",
+    "apply": "Write a base, bull and bear case for the dollar's share of global reserves and how each would affect one portfolio position."
+   }
+  ]
  }
 ]
