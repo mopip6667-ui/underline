@@ -1018,5 +1018,90 @@
     "apply": "Pick one big change you want and design a small, voluntary pilot that proves it works before asking anyone to scale it."
    }
   ]
+ },
+ {
+  "id": "swimming-with-sharks-2026122412",
+  "title": "Swimming with Sharks",
+  "author": "Joris Luyendijk",
+  "color": "#102a43",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 805,
+  "source": "hourly",
+  "createdAt": 1798134785155,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "An outsider spends two years interviewing the City of London",
+    "meaning": "Joris Luyendijk, a Dutch journalist trained in anthropology, knew little about finance. For a Guardian blog he interviewed around 200 people in London's banking world, from traders to compliance staff, and let them explain the job in their own words.",
+    "apply": "Pick one team you depend on but don't understand. Ask someone there to walk you through a normal day, and just listen."
+   },
+   {
+    "type": "idea",
+    "text": "The City is many tribes, not one crowd of bankers",
+    "meaning": "Dealmakers, traders, risk managers, compliance officers, IT staff and back-office workers have very different jobs, pay and status. Talking about 'bankers' as one group hides who actually takes the risks and who tries to control them.",
+    "apply": "Map the groups behind one deal you're working on: who earns the fee, who carries the risk, who checks it. Note where their incentives differ."
+   },
+   {
+    "type": "idea",
+    "text": "Fear of instant dismissal shapes behaviour more than greed",
+    "meaning": "Interviewees described colleagues fired with no warning and walked out of the building within minutes. With jobs that insecure, people keep their heads down, chase short-term numbers and rarely question what they see.",
+    "apply": "Ask yourself what you'd do differently if your job felt secure. That gap shows how fear, not judgment, may be steering your work."
+   },
+   {
+    "type": "idea",
+    "text": "Amoral, not immoral: many simply don't ask the question",
+    "meaning": "Luyendijk found few cartoon villains. More common was a mindset where anything legal and profitable was fine, and wider effects on clients or society were someone else's problem.",
+    "apply": "Before closing your next recommendation, add one line on who could be hurt if it goes wrong, beyond your firm."
+   },
+   {
+    "type": "idea",
+    "text": "Short-term pay rewards risks that blow up after you leave",
+    "meaning": "Annual bonuses are paid on this year's profits, while losses from a bad trade or product may surface years later. That mismatch makes it rational for individuals to take risks their firm, or the taxpayer, later absorbs.",
+    "apply": "When you assess a company, check how executives are paid. Bonuses tied to one-year results deserve extra scrutiny of long-dated risks."
+   },
+   {
+    "type": "idea",
+    "text": "Risk and compliance staff are paid less and heard less",
+    "meaning": "The people meant to say no often sit lower in the pecking order than those generating revenue. Several interviewees said it was hard to block a profitable desk, and easy to be overruled.",
+    "apply": "Give your checker real authority: invite the risk or compliance view early on your next deal, not at sign-off."
+   },
+   {
+    "type": "idea",
+    "text": "Conflicts of interest are built into the business model",
+    "meaning": "Big banks advise clients, trade against them, lend to them and sell them products, often in the same firm. Luyendijk argues internal walls cannot fully remove the pull to put the bank's interest first.",
+    "apply": "For each adviser you use, list every way they get paid by the outcome. Weigh their advice with that list in front of you."
+   },
+   {
+    "type": "idea",
+    "text": "Complexity means nobody fully understands the whole bank",
+    "meaning": "Insiders admitted that products, legal entities and IT systems were so tangled that even senior leaders couldn't grasp total risk. Patched-together technology was described as a hidden danger of its own.",
+    "apply": "If you can't explain an investment's risk in three sentences, size it smaller or pass until you can."
+   },
+   {
+    "type": "idea",
+    "text": "A culture of silence keeps insiders from speaking out",
+    "meaning": "Many sources would only talk anonymously, fearing career damage and confidentiality clauses. That silence makes it hard for outsiders, and even regulators, to see how the system really works.",
+    "apply": "Create one safe channel for bad news on your team, such as an anonymous question at your weekly meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Most insiders said little had changed after 2008",
+    "meaning": "Despite the crisis, bailouts and new rules, many interviewees felt incentives, job insecurity and the size of banks were largely the same. Luyendijk saw the crisis as a missed chance for deeper reform.",
+    "apply": "Revisit one lesson your firm claimed to learn from a past mistake. Check whether processes actually changed or only the slides did."
+   },
+   {
+    "type": "idea",
+    "text": "Blame the system's design, not a few bad apples",
+    "meaning": "Luyendijk's central point is that ordinary people respond to the incentives around them. Firing individuals after scandals changes little if pay, fear and conflicts stay the same.",
+    "apply": "Next time something goes wrong at work, ask which incentive made it likely before asking who is to blame."
+   },
+   {
+    "type": "idea",
+    "text": "Banks too big to fail can hold society hostage",
+    "meaning": "Because governments can't let the largest banks collapse, those banks enjoy an implicit public guarantee. Luyendijk argues this protects risk-takers from consequences and calls for breaking up or simplifying them.",
+    "apply": "When analysing a bank, note how much its funding costs rely on expected state support. Treat that as a political risk, not a permanent edge."
+   }
+  ]
  }
 ]
