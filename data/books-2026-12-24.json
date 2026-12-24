@@ -338,5 +338,90 @@
   "source": "hourly",
   "title": "The Money Game",
   "id": "the-money-game-2026122403"
+ },
+ {
+  "id": "metaphysics-2026122404",
+  "title": "Metaphysics",
+  "author": "Aristotle",
+  "color": "#4a2f1f",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 797,
+  "source": "hourly",
+  "createdAt": 1798106030728,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "All men by nature desire to know.",
+    "meaning": "Aristotle opens Book I with this line, using our delight in seeing as proof: we value sight even when it serves no purpose. Curiosity, he argues, is part of human nature, and philosophy is simply that drive followed all the way down.",
+    "apply": "Block 30 minutes this week to learn something unrelated to a deliverable, and note what question it raised."
+   },
+   {
+    "type": "quote",
+    "text": "For men of experience know that the thing is so, but do not know why, while the others know the 'why' and the cause.",
+    "meaning": "Experience lets you act well in familiar cases, but art and science grasp the cause, so they can explain, teach and handle new cases. For Aristotle, knowing why is what makes someone wiser than a person who merely knows what works.",
+    "apply": "Take one rule of thumb your team relies on and write down the cause behind it. If nobody can, test it."
+   },
+   {
+    "type": "idea",
+    "text": "Wisdom is knowing the first causes and principles.",
+    "meaning": "Aristotle defines the wisdom he is seeking as knowledge of the most universal and fundamental causes. It is the hardest knowledge to reach because it lies furthest from the senses, yet it is the most exact and the most able to explain everything else.",
+    "apply": "For your main market or company, list the two or three forces that drive everything else, then check each new datapoint against them."
+   },
+   {
+    "type": "quote",
+    "text": "For it is owing to their wonder that men both now begin and at first began to philosophize;",
+    "meaning": "Philosophy starts with puzzlement: at the moon, the sun, the origin of the universe. A person who wonders feels ignorant, and Aristotle says people philosophized to escape ignorance, not for any practical use.",
+    "apply": "Write down one thing in your field that genuinely puzzles you and spend an hour on why it is so."
+   },
+   {
+    "type": "quote",
+    "text": "as the man is free, we say, who exists for his own sake and not for another's,",
+    "meaning": "He calls first philosophy the only free science because it is pursued for its own sake, not as a tool for something else. He notes it arose only once life's necessities and comforts were largely secured.",
+    "apply": "Protect one hour of deep reading that has no deliverable attached. Treat it as an investment, not a luxury."
+   },
+   {
+    "type": "idea",
+    "text": "Explain anything through four causes: matter, form, mover, purpose.",
+    "meaning": "Book I uses four kinds of cause, set out in his Physics: what a thing is made of, its form or essence, what set it in motion, and what it is for. A full explanation needs all four, and he judges earlier thinkers by which ones they saw.",
+    "apply": "Analyse one business you follow with all four: its inputs, its model, its driving force and its customers' purpose."
+   },
+   {
+    "type": "idea",
+    "text": "Earlier thinkers each grasped part of the truth.",
+    "meaning": "Aristotle surveys his predecessors: Thales made water the first principle, others air or fire, and Plato posited separate Forms. He credits what each saw and criticises the Forms as explaining nothing about change. Book II adds that truth is hard as a whole but easy in part.",
+    "apply": "Before forming a view on a stock or strategy, summarise the strongest existing takes and note what each gets right."
+   },
+   {
+    "type": "idea",
+    "text": "First philosophy studies being as being.",
+    "meaning": "Book IV names a science that studies what it is to exist at all, not one slice of reality like numbers or living things. 'Being' has many senses, he argues, but all relate to one central sense: substance.",
+    "apply": "When a debate stalls, ask what the key word actually means to each side before arguing further."
+   },
+   {
+    "type": "idea",
+    "text": "Nothing can both be and not be in the same respect.",
+    "meaning": "Aristotle calls the principle of non-contradiction the firmest of all principles. It cannot be proved, since every proof assumes it, but anyone who denies it must still use it as soon as they say something meaningful.",
+    "apply": "Review a plan or thesis and hunt for two claims that cannot both be true. Resolve the conflict before presenting it."
+   },
+   {
+    "type": "idea",
+    "text": "A thing's form is what makes it what it is.",
+    "meaning": "In the central books Aristotle asks what substance is. Matter alone cannot be the answer; what makes bronze a statue or flesh a man is its form or essence. Form, joined to matter, is what turns stuff into a definite thing.",
+    "apply": "Define the essence of your role or product in one sentence. Cut a task this week that doesn't serve it."
+   },
+   {
+    "type": "idea",
+    "text": "Potential becomes actual, and actuality comes first.",
+    "meaning": "Book IX distinguishes capacity from its fulfilment: the seed is potentially the tree. Aristotle argues actuality is prior, since a potential is defined by what it can become and is brought out by something already actual.",
+    "apply": "Pick one skill you 'could' have and turn it into an actual output this week, like a published note or a finished model."
+   },
+   {
+    "type": "idea",
+    "text": "An unmoved mover moves the world as its goal.",
+    "meaning": "Book XII argues that eternal motion needs a first cause that moves without being moved. It acts as an object of desire or love, not a push, and its activity is pure thought. This idea shaped later Islamic, Jewish and Christian theology.",
+    "apply": "Name the one goal that should pull your decisions this quarter, and check this week's calendar against it."
+   }
+  ]
  }
 ]
