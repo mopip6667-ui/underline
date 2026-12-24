@@ -1953,5 +1953,90 @@
     "apply": "Before taking a shortcut this week, ask which part will last: the effort or the result. Choose the option whose lasting part you would sign."
    }
   ]
+ },
+ {
+  "id": "on-war-2026122323",
+  "title": "On War",
+  "author": "Carl von Clausewitz",
+  "color": "#3a1f1f",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 792,
+  "source": "hourly",
+  "createdAt": 1798088302046,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "War is a contest of wills, decided by force",
+    "meaning": "Clausewitz opens by comparing war to a wrestling match on a vast scale: each side uses force to make the other do its will. Disarming the enemy is the means; bending his will is the real aim.",
+    "apply": "In your next negotiation, write down what the other side must actually agree to. Aim your effort at that, not at winning every point."
+   },
+   {
+    "type": "idea",
+    "text": "In theory war escalates to extremes; in reality it doesn't",
+    "meaning": "Pure logic says each side keeps raising its effort until violence is absolute. Real wars are held back by politics, time, chance and imperfect knowledge, so they rarely reach that abstract extreme.",
+    "apply": "When modelling a competitive fight, add the real limits (budget, patience, regulation) before assuming a price war goes to zero."
+   },
+   {
+    "type": "idea",
+    "text": "War is politics carried on with other means",
+    "meaning": "His most famous point: war is not an end in itself but an instrument of policy. The political purpose decides how much effort is worth spending and when to stop, so generals must never lose sight of it.",
+    "apply": "Before any big project push, restate the business goal it serves in one line. Stop or rescale if the effort outgrows that goal."
+   },
+   {
+    "type": "idea",
+    "text": "Passion, chance and reason pull war in three directions",
+    "meaning": "Clausewitz calls war a remarkable trinity: the people's hatred and passion, the commander's play with chance and probability, and the government's reasoned policy. Theory must balance all three, like an object hanging between three magnets.",
+    "apply": "For a strategic decision, list what emotions, luck and the official plan each push you toward. Note where they conflict."
+   },
+   {
+    "type": "idea",
+    "text": "Everything is simple in war, yet simple things are hard",
+    "meaning": "He calls this friction: countless small problems such as fatigue, weather, delays and misunderstood orders pile up until an easy plan becomes hard to execute. It is what separates war on paper from real war.",
+    "apply": "Add slack to this week's plan: assume each handoff will slip a day and see which deadlines still hold."
+   },
+   {
+    "type": "idea",
+    "text": "Most information in war is wrong or uncertain",
+    "meaning": "Reports contradict each other, many are false, and fear tends to exaggerate danger. Much of what action depends on lies in a fog of uncertainty, so judgement, not more data, has to fill the gap.",
+    "apply": "On your next research call, tag each claim as verified, likely or rumour before it goes into the model."
+   },
+   {
+    "type": "idea",
+    "text": "Genius is calm judgement plus the courage to act",
+    "meaning": "The military genius pairs coup d'oeil, a quick inner sense for the truth of a confused situation, with resolution, the nerve to act on it. Clausewitz values a steady, balanced mind over brilliance alone.",
+    "apply": "Pick one decision you have been postponing for more data. Set a date, decide with what you know, and note why."
+   },
+   {
+    "type": "idea",
+    "text": "Battle is the cash payment of war",
+    "meaning": "Manoeuvre and planning are like credit; the engagement settles accounts. Destroying the enemy's fighting power in battle is the main means, and everything else draws its value from the possibility of combat.",
+    "apply": "Check which of your activities actually reach the customer or the P&L. Move one hour from preparation to delivery."
+   },
+   {
+    "type": "idea",
+    "text": "Defence is the stronger form of war",
+    "meaning": "Waiting, holding ground and using terrain give the defender advantages, so defence is stronger but has a negative aim: preserving. Clausewitz insists a good defence should switch to a swift counter-attack once the moment comes.",
+    "apply": "In a downturn, protect your core position first, then list the counter-moves you will make when rivals overextend."
+   },
+   {
+    "type": "idea",
+    "text": "Every attack weakens itself as it advances",
+    "meaning": "An offensive loses strength as supply lines lengthen and troops are left behind to hold ground. Past its culminating point, it invites a counter-blow, so the attacker must know when to stop.",
+    "apply": "For a growth push or a position you are adding to, define in advance the signal that says you have passed your peak."
+   },
+   {
+    "type": "idea",
+    "text": "Strike at the enemy's centre of gravity",
+    "meaning": "Every opponent has a hub of power on which everything depends, such as its army, capital or alliance. Concentrate force against it rather than scattering effort across secondary targets.",
+    "apply": "Name the single thing your competitor or deal depends on most. Focus this week's analysis there."
+   },
+   {
+    "type": "idea",
+    "text": "Theory should educate judgement, not dictate rules",
+    "meaning": "Clausewitz says theory cannot give fixed formulas for something as fluid as war. Its job is to train the mind to study cases and to guide self-education, then step aside in the moment of action.",
+    "apply": "Rather than adding a rule to your checklist, write a short case note on one past decision and what it teaches."
+   }
+  ]
  }
 ]
