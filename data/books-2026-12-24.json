@@ -1443,5 +1443,90 @@
     "apply": "Ask a senior mentor to watch you do one real task and name the single next thing you should work on."
    }
   ]
+ },
+ {
+  "id": "uncommon-grounds-2026122417",
+  "title": "Uncommon Grounds",
+  "author": "Mark Pendergrast",
+  "color": "#3e1f12",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 810,
+  "source": "hourly",
+  "createdAt": 1798152778537,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Coffee's origin story is a legend, not a record.",
+    "meaning": "The tale of Kaldi, the Ethiopian goatherd whose goats danced after eating coffee cherries, appears centuries after the fact. Pendergrast treats it as folklore: coffee likely came from Ethiopia, but its first documented use is later, in Yemen.",
+    "apply": "When a pitch deck leans on a founding myth, separate the story from the verifiable facts before you value it."
+   },
+   {
+    "type": "idea",
+    "text": "Sufis in Yemen turned coffee into a work tool.",
+    "meaning": "By the 1400s Sufi mystics in Yemen drank coffee to stay awake through night-long prayers. The drink spread through the Islamic world as a practical aid to concentration long before it became a luxury.",
+    "apply": "Look at the products you cover and ask what job customers really hire them for. Usage beats branding as a demand signal."
+   },
+   {
+    "type": "idea",
+    "text": "Rulers kept trying to ban coffeehouses, and kept failing.",
+    "meaning": "In 1511 a governor of Mecca closed coffeehouses as hotbeds of dissent, and Ottoman authorities later tried similar crackdowns. Demand outlasted every ban, a pattern the book returns to again and again.",
+    "apply": "When regulation targets an entrenched habit, model the downside as delay and friction, not as demand disappearing."
+   },
+   {
+    "type": "idea",
+    "text": "European coffeehouses became markets for news and money.",
+    "meaning": "London's coffeehouses were called penny universities because a cup bought you access to talk and newspapers. Lloyd's of London began in Edward Lloyd's coffeehouse, where shipowners and underwriters met.",
+    "apply": "Notice where information in your sector really trades, whether a conference, a forum or a group chat, and make sure you're in the room."
+   },
+   {
+    "type": "idea",
+    "text": "A few smuggled seedlings broke Arabia's monopoly.",
+    "meaning": "Yemen tried to keep fertile beans at home, but the Dutch got plants to Java, and a French naval officer famously nursed a seedling to Martinique. Within a century coffee grew across the tropics.",
+    "apply": "Write down which of your companies' moats rest on secrecy alone. Assume that edge has a shelf life, and price it that way."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap coffee was built on slavery.",
+    "meaning": "Plantations in Saint-Domingue (Haiti) and later Brazil depended on enslaved labour to supply Europe's growing habit. Pendergrast insists the low price on the shelf hid a brutal human cost.",
+    "apply": "In one supply chain you analyse, trace inputs back to the farm or mine. Labour practices there are a real ESG and reputational risk."
+   },
+   {
+    "type": "idea",
+    "text": "Brazil learned to manage prices by hoarding supply.",
+    "meaning": "When bumper crops crashed prices, São Paulo began buying and storing coffee in 1906 to prop them up, an early commodity valorisation scheme. It worked for a while but encouraged overplanting and later gluts.",
+    "apply": "When a producer props up a commodity price, track the stockpile it builds. That stockpile is the overhang that hits prices later."
+   },
+   {
+    "type": "idea",
+    "text": "Branding turned a bulk commodity into a grocery product.",
+    "meaning": "In the US, firms like Arbuckle's sold roasted coffee in branded packages, then Hills Bros. introduced vacuum-packed cans. Brands such as Maxwell House and Folgers grew through heavy advertising and national distribution.",
+    "apply": "For a consumer name you follow, split its margin into what comes from the product and what comes from brand and distribution."
+   },
+   {
+    "type": "idea",
+    "text": "Price wars quietly wrecked the coffee itself.",
+    "meaning": "After World War II, big roasters fought on price by blending in cheaper robusta beans and weaker roasts. The book argues American coffee got steadily worse, and younger drinkers drifted to soft drinks.",
+    "apply": "Check whether a company's margin gains come from quietly cheapening the product. That's a slow leak in brand equity."
+   },
+   {
+    "type": "idea",
+    "text": "A global cartel steadied prices, until it collapsed.",
+    "meaning": "The International Coffee Agreement of 1962 set export quotas to keep prices stable. When the quota system broke down in 1989, prices fell sharply and many growers were plunged into crisis.",
+    "apply": "When you model a regulated or cartel-supported market, run a scenario where the arrangement ends. Then size the price drop."
+   },
+   {
+    "type": "idea",
+    "text": "Specialty coffee rebuilt value from the bottom up.",
+    "meaning": "Roasters like Alfred Peet championed fresh, dark-roasted quality beans, and importer Erna Knutsen coined the term specialty coffee in 1974. Starbucks scaled the idea into a premium chain.",
+    "apply": "Look for categories where incumbents have degraded quality. A premium upstart can win there by just doing the basics right."
+   },
+   {
+    "type": "idea",
+    "text": "The value chain still pays farmers the least.",
+    "meaning": "Pendergrast closes on the gap between a pricey café latte and the few cents a grower may earn per cup. Fair trade and direct trade try to narrow it, with mixed results he candidly notes.",
+    "apply": "Map how value splits from producer to retailer in one industry you know. Where margins pile up tells you who holds the power."
+   }
+  ]
  }
 ]
