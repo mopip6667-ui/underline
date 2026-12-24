@@ -508,5 +508,90 @@
   "source": "hourly",
   "title": "Complications",
   "id": "complications-2026122405"
+ },
+ {
+  "id": "al-zahrawi-2026122406",
+  "title": "Al-Zahrawi",
+  "author": "Life and work",
+  "color": "#1f3d4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 799,
+  "source": "hourly",
+  "createdAt": 1798113234856,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Córdoba physician built medicine from fifty years of practice",
+    "meaning": "Abu al-Qasim al-Zahrawi (c. 936–1013), known in Europe as Abulcasis, worked near Córdoba in Umayyad al-Andalus. His reputation came from decades of hands-on clinical work, not theory alone.",
+    "apply": "Count your own hours of real practice in your core skill this year. Book one block this week of doing, not reading about it."
+   },
+   {
+    "type": "idea",
+    "text": "Thirty treatises: one encyclopedia for the whole of medicine",
+    "meaning": "His Kitab al-Tasrif (The Method of Medicine) gathered diagnosis, drugs, diet and surgery into thirty treatises. He wrote it so that a physician could find the method for a case without a library of other books.",
+    "apply": "Start one living document for your role: the methods you use, in one place. Add one procedure to it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Surgery got its own book, with pictures of every tool",
+    "meaning": "The final treatise on surgery is famous for drawings of around two hundred instruments. Showing the tool, not just naming it, let readers centuries later copy his methods faithfully.",
+    "apply": "Take a process you explain in words and add one diagram or screenshot. See whether new colleagues get it faster."
+   },
+   {
+    "type": "idea",
+    "text": "No one should cut who does not know anatomy",
+    "meaning": "He insisted, following Galen, that a surgeon must know the body's structure, its organs, vessels and nerves, before operating. Bold hands without that map cause harm.",
+    "apply": "Before changing a model or a deal structure, trace how its parts connect. Sketch the dependencies first, then edit."
+   },
+   {
+    "type": "idea",
+    "text": "Bad surgery, he argued, came from untrained hands",
+    "meaning": "He explained that surgery in his day had declined because practitioners lacked training. He wrote partly to repair a craft he saw being damaged by people working beyond their knowledge.",
+    "apply": "Notice one area where your team keeps repeating a costly mistake. Write the short guide that would have prevented it."
+   },
+   {
+    "type": "idea",
+    "text": "Cautery came first in his surgical teaching",
+    "meaning": "The surgical treatise opens with cauterization, the use of heated irons to stop bleeding and treat many conditions. He gave detailed guidance on when it helps and when it should be avoided.",
+    "apply": "For your most-used tool or tactic, list when it fails as well as when it works. Share both halves with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Tie off the vessel to stop the bleeding",
+    "meaning": "He described binding blood vessels to control haemorrhage, an approach later surgeons would develop much further. He is also often credited with using catgut for internal stitches, though the details are debated.",
+    "apply": "When a problem keeps leaking money or time, find the single source and close it, rather than mopping up downstream."
+   },
+   {
+    "type": "idea",
+    "text": "A surgeon's craft reached teeth, bones and childbirth",
+    "meaning": "His work covered extracting teeth, setting fractures and dislocations, removing bladder stones and assisting difficult births. He treated these as skilled procedures with specific steps and instruments.",
+    "apply": "Pick one routine task you handle by instinct. Break it into explicit steps so someone else could do it to your standard."
+   },
+   {
+    "type": "idea",
+    "text": "Refuse the case you cannot help",
+    "meaning": "He warned physicians against operations that were hopeless or done for money or reputation. Turning a patient away honestly protected both the patient and the profession's trust.",
+    "apply": "Name one project or client you are keeping out of pride or fee pressure. Decide this week whether to say no clearly."
+   },
+   {
+    "type": "idea",
+    "text": "Teach by method, so students can repeat your results",
+    "meaning": "He wrote for students, walking through cases and warning about common errors. The aim was a repeatable method that would survive him, not a collection of secret tricks.",
+    "apply": "Record how you made one recent good decision: inputs, checks, judgement. Hand it to a junior colleague to try."
+   },
+   {
+    "type": "idea",
+    "text": "Translated to Latin, his surgery shaped Europe for centuries",
+    "meaning": "Gerard of Cremona translated the surgical treatise into Latin in the twelfth century. Medieval and Renaissance European surgeons, including Guy de Chauliac, cited Abulcasis as an authority.",
+    "apply": "Write one piece of your work so clearly that an outsider could use it without you. Clarity is how knowledge travels."
+   },
+   {
+    "type": "idea",
+    "text": "Lasting knowledge is practice, written down and illustrated",
+    "meaning": "Al-Zahrawi's legacy rests less on single inventions than on recording his practice in a usable, illustrated form. Written methods let one practitioner's experience train generations.",
+    "apply": "Each Friday, spend 15 minutes writing down one lesson from the week's work. Over a year it becomes your own manual."
+   }
+  ]
  }
 ]
