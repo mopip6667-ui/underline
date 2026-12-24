@@ -848,5 +848,90 @@
     "apply": "Review your calendar: if every slot involves other people, protect two solo blocks for thinking next week."
    }
   ]
+ },
+ {
+  "id": "the-spirit-of-st-louis-2026122410",
+  "title": "The Spirit of St. Louis",
+  "author": "Charles A. Lindbergh",
+  "color": "#4a1a1a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 803,
+  "source": "hourly",
+  "createdAt": 1798127725899,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A big prize turns a stunt into a business plan",
+    "meaning": "Raymond Orteig's $25,000 prize for a nonstop New York–Paris flight drew well-funded teams with big multi-engine planes. Lindbergh, a 25-year-old airmail pilot, saw that a clear payoff could justify a lean, focused bet.",
+    "apply": "List one prize in your market (a contract, mandate, index inclusion) and sketch the cheapest credible way to win it."
+   },
+   {
+    "type": "idea",
+    "text": "Sell the vision to local backers who share the upside",
+    "meaning": "Lindbergh raised most of his budget from St. Louis businessmen, adding about $2,000 of his own savings. Naming the plane after the city gave the backers pride and publicity, not just a financial stake.",
+    "apply": "When pitching an idea this week, name what your backer gains beyond money: credit, reputation, or a story to tell."
+   },
+   {
+    "type": "idea",
+    "text": "Turn down money that comes with control",
+    "meaning": "An established maker offered him a proven Bellanca plane, but the owner wanted to choose who flew it. Lindbergh walked away rather than give up the decision that mattered most to the mission.",
+    "apply": "Before accepting a deal, write down the one term you won't trade away. Check every offer against it."
+   },
+   {
+    "type": "idea",
+    "text": "A small shop that commits can beat big rivals",
+    "meaning": "Ryan Airlines in San Diego built the Spirit of St. Louis in roughly two months, with engineer Donald Hall designing around a single Wright Whirlwind engine. Speed and focus mattered more than size.",
+    "apply": "Pick a vendor or partner for whom your project would be their top priority, not one more account."
+   },
+   {
+    "type": "idea",
+    "text": "One engine, one pilot, one goal",
+    "meaning": "Rivals argued more engines meant more safety. Lindbergh reasoned that every extra engine and crew member added weight and failure points, and that range was the real constraint. Simplicity was his margin of safety.",
+    "apply": "Look at your most complex process or position. Remove one moving part that adds risk without adding return."
+   },
+   {
+    "type": "idea",
+    "text": "Trade comfort for fuel, ounce by ounce",
+    "meaning": "He left out a radio, parachute and heavy gear, and cut weight wherever he could. The main fuel tank sat ahead of the cockpit, so he looked forward through a periscope or out the side windows.",
+    "apply": "Audit one budget or model for 'nice to have' items. Redirect what you cut toward the input that drives the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "Competitors' failures are information, not just headlines",
+    "meaning": "In the weeks before his flight, other attempts crashed or vanished, including Nungesser and Coli, who were lost after leaving Paris. Lindbergh studied what went wrong rather than assuming the prize was cursed.",
+    "apply": "Read a post-mortem on a failed competitor or deal. Write down the one mistake you'll design against."
+   },
+   {
+    "type": "idea",
+    "text": "Seize the weather window before you feel ready",
+    "meaning": "When forecasts showed clearing over the Atlantic in May 1927, he left Roosevelt Field at dawn while better-known teams were still preparing. Readiness is having done the work so you can act when the window opens.",
+    "apply": "Prepare one decision in advance so that when your trigger appears (a price, a vacancy, a reply) you can act the same day."
+   },
+   {
+    "type": "idea",
+    "text": "Fatigue, not machinery, is the hardest enemy",
+    "meaning": "He went without sleep for the entire 33.5-hour flight and describes dozing, waking and fighting hallucinations. The plane held up; the human limits were the real risk in his plan.",
+    "apply": "Protect your sleep before a big deadline or presentation. Schedule the hardest thinking for when you're freshest."
+   },
+   {
+    "type": "idea",
+    "text": "Dead reckoning: trust the plan, check the landmarks",
+    "meaning": "With only compass, clock and charts, he crossed the ocean and reached Ireland only a few miles off course. Careful preparation let him keep going when he couldn't confirm his position for hours.",
+    "apply": "Set three checkpoints for a long project and compare actuals to plan at each one, adjusting heading early rather than late."
+   },
+   {
+    "type": "idea",
+    "text": "Success changes the market, not just the winner",
+    "meaning": "After landing at Le Bourget, Lindbergh became a global celebrity, and public interest in flying surged. Aviation stocks and airline ventures rode the wave of confidence the flight created.",
+    "apply": "When a breakthrough lands in your sector, ask which suppliers and second-order players benefit. Research one of them."
+   },
+   {
+    "type": "idea",
+    "text": "Write the story yourself, years later, with care",
+    "meaning": "Lindbergh spent years writing this account, published in 1953, and it won the Pulitzer Prize. Reflecting slowly turned a famous event into lessons about preparation, risk and judgment.",
+    "apply": "Write a one-page review of a project you finished this year: what you planned, what happened, and what you'd repeat."
+   }
+  ]
  }
 ]
