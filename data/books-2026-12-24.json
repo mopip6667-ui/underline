@@ -83,5 +83,90 @@
     "apply": "Ask what you'd want handed on if you left your role this year. Start grooming that successor now."
    }
   ]
+ },
+ {
+  "id": "team-of-teams-2026122401",
+  "title": "Team of Teams",
+  "author": "Stanley McChrystal",
+  "color": "#2b2f4a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 794,
+  "source": "hourly",
+  "createdAt": 1798095208702,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Efficiency is not enough in a complex world.",
+    "meaning": "McChrystal opens with Task Force operations in Iraq, where a superbly drilled force kept losing ground to al-Qaeda in Iraq. The network was slower on paper but adapted faster. Doing the planned thing well no longer guaranteed winning.",
+    "apply": "List one process your team runs perfectly. Ask whether it still solves the problem it was built for."
+   },
+   {
+    "type": "idea",
+    "text": "Complicated can be engineered; complex must be adapted to.",
+    "meaning": "A car engine is complicated: many parts, but predictable. Markets, insurgencies and ecosystems are complex: parts interact so that small changes cascade. Taylor-style planning works on the first and fails on the second.",
+    "apply": "Sort this quarter's biggest risk: complicated (model it) or complex (build options and fast feedback)?"
+   },
+   {
+    "type": "idea",
+    "text": "Taylor's scientific management built the modern org chart.",
+    "meaning": "Frederick Taylor broke work into optimised steps directed from the top. It made factories wildly productive and shaped how most companies still run. The book argues that inheritance now limits us when conditions change faster than plans.",
+    "apply": "Find one decision that waits on a manager only by habit, and push it to the person closest to the facts."
+   },
+   {
+    "type": "idea",
+    "text": "Prediction fails; resilience wins.",
+    "meaning": "Rather than trying to forecast every threat, the authors argue organisations should be able to absorb surprises and respond. The aim shifts from getting the plan right to being able to recover when it's wrong.",
+    "apply": "For one investment thesis, write the scenario that breaks it and what you'd do within a week if it happened."
+   },
+   {
+    "type": "idea",
+    "text": "Small teams adapt because members trust and share purpose.",
+    "meaning": "Using the Navy SEALs as the example, McChrystal shows that elite teams work less from rules than from deep trust and a shared sense of purpose. Each member knows the mission well enough to improvise.",
+    "apply": "In your next team meeting, restate the goal behind the task, not just the task."
+   },
+   {
+    "type": "idea",
+    "text": "Great teams don't add up to a great organisation.",
+    "meaning": "The Task Force was made of superb teams, but SEALs, Rangers, analysts and intelligence agencies each guarded their own turf. Strong team identity created walls between teams, and handoffs were where the enemy slipped through.",
+    "apply": "Identify the handoff your work depends on most and meet that other team's lead this week."
+   },
+   {
+    "type": "idea",
+    "text": "Team of teams: bond teams as tightly as members.",
+    "meaning": "The fix was not to turn the whole command into one giant team, which is impossible. It was to ensure every team had trusted relationships with every other, so the organisation could act with a small team's agility.",
+    "apply": "Name one person on another team you'd need in a crisis; schedule a 20-minute call to understand their work."
+   },
+   {
+    "type": "idea",
+    "text": "Shared consciousness: everyone sees the whole picture.",
+    "meaning": "The Task Force ran a daily video briefing that thousands of people across agencies could join. Information once held tightly was shared widely, so everyone understood the full fight, not just their slice.",
+    "apply": "Send a short weekly note of what you're seeing to colleagues outside your team, including the messy parts."
+   },
+   {
+    "type": "idea",
+    "text": "Default to sharing, not to secrecy.",
+    "meaning": "McChrystal admits that radical openness carried risks of leaks. He argues the cost of people not knowing what they needed was far greater than the cost of occasional exposure.",
+    "apply": "Look at a document you keep restricted. Ask what would actually go wrong if your wider team could read it."
+   },
+   {
+    "type": "idea",
+    "text": "Empowered execution: decide at the edge.",
+    "meaning": "Once people shared context, McChrystal found that most decisions sent up to him he could not improve. He pushed authority down, telling people closest to the action to use their judgment rather than wait for him.",
+    "apply": "Pick one approval you routinely give and hand it off with clear limits rather than signing it yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Shared consciousness must come before empowerment.",
+    "meaning": "Pushing decisions down without shared understanding produces chaos. The two work together: people can only act well alone if they see what the whole organisation sees.",
+    "apply": "Before delegating a decision, make sure the delegate has the same data and context you would use."
+   },
+   {
+    "type": "idea",
+    "text": "Lead like a gardener, not a chess master.",
+    "meaning": "McChrystal says his role shifted from moving pieces to tending the environment: setting culture, keeping communication flowing and modelling openness. The leader's job became creating conditions where good decisions happen without him.",
+    "apply": "This week, spend an hour removing an obstacle for your team instead of directing their work."
+   }
+  ]
  }
 ]
