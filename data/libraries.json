@@ -19,8 +19,8 @@
        "t": "The Money Game"
       },
       {
-       "t": "Quality Investing",
-       "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves"
+       "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves",
+       "t": "Quality Investing"
       }
      ]
     },
@@ -29,16 +29,16 @@
      "name": "Tech",
      "suggest": [
       {
-       "a": "Stephen Witt",
-       "t": "The Thinking Machine"
-      },
-      {
        "a": "Adam Fisher",
        "t": "Valley of Genius"
       },
       {
        "a": "Dan Wang",
        "t": "Breakneck"
+      },
+      {
+       "t": "Where Wizards Stay Up Late",
+       "a": "Katie Hafner & Matthew Lyon"
       }
      ]
     },
@@ -55,8 +55,8 @@
        "t": "Concrete Planet"
       },
       {
-       "t": "The Great Bridge",
-       "a": "David McCullough"
+       "t": "American Made",
+       "a": "Farah Stockman"
       }
      ]
     },
@@ -91,8 +91,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Seven Elements That Changed the World",
-       "a": "John Browne"
+       "t": "Big Coal",
+       "a": "Jeff Goodell"
       }
      ]
     },
@@ -127,8 +127,8 @@
        "t": "The Bank That Lived a Little"
       },
       {
-       "t": "The Warburgs",
-       "a": "Ron Chernow"
+       "t": "Swimming with Sharks",
+       "a": "Joris Luyendijk"
       }
      ]
     },
@@ -145,8 +145,8 @@
        "t": "Soap Opera"
       },
       {
-       "t": "Ogilvy on Advertising",
-       "a": "David Ogilvy"
+       "t": "Uncommon Grounds",
+       "a": "Mark Pendergrast"
       }
      ]
     },
@@ -163,8 +163,8 @@
        "t": "Doctored"
       },
       {
-       "a": "Eric Topol",
-       "t": "The Patient Will See You Now"
+       "t": "Complications",
+       "a": "Atul Gawande"
       }
      ]
     },
@@ -181,8 +181,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Exorbitant Privilege",
-       "a": "Barry Eichengreen"
+       "t": "Principles for Dealing with the Changing World Order",
+       "a": "Ray Dalio"
       }
      ]
     }
@@ -199,16 +199,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Basil Mahon",
-       "t": "The Man Who Changed Everything"
-      },
-      {
        "a": "Daniel J. Boorstin",
        "t": "The Discoverers"
       },
       {
-       "t": "Subtle Is the Lord",
-       "a": "Abraham Pais"
+       "a": "Abraham Pais",
+       "t": "Subtle Is the Lord"
+      },
+      {
+       "t": "Never at Rest",
+       "a": "Richard S. Westfall"
       }
      ]
     },
@@ -243,8 +243,8 @@
        "t": "Life's Edge"
       },
       {
-       "t": "Lab Girl",
-       "a": "Hope Jahren"
+       "a": "Hope Jahren",
+       "t": "Lab Girl"
       }
      ]
     }
@@ -265,12 +265,12 @@
        "t": "Pax"
       },
       {
-       "a": "Anthony Everitt",
-       "t": "Hadrian"
+       "a": "Greg Woolf",
+       "t": "Rome: An Empire's Story"
       },
       {
-       "t": "Rome: An Empire's Story",
-       "a": "Greg Woolf"
+       "t": "Rome and Jerusalem",
+       "a": "Martin Goodman"
       }
      ]
     },
@@ -287,8 +287,8 @@
        "t": "In the Shadow of the Sword"
       },
       {
-       "t": "The Life and Legend of the Sultan Saladin",
-       "a": "Jonathan Phillips"
+       "a": "Jonathan Phillips",
+       "t": "The Life and Legend of the Sultan Saladin"
       }
      ]
     },
@@ -305,9 +305,8 @@
        "t": "Masters of Command"
       },
       {
-       "t": "On War",
-       "a": "Carl von Clausewitz",
-       "free": true
+       "t": "On Grand Strategy",
+       "a": "John Lewis Gaddis"
       }
      ]
     },
@@ -320,12 +319,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Geoffroi de Charny",
-       "t": "The Book of Chivalry"
+       "a": "Paul A. Rahe",
+       "t": "The Spartan Regime"
       },
       {
-       "t": "The Spartan Regime",
-       "a": "Paul A. Rahe"
+       "t": "Zen in the Art of Archery",
+       "a": "Eugen Herrigel"
       }
      ]
     }
@@ -351,9 +350,9 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Metaphysics",
        "a": "Aristotle",
-       "free": true
+       "free": true,
+       "t": "Metaphysics"
       }
      ]
     },
@@ -370,8 +369,8 @@
        "t": "Stoicism and Emotion"
       },
       {
-       "a": "Musonius Rufus",
-       "t": "Lectures and Sayings"
+       "t": "Stoicism",
+       "a": "John Sellars"
       }
      ]
     },
@@ -385,13 +384,13 @@
        "t": "Ethics"
       },
       {
-       "a": "Bertrand Russell",
+       "a": "René Descartes",
        "free": true,
-       "t": "The Problems of Philosophy"
+       "t": "Discourse on Method"
       },
       {
-       "t": "Discourse on Method",
-       "a": "René Descartes",
+       "t": "Fear and Trembling",
+       "a": "Søren Kierkegaard",
        "free": true
       }
      ]
@@ -417,8 +416,8 @@
        "t": "Subliminal"
       },
       {
-       "t": "Pre-Suasion",
-       "a": "Robert Cialdini"
+       "t": "Phishing for Phools",
+       "a": "George A. Akerlof & Robert J. Shiller"
       }
      ]
     },
@@ -435,8 +434,8 @@
        "t": "The Laws of Trading"
       },
       {
-       "t": "Expected Returns",
-       "a": "Antti Ilmanen"
+       "t": "A Man for All Markets",
+       "a": "Edward O. Thorp"
       }
      ]
     },
@@ -453,8 +452,8 @@
        "t": "Being Logical"
       },
       {
-       "t": "Lateral Thinking",
-       "a": "Edward de Bono"
+       "t": "Calling Bullshit",
+       "a": "Carl T. Bergstrom & Jevin D. West"
       }
      ]
     }
@@ -475,12 +474,12 @@
        "t": "Strategy: A History"
       },
       {
-       "a": "Hermann Simon",
-       "t": "Hidden Champions of the Twenty-First Century"
+       "a": "Robert Simons",
+       "t": "Seven Strategy Questions"
       },
       {
-       "t": "Seven Strategy Questions",
-       "a": "Robert Simons"
+       "t": "Profit from the Core",
+       "a": "Chris Zook"
       }
      ]
     },
@@ -497,8 +496,8 @@
        "t": "An Elegant Puzzle"
       },
       {
-       "t": "Team of Teams",
-       "a": "Stanley McChrystal"
+       "a": "Stanley McChrystal",
+       "t": "Team of Teams"
       }
      ]
     }
@@ -515,16 +514,16 @@
      "name": "Habits & Discipline",
      "suggest": [
       {
-       "a": "Steven Kotler",
-       "t": "The Art of Impossible"
-      },
-      {
        "a": "Jeff Haden",
        "t": "The Motivation Myth"
       },
       {
-       "t": "The War of Art",
-       "a": "Steven Pressfield"
+       "t": "Hooked",
+       "a": "Nir Eyal"
+      },
+      {
+       "t": "The Talent Code",
+       "a": "Daniel Coyle"
       }
      ]
     },
@@ -541,8 +540,8 @@
        "t": "The Myth of Multitasking"
       },
       {
-       "t": "Solitude",
-       "a": "Anthony Storr"
+       "a": "Anthony Storr",
+       "t": "Solitude"
       }
      ]
     }
