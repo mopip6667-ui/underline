@@ -933,5 +933,90 @@
     "apply": "Write a one-page review of a project you finished this year: what you planned, what happened, and what you'd repeat."
    }
   ]
+ },
+ {
+  "id": "garden-cities-of-to-morrow-2026122411",
+  "title": "Garden Cities of To-morrow",
+  "author": "Ebenezer Howard",
+  "color": "#1f4a2e",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 804,
+  "source": "hourly",
+  "createdAt": 1798131500567,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Cities pull people in; the countryside is being emptied out.",
+    "meaning": "Howard opens with the crisis of 1890s Britain: crowded, unhealthy cities swelling while rural villages decline. He treats this as a problem of incentives, not morals, so the fix must be a place more attractive than either.",
+    "apply": "Name the pull factors driving demand in a market you follow. List what draws people in and what pushes them out."
+   },
+   {
+    "type": "idea",
+    "text": "Town and country are two magnets, and both have flaws.",
+    "meaning": "In his famous Three Magnets diagram, the town offers jobs, wages and society but brings high rents and foul air. The country offers beauty and cheap land but little work or company. Each magnet has its own attractions and its own drawbacks.",
+    "apply": "For one deal or product, draw two columns: what attracts users and what repels them. Look for the trade-off nobody has solved."
+   },
+   {
+    "type": "idea",
+    "text": "Build a third magnet: the Town-Country.",
+    "meaning": "Howard's answer is a new kind of settlement that combines the town's opportunities with the country's health and space. If it is more attractive than either magnet, people will move by choice, with no need for compulsion.",
+    "apply": "Ask what a 'third option' would look like in your field: one that keeps the best of two competing models and drops their worst traits."
+   },
+   {
+    "type": "idea",
+    "text": "Buy cheap farmland before the town exists.",
+    "meaning": "The scheme starts with trustees buying about 6,000 acres of agricultural land at farm prices. Because the land is bought before anyone lives there, its later rise in value can be captured for the community rather than for speculators.",
+    "apply": "When underwriting land or development, model the value gap between today's use and the planned use. That gap is the real prize."
+   },
+   {
+    "type": "idea",
+    "text": "A planned size: a compact town ringed by farms.",
+    "meaning": "The town itself takes a small central share of the estate, planned for roughly 30,000 people, with the rest kept as a permanent agricultural belt. Fixing the size in advance is what keeps the town healthy and close to open country.",
+    "apply": "Set an explicit capacity limit for a project or team before it grows. Decide in advance what happens when you hit it."
+   },
+   {
+    "type": "idea",
+    "text": "The community creates land value, so it should keep it.",
+    "meaning": "Howard argues that land rises in value because people gather there, not because owners improve it. Under his plan, tenants pay rent to the town's trustees, and that growing income goes back to the town instead of to private landlords.",
+    "apply": "In your next valuation, separate value created by the owner from value created by the neighbourhood around it."
+   },
+   {
+    "type": "idea",
+    "text": "Rent pays off the debt, then funds public services.",
+    "meaning": "His 'rate-rent' combines ground rent and local taxes in one payment. It first covers interest and repayment on the money borrowed to buy the estate, and the surplus then pays for roads, schools and other services.",
+    "apply": "Map one asset's cash flow into layers: debt service first, then reinvestment. Check how many years until the surplus appears."
+   },
+   {
+    "type": "idea",
+    "text": "Radial planning: gardens at the centre, boulevards around.",
+    "meaning": "Howard sketches a circular town with a central garden and public buildings, wide avenues, a broad green 'Grand Avenue' ring, and factories and the railway at the edge. He stresses the plan is a diagram, to be adapted to the actual site.",
+    "apply": "Treat your plans as diagrams, not blueprints. Note which principles are fixed and which details can bend to real conditions."
+   },
+   {
+    "type": "idea",
+    "text": "The green belt keeps the town and feeds it.",
+    "meaning": "The surrounding farmland is never to be built over. It supplies the town with fresh produce sold at short distance, gives residents easy access to nature, and stops the town from sprawling outward.",
+    "apply": "Identify the 'green belt' in your business: the protected core you refuse to trade away for short-term growth."
+   },
+   {
+    "type": "idea",
+    "text": "Mix public enterprise with private initiative.",
+    "meaning": "Howard did not want everything run by the town. Utilities and some services would be municipal, while shops, factories and co-operatives would compete privately. He saw his plan as a practical path between laissez-faire and full socialism.",
+    "apply": "Decide which parts of your operation work best centralised and which need local, competing ownership."
+   },
+   {
+    "type": "idea",
+    "text": "When full, build another town beyond the belt.",
+    "meaning": "Once a town reaches its planned size, growth continues by founding a new town past the agricultural belt, linked by rail. A cluster of such towns would form what he called the Social City, large in total but humane in each part.",
+    "apply": "When a team, office or fund is at capacity, consider starting a linked new unit instead of stretching the old one."
+   },
+   {
+    "type": "idea",
+    "text": "A peaceful path to real reform.",
+    "meaning": "The book's original 1898 title was To-morrow: A Peaceful Path to Real Reform. Howard's ideas led to Letchworth and Welwyn Garden City and shaped green belts and new towns worldwide.",
+    "apply": "Pick one big change you want and design a small, voluntary pilot that proves it works before asking anyone to scale it."
+   }
+  ]
  }
 ]
