@@ -1613,5 +1613,90 @@
     "apply": "Invest an hour this week in a tool, template or habit your team will still use after you move on."
    }
   ]
+ },
+ {
+  "id": "seven-elements-that-changed-the-world-2026122319",
+  "title": "Seven Elements That Changed the World",
+  "author": "John Browne",
+  "color": "#3a2d1c",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 788,
+  "source": "hourly",
+  "createdAt": 1798073587422,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Seven elements built the modern world, for better and worse.",
+    "meaning": "John Browne, the former chief executive of BP, tells the story of iron, carbon, gold, silver, uranium, titanium and silicon. Each one gave humanity huge power, and each one brought new dangers with it.",
+    "apply": "List the three raw materials your portfolio or industry depends on most. Note who supplies each and what would happen if prices doubled."
+   },
+   {
+    "type": "idea",
+    "text": "Iron became steel, and steel built industrial nations.",
+    "meaning": "Iron was strong but brittle until cheap steelmaking, like the Bessemer process, made mass production possible. Browne uses Andrew Carnegie's mills to show how one material can raise railways, bridges and skyscrapers.",
+    "apply": "Pick one industrial company you follow and find what share of its costs is steel or another commodity input."
+   },
+   {
+    "type": "idea",
+    "text": "Carbon gave us cheap energy and a warming planet.",
+    "meaning": "Coal and oil powered the industrial age, and Rockefeller's Standard Oil showed how much wealth refining could create. Browne, an oilman himself, admits that burning carbon is also changing the climate.",
+    "apply": "Check one energy holding's plans for falling oil demand. Ask whether its capital spending fits the future it describes."
+   },
+   {
+    "type": "idea",
+    "text": "Gold's value comes from belief, not usefulness.",
+    "meaning": "Gold has few practical uses, yet it drove the Spanish conquest of the Americas and underpinned money for centuries. Its worth rests on trust that others will want it too.",
+    "apply": "Write down why you would or wouldn't hold gold. Say whether it's a hedge, a bet on fear, or just habit."
+   },
+   {
+    "type": "idea",
+    "text": "Silver flooded empires and later captured light.",
+    "meaning": "Silver from mines like Potosí in Bolivia poured into Spain and flowed on to China, reshaping world trade. Later, silver compounds made photography possible, turning a coin metal into a technology.",
+    "apply": "Look for a commodity in your sector whose main use has shifted over time. Ask what that means for demand ten years out."
+   },
+   {
+    "type": "idea",
+    "text": "Too much new money can ruin the empire that mines it.",
+    "meaning": "Spain's flood of American silver brought inflation and debt rather than lasting strength. Wealth that is dug up, not built, can hollow out an economy.",
+    "apply": "When a company or country booms on one resource, check what it is investing in beyond that resource."
+   },
+   {
+    "type": "idea",
+    "text": "Uranium holds the power to light cities or end them.",
+    "meaning": "Splitting the uranium atom led to the Manhattan Project and the bombs on Hiroshima and Nagasaki. The same physics gave the world nuclear power with almost no carbon emissions.",
+    "apply": "Read one current analysis of nuclear power costs. Note what drives its price beyond the fuel itself."
+   },
+   {
+    "type": "idea",
+    "text": "Fear shapes energy policy as much as cost does.",
+    "meaning": "Accidents like Chernobyl and Fukushima turned public opinion against nuclear power in many countries. Browne argues that perceived risk can outweigh measured risk when nations choose their energy.",
+    "apply": "In your next investment memo, separate the measured risks from the ones people simply fear. Price each one on its own."
+   },
+   {
+    "type": "idea",
+    "text": "Titanium is light, strong and very hard to work.",
+    "meaning": "Titanium resists heat and corrosion, which made it vital for jet engines and spy planes like the SR-71. It is plentiful in the earth but costly to refine into metal.",
+    "apply": "Find one product where processing, not scarcity, sets the price. Ask who owns that hard step in the chain."
+   },
+   {
+    "type": "idea",
+    "text": "Most titanium ends up as white paint, not jets.",
+    "meaning": "Titanium dioxide is the bright white pigment in paint, paper and sunscreen. The everyday, unglamorous use often matters more to an industry than its famous one.",
+    "apply": "For a materials company you follow, break revenue down by end market. Don't value it on the headline use alone."
+   },
+   {
+    "type": "idea",
+    "text": "Silicon turned sand into the information age.",
+    "meaning": "Purified silicon made transistors and integrated circuits possible, and gave Silicon Valley its name. Browne shows how a common element became the base of computing and communication.",
+    "apply": "List the chip makers and suppliers your tech holdings rely on. Note where those chips are actually made."
+   },
+   {
+    "type": "idea",
+    "text": "Every powerful material demands wise human choices.",
+    "meaning": "Browne's closing point is that elements are neither good nor bad; people decide how they are used. Progress needs both ingenuity and the judgment to manage the harm it brings.",
+    "apply": "For one bet you're making on a new technology, write down its likely harm as well as its benefit. Decide how you'd respond."
+   }
+  ]
  }
 ]
