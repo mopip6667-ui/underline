@@ -763,5 +763,90 @@
   "shelf": "warrior",
   "source": "hourly",
   "title": "Zen in the Art of Archery"
+ },
+ {
+  "id": "solitude-2026122409",
+  "title": "Solitude",
+  "author": "Anthony Storr",
+  "color": "#2a3550",
+  "library": "work",
+  "shelf": "focus",
+  "order": 802,
+  "source": "hourly",
+  "createdAt": 1798123975689,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Being alone well is a capacity, not a symptom",
+    "meaning": "Storr, a psychiatrist, pushes back on the idea that close relationships are the only path to a healthy life. He argues the ability to be comfortably alone is itself a sign of emotional maturity.",
+    "apply": "Block one hour this week with no people, screens or inputs. Notice whether it feels restful or uncomfortable; that's your baseline."
+   },
+   {
+    "type": "idea",
+    "text": "Therapy overrated intimacy as the sole source of happiness",
+    "meaning": "Storr thought his own profession had made intimate attachment the measure of mental health. Many people find meaning mainly through work, ideas or craft, and that need not be a defect.",
+    "apply": "List what gives your week meaning. If it's mostly work or a craft, stop treating that as something to apologise for."
+   },
+   {
+    "type": "idea",
+    "text": "We first learn to be alone in someone's presence",
+    "meaning": "Following the psychoanalyst Donald Winnicott, Storr traces the capacity for solitude to infancy: a child who feels secure can play alone while a carer is nearby. Security makes solitude possible.",
+    "apply": "Give a new team member space to work alone, but make it clear you're reachable. Security first, then independence."
+   },
+   {
+    "type": "idea",
+    "text": "Solitude is where the mind sorts and integrates",
+    "meaning": "Time alone lets us process experience, reconcile conflicting thoughts and reach new understanding. Constant interaction leaves no room for that inner reorganisation.",
+    "apply": "After a big meeting or deal, take 20 minutes alone before replying to anyone. Write what you actually think."
+   },
+   {
+    "type": "idea",
+    "text": "Many great minds lived largely alone",
+    "meaning": "Storr points to thinkers such as Descartes, Newton, Locke, Pascal, Spinoza, Kant and Wittgenstein, none of whom raised families of their own. Their deepest work came from long stretches of solitary thought.",
+    "apply": "Find your most important analysis this week and do it somewhere no one can interrupt you for two hours."
+   },
+   {
+    "type": "idea",
+    "text": "Chosen solitude heals; forced isolation harms",
+    "meaning": "Storr separates solitude people choose from isolation imposed on them, such as solitary confinement or sensory deprivation, which can disorient and break people. The difference is control.",
+    "apply": "If you're asking someone to work in isolation, give them the choice of when and how. Control turns isolation into focus."
+   },
+   {
+    "type": "idea",
+    "text": "Imagination grows from a gap between wish and reality",
+    "meaning": "Storr argues humans are restless because our inner world never quite matches the outer one. That 'divine discontent' drives creativity, invention and the urge to make sense of things.",
+    "apply": "Write down one thing at work that bothers you because it could be better. Treat the itch as a project, not a complaint."
+   },
+   {
+    "type": "idea",
+    "text": "Interests can anchor a life as much as people",
+    "meaning": "Storr notes that hobbies, studies and creative pursuits give stability and identity, especially when relationships are strained or lost. Interests are not second-best to love.",
+    "apply": "Pick one interest outside work and give it a fixed weekly slot, as you would a meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Some creators withdraw to protect a fragile self",
+    "meaning": "Storr suggests some highly creative people, including Kafka, used solitude and work partly as a defence against relationships that felt threatening. Creativity can be both a gift and a way of coping.",
+    "apply": "Notice if you retreat into work to avoid a hard conversation. Do the work, but schedule the conversation too."
+   },
+   {
+    "type": "idea",
+    "text": "Loss and grief are processed in solitude",
+    "meaning": "Mourning, Storr argues, needs private time; people who are kept constantly busy or distracted after a loss may struggle to come to terms with it. Being alone gives grief room to do its work.",
+    "apply": "If a colleague faces a loss, offer them quiet time and flexibility, not just company and distraction."
+   },
+   {
+    "type": "idea",
+    "text": "Late works often turn inward and timeless",
+    "meaning": "Storr looks at how composers such as Beethoven wrote late works that seem less concerned with an audience and more with private exploration. Age and solitude can deepen rather than diminish creativity.",
+    "apply": "Ask a senior colleague what they would work on if no one were watching. Their answer may be their best idea."
+   },
+   {
+    "type": "idea",
+    "text": "The happiest life balances people and solitude",
+    "meaning": "Storr does not reject relationships; he argues for a balance. A full life draws on intimacy and on solitary pursuits, and each makes the other richer.",
+    "apply": "Review your calendar: if every slot involves other people, protect two solo blocks for thinking next week."
+   }
+  ]
  }
 ]
