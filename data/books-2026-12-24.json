@@ -168,5 +168,90 @@
     "apply": "This week, spend an hour removing an obstacle for your team instead of directing their work."
    }
   ]
+ },
+ {
+  "id": "lifes-greatest-secret-2026122402",
+  "title": "Life's Greatest Secret",
+  "author": "Matthew Cobb",
+  "color": "#1f4030",
+  "library": "science",
+  "shelf": "life",
+  "order": 795,
+  "source": "hourly",
+  "createdAt": 1798098787796,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Life is chemistry plus information",
+    "meaning": "Cobb argues the decisive shift in biology was treating genes as carriers of information, an idea borrowed from wartime cybernetics and Shannon's information theory. Once heredity was seen as a message, the question became how it was written and read.",
+    "apply": "Describe one process at work as information flowing: who sends, who receives, where it degrades. Fix the noisiest handoff first."
+   },
+   {
+    "type": "idea",
+    "text": "Avery found the message in an unexpected molecule",
+    "meaning": "In 1944 Oswald Avery and colleagues showed that DNA, not protein, could transform harmless bacteria into virulent ones. Many scientists doubted it for years because DNA looked too simple to hold instructions.",
+    "apply": "List one belief your team dismisses because the answer looks 'too simple'. Test it cheaply before ruling it out."
+   },
+   {
+    "type": "idea",
+    "text": "The double helix immediately implied a copying method",
+    "meaning": "Watson and Crick's 1953 model showed two complementary strands, so each could serve as a template for the other. Structure revealed function: the shape itself explained how heredity could be copied.",
+    "apply": "When analysing a business, start from its structure (cost base, contracts, network) and ask what behaviour that structure makes inevitable."
+   },
+   {
+    "type": "idea",
+    "text": "Brilliant theorists guessed the code and got it wrong",
+    "meaning": "Physicist George Gamow and the informal 'RNA Tie Club' proposed elegant codes on paper. Nearly all were wrong; nature's code turned out messier than the mathematicians' designs.",
+    "apply": "Before trusting an elegant model of a market, find one real data point it must predict. Check it before the model drives a decision."
+   },
+   {
+    "type": "idea",
+    "text": "Crick's central dogma set the direction of flow",
+    "meaning": "In 1957 Crick proposed that information passes from nucleic acid to protein but never back from protein. The idea organised decades of research, though Cobb notes later findings complicated its tidy form.",
+    "apply": "Map the one-way flows in your work: which decisions can't be revised by what happens downstream? Flag where feedback is missing."
+   },
+   {
+    "type": "idea",
+    "text": "A messenger carries copies from the archive",
+    "meaning": "Brenner, Jacob and Meselson showed in 1961 that short-lived messenger RNA carries instructions from DNA to the ribosome. The master copy stays safe while disposable copies do the work.",
+    "apply": "Keep a protected master version of key files or models, and let people work on copies. Note who owns the original."
+   },
+   {
+    "type": "idea",
+    "text": "An outsider cracked the first word",
+    "meaning": "Marshall Nirenberg and Heinrich Matthaei, little-known at the time, found that a chain of uracil (UUU) produced the amino acid phenylalanine. Nirenberg's short 1961 Moscow talk stunned the field's leaders.",
+    "apply": "Give a junior colleague's unusual experiment a real hearing this week. Breakthroughs often come from outside the inner circle."
+   },
+   {
+    "type": "idea",
+    "text": "Clever experiments proved the code reads in threes",
+    "meaning": "Crick and Brenner used mutations that added or removed bases in phage genes, showing the code is read in non-overlapping triplets from a fixed start. Pure genetics, with no chemistry, revealed the code's grammar.",
+    "apply": "When you can't measure something directly, design an indirect test: change one input and watch how the output breaks."
+   },
+   {
+    "type": "idea",
+    "text": "Genes are switched on and off by the cell",
+    "meaning": "Jacob and Monod's work on bacteria showed genes are regulated: control circuits decide when instructions are read. A genome is less a blueprint than a program that responds to conditions.",
+    "apply": "Look at one portfolio company or team as a control system: what signals switch effort on and off? Check those signals are accurate."
+   },
+   {
+    "type": "idea",
+    "text": "The full dictionary arrived by 1966",
+    "meaning": "Nirenberg, Har Gobind Khorana and others assigned all 64 triplets, including stop signals, within about five years. The code proved nearly universal, a strong sign of life's common ancestry.",
+    "apply": "Break a big unknown into a finite table, like the 64 codons, and fill it cell by cell. Track what is still blank."
+   },
+   {
+    "type": "idea",
+    "text": "Reading the code soon became rewriting it",
+    "meaning": "Cobb follows the story into genetic engineering, the 1975 Asilomar debate on safety, genome sequencing and gene editing. Each new power reopened questions about risk and who decides.",
+    "apply": "For any powerful new tool your firm adopts, write down who can stop its use and on what grounds before rollout."
+   },
+   {
+    "type": "idea",
+    "text": "The code metaphor is useful but incomplete",
+    "meaning": "Cobb argues genes interact with environments, regulation and chance in ways a simple 'code' image hides. He cautions against hype that treats DNA as destiny or every discovery as a revolution.",
+    "apply": "Pick one metaphor your team leans on, like 'flywheel' or 'moat', and list where it misleads. Use it with that caveat."
+   }
+  ]
  }
 ]
