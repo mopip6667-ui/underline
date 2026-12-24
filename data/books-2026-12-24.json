@@ -593,5 +593,90 @@
     "apply": "Each Friday, spend 15 minutes writing down one lesson from the week's work. Over a year it becomes your own manual."
    }
   ]
+ },
+ {
+  "id": "where-wizards-stay-up-late-2026122407",
+  "title": "Where Wizards Stay Up Late",
+  "author": "Katie Hafner and Matthew Lyon",
+  "color": "#2f3a14",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 800,
+  "source": "hourly",
+  "createdAt": 1798116791129,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Sputnik's shock created the agency that built the Internet",
+    "meaning": "After the Soviets launched Sputnik in 1957, Eisenhower set up ARPA to fund ambitious research. Its open-ended money and light oversight let a small office back computing ideas no company would touch.",
+    "apply": "Look for one area where patient, loosely managed funding could unlock a big option, and propose a small budget for it."
+   },
+   {
+    "type": "idea",
+    "text": "Licklider imagined computers as partners, not calculators",
+    "meaning": "J.C.R. Licklider's 1960 paper on man-computer symbiosis pictured people and machines thinking together. As ARPA's first computing chief, he funded the labs and people who later built the network.",
+    "apply": "Write down how one tool you use could augment your judgment, not just speed up a task, and try it on a real decision."
+   },
+   {
+    "type": "idea",
+    "text": "Three terminals in one office sparked a million-dollar idea",
+    "meaning": "Bob Taylor had separate terminals for three incompatible computers at ARPA. Frustrated, he asked why they couldn't talk to each other, and won about $1 million for a network in one short meeting.",
+    "apply": "Name the most annoying duplication in your workflow. Pitch the fix to your boss in under five minutes, with a cost."
+   },
+   {
+    "type": "idea",
+    "text": "Break messages into packets and let them find their way",
+    "meaning": "Paul Baran at RAND and Donald Davies in Britain each proposed splitting data into small blocks routed independently. Davies named them packets. Phone-company engineers thought the idea would never work.",
+    "apply": "When experts in an incumbent industry dismiss an idea, list what their business model makes them unwilling to see."
+   },
+   {
+    "type": "idea",
+    "text": "Put a small computer between every host and the network",
+    "meaning": "Wesley Clark suggested each site keep its own computer and attach a dedicated small machine, the IMP, to handle networking. That split made a mix of incompatible computers manageable.",
+    "apply": "Solve an integration problem with a thin adapter layer instead of forcing every system to change."
+   },
+   {
+    "type": "idea",
+    "text": "A small Cambridge firm beat the giants to build it",
+    "meaning": "In 1968 ARPA gave the IMP contract to Bolt Beranek and Newman, a consulting firm, not IBM or AT&T. Frank Heart's small team of engineers worked long nights, the wizards of the title.",
+    "apply": "When judging a vendor or a startup, weigh the quality of the core team over the size of the balance sheet."
+   },
+   {
+    "type": "idea",
+    "text": "The first message crashed after two letters: LO",
+    "meaning": "In October 1969 a UCLA student tried to log in to a computer at SRI. The system crashed after L and O. The connection soon worked, and the ARPANET's first two nodes were live.",
+    "apply": "Ship the rough first version of a project this week. An early failure that teaches you something beats a perfect plan."
+   },
+   {
+    "type": "idea",
+    "text": "Graduate students wrote the rules and called them requests",
+    "meaning": "The protocols were left to a Network Working Group of young researchers. Steve Crocker titled their notes Requests for Comments to sound humble, and that open, consensus style still shapes Internet standards.",
+    "apply": "Circulate your next proposal as a draft that invites comments. You'll get more buy-in than from a finished decree."
+   },
+   {
+    "type": "idea",
+    "text": "A public demo turned skeptics into believers",
+    "meaning": "In 1972 Bob Kahn organised a demonstration at a computer conference in Washington, wiring dozens of terminals to remote machines. Seeing it work in public changed how industry viewed the network.",
+    "apply": "Replace one slide deck this month with a live demo, even a small one. Evidence persuades better than claims."
+   },
+   {
+    "type": "idea",
+    "text": "Email was the killer app nobody planned for",
+    "meaning": "The network was built to share expensive computers, yet people mostly used it to send messages. Ray Tomlinson at BBN wrote an early email program and chose the @ sign to separate user from host.",
+    "apply": "When analysing a platform, track what customers actually use it for, not what it was designed for."
+   },
+   {
+    "type": "idea",
+    "text": "TCP/IP made a network of networks possible",
+    "meaning": "Vint Cerf and Bob Kahn designed protocols in 1974 that let separate networks interconnect. The ARPANET switched to TCP/IP on January 1, 1983, the step that let today's Internet grow.",
+    "apply": "Favour open standards in your systems and investments: the layer that connects others often captures lasting value."
+   },
+   {
+    "type": "idea",
+    "text": "It wasn't built to survive a nuclear war",
+    "meaning": "A popular myth says the ARPANET was designed to withstand nuclear attack. Baran's research had that aim, but the book shows ARPA's real goal was letting researchers share scarce computing power.",
+    "apply": "Before repeating an origin story in a memo or pitch, check the primary source. Myths make weak foundations for decisions."
+   }
+  ]
  }
 ]
