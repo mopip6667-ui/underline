@@ -1528,5 +1528,90 @@
     "apply": "Map how value splits from producer to retailer in one industry you know. Where margins pile up tells you who holds the power."
    }
   ]
+ },
+ {
+  "id": "rhetoric-2026122418",
+  "title": "Rhetoric",
+  "author": "Aristotle",
+  "color": "#2e1f4a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 811,
+  "source": "hourly",
+  "createdAt": 1798156409546,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Rhetoric is the counterpart of Dialectic.",
+    "meaning": "Aristotle's opening line puts persuasion beside logical debate: both deal with things anyone can argue about, not specialist knowledge. Rhetoric isn't trickery; it is reasoning shaped for an audience that can't follow a long proof.",
+    "apply": "Before your next pitch, write the one argument a smart non-expert would accept, then build the deck around it."
+   },
+   {
+    "type": "quote",
+    "text": "Rhetoric may be defined as the faculty of observing in any given case the available means of persuasion.",
+    "meaning": "The skill isn't winning every time but seeing every lever available in a situation. A doctor can't always cure, Aristotle notes, but can always do everything possible; so too the speaker.",
+    "apply": "For one decision you need from others this week, list every reason they might say yes before you choose which to lead with."
+   },
+   {
+    "type": "idea",
+    "text": "Three proofs: character, emotion, argument.",
+    "meaning": "Aristotle says persuasion comes from the speaker's character (ethos), the listener's state of mind (pathos), and the argument itself (logos). Strong cases use all three rather than leaning on one.",
+    "apply": "Audit your next memo: mark where it earns trust, where it touches what readers care about, and where it proves the point."
+   },
+   {
+    "type": "idea",
+    "text": "Trust is the most powerful proof of all.",
+    "meaning": "He calls character almost the most effective means of persuasion, and it comes from good sense, good character and goodwill. Crucially, it must be shown in the speech itself, not assumed from reputation.",
+    "apply": "In your next meeting, state one limitation of your own recommendation. Candour shows judgment and goodwill at once."
+   },
+   {
+    "type": "idea",
+    "text": "Emotions change judgment, so understand them precisely.",
+    "meaning": "Book II analyses anger, calm, fear, shame, pity and envy: who feels them, toward whom, and why. People judge differently when pleased or pained, so a speaker must know what moves an audience.",
+    "apply": "Before a hard conversation, write down what the other person fears losing. Address that first, then make your case."
+   },
+   {
+    "type": "idea",
+    "text": "The enthymeme: a syllogism with a step left out.",
+    "meaning": "Audiences don't need every premise spelled out; they fill in what they already believe. Aristotle calls this compressed argument the body of persuasion, more effective than exhaustive logic.",
+    "apply": "Cut one obvious step from your next explanation and let the listener supply it. Shorter arguments often land harder."
+   },
+   {
+    "type": "idea",
+    "text": "Examples persuade by pattern; enthymemes by inference.",
+    "meaning": "Alongside deduction he places the example: reasoning from a similar past case to the present one. Historical parallels and comparable situations make abstract claims feel concrete.",
+    "apply": "Support your next investment thesis with one well-chosen comparable deal or precedent, not just a model."
+   },
+   {
+    "type": "idea",
+    "text": "Three arenas: the assembly, the courtroom, the ceremony.",
+    "meaning": "Deliberative speech argues about the future and what is advantageous; forensic speech about the past and what is just; epideictic speech praises or blames in the present. Each has its own aim.",
+    "apply": "Before writing, ask: am I deciding a future, judging a past, or celebrating a present? Set your tone and evidence to match."
+   },
+   {
+    "type": "idea",
+    "text": "Know your audience's age and fortune.",
+    "meaning": "Aristotle sketches how the young, the old and those in their prime differ: the young hopeful and impulsive, the old cautious and doubtful. Wealth and power also shape character. Adapt the message to the listener.",
+    "apply": "Tailor one upcoming update twice: once for a cautious senior reader, once for an eager junior team. Notice what changes."
+   },
+   {
+    "type": "idea",
+    "text": "Clarity is the first virtue of style.",
+    "meaning": "Book III says style must be clear, or the speech fails its job, and appropriate to its subject. Language should neither be mean nor above the dignity of the topic.",
+    "apply": "Reread your last email: replace any word a busy reader would have to pause on with a plainer one."
+   },
+   {
+    "type": "idea",
+    "text": "Metaphor teaches quickly and pleasantly.",
+    "meaning": "Aristotle praises well-chosen metaphor because it lets us grasp something new through something familiar. It gives clarity, charm and distinction, but must fit the thing described.",
+    "apply": "Find one metaphor that makes your hardest concept intuitive, and test it on a colleague outside your field."
+   },
+   {
+    "type": "idea",
+    "text": "A speech needs only two parts: statement and proof.",
+    "meaning": "He trims arrangement to essentials: state your case, then prove it. Introductions and conclusions are useful additions, chiefly to win attention and recap, not to pad.",
+    "apply": "Open your next presentation with the conclusion in one sentence, then spend the rest proving it."
+   }
+  ]
  }
 ]
