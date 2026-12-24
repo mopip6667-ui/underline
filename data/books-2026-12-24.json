@@ -423,5 +423,90 @@
     "apply": "Name the one goal that should pull your decisions this quarter, and check this week's calendar against it."
    }
   ]
+ },
+ {
+  "author": "Atul Gawande",
+  "cards": [
+   {
+    "apply": "Pick one decision you're making on thin data this week and write down what would change your mind before you commit.",
+    "meaning": "Gawande frames medicine not as a finished science but as an enterprise run by human beings on incomplete information. Seeing it this way explains both its triumphs and its failures, and why humility matters more than certainty.",
+    "text": "Medicine is fallible people working with uncertain knowledge.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you onboard a junior colleague, give them real work with a safety net rather than shielding them from anything that matters.",
+    "meaning": "Residents can only master procedures like placing a central line by doing them, clumsily at first, on actual people. Gawande admits the uncomfortable trade-off: training needs inexperienced hands, and well-connected patients usually avoid them.",
+    "text": "Surgeons learn on real patients, and someone has to go first.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one core skill in your job and schedule deliberate practice on it, with a way to measure your results.",
+    "meaning": "Gawande argues skill in surgery comes mostly from relentless repetition and feedback, not innate gifts. The surgeons who improve fastest are the ones who keep practising and keep studying their own results.",
+    "text": "Practice, not talent, separates good operators from great ones.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a task your team does often but differently each time, and write one standard method for it.",
+    "meaning": "He describes Canada's Shouldice Hospital, which does almost nothing but hernia repairs and achieves unusually low recurrence rates. Doing one thing thousands of times, with a standard method, produces reliability that individual brilliance rarely matches.",
+    "text": "Specialised 'factories' can beat brilliant generalists.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one repetitive judgment call in your work, like screening deals or data, and test whether a simple rule or model does it better.",
+    "meaning": "Gawande recounts a Swedish study in which a computer program interpreted ECGs for heart attacks more accurately than an experienced cardiologist. Machines don't tire or get distracted, which makes them strong at repetitive pattern recognition.",
+    "text": "Software can read some signals better than experts.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next mistake, write a short, blame-free note on how it happened and what would have caught it.",
+    "meaning": "Errors in medicine are not limited to bad doctors; capable, careful physicians make them regularly because the work is complex and human attention fails. Treating mistakes as moral failings hides them instead of preventing them.",
+    "text": "Good doctors make serious mistakes, often.",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one automatic check, like a checklist, alert or second review, to a process where a single slip is costly.",
+    "meaning": "Gawande shows how anaesthesiologists cut deaths sharply by redesigning equipment, standardising machines and adding monitoring, rather than demanding that individuals simply try harder. Systems that expect error catch it before it harms anyone.",
+    "text": "Anaesthesia got safer by fixing systems, not people.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a short monthly review where your team walks through one thing that went wrong, without assigning blame.",
+    "meaning": "In the weekly M&M meeting, surgeons present their complications to peers and explain what went wrong. Gawande sees it as a rare ritual where admitting error is expected, though it focuses on individuals more than systems.",
+    "text": "Morbidity and Mortality conferences make error discussable.",
+    "type": "idea"
+   },
+   {
+    "apply": "If you've noticed a colleague struggling, raise it privately and early this week rather than waiting for a crisis.",
+    "meaning": "He tells of a respected physician whose practice deteriorated while peers hesitated for years to act. Loyalty, awkwardness and fear of ruining a career let problems grow until patients were hurt.",
+    "text": "Colleagues rarely step in when a good doctor goes bad.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a problem resists your usual fix, list what you don't know about its cause before trying another solution.",
+    "meaning": "Gawande's middle chapters explore puzzles like chronic back pain, uncontrollable blushing and persistent nausea, where the body and brain interact in ways medicine poorly understands. Many common complaints still lack clear mechanisms or cures.",
+    "text": "Pain, nausea and blushing defy simple explanations.",
+    "type": "idea"
+   },
+   {
+    "apply": "Do a quick post-mortem on a past forecast or investment call, comparing what you expected with what actually happened.",
+    "meaning": "Autopsy rates have collapsed even though studies keep finding that a significant share of deaths involved a wrong or missed diagnosis. Gawande argues that, without such checks, doctors lose a key source of feedback on their own accuracy.",
+    "text": "Autopsies keep revealing missed diagnoses, yet are vanishing.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you advise a client or boss, give your clear recommendation alongside the options instead of only listing choices.",
+    "meaning": "Patient autonomy is vital, but Gawande finds many people facing hard medical choices prefer guidance rather than a menu of options. Good doctors share the decision, offering a clear recommendation while respecting the patient's values.",
+    "text": "Patients often want doctors to help them decide.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f33",
+  "createdAt": 1798109588538,
+  "library": "finance",
+  "order": 798,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Complications",
+  "id": "complications-2026122405"
  }
 ]
