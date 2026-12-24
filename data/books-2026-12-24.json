@@ -253,5 +253,90 @@
     "apply": "Pick one metaphor your team leans on, like 'flywheel' or 'moat', and list where it misleads. Use it with that caveat."
    }
   ]
+ },
+ {
+  "author": "Adam Smith (George Goodman)",
+  "cards": [
+   {
+    "apply": "Next time a stock moves sharply, write down the story the crowd is telling before you look at the numbers.",
+    "meaning": "Writing as 'Adam Smith', George Goodman argued that prices move on what people feel and believe as much as on earnings. To understand markets you have to understand the players and their emotions.",
+    "text": "The market is a game played by people, not numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "For one position, separate two notes: what you think it's worth, and what you think others will pay. Know which game you're playing.",
+    "meaning": "Goodman leans heavily on Keynes, who compared the market to a beauty contest where you pick the face others will pick. Professionals often spend more effort anticipating opinion than estimating long-term value.",
+    "text": "Keynes saw investing as guessing what others will think",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a holding you're attached to as if a stranger pitched it to you today. Would you buy it now at this price?",
+    "meaning": "One of the book's best-known lines: a share has no loyalty, memory or feelings toward you. Investors who fall in love with a holding, or hold a grudge against it, are projecting emotions onto something indifferent.",
+    "text": "The stock doesn't know you own it",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a short note on how you behaved in your worst investing moment. Turn it into one rule you'll follow next time.",
+    "meaning": "Goodman's famous warning: the market is a costly place to discover your own temperament. Fear, greed and the need to be right get exposed quickly, and the tuition is paid in losses.",
+    "text": "If you don't know who you are, the market is expensive",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next trade, wait 24 hours and ask whether you're acting on new information or just on discomfort.",
+    "meaning": "The book spends time on the psychology of money, including the unease investors feel and how they seek relief through action. Much trading is an attempt to calm nerves rather than to make a better bet.",
+    "text": "Anxiety, not analysis, drives many decisions",
+    "type": "idea"
+   },
+   {
+    "apply": "When a recommendation cites 'everyone is buying', ask what the analyst would lose by being early or alone.",
+    "meaning": "Goodman wrote from inside Wall Street, and his portraits of money managers show pros chasing fashions and fearing to lag their peers. Expertise doesn't remove herd behaviour; career pressure can make it worse.",
+    "text": "Professionals are as emotional as amateurs",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at your best recent return and ask how much came from a rising tide. Size your next bet as if the tide could turn.",
+    "meaning": "Written in the late 1960s boom, the book captures the 'performance' cult of fast-trading funds chasing hot stocks. Goodman sensed the euphoria, and the bust that followed showed how fragile those gains were.",
+    "text": "The go-go era rewarded speed, not judgment",
+    "type": "idea"
+   },
+   {
+    "apply": "Pair a bold idea with a 'pre-mortem': list how it would look if the market fell 30% next year.",
+    "meaning": "Goodman's character the Great Winfield hires young 'kids' for the hot market because they carry no memory of bad times. That boldness pays in a mania but leaves them unprepared when it ends.",
+    "text": "Young managers with no scars can ride a boom",
+    "type": "idea"
+   },
+   {
+    "apply": "Set an exit condition for one momentum position now, while you're calm, instead of deciding mid-panic.",
+    "meaning": "The book's market players ride momentum while staying alert for the moment the crowd's story breaks. Goodman shows that timing the turn is the hard, often impossible part of the game.",
+    "text": "Trends run until they suddenly don't",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one indicator you rely on and check how often it was wrong in the last few years. Treat it as a hint, not a law.",
+    "meaning": "Goodman surveys chartists, theories and early computer-driven approaches with a sceptical, amused eye. Each method captures part of the truth, but none removes the human uncertainty at the market's core.",
+    "text": "Systems and charts promise certainty they can't deliver",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what you're really trying to win in your portfolio or career this year. Make sure the score you keep matches your goal.",
+    "meaning": "Goodman suggests that for many players the money matters less than what it says about them: status, skill, being right. Seeing the game this way explains behaviour that pure financial logic can't.",
+    "text": "Money is a way of keeping score",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-paragraph investing policy that fits your temperament, then check your last five decisions against it.",
+    "meaning": "The book's lasting lesson is that self-knowledge is a real edge. An investor who understands their own patience, fears and limits can choose a style they will actually stick with.",
+    "text": "Know yourself first, then pick your game",
+    "type": "idea"
+   }
+  ],
+  "color": "#3b2a4d",
+  "createdAt": 1798102400092,
+  "library": "finance",
+  "order": 796,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "The Money Game",
+  "id": "the-money-game-2026122403"
  }
 ]
