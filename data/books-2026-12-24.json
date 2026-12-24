@@ -1273,5 +1273,90 @@
     "apply": "Name one standard or check your team skips because it slows things down. Restore it for the next decision that matters."
    }
   ]
+ },
+ {
+  "id": "profit-from-the-core-2026122415",
+  "title": "Profit from the Core",
+  "author": "Chris Zook with James Allen",
+  "color": "#45262e",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 808,
+  "source": "hourly",
+  "createdAt": 1798145568722,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most growth strategies fail, even at strong companies.",
+    "meaning": "Zook and Allen's Bain research found only about one company in eight sustained profitable growth over a decade. Ambition was common; durable, profitable expansion was rare. The book asks what the few winners did differently.",
+    "apply": "List your company's last three growth initiatives and score honestly which ones earned their cost of capital."
+   },
+   {
+    "type": "idea",
+    "text": "Define your core before you try to grow it.",
+    "meaning": "The core is the set of customers, products, channels and capabilities where you are strongest and earn the most. Many firms cannot state it crisply, so they drift. Clarity about the core is the starting point for every growth decision.",
+    "apply": "Write one paragraph naming your team's most profitable customers, offer and capability. Share it and see if colleagues agree."
+   },
+   {
+    "type": "idea",
+    "text": "Leadership in a core business drives outsized profits.",
+    "meaning": "The authors argue market leaders, especially those with a strong lead over the next rival, capture a disproportionate share of an industry's profits. Leadership brings cost, pricing and learning advantages that followers struggle to match.",
+    "apply": "For a company you cover, compare its share with its nearest competitor's. Note whether margins track that gap."
+   },
+   {
+    "type": "idea",
+    "text": "Most cores are far from their full potential.",
+    "meaning": "Before reaching outward, the book urges managers to ask how much profit the existing core could still yield. Underexploited cores often hold more value than new ventures, at lower risk, because the company already knows how to win there.",
+    "apply": "Estimate the upside if your best product reached its full market share. Compare it with your newest initiative's forecast."
+   },
+   {
+    "type": "idea",
+    "text": "Neglecting the core to chase hot markets destroys value.",
+    "meaning": "A recurring failure in the book is management attention shifting to fashionable new arenas while the base business weakens. Competitors exploit that neglect, and the new ventures rarely make up the loss.",
+    "apply": "Check where leadership time went last quarter. If the core got little of it, flag the risk in your next review."
+   },
+   {
+    "type": "idea",
+    "text": "Grow by moving into adjacencies, one step at a time.",
+    "meaning": "Adjacencies are businesses next to the core: new customer segments, products, geographies, channels or steps in the value chain. The best growth comes from moves that reuse core strengths rather than leaps into unrelated fields.",
+    "apply": "Map three adjacencies to your core and mark which strengths each would reuse. Drop any that share none."
+   },
+   {
+    "type": "idea",
+    "text": "Each step away from the core lowers the odds of success.",
+    "meaning": "The authors found that adjacency moves sharing customers, costs and capabilities with the core succeed far more often. Moves several steps removed, sharing little, fail much more frequently. Distance from the core is a measurable risk.",
+    "apply": "For any proposed expansion, count how many of customers, channel, product and capability it shares with today's business."
+   },
+   {
+    "type": "idea",
+    "text": "Winners repeat a growth formula, not a string of bets.",
+    "meaning": "Companies that grew steadily tended to find a repeatable way to expand, applying the same model to new segments or regions again and again. Repetition builds skill and lowers the cost and risk of each move.",
+    "apply": "Identify the one expansion your firm has done well before. Ask how it could be repeated in a new segment."
+   },
+   {
+    "type": "idea",
+    "text": "Diversification for its own sake rarely pays.",
+    "meaning": "The book is sceptical of conglomerate-style moves into unrelated businesses. Without a shared source of advantage, the parent adds cost and distraction rather than value, and the units often end up sold or written off.",
+    "apply": "Review a diversified company you follow. Ask what advantage each segment draws from the others; value any that draw none separately."
+   },
+   {
+    "type": "idea",
+    "text": "Sometimes the core itself must be redefined.",
+    "meaning": "When an industry's profit pool shifts through new technology, deregulation or changing customers, the old core can erode. The authors argue the response is to rebuild around a strength that still matters, not to abandon focus entirely.",
+    "apply": "Ask where profits in your industry will sit in five years. Note whether your core capabilities point toward that spot."
+   },
+   {
+    "type": "idea",
+    "text": "Turbulence tempts firms to abandon cores too early.",
+    "meaning": "Under pressure, managers often assume the core is dead and lunge at something new. The book warns that many cores still hold value and that premature exits throw away the very advantage needed to adapt.",
+    "apply": "Before writing off a struggling business line, list what still works in it and what a rival would pay for it."
+   },
+   {
+    "type": "idea",
+    "text": "Focus is a growth strategy, not a constraint.",
+    "meaning": "The book's central claim is that disciplined focus on a strong core, extended through close adjacencies, produces more durable growth than broad expansion. Saying no to distant opportunities protects the source of returns.",
+    "apply": "Pick one opportunity on your list that sits far from your strengths and decide this week to shelve it."
+   }
+  ]
  }
 ]
