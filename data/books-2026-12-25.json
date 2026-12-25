@@ -259,5 +259,90 @@
     "apply": "When you need to push back on a flawed claim at work, lead with one clear counterexample, not a list of errors."
    }
   ]
+ },
+ {
+  "id": "big-coal-2026122503",
+  "title": "Big Coal",
+  "author": "Jeff Goodell",
+  "color": "#1e2a2f",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 820,
+  "source": "hourly",
+  "createdAt": 1798188786713,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Coal is the hidden engine behind the light switch",
+    "meaning": "Goodell's starting point: when he wrote in the mid-2000s, coal generated roughly half of America's electricity, yet almost no one who flips a switch ever sees it. That invisibility is what lets the industry's costs and politics go unexamined.",
+    "apply": "Pick one service your company relies on and trace its supply chain back to the raw input. Note one dependency nobody on your team has ever looked at."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap power is cheap only because someone else pays",
+    "meaning": "Coal's low price per kilowatt-hour leaves out the bills sent elsewhere: polluted air, damaged streams, miners' health and a warming climate. Goodell argues these externalities are the real price of coal, just paid by people who never see the invoice.",
+    "apply": "When you value a business this week, list one cost it pushes onto others. Ask what happens to margins if regulation forces it back onto the income statement."
+   },
+   {
+    "type": "idea",
+    "text": "Mountaintop removal flattens peaks to reach thin seams",
+    "meaning": "In Appalachia, companies blast away the tops of ridges to expose coal, then dump the rock into nearby valleys, burying streams. Goodell shows how a cheaper mining method rewrote whole landscapes and the towns beneath them.",
+    "apply": "When a company reports falling costs, ask what changed in how the work is done. Write down who bears the downside of the new method."
+   },
+   {
+    "type": "idea",
+    "text": "The West's giant open pits reshaped the industry",
+    "meaning": "Wyoming's Powder River Basin holds vast, shallow seams of low-sulfur coal mined by huge machines with few workers. Once air rules made low-sulfur coal valuable, the industry's centre of gravity shifted west, away from the old union mines of the East.",
+    "apply": "Look for a rule change in your sector that quietly favours one supplier or region. Map who wins and who loses if it tightens further."
+   },
+   {
+    "type": "idea",
+    "text": "Railroads are the quiet toll collectors of coal",
+    "meaning": "Western coal travels hundreds or thousands of miles on long unit trains, so shipping can cost as much as the coal itself. Power plants served by a single railroad have little bargaining power, which makes rail a hidden part of every power bill.",
+    "apply": "For any company you cover, find its single most powerful supplier or carrier. Estimate how much a 10% price rise from them would hit earnings."
+   },
+   {
+    "type": "idea",
+    "text": "Mining's danger never fully left the coalfields",
+    "meaning": "Even with modern machines, underground mining still kills and injures workers, and black lung disease has not gone away. Goodell keeps the human cost in view so readers remember that every ton of coal is dug by someone.",
+    "apply": "Review one safety or quality metric in your own work this week. Ask whether it is being tracked honestly or just reported to look good."
+   },
+   {
+    "type": "idea",
+    "text": "Coal money buys political weight far beyond its jobs",
+    "meaning": "Coal employs relatively few people today, yet companies and utilities hold strong sway in state capitals and Washington. Goodell profiles figures like Massey Energy's Don Blankenship to show how industry money shapes elections and regulation.",
+    "apply": "When analysing an industry, list the lobbying and political ties that protect it. Treat a sudden loss of that protection as a key risk in your thesis."
+   },
+   {
+    "type": "idea",
+    "text": "Old plants were grandfathered and simply never retired",
+    "meaning": "The Clean Air Act largely exempted existing power plants, on the assumption they would soon close. Instead, utilities kept running and upgrading them for decades, fighting rules meant to force cleaner equipment when plants were modernised.",
+    "apply": "Find one legacy system or asset in your work that was meant to be temporary. Decide whether to plan its retirement or document why it stays."
+   },
+   {
+    "type": "idea",
+    "text": "Coal is the heaviest carbon burden on the grid",
+    "meaning": "Burning coal releases more carbon dioxide per unit of energy than oil or natural gas, making coal plants the largest source of power-sector emissions. Goodell argues no serious climate plan can ignore what happens to coal.",
+    "apply": "If you hold energy or utility names, check how much of their output comes from coal. Note how a carbon price would change their valuation."
+   },
+   {
+    "type": "idea",
+    "text": "Clean coal is still more slogan than solution",
+    "meaning": "Goodell is sceptical of industry promises that coal can be made clean. Capturing and storing carbon is technically possible, he notes, but expensive and largely unproven at scale, so the phrase often serves to delay change.",
+    "apply": "When a company pitches a future technology as its answer to a risk, ask for the cost, timeline and proof at scale. Discount promises that lack all three."
+   },
+   {
+    "type": "idea",
+    "text": "China's coal boom makes this a global problem",
+    "meaning": "China was building coal plants at a startling pace, so Goodell treats America's choices as part of a worldwide story. What one rich country does matters, but the planet's emissions depend on what fast-growing economies decide too.",
+    "apply": "For one global market you follow, compare demand growth in the US with Asia. Ask which region will really set prices over the next decade."
+   },
+   {
+    "type": "idea",
+    "text": "A power plant built today locks in fifty years",
+    "meaning": "Coal plants run for decades, so each new one commits a region to its fuel, pollution and costs long into the future. Goodell's warning: energy decisions made in a hurry shape the world our children inherit.",
+    "apply": "Before signing off on any long-lived asset or contract, write down what the world must look like for it to pay off in year 20. Test that assumption."
+   }
+  ]
  }
 ]
