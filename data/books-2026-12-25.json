@@ -945,5 +945,90 @@
     "apply": "Pick one belief behind a current investment or plan. Write the strongest case against it before you add to the position."
    }
   ]
+ },
+ {
+  "id": "value-investing-2026122511",
+  "author": "Bruce Greenwald, Judd Kahn, Paul Sonkin & Michael van Biema",
+  "cards": [
+   {
+    "apply": "Pick one stock you own and write down your own value estimate before you look at the price again.",
+    "meaning": "Greenwald and his co-authors start from Graham and Dodd: a stock has an intrinsic value you can estimate, and the market price drifts around it. Value investing is the discipline of buying only when price sits well below that estimate.",
+    "text": "Price and value are different things; profit lives in the gap.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set a minimum discount, such as 30% below your value estimate, and refuse to buy above it this week.",
+    "meaning": "Any valuation is rough, so the book asks for a wide cushion between price and value. The cushion absorbs your errors and bad luck, and it is what turns an uncertain estimate into a sensible bet.",
+    "text": "Insist on a margin of safety before you buy.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next model, build an asset-value tab before you open the earnings forecast.",
+    "meaning": "The most reliable number is what the assets are worth today, because it needs no forecast. The authors put it first and treat it as the floor of their valuation.",
+    "text": "Start valuing a business with its balance sheet.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one holding, decide: liquidation or reproduction cost? Then revalue its assets on that basis.",
+    "meaning": "In a dying industry, assets are worth what they fetch in liquidation, often well below book. In a viable one, value them at reproduction cost: what a new rival would pay to rebuild the business, brand and customers included.",
+    "text": "Ask whether the industry deserves to exist.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compute EPV for a stock you like: normalised after-tax earnings divided by roughly 9–10%. Compare it with the price.",
+    "meaning": "Take normalised, adjusted earnings a business can sustain, ignore growth, and divide by the cost of capital. This earnings power value, or EPV, is the second leg of the method and leans only on current results.",
+    "text": "Earnings power value: today's sustainable profit, assumed flat forever.",
+    "type": "idea"
+   },
+   {
+    "apply": "Average margins over a full cycle for one company and see how far its EPV moves from the headline P/E view.",
+    "meaning": "Reported profit is a poor input. The book adjusts for cyclical swings, one-off charges, the gap between depreciation and true maintenance spending, and excess cash, so EPV reflects what the firm really earns.",
+    "text": "Clean up earnings before you capitalise them.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your highest-multiple holding, write the one barrier to entry that explains why EPV exceeds asset value.",
+    "meaning": "If a firm earns far more than its assets would justify, something stops rivals from copying it. Comparing the two numbers forces you to name that barrier to entry or doubt the earnings.",
+    "text": "When EPV beats asset value, look for a moat.",
+    "type": "idea"
+   },
+   {
+    "apply": "Test one company's moat: which of customer captivity, cost edge or scale is it, and is the market local enough?",
+    "meaning": "The authors argue that most moats rest on a few things: captive customers, cost advantages, and economies of scale in a local or niche market. Where none exist, new entrants push returns down to the cost of capital.",
+    "text": "Without barriers to entry, competition erases excess returns.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before paying up for growth, check the company's return on capital versus its cost of capital.",
+    "meaning": "A firm earning just its cost of capital destroys nothing and adds nothing by growing; one earning less destroys value as it expands. Only growth protected by a competitive advantage earns more than it costs.",
+    "text": "Growth only creates value inside a franchise.",
+    "type": "idea"
+   },
+   {
+    "apply": "Strip the growth value from one valuation and see whether the stock still looks cheap without it.",
+    "meaning": "Growth is the hardest part to forecast, so Graham-style investors want a price covered by assets and current earnings, with growth as a free bonus. Paying for growth means trusting the least reliable number.",
+    "text": "Pay for growth last, and as little as possible.",
+    "type": "idea"
+   },
+   {
+    "apply": "Run a low price-to-book screen this week and read the two most hated names on the list.",
+    "meaning": "Bargains cluster in neglected, boring, troubled or unfashionable stocks, small caps and odd situations like spin-offs, because people overpay for excitement and dump disappointment. Simple screens for low price-to-book or low P/E find many of them.",
+    "text": "Hunt where others won't look.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three industries you know best and drop one idea from your watchlist that falls outside them.",
+    "meaning": "The profiled investors, from Warren Buffett to Walter Schloss, differ in style but each sticks to businesses they understand. Specialising sharpens valuation and gives the patience to hold through dull or painful stretches.",
+    "text": "Stay inside a circle of competence.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3d1f",
+  "createdAt": 1798217573106,
+  "library": "finance",
+  "order": 828,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "Value Investing"
  }
 ]
