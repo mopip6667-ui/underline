@@ -4,10 +4,10 @@ import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 const out = 'www';
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out);
-for (const f of ['index.html', 'app.js', 'manifest.webmanifest', 'privacy.html', 'support.html']) {
+for (const f of ['index.html', 'app.js', 'account.js', 'account-config.js', 'manifest.webmanifest', 'privacy.html', 'support.html']) {
   try { cpSync(f, `${out}/${f}`); } catch {}
 }
-for (const d of ['icons', 'data']) cpSync(d, `${out}/${d}`, { recursive: true });
+for (const d of ['icons', 'data', 'vendor']) cpSync(d, `${out}/${d}`, { recursive: true });
 // stamp build time so the app knows how fresh its bundled library is
 const idx = JSON.parse(readFileSync(`${out}/data/index.json`, 'utf8'));
 idx.bundled = new Date().toISOString();

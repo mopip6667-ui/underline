@@ -34,3 +34,7 @@ To add books, drop a new `books-YYYY-MM-DD.json` into `data/` and add its name t
 ## Content notes
 
 Ideas are summarised in original words. Quotes are short, and quotes from copyrighted books are limited. Public-domain books are marked Free and link to Project Gutenberg.
+
+## Accounts
+
+Optional sign-up and log-in, off until `account-config.js` is filled in. Setup steps: `supabase/README.md`.

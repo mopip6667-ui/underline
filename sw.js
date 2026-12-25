@@ -1,10 +1,10 @@
 // Underline service worker.
 // App code and library data: network-first (always the newest version when online), cached copy when offline.
 // Icons: cache-first. Bump VERSION on every app release.
-const VERSION = 'v15';
+const VERSION = 'v16';
 const SHELL = 'underline-shell-' + VERSION;
 const DATA = 'underline-data';
-const SHELL_FILES = ['./', './index.html', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/splash-bg.jpg'];
+const SHELL_FILES = ['./', './index.html', './app.js', './account.js', './account-config.js', './vendor/supabase.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/splash-bg.jpg'];
 const fresh = u => new Request(u, { cache: 'reload' }); // bypass the browser's HTTP cache
 
 async function cacheData() {
@@ -39,6 +39,7 @@ async function networkFirst(req, cacheName) {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.searchParams.has('code')) return; // one-time sign-in link: never cache
   if (/\.m4a$/.test(url.pathname)) return; // narration: let the browser stream it (Safari needs Range requests)
   if (url.pathname.includes('/icons/')) {
     e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request)));

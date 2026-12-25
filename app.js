@@ -32,8 +32,10 @@ function track(path, title, event) {
 // localStorage for speed; on the native apps every write is mirrored to device storage (Preferences), which the OS won't purge.
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
-  set(k, v) { const j = JSON.stringify(v); try { localStorage.setItem(k, j); } catch {} if (NATIVE && P.Preferences) P.Preferences.set({ key: k, value: j }).catch(() => {}); }
+  set(k, v) { const j = JSON.stringify(v); try { localStorage.setItem(k, j); } catch {} if (NATIVE && P.Preferences) P.Preferences.set({ key: k, value: j }).catch(() => {}); },
+  del(k) { try { localStorage.removeItem(k); } catch {} if (NATIVE && P.Preferences) P.Preferences.remove({ key: k }).catch(() => {}); }
 };
+const acct = what => { if (window.EerahAccount) window.EerahAccount.changed(what); };
 async function hydrateNative() {
   if (!NATIVE || !P.Preferences) return;
   try { const { keys } = await P.Preferences.keys(); for (const k of keys) if (k.startsWith('underline.')) { const { value } = await P.Preferences.get({ key: k }); if (value != null) try { localStorage.setItem(k, value); } catch {} } } catch {}
@@ -134,6 +136,7 @@ function toggleSave(id, onlyOn) {
   saved = has ? saved.filter(x => x !== id) : [id, ...saved];
   store.set('underline.saved', saved); syncSaveButtons(); if (!has) haptic();
   if (!onlyOn) toast(has ? 'Removed from Saved' : 'Saved');
+  acct(has ? 'removed' : 'saved');
   return !has;
 }
 function pop(card) { const d = document.createElement('div'); d.className = 'pop'; d.innerHTML = I.save; card.appendChild(d); setTimeout(() => d.remove(), 800); }
@@ -183,7 +186,7 @@ $('#restoreBtn').addEventListener('click', () => {
     const arr = JSON.parse(decodeURIComponent(escape(atob(code.replace(/^UNDERLINE1:/, '')))));
     if (!Array.isArray(arr)) throw 0;
     saved = [...new Set([...arr.filter(x => typeof x === 'string'), ...saved])];
-    store.set('underline.saved', saved); syncSaveButtons(); toast(`Restored ${arr.length} saved cards`);
+    store.set('underline.saved', saved); syncSaveButtons(); toast(`Restored ${arr.length} saved cards`); acct('removed');
   } catch { toast('That code didn’t work'); }
 });
 function closeSheets() { document.querySelectorAll('.scrim').forEach(s => s.hidden = true); }
@@ -337,8 +340,8 @@ function saveProgress() {
   const max = Math.max(1, rScroll.scrollHeight - rScroll.clientHeight), y = Math.min(1, rScroll.scrollTop / max), n = R.book.chapters.length;
   const pct = Math.min(100, Math.round(((R.ch + y) / n) * 100));
   $('#rProg').style.width = pct + '%';
-  store.set('underline.read.' + R.f, { ch: R.ch, y, pct, chTitle: R.book.chapters[R.ch].title, t: Date.now() });
-  store.set('underline.lastRead', { f: R.f, title: R.book.title });
+  store.set('underline.read.' + R.f, { ch: R.ch, y, pct, chTitle: R.book.chapters[R.ch].title, title: R.book.title, t: Date.now() });
+  store.set('underline.lastRead', { f: R.f, title: R.book.title }); acct('read');
 }
 let rT; rScroll.addEventListener('scroll', () => { clearTimeout(rT); rT = setTimeout(saveProgress, 250); }, { passive: true });
 $('#rBody').addEventListener('click', e => { const b = e.target.closest('[data-rch]'); if (b && !b.disabled) showChapter(+b.dataset.rch, 0); });
@@ -670,8 +673,23 @@ async function load() {
   render(store.get('underline.pos', null));
   if (NATIVE) { renderDaily(); scheduleDaily(); if (P.SplashScreen) P.SplashScreen.hide().catch(() => {}); }
 }
-load();
-const APP_VERSION = '13';
+/* ---------- accounts: what account.js may read and change ---------- */
+const READ = 'underline.read.';
+const readKeys = () => { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(READ)) out.push(k); } } catch {} return out; };
+const accountApi = {
+  NATIVE, P, REMOTE, store, esc, toast, closeSheets,
+  getSaved: () => saved.slice(),
+  setSaved(a) { if (JSON.stringify(a) === JSON.stringify(saved)) return; saved = a.slice(); store.set('underline.saved', saved); syncSaveButtons(); if (scope.kind === 'saved') render(currentId()); },
+  getReads: () => { const o = {}; for (const k of readKeys()) { const v = store.get(k, null); if (v) o[k.slice(READ.length)] = v; } return o; },
+  setReads(o) {
+    let last = null;
+    for (const f in o) { const v = o[f], cur = store.get(READ + f, null); if (!v || typeof v.ch !== 'number') continue; if (!cur || (v.t || 0) > (cur.t || 0)) store.set(READ + f, v); if (!last || (v.t || 0) > (o[last].t || 0)) last = f; }
+    if (last) store.set('underline.lastRead', { f: last, title: o[last].title || titleFromFile(last) });
+  },
+  clearLocal() { saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
+};
+load().then(() => { if (window.EerahAccount) window.EerahAccount.start(accountApi); });
+const APP_VERSION = '14';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;

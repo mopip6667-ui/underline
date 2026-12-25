@@ -71,7 +71,8 @@ For newer books, every book page shows where to borrow it free with a library ca
 • Save cards with a double-tap
 • Daily card notification at the time you choose
 • Works offline
-• No account, no ads, no tracking
+• No account needed, no ads, no tracking
+• Optional free account keeps your saved cards on every device
 
 Ideas are summarised in our own words. Quotes are short and attributed.
 
@@ -85,12 +86,12 @@ Ideas are summarised in our own words. Quotes are short and attributed.
 **Copyright:** 2026 Eerah
 
 **App Review notes, Apple:**
-No login is required. The app bundles a library of original book-summary cards plus complete public-domain books (Standard Ebooks editions) for offline reading. Native features: daily card local notification (⋯ menu → Daily card), the native share sheet for cards, haptic feedback on save, and on-device storage for saved cards and reading progress. New cards are downloaded weekly from our public library files on GitHub Pages; no personal data is sent.
+No login is required. An optional account (⋯ menu → Sign up) syncs saved cards and reading place, and can be deleted in the app (⋯ menu → your name → Delete account). The app bundles a library of original book-summary cards plus complete public-domain books (Standard Ebooks editions) for offline reading. Native features: daily card local notification (⋯ menu → Daily card), the native share sheet for cards, haptic feedback on save, and on-device storage for saved cards and reading progress. New cards are downloaded weekly from our public library files on GitHub Pages. Personal data is sent only if the user creates an account.
 
 ## App privacy answers
 
-- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.**
-- **Google Data safety:** App activity → App interactions, collected (not shared), processed ephemerally for analytics, not linked to the user. Data is not encrypted in transit because none is sent; book files are fetched over HTTPS. There is no account, so no deletion mechanism is needed.
+- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.** With accounts on, also declare **Contact Info → Name, Email Address**, **Identifiers → User ID** and **User Content → Other User Content** (saved cards, reading place): used for **App Functionality**, **linked** to the user, **not used for tracking**.
+- **Google Data safety:** App activity → App interactions, collected (not shared), processed ephemerally for analytics, not linked to the user. With accounts on, also declare Name, Email address, User IDs and Other user-generated content: collected, optional, for app functionality and account management. Data is encrypted in transit. Users can delete their account in the app; for the web deletion link, use the privacy policy URL.
 
 ## Releasing updates
 
