@@ -1783,5 +1783,90 @@
     "apply": "When comparing two options, price their full life cost, not just the upfront cost. Use it on your next big purchase or capex decision."
    }
   ]
+ },
+ {
+  "id": "a-man-for-all-markets-2026122421",
+  "title": "A Man for All Markets",
+  "author": "Edward O. Thorp",
+  "color": "#1c3352",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 814,
+  "source": "hourly",
+  "createdAt": 1798167186771,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Test what you're told instead of taking it on authority.",
+    "meaning": "Thorp grew up in the Depression and learned early to check claims for himself through experiments. That habit, not genius alone, is what let him later prove casinos and markets wrong when experts said they couldn't be beaten.",
+    "apply": "Pick one 'everyone knows' assumption in your current deal or model and spend 30 minutes checking it against raw data."
+   },
+   {
+    "type": "idea",
+    "text": "Blackjack could be beaten because the deck has memory.",
+    "meaning": "Unlike roulette spins, blackjack hands drain cards from the deck, so the odds shift as play goes on. Thorp used early computers to show that tracking which cards were gone tells you when the edge has swung to the player.",
+    "apply": "Ask where your market has 'memory': flows, supply or positioning that change the odds over time, and note how you'd track them."
+   },
+   {
+    "type": "idea",
+    "text": "Publish, then prove it at the table.",
+    "meaning": "After presenting his card-counting math in 1961, Thorp took backers' money to Nevada casinos and won, then wrote Beat the Dealer (1962). The theory only became convincing once he risked real money on it under real conditions.",
+    "apply": "Take one idea you believe in and size a small, real position or pilot so reality, not argument, tests it."
+   },
+   {
+    "type": "idea",
+    "text": "Size bets with the Kelly criterion, not gut feel.",
+    "meaning": "Thorp applied John Kelly's formula: bet a fraction of your bankroll proportional to your edge. Too small wastes the edge; too large risks ruin even when you're right. He often bet less than full Kelly to cut volatility.",
+    "apply": "For your next position, write down your estimated edge and odds, then check whether your size is above or below what Kelly would suggest."
+   },
+   {
+    "type": "idea",
+    "text": "Survival comes before return.",
+    "meaning": "A strategy with a positive edge still fails if one bad run wipes you out. Thorp stresses that avoiding ruin, through sizing and staying within limits, is what lets the edge compound over many bets.",
+    "apply": "Stress-test your portfolio or project for the worst plausible month and confirm you could keep going afterwards."
+   },
+   {
+    "type": "idea",
+    "text": "He and Claude Shannon built a wearable roulette computer.",
+    "meaning": "With Shannon at MIT, Thorp built a small hidden device that timed the wheel and ball to predict where it would land, testing it in Las Vegas in 1961. It worked in principle but was dogged by practical problems like breaking wires.",
+    "apply": "When a clever idea stalls, list the practical failure points separately from the theory, and fix the most fragile one first."
+   },
+   {
+    "type": "idea",
+    "text": "Casinos change the rules when you keep winning.",
+    "meaning": "Once card counting spread, casinos barred Thorp, added decks and shuffled more often. Any edge that becomes visible invites a response, so the best edges are often the ones competitors can't see or copy quickly.",
+    "apply": "Ask how long your current edge lasts once rivals notice it, and start working on the next one now."
+   },
+   {
+    "type": "idea",
+    "text": "Markets were the biggest casino of all.",
+    "meaning": "Thorp moved from blackjack to Wall Street, writing Beat the Market (1967) with Sheen Kassouf on hedging warrants against stock. He found mispriced securities could be bought and hedged to keep the edge while cutting risk.",
+    "apply": "Look for one security or asset in your coverage that's priced off a related one, and check whether the two are out of line."
+   },
+   {
+    "type": "idea",
+    "text": "He priced options before Black and Scholes published.",
+    "meaning": "Thorp worked out a formula for valuing warrants and options in the late 1960s and used it to trade privately rather than publish. When Black-Scholes appeared in 1973, it matched what he was already using.",
+    "apply": "Value one option-like feature in your work, such as a convertible, warrant or earnout, explicitly instead of ignoring it."
+   },
+   {
+    "type": "idea",
+    "text": "Hedged, market-neutral funds can compound quietly.",
+    "meaning": "His fund, Princeton Newport Partners, ran convertible and statistical arbitrage from 1969 and posted steady returns for about two decades with few losing periods. Hedging out market moves let returns come from the mispricings themselves.",
+    "apply": "Separate how much of your recent returns came from the market rising versus your own specific picks."
+   },
+   {
+    "type": "idea",
+    "text": "Spot fraud when returns look too smooth.",
+    "meaning": "In 1991, reviewing a client's holdings, Thorp examined Bernard Madoff's reported trades and concluded they couldn't have happened as claimed. Returns that look impossibly steady, with no verifiable trades, deserve the closest scrutiny.",
+    "apply": "For any manager or deal with unusually smooth results, ask for independent confirmation of the trades or assets."
+   },
+   {
+    "type": "idea",
+    "text": "Most investors should just buy the index.",
+    "meaning": "Despite his own record, Thorp argues that for nearly everyone, low-cost index funds beat trying to outsmart the market after fees and taxes. Real edges are rare and costly to find, so be honest about whether you have one.",
+    "apply": "Check what you pay in fees across your own investments and compare your active holdings against a simple index."
+   }
+  ]
  }
 ]
