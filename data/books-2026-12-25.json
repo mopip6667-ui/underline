@@ -83,5 +83,90 @@
     "apply": "Check your largest single-country and single-currency exposure, and decide whether it is a choice or an accident."
    }
   ]
+ },
+ {
+  "id": "ethics-2026122501",
+  "title": "Ethics",
+  "author": "Baruch Spinoza",
+  "color": "#1a3a38",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 818,
+  "source": "hourly",
+  "createdAt": 1798181666322,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Philosophy laid out like a geometry textbook",
+    "meaning": "Spinoza builds the Ethics from definitions, axioms and numbered propositions, each proved from what came before, like Euclid. He wanted claims about God, mind and happiness to be as checkable as a theorem, not a matter of rhetoric.",
+    "apply": "Take one belief driving a big decision this week and write the premises under it. Check which premise you'd actually defend."
+   },
+   {
+    "type": "quote",
+    "text": "By substance, I mean that which is in itself, and is conceived through itself.",
+    "meaning": "Part I opens by defining substance as what depends on nothing else. From this Spinoza argues there can be only one substance, God or Nature, and that everything else, including us, is a way that one reality expresses itself.",
+    "apply": "When analysing a business, ask what it truly depends on. Name the one input everything else rests on."
+   },
+   {
+    "type": "idea",
+    "text": "God and Nature are one, and nothing happens by chance",
+    "meaning": "For Spinoza, God is not a person who chooses and judges but the infinite whole of nature, acting by necessity. Everything follows from its causes as surely as a triangle's properties follow from its shape. This view got him called an atheist.",
+    "apply": "When something goes wrong, trace its causes before reacting. Write three that made it likely."
+   },
+   {
+    "type": "idea",
+    "text": "We invent purposes in nature and then misread the world",
+    "meaning": "In the Appendix to Part I, Spinoza argues that people imagine nature acts for ends, as they do, and so see rewards and punishments where there are only causes. He calls this a root prejudice behind superstition.",
+    "apply": "Spot one result you're treating as a sign or verdict. Restate it purely as cause and effect."
+   },
+   {
+    "type": "quote",
+    "text": "Men are mistaken in thinking themselves free.",
+    "meaning": "Spinoza says our sense of free will is made of awareness of our actions plus ignorance of their causes. This isn't a counsel of despair: understanding what moves us is the start of a real, different kind of freedom.",
+    "apply": "Before your next impulse buy or trade, name what triggered it. Knowing the cause gives you a pause."
+   },
+   {
+    "type": "idea",
+    "text": "Mind and body are one thing seen two ways",
+    "meaning": "Part II treats thought and extension as two attributes of the same substance. The mind is the idea of the body, so what happens in one is mirrored in the other. There's no ghost steering a machine, which is why emotions are bodily too.",
+    "apply": "Notice how sleep, food or exercise shifts your judgment this week. Schedule hard decisions when your body is at its best."
+   },
+   {
+    "type": "quote",
+    "text": "It is in the nature of reason to perceive things under a certain form of eternity.",
+    "meaning": "Reason sees things as following necessarily from general laws, not as passing accidents. Spinoza contrasts this with imagination, which ties things to a particular time and mood. Seeing the pattern rather than the moment calms us.",
+    "apply": "Look at a stressful setback as if reviewing it five years from now. Write the general lesson, not the drama."
+   },
+   {
+    "type": "idea",
+    "text": "Three kinds of knowing: hearsay, reason and intuition",
+    "meaning": "Spinoza ranks knowledge: opinion from experience and hearsay, which can mislead; reason, which grasps common laws; and intuitive knowledge, which sees how a particular thing follows from the whole. Only the last two are reliably true.",
+    "apply": "For one claim you rely on at work, label it hearsay, reasoned or intuited. Upgrade one hearsay item with evidence."
+   },
+   {
+    "type": "idea",
+    "text": "Everything strives to persist in its own being",
+    "meaning": "Part III introduces the conatus: each thing, as far as it can, tries to keep going. Desire is this striving made conscious. Spinoza then treats emotions like lines and figures, explaining them by causes instead of praising or blaming them.",
+    "apply": "Pick an emotion that keeps derailing you. Describe its trigger and result neutrally, as an engineer would."
+   },
+   {
+    "type": "quote",
+    "text": "Pleasure is the transition of a man from a less to a greater perfection.",
+    "meaning": "Spinoza defines joy and sorrow as changes in our power to act: joy raises it, sorrow lowers it. Love, hate, hope and fear are built from these. This makes emotions information about what strengthens or weakens us.",
+    "apply": "Track which tasks and people leave you more capable and which drain you. Shift one hour toward the first."
+   },
+   {
+    "type": "idea",
+    "text": "Only a stronger emotion can master an emotion",
+    "meaning": "Part IV calls our helplessness before passions bondage. Spinoza argues knowledge alone doesn't beat a feeling; it works only when it becomes a stronger, contrary feeling. So reason must be made vivid and felt, not just known.",
+    "apply": "Make a rule emotionally real: write the concrete cost of breaking it and keep it where you'll see it."
+   },
+   {
+    "type": "idea",
+    "text": "Understanding a passion begins to free you from it",
+    "meaning": "Part V argues that when we form a clear idea of an emotion, it stops being a mere passion done to us. Seeing things as necessary also softens regret and anger. Freedom here means acting from understanding, and blessedness is virtue itself, not a reward for it.",
+    "apply": "When frustration hits this week, pause and write a clear sentence on what caused it. Then decide your response."
+   }
+  ]
  }
 ]
