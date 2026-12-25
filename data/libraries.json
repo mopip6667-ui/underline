@@ -15,12 +15,12 @@
        "t": "The Joys of Compounding"
       },
       {
-       "a": "Adam Smith",
-       "t": "The Money Game"
-      },
-      {
        "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves",
        "t": "Quality Investing"
+      },
+      {
+       "t": "Value Investing",
+       "a": "Bruce Greenwald et al."
       }
      ]
     },
@@ -35,10 +35,6 @@
       {
        "a": "Dan Wang",
        "t": "Breakneck"
-      },
-      {
-       "t": "Where Wizards Stay Up Late",
-       "a": "Katie Hafner & Matthew Lyon"
       }
      ]
     },
@@ -51,12 +47,12 @@
        "t": "Steel Titan"
       },
       {
-       "a": "Robert Courland",
-       "t": "Concrete Planet"
+       "a": "Farah Stockman",
+       "t": "American Made"
       },
       {
-       "t": "American Made",
-       "a": "Farah Stockman"
+       "t": "The Big Roads",
+       "a": "Earl Swift"
       }
      ]
     },
@@ -91,8 +87,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Big Coal",
-       "a": "Jeff Goodell"
+       "a": "Jeff Goodell",
+       "t": "Big Coal"
       }
      ]
     },
@@ -127,8 +123,8 @@
        "t": "The Bank That Lived a Little"
       },
       {
-       "t": "Swimming with Sharks",
-       "a": "Joris Luyendijk"
+       "t": "A Piece of the Action",
+       "a": "Joe Nocera"
       }
      ]
     },
@@ -143,10 +139,6 @@
       {
        "a": "Alecia Swasy",
        "t": "Soap Opera"
-      },
-      {
-       "t": "Uncommon Grounds",
-       "a": "Mark Pendergrast"
       }
      ]
     },
@@ -161,10 +153,6 @@
       {
        "a": "Charles Piller",
        "t": "Doctored"
-      },
-      {
-       "t": "Complications",
-       "a": "Atul Gawande"
       }
      ]
     },
@@ -181,8 +169,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Principles for Dealing with the Changing World Order",
-       "a": "Ray Dalio"
+       "t": "Capital Wars",
+       "a": "Michael Howell"
       }
      ]
     }
@@ -207,8 +195,8 @@
        "t": "Subtle Is the Lord"
       },
       {
-       "t": "Never at Rest",
-       "a": "Richard S. Westfall"
+       "a": "Richard S. Westfall",
+       "t": "Never at Rest"
       }
      ]
     },
@@ -235,16 +223,12 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "a": "Matthew Cobb",
-       "t": "Life's Greatest Secret"
-      },
-      {
        "a": "Carl Zimmer",
        "t": "Life's Edge"
       },
       {
-       "a": "Hope Jahren",
-       "t": "Lab Girl"
+       "t": "The Dark Frontier",
+       "a": "Jeffrey Marlow"
       }
      ]
     }
@@ -269,8 +253,8 @@
        "t": "Rome: An Empire's Story"
       },
       {
-       "t": "Rome and Jerusalem",
-       "a": "Martin Goodman"
+       "a": "Martin Goodman",
+       "t": "Rome and Jerusalem"
       }
      ]
     },
@@ -305,8 +289,8 @@
        "t": "Masters of Command"
       },
       {
-       "t": "On Grand Strategy",
-       "a": "John Lewis Gaddis"
+       "t": "Napoleon the Great",
+       "a": "Andrew Roberts"
       }
      ]
     },
@@ -323,8 +307,8 @@
        "t": "The Spartan Regime"
       },
       {
-       "t": "Zen in the Art of Archery",
-       "a": "Eugen Herrigel"
+       "t": "The Vikings",
+       "a": "Neil Oliver"
       }
      ]
     }
@@ -348,11 +332,6 @@
       {
        "a": "I. F. Stone",
        "t": "The Trial of Socrates"
-      },
-      {
-       "a": "Aristotle",
-       "free": true,
-       "t": "Metaphysics"
       }
      ]
     },
@@ -361,16 +340,12 @@
      "name": "Stoicism",
      "suggest": [
       {
-       "a": "Massimo Pigliucci & Gregory Lopez",
-       "t": "A Handbook for New Stoics"
-      },
-      {
        "a": "Margaret Graver",
        "t": "Stoicism and Emotion"
       },
       {
-       "t": "Stoicism",
-       "a": "John Sellars"
+       "a": "John Sellars",
+       "t": "Stoicism"
       }
      ]
     },
@@ -389,9 +364,9 @@
        "t": "Discourse on Method"
       },
       {
-       "t": "Fear and Trembling",
        "a": "Søren Kierkegaard",
-       "free": true
+       "free": true,
+       "t": "Fear and Trembling"
       }
      ]
     }
@@ -414,10 +389,6 @@
       {
        "a": "Leonard Mlodinow",
        "t": "Subliminal"
-      },
-      {
-       "t": "Phishing for Phools",
-       "a": "George A. Akerlof & Robert J. Shiller"
       }
      ]
     },
@@ -432,10 +403,6 @@
       {
        "a": "Agustin Lebron",
        "t": "The Laws of Trading"
-      },
-      {
-       "t": "A Man for All Markets",
-       "a": "Edward O. Thorp"
       }
      ]
     },
@@ -452,8 +419,8 @@
        "t": "Being Logical"
       },
       {
-       "t": "Calling Bullshit",
-       "a": "Carl T. Bergstrom & Jevin D. West"
+       "a": "Carl T. Bergstrom & Jevin D. West",
+       "t": "Calling Bullshit"
       }
      ]
     }
@@ -478,8 +445,8 @@
        "t": "Seven Strategy Questions"
       },
       {
-       "t": "Profit from the Core",
-       "a": "Chris Zook"
+       "t": "Inside the Box",
+       "a": "David Epstein"
       }
      ]
     },
@@ -496,8 +463,8 @@
        "t": "An Elegant Puzzle"
       },
       {
-       "a": "Stanley McChrystal",
-       "t": "Team of Teams"
+       "t": "Superteams",
+       "a": "Ron Friedman"
       }
      ]
     }
@@ -518,12 +485,12 @@
        "t": "The Motivation Myth"
       },
       {
-       "t": "Hooked",
-       "a": "Nir Eyal"
+       "a": "Nir Eyal",
+       "t": "Hooked"
       },
       {
-       "t": "The Talent Code",
-       "a": "Daniel Coyle"
+       "t": "Intentional",
+       "a": "Chris Bailey"
       }
      ]
     },
@@ -540,8 +507,8 @@
        "t": "The Myth of Multitasking"
       },
       {
-       "a": "Anthony Storr",
-       "t": "Solitude"
+       "t": "Big Time",
+       "a": "Laura Vanderkam"
       }
      ]
     }
