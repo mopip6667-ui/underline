@@ -1953,5 +1953,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "On Grand Strategy"
+ },
+ {
+  "id": "a-handbook-for-new-stoics-2026122423",
+  "title": "A Handbook for New Stoics",
+  "author": "Massimo Pigliucci & Gregory Lopez",
+  "color": "#4a1f26",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 816,
+  "source": "hourly",
+  "createdAt": 1798174387035,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stoicism is a weekly practice, not a theory to read",
+    "meaning": "Pigliucci and Lopez build the book as a year of short exercises, one per week. Their point is that Stoic ideas only change you through repetition, the way a gym routine changes your body, not through agreeing with them once.",
+    "apply": "Pick one exercise from this deck and schedule it on your calendar every day this week, like a workout."
+   },
+   {
+    "type": "idea",
+    "text": "Three disciplines organise everything: desire, action and assent",
+    "meaning": "Following Epictetus, the book splits training into three areas: what you want and fear, how you act toward others, and how you judge your impressions. Each part of the year works on one, so practice has a clear structure.",
+    "apply": "Write the three words on a card. At day's end, note which one you struggled with most today."
+   },
+   {
+    "type": "idea",
+    "text": "First, sort what is up to you from what is not",
+    "meaning": "The dichotomy of control is the foundation. Your judgments, intentions and efforts are yours; outcomes, other people and reputation are not. Peace comes from investing your energy only in the first group.",
+    "apply": "Before your next big meeting, list what you control and what you don't, then prepare only the first list."
+   },
+   {
+    "type": "idea",
+    "text": "Aim at your effort, not the result",
+    "meaning": "A Stoic archer controls the aim and the release, not the wind. The authors suggest reframing goals as internal targets, such as preparing well, so success no longer depends on things you cannot command.",
+    "apply": "Rewrite one work goal from 'win the deal' to 'make the strongest possible case'. Judge yourself on that."
+   },
+   {
+    "type": "idea",
+    "text": "Add a quiet 'fate permitting' to your plans",
+    "meaning": "The reserve clause means acting fully while accepting that events may intervene. It isn't pessimism; it keeps you committed to the plan without being crushed if the world doesn't cooperate.",
+    "apply": "When you commit to a deadline this week, silently add 'if nothing prevents me' and note how it changes your stress."
+   },
+   {
+    "type": "idea",
+    "text": "Rehearse setbacks before they happen",
+    "meaning": "Premeditatio malorum, imagining what could go wrong, lowers the shock of bad news and lets you prepare. The authors stress it is done calmly and briefly, as planning, not as anxious rumination.",
+    "apply": "Spend five minutes picturing your project's likeliest failure, then add one safeguard to your plan."
+   },
+   {
+    "type": "idea",
+    "text": "Choose small discomforts to loosen the grip of comfort",
+    "meaning": "Voluntary discomfort, like a cold shower or skipping a convenience, shows you can live with less. It reduces fear of loss and builds the resilience to act well when things get hard.",
+    "apply": "Give up one small comfort for a day this week, such as coffee or your phone at lunch, and notice what you learn."
+   },
+   {
+    "type": "idea",
+    "text": "Your roles tell you what duty asks of you",
+    "meaning": "Stoics see each of us holding roles: human being, colleague, parent, citizen. Asking what a given role requires turns vague ethics into concrete choices about how to treat the person in front of you.",
+    "apply": "Before a tough conversation, ask: what would a good manager, peer or friend do here? Act from that role."
+   },
+   {
+    "type": "idea",
+    "text": "Widen your circle of concern",
+    "meaning": "Drawing on Hierocles' image of concentric circles, from self to family to all humanity, the book asks you to pull outer circles inward. Treating strangers a little more like kin is the Stoic idea of cosmopolitanism.",
+    "apply": "Do one useful thing this week for someone outside your team who can't repay you."
+   },
+   {
+    "type": "idea",
+    "text": "Pause between an impression and your judgment of it",
+    "meaning": "Discipline of assent means not swallowing first reactions whole. An insult or a scary headline is just an impression; you choose whether to agree that it is bad. That pause is where freedom lives.",
+    "apply": "When something annoys you today, say 'this is just an impression' and wait ten seconds before reacting."
+   },
+   {
+    "type": "idea",
+    "text": "Zoom out with the view from above",
+    "meaning": "Imagining your situation from high above, then from the scale of history, shrinks petty worries to their true size. It isn't meant to make life feel meaningless, but to restore perspective.",
+    "apply": "When a problem feels huge, ask how much it will matter in five years, and size your response to that."
+   },
+   {
+    "type": "idea",
+    "text": "End each day with an honest review",
+    "meaning": "Following Seneca, the authors recommend an evening journal: what did I do well, where did I fail, what can I improve? It's a kind but candid audit, aimed at learning rather than self-punishment.",
+    "apply": "Tonight, write three lines: one thing done well, one slip, one fix for tomorrow. Repeat all week."
+   }
+  ]
  }
 ]
