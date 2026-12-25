@@ -168,5 +168,96 @@
     "apply": "When frustration hits this week, pause and write a clear sentence on what caused it. Then decide your response."
    }
   ]
+ },
+ {
+  "id": "calling-bullshit-2026122502",
+  "title": "Calling Bullshit",
+  "author": "Carl T. Bergstrom & Jevin D. West",
+  "color": "#4a2a12",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 819,
+  "source": "hourly",
+  "createdAt": 1798185189939,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Bullshit persuades by impressing, not by informing.",
+    "meaning": "The authors define bullshit as language, statistics or graphics meant to persuade by dazzling or overwhelming, with no real regard for truth. It is different from lying: the bullshitter simply doesn't care whether the claim is true.",
+    "apply": "In your next meeting, notice one claim that impressed you. Ask: what does it actually say, and how would I check it?"
+   },
+   {
+    "type": "idea",
+    "text": "Refuting nonsense costs far more than producing it.",
+    "meaning": "They lean on Brandolini's law: debunking bullshit takes an order of magnitude more effort than creating it. That asymmetry is why it spreads, and why catching it early matters more than winning arguments later.",
+    "apply": "Before forwarding a striking stat this week, spend two minutes finding its original source. Don't add to the pile."
+   },
+   {
+    "type": "idea",
+    "text": "New-school bullshit wears a lab coat and carries numbers.",
+    "meaning": "Old-school bullshit was flowery rhetoric. The modern kind uses data, charts and jargon to look rigorous, so people defer to it because questioning numbers feels like questioning science.",
+    "apply": "Pick one number-heavy pitch or report you've seen. Strip out the jargon and restate its core claim in one plain sentence."
+   },
+   {
+    "type": "idea",
+    "text": "You don't have to open the black box to judge it.",
+    "meaning": "Faced with a complex model or algorithm, look at what goes in and what comes out. If the data is biased or the conclusions don't follow from it, the method's sophistication doesn't rescue it.",
+    "apply": "When reviewing a model's output, ask what data trained it and whether the claim fits that data, before debating the math."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation is a clue, not a cause.",
+    "meaning": "Two things moving together can mean one causes the other, the reverse, a third factor driving both, or pure chance. Headlines routinely turn associations into causal advice.",
+    "apply": "For one 'X leads to Y' claim you read this week, write down a third factor that could explain both."
+   },
+   {
+    "type": "idea",
+    "text": "Who got counted shapes what the data says.",
+    "meaning": "Selection effects quietly distort samples: studying only survivors, only respondents or only people who walked in the door can make patterns appear that don't exist in the wider world.",
+    "apply": "Ask of any survey or case study you rely on: who was left out, and would including them change the answer?"
+   },
+   {
+    "type": "idea",
+    "text": "When a number becomes a target, it stops measuring well.",
+    "meaning": "They cover Goodhart's law: once people are rewarded for hitting a metric, they game the metric rather than improve the thing it tracked. Watch also for percentages versus percentage points and unfair comparisons.",
+    "apply": "Look at one KPI your team is judged on. Name one way it could be hit without the underlying goal improving."
+   },
+   {
+    "type": "idea",
+    "text": "A chart's design can lie even when its numbers don't.",
+    "meaning": "Bar charts whose axes don't start at zero exaggerate differences, and cherry-picked ranges hide trends. They also mock 'ducks', graphics where decoration overwhelms the data.",
+    "apply": "Before sharing your next chart, check the axis starts at zero for bars and the time range isn't cherry-picked."
+   },
+   {
+    "type": "idea",
+    "text": "Familiar formats can smuggle in false meaning.",
+    "meaning": "Their 'glass slipper' is data shoehorned into a respected template, like a periodic table of marketing tools. The format borrows authority and implies a structure the content doesn't have.",
+    "apply": "If you're about to use a matrix, map or table template, ask whether its rows and axes mean anything for your data."
+   },
+   {
+    "type": "idea",
+    "text": "Machines learn our biases from their training data.",
+    "meaning": "Machine learning finds patterns in whatever data it is fed, including the prejudices baked into it. They criticise a paper claiming to detect criminality from faces, which likely learned photo differences, not character.",
+    "apply": "For any automated scoring you use, ask what a spurious shortcut in the training data might be. Test it on edge cases."
+   },
+   {
+    "type": "idea",
+    "text": "Science self-corrects, but individual papers often mislead.",
+    "meaning": "Publication bias favours surprising positive results, and p-values are widely misread. A single study, especially one reported in the press, is weak evidence on its own.",
+    "apply": "Next time a study drives a decision, look for a replication or a meta-analysis before acting on it."
+   },
+   {
+    "type": "idea",
+    "text": "Spot it with source checks, sanity checks and humility.",
+    "meaning": "Question who is telling you and how they'd know, beware claims too good or too bad to be true, and do quick order-of-magnitude estimates. Watch your own confirmation bias most of all.",
+    "apply": "Run a quick back-of-envelope estimate on one forecast this week. If it's off by 10x from your guess, dig in."
+   },
+   {
+    "type": "idea",
+    "text": "Call it out clearly, correctly and kindly.",
+    "meaning": "Refuting bullshit works best when you are sure of your facts, simple, and charitable to the person, not just the claim. Analogies and absurd counterexamples often persuade better than lectures.",
+    "apply": "When you need to push back on a flawed claim at work, lead with one clear counterexample, not a list of errors."
+   }
+  ]
  }
 ]
