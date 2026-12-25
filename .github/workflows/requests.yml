@@ -1,0 +1,55 @@
+name: Requested books
+# Adds free (public-domain) books that people asked for in the app, and refreshes the list of free books once a week.
+on:
+  schedule:
+    - cron: '7,27,47 * * * *'
+    - cron: '15 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [accounts]
+    paths: ['tools/requested-books.mjs', '.github/workflows/requests.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: requests
+  cancel-in-progress: false
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /account-config.js
+            /tools/requested-books.mjs
+            /data/free-books.txt
+            /data/texts/requests.json
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save --no-package-lock --prefix . cheerio@1
+      - name: Refresh the list of free books
+        if: github.event_name != 'schedule' || github.event.schedule == '15 4 * * 1'
+        run: node tools/requested-books.mjs --catalog
+      - name: Trial run on the branch
+        if: github.event_name == 'push'
+        run: node tools/requested-books.mjs --ids 84,1342,1661,1250,27827
+      - name: Add requested books
+        run: node tools/requested-books.mjs
+      - name: Save
+        id: save
+        run: |
+          git config user.name "underline-bot"; git config user.email "underline-bot@users.noreply.github.com"
+          git add --sparse data/free-books.txt data/texts
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Requested books: update"
+          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push && break || sleep 5; done
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+      - name: Ask Pages to rebuild
+        if: steps.save.outputs.changed && github.ref_name == 'main'
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds >/dev/null 2>&1 || true
+        env:
+          GH_TOKEN: ${{ github.token }}

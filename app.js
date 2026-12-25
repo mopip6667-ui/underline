@@ -62,6 +62,23 @@ function libs() {
 }
 function placeOf(b, L) { for (const l of L) for (const s of l.shelves) if (s.books.includes(b)) return { l, s }; return { l: null, s: null }; }
 
+/* ---------- interests: chosen shelves ("library/shelf") come first everywhere ---------- */
+let interests = { ids: [], t: 0 };
+const readInterests = () => { const v = store.get('underline.interests', null); interests = v && Array.isArray(v.ids) ? v : { ids: [], t: 0 }; };
+const likes = b => interests.ids.includes(b.library + '/' + b.shelf);
+function mix(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function feedOrder() {   // random, with the person's interests ahead of everything else
+  const first = [], rest = []; for (const b of books) (likes(b) ? first : rest).push(...cardsOf(b).map(c => c.id));
+  return [...mix(first), ...mix(rest)];
+}
+let forYou = null;
+function forYouHTML() {
+  if (!interests.ids.length) return '';
+  if (!forYou) forYou = mix(books.filter(b => likes(b) && cardsOf(b).length)).slice(0, 5).map(b => b.id);
+  const bs = forYou.map(id => books.find(b => b.id === id)).filter(Boolean); if (!bs.length) return '';
+  return `<h4>Books for you</h4><ul class="rows" style="margin-bottom:16px">${bs.map(b => `<li><button class="open" data-book="${esc(b.id)}"><span class="dot" style="background:${okColor(b.color)}"></span><span><b>${esc(b.title)}</b><small>${esc(b.author || '')}${textFor(b) ? ' · full book' : ''}</small></span><span class="chev">›</span></button></li>`).join('')}</ul>`;
+}
+
 /* ---------- cards ---------- */
 function cardsOf(b) { return (Array.isArray(b.cards) ? b.cards : []).map((c, i) => c && c.text ? { ...c, id: b.id + ':' + i, book: b } : null).filter(Boolean); }
 function cardMap() { const m = {}; for (const b of books) for (const c of cardsOf(b)) m[c.id] = c; return m; }
@@ -169,7 +186,7 @@ feed.addEventListener('click', e => {
 document.querySelectorAll('.chip').forEach(ch => ch.addEventListener('click', () => { const v = ch.dataset.view; if (v === 'lib') { openLib(); return; } if (v === 'reels') { openReels(); return; } setScope({ kind: v }); }));
 $('#scopeX').addEventListener('click', () => setScope({ kind: 'all' }));
 $('#shuffleBtn').addEventListener('click', () => {
-  if (scope.kind === 'all') { const ids = list().map(c => c.id); for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; } shuffled = ids; render(); toast('Shuffled'); }
+  if (scope.kind === 'all') { shuffled = feedOrder(); render(); toast('Shuffled'); }
   else { const l = list(); if (l.length) { feed.scrollTop = Math.floor(Math.random() * l.length) * feed.clientHeight; toast('Random card'); } }
 });
 $('#moreBtn').addEventListener('click', () => {
@@ -213,10 +230,10 @@ function renderLib() {
   }
   const l = nav[0] && L.find(x => x.id === nav[0]), s = l && nav[1] && l.shelves.find(x => x.id === nav[1]);
   if (!l) {
-    const nt = Object.keys(allTexts()).length;
+    const nt = Object.keys(allTexts()).length, liked = x => interests.ids.some(k => k.startsWith(x.id + '/')) ? 1 : 0;
     P.innerHTML = `<div class="hd"><div><h3>Library</h3><p class="sub">${L.length} libraries · ${books.length} books · ${countCards(books)} cards</p></div>${close}</div>
-    ${continueHTML()}
-    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} free classics to read</span></button>` : ''}${L.map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>`;
+    ${continueHTML()}${forYouHTML()}
+    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} free classics to read</span></button>` : ''}${L.slice().sort((a, b) => liked(b) - liked(a)).map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>${window.EerahAccount && window.EerahAccount.session().sb ? '<button class="btn wide ghost" data-reqbook>Ask for a book</button>' : ''}`;
     return;
   }
   if (!s) {
@@ -240,6 +257,7 @@ $('#libPanel').addEventListener('click', e => {
   const sw = t.closest('[data-swipe]'); if (sw) { closeSheets(); setScope(sw.dataset.swipe === 'library' ? { kind: 'library', lib: nav[0] } : { kind: 'shelf', lib: nav[0], shelf: nav[1] }); return; }
   const bk = t.closest('[data-book]'); if (bk) { closeSheets(); openBook(bk.dataset.book); return; }
   const rd = t.closest('[data-read]'); if (rd) { closeSheets(); openReader(rd.dataset.read); return; }
+  if (t.closest('[data-reqbook]')) { window.EerahPersonal.openRequests(); return; }
   if (t.closest('[data-fullbooks]')) { nav = ['__read']; renderLib(); $('#libPanel').scrollTop = 0; }
 });
 
@@ -364,7 +382,7 @@ async function scheduleDaily() {
   const pref = store.get('underline.daily', { on: false, hour: 8 });
   try { await LN.cancel({ notifications: DAILY_IDS.map(id => ({ id })) }); } catch {}
   if (!pref.on) return;
-  const pool = Object.values(cardMap()); if (!pool.length) return;
+  const all = Object.values(cardMap()), mineOnly = all.filter(c => likes(c.book)), pool = mineOnly.length ? mineOnly : all; if (!pool.length) return;
   const now = new Date(), notifications = [];
   for (let d = 0; d < DAILY_IDS.length; d++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + d, pref.hour, 0, 0);
@@ -636,26 +654,35 @@ document.addEventListener('visibilitychange', rvGuard);
 /* ---------- load ---------- */
 async function localJSON(p) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); }
 async function getJSON(p) {
-  const isText = p.includes('/texts/') && !p.endsWith('index.json');
+  const isText = p.includes('/texts/') && !/(index|requests)\.json$/.test(p);
   if (NATIVE && isText) { try { return await localJSON(p); } catch {} } // bundled full books open instantly; only new ones download
   if (NATIVE) {
     try {
       const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 3000);
       const r = await fetch(REMOTE + p, { cache: 'no-cache', signal: ctl.signal }); clearTimeout(timer);
-      if (r.ok) { const j = await r.json(); if (!p.includes('/texts/') || p.endsWith('index.json')) try { localStorage.setItem('underline.remote.' + p, JSON.stringify(j)); } catch {} return j; }
+      if (r.ok) { const j = await r.json(); if (!p.includes('/texts/') || /(index|requests)\.json$/.test(p)) try { localStorage.setItem('underline.remote.' + p, JSON.stringify(j)); } catch {} return j; }
     } catch {}
     const cached = localStorage.getItem('underline.remote.' + p);
     if (cached) try { return JSON.parse(cached); } catch {}
   }
   return localJSON(p);
 }
+// books people asked for (added by the "Requested books" job) join the Full books list
+let requested = { meta: {}, failed: [] };
+function addRequested(r) {
+  if (!r || typeof r.meta !== 'object') return; requested = { meta: r.meta || {}, failed: r.failed || [] };
+  texts.meta = texts.meta || {};
+  for (const [f, m] of Object.entries(requested.meta)) { texts.meta[f] = m; const k = norm(m.title); if (!texts.titles[k]) texts.titles[k] = f; else if (texts.titles[k] !== f) texts.titles['#' + f] = f; }
+}
 async function load() {
   phase = 'loading';
-  if (NATIVE && !load.hydrated) { await hydrateNative(); load.hydrated = true; saved = store.get('underline.saved', []); }
+  if (!NATIVE || load.hydrated) readInterests();
+  if (NATIVE && !load.hydrated) { await hydrateNative(); load.hydrated = true; saved = store.get('underline.saved', []); readInterests(); }
   try {
-    const [cfg, idx, tix, aud] = await Promise.all([getJSON('data/libraries.json'), getJSON('data/index.json'), getJSON('data/texts/index.json').catch(() => null), getJSON('data/audio/manifest.json').catch(() => null)]);
+    const [cfg, idx, tix, aud, req] = await Promise.all([getJSON('data/libraries.json'), getJSON('data/index.json'), getJSON('data/texts/index.json').catch(() => null), getJSON('data/audio/manifest.json').catch(() => null), getJSON('data/texts/requests.json').catch(() => null)]);
     AUD = aud && typeof aud === 'object' && !Array.isArray(aud) ? aud : {};
     if (tix && typeof tix === 'object') texts = { books: tix.books || {}, titles: tix.titles || {}, meta: tix.meta || {} };
+    addRequested(req);
     const files = Array.isArray(idx.files) ? idx.files : [];
     const parts = await Promise.all(files.map(f => getJSON('data/' + f).catch(() => [])));
     const byId = new Map();
@@ -664,9 +691,7 @@ async function load() {
     books = [...byId.values()];
     phase = 'ready';
     if (!load.shuffledOnce && scope.kind === 'all') {   // new order every time the app opens
-      load.shuffledOnce = true; const ids = rr(sortedBooks()).map(c => c.id);
-      for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
-      shuffled = ids; store.set('underline.pos', null);
+      load.shuffledOnce = true; shuffled = feedOrder(); store.set('underline.pos', null);
     }
     if (!window.__eerahCounted) { window.__eerahCounted = 1; track('/', 'App opened (' + PLATFORM + ')'); }
   } catch (e) { phase = 'error'; }
@@ -686,10 +711,20 @@ const accountApi = {
     for (const f in o) { const v = o[f], cur = store.get(READ + f, null); if (!v || typeof v.ch !== 'number') continue; if (!cur || (v.t || 0) > (cur.t || 0)) store.set(READ + f, v); if (!last || (v.t || 0) > (o[last].t || 0)) last = f; }
     if (last) store.set('underline.lastRead', { f: last, title: o[last].title || titleFromFile(last) });
   },
-  clearLocal() { saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
+  getInterests: () => interests,
+  setInterests(v) {
+    if (JSON.stringify(v.ids) === JSON.stringify(interests.ids)) { interests = v; store.set('underline.interests', v); return; }
+    interests = v; store.set('underline.interests', v); forYou = null; shuffled = feedOrder(); if (scope.kind === 'all') render(); if (NATIVE) scheduleDaily();
+  },
+  libs, norm, textFor, allTexts, openBook, openReader, books: () => books,
+  plain: s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim(),
+  fileOf: id => `pg-${id}.json`, hasFile: id => !!requested.meta[`pg-${id}.json`], requestFailed: id => requested.failed.includes(id),
+  reloadRequested: () => getJSON('data/texts/requests.json').then(addRequested).catch(() => {}),
+  async getText(p) { for (const u of NATIVE ? [REMOTE + p, p] : [p]) { try { const r = await fetch(u); if (r.ok) return await r.text(); } catch {} } throw new Error(p); },
+  clearLocal() { store.del('underline.interestsAsked'); store.del('underline.reqSeen'); this.setInterests({ ids: [], t: 0 }); store.del('underline.interests'); saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
 };
-load().then(() => { if (window.EerahAccount) window.EerahAccount.start(accountApi); });
-const APP_VERSION = '14';
+load().then(() => { if (window.EerahPersonal) window.EerahPersonal.start(accountApi); if (window.EerahAccount) window.EerahAccount.start(accountApi); });
+const APP_VERSION = '15';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;

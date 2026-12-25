@@ -257,7 +257,7 @@ body{background:#06130D var(--marble) center/cover fixed}
 .cont{background:var(--soft);box-shadow:inset 0 0 0 1px rgba(227,181,118,.2)}
 .pop{color:#E3B576}
 /* accounts */
-#acctPanel{height:92dvh}
+#acctPanel,#reqPanel{height:92dvh}
 .fld{display:block;margin:0 0 14px}.fld span{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
 .fld input{width:100%;height:50px;padding:0 14px;border:1px solid rgba(227,181,118,.45);border-radius:14px;background:rgba(4,14,10,.55);color:var(--sink);font:500 16px Manrope,system-ui,sans-serif}
 .fld input::placeholder{color:var(--muted)}.fld input:focus{outline:2px solid var(--hl);outline-offset:1px}
@@ -268,6 +268,15 @@ body{background:#06130D var(--marble) center/cover fixed}
 .panel .swap{text-align:center;margin:0;color:var(--muted);font-size:15px}
 .lnk{border:0;background:none;color:var(--hl);font-weight:800;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
 #acctBox .cont{margin-top:6px}
+/* interests and requests */
+.igh{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:10px}.panel .igh h4{margin:0}.igh .lnk{font-size:14px}
+.ics{display:flex;flex-wrap:wrap;gap:8px}
+.ic{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(227,181,118,.4);background:rgba(4,14,10,.4);color:var(--sink);font-weight:700;font-size:15px;touch-action:manipulation}
+.ic[aria-pressed=true]{background:#E3B576;border-color:#E3B576;color:#0B1A12}
+#intPanel{padding-bottom:0}
+.ibar{position:sticky;bottom:0;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin:20px -20px 0;padding:14px 20px calc(16px + var(--sb));background:#0B1F17;border-top:1px solid var(--line)}
+.st{font-size:14px;font-weight:700;color:var(--muted)}
+.rbody p{white-space:pre-line}
 .reel .bg{background:radial-gradient(120% 80% at 20% 0%,rgba(227,181,118,.14),transparent 60%),linear-gradient(165deg,color-mix(in srgb,var(--c) 30%,transparent),rgba(0,0,0,.45) 150%)}
 .reel .blob{background:radial-gradient(circle,rgba(227,181,118,.12),transparent 68%)}
 </style>
@@ -323,6 +332,7 @@ setTimeout(hide,3500);el.addEventListener('click',hide);})();
   <div class="panel">
     <div class="hd"><div><h3>Eerah</h3><p class="sub" style="margin:0 0 2px;font-style:italic">She reads so you don't have to.</p><p class="sub" id="aboutSub"></p></div><button type="button" class="x" data-close aria-label="Close">✕</button></div>
     <div id="acctBox" hidden></div>
+    <div id="perBox"></div>
     <div id="installBox">
       <h4>Put it on your home screen</h4>
       <ol class="steps"><li>Open this page in Safari (iPhone) or Chrome (Android).</li><li>Tap Share, then <b>Add to Home Screen</b> (Android: menu, then <b>Install app</b>).</li><li>Open it from the icon. It works offline after the first load.</li></ol>
@@ -343,6 +353,8 @@ setTimeout(hide,3500);el.addEventListener('click',hide);})();
 
 
 <div class="scrim" id="acctSheet" hidden role="dialog" aria-labelledby="acctTitle"><div class="panel tall" id="acctPanel"></div></div>
+<div class="scrim" id="intSheet" hidden role="dialog" aria-labelledby="intTitle"><div class="panel tall" id="intPanel"></div></div>
+<div class="scrim" id="reqSheet" hidden role="dialog" aria-labelledby="reqTitle"><div class="panel tall" id="reqPanel"></div></div>
 <div class="scrim" id="bookSheet" hidden><div class="panel" id="bookPanel"></div></div>
 <div class="scrim" id="tocSheet" hidden><div class="panel tall" id="tocPanel"></div></div>
 <div class="reader" id="reader" hidden role="dialog" aria-label="Reader">
@@ -357,8 +369,9 @@ setTimeout(hide,3500);el.addEventListener('click',hide);})();
   <div class="rscroll" id="rScroll"><article class="rbody" id="rBody"></article></div>
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="account-config.js?v=14"></script>
-<script src="account.js?v=14"></script>
-<script src="app.js?v=14"></script>
+<script src="account-config.js?v=15"></script>
+<script src="account.js?v=15"></script>
+<script src="personal.js?v=15"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>

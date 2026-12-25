@@ -1,10 +1,10 @@
 // Underline service worker.
 // App code and library data: network-first (always the newest version when online), cached copy when offline.
 // Icons: cache-first. Bump VERSION on every app release.
-const VERSION = 'v16';
+const VERSION = 'v17';
 const SHELL = 'underline-shell-' + VERSION;
 const DATA = 'underline-data';
-const SHELL_FILES = ['./', './index.html', './app.js', './account.js', './account-config.js', './vendor/supabase.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/splash-bg.jpg'];
+const SHELL_FILES = ['./', './index.html', './app.js', './account.js', './account-config.js', './personal.js', './vendor/supabase.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/splash-bg.jpg'];
 const fresh = u => new Request(u, { cache: 'reload' }); // bypass the browser's HTTP cache
 
 async function cacheData() {
@@ -12,7 +12,7 @@ async function cacheData() {
   const idx = await fetch(fresh('./data/index.json'));
   const { files = [] } = await idx.clone().json();
   await c.put('./data/index.json', idx);
-  await c.addAll(['./data/libraries.json', './data/texts/index.json', ...files.map(f => './data/' + f)].map(fresh));
+  await c.addAll(['./data/libraries.json', './data/texts/index.json', './data/texts/requests.json', ...files.map(f => './data/' + f)].map(fresh));
 }
 
 self.addEventListener('install', e => {

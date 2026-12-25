@@ -34,7 +34,7 @@ async function start(api) {
   document.addEventListener('visibilitychange', () => { if (user) syncSoon(document.hidden ? 0 : 500); });
   window.addEventListener('online', () => { if (user) syncSoon(500); });
   providers = A.store.get('underline.providers', {});
-  renderMenu();
+  renderMenu(); window.EerahPersonal.renderMenu();
   try {   // show the Apple / Google buttons only once they are switched on in Supabase
     const r = await fetch(CFG.url + '/auth/v1/settings', { headers: { apikey: CFG.key } });
     if (r.ok) { const ext = (await r.json()).external || {}; providers = { apple: !!ext.apple, google: !!ext.google }; A.store.set('underline.providers', providers); if (!$('#acctSheet').hidden && !user && !typing()) render(); }
@@ -58,8 +58,10 @@ function onAuth(ev, session) {
   if (user && user.id !== was) {
     if (!recovering && !$('#acctSheet').hidden) { A.closeSheets(); A.toast(nameOf(user) ? `Welcome, ${nameOf(user).split(/\s+/)[0]}` : 'You’re logged in'); }
     else if (ev === 'SIGNED_IN' && !recovering && !was) A.toast('You’re logged in');
-    syncSoon(0);
+    const id = user.id; clearTimeout(syncT);
+    sync().then(() => { if (user && user.id === id && !recovering) window.EerahPersonal.loggedIn(); });
   }
+  if (!user && was) window.EerahPersonal.loggedOut();
 }
 
 /* ---------- sync: three-way merge, so removals on one device carry over to the others ---------- */
@@ -82,16 +84,18 @@ function sync() {
 async function doSync() {
   if (!sb || !user) return false;
   const uid = user.id;
-  const { data, error } = await sb.from('user_data').select('saved,reads').eq('user_id', uid).maybeSingle();
+  const { data, error } = await sb.from('user_data').select('saved,reads,interests').eq('user_id', uid).maybeSingle();
   if (error || !user || user.id !== uid) return false;
   const base = A.store.get(BASE_KEY, null), other = base && base.uid !== uid;   // left over from a different account: don't mix the two
   const rs = data && Array.isArray(data.saved) ? data.saved.filter(x => typeof x === 'string') : [], rr = (data && data.reads) || {};
   const saved = mergeSaved(other ? [] : A.getSaved(), rs, base && !other ? base.saved : []);
   const reads = mergeReads(other ? {} : A.getReads(), rr);
+  const li = other ? { ids: [], t: 0 } : A.getInterests(), ri = data && data.interests && Array.isArray(data.interests.ids) ? data.interests : { ids: [], t: 0 };
+  const interests = (ri.t || 0) > (li.t || 0) ? { ids: ri.ids.filter(x => typeof x === 'string'), t: ri.t } : li;
   if (other) A.clearLocal();
-  A.setSaved(saved); A.setReads(reads);
-  if (!data || JSON.stringify(saved) !== JSON.stringify(rs) || !sameReads(reads, rr)) {
-    const w = await sb.from('user_data').upsert({ user_id: uid, saved, reads });
+  A.setSaved(saved); A.setReads(reads); if (interests !== A.getInterests()) A.setInterests(interests);
+  if (!data || JSON.stringify(saved) !== JSON.stringify(rs) || !sameReads(reads, rr) || (interests.t || 0) !== (ri.t || 0)) {
+    const w = await sb.from('user_data').upsert({ user_id: uid, saved, reads, interests });
     if (w.error) return false;
   }
   A.store.set(BASE_KEY, { uid, saved });
@@ -199,7 +203,7 @@ function social() {
 const screens = {
   signup: () => `${head('Create your account', 'Free. Keeps your saved cards and reading place on every device you use.')}${social()}
     <form>${field('Name', 'name', 'text', 'name', 'required maxlength="80"')}${emailField()}${newPass('Password')}${err}${go('Create account')}</form>
-    <p class="sub fine">We store your name, email, saved cards and reading place. <a href="${A.REMOTE}privacy.html" target="_blank" rel="noopener">Privacy policy</a></p>
+    <p class="sub fine">We store your name, email, saved cards, reading place, interests and book requests. <a href="${A.REMOTE}privacy.html" target="_blank" rel="noopener">Privacy policy</a></p>
     <p class="swap">Already have an account? ${link('login', 'Log in')}</p>`,
   login: () => `${head('Log in', 'Your saved cards will be waiting.')}${social()}
     <form>${emailField()}${field('Password', 'password', 'password', 'current-password', 'required')}${err}${go('Log in')}</form>
@@ -236,7 +240,7 @@ $('#acctPanel').addEventListener('click', e => {
 });
 
 window.EerahAccount = {
-  start,
+  start, open, session: () => ({ sb, user }),
   changed(what) {   // app.js calls this after a card is saved or removed, or a reading place moves
     if (user) { syncSoon(what === 'read' ? 8000 : 1500); return; }
     if (what === 'saved' && sb && !A.store.get('underline.acctAsked', false)) {   // ask once, after the first saved card
