@@ -26,11 +26,12 @@ export function authorName(a) {   // "Austen, Jane, 1775-1817; Someone, Else [Ed
   return first && !/\d/.test(first) ? `${first.replace(/\s*\(.*?\)/g, '')} ${last}` : last || '';
 }
 export function catalogLines(csv) {
-  const [h, ...rows] = parseCSV(csv), at = n => h.indexOf(n), id = at('Text#'), ty = at('Type'), ti = at('Title'), la = at('Language'), au = at('Authors');
-  if ([id, ty, ti, la, au].some(x => x < 0)) throw new Error('catalogue columns changed: ' + h);
-  return rows.filter(r => r[ty] === 'Text' && /(^|; ?)en($|;)/.test(r[la] || '') && r[ti] && !/^(index of the project gutenberg|the project gutenberg)/i.test(r[ti]))
+  const [h, ...rows] = parseCSV(csv), at = n => h.indexOf(n), id = at('Text#'), ty = at('Type'), ti = at('Title'), la = at('Language'), au = at('Authors'), su = at('Subjects');
+  if ([id, ty, ti, la, au, su].some(x => x < 0)) throw new Error('catalogue columns changed: ' + h);
+  return rows.filter(r => r[ty] === 'Text' && /(^|; ?)en($|;)/.test(r[la] || '') && r[ti] && !/\b(erotic|sex|sexual|pornograph)/i.test(r[su] || '') && !/\b(kama sutra|erotic)/i.test(r[ti]) && !/^(index of the project gutenberg|the project gutenberg)/i.test(r[ti]))
     .map(r => [r[id], r[ti].replace(/([,;:])\s*[\r\n]+\s*/g, '$1 ').replace(/\s*[\r\n]+\s*/g, ': ').replace(/\s+/g, ' ').slice(0, 140), authorName(r[au]).slice(0, 80)].join('\t'));
 }
+const LABEL = /^(chapter|part|book|letter|canto|act|scene|section|volume|stave)\b.{0,14}$|^[ivxlcdm\d]+\.?$/i;   // a bare "CHAPTER I" heading, joined with the title under it
 export function toBook(html) {
   if (/copyrighted project gutenberg|posted with permission of the copyright holder/i.test(html)) throw new Error('copyrighted');
   const $ = cheerio.load(html);
@@ -39,7 +40,7 @@ export function toBook(html) {
     const s = html.search(/\*\*\*\s*START OF (THE|THIS) PROJECT/i), e = html.search(/\*\*\*\s*END OF (THE|THIS) PROJECT/i);
     if (s >= 0 && e > s) { const from = html.indexOf('***', s + 3) + 3; $('body').html(html.slice(from, e)); }
   }
-  $('script,style,head,img,figure figcaption,.figcenter,.pagenum,.pageno,.pgnum,.page-number,.toc,#toc,#pg-header,#pg-footer,.pg-boilerplate,#pg-machine-header,sup a,a.fnanchor,.footnote,.footnotes,.transnote,.tnote').remove();
+  $('script,style,head,img,figcaption,.caption,.figcenter,.figleft,.figright,.pagenum,.pageno,.pgnum,.page-number,.toc,#toc,#pg-header,#pg-footer,.pg-boilerplate,#pg-machine-header,sup a,a.fnanchor,.footnote,.footnotes,.transnote,.tnote').remove();
   $('p,li,table,div,ul').each((_, el) => { const t = $(el).text().replace(/\s/g, ''), l = $(el).find('a[href^="#"]').text().replace(/\s/g, ''); if (l.length > 3 && l.length >= t.length * .6 && !$(el).find('h1,h2,h3').length) $(el).remove(); });   // contents lists
   $('br').replaceWith('\u0001');
   const flat = [], BLOCK = 'h1,h2,h3,h4,h5,h6,p,li,pre,tr,dt,dd,blockquote,div,section,article,table,ul,ol,dl,center';
@@ -59,7 +60,7 @@ export function toBook(html) {
   const lvl = [2, 3, 1, 4].find(l => count(l) >= 3) || [2, 3, 1].find(l => count(l) >= 1) || 0;
   let chapters = [], cur = { title: 'Opening', paras: [] };
   for (const x of flat) {
-    if (x.h && x.h <= lvl) { if (!cur.paras.length && chapters.length + cur.title.length && cur.head) cur.title = `${cur.title}: ${x.t}`.slice(0, 160); else { if (cur.paras.length) chapters.push(cur); cur = { title: x.t.slice(0, 160), paras: [], head: true }; } }
+    if (x.h && x.h <= lvl) { if (/^(table of )?contents\.?$/i.test(x.t)) continue; if (!cur.paras.length && cur.head && LABEL.test(cur.title) && !LABEL.test(x.t)) cur.title = `${cur.title.replace(/[.:]$/, '')}: ${x.t}`.slice(0, 160); else { if (cur.paras.length) chapters.push(cur); cur = { title: x.t.slice(0, 160), paras: [], head: true }; } }
     else cur.paras.push(x.h ? '§ ' + x.t : x.t);
   }
   if (cur.paras.length) chapters.push(cur);

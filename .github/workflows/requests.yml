@@ -36,7 +36,7 @@ jobs:
         run: node tools/requested-books.mjs --catalog
       - name: Trial run on the branch
         if: github.event_name == 'push'
-        run: node tools/requested-books.mjs --ids 84,1342,1661,1250,27827
+        run: node tools/requested-books.mjs --ids 84,1342,1661,2680,5827
       - name: Add requested books
         run: node tools/requested-books.mjs
       - name: Save
