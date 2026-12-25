@@ -684,5 +684,90 @@
   ],
   "order": 824,
   "createdAt": 1798203199970
+ },
+ {
+  "id": "the-myth-of-multitasking-2026122508",
+  "title": "The Myth of Multitasking",
+  "author": "Dave Crenshaw",
+  "color": "#4a2236",
+  "library": "work",
+  "shelf": "focus",
+  "order": 825,
+  "source": "hourly",
+  "createdAt": 1798206786249,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Multitasking is a myth: you're switching, fast and badly",
+    "meaning": "Crenshaw argues the brain can't give full attention to two demanding tasks at once. What we call multitasking is rapid toggling between them, and each toggle quietly costs time and accuracy.",
+    "apply": "Pick your most important task tomorrow morning and give it one uninterrupted block. Close chat and email until it's done."
+   },
+   {
+    "type": "idea",
+    "text": "Call it switchtasking, and you'll catch yourself doing it",
+    "meaning": "Told as a story of a coach helping a frazzled manager, the book renames multitasking as switchtasking. A clearer name makes the habit visible: replying to a message mid-report is a switch, not a parallel task.",
+    "apply": "For one day, tally every time you leave a task half-done to handle something else. The count alone will change how you work."
+   },
+   {
+    "type": "idea",
+    "text": "Background tasking is fine when one task needs no thought",
+    "meaning": "Crenshaw separates real switching from background tasking: pairing a mindless activity with a mental one, like exercising while listening to an audiobook. It works because only one of the two needs your attention.",
+    "apply": "Pair a routine chore, like a walk or commute, with a podcast or audiobook you've been meaning to get to. Keep real thinking work solo."
+   },
+   {
+    "type": "idea",
+    "text": "Every switch has a cost: time to refocus, plus new errors",
+    "meaning": "Each time you return to a task you must recall where you were and rebuild your train of thought. Those small restarts add up, so switching makes work slower and sloppier, not faster.",
+    "apply": "Before stepping away from deep work, jot one line on where you stopped and the next step. It shrinks the cost of coming back."
+   },
+   {
+    "type": "idea",
+    "text": "Try the test: write two lines in turn, then alternating",
+    "meaning": "The book's exercise has you write a short sentence and a run of numbers, first one line at a time, then alternating a letter with a number. The alternating version takes far longer and has more mistakes.",
+    "apply": "Run the exercise yourself with a timer, or with your team. Seeing the gap in seconds is more persuasive than any argument."
+   },
+   {
+    "type": "idea",
+    "text": "Interrupting others makes them switchtask for you",
+    "meaning": "When you drop by with 'just a quick question', you pull a colleague off their work and they pay the refocusing cost. A team that interrupts constantly loses hours a week without noticing.",
+    "apply": "Before you ping a colleague, ask if it can wait. If it can, add it to a running list for them instead."
+   },
+   {
+    "type": "idea",
+    "text": "Batch questions into regular meetings with key people",
+    "meaning": "Crenshaw suggests recurring check-ins with the people you work with most. Non-urgent items wait for that slot, so a dozen interruptions become one focused conversation.",
+    "apply": "Set up a short weekly one-on-one with the person you message most. Keep a shared list of items for it."
+   },
+   {
+    "type": "idea",
+    "text": "Tell people when you'll respond, then keep your word",
+    "meaning": "Much switching comes from feeling you must answer everything at once. If people know when you check messages, they stop expecting instant replies and you can work without guilt.",
+    "apply": "Tell your team the times of day you check email and messages, and how to reach you for real emergencies."
+   },
+   {
+    "type": "idea",
+    "text": "Schedule email instead of letting it schedule you",
+    "meaning": "Checking your inbox every few minutes turns the day into a string of switches. Handling messages in set blocks lets you clear them faster and protects time for work that needs thought.",
+    "apply": "Block two or three fixed slots for email tomorrow and turn off notifications outside them."
+   },
+   {
+    "type": "idea",
+    "text": "Half-listening tells people they matter less",
+    "meaning": "Switchtasking isn't only about tasks. Glancing at a phone while someone talks splits attention between them and the screen, and they notice, at work and at home. Full attention is a form of respect.",
+    "apply": "In your next conversation, put your phone face down and out of reach. Notice how much more you take in."
+   },
+   {
+    "type": "idea",
+    "text": "Feeling busy isn't the same as getting things done",
+    "meaning": "Constant switching creates a sense of motion and urgency, yet tasks take longer and stay unfinished. Crenshaw's point is that doing one thing at a time often finishes more by the end of the day.",
+    "apply": "At the end of today, list what you actually finished, not what you touched. Compare it with a focused day next week."
+   },
+   {
+    "type": "idea",
+    "text": "Give whatever is in front of you your full attention",
+    "meaning": "The book's core advice is simple: decide what deserves your attention right now and give it fully. Focus is a choice you make many times a day, and protecting it is part of the job.",
+    "apply": "Write one rule for your workday, such as no messages during meetings, and keep it for a week."
+   }
+  ]
  }
 ]
