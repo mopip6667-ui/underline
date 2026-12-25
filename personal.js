@@ -31,10 +31,10 @@ function sheet(title, sub, body) {   // resolves with the button pressed, or '' 
 }
 new MutationObserver(() => { if ($('#proSheet').hidden && answer) answer(''); }).observe($('#proSheet'), { attributes: true, attributeFilter: ['hidden'] });
 $('#proPanel').addEventListener('click', e => { const b = e.target.closest('[data-ans]'); if (b && answer) { const f = answer; f(b.dataset.ans); A.closeSheets(); } });
-function showPro() {
+function showPro(why) {
   const p = plan(), signedIn = !!acct().user;
-  return sheet(signedIn && !left() ? `That’s your ${nBooks(p.limit)} this month` : 'Eerah Pro', `The free plan includes ${p.limit} full books a month. Books you’ve already picked stay yours. Your next ones arrive on the 1st.`,
-    `<h4>With Eerah Pro</h4><ul class="perks"><li>Read every full book</li><li>Ask for up to ${PER_DAY} books a day</li></ul><p class="sub" style="margin-top:16px"><b>Coming soon.</b> You can’t buy Eerah Pro just yet.</p><button type="button" class="btn wide" data-ans="ok">Got it</button>`);
+  return sheet(why === 'kids' ? 'Kids is part of Eerah Pro' : signedIn && !left() ? `That’s your ${nBooks(p.limit)} this month` : 'Eerah Pro', why === 'kids' ? 'Pip & Mo cartoons that explain the ideas in Eerah to children, one for every topic.' : `The free plan includes ${p.limit} full books a month. Books you’ve already picked stay yours. Your next ones arrive on the 1st.`,
+    `<h4>With Eerah Pro</h4><ul class="perks"><li>Read every full book</li><li>Ask for up to ${PER_DAY} books a day</li><li>The Kids page: a cartoon for every topic</li></ul><p class="sub" style="margin-top:16px"><b>Coming soon.</b> You can’t buy Eerah Pro just yet.</p><button type="button" class="btn wide" data-ans="ok">Got it</button>`);
 }
 function confirmUse(title, verb) {
   const n = left();
@@ -59,6 +59,17 @@ async function canRead(f, title) {
   if (r.error) { if (/free limit/.test(r.error.message || '')) { await loadPlan(); showPro(); } else A.toast('Couldn’t open this book. Check your connection and try again.'); return false; }
   A.store.set(PLAN, { ...r.data, month: thisMonth() }); renderMenu();
   return true;
+}
+/* ---------- Kids page (kids.js), loaded only when opened ---------- */
+let kidsP = null;
+function openKids() {
+  if (!isPro()) { showPro('kids'); return; }
+  if (!kidsP) kidsP = new Promise((ok, no) => {
+    const f = document.createElement('link'); f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap'; document.head.appendChild(f);
+    const s = document.createElement('script'); s.src = 'kids.js?v=17'; s.onload = ok; s.onerror = no; document.head.appendChild(s);
+  }).catch(e => { kidsP = null; throw e; });
+  A.closeSheets();
+  kidsP.then(() => window.EerahKids.open({ store: A.store, getJSON: A.getJSON, names: Object.fromEntries(A.libs().map(l => [l.id, l.name])) })).catch(() => A.toast('Couldn’t open Kids. Check your connection and try again.'));
 }
 const planLine = () => !gated() ? '' : isPro() ? 'Eerah Pro' : acct().user ? `Free plan: ${left()} of ${plan().limit} full books left this month` : `Free plan: ${plan().limit} full books a month with a free account`;
 
@@ -180,9 +191,9 @@ async function ask(item) {
 /* ---------- wiring ---------- */
 function renderMenu() {
   const n = A.getInterests().ids.length;
-  $('#perBox').innerHTML = `<h4>For you</h4><ul class="rows"><li><button class="open" data-per="int"><span><b>Your interests</b><small>${n ? `${n} topic${n > 1 ? 's' : ''} picked` : 'Choose what your feed starts with'}</small></span><span class="chev">›</span></button></li>${acct().sb ? '<li><button class="open" data-per="req"><span><b>Ask for a book</b><small>We’ll add it if it’s free to share</small></span><span class="chev">›</span></button></li>' : ''}</ul>`;
+  $('#perBox').innerHTML = `<h4>For you</h4><ul class="rows"><li><button class="open" data-per="int"><span><b>Your interests</b><small>${n ? `${n} topic${n > 1 ? 's' : ''} picked` : 'Choose what your feed starts with'}</small></span><span class="chev">›</span></button></li>${acct().sb ? '<li><button class="open" data-per="req"><span><b>Ask for a book</b><small>We’ll add it if it’s free to share</small></span><span class="chev">›</span></button></li>' : ''}${gated() ? `<li><button class="open" data-per="kids"><span><b>Kids cartoons${isPro() ? '' : '<span class="protag">Pro</span>'}</b><small>Pip &amp; Mo explain the big ideas</small></span><span class="chev">›</span></button></li>` : ''}</ul>`;
 }
-$('#perBox').addEventListener('click', e => { const b = e.target.closest('[data-per]'); if (b) b.dataset.per === 'int' ? openInterests() : openRequests(); });
+$('#perBox').addEventListener('click', e => { const b = e.target.closest('[data-per]'); if (b) ({ int: () => openInterests(), req: openRequests, kids: openKids })[b.dataset.per](); });
 $('#intPanel').addEventListener('click', e => {
   const p = e.target.closest('[data-pick]'), a = e.target.closest('[data-all]');
   if (p) { const k = p.dataset.pick; picks.has(k) ? picks.delete(k) : picks.add(k); paint(); }
@@ -201,7 +212,7 @@ $('#reqPanel').addEventListener('click', e => {
 
 window.EerahPersonal = {
   start(api) { A = api; renderMenu(); },
-  openRequests, renderMenu, canRead, gated, isPro, open, planLine,
+  openRequests, openKids, renderMenu, canRead, gated, isPro, open, planLine,
   async loggedIn(isNew) {   // after a log-in and its first sync
     renderMenu(); await loadPlan();
     if (waiting) { const w = waiting; waiting = null; if (w.file) { A.openReader(w.file); return; } await ask({ ...w, quiet: true }); } else refresh().catch(() => {});

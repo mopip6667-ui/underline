@@ -35,6 +35,10 @@ To add books, drop a new `books-YYYY-MM-DD.json` into `data/` and add its name t
 
 Ideas are summarised in original words. Quotes are short, and quotes from copyrighted books are limited. Public-domain books are marked Free and link to Project Gutenberg.
 
+## Kids cartoons
+
+Pip & Mo, one cartoon per topic, for Eerah Pro. Write or change stories in `data/kids/episodes.txt`, run `node tools/kids.mjs`, commit; the **Kids cartoon voices** job on GitHub records the lines. Drawings and the player are in `kids.js`.
+
 ## Accounts
 
 Optional sign-up and log-in, off until `account-config.js` is filled in. Setup steps: `supabase/README.md`.

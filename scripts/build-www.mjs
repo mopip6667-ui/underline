@@ -4,7 +4,7 @@ import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 const out = 'www';
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out);
-for (const f of ['index.html', 'app.js', 'account.js', 'account-config.js', 'personal.js', 'manifest.webmanifest', 'privacy.html', 'support.html']) {
+for (const f of ['index.html', 'app.js', 'account.js', 'account-config.js', 'personal.js', 'kids.js', 'manifest.webmanifest', 'privacy.html', 'support.html']) {
   try { cpSync(f, `${out}/${f}`); } catch {}
 }
 for (const d of ['icons', 'data', 'vendor']) cpSync(d, `${out}/${d}`, { recursive: true });

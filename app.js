@@ -233,7 +233,7 @@ function renderLib() {
     const nt = Object.keys(allTexts()).length, liked = x => interests.ids.some(k => k.startsWith(x.id + '/')) ? 1 : 0;
     P.innerHTML = `<div class="hd"><div><h3>Library</h3><p class="sub">${L.length} libraries · ${books.length} books · ${countCards(books)} cards</p></div>${close}</div>
     ${continueHTML()}${forYouHTML()}
-    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} complete classics</span></button>` : ''}${L.slice().sort((a, b) => liked(b) - liked(a)).map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>${window.EerahAccount && window.EerahAccount.session().sb ? '<button class="btn wide ghost" data-reqbook>Ask for a book</button>' : ''}`;
+    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} complete classics</span></button>` : ''}${pro() && pro().gated() ? `<button class="tile" data-kids style="--c:#2f7fb5"><b>Kids</b><span>Pip &amp; Mo cartoons${pro().isPro() ? '' : ' · Pro'}</span></button>` : ''}${L.slice().sort((a, b) => liked(b) - liked(a)).map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>${window.EerahAccount && window.EerahAccount.session().sb ? '<button class="btn wide ghost" data-reqbook>Ask for a book</button>' : ''}`;
     return;
   }
   if (!s) {
@@ -257,6 +257,7 @@ $('#libPanel').addEventListener('click', e => {
   const sw = t.closest('[data-swipe]'); if (sw) { closeSheets(); setScope(sw.dataset.swipe === 'library' ? { kind: 'library', lib: nav[0] } : { kind: 'shelf', lib: nav[0], shelf: nav[1] }); return; }
   const bk = t.closest('[data-book]'); if (bk) { closeSheets(); openBook(bk.dataset.book); return; }
   const rd = t.closest('[data-read]'); if (rd) { closeSheets(); openReader(rd.dataset.read); return; }
+  if (t.closest('[data-kids]')) { pro().openKids(); return; }
   if (t.closest('[data-reqbook]')) { window.EerahPersonal.openRequests(); return; }
   if (t.closest('[data-fullbooks]')) { nav = ['__read']; renderLib(); $('#libPanel').scrollTop = 0; }
 });
@@ -719,7 +720,7 @@ const accountApi = {
     if (JSON.stringify(v.ids) === JSON.stringify(interests.ids)) { interests = v; store.set('underline.interests', v); return; }
     interests = v; store.set('underline.interests', v); forYou = null; shuffled = feedOrder(); if (scope.kind === 'all') render(); if (NATIVE) scheduleDaily();
   },
-  libs, norm, textFor, allTexts, openBook, openReader, books: () => books,
+  libs, norm, textFor, getJSON, allTexts, openBook, openReader, books: () => books,
   plain: s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim(),
   fileOf: id => `pg-${id}.json`, hasFile: id => !!requested.meta[`pg-${id}.json`], requestFailed: id => requested.failed.includes(id),
   reloadRequested: () => getJSON('data/texts/requests.json').then(addRequested).catch(() => {}),
@@ -727,7 +728,7 @@ const accountApi = {
   clearLocal() { store.del('underline.plan'); store.del('underline.interestsAsked'); store.del('underline.reqSeen'); this.setInterests({ ids: [], t: 0 }); store.del('underline.interests'); saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
 };
 load().then(() => { if (window.EerahPersonal) window.EerahPersonal.start(accountApi); if (window.EerahAccount) window.EerahAccount.start(accountApi); });
-const APP_VERSION = '16';
+const APP_VERSION = '17';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;

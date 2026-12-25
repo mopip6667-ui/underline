@@ -1,0 +1,386 @@
+# Eerah Kids scripts. Build with: node tools/kids.mjs
+# = shelf | Title | Big idea | Question to talk about afterwards
+# ~ place | who x [y] [left] [mood] [s1.2] | thing x ...        starts a new picture
+# name: words {who action; who mood; who go x [y]; who zoom x; +thing x [y]; -thing}      name?: leaves time to answer     *: action only
+
+= finance/foundations | The Acorn Jar | Save a little at a time and it grows | What would you like to save up for?
+~ patch | pip 190 joy | mo 640 left | tree 420 | acorn 300
+pip: Acorns! I'm going to eat them all right now! {pip hop}
+*: Munch, munch, munch! {pip go 300; -acorn; pip hop}
+~ snow | pip 260 sad | mo 600 left
+pip: Oh no. Winter's here, and I have no acorns left. {pip shake}
+mo: Slow and sure, Pip. Let me show you my jar. {+jarfull 440}
+pip: Wow! Where did you get so many? {pip wow; pip hop}
+mo: I ate one, and I saved one. Every single day.
+~ patch | pip 220 happy | jar 420 | mo 640 left
+pip: One for me. One for the jar! {pip hop; -jar; +jarsome 420}
+*: Days go by... {-jarsome; +jarfull 420; jarfull hop}
+pip?: Look, it's full! Can you say, little by little?
+mo: Little by little, it grew. And so did you, Pip. {pip joy; pip grow}
+
+= finance/tech | The Tidy-Up Robot | A machine does exactly what you tell it | What would you ask a robot to help with?
+~ shop | bumble 200 | robot 420 | dot 640 left
+bumble: I built a robot to help us tidy up! {bumble hop}
+dot: Robot! Pick up everything! {dot hop}
+*: Beep! Everything! {robot zoom 620; dot go 620 200; dot wow}
+dot: Not me! Put me down! {dot shake}
+*: Beep. Down. {dot go 640 384; dot squash; dot dizzy; robot go 400}
+bumble: Hmm. The robot did just what we said. We said it wrong. {bumble sad}
+dot: Then let's say it better. Step one, find a block. Step two, put it in the box. {dot happy; +box 200; +bricks 560}
+*: Beep! Block. Box. {robot zoom 540; -bricks; robot zoom 220; box hop}
+dot?: It worked! What should step three be?
+bumble: Clear steps make clever helpers. {robot dance; bumble joy; dot joy}
+
+= finance/industrials | The Cookie Machine | Big jobs go faster when everyone does one part | What job could we share at home?
+~ shop | dot 180 | wiggs 400 | bumble 620 left
+dot: One hundred cookies for the party! Let's count it out! {dot hop}
+wiggs: I'll do all of it! Mixing! Rolling! Baking! {wiggs zoom 620; wiggs zoom 160; wiggs zoom 420}
+*: Crash! {wiggs fall; wiggs dizzy; +cookie 420 250; cookie go 420 384}
+wiggs: I made one cookie. And I'm sitting on it.
+bumble: What if we each do one part? {bumble happy; +machine 400; wiggs go 620; bumble go 720}
+dot: I mix! {dot hop}
+wiggs: I roll! {wiggs happy; wiggs hop}
+bumble: And I turn the handle! {bumble hop; machine shake}
+*: Pop! Pop! Pop! {machine hop; +cookies 510; cookies hop}
+dot?: How many cookies can you see? {-cookies; +cookies 510 384 1.3}
+wiggs: One part each, and it's easy. Now let's eat! {wiggs joy; dot joy; bumble joy; wiggs dance}
+
+= finance/aviation | How Do Wings Work? | Air holds up things that move fast | What things can you see in the sky?
+~ sky | pip 220 200 | wiggs 560 | glider 640
+wiggs: I'm a worm, and I'm going to fly! Watch me! {wiggs hop}
+*: Flap, flap... flop! {wiggs hop; wiggs squash; wiggs dizzy}
+pip: You flapped very hard, Wiggs. Why didn't it work? {pip go 380 230}
+~ patch | wiggs 200 sad | mo 620 left | glider 420
+mo: Hold your hand flat, and run. Can you feel the air push it up?
+pip?: Hold out your hand like a wing! Can you feel the air?
+wiggs: Ooh! The air is pushing! {wiggs wow; wiggs zoom 520; wiggs hop}
+mo: A wing is shaped so the air lifts it. But only when it goes fast.
+wiggs: To the hill! Fast, fast, fast! {wiggs zoom 700}
+~ sky | glider 80 330 s2 | wiggs 80 310 joy s0.8 | pip 560 180 joy
+*: Whoosh! {glider zoom 380 230; wiggs zoom 380 205}
+wiggs: I'm flying! Hello, clouds! {glider go 640 200; wiggs go 640 175; pip spin}
+
+= finance/materials | What Is It Made Of? | Different stuff is good for different jobs | What is your cup made of? Why?
+~ pond | grum 200 | dot 420 | bumble 640 left
+grum: Rumble grumble! It's raining, and I need a hat! {grum shake}
+dot: Try this one! {+rock 200 200; rock go 200 292}
+*: Bonk! {grum squash; grum dizzy; rock fall; rock go 320 384}
+grum: Too heavy!
+bumble: How about a cookie hat? {-rock; +cookie 200 180; cookie go 200 290}
+*: Drip, drip... soggy! {cookie shake; -cookie; grum sad}
+dot: A hat for the rain must be light. And it can't get soggy. {dot happy}
+bumble?: Rock is heavy. Cookie is soggy. What would you choose? {+umbrella 420 300}
+*: Pop! {umbrella go 200 300; umbrella hop; grum wow}
+grum: Light and dry! Hmph. I like it. {grum joy; grum dance}
+bumble: The best stuff is the stuff that fits the job.
+
+= finance/realestate | A House in the Right Spot | Where you build matters as much as what you build | What do you like about where you live?
+~ pond | wiggs 200 | bumble 640 left | mud 420
+wiggs: I found the perfect place for my house! Right here! {wiggs hop}
+bumble: Um, Wiggs? That's mud. {bumble scared}
+wiggs: Build it fast! {+house 420; wiggs joy}
+*: Squelch... slurp... plop! {-house; +mudhouse 420; mudhouse go 420 425; wiggs wow}
+wiggs: My house is sinking! {wiggs shake; mudhouse go 420 480}
+bumble: It was a good house. It was just in the wrong spot. {-mudhouse; bumble happy}
+~ patch | wiggs 180 | bumble 640 left | flower 540
+bumble?: Dry ground. A sunny spot. Friends next door. Does this look better?
+wiggs: To the sunny spot! {wiggs zoom 260; +house 420; house hop}
+*: Knock, knock! {bumble go 520; bumble hop; wiggs joy}
+wiggs: Come in! I have a neighbour! {wiggs dance}
+
+= finance/banking | Dot's Promise | When you borrow, you keep your promise to give it back | Have you ever borrowed something?
+~ patch | dot 200 | bumble 620 left | spade 540
+dot: Bumble, may I borrow your spade? I'll bring it back at sunset. I promise! {dot hop}
+bumble: Of course. Here you are. {spade go 280; bumble joy}
+*: Dig, dig, dig! {dot zoom 420; spade go 460; dot hop; +flower 560}
+~ night | dot 220 sleepy | spade 320 | bumble 640 left sad
+dot: What a busy day. Time for bed. {dot shake}
+bumble: It's past sunset. Where's my spade?
+dot: Oh! My promise! {dot wow; dot hop}
+*: Zoom! {dot zoom 520; spade zoom 580}
+dot: I'm sorry I'm late. Here's your spade. And I picked you a flower. {+flower 440; bumble joy}
+bumble: Thank you, Dot. You can borrow it again tomorrow. {bumble hop}
+dot?: Keep your promise, and friends will trust you. Can you say, I promise?
+
+= finance/consumer | The Lemonade Stand | Listen to what people really want | How do you know what a friend would like?
+~ patch | wiggs 190 | stand 400 | mo 650 left sleepy
+wiggs: Mud juice! Get your lovely mud juice! {wiggs hop}
+*: Nobody comes. {mo shake; +cloudlet 540 260}
+wiggs: But I love mud juice! Why won't anyone buy it? {wiggs sad; -cloudlet}
+mo: You asked what you like, Wiggs. Did you ask what we like? {mo happy}
+wiggs: Oh. Dot, what would you like? {wiggs happy; +sprout 720; -sprout}
+~ patch | wiggs 190 | stand 400 | dot 600 left | grum 720 left
+dot: Something sweet! {dot hop}
+grum: Something sour. Rumble grumble. {grum shake}
+wiggs?: Sweet and sour together. What drink is that?
+*: Lemonade! {stand hop; dot joy; grum joy; dot dance; grum dance}
+wiggs: I listened, and now everyone's here! Who wants more? {wiggs joy; wiggs hop}
+
+= finance/healthcare | Bumble's Tummy Ache | Finding what helps takes many careful tries | Who looks after you when you feel poorly?
+~ home | bumble 220 sad | mo 600 left
+bumble: Ooh, my tummy hurts. I ate nine cupcakes. {bumble shake}
+wiggs: I'll find a cure!
+~ shop | wiggs 220 | bottle 400 | bottle2 480 | dot 650 left
+wiggs: Mix the green with the purple! {wiggs hop; bottle hop}
+*: Fizz... pop! {bottle shake; bottle2 shake; -bottle; -bottle2; wiggs squash; wiggs dizzy}
+dot: You can't just guess, Wiggs! We test it carefully. And we write it down. {dot cross}
+wiggs: Try one, no. Try two, no. Try three... {wiggs happy; +bottle 400; -bottle; +bottle2 400}
+dot: It took lots and lots of tries. Now a doctor can check it. {dot happy; dot hop}
+~ home | bumble 240 sleepy | mo 600 left | dot 440
+mo: And the doctor says you need water, rest, and no more cupcakes tonight.
+bumble: I feel better already. Thank you, helpers. {bumble joy; bumble hop}
+dot?: Only take medicine from a grown-up. Who are your grown-ups?
+
+= finance/macro | The Windy Day | Some things affect everyone, so be ready | What do we do to get ready for rain?
+~ sky | pip 240 200 | kite 560
+pip: What a lovely breeze! Up goes the kite! {kite hop; pip joy}
+*: Whooosh! {kite zoom 700 200; pip zoom 60 200; pip wow}
+pip: Too much wind! Why is it blowing on everybody? {pip scared; pip go 300; pip shake}
+~ patch | pip 200 scared | mo 620 left | dot 420
+mo: The weather belongs to all of us, Pip. We can't stop the wind.
+dot: Then what can we do? {dot shake}
+mo: On calm days, we get ready. {+basket 520; basket hop}
+dot: Kite down! Food in the basket! Door shut! {dot zoom 560; dot hop}
+*: Whooosh! {dot go 480; dot joy}
+pip?: Everyone is safe and snug. What would you put in your basket? {pip joy}
+mo: Windy days pass. Slow and sure. {pip hop}
+
+= science/pioneers | Pip Drops Things | Don't guess. Try it and see | What could we drop to test it?
+~ patch | pip 200 | dot 640 left | rock 380 | acorn 470
+dot: The big rock will fall faster than the acorn. Everybody knows that! {dot hop}
+pip: Do they? Let's try it! {pip wow}
+~ sky | pip 400 120 | rock 330 160 | acorn 480 160 | dot 640 left
+pip?: One, two, three... which one lands first?
+*: Bump! {rock zoom 330 384; acorn zoom 480 384; dot wow}
+dot: They landed together! Do it again! {dot hop}
+*: Up... and bump! {rock go 330 160; acorn go 480 160; rock zoom 330 384; acorn zoom 480 384}
+dot: Together again! I was so sure. {dot dizzy; dot shake}
+pip: Now you know for real, because you looked. {pip go 400 240; pip joy}
+~ patch | dot 220 joy | pip 420 joy | mo 640 left
+mo: Long ago, a man called Galileo asked the same question. And he tried it too.
+dot: Let's drop everything! {dot hop; pip spin}
+
+= science/islamic-science | The Upside-Down Picture | Light travels in straight lines | What makes shadows?
+~ tunnel | wiggs 200 scared | pip 420
+wiggs: It's so dark in here! Who turned off the sun? {wiggs shake}
+pip: I see a tiny hole in the wall. A little light is coming in! {pip hop; +star 700 200 0.5}
+~ shop | pip 200 | box 400 | flower 660 | wiggs 300
+pip: Let's make a dark box with one tiny hole. {box hop}
+*: Shine! {box shake; pip wow; wiggs wow}
+wiggs: There's a flower in the box! And it's upside down! {-box; +picture 400 384 1.3; wiggs hop}
+*: Wiggs tries to look at it the right way up. {wiggs fall}
+wiggs?: Light goes straight through the hole, so top goes to bottom. Can you tip your head? {wiggs happy}
+~ night | mo 560 left | pip 240 | wiggs 380
+mo: A thousand years ago, a man named Ibn al-Haytham sat in a dark room, and worked out how we see.
+pip: One tiny hole, and one big idea! {pip joy; pip spin}
+
+= science/life | Why Does Ice Float? | Look closely at ordinary things | What floats in your bath? What sinks?
+~ pond | pip 220 | dot 600 left
+pip: Puff puff, let's go! I'm going to float a rock! {+rock 380}
+*: Splash! {rock hop; rock go 420 480; -rock; +puddle 420 420}
+pip: It went straight down. Bye bye, rock. {pip sad}
+dot: Try a leaf! Try a log! Let's count what floats! {dot hop; +log 420 432 0.8; log hop}
+~ snow | pip 220 wow | dot 600 left | gem 420
+pip: This is ice. It's cold and hard, just like a rock. So it will sink. {pip shake}
+dot?: Will it sink, or will it float? What do you think?
+*: Splash... bob, bob, bob! {gem hop; +puddle 420 392 1.3; gem hop; pip joy}
+dot: It floats! Ice is lighter than the water around it. {dot joy; dot hop}
+pip: Even an ordinary puddle is full of surprises! {pip zoom 420; pip squash; pip dizzy}
+
+= history/rome | The Bridge That Holds | Pieces that lean on each other are strong | Can we build a bridge from blocks?
+~ pond | bumble 200 | wiggs 620 left | stream 420
+wiggs: Help! I'm on the wrong side of the stream! {wiggs shake}
+bumble: I'll build a bridge! {bumble hop; +log 420 384 1.3}
+*: Crack! {log shake; log fall; -log; wiggs sad}
+bumble: Hmm. What shape would fit? {bumble sad}
+~ fence | mo 200 | bumble 620 left | bricks 420
+mo: Long ago in Rome, builders put stones in a curve. Each stone leans on its friend.
+bumble: And one special stone goes at the very top! {bumble wow; -bricks; +arch 420}
+*: Will it hold? {arch hop; mo go 420 250; mo hop}
+mo: Slow, sure, and very strong. {mo joy}
+bumble?: Push your hands together to make an arch. Can you feel them lean?
+wiggs: To the other side! {bumble joy; bumble dance}
+
+= history/islamic-empire | A Gift for a Rival | You can be kind, even in a contest | How could you be kind to someone on the other team?
+~ patch | pip 200 | grum 620 left cross | flag 420
+grum: Rumble grumble! I'm going to win the race! {grum shake}
+pip: No, I'm going to win! Ready, steady, go! {pip hop; pip zoom 340; grum zoom 460}
+*: Bump! {grum squash; grum sad; pip zoom 560}
+grum: Ow. My puff hurts. I can't race. {grum shake}
+pip: So... I win? {pip plain; pip go 480}
+mo: There's an old story about a leader called Saladin. When his rival was ill, he sent him cool fruit and snow.
+pip: He helped the other side? {pip wow}
+~ patch | pip 200 | grum 600 left sad
+pip: Grum, I brought you some fruit. We can race when you're better. {+basket 420; basket hop}
+grum: For me? But I'm so grumpy. {grum wow}
+pip?: Would you share your fruit with Grum?
+grum: Hmph. Best race ever. {grum joy; grum dance; pip joy}
+
+= history/commanders | Everyone Has a Job | A good leader gives everyone a part | When have you been a good helper?
+~ fence | dot 200 cross | wiggs 380 | bumble 560 | pip 700
+dot: We have to move this log! Everybody push! {+log 420 384 1.2; dot hop}
+*: Push! Pull! Push! Pull! {wiggs zoom 300; bumble zoom 500; log shake; wiggs squash; wiggs dizzy}
+dot: You're all going different ways! {dot shake}
+mo: Did I miss anything? A good leader looks first. What is each friend good at?
+dot: Bumble is strong. Wiggs can dig. Pip can see from up high. {dot happy; dot hop}
+wiggs: I'll dig under it! {wiggs joy; wiggs go 250}
+pip: The path is clear! {pip go 620 160; pip hop}
+bumble: And I'll push. {bumble go 330; bumble hop}
+dot?: Ready? Count with me. One, two, three!
+*: Roll, roll, roll! {log spin; log go 720; bumble joy; wiggs joy; dot joy}
+dot: We did it, and everyone did a bit! {dot dance}
+
+= history/warrior | The Brave Little Worm | Brave means scared, but doing it anyway | When were you brave?
+~ tunnel | wiggs 220 | dot 640 left
+wiggs: I'm Wiggs the brave! I'm not scared of anything! {wiggs hop}
+*: Drip. {wiggs wow; wiggs zoom 60; wiggs scared}
+dot: That was one drop of water. {dot hop}
+wiggs: I was... checking the wall. {wiggs go 240}
+*: Squeak, squeak! {+acorn 760 384 0.7; acorn shake; wiggs scared}
+dot: Somebody little is stuck in the dark tunnel!
+wiggs: It's very dark. My tummy feels wobbly. {wiggs shake}
+mo: Breathe in, like smelling a flower. Breathe out, like blowing a cloud.
+wiggs?: Will you breathe with me? In... and out. {wiggs happy}
+*: Step. Step. Step. {wiggs go 480; wiggs go 640; dot joy}
+wiggs: I've got you, little seed! {acorn go 560; acorn hop; wiggs joy}
+dot: You were scared, and you did it anyway. That's what brave is. {dot dance}
+
+= mind/greeks | Why, Why, Why? | Good questions help you think | What's your best why question?
+~ patch | pip 220 | grum 600 left
+grum: I'm the best cloud in the sky. {grum hop}
+pip: Why? {pip hop}
+grum: Because I'm the loudest!
+pip: Why is loud the best? {pip go 320; pip hop}
+grum: Because... because... rumble... {grum dizzy; grum shake}
+*: Grum thinks so hard he goes pop! {grum spin; grum squash; grum wow}
+grum: I don't know why! {grum sad}
+mo: That's a fine answer, Grum. Long ago, Socrates asked why all day long. He said not knowing is where thinking begins.
+pip: So what makes a really good cloud? {pip go 420; pip happy}
+grum: Maybe... one who gives shade when it's hot? {grum plain; grum hop}
+pip?: That's a lovely answer! What do you think makes a good friend?
+grum: Why are you hugging me? {pip go 520; grum joy; pip joy}
+
+= mind/stoicism | The Spilled Paint | You can't control everything, but you can choose what to do next | What helps you calm down?
+~ shop | pip 220 joy | picture 420 | dot 640 left
+pip: My painting is finished! It's perfect! {pip hop}
+*: Whoops! {dot zoom 440; dot squash; picture fall; +puddle 420; -picture}
+pip: My picture! {pip wow; pip cross; pip shake}
+dot: I'm sorry! I slipped! {dot sad; dot go 640}
+pip: I'm so cross I could thunder! {pip hop; pip shake}
+mo: You can't un-spill it, Pip. But you can choose what comes next. Breathe with me.
+pip?: Breathe in, like smelling a flower. Breathe out, like blowing a cloud. {pip plain}
+*: Whoosh... {pip sad; pip happy}
+pip: The spill looks a bit like a pond. {pip go 300}
+dot: We could paint ducks on it! {dot happy; dot hop}
+pip: A pond picture! It's even better! {+picture 420; pip joy; dot joy; pip dance}
+
+= mind/classics | The Clever Little Move | Think before you rush | When is it good to stop and think?
+~ patch | grum 200 cross | apple 420 200 | wiggs 640 left | tree 420
+grum: That apple is mine! Rumble, charge! {grum zoom 420}
+*: Bonk! {tree shake; grum squash; grum dizzy; grum go 200}
+wiggs: My turn! Charge! {wiggs zoom 420}
+*: Bonk! {tree shake; wiggs squash; wiggs dizzy; wiggs go 640}
+grum: Charge harder! {grum cross; grum zoom 420}
+*: Bonk! {tree shake; grum fall; grum dizzy; grum go 200}
+mo: Did I miss anything? You're all pushing. Has anybody looked?
+wiggs?: Let's look. What could shake the apple down gently? {wiggs happy}
+*: Tickle, tickle, tickle! {mo go 480; tree shake; apple zoom 420 384; apple hop}
+grum: You only tickled it! {grum wow}
+mo: One quiet think beats three loud bonks. Now, let's share. {mo joy; grum joy; wiggs joy}
+
+= psych/behavioral | One Cookie or Two? | Waiting is hard, and tricks can help | What helps you wait?
+~ home | pip 220 | cookie 420 | dot 640 left
+dot: You can eat one cookie now. Or wait until I'm back, and have two! {dot hop; dot zoom 860}
+pip: Easy! I'll wait. {pip joy}
+*: One second later... {pip go 330; pip wow}
+pip: It smells so good. {pip shake}
+*: No! No! No! {pip zoom 100; pip zoom 330; pip zoom 100; pip dizzy}
+mo: The cookie is loud when you stare at it, Pip. Try looking somewhere else.
+pip?: Good idea! I'll sing. Will you sing la la la with me? {pip face left; pip joy}
+*: La la la! {pip dance; pip spin}
+dot: I'm back! You waited! {dot go 620; -cookie; +cookies 420 384 0.8}
+pip: I didn't get stronger. I got sneakier! {pip face right; pip hop}
+mo: One for you, and one to share. Slow and sure. {pip joy; dot joy}
+
+= psych/risk | Will It Rain? | We can't be sure, but we can make a good guess | What do you think the weather will do tomorrow?
+~ patch | wiggs 200 | dot 620 left
+wiggs: It will never, ever rain today! I'm totally sure! {wiggs hop}
+*: Splash! {+cloudlet 200 260 1.4; cloudlet shake; wiggs squash; wiggs sad}
+wiggs: Fine. Then it will rain forever! {wiggs cross; -cloudlet}
+*: Sunshine! {+star 700 100 1.3; star spin; wiggs dizzy}
+dot: You're always so sure, and you're always wrong. {dot hop}
+wiggs: Then how do I know? {wiggs sad; -star}
+dot: You don't! You look for clues. I see one, two, three grey clouds. {dot happy; +cloudlet1 300 120; +cloudlet2 420 100; +cloudlet3 540 120}
+dot?: Will it probably rain, or probably not?
+wiggs: Probably rain! I'll take my umbrella. Just in case. {wiggs happy; +umbrella 280}
+*: Drip, drop! {umbrella go 200 300; umbrella hop; wiggs joy}
+wiggs: I wasn't sure. I was ready! {wiggs dance; dot joy}
+
+= psych/thinking | The Elephant Box | Check it from another side before you decide | Have you ever changed your mind?
+~ patch | bigbox 420 | wiggs 200 | dot 640 left
+wiggs: This box has holes. It smells like hay. There's an elephant inside! {wiggs hop}
+dot: An elephant? Run! {dot scared; dot zoom 760; wiggs zoom 60; wiggs scared}
+*: Wobble, wobble... {bigbox shake; bigbox hop}
+pip: Did you look at the other side? {wiggs go 200; dot go 640}
+wiggs: No! There's an elephant in it!
+pip: What else could it be?
+wiggs?: Something small? Something soft? What do you think? {wiggs plain; dot plain}
+*: Creak... pop! {bigbox hop; -bigbox; +bumble 420 joy; bumble hop}
+bumble: Surprise! I was looking for a nice big door that fits me.
+dot: That's not an elephant. That's Bumble! {dot wow; dot joy}
+wiggs: I was very sure, and very wrong. Next time I'll look twice. {wiggs joy; wiggs dance}
+
+= business/strategy | The Marble Run | Do one thing well, instead of everything at once | What's one thing you love doing best?
+~ shop | wiggs 200 | dot 420 | bumble 650 left
+wiggs: My stall sells hats! And soup! And drums! And socks! {+drum 300; +umbrella 520 384 0.8; +basket 140; wiggs hop}
+*: Wobble... crash! {drum shake; drum fall; umbrella fall; basket fall; wiggs squash; wiggs dizzy; -drum; -umbrella; -basket}
+wiggs: My soup is in my socks. {wiggs sad}
+bumble: I only make one thing. I make marble runs. {bumble happy; +slide 560; +marble 520 250}
+*: Whee! {marble zoom 640 384; marble hop; dot joy}
+dot: Again! Again! That's the best marble run in the whole garden! {dot hop}
+wiggs: One thing, made really well. What's my one thing? {wiggs plain}
+dot?: Wiggs is good at digging. What could he make?
+wiggs: Tunnels! Tunnels for the marbles! To the tunnels! {wiggs joy; wiggs zoom 640; +marble1 440; marble1 zoom 760}
+bumble: Your one thing and my one thing fit together! {bumble joy; bumble dance; wiggs dance}
+
+= business/operators | Try, Try, Try Again | Mistakes show you how to make it better | What did you learn by trying again?
+~ fence | bumble 200 | glider 420 | pip 640 left
+bumble: My flying machine is ready. Number one! {bumble hop}
+*: Whoosh... crunch! {glider zoom 640 160; glider zoom 700 384; -glider; +brokenglider 700; pip wow}
+bumble: Oh. It broke. I should give up. {bumble sad}
+pip: Or... what did number one teach you? {pip happy; pip hop}
+bumble: The nose was too heavy. {bumble plain; -brokenglider; +glider2 420}
+*: Whoosh... wobble... crunch! {glider2 zoom 200 120; glider2 spin; glider2 zoom 120 384; bumble squash; bumble dizzy}
+pip?: What did number two teach us?
+bumble: The tail was too small! {bumble happy; -glider2; +glider3 420}
+*: Whoosh... {glider3 zoom 560 180; glider3 go 300 120; glider3 go 640 90}
+pip: It's flying! It's really flying! {pip joy; pip spin}
+bumble: Number three only worked because of one and two. {bumble joy; bumble dance}
+
+= work/habits | Brush, Brush, Bean | Small things you do every day get big | What small thing do you do every day?
+~ home | pip 220 | mo 620 left | brush 420 300
+mo: Time to brush, Pip. {mo hop}
+pip: But I brushed yesterday! {pip cross; pip shake}
+~ fence | pip 220 | mo 640 left | sprout 430
+mo: See this bean? I water it every day. Just one cup.
+pip: It's tiny! That's not working. {pip hop}
+*: Pip pours on a whole pond! {+puddle 430 392 1.6; sprout shake; pip hop; sprout fall}
+mo: Too much, Pip! One big splash won't do it. One little cup, every day. {pip sad; -puddle}
+pip?: One cup today. One cup tomorrow. Will you help me count? One, two, three! {pip happy; pip hop}
+*: Day after day after day... {-sprout; +bean 430 384 0.5; bean grow; bean grow; pip wow}
+pip: It's taller than the fence! {pip go 300; pip joy; pip hop}
+mo: Now, about those teeth. {+brush 560 330}
+pip: One little brush, every day! {pip dance}
+
+= work/focus | Too Many Bees | Do one thing at a time | What do you like to do with no interruptions?
+~ shop | bumble 220 | bricks 420 | drum 560 | bell 660
+bumble: I'll build a tower, and bang a drum, and ring a bell, all together! {bumble hop}
+*: Bang! Ding! Bonk! {bumble zoom 560; drum hop; bumble zoom 660; bell shake; bumble zoom 420; bricks fall; bumble squash; bumble dizzy}
+bumble: My head is all buzzy. {bumble sad; bumble go 220}
+mo: How many wings do you flap at once, Bumble? {-drum}
+bumble: Um, all of them. But how many towers do I build?
+mo: Just the one. {-bell}
+bumble?: Quiet now. Just the blocks. Can you be very quiet with me? {bumble plain; -bricks; +bricks1 420; bumble go 300}
+*: Click. Click. Click. {+bricks2 420 340; +bricks3 420 296; +bricks4 420 252}
+bumble: It's the tallest tower I've ever made! {bumble joy; bumble hop}
+mo: One thing, then the next thing. Slow and sure. {bumble dance}
