@@ -429,5 +429,90 @@
     "apply": "Write down three recurring tasks you own and hand one to a teammate this week, with context."
    }
   ]
+ },
+ {
+  "title": "Never at Rest",
+  "author": "Richard S. Westfall",
+  "color": "#3a1630",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 822,
+  "source": "hourly",
+  "createdAt": 1798195991152,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A lonely Lincolnshire childhood shaped a fiercely private mind",
+    "meaning": "Newton was born in 1642 after his father's death, and his mother left him with his grandmother when she remarried. Westfall sees the isolation and resentment of these years in Newton's lifelong secrecy and suspicion of others.",
+    "apply": "Notice one habit you guard too closely, like hoarding work until it's perfect, and share a rough draft with one colleague this week."
+   },
+   {
+    "type": "idea",
+    "text": "At Cambridge he quietly abandoned the syllabus for the new science",
+    "meaning": "As a poor student at Trinity, Newton filled a notebook with questions on Descartes, Galileo and atoms instead of Aristotle. Teaching himself from the frontier, not the curriculum, set the direction of his whole career.",
+    "apply": "Pick one primary source at the frontier of your field, such as a filing, paper or dataset, and read it instead of a summary."
+   },
+   {
+    "type": "idea",
+    "text": "The plague years seeded calculus, optics and gravity",
+    "meaning": "With Cambridge closed in 1665–66, Newton worked at home and laid the foundations of fluxions, his theory of colour and early ideas on gravitation. Westfall stresses these were beginnings that took Newton about twenty more years to bring to maturity.",
+    "apply": "Block one uninterrupted morning this week for a hard problem, with phone and inbox off."
+   },
+   {
+    "type": "idea",
+    "text": "Total absorption was his working method",
+    "meaning": "Westfall shows Newton thinking about a problem continuously for days, forgetting meals and sleep. Breakthroughs came less from flashes of genius than from relentless, sustained attention to one question.",
+    "apply": "Choose a single question that matters most this week and return to it every day until you've written an answer down."
+   },
+   {
+    "type": "idea",
+    "text": "A bruising debut with Hooke drove him into retreat",
+    "meaning": "Newton's 1672 paper on light and colours drew objections from Robert Hooke and others. Stung, he resolved to publish little, a pattern of withdrawal that delayed much of his work for years.",
+    "apply": "When feedback stings, write your reply, wait a day, then respond to the strongest point rather than the tone."
+   },
+   {
+    "type": "idea",
+    "text": "He spent decades on alchemy and secret theology",
+    "meaning": "Westfall made the case that alchemy and biblical study were central to Newton, not side hobbies. Newton privately rejected the doctrine of the Trinity, a view that could have cost him his Cambridge post, so he kept it hidden.",
+    "apply": "List the 'side interests' that feed your best ideas and protect a little time for one of them this week."
+   },
+   {
+    "type": "idea",
+    "text": "Halley's question in 1684 unlocked the Principia",
+    "meaning": "When Edmond Halley asked what orbit an inverse-square force would produce, Newton said an ellipse and set out to rebuild the proof. That short tract grew into the Principia of 1687, which unified motion on Earth and in the heavens.",
+    "apply": "Ask one sharp question of an expert you know this week; good questions can unlock work they've left unfinished."
+   },
+   {
+    "type": "idea",
+    "text": "Universal gravitation joined the apple and the Moon",
+    "meaning": "The Principia argued that one force, falling off with the square of distance, explains falling bodies, tides and planetary orbits. It turned a set of separate observations into a single mathematical law that made exact predictions.",
+    "apply": "Look for one rule that explains several of your recurring problems at work, and test it on a new case."
+   },
+   {
+    "type": "idea",
+    "text": "A breakdown in 1693 marked the end of his creative peak",
+    "meaning": "In 1693 Newton suffered a severe crisis, writing strange, accusing letters to friends like Locke and Pepys. Westfall treats it as a turning point after which Newton's great original research largely ended.",
+    "apply": "Check your workload honestly: if you've been sprinting for months, schedule real recovery before it's forced on you."
+   },
+   {
+    "type": "idea",
+    "text": "At the Mint, the scholar became a ruthless administrator",
+    "meaning": "Moving to London in 1696, Newton oversaw the Great Recoinage and pursued counterfeiters personally, sending some to the gallows. Westfall shows the same intensity he gave physics turned to running an institution.",
+    "apply": "Apply research-level rigour to one routine process you own, mapping exactly where errors or losses creep in."
+   },
+   {
+    "type": "idea",
+    "text": "He wielded the Royal Society against Leibniz",
+    "meaning": "In the bitter fight over who invented calculus, Newton as Society president arranged a committee whose 1712 report he largely wrote himself. Westfall does not hide this abuse of power, which tarnished an otherwise towering record.",
+    "apply": "If you're judging a dispute you have a stake in, step aside or bring in a neutral reviewer."
+   },
+   {
+    "type": "idea",
+    "text": "Westfall's Newton remains brilliant, driven and 'wholly other'",
+    "meaning": "After two decades of research, Westfall concluded Newton grew stranger the closer he looked, a genius beyond ordinary measure. The biography's value is showing both the greatness and the pettiness without letting either cancel the other.",
+    "apply": "When assessing a leader or company, write down both its real strengths and real flaws before deciding."
+   }
+  ],
+  "id": "never-at-rest-2026122505"
  }
 ]
