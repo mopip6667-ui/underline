@@ -24,7 +24,7 @@ for (const raw of readFileSync('data/kids/episodes.txt', 'utf8').split('\n')) {
   if (l[0] === '=') { const [shelf, title, idea, talk] = l.slice(1).split('|').map(s => s.trim()); shelves.has(shelf) || bad('no such topic ' + shelf); talk || bad('four parts needed'); eps.push(ep = { id: shelf.replace('/', '-'), lib: shelf.split('/')[0], title, idea, talk, lines: [] }); continue; }
   if (l[0] === '~') { const [bg, ...p] = l.slice(1).split('|').map(s => s.trim()); places.includes(bg) || bad('no place ' + bg); on = new Map(); scene = { bg, put: p.map(placed) }; continue; }
   const m = l.match(/^(\*|\w+)(\?)?:\s*([^{]*)(?:\{(.*)\})?$/) || bad('cannot read this line'); const w = m[1]; w === '*' || cast.includes(w) || w === 'eerah' || bad('who is ' + w);
-  const o = { w, t: m[3].trim() }; if (scene) { o.scene = scene; scene = null; } if (m[2]) o.ask = 1; const walkOn = cast.includes(w) && !on.has(w) ? [walk(w)] : [];   // someone who speaks from off stage walks on
+  const o = { w, t: m[3].trim() }; if (scene) { o.scene = scene; scene = null; } if (m[2]) o.ask = 1; const walkOn = cast.includes(w) && !on.has(w) && !(m[4] || '').includes('+' + w + ' ') ? [walk(w)] : [];   // someone who speaks from off stage walks on
   const c = [...walkOn, ...(m[4] ? m[4].split(';').map(cue) : [])]; if (c.length) o.cues = c; ep.lines.push(o);
 }
 for (const s of shelves) if (!eps.some(e => e.id === s.replace('/', '-'))) console.log('no cartoon yet for', s);

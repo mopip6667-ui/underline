@@ -52,8 +52,9 @@ const things = {
   machine: re(-60, -64, 120, 64, 10, '#e07a5f') + g('translate(-28 -34)', ci(0, 0, 20, '#f2cc8f') + ci(0, 0, 7, '#a4693a')) + g('translate(20 -30)', ci(0, 0, 15, '#f2cc8f') + ci(0, 0, 5, '#a4693a')) + re(-50, -100, 20, 38, 4, '#81b29a') + li('M60-40h26', 12, '#81b29a') + li('M-40-108q-6-12 4-20M-26-106q8-10 2-22', 5, '#fff', 'opacity=".8"'),
   cart: re(-56, -52, 112, 34, 8, '#d08a4e') + ci(-32, -14, 14, '#6b4a32') + ci(32, -14, 14, '#6b4a32') + ci(-32, -14, 5, '#e6c79b') + ci(32, -14, 5, '#e6c79b') + li('M56-40l30-12', 6, '#6b4a32'),
   cookie: ci(0, -16, 16, '#d9a25f') + ci(-6, -20, 3, '#6b4226') + ci(6, -12, 3, '#6b4226') + ci(4, -23, 2.5, '#6b4226') + ci(-5, -9, 2.5, '#6b4226'), cookies: [[-24, 0], [24, 0], [0, -4], [-12, -26], [12, -26], [0, -50]].map(([x, y]) => g(`translate(${x} ${y})`, ci(0, -16, 16, '#d9a25f') + ci(-6, -20, 3, '#6b4226') + ci(6, -12, 3, '#6b4226'))).join(''),
-  glider: g('translate(0 -20)', el('M-46 0L46-8L-10 12Z', '#7cc572') + el('M-46 0L46-8L-14-20Z', '#9bd88f') + li('M-46 0L46-8', 3, '#417d3c')), brokenglider: g('translate(0 -6)', el('M-40 0L0-22L10 0Z', '#7cc572') + el('M10 0L46-14L30 4Z', '#9bd88f')),
+  glider: g('translate(0 -20)', el('M-46 0L46-8L-10 12Z', '#e8644c') + el('M-46 0L46-8L-14-20Z', '#ffb38a') + li('M-46 0L46-8', 3, '#a33c2a')), brokenglider: g('translate(0 -6)', el('M-40 0L0-22L10 0Z', '#e8644c') + el('M10 0L46-14L30 4Z', '#ffb38a')),
   rock: el('M-34 0Q-42-30-14-38Q16-48 32-22Q42 0 34 0Z', '#a3a3ad') + el('M-20-28Q-6-36 6-34', 'none', 'stroke="#c9c9d2" stroke-width="5" stroke-linecap="round"'), gem: el('M-24-34L-12-50H12L24-34L0 0Z', '#6fd0e8') + el('M-12-50L0-34L12-50M-24-34H24L0 0Z', '#a6e6f5', 'opacity=".7"') + li('M-24-34H24', 2.5, '#fff'),
+  ice: re(-34, -62, 68, 62, 10, '#a9dcf5', 'opacity=".9"') + re(-34, -62, 68, 20, 10, '#d6f1fd') + li('M-20-34l14-14M-14-18l26-26', 5, '#fff'),
   house: house('#f6e0b8', '#d9604c'), house2: house('#cfe6f5', '#5b7fb5'), mudhouse: g('rotate(-14)', house('#d8bc93', '#a4693a')), puddle: ov(0, -4, 62, 13, '#7cc4ee') + ov(-14, -7, 26, 5, '#b7e2f8'), mud: ov(0, -5, 74, 16, '#9a7048') + ov(-16, -9, 28, 6, '#b48a5f'),
   spade: li('M0-6V-66', 6, '#a4693a') + li('M-10-68h20', 6, '#a4693a') + el('M-13-26h26v14q-13 16-26 0z', '#9fb1c2'), stand: re(-62, -50, 124, 50, 6, '#d08a4e') + re(-62, -110, 6, 62, 2, '#8a5a35') + re(56, -110, 6, 62, 2, '#8a5a35') + el('M-72-108h144l-10 22h-124z', '#fff') + [-60, -20, 20].map(x => el(`M${x}-108h20l-1 22h-19z`, '#e8644c')).join('') + g('translate(-26 -50) scale(.8)', re(-12, -30, 24, 30, 5, '#f8d95c')) + g('translate(8 -50) scale(.8)', re(-12, -30, 24, 30, 5, '#f8d95c')) + g('translate(38 -50) scale(.8)', re(-12, -30, 24, 30, 5, '#f8d95c')),
   bottle: re(-16, -44, 32, 44, 9, '#8fd3b6') + re(-9, -60, 18, 18, 4, '#d9604c') + re(-10, -32, 20, 18, 3, '#fff'), bottle2: re(-16, -44, 32, 44, 9, '#c79be0') + re(-9, -60, 18, 18, 4, '#5b7fb5') + re(-10, -32, 20, 18, 3, '#fff'), cloudlet: ov(0, -30, 30, 14, '#c7cfda') + ci(-10, -40, 14, '#d8dfe8') + ci(12, -38, 12, '#d8dfe8'), umbrella: el('M-52-70Q0-134 52-70Q34-80 17-70Q0-82-17-70Q-34-80-52-70Z', '#e8644c') + li('M0-74V-10q0 10-10 8', 5, '#7a4f38'),
@@ -84,6 +85,10 @@ const places = {
   snow: sky('f', '#b9d7ee', '#f1f8fd') + hill('#e4eff7', '#fbfdff') + Array.from({ length: 22 }, (_, i) => `<g class="flake" style="animation-delay:${-(i * .53)}s;animation-duration:${5 + i % 4}s">${ci((i * 137) % 800, 0, 3 + i % 3, '#fff')}</g>`).join('')
 };
 
+let uid = 0;
+const place = n => { uid++; return places[n].replace(/id="k(\w)"/g, `id="k$1${uid}"`).replace(/url\(#k(\w)\)/g, `url(#k$1${uid})`); };   // each picture needs its own colour ids
+const size = p => (p.s || 1) * (cast[p.n] ? 1.18 : 1);
+
 /* ---------- sound effects, made on the spot ---------- */
 let AC = null;
 function sfx(kind) {
@@ -108,13 +113,13 @@ const kindOf = n => n.replace(/\d+$/, '') in cast ? 'cast' : 'thing', baseOf = n
 function draw(n, mood) { return cast[n] ? cast[n].art(mood || 'happy') : things[baseOf(n)] || ''; }
 function put(layer, n, x, y, o = {}) {
   const c = cast[n], e = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-  e.setAttribute('class', 'ac' + (c ? ' who' : '')); const a = { e, x, y: y ?? GROUND + (c ? c.y : 0), s: o.s || 1, flip: !!o.flip, mood: o.mood };
+  e.setAttribute('class', 'ac' + (c ? ' who' : '')); const a = { e, x, y: y ?? GROUND + (c ? c.y : 0), s: size({ n, s: o.s }), flip: !!o.flip, mood: o.mood };
   e.innerHTML = `<g class="sc"><g class="an"><g class="${c && c.float ? 'bob' : 'still'}" style="animation-delay:-${(n.length * .7) % 3}s"><g class="art">${draw(n, o.mood)}</g></g></g></g>`;
   layer.appendChild(e); K.on.set(n, a); pose(a, 0); return a;
 }
 function pose(a, sec) { a.e.style.transition = sec ? `transform ${sec}s ${sec < .6 ? 'cubic-bezier(.3,0,.2,1)' : 'ease-in-out'}` : 'none'; a.e.style.transform = `translate(${a.x}px,${a.y}px)`; a.e.firstChild.style.transform = `scale(${a.flip ? -a.s : a.s},${a.s})`; }
 function scene(s) {
-  K.on.clear(); const v = $('#kStage'); v.innerHTML = `<g>${places[s.bg]}</g><g class="layer"></g>`; const L = v.querySelector('.layer');
+  K.on.clear(); const v = $('#kStage'); v.innerHTML = `<g>${place(s.bg)}</g><g class="layer"></g>`; const L = v.querySelector('.layer');
   for (const p of s.put) put(L, p.n, p.x, p.y, p);
 }
 function cue(c) {
@@ -160,7 +165,8 @@ const ICON = { play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4
 function play(id) {
   const E = K.eps.find(x => x.id === id); if (!E) return; K.ep = E; K.paused = false;
   $('#kids').className = 'kplaying'; $('#kPlay').innerHTML = ICON.pause; $('#kEnd').hidden = true; $('#kTitle').textContent = E.title; sfx('theme');
-  VO.muted = false; line(0);
+  try { VO.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='; const p = VO.play(); if (p) p.catch(() => {}); } catch {}   // inside the tap: lets iPhones play the voices that follow
+  VO.muted = K.mute; line(0);
 }
 const seen = () => (K.store ? K.store.get('underline.kids', []) : []);
 function ending() {
@@ -172,7 +178,7 @@ function ending() {
 function stop() { K.run++; clearAll(); K.ep = null; K.i = -1; }
 
 /* ---------- the page ---------- */
-const thumb = E => { const s = E.lines[0].scene, two = s.put; return `<svg viewBox="0 0 800 450" aria-hidden="true">${places[s.bg]}${two.map(p => `<g transform="translate(${p.x} ${p.y ?? GROUND + (cast[p.n] ? cast[p.n].y : 0)}) scale(${(p.flip ? -1 : 1) * (p.s || 1)} ${p.s || 1})">${draw(p.n, p.mood)}</g>`).join('')}</svg>`; };
+const thumb = E => { const s = E.lines[0].scene, two = s.put; return `<svg viewBox="0 0 800 450" aria-hidden="true">${place(s.bg)}${two.map(p => `<g transform="translate(${p.x} ${p.y ?? GROUND + (cast[p.n] ? cast[p.n].y : 0)}) scale(${(p.flip ? -1 : 1) * size(p)} ${size(p)})">${draw(p.n, p.mood)}</g>`).join('')}</svg>`; };
 function shelf() {
   stop(); const done = new Set(seen()), groups = new Map(); for (const e of K.eps) { if (!groups.has(e.lib)) groups.set(e.lib, []); groups.get(e.lib).push(e); }
   $('#kids').className = '';
