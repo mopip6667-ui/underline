@@ -1613,5 +1613,90 @@
     "apply": "Open your next presentation with the conclusion in one sentence, then spend the rest proving it."
    }
   ]
+ },
+ {
+  "id": "lab-girl-2026122419",
+  "title": "Lab Girl",
+  "author": "Hope Jahren",
+  "color": "#14403a",
+  "library": "science",
+  "shelf": "life",
+  "order": 812,
+  "source": "hourly",
+  "createdAt": 1798159974130,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A childhood lab became the blueprint for a life",
+    "meaning": "Jahren grew up in rural Minnesota, spending evenings in the community-college lab where her father taught. The quiet, orderly room became the place she felt most at home, and it set the course for her career as a scientist.",
+    "apply": "Notice which work environment makes you calm and focused. This week, recreate one feature of it—quiet, order, a fixed hour—for your deepest work."
+   },
+   {
+    "type": "quote",
+    "text": "A seed knows how to wait.",
+    "meaning": "Many seeds sit dormant for a year or far longer, waiting for the right mix of warmth, water and light before committing to grow. Jahren treats that patience as a strategy, not a weakness: starting at the wrong moment is fatal.",
+    "apply": "Pick one project you've been forcing. Ask whether the conditions are right yet, and if not, list the two signals you'll wait for before pushing."
+   },
+   {
+    "type": "idea",
+    "text": "Growth starts by anchoring, not by reaching up",
+    "meaning": "A germinating seed's first move is to send down a root, securing water and footing before it risks a shoot. Only once anchored does the plant reach for light.",
+    "apply": "Before chasing a visible win, secure your base: confirm the budget, data or sponsor a new initiative depends on before you announce it."
+   },
+   {
+    "type": "idea",
+    "text": "Science runs on persistence far more than inspiration",
+    "meaning": "Jahren is candid that research is mostly repetition, failed runs, broken equipment and samples that tell you nothing. Discovery is rare; showing up for the grind is what makes it possible.",
+    "apply": "Track your attempts on one hard problem this week, not just results. Ten honest tries beat one perfect plan that never runs."
+   },
+   {
+    "type": "idea",
+    "text": "Find the partner who makes the work possible",
+    "meaning": "Her long collaboration with Bill, an eccentric, fiercely loyal lab partner, runs through the book. Each made the other's career possible across decades of moves and funding fights, proof that great work is rarely solo.",
+    "apply": "Name the colleague whose strengths cover your gaps. Tell them specifically what they make possible for you, and propose one project together."
+   },
+   {
+    "type": "idea",
+    "text": "Funding pressure shapes what science gets done",
+    "meaning": "Jahren describes scraping by on short grants, buying equipment secondhand and building labs from nothing. She argues that chronic underfunding wastes talent and pushes researchers toward safe, small questions.",
+    "apply": "When you review a budget, ask what bold option got cut for being uncertain. Fund one small experiment that a cautious plan would skip."
+   },
+   {
+    "type": "idea",
+    "text": "Trees live by trade-offs we rarely see",
+    "meaning": "Interludes on plant biology show trees constantly rationing water, sugar and growth, shedding leaves or roots to survive drought or damage. A tree's shape is a record of every hard choice it made.",
+    "apply": "Treat your calendar like a tree's sugar budget. Drop one commitment this week to protect growth in the area that matters most."
+   },
+   {
+    "type": "idea",
+    "text": "Old seeds reward the patient researcher",
+    "meaning": "Jahren's early work studied hackberry pits, whose mineral-rich shells preserve clues about past climates. Ordinary objects, read carefully, can unlock long-lost history.",
+    "apply": "Revisit an overlooked dataset—old filings, past deals, customer notes. Spend one hour asking what it says about conditions back then."
+   },
+   {
+    "type": "idea",
+    "text": "She speaks openly about mental illness in the lab",
+    "meaning": "Jahren describes living with bipolar disorder and the manic and depressive episodes that shaped her work. Her honesty challenges the myth that scientists are detached, untroubled machines.",
+    "apply": "Make it easier for your team to say when they're struggling. Open your next one-on-one by asking how someone is really doing."
+   },
+   {
+    "type": "idea",
+    "text": "Women in science still fight to be taken seriously",
+    "meaning": "She recounts being doubted, overlooked and treated as an outsider in a male-dominated field. The book quietly argues that talent lost to bias is a cost to everyone.",
+    "apply": "Audit who speaks and who gets credit in your next meeting. Deliberately attribute one good idea to the person who first raised it."
+   },
+   {
+    "type": "idea",
+    "text": "Wonder survives decades of hard data",
+    "meaning": "After a career of measurements and spreadsheets, Jahren still writes about plants with awe. Rigor and wonder aren't opposites; deep knowledge tends to deepen amazement.",
+    "apply": "Spend 15 minutes learning the 'why' behind a routine metric you track. Curiosity about the basics often reveals what others miss."
+   },
+   {
+    "type": "idea",
+    "text": "Plant a tree, and make it yours",
+    "meaning": "Jahren closes by asking readers to plant a tree and care for it, noting how many trees are lost each year. It's a small act that links one person to the long life of the planet.",
+    "apply": "Do one long-horizon thing this week whose payoff you may not see—plant a tree, mentor someone, or start a slow, compounding project."
+   }
+  ]
  }
 ]
