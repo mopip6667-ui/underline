@@ -860,5 +860,90 @@
     "apply": "When you lock in a good decision, add a commitment device: a public pledge, a deadline or an automatic rule that stops easy backsliding."
    }
   ]
+ },
+ {
+  "id": "omar-khayyam-2026122510",
+  "title": "Omar Khayyam",
+  "author": "Life and work",
+  "color": "#2e1a4a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 827,
+  "source": "hourly",
+  "createdAt": 1798214001823,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Khayyam was a mathematician first, a poet only by later fame.",
+    "meaning": "Born in Nishapur in 1048, Omar Khayyam was known in his own lifetime as a mathematician, astronomer and philosopher. His reputation as a poet came mostly after his death, and above all from a Victorian translation eight centuries later.",
+    "apply": "List the work you want to be known for in five years. Check whether this week's calendar actually reflects it."
+   },
+   {
+    "type": "idea",
+    "text": "He solved cubic equations by intersecting curves.",
+    "meaning": "In his Treatise on the Demonstration of Problems of Algebra (c. 1070), Khayyam classified cubic equations and solved each type geometrically, as the meeting point of two conic sections. A general algebraic formula came only centuries later in Renaissance Italy.",
+    "apply": "Stuck on a model? Sketch it as a chart: where two lines cross is often the answer you were trying to compute."
+   },
+   {
+    "type": "idea",
+    "text": "First sort the problem into types, then solve each type.",
+    "meaning": "Before solving anything, Khayyam listed every form a cubic could take, since he only worked with positive numbers, and treated each case on its own. The classification itself was a lasting contribution, because it showed the whole field at once.",
+    "apply": "Before tackling a messy backlog, group the items into a few types. Write one approach per type, not per item."
+   },
+   {
+    "type": "idea",
+    "text": "He admitted what he could not solve and said so.",
+    "meaning": "Khayyam wrote that he could not find a purely algebraic solution to the cubic and hoped later mathematicians would. That candour pointed exactly to the problem that was finally cracked in sixteenth-century Italy.",
+    "apply": "In your next report, add a short 'open questions' section naming what your analysis cannot yet answer."
+   },
+   {
+    "type": "idea",
+    "text": "He questioned Euclid's most troublesome assumption, the parallel postulate.",
+    "meaning": "In a commentary on Euclid, Khayyam tried to prove the parallel postulate from simpler principles, using a four-sided figure later studied by Saccheri. He failed, but his work circled ideas that led, much later, to non-Euclidean geometry.",
+    "apply": "Pick one assumption your team treats as obvious. Spend 20 minutes asking what would follow if it were false."
+   },
+   {
+    "type": "idea",
+    "text": "Under Sultan Malik-Shah he helped build a far more exact calendar.",
+    "meaning": "In the 1070s Khayyam led astronomers at Isfahan who measured the solar year and reformed the Persian calendar. The resulting Jalali calendar, adopted in 1079, tracked the seasons with remarkable accuracy and underlies Iran's calendar today.",
+    "apply": "Find one recurring figure you rely on, like a growth rate or cycle time. Re-measure it from raw data instead of trusting the old number."
+   },
+   {
+    "type": "idea",
+    "text": "Patronage gave him time; its loss took it away.",
+    "meaning": "Khayyam's best scientific years came under the vizier Nizam al-Mulk and Malik-Shah. After both died in 1092, support for the observatory faded and the work slowed. His career shows how much deep work depends on protected time and backing.",
+    "apply": "Name the sponsor who protects your most important project. Send them a short progress update this week."
+   },
+   {
+    "type": "idea",
+    "text": "The famous 'three schoolfellows' story is a legend.",
+    "meaning": "A popular tale says Khayyam, Nizam al-Mulk and the assassin leader Hasan-i Sabbah were schoolmates who swore a pact. Historians reject it because their ages do not fit; it appears in much later sources and is best read as myth.",
+    "apply": "When a story about a company's founding sounds too neat, check the dates against filings before repeating it."
+   },
+   {
+    "type": "idea",
+    "text": "Which quatrains Khayyam truly wrote is still uncertain.",
+    "meaning": "Hundreds of Persian quatrains (rubaiyat) are attributed to Khayyam, but the earliest manuscripts come long after his death and many verses are likely by others. Scholars treat only a small core as probably his.",
+    "apply": "Before quoting a statistic in a deck, trace it to its original source, not the article that repeated it."
+   },
+   {
+    "type": "idea",
+    "text": "FitzGerald's 1859 Rubaiyat made Khayyam famous in English.",
+    "meaning": "Edward FitzGerald's Rubaiyat of Omar Khayyam was a free, poetic rendering that rearranged and blended verses rather than translating them line by line. It sold slowly at first, then became one of the most loved poems in English.",
+    "apply": "Adapting someone else's work? Say clearly what you changed, the way a good translator credits the source."
+   },
+   {
+    "type": "quote",
+    "text": "The Moving Finger writes; and, having writ, Moves on",
+    "meaning": "FitzGerald's best-known lines say that what is done cannot be undone: neither piety nor cleverness nor tears can erase it. The wording is FitzGerald's and the idea is loosely drawn from the Persian, not a direct quote from Khayyam.",
+    "apply": "Stop reworking a decision that is already made. Write down the lesson in one line and put your effort into the next move."
+   },
+   {
+    "type": "idea",
+    "text": "His poetry and his science share one theme: honest doubt.",
+    "meaning": "Whether measuring the year or questioning Euclid, Khayyam pressed on what could be known for certain. The verses linked to his name carry the same mood, sceptical of easy answers and urging people to value the present.",
+    "apply": "Pick one belief behind a current investment or plan. Write the strongest case against it before you add to the position."
+   }
+  ]
  }
 ]
