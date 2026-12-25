@@ -1868,5 +1868,90 @@
     "apply": "Check what you pay in fees across your own investments and compare your active holdings against a simple index."
    }
   ]
+ },
+ {
+  "id": "on-grand-strategy-2026122422",
+  "author": "John Lewis Gaddis",
+  "cards": [
+   {
+    "apply": "Before your next big decision, write the goal and the resources on one page. If they don't match, change one before you start.",
+    "meaning": "Gaddis opens by arguing that the sense of proportion behind good strategy is like oxygen: the thinner it gets, the more you need it. It comes from studying history and practice, not from formulas or credentials.",
+    "text": "Common sense is the scarcest strategic resource.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name your one big goal for the quarter, then list three ground-level facts this week that could force a change in route.",
+    "meaning": "Borrowing Isaiah Berlin's split between hedgehogs (one big idea) and foxes (many small ones), Gaddis argues strong strategists combine both: a fixed sense of where they're going with alert attention to obstacles on the way.",
+    "text": "Be a hedgehog for direction and a fox for terrain.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one project: list its ambitions next to its budget, staff and deadline. Cut or fund until they line up.",
+    "meaning": "This is Gaddis's definition of grand strategy. Ambitions can always grow, but money, time and people can't, so the strategist's job is to keep the two in proportion, at the scale of empires or of one career.",
+    "text": "the alignment of potentially unlimited aspirations with necessarily limited capabilities",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask the most cautious person on your team to list what could sink your plan. Take one warning seriously enough to act on it.",
+    "meaning": "Herodotus tells how Xerxes overruled his uncle Artabanus's cautions about land, sea and supply before invading Greece in 480 BC. Gaddis uses the pair to show how fixation on ends blinds a leader to limits, and Persia lost at Salamis.",
+    "text": "Xerxes had the army; Artabanus had the warnings.",
+    "type": "idea"
+   },
+   {
+    "apply": "On a stuck decision, write the strongest case for each side, then pick a small step that works under both.",
+    "meaning": "Gaddis leans on F. Scott Fitzgerald's remark that a first-rate intelligence can hold two opposed ideas at the same time and still function. Strategy means living with tensions like ambition and caution rather than forcing an early answer.",
+    "text": "Hold opposed ideas at once and still be able to act.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your current plan, write down what happens if your key assumption fails, and set aside a reserve of time or cash for it.",
+    "meaning": "Pericles planned to keep Athenians behind the Long Walls and fight Sparta with the navy. Then plague swept the crowded city in 430 BC and killed him too. Gaddis's lesson: even good strategies need room for what no one predicted.",
+    "text": "Pericles' walls: a sound plan undone by the unforeseen.",
+    "type": "idea"
+   },
+   {
+    "apply": "Where you're outgunned, find the ally whose strength covers your weakness, and let them lead that piece.",
+    "meaning": "Young, sickly and no general, Octavian couldn't match Antony's reputation, so he built alliances, let Agrippa fight his battles and waited. Gaddis presents him as a master of proportion who avoided Caesar's overreach.",
+    "text": "Octavian turned weakness into patience and won an empire.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before using a hard tactic at work, write down which goal it serves and which principle it bends. Decide if that trade is worth it.",
+    "meaning": "Augustine asked when a war could be just; Machiavelli asked what rulers must actually do to keep a state alive. Gaddis reads both as tackling the same problem: reconciling what we want, and what we believe, with what the world permits.",
+    "text": "Augustine and Machiavelli asked how means fit ends.",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, delegate one decision you would normally control, and keep one option open instead of locking it in early.",
+    "meaning": "Philip II micromanaged a vast empire and believed God's will matched his own. Elizabeth I hedged, improvised and avoided irreversible commitments. The Armada's failure in 1588 is Gaddis's showcase for her approach.",
+    "text": "Elizabeth kept options open; Philip tried to control all.",
+    "type": "idea"
+   },
+   {
+    "apply": "Study one past deal or project that went wrong. Write the lesson as a principle, not a rule, for next time.",
+    "meaning": "Clausewitz, who served with the Russians in 1812, and Tolstoy, who later wrote War and Peace about that year, both saw how chance and friction wreck plans. Gaddis sides with Clausewitz: study theory to sharpen judgment, not to follow rules.",
+    "text": "Theory trains judgment; it can't replace it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write the one principle you won't trade on a current negotiation, then list three things you will concede to get there.",
+    "meaning": "Lincoln never let go of preserving the Union, and later ending slavery, but he compromised on tactics and timed emancipation for when it could hold. Gaddis credits him with a compass for direction and flexibility for the swamps.",
+    "text": "Lincoln held a fixed compass and bent the route.",
+    "type": "idea"
+   },
+   {
+    "apply": "On a change you need others to accept, plan the small steps that bring people along before you ask for the big one.",
+    "meaning": "Gaddis ends with FDR, who nudged a reluctant American public toward intervention and held together an alliance with Churchill and Stalin despite deep differences. Patience and proportion let a democracy win a global war.",
+    "text": "Roosevelt moved slowly to win the largest war.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2a14",
+  "createdAt": 1798170789233,
+  "library": "history",
+  "order": 815,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "On Grand Strategy"
  }
 ]
