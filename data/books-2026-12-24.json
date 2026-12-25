@@ -1698,5 +1698,90 @@
     "apply": "Do one long-horizon thing this week whose payoff you may not see—plant a tree, mentor someone, or start a slow, compounding project."
    }
   ]
+ },
+ {
+  "id": "concrete-planet-2026122420",
+  "title": "Concrete Planet",
+  "author": "Robert Courland",
+  "color": "#3a3530",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 813,
+  "source": "hourly",
+  "createdAt": 1798163904510,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Concrete is humanity's oldest high-tech material, hiding in plain sight.",
+    "meaning": "Robert Courland traces concrete from the earliest lime plasters to modern skyscrapers. It is the most used building material on Earth, yet almost nobody thinks about how it is made or why it fails.",
+    "apply": "List the inputs your portfolio companies treat as boring commodities. Ask which one could quietly become a cost or supply risk."
+   },
+   {
+    "type": "idea",
+    "text": "Lime was the first building chemistry, long before Rome.",
+    "meaning": "Burning limestone makes quicklime, which hardens back into stone as it absorbs carbon dioxide. Courland shows Neolithic and ancient Near Eastern builders using lime plasters thousands of years before Roman engineers scaled the idea up.",
+    "apply": "Before judging a new technology, trace its earliest form. Knowing what problem it first solved clarifies what it is really good at."
+   },
+   {
+    "type": "idea",
+    "text": "Rome's secret ingredient was volcanic ash called pozzolana.",
+    "meaning": "Mixing lime with volcanic ash from around Pozzuoli produced a mortar that set hard, even underwater. That let Roman builders cast harbours, aqueducts and vaults with a durable material that cheaper labour could place.",
+    "apply": "Look for a cheap local input that gives a company a lasting edge, like pozzolana gave Rome. Note it as a moat in your next memo."
+   },
+   {
+    "type": "idea",
+    "text": "The Pantheon's dome still stands, unreinforced, after nearly 1,900 years.",
+    "meaning": "The Pantheon's dome, built under Hadrian, remains the largest unreinforced concrete dome in the world. Builders used lighter aggregate toward the top to cut weight, a careful piece of engineering that has outlasted the empire.",
+    "apply": "When you assess an asset's useful life, ask what design choices make it last. Durability built in early is cheaper than repair later."
+   },
+   {
+    "type": "idea",
+    "text": "After Rome fell, the know-how of good concrete faded for centuries.",
+    "meaning": "Medieval Europe kept using lime mortar, but large-scale Roman-style concrete construction largely disappeared. Courland uses this to show that technical knowledge can be lost when the institutions that train and pay for it collapse.",
+    "apply": "Write down one process at work that only one person truly understands. This week, get it documented or taught to a second person."
+   },
+   {
+    "type": "idea",
+    "text": "Smeaton's lighthouse revived the science of hydraulic lime.",
+    "meaning": "Rebuilding the Eddystone Lighthouse in the 1750s, John Smeaton tested limes and found that those made from limestone containing clay set underwater. His careful experiments helped restart the path toward modern cement.",
+    "apply": "Run a small test before a big commitment. Smeaton tested his materials first; do the same with one assumption in your current model."
+   },
+   {
+    "type": "idea",
+    "text": "Portland cement turned an ancient craft into an industry.",
+    "meaning": "Joseph Aspdin patented Portland cement in England in 1824, and later makers refined it with hotter kilns. A standard, factory-made binder let concrete be produced at scale, which is what made it the material of the industrial age.",
+    "apply": "Ask whether a company sells a craft or a standard product. Standardised products scale; note which one your target is."
+   },
+   {
+    "type": "idea",
+    "text": "Steel bars inside concrete changed what buildings could do.",
+    "meaning": "Concrete resists squeezing but cracks under tension, so builders such as Joseph Monier and François Hennebique embedded iron and steel to carry the pull. Reinforced concrete made long spans, tall frames and cheap bridges possible.",
+    "apply": "Pair a strength with a partner that covers its weakness. On your team, match someone strong in detail with someone strong in judgment."
+   },
+   {
+    "type": "idea",
+    "text": "Edison bet big on concrete houses, and lost.",
+    "meaning": "Thomas Edison ran a large cement business and promoted houses cast in a single pour from reusable moulds. The idea proved costly and unpopular, a reminder that a clever process does not guarantee buyers want the product.",
+    "apply": "Before backing an innovation, find evidence that customers want it, not just that it can be made. Ask management for that proof."
+   },
+   {
+    "type": "idea",
+    "text": "Reinforced concrete carries a hidden expiry date.",
+    "meaning": "Courland's central warning: as concrete slowly carbonates and lets in water and salt, the steel inside rusts and expands, cracking the structure from within. Many modern reinforced buildings and bridges may last only a century or less.",
+    "apply": "In real estate or infrastructure work, ask the age and condition of the concrete. Model future repair capex instead of assuming it lasts forever."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap concrete has a large carbon cost.",
+    "meaning": "Making cement means heating limestone, which releases carbon dioxide both from the fuel and from the rock itself. Because the world uses so much of it, cement is one of the largest industrial sources of greenhouse gases.",
+    "apply": "If you cover materials or construction, track how each company plans to cut cement emissions. Rising carbon costs could reshape margins."
+   },
+   {
+    "type": "idea",
+    "text": "Build to last: durability is the real economy.",
+    "meaning": "Courland argues we should learn from Roman longevity and design structures that endure, rather than ones that need replacing every few decades. Buildings that last spread their material and carbon cost over far more years.",
+    "apply": "When comparing two options, price their full life cost, not just the upfront cost. Use it on your next big purchase or capex decision."
+   }
+  ]
  }
 ]
