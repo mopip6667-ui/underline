@@ -1285,5 +1285,90 @@
     "apply": "Don't assume your team will inherit your standards. Show one junior colleague, in person, why the work matters to you."
    }
   ]
+ },
+ {
+  "id": "subliminal-2026122515",
+  "title": "Subliminal",
+  "author": "Leonard Mlodinow",
+  "color": "#4a1e3a",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 832,
+  "source": "hourly",
+  "createdAt": 1798231982299,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Most of your mind works below awareness",
+    "meaning": "Mlodinow describes a two-tier brain: a conscious mind we notice, and an unconscious one that handles most perception, judgement and behaviour. Unlike Freud's speculative version, this 'new unconscious' is studied with experiments and brain scans.",
+    "apply": "Before one big decision this week, write your gut call first, then your reasons. Notice which came first and whether the reasons just justify it."
+   },
+   {
+    "type": "idea",
+    "text": "You can see without knowing that you see",
+    "meaning": "He describes patient TN, left blind by strokes that damaged his visual cortex, who still walked down a cluttered hallway without hitting anything. Vision has unconscious pathways that keep working even when conscious sight is gone.",
+    "apply": "Respect pattern recognition you can't explain, like a sense that a deal feels off. Treat it as a prompt to investigate, not a verdict."
+   },
+   {
+    "type": "idea",
+    "text": "Perception is a construction, not a recording",
+    "meaning": "The brain fills gaps with best guesses: we don't notice our visual blind spot, and people 'hear' a sound that was edited out of a spoken sentence. What feels like raw reality is an edited model the brain builds for us.",
+    "apply": "When reading a report or model, list one assumption your mind may be filling in, then check it against the source data."
+   },
+   {
+    "type": "idea",
+    "text": "Memory rebuilds events each time you recall them",
+    "meaning": "Memories are reconstructed, so vivid and confident ones can still be wrong. Mlodinow recounts Jennifer Thompson's certain identification of Ronald Cotton as her attacker; DNA evidence later cleared him after years in prison.",
+    "apply": "Write notes on key meetings and calls the same day. When you disagree about what was said, go to the notes, not to confidence."
+   },
+   {
+    "type": "idea",
+    "text": "A higher price makes the same wine taste better",
+    "meaning": "In one study people rated an identical wine as more pleasant when told it cost more, and brain scans showed more activity in a region tied to pleasure. Expectations shape the experience itself, not just what we say about it.",
+    "apply": "When pricing or presenting a product, remember perceived value is part of the product. When investing, ask if a brand's prestige is clouding your view."
+   },
+   {
+    "type": "idea",
+    "text": "We judge competence from a face in seconds",
+    "meaning": "In research by Alexander Todorov, people's quick ratings of candidates' competence, based only on their faces, predicted election winners roughly 70% of the time. Snap impressions form fast and quietly steer serious choices.",
+    "apply": "In interviews, delay your overall rating until you've scored specific skills. Note your first impression so you can see if it biased you."
+   },
+   {
+    "type": "idea",
+    "text": "Voices and touch sway us without our noticing",
+    "meaning": "Lower, steadier voices tend to be heard as more authoritative, and in one study diners left bigger tips when a server briefly touched them. These cues work below awareness, which is why we rarely credit them.",
+    "apply": "Before your next pitch, record yourself and slow your pace. Then judge the other side's arguments on content, not delivery."
+   },
+   {
+    "type": "idea",
+    "text": "The mind sorts people into groups automatically",
+    "meaning": "We categorise others instantly, and even arbitrary, meaningless groups breed favouritism toward 'us', as minimal-group experiments show. Categories save mental effort but seed stereotypes we may not consciously hold.",
+    "apply": "Use a structured scorecard for hiring or promotions so quick categories, like school or background, don't decide for you."
+   },
+   {
+    "type": "idea",
+    "text": "Emotions are partly guesses about your body",
+    "meaning": "The brain interprets bodily arousal using context. In the shaky-bridge study, men who met a woman on a swaying bridge were more likely to call her later, seemingly reading fear as attraction. Feelings can be misread.",
+    "apply": "When you feel irritated in a meeting, ask whether it's the topic or simply fatigue, hunger or stress before you respond."
+   },
+   {
+    "type": "idea",
+    "text": "We confidently explain choices we don't understand",
+    "meaning": "In a classic study, shoppers preferred whichever stocking was placed furthest right, then cited quality to explain a choice among identical items. Introspection often produces a plausible story after the fact.",
+    "apply": "In post-mortems, ask what data would show why a decision was made, rather than relying only on people's own explanations."
+   },
+   {
+    "type": "idea",
+    "text": "Reason often works like a lawyer, not a scientist",
+    "meaning": "Mlodinow argues we search for and weigh evidence to reach conclusions we already want, while feeling objective. That motivated reasoning helps explain why most people rate themselves above average.",
+    "apply": "For your strongest current conviction, such as a stock or a strategy, write the best case against it and what would change your mind."
+   },
+   {
+    "type": "idea",
+    "text": "Know your unconscious; don't try to defeat it",
+    "meaning": "Mlodinow notes that some unconscious biases, like mild positive illusions about ourselves, can aid resilience and motivation. The goal is not to remove the unconscious but to know when it misleads and slow down when stakes are high.",
+    "apply": "Pick one high-stakes decision this week and add a deliberate check: a checklist, a second opinion, or a 24-hour pause."
+   }
+  ]
  }
 ]
