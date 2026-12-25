@@ -3,7 +3,7 @@
 Everything here fits Supabase's free plan. Accounts stay hidden in the app until step 5.
 
 1. **Create the project.** supabase.com → New project → name `eerah`, Free plan. Save the database password somewhere safe; the app never needs it.
-2. **Create the table.** SQL Editor → New query → paste all of `setup.sql` → Run.
+2. **Create the table.** SQL Editor → New query → paste all of `setup.sql` → Run. Run it again whenever that file changes; your users' data is kept.
 3. **Set the addresses.** Authentication → URL Configuration:
    - Site URL: `https://mopip6667-ui.github.io/underline/`
    - Redirect URLs: add that same address, and `io.github.mopip6667ui.eera://auth`
@@ -24,6 +24,16 @@ Authentication → Users lists name, email, ID, sign-up date and last login. For
 select u.raw_user_meta_data->>'full_name' as name, u.email, u.id, u.created_at as joined, u.last_sign_in_at as last_login,
        coalesce(jsonb_array_length(d.saved), 0) as saved_cards
 from auth.users u left join public.user_data d on d.user_id = u.id order by u.created_at desc;
+```
+
+## Book requests
+
+People search about 62,000 free books in the app (Project Gutenberg's catalogue). When they ask for one, the **Requested books** job on GitHub (runs about every 20 minutes, only from the `main` branch) downloads it, turns it into reader format and adds it to `data/texts/`. It needs no secret key. Limit: 5 requests per person per day.
+
+Books that aren't free are only recorded. To see what people want most:
+
+```sql
+select title, count(*) as people, max(created_at) as latest from public.book_requests where gutenberg_id is null group by title order by people desc, latest desc;
 ```
 
 ## Google and Apple buttons (optional, later)

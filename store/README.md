@@ -78,7 +78,7 @@ Ideas are summarised in our own words. Quotes are short and attributed.
 
 **Keywords, Apple** (100 max): book summaries,ideas,quotes,stoicism,investing,philosophy,history,reading,classics,self improvement
 **Category:** Books (primary), Education (secondary). Google: Books & Reference.
-**Age rating, Apple:** 4+ (answer "None" to every content question)
+**Age rating, Apple:** 4+ (answer "None" to every content question). Before accounts go live, redo these questions: people can then request any of about 62,000 classic books, and some have mature themes or violence, so expect a higher rating.
 **Price:** Free
 **Support URL:** https://mopip6667-ui.github.io/underline/support.html
 **Privacy policy URL:** https://mopip6667-ui.github.io/underline/privacy.html
@@ -90,7 +90,7 @@ No login is required. An optional account (⋯ menu → Sign up) syncs saved car
 
 ## App privacy answers
 
-- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.** With accounts on, also declare **Contact Info → Name, Email Address**, **Identifiers → User ID** and **User Content → Other User Content** (saved cards, reading place): used for **App Functionality**, **linked** to the user, **not used for tracking**.
+- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.** With accounts on, also declare **Contact Info → Name, Email Address**, **Identifiers → User ID** and **User Content → Other User Content** (saved cards, reading place, interests, book requests): used for **App Functionality**, **linked** to the user, **not used for tracking**.
 - **Google Data safety:** App activity → App interactions, collected (not shared), processed ephemerally for analytics, not linked to the user. With accounts on, also declare Name, Email address, User IDs and Other user-generated content: collected, optional, for app functionality and account management. Data is encrypted in transit. Users can delete their account in the app; for the web deletion link, use the privacy policy URL.
 
 ## Releasing updates
