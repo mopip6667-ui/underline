@@ -514,5 +514,90 @@
    }
   ],
   "id": "never-at-rest-2026122505"
+ },
+ {
+  "id": "pax-2026122506",
+  "title": "Pax",
+  "author": "Tom Holland",
+  "color": "#4a2f12",
+  "library": "history",
+  "shelf": "rome",
+  "order": 823,
+  "source": "hourly",
+  "createdAt": 1798199618245,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A dead emperor's line can unravel an empire overnight",
+    "meaning": "Nero's suicide in AD 68 ended the dynasty Augustus founded, and no rule said who came next. Holland opens with that vacuum to show how much Roman peace depended on a single, fragile household.",
+    "apply": "List the one person or system your team can't run without. Write a one-page succession or backup plan for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "69 AD: four emperors in one year",
+    "meaning": "Galba, Otho, Vitellius and Vespasian each claimed the throne within a year. Tacitus said it revealed the secret of empire: an emperor could be made away from Rome, by the legions.",
+    "apply": "Ask where real power sits in your organisation, not where the org chart puts it. Spend time this week with whoever actually controls the resources."
+   },
+   {
+    "type": "idea",
+    "text": "The winner was the outsider who controlled the money",
+    "meaning": "Vespasian came from a modest Italian family, not the old nobility. He won because he held the eastern legions and Egypt's grain, then ruled as a blunt, careful manager who rebuilt the treasury.",
+    "apply": "Before your next big decision, map who controls cash and supply. Back the plan that secures those first."
+   },
+   {
+    "type": "idea",
+    "text": "Frugal, unglamorous fixes can save a broken balance sheet",
+    "meaning": "Suetonius says Vespasian even taxed public urinals and joked that money does not smell. The story stuck because it captured a ruler who chased every source of revenue after Nero's spending.",
+    "apply": "Pull last quarter's costs and revenues line by line. Find one small leak or overlooked fee and fix it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Rome's famous monuments were paid for with conquest",
+    "meaning": "Titus destroyed Jerusalem and its Temple in AD 70, and the spoils helped fund the Flavian Amphitheatre, the Colosseum. Holland stresses that Roman splendour and Roman violence were the same story.",
+    "apply": "When you study a company's shiny results, trace where the cash really came from. Check one source of profits you've taken for granted."
+   },
+   {
+    "type": "idea",
+    "text": "Peace, to the conquered, could look like a desert",
+    "meaning": "Tacitus put a famous line in the mouth of a British chieftain: the Romans make a desert and call it peace. Holland's title, Pax, plays on that tension between order and the force behind it.",
+    "apply": "Ask one customer or junior colleague how a recent 'success' looked from their side. Note what you'd missed."
+   },
+   {
+    "type": "idea",
+    "text": "Disaster tests a new ruler early",
+    "meaning": "Vesuvius buried Pompeii and Herculaneum in AD 79, soon after Titus took power, and fire and plague hit Rome too. His generous relief made him beloved despite a reign of barely two years.",
+    "apply": "Pick one plausible crisis for your team and agree now who does what. A response planned in calm is faster under stress."
+   },
+   {
+    "type": "idea",
+    "text": "Competence without trust ends in a knife",
+    "meaning": "Domitian ran the provinces and coinage efficiently but grew suspicious and harsh toward the Senate and his own court. He was murdered in 96 and the Senate condemned his memory.",
+    "apply": "Good results won't protect you if people fear you. This week, ask one colleague for candid feedback and thank them for it."
+   },
+   {
+    "type": "idea",
+    "text": "Choosing heirs by merit bought a century of stability",
+    "meaning": "The elderly Nerva adopted Trajan, a respected general, setting a pattern of emperors picking capable heirs rather than relying on blood. The era that followed became a byword for Rome's golden age.",
+    "apply": "When you hire or promote, write down the skills the role needs before you look at names. Judge candidates against that list."
+   },
+   {
+    "type": "idea",
+    "text": "Trajan pushed the empire to its widest reach",
+    "meaning": "Trajan conquered Dacia, whose gold paid for grand building in Rome, and then marched into Mesopotamia. By his death in 117 Roman power stretched further than ever before or after.",
+    "apply": "Expansion feels like strength. Before adding a new product or market, write down what it will cost to hold, not just to win."
+   },
+   {
+    "type": "idea",
+    "text": "Knowing when to stop is a strategy too",
+    "meaning": "On succeeding Trajan in 117, Hadrian quickly gave up the new eastern provinces beyond the Euphrates. He chose consolidation over conquest, trading glory for an empire he could actually defend.",
+    "apply": "Name one project you'd drop if starting fresh today. Cut or pause it, and move the people to what matters most."
+   },
+   {
+    "type": "idea",
+    "text": "The golden age still ran on force at the edges",
+    "meaning": "Holland's larger point is that the Pax Romana was real for millions, with trade, cities and law flourishing. But it rested on legions, frontier wars and a constant readiness to crush revolt.",
+    "apply": "When you call a period 'stable', ask what keeps it that way. Write down the hidden cost and who pays it."
+   }
+  ]
  }
 ]
