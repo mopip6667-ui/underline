@@ -52,7 +52,7 @@ The test APK (`eera-android-test-apk` in each Android build run) installs direct
 **Short description, Google** (80 max): She reads so you don't have to. Swipe the best ideas from great books.
 
 **Promotional text, Apple** (170 max):
-New books every week across finance, science, history and philosophy. Save the ideas that hit, and read the classics in full.
+New books every week across finance, science, history and philosophy. Save the ideas that hit, and read classics in full.
 
 **Description:**
 Eerah turns great books into ideas you can actually use. Each card is one key idea or short line from a book, what it means, and one thing to try this week. Swipe up for the next.
@@ -63,7 +63,7 @@ Browse a library organised like a bookstore for curious minds:
 • History & Warriors: Julius Caesar, Khalid ibn al-Walid, Salahuddin, great commanders and warrior codes
 • Philosophy & Wisdom, Psychology & Decisions, Business & Strategy, Habits & Performance
 
-Read the classics in full. 19 complete public-domain books, including Meditations, The Art of War, Walden, The Prince, the Tao Te Ching, Plato's Republic and Darwin's Origin of Species. Chapters, adjustable text, a light or dark page, and your place saved.
+Read the classics in full. Pick 2 complete books a month free, or read them all with Eerah Pro. Complete public-domain books, including Meditations, The Art of War, Walden, The Prince, the Tao Te Ching, Plato's Republic and Darwin's Origin of Species. Chapters, adjustable text, a light or dark page, and your place saved.
 
 For newer books, every book page shows where to borrow it free with a library card.
 
@@ -90,7 +90,7 @@ No login is required. An optional account (⋯ menu → Sign up) syncs saved car
 
 ## App privacy answers
 
-- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.** With accounts on, also declare **Contact Info → Name, Email Address**, **Identifiers → User ID** and **User Content → Other User Content** (saved cards, reading place, interests, book requests): used for **App Functionality**, **linked** to the user, **not used for tracking**.
+- **Apple App Privacy:** Data types → **Usage Data → Product Interaction**. Used for **Analytics** only. **Not linked** to the user's identity. **Not used for tracking.** With accounts on, also declare **Contact Info → Name, Email Address**, **Identifiers → User ID** and **User Content → Other User Content** (saved cards, reading place, interests, book requests, full books opened): used for **App Functionality**, **linked** to the user, **not used for tracking**.
 - **Google Data safety:** App activity → App interactions, collected (not shared), processed ephemerally for analytics, not linked to the user. With accounts on, also declare Name, Email address, User IDs and Other user-generated content: collected, optional, for app functionality and account management. Data is encrypted in transit. Users can delete their account in the app; for the web deletion link, use the privacy policy URL.
 
 ## Releasing updates

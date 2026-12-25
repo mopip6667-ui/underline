@@ -203,7 +203,7 @@ function social() {
 const screens = {
   signup: () => `${head('Create your account', 'Free. Keeps your saved cards and reading place on every device you use.')}${social()}
     <form>${field('Name', 'name', 'text', 'name', 'required maxlength="80"')}${emailField()}${newPass('Password')}${err}${go('Create account')}</form>
-    <p class="sub fine">We store your name, email, saved cards, reading place, interests and book requests. <a href="${A.REMOTE}privacy.html" target="_blank" rel="noopener">Privacy policy</a></p>
+    <p class="sub fine">We store your name, email, saved cards, reading place, interests, and the full books you ask for or open. <a href="${A.REMOTE}privacy.html" target="_blank" rel="noopener">Privacy policy</a></p>
     <p class="swap">Already have an account? ${link('login', 'Log in')}</p>`,
   login: () => `${head('Log in', 'Your saved cards will be waiting.')}${social()}
     <form>${emailField()}${field('Password', 'password', 'password', 'current-password', 'required')}${err}${go('Log in')}</form>
@@ -240,7 +240,7 @@ $('#acctPanel').addEventListener('click', e => {
 });
 
 window.EerahAccount = {
-  start, open, session: () => ({ sb, user }),
+  start, open, session: () => ({ sb, user, enabled: enabled() }),
   changed(what) {   // app.js calls this after a card is saved or removed, or a reading place moves
     if (user) { syncSoon(what === 'read' ? 8000 : 1500); return; }
     if (what === 'saved' && sb && !A.store.get('underline.acctAsked', false)) {   // ask once, after the first saved card

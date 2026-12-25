@@ -224,8 +224,8 @@ function renderLib() {
   const close = '<button type="button" class="x" data-close aria-label="Close">✕</button>';
   if (nav[0] === '__read') {
     const all = Object.entries(allTexts()).sort((a, b) => a[1].title.localeCompare(b[1].title));
-    P.innerHTML = `<button class="back" data-back>‹ Library</button><div class="hd"><div><h3>Full books</h3><p class="sub">Public-domain classics, complete and free. Your place is saved.</p></div>${close}</div>
-    ${continueHTML()}<ul class="rows">${all.map(([f, m]) => { const pr = progressOf(f); return `<li><button class="open" data-read="${esc(f)}"><span><b>${esc(m.title)}</b><small>${esc(m.author || '')}${pr ? ` · ${pr.pct}% read` : ''}</small></span><span class="chev">›</span></button></li>`; }).join('')}</ul>`;
+    P.innerHTML = `<button class="back" data-back>‹ Library</button><div class="hd"><div><h3>Full books</h3><p class="sub">Complete public-domain classics. Your place is saved.${pro() && pro().gated() ? `<br>${esc(pro().planLine())}` : ''}</p></div>${close}</div>
+    ${continueHTML()}<ul class="rows">${all.map(([f, m]) => { const pr = progressOf(f); return `<li><button class="open" data-read="${esc(f)}"><span><b>${esc(m.title)}${proTag(f)}</b><small>${esc(m.author || '')}${pr ? ` · ${pr.pct}% read` : ''}</small></span><span class="chev">›</span></button></li>`; }).join('')}</ul>`;
     return;
   }
   const l = nav[0] && L.find(x => x.id === nav[0]), s = l && nav[1] && l.shelves.find(x => x.id === nav[1]);
@@ -233,7 +233,7 @@ function renderLib() {
     const nt = Object.keys(allTexts()).length, liked = x => interests.ids.some(k => k.startsWith(x.id + '/')) ? 1 : 0;
     P.innerHTML = `<div class="hd"><div><h3>Library</h3><p class="sub">${L.length} libraries · ${books.length} books · ${countCards(books)} cards</p></div>${close}</div>
     ${continueHTML()}${forYouHTML()}
-    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} free classics to read</span></button>` : ''}${L.slice().sort((a, b) => liked(b) - liked(a)).map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>${window.EerahAccount && window.EerahAccount.session().sb ? '<button class="btn wide ghost" data-reqbook>Ask for a book</button>' : ''}`;
+    <div class="tiles">${nt ? `<button class="tile" data-fullbooks style="--c:#3a2a12"><b>Full books</b><span>${nt} complete classics</span></button>` : ''}${L.slice().sort((a, b) => liked(b) - liked(a)).map(x => { const bs = x.shelves.flatMap(y => y.books); return `<button class="tile" data-lib="${esc(x.id)}" style="--c:${x.color}"><b>${esc(x.name)}</b><span>${x.shelves.length} shelves · ${countCards(bs)} cards</span></button>`; }).join('')}</div>${window.EerahAccount && window.EerahAccount.session().sb ? '<button class="btn wide ghost" data-reqbook>Ask for a book</button>' : ''}`;
     return;
   }
   if (!s) {
@@ -311,7 +311,7 @@ function openBook(id) {
   const L = libs(), p = placeOf(b, L), n = cardsOf(b).length, f = textFor(b), pr = f && progressOf(f);
   $('#bookPanel').innerHTML = `<div class="hd"><div class="bookhd"><span class="cover" style="background:${okColor(b.color)}"></span><div><h3>${esc(b.title)}</h3><p class="sub">${esc(b.author || '')}${p.s && p.l.id !== 'unsorted' ? `<br>${esc(p.l.name)} · ${esc(p.s.name)}` : ''}</p></div></div><button type="button" class="x" data-close aria-label="Close">✕</button></div>
   ${n ? `<button class="btn swipe" data-bookswipe="${esc(b.id)}">Swipe ${n} cards</button>` : ''}
-  ${f ? `<button class="btn wide" data-read="${esc(f)}">${pr ? `Continue reading · ${pr.pct}%` : 'Read the full book'}</button><p class="sub" style="margin-top:10px">Complete public-domain edition. Your place is saved on this device.</p>`
+  ${f ? `<button class="btn wide" data-read="${esc(f)}">${pr ? `Continue reading · ${pr.pct}%` : 'Read the full book'}${lockedBook(f) ? ' · Pro' : ''}</button><p class="sub" style="margin-top:10px">Complete public-domain edition. ${lockedBook(f) ? esc(pro().planLine()) + '.' : 'Your place is saved.'}</p>`
       : `<h4>Read the full book</h4><p class="sub">This book is still under copyright, so it can’t be included here. You can usually borrow it free:</p><div class="links">${findLinks(b.title).map(([a, s2, u]) => `<a href="${u}" target="_blank" rel="noopener"><span>${esc(a)}<br><small>${esc(s2)}</small></span><span>›</span></a>`).join('')}</div>`}`;
   $('#bookSheet').hidden = false;
 }
@@ -330,7 +330,10 @@ function applyReaderPrefs() {
   $('#reader').classList.toggle('light', !!pref.light);
   return pref;
 }
+const pro = () => window.EerahPersonal, lockedBook = f => !!pro() && !pro().open(f);
+const proTag = f => lockedBook(f) ? '<span class="protag">Pro</span>' : '';
 async function openReader(f) {
+  if (pro() && !(await pro().canRead(f, (allTexts()[f] || {}).title || titleFromFile(f)))) return;
   track('read/' + String(f).replace(/\.json$/, ''), 'Read full book: ' + f, true);
   $('#reader').hidden = false; applyReaderPrefs();
   $('#rBook').textContent = 'Loading…'; $('#rChap').textContent = ''; $('#rBody').innerHTML = '';
@@ -721,10 +724,10 @@ const accountApi = {
   fileOf: id => `pg-${id}.json`, hasFile: id => !!requested.meta[`pg-${id}.json`], requestFailed: id => requested.failed.includes(id),
   reloadRequested: () => getJSON('data/texts/requests.json').then(addRequested).catch(() => {}),
   async getText(p) { for (const u of NATIVE ? [REMOTE + p, p] : [p]) { try { const r = await fetch(u); if (r.ok) return await r.text(); } catch {} } throw new Error(p); },
-  clearLocal() { store.del('underline.interestsAsked'); store.del('underline.reqSeen'); this.setInterests({ ids: [], t: 0 }); store.del('underline.interests'); saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
+  clearLocal() { store.del('underline.plan'); store.del('underline.interestsAsked'); store.del('underline.reqSeen'); this.setInterests({ ids: [], t: 0 }); store.del('underline.interests'); saved = []; store.set('underline.saved', saved); readKeys().forEach(k => store.del(k)); store.del('underline.lastRead'); syncSaveButtons(); if (scope.kind === 'saved') render(); }
 };
 load().then(() => { if (window.EerahPersonal) window.EerahPersonal.start(accountApi); if (window.EerahAccount) window.EerahAccount.start(accountApi); });
-const APP_VERSION = '15';
+const APP_VERSION = '16';
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;

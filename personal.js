@@ -7,6 +7,61 @@ let A = null, C = null, picks = new Set(), rows = [], rowsLoaded = false, catalo
 const acct = () => (window.EerahAccount && window.EerahAccount.session()) || {};
 const X = '<button type="button" class="x" data-close aria-label="Close">✕</button>';
 
+/* ---------- Eerah Pro: full books. Free plan: a few a month, counted by the database (supabase/setup.sql). Off while accounts are off. ---------- */
+const PLAN = 'underline.plan';
+const plan = () => A.store.get(PLAN, null) || { pro_until: null, used: 0, limit: 2, files: [], reserved: [] };
+const gated = () => !!acct().enabled;
+const isPro = () => { const t = plan().pro_until; return !!t && new Date(t) > new Date(); };
+const thisMonth = () => new Date().toISOString().slice(0, 7);
+const left = () => { const p = plan(); return p.month && p.month !== thisMonth() ? p.limit : Math.max(0, p.limit - p.used); };   // the month turns over even before the next refresh
+const owns = f => plan().files.includes(f);
+const open = f => !gated() || isPro() || owns(f) || plan().reserved.includes(f);
+async function loadPlan() {
+  const { sb, user } = acct(); if (!sb || !user) return false;
+  const r = await sb.rpc('my_plan'); if (r.error || !r.data || !acct().user || acct().user.id !== user.id) return false;
+  A.store.set(PLAN, { ...r.data, month: thisMonth() }); renderMenu(); return true;
+}
+const nBooks = n => `${n} free book${n === 1 ? '' : 's'}`;
+let answer = null;
+function sheet(title, sub, body) {   // resolves with the button pressed, or '' when closed
+  A.closeSheets(); if (answer) answer('');
+  $('#proPanel').innerHTML = `<div class="hd"><div><h3 id="proTitle">${title}</h3><p class="sub">${sub}</p></div>${X}</div>${body}`;
+  $('#proSheet').hidden = false;
+  return new Promise(ok => { answer = v => { answer = null; ok(v); }; });
+}
+new MutationObserver(() => { if ($('#proSheet').hidden && answer) answer(''); }).observe($('#proSheet'), { attributes: true, attributeFilter: ['hidden'] });
+$('#proPanel').addEventListener('click', e => { const b = e.target.closest('[data-ans]'); if (b && answer) { const f = answer; f(b.dataset.ans); A.closeSheets(); } });
+function showPro() {
+  const p = plan(), signedIn = !!acct().user;
+  return sheet(signedIn && !left() ? `That’s your ${nBooks(p.limit)} this month` : 'Eerah Pro', `The free plan includes ${p.limit} full books a month. Books you’ve already picked stay yours. Your next ones arrive on the 1st.`,
+    `<h4>With Eerah Pro</h4><ul class="perks"><li>Read every full book</li><li>Ask for up to ${PER_DAY} books a day</li></ul><p class="sub" style="margin-top:16px"><b>Coming soon.</b> You can’t buy Eerah Pro just yet.</p><button type="button" class="btn wide" data-ans="ok">Got it</button>`);
+}
+function confirmUse(title, verb) {
+  const n = left();
+  return sheet(`${verb} this book?`, `“${A.esc(title)}” will use 1 of your ${nBooks(n)} left this month. It’s yours to keep reading.`, `<button type="button" class="btn wide" data-ans="yes">${verb} it</button><button type="button" class="btn wide ghost" data-ans="pro">About Eerah Pro</button>`);
+}
+async function allowed(title, verb) {   // true when the person agrees to spend a free book
+  if (!left()) { await showPro(); return false; }
+  const a = await confirmUse(title, verb); if (a === 'pro') showPro();
+  return a === 'yes';
+}
+async function canRead(f, title) {
+  if (!gated() || isPro() || owns(f)) return true;
+  const { sb, user } = acct();
+  if (!user) {
+    const a = await sheet('Read full books', `A free account lets you read ${plan().limit} full books a month and keeps your place.`, '<button type="button" class="btn wide" data-ans="signup">Create a free account</button><button type="button" class="btn wide ghost" data-ans="login">Log in</button>');
+    if (a) { waiting = { file: f, title }; window.EerahAccount.open(a); }
+    return false;
+  }
+  await loadPlan(); if (isPro() || owns(f)) return true;
+  if (!plan().reserved.includes(f) && !(await allowed(title, 'Read'))) return false;
+  const r = await sb.rpc('unlock_book', { book: f });
+  if (r.error) { if (/free limit/.test(r.error.message || '')) { await loadPlan(); showPro(); } else A.toast('Couldn’t open this book. Check your connection and try again.'); return false; }
+  A.store.set(PLAN, { ...r.data, month: thisMonth() }); renderMenu();
+  return true;
+}
+const planLine = () => !gated() ? '' : isPro() ? 'Eerah Pro' : acct().user ? `Free plan: ${left()} of ${plan().limit} full books left this month` : `Free plan: ${plan().limit} full books a month with a free account`;
+
 /* ---------- interests ---------- */
 function openInterests(first) {
   if (first) A.store.set('underline.interestsAsked', true);
@@ -62,6 +117,7 @@ const row = (t, a, btn) => `<li><span class="open" style="cursor:default"><span>
 function openRequests() {
   A.closeSheets();
   $('#reqPanel').innerHTML = `<div class="hd"><div><h3 id="reqTitle">Ask for a book</h3><p class="sub">If it’s free to share, we’ll add the whole book to Eerah for you.</p></div>${X}</div>
+  <p class="pline" id="reqPlan">${planLine()}</p>
   <label class="fld"><span>Title or author</span><input id="reqQ" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120" placeholder="Frankenstein" value="${A.esc(query)}"></label>
   <p class="ferr" id="reqErr" role="alert" hidden></p><div id="reqHits" aria-live="polite"></div><div id="reqMine"></div>`;
   $('#reqSheet').hidden = false; $('#reqPanel').scrollTop = 0;
@@ -88,11 +144,12 @@ function statusOf(r) {
 }
 function mine() {
   const box = $('#reqMine'); if (!box) return;
+  if ($('#reqPlan')) $('#reqPlan').textContent = planLine();
   box.innerHTML = rows.length ? `<h4>Your requests</h4><ul class="rows">${rows.map(r => { const [t, attr, b] = statusOf(r); return row(r.title, t, b ? `<button type="button" class="mini" ${attr}>${b}</button>` : ''); }).join('')}</ul>` : '';
 }
 async function refresh() {
   const { sb, user } = acct(); if (!sb || !user) { rows = []; rowsLoaded = false; mine(); return; }
-  const [r] = await Promise.all([sb.from('book_requests').select('id,title,author,gutenberg_id').order('created_at', { ascending: false }).limit(50), A.reloadRequested()]);
+  const [r] = await Promise.all([sb.from('book_requests').select('id,title,author,gutenberg_id').order('created_at', { ascending: false }).limit(50), A.reloadRequested(), loadPlan()]);
   if (r.error || !acct().user || acct().user.id !== user.id) return;
   rows = r.data || []; rowsLoaded = true;
   const seen = new Set(A.store.get('underline.reqSeen', [])), ready = rows.filter(x => statusOf(x)[1] && !seen.has(x.id));
@@ -103,16 +160,21 @@ const err = t => { const e = $('#reqErr'); if (e) { e.textContent = t; e.hidden 
 async function ask(item) {
   const { sb, user } = acct(); if (!sb || sending) return;
   if (!user) { waiting = item; window.EerahAccount.open('signup'); A.toast('Create an account so we can save your request'); return; }
+  if (item.id && !isPro()) {
+    await loadPlan(); if (!isPro() && !(await allowed(item.title, 'Get'))) return;
+  }
   sending = true; err('');
   const r = await sb.from('book_requests').insert({ title: item.title.slice(0, 300), author: (item.author || '').slice(0, 200), gutenberg_id: item.id || null });
   sending = false;
   if (r.error && r.error.code !== '23505') {   // 23505: already asked for, so nothing to do
+    if (/free limit/.test(r.error.message || '')) { await loadPlan(); showPro(); return; }
     const t = /request limit/.test(r.error.message || '') ? `You can ask for ${PER_DAY} books a day. Try again tomorrow.` : 'Couldn’t send your request. Check your connection and try again.';
     if ($('#reqSheet').hidden) A.toast(t); else err(t);
     return;
   }
   A.toast(item.id ? 'On its way. Usually within the hour.' : 'Thanks, we’ve got your request');
   await refresh();
+  if (item.id && $('#reqSheet').hidden && !document.querySelector('.scrim:not([hidden])') && !item.quiet) openRequests();
 }
 
 /* ---------- wiring ---------- */
@@ -139,10 +201,10 @@ $('#reqPanel').addEventListener('click', e => {
 
 window.EerahPersonal = {
   start(api) { A = api; renderMenu(); },
-  openRequests, renderMenu,
+  openRequests, renderMenu, canRead, gated, isPro, open, planLine,
   async loggedIn(isNew) {   // after a log-in and its first sync
-    renderMenu();
-    if (waiting) { const w = waiting; waiting = null; await ask(w); } else refresh().catch(() => {});
+    renderMenu(); await loadPlan();
+    if (waiting) { const w = waiting; waiting = null; if (w.file) { A.openReader(w.file); return; } await ask({ ...w, quiet: true }); } else refresh().catch(() => {});
     if (!A.getInterests().ids.length && !A.store.get('underline.interestsAsked', false) && $('#reader').hidden && !document.querySelector('.scrim:not([hidden])')) openInterests(true);
   },
   loggedOut() { rows = []; waiting = null; renderMenu(); }

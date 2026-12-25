@@ -30,6 +30,17 @@ from auth.users u left join public.user_data d on d.user_id = u.id order by u.cr
 
 People search about 62,000 free books in the app (Project Gutenberg's catalogue). When they ask for one, the **Requested books** job on GitHub (runs about every 20 minutes, only from the `main` branch) downloads it, turns it into reader format and adds it to `data/texts/`. It needs no secret key. Limit: 5 requests per person per day.
 
+## Pro and the free plan
+
+Full books are for Eerah Pro. The free plan includes 2 a month, from the Library or by request, and people keep the ones they pick. A request holds one of the 2 for 7 days; if the book can't be added, it comes back after that. The count resets on the 1st (UTC). To change the number, edit `free_books_per_month()` in `setup.sql` and run the file again.
+
+There is no way to buy Pro in the app yet. To give someone Pro by hand (yourself, testers, reviewers):
+
+```sql
+insert into public.plans (user_id, pro_until) select id, now() + interval '1 year' from auth.users where email = 'someone@example.com'
+on conflict (user_id) do update set pro_until = excluded.pro_until;
+```
+
 Books that aren't free are only recorded. To see what people want most:
 
 ```sql
