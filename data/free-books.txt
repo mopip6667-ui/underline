@@ -142,7 +142,6 @@
 149	The Lost Continent	Edgar Rice Burroughs
 150	The Republic	Plato
 151	The Rime of the Ancient Mariner	Samuel Taylor Coleridge
-152	Wild Justice	Ruth M. Sprague
 153	Jude the Obscure	Thomas Hardy
 154	The Rise of Silas Lapham	William Dean Howells
 155	The Moonstone	Wilkie Collins
@@ -485,7 +484,6 @@
 521	The Life and Adventures of Robinson Crusoe	Daniel Defoe
 522	The Chinese Boy and Girl	Isaac Taylor Headland
 523	Court Life in China: The Capital, Its Officials and People	Isaac Taylor Headland
-524	Ann Veronica: A Modern Love Story	H. G. Wells
 525	Youth, a Narrative	Joseph Conrad
 526	Heart of Darkness	Joseph Conrad
 527	The End of the Tether	Joseph Conrad
@@ -592,7 +590,6 @@
 636	Memoirs of Extraordinary Popular Delusions — Volume 1	Charles Mackay
 637	The Letters of Robert Louis Stevenson — Volume 2	Robert Louis Stevenson
 638	An Outcast of the Islands	Joseph Conrad
-639	The God-Idea of the Ancients; Or, Sex in Religion	Eliza Burt Gamble
 640	The Yellow Fairy Book	Andrew Lang
 641	The Violet Fairy Book	Andrew Lang
 642	The Altar of the Dead	Henry James
@@ -1035,7 +1032,6 @@
 1104	The Comedy of Errors	William Shakespeare
 1105	The Sonnets	William Shakespeare
 1106	Titus Andronicus	William Shakespeare
-1107	The Taming of the Shrew	William Shakespeare
 1108	The Two Gentlemen of Verona	William Shakespeare
 1109	Love's Labour's Lost	William Shakespeare
 1110	King John	William Shakespeare
@@ -1085,7 +1081,6 @@
 1154	The Voyages of Doctor Dolittle	Hugh Lofting
 1155	The Secret Adversary	Agatha Christie
 1156	Babbitt	Sinclair Lewis
-1157	Damaged Goods: The great play "Les avariés" by Brieux, novelized with the approval of the author	Upton Sinclair
 1158	Penrod and Sam	Booth Tarkington
 1159	Fire-Tongue	Sax Rohmer
 1160	The Game	Jack London
@@ -1197,7 +1192,6 @@
 1267	Kai Lung's Golden Hours	Ernest Bramah
 1268	The Mysterious Island	Jules Verne
 1269	The soul of a bishop	H. G. Wells
-1270	In Defense of Women	H. L. Mencken
 1271	Bygone Beliefs: Being a Series of Excursions in the Byways of Thought	H. Stanley Redgrove
 1272	The Riddle of the Rhine: Chemical Strategy in Peace and War	Victor Lefebure
 1273	The Autobiography of a Slander	Edna Lyall
@@ -1434,7 +1428,6 @@
 1505	The Rape of Lucrece	William Shakespeare
 1506	The Two Noble Kinsmen	William Shakespeare
 1507	Titus Andronicus	William Shakespeare
-1508	The Taming of the Shrew	William Shakespeare
 1509	The Two Gentlemen of Verona	William Shakespeare
 1510	Love's Labour's Lost	William Shakespeare
 1511	King John	William Shakespeare
@@ -1693,7 +1686,6 @@
 1769	The Comedy of Errors	William Shakespeare
 1770	King Edward III	
 1771	Titus Andronicus	William Shakespeare
-1772	The Taming of the Shrew	William Shakespeare
 1773	The Two Gentlemen of Verona	William Shakespeare
 1774	Love's Labour's Lost	William Shakespeare
 1775	King John	William Shakespeare
@@ -1870,7 +1862,6 @@
 1949	On the Ruin of Britain	Gildas
 1950	A Woman of Thirty	Honoré de Balzac
 1951	The Coming Race	Edward Bulwer Lytton Lytton
-1952	The Yellow Wallpaper	Charlotte Perkins Gilman
 1953	A Book of Strife in the Form of The Diary of an Old Soul	George MacDonald
 1954	Colonel Chabert	Honoré de Balzac
 1955	The Darrow Enigma	Melvin L. Severy
@@ -2119,7 +2110,6 @@
 2242	A Midsummer Night's Dream	William Shakespeare
 2243	The Merchant of Venice	William Shakespeare
 2244	As You Like It	William Shakespeare
-2245	The Taming of the Shrew	William Shakespeare
 2246	All's Well That Ends Well	William Shakespeare
 2247	Twelfth Night	William Shakespeare
 2248	The Winter's Tale	William Shakespeare
@@ -2174,7 +2164,6 @@
 2297	Snow-Bound at Eagle's	Bret Harte
 2298	Great Astronomers	Robert S. Ball
 2299	Pandora	Henry James
-2300	The Descent of Man, and Selection in Relation to Sex	Charles Darwin
 2301	A Simpleton	Charles Reade
 2302	Poor Folk	Fyodor Dostoyevsky
 2303	Legends and Lyrics. Part 1	Adelaide Anne Procter
@@ -3102,7 +3091,6 @@
 3289	The Valley of Fear	Arthur Conan Doyle
 3290	Valerius Terminus: Of the Interpretation of Nature	Francis Bacon
 3291	John Marshall and the Constitution, a Chronicle of the Supreme Court	Edward Samuel Corwin
-3292	The Clever Woman of the Family	Charlotte M. Yonge
 3293	Chronicle of the Conquest of Granada, from the mss. of Fray Antonio Agapida	Washington Irving
 3294	The sea-hawk	Rafael Sabatini
 3295	The Poems of Emma Lazarus, Volume 1	Emma Lazarus
@@ -3496,7 +3484,6 @@
 3719	The Mistletoe Bough	Anthony Trollope
 3720	Returning Home	Anthony Trollope
 3721	France and England in North America, Part I: Pioneers of France in the New World	Francis Parkman
-3722	A Daughter of the Land	Gene Stratton-Porter
 3723	A Ride Across Palestine	Anthony Trollope
 3724	The House of Heine Brothers, in Munich	Anthony Trollope
 3725	Famous Men of the Middle Ages	John H. Haaren
@@ -6176,7 +6163,6 @@
 6576	The Bobbsey Twins at Meadow Brook	Laura Lee Hope
 6577	The Junior Classics, Volume 6: Old-Fashioned Tales	
 6578	The Man on the Box	Harold MacGrath
-6579	Men, Women, and God: A Discussion of Sex Questions from the Christian Point of View	A. Herbert Gray
 6580	Charter and Supplemental Charter of the Hudson's Bay Company	Hudson's Bay Company
 6581	A Treatise on the Six-Nation Indians	J. B. Mackenzie
 6582	In the Court of King Arthur	Samuel E. Lowe
@@ -6409,7 +6395,6 @@
 6849	The Prince of India; Or, Why Constantinople Fell — Volume 02	Lew Wallace
 6850	Esther : a book for girls	Rosa Nouchette Carey
 6851	Ruth Fielding at Snow Camp; Or, Lost in the Backwoods	Alice B. Emerson
-6852	Venus in Furs	Leopold Sacher-Masoch
 6853	Betty Gordon in Washington; Or, Strange Adventures in a Great City	Alice B. Emerson
 6854	Anne Bradstreet and Her Time	Helen Campbell
 6855	Ideala	Sarah Grand
@@ -7262,7 +7247,6 @@
 7830	Domestic Pleasures, or, the Happy Fire-side	Frances Bowyer Vaux
 7831	When London Burned : a Story of Restoration Times and the Great Fire	G. A. Henty
 7832	The Deluge	David Graham Phillips
-7833	Samantha on the Woman Question	Marietta Holley
 7834	Wagner's "Tristan und Isolde": An Essay on the Wagnerian Drama	George Ainslie Hight
 7835	Lothair	Benjamin Disraeli
 7836	Jewish History : An Essay in the Philosophy of History	Simon Dubnow
@@ -7307,7 +7291,6 @@
 7885	Celtic Fairy Tales	
 7886	Steam, Steel and Electricity	James W. Steele
 7887	Fortitude	Hugh Walpole
-7889	Erotica Romana	Johann Wolfgang von Goethe
 7890	Blind Love	Wilkie Collins
 7891	The Dead Alive	Wilkie Collins
 7892	Heart and Science: A Story of the Present Time	Wilkie Collins
@@ -8018,7 +8001,6 @@
 8674	Charles O'Malley, The Irish Dragoon, Volume 2	Charles Lever
 8675	Welsh Fairy-Tales and Other Stories	
 8676	The Heavenly Twins	Sarah Grand
-8677	Behind a Mask; or, a Woman's Power	Louisa May Alcott
 8678	The English Governess at the Siamese Court: Being Recollections of Six Years in the Royal Palace at Bangkok	Anna Harriette Leonowens
 8679	By England's Aid; Or, the Freeing of the Netherlands, 1585-1604	G. A. Henty
 8680	The Story of Kennett	Bayard Taylor
@@ -8418,7 +8400,6 @@
 9307	Life: Its True Genesis	Horatius Flaccus
 9308	New York at the Louisiana Purchase Exposition, St. Louis 1904: Report of the New York State Commission	DeLancey M. Ellis
 9309	In a steamer chair, and other shipboard stories	Robert Barr
-9310	Casanova's Homecoming	Arthur Schnitzler
 9311	Hetty's Strange History	Helen Hunt Jackson
 9312	From Whose Bourne	Robert Barr
 9313	Old Greek Folk Stories Told Anew	Josephine Preston Peabody
@@ -8796,7 +8777,6 @@
 9884	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 264, July 14, 1827	Various
 9885	Punchinello, Volume 1, No. 17, July 23, 1870	Various
 9886	The Book of Delight, and other papers	Israel Abrahams
-9887	Essays in War-Time: Further Studies in the Task of Social Hygiene	Havelock Ellis
 9888	The Spread Eagle and Other Stories	Gouverneur Morris
 9889	Songs and Other Verse	Eugene Field
 9896	My Days of Adventure: The Fall of France, 1870-71	Ernest Alfred Vizetelly
@@ -9871,7 +9851,6 @@
 11245	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 393, October 10, 1829	Various
 11246	The Mirror of Literature, Amusement, and Instruction. Volume 14, No. 394, October 17, 1829	Various
 11247	The Exploits of Brigadier Gerard	Arthur Conan Doyle
-11248	The Delights of Wisdom Pertaining to Conjugial Love: To Which is Added The Pleasures of Insanity Pertaining To Scortatory Love	Emanuel Swedenborg
 11249	Four Famous American Writers: Washington Irving, Edgar Allan Poe, James Russell Lowell, Bayard Taylor: A Book for Young Americans	Sherwin Cody
 11250	Journeys Through Bookland, Vol. 5	Charles Herbert Sylvester
 11251	Famous Reviews, Selected and Edited with Introductory Notes by R. Brimley Johnson	
@@ -10480,7 +10459,6 @@
 11961	The Lords of the Wild: A Story of the Old New York Border	Joseph A. Altsheler
 11962	A Mind That Found Itself: An Autobiography	Clifford Whittingham Beers
 11963	Punch, or the London Charivari, Volume 156, June 4, 1919.	Various
-11965	Sex and Common-Sense	A. Maude Royden
 11966	The Village Sunday School, with brief sketches of three of its scholars	John C. Symons
 11969	Duty, and Other Irish Comedies	Seumas O'Brien
 11970	Wife in Name Only	Charlotte M. Brame
@@ -10546,7 +10524,6 @@
 12036	Hygeia, a City of Health	Benjamin Ward Richardson
 12037	The Wild Knight and Other Poems	G. K. Chesterton
 12038	Representative Plays by American Dramatists: 1856-1911: Introduction and Bibliography	Montrose Jonas Moses
-12039	Beaumont and Fletcher's Works, Vol. 01 of 10: the Custom of the Country	John Fletcher
 12040	Beaumont and Fletcher's Works, Vol. 02 of 10: the Humourous Lieutenant	John Fletcher
 12041	The Shadow of the Cathedral	Vicente Blasco Ibáñez
 12042	The value of a praying mother	Isabel C. Byrum
@@ -11484,7 +11461,6 @@
 13158	The Weapons of Mystery	Joseph Hocking
 13159	Lost Illusions	Honoré de Balzac
 13160	An Iron Will	Orison Swett Marden
-13161	Sane Sex Life and Sane Sex Living: Some Things That All Sane People Ought to Know About Sex Nature and Sex Functioning; Its Place in the Eco	H. W. Long
 13162	Coralie: Everyday Life Library No. 2	Charlotte M. Brame
 13163	The Cruise of the Alabama and the Sumter: From the Private Journals and Other Papers of Commander R. Semmes, C.S.N., and Other Officers	Raphael Semmes
 13166	The Psalms of David: Imitated in the Language of the New Testament and Applied to the Christian State and Worship	Isaac Watts
@@ -11715,7 +11691,6 @@
 13441	The sunny side	A. A. Milne
 13442	Henry Hudson: A Brief Statement of His Aims and His Achievements	Thomas A. Janvier
 13443	Scientific American Supplement, No. 795, March 28, 1891	Various
-13444	Searchlights on Health: The Science of Eugenics	B. G. Jefferis
 13446	Punch, or the London Charivari, Volume 101, July 18, 1891	Various
 13447	Philosophy and Fun of Algebra	Mary Everest Boole
 13448	The Pleasures of Ignorance	Robert Lynd
@@ -11818,7 +11793,6 @@
 13563	Punch, or the London Charivari, Volume 101, July 4, 1891	Various
 13567	Clementina	A. E. W. Mason
 13568	Woman Suffrage By Federal Constitutional Amendment	
-13569	Tractus de Hermaphrodites; Or, A Treatise of Hermaphrodites	Giles Jacob
 13570	Sketches of the Covenanters	J. C. McFeeters
 13571	Notes and Queries, Index of Volume 2, May-December, 1850: A Medium of Inter-Communication for Literary Men, Artists, Antiquaries, Genealogis	Various
 13572	The Son of Clemenceau, A Novel of Modern Love and Life	Alexandre Dumas
@@ -11845,12 +11819,6 @@
 13605	The Principal Navigations, Voyages, Traffiques, and Discoveries of The English Nation — Volume 12: America, Part I	Richard Hakluyt
 13606	A General History and Collection of Voyages and Travels - Volume 18: Historical Sketch of the Progress of Discovery, Navigation, and: Commer	Robert Kerr
 13609	Vector Analysis and Quaternions	Alexander Macfarlane
-13610	Studies in the Psychology of Sex, Volume 1: The Evolution of Modesty; The Phenomena of Sexual Periodicity; Auto-Erotism	Havelock Ellis
-13611	Studies in the Psychology of Sex, Volume 2: Sexual Inversion	Havelock Ellis
-13612	Studies in the Psychology of Sex, Volume 3: Analysis of the Sexual Impulse; Love and Pain; The Sexual Impulse in Women	Havelock Ellis
-13613	Studies in the Psychology of Sex, Volume 4: Sexual Selection In Man	Havelock Ellis
-13614	Studies in the Psychology of Sex, Volume 5: Erotic Symbolism; The Mechanism of Detumescence; The Psychic State in Pregnancy	Havelock Ellis
-13615	Studies in the Psychology of Sex, Volume 6: Sex in Relation to Society	Havelock Ellis
 13616	The Philippine Islands, 1493-1803 — Volume 03 of 55: 1569-1576: Explorations by Early Navigators, Descriptions of the Islands and Their Peop	
 13617	A Compilation of the Messages and Papers of the Presidents. Volume 9, part 1: Benjamin Harrison	Benjamin Harrison
 13618	The Cathedral Church of Peterborough: A Description Of Its Fabric And A Brief History Of The Episcopal See	W. D. Sweeting
@@ -11926,7 +11894,6 @@
 13719	Blackwood's Edinburgh Magazine — Volume 56, No. 345, July, 1844	Various
 13720	Mardi, and a voyage thither, Vol. 1 (of 2)	Herman Melville
 13721	Mardi, and a voyage thither, Vol. 2 (of 2)	Herman Melville
-13722	Youth and Sex: Dangers and Safeguards for Girls and Boys	Mary Scharlieb
 13723	Leonora	Arnold Bennett
 13724	The Frontiersmen	Charles Egbert Craddock
 13725	Stories from the Odyssey	H. L. Havell
@@ -12101,8 +12068,6 @@
 13968	The Works of the Right Honourable Edmund Burke, Vol. 09 (of 12)	Edmund Burke
 13969	The Hill of Dreams	Arthur Machen
 13970	Nick of the Woods; Or, Adventures of Prairie Life	Robert Montgomery Bird
-13971	The Fifteen Comforts of Matrimony: Responses from Men	Various
-13972	The Fifteen Comforts of Matrimony: Responses From Women	Various
 13973	Whistler Stories	
 13974	The Last West; and, Paolo's Virginia	G. B. Warren
 13977	The Argonautica	Rhodius Apollonius
@@ -12130,7 +12095,6 @@
 14002	Cosmic Consciousness: The Man-God Whom We Await	Alexander J. McIvor-Tyndall
 14003	Disputed Handwriting: An exhaustive, valuable, and comprehensive work upon one of the most important subjects of to-day. With illustrations 	Jerome Buell Lavay
 14004	The Every-day Life of Abraham Lincoln: A Narrative And Descriptive Biography With Pen-Pictures And Personal: Recollections By Those Who Knew	Francis F. Browne
-14005	The Ladies Delight	Anonymous
 14006	An English Grammar	William Malone Baskervill
 14007	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 569, October 6, 1832	Various
 14008	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 578, December 1, 1832	Various
@@ -12373,9 +12337,7 @@
 14320	Landscape and Song	
 14321	Punch, or the London Charivari, Volume 102, February 20, 1892	Various
 14322	The Electra of Euripides: Translated into English rhyming verse	Euripides
-14323	Là-bas	J.-K. Huysmans
 14324	Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 88, April, 1875	Various
-14325	Taboo and genetics	Melvin M. Knight
 14326	Ulster's Stand For Union	Ronald McNeill
 14327	Lippincott's Magazine of Popular Literature and Science, Volume 11, No. 22, January, 1873	Various
 14328	The Consolation of Philosophy	Boethius
@@ -12470,7 +12432,6 @@
 14442	Memoirs of Major Alexander Ramkins (1718)	Daniel Defoe
 14443	Sketches in the House: The Story of a Memorable Session (1893)	T. P. O'Connor
 14444	The Complete English Tradesman (1839 ed.)	Daniel Defoe
-14445	Confidences: Talks With a Young Girl Concerning Herself	E. B. Lowry
 14446	A Supplement to A Compilation of the Messages and Papers of the Presidents: William McKinley	William McKinley
 14447	Letters to "The Times" upon War and Neutrality (1881-1920)	Thomas Erskine Holland
 14448	Cromwell: A Drama, in Five Acts	Alfred Bate Richards
@@ -12733,7 +12694,6 @@
 14757	The War Poems of Siegfried Sassoon	Siegfried Sassoon
 14758	Mary Anderson	J. Maurice Farrar
 14759	Camping For Boys	H. W. Gibson
-14760	Report of the Special Committee on Moral Delinquency in Children and Adolescents	New Zealand. Special Committee on Moral Delinquency in Children and Adolescents
 14761	Caxton's Book of Curtesye	
 14762	Now or Never; Or, The Adventures of Bobby Bright: A Story for Young Folks	Oliver Optic
 14763	Winston of the Prairie	Harold Bindloss
@@ -12799,7 +12759,6 @@
 14858	The Man Thou Gavest	Harriet T. Comstock
 14859	Daddy Takes Us to the Garden: The Daddy Series for Little Folks	Howard Roger Garis
 14860	The Journal of Sir Walter Scott: From the Original Manuscript at Abbotsford	Walter Scott
-14863	The Tinder-Box	Maria Thompson Daviess
 14865	Gwaith Alun	John Blackwell
 14866	Animal Sanctuaries in Labrador: An Address Presented by Lt.-Colonel William Wood, F.R.S.C. before the Second Annual Meeting of the Commissio	William Wood
 14867	Oriental Religions and Christianity: A Course of Lectures Delivered on the Ely Foundation Before the: Students of Union Theological Seminary	Frank F. Ellinwood
@@ -12891,7 +12850,6 @@
 14966	Punch, or the London Charivari, Volume 152, March 7, 1917	Various
 14967	A Gentleman Vagabond and Some Others	Francis Hopkinson Smith
 14968	The Standard Operas: Their Plots, Their Music, and Their Composers: (12th edition)	George P. Upton
-14969	Three Contributions to the Theory of Sex	Sigmund Freud
 14970	Academica	Marcus Tullius Cicero
 14971	History of Holland	George Edmundson
 14972	Sketches and Studies in Italy and Greece, First Series	John Addington Symonds
@@ -12930,7 +12888,6 @@
 15012	Punch, or the London Charivari, Volume 152, March 14, 1917	Various
 15013	The Keeper of the Door	Ethel M. Dell
 15014	Winnie Childs, the Shop Girl	C. N. Williamson
-15015	Sex and Society: Studies in the Social Psychology of Sex	William Isaac Thomas
 15016	The Atlantic Monthly, Volume 12, No. 69, July, 1863: A Magazine of Literature, Art, and Politics	Various
 15017	A Dialogue Concerning Oratory, or the Causes of Corrupt Eloquence: The Works of Cornelius Tacitus, Volume 8 (of 8); With an Essay on His Lif	Cornelius Tacitus
 15018	Elements of Civil Government: A Text-Book for Use in Public Schools, High Schools and Normal Schools and a Manual of Reference for Teachers	Alexander L. Peterman
@@ -13188,7 +13145,6 @@
 15349	The works of John Dryden, now first collected in eighteen volumes. Volume 04	John Dryden
 15350	A History of English Prose Fiction	Bayard Tuckerman
 15351	H. G. Wells	J. D. Beresford
-15352	Venereal Diseases in New Zealand (1922): Report of the Special Committee of the Board of Health appointed by the Hon. Minister of Health	New Zealand. Committee of the Board of Health
 15353	A First Spanish Reader	Erwin W. Roessler
 15354	Notes and Queries, Number 56, November 23, 1850	Various
 15355	Nautilus	Laura Elizabeth Howe Richards
@@ -13462,7 +13418,6 @@
 15683	The high school failures	F. P. O'Brien
 15684	The summer holidays	Amerel
 15685	A Continuation of a Voyage to New Holland, Etc. in the Year 1699	William Dampier
-15687	Little Essays of Love and Virtue	Havelock Ellis
 15688	Punch, or the London Charivari, Volume 152, June 13, 1917	Various
 15689	Gascoyne, The Sandal-Wood Trader: A Tale of the Pacific	R. M. Ballantyne
 15691	Woman in Modern Society	Earl Barnes
@@ -13592,7 +13547,6 @@
 15855	The Man from Home	Booth Tarkington
 15856	Sutherland and Caithness in Saga-Time; or, The Jarls and The Freskyns	James Gray
 15857	Critical Strictures on the New Tragedy of Elvira, Written by Mr. David Malloch	James Boswell
-15858	The Social Emergency: Studies in Sex Hygiene and Morals	
 15859	The Piazza Tales	Herman Melville
 15860	The Atlantic Monthly, Volume 13, No. 79, May, 1864: A Magazine of Literature, Art, and Politics	Various
 15861	The Things Which Remain: An Address To Young Ministers	Daniel A. Goodsell
@@ -13749,7 +13703,6 @@
 16042	The Wonder Book of Bible Stories	
 16044	Earths In Our Solar System Which Are Called Planets, and Earths In The Starry Heaven Their Inhabitants, And The Spirits And Angels There	Emanuel Swedenborg
 16046	Boy Blue and His Friends	Etta Blaisdell McDonald
-16047	The Power of Womanhood, or Mothers and Sons: A Book For Parents, And Those In Loco Parentis	Ellice Hopkins
 16048	Troop One of the Labrador	Dillon Wallace
 16049	Humphrey Bold: A Story of the Times of Benbow	Herbert Strang
 16050	The Gold Hunters' Adventures; Or, Life in Australia	William Henry Thomes
@@ -14910,7 +14863,6 @@
 17546	The Lion of Saint Mark: A Story of Venice in the Fourteenth Century	G. A. Henty
 17547	The Navy as a Fighting Machine	Bradley A. Fiske
 17548	Letters Concerning Poetical Translations: And Virgil's and Milton's Arts of Verse, &c.	William Benson
-17556	Sextus Empiricus and Greek Scepticism	Mary Mills Patrick
 17558	My Life as an Author	Martin Farquhar Tupper
 17559	On the Church Steps	Sarah C. Hallowell
 17560	The Adventures of Ann: Stories of Colonial Times	Mary Eleanor Wilkins Freeman
@@ -14998,7 +14950,6 @@
 17695	A history of China., [3d ed. rev. and enl.]	Wolfram Eberhard
 17697	The Trumpeter Swan	Temple Bailey
 17698	Bella Donna: A Novel	Robert Hichens
-17699	The Evolution of Love	Emil Lucka
 17700	The Suppression of the African Slave Trade to the United States of America: 1638-1870	W. E. B. Du Bois
 17701	The Tales of the Heptameron, Vol. 1 (of 5)	Queen Marguerite
 17702	The Tales of the Heptameron, Vol. 2 (of 5)	Queen Marguerite
@@ -15438,7 +15389,6 @@
 18364	My War Experiences in Two Continents	S. Macnaughtan
 18366	The Challenge of the North	James B. Hendryx
 18369	Westminster Sermons: with a Preface	Charles Kingsley
-18370	Manhood Perfectly Restored: Prof. Jean Civiale's Soluble Urethral Crayons as a Quick, Painless, and Certain Cure for Impotence, Etc.	Civiale Remedial Agency
 18371	Giotto and his works in Padua: An Explanatory Notice of the Series of Woodcuts Executed for the Arundel Society After the Frescoes in the Ar	John Ruskin
 18372	The Argosy, Vol. 51, No. 2, February, 1891	Various
 18373	The Argosy, Vol. 51, No. 3, March, 1891	Various
@@ -15876,7 +15826,6 @@
 18927	The Uttermost Farthing	Marie Belloc Lowndes
 18930	History of the missions of the American board of commissioners for foreign missions to the oriental churches, Volume I.	Rufus Anderson
 18931	Archeological Investigations	Gerard Fowke
-18932	Mental Defectives and Sexual Offenders: Report of the Committee of Inquiry Appointed by the Hon. Sir Maui Pomare, K.B.E., C.M.G., Minister o	New Zealand. Committee of Inquiry into Mental Defectives and Sexual Offenders
 18933	Man to Man	Jackson Gregory
 18934	My Lady Nicotine: A Study in Smoke	J. M. Barrie
 18935	Vanity, All Is Vanity: A Lecture on Tobacco and its effects	
@@ -16539,7 +16488,6 @@
 19821	The Nursery, No. 103, July, 1875. Vol. XVIII.: A Monthly Magazine for Youngest Readers	Various
 19822	With the British Army in The Holy Land	H. O. Lock
 19824	Horses nine	Sewell Ford
-19825	Herself: Talks with Women Concerning Themselves	E. B. Lowry
 19826	The White Christmas and other Merry Christmas Plays	Walter Ben Hare
 19827	The Atlantic Monthly, Volume 13, No. 80, June, 1864: A Magazine of Literature, Art, and Politics	Various
 19828	Reminiscences of Sixty Years in Public Affairs, Vol. 1	George S. Boutwell
@@ -16605,7 +16553,6 @@
 19921	Prehistoric Textile Art of Eastern United States: Thirteenth Annual Report of the Beaurau of American Ethnology to the Secretary of the Smit	William Henry Holmes
 19922	The Scientific Evidences of Organic Evolution	George John Romanes
 19923	The Ontario Readers: The High School Reader, 1886	Ontario. Department of Education
-19924	Plain Facts for Old and Young	John Harvey Kellogg
 19925	At the Sign of the Barber's Pole: Studies In Hirsute History	William Andrews
 19926	Standard selections	
 19927	The Continental Monthly, Vol. 2, No. 2, August, 1862: Devoted to Literature and National Policy	Various
@@ -16844,7 +16791,6 @@
 20232	'Three Score Years and Ten': Life-Long Memories of Fort Snelling, Minnesota, and Other: Parts of the West	Charlotte Ouisconsin Clark Van Cleve
 20233	Modern Atheism under its forms of Pantheism, Materialism, Secularism, Development, and Natural Laws	James Buchanan
 20235	Heart: A Social Novel	Martin Farquhar Tupper
-20236	Fair to Look Upon	Mary Belle Freeley
 20237	Art in England: Notes and Studies	Dutton Cook
 20238	The great amulet	Maud Diver
 20239	The Ten Books on Architecture	Vitruvius Pollio
@@ -17164,7 +17110,6 @@
 20651	A Jolly Fellowship	Frank R. Stockton
 20652	Ring O' Roses: A Nursery Rhyme Picture Book	
 20653	Checking the Waste: A Study in Conservation	Mary Huston Gregory
-20654	Fantasia of the Unconscious	D. H. Lawrence
 20655	The Emma Gees	Herbert W. McBride
 20656	Old Christmas: from the Sketch Book of Washington Irving	Washington Irving
 20657	Tales from Shakespeare	Charles Lamb
@@ -18095,7 +18040,6 @@
 21837	Monopolies and the People	Charles Whiting Baker
 21838	Which? Or, Between Two Women	Ernest Daudet
 21839	Sense and Sensibility	Jane Austen
-21840	Woman: Her Sex and Love Life	William J. Robinson
 21841	The Saddle Boys in the Grand Canyon; or, The Hermit of the Cave	James Carson
 21842	The Boy Scouts of Lenox; Or, The Hike Over Big Bear Mountain	Frank V. Webster
 21843	The Botanical Magazine, Vol. 06: Or, Flower-Garden Displayed	William Curtis
@@ -18296,7 +18240,6 @@
 22087	Hazel Squirrel and Other Stories	Samuel E. Lowe
 22088	Apologia pro vita sua	John Henry Newman
 22089	The liberty minstrel	George Washington Clark
-22090	The Task of Social Hygiene	Havelock Ellis
 22091	The best short stories of 1920, and the yearbook of the American short story	
 22093	The sagas of Olaf Tryggvason and of Harald the Tyrant (Harald Haardraade)	Snorri Sturluson
 22094	Travels in the Great Desert of Sahara, in the Years of 1845 and 1846	James Richardson
@@ -19500,7 +19443,6 @@
 23606	The Man Next Door	Emerson Hough
 23607	A Circuit Rider's Wife	Corra Harris
 23608	The Day of Wrath	Mór Jókai
-23609	Searchlights on Health: Light on Dark Corners: A Complete Sexual Science and a Guide to Purity and Physical Manhood, Advice To Maiden, Wife,	B. G. Jefferis
 23611	Why They Married	James Montgomery Flagg
 23612	The Leader	Murray Leinster
 23613	Las Casas: "The Apostle of the Indies"	Alice J. Knight
@@ -19558,7 +19500,6 @@
 23675	Under the Rose	Frederic Stewart Isham
 23677	The moving picture boys on the coast	Victor Appleton
 23678	Tales of Fantasy and Fact	Brander Matthews
-23680	Sex: Avoided subjects Discussed in Plain English	Henry Stanton
 23681	Cupid's Almanac and Guide to Hearticulture for This Year and Next	Oliver Herford
 23682	Crops and Methods for Soil Improvement	Alva Agee
 23683	Bertie's Home; or, the Way to be Happy	Madeline Leslie
@@ -19895,7 +19836,6 @@
 24254	History of the English People, Volume VI: Puritan England, 1642-1660; The Revolution, 1660-1683	John Richard Green
 24256	Parochial and Plain Sermons, Vol. VII (of 8)	John Henry Newman
 24258	The Rubáiyát of a Persian Kitten	Oliver Herford
-24259	'Oh, Well, You Know How Women Are!'	Irvin S. Cobb
 24261	Chambers's Edinburgh Journal, No. 461: Volume 18, New Series, October 30, 1852	Various
 24262	Antinous: A Poem	Fernando Pessoa
 24263	A Hundred Anecdotes of Animals	Percy J. Billinghurst
@@ -20257,7 +20197,6 @@
 24705	The woman with a stone heart	O. W. Coursey
 24706	James Cutbush, an American Chemist, 1788-1823	Edgar Fahs Smith
 24707	By Proxy	Randall Garrett
-24708	The Biology, Physiology and Sociology of Reproduction: Also Sexual Hygiene with Special Reference to the Male	Winfield Scott Hall
 24709	Bamboo Tales	Ira L. Reeves
 24711	Little Prudy	Sophie May
 24712	The Negro at Work in New York City: A Study in Economic Progress	George Edmund Haynes
@@ -20692,7 +20631,6 @@
 25302	Jack: 1877	Alphonse Daudet
 25303	The Bad Boy at Home, and His Experiences in Trying to Become an Editor: 1885	Metta Victoria Fuller Victor
 25304	The Shadow On The Dial, and Other Essays: 1909	Ambrose Bierce
-25305	Memoirs of Fanny Hill: A New and Genuine Edition from the Original Text (London, 1749)	John Cleland
 25306	A Dominie in Doubt	Alexander Sutherland Neill
 25307	Drolls From Shadowland	J. H. Pearce
 25308	Eugenics and Other Evils	G. K. Chesterton
@@ -21286,7 +21224,6 @@
 26068	The Bath Tatting Book	Anonymous
 26069	Robert Toombs: Statesman, Speaker, Soldier, Sage	Pleasant A. Stovall
 26070	Chinese Folk-Lore Tales	J. Macgowan
-26071	Religion and Lust: or, The Psychical Correlation of Religious Emotion and Sexual Desire	James Weir
 26072	Scotch Loch-Fishing	William Senior
 26073	The Metamorphoses of Ovid, Books VIII-XV	Ovid
 26074	Great Testimony against scientific cruelty	Stephen Coleridge
@@ -21483,7 +21420,6 @@
 26365	Intestinal ills	Alcinous B. Jamison
 26366	The electric bath	George M. Schweig
 26367	The Young Alaskans on the Missouri	Emerson Hough
-26368	The Ladies Book of Useful Information: Compiled from many sources	Anonymous
 26369	Amy Harrison; or, Heavenly Seed and Heavenly Dew	Unknown
 26372	Panther Eye	Roy J. Snell
 26373	The Elements of non-Euclidean Geometry	Julian Lowell Coolidge
@@ -21791,7 +21727,6 @@
 26834	The Nightingale, the Valkyrie and Raven, and Other Ballads	
 26835	Where the Souls of Men are Calling	Credo Fitch Harris
 26836	Cases of Organic Diseases of the Heart	John Collins Warren
-26837	Love—Marriage—Birth Control: Being a Speech delivered at the Church Congress at Birmingham, October, 1921	Bertrand Edward Dawson Dawson
 26838	A History of the French Novel, Vol. 1: From the Beginning to 1800	George Saintsbury
 26839	Mathematical Recreations and Essays	W. W. Rouse Ball
 26840	Tin Foil and Its Combinations for Filling Teeth	Henry Lovejoy Ambler
@@ -22425,7 +22360,6 @@
 27749	From Jungle to Java: The Trivial Impressions of a Short Excursion to Netherlands India	Arthur Louis Keyser
 27750	Admiral Farragut	A. T. Mahan
 27751	The Hilltop Boys: A Story of School Life	Cyril Burleigh
-27752	Aphrodisiacs and Anti-aphrodisiacs: Three Essays on the Powers of Reproduction	John Davenport
 27754	The Flower Basket: A Fairy Tale	Unknown
 27755	Hidden Symbolism of Alchemy and the Occult Arts	Herbert Silberer
 27756	Revenge	Arthur Porges
@@ -22476,7 +22410,6 @@
 27823	Little Folks (November 1884): A Magazine for the Young	Various
 27824	Juggernaut	Alice Campbell
 27826	The Olive Fairy Book	
-27827	The Kama Sutra of Vatsyayana: Translated From the Sanscrit in Seven Parts With Preface, Introduction and Concluding Remarks	Vatsyayana
 27829	Introduction to the History of Religions: Handbooks on the History of Religions, Volume IV	Crawford Howell Toy
 27830	Conversation	Mary Greer Conklin
 27832	Zenith Television Receiver Operating Manual	Anonymous
@@ -22630,7 +22563,6 @@
 28046	Critical and Historical Essays, Volume III (of 3)	Thomas Babington Macaulay Macaulay
 28047	Strange Alliance	Bryce Walton
 28048	Shepherd of the Planets	Alan Mattox
-28050	Women As Sex Vendors: Or, Why Women Are Conservative (Being a View of the Economic Status of Woman)	R. B. Tobias
 28051	Caesar Rodney's Ride	Henry Fisk Carlton
 28052	John Brown: A Retrospect: Read before The Worcester Society of Antiquity, Dec. 2, 1884.	Alfred S. Roe
 28053	Celebration in Baltimore of the Triumph of Liberty in France	William Wirt
@@ -22903,7 +22835,6 @@
 28399	Four Plays of Gil Vicente	Gil Vicente
 28400	An Obscure Apostle: A Dramatic Story	Eliza Orzeszkowa
 28401	Free and Impartial Thoughts, on the Sovereignty of God, The Doctrines of Election, Reprobation, and Original Sin: Humbly Addressed To all wh	Richard Finch
-28402	The Sexual Life of the Child	Albert Moll
 28404	Harper's Young People, March 9, 1880: An Illustrated Weekly	Various
 28405	Notes and Queries, Number 223, February 4, 1854: A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.	Various
 28406	Why I Believe in Scouting for Girls	Mary Roberts Rinehart
@@ -22951,7 +22882,6 @@
 28455	Great Men and Famous Women. Vol. 5: A series of pen and pencil sketches of the lives of more than 200 of the most prominent personages in Hi	
 28456	Great Men and Famous Women. Vol. 6: A series of pen and pencil sketches of the lives of more than 200 of the most prominent personages in Hi	
 28457	Golden Stars in Tatting and Crochet	Eléonore Riego de la Branchardière
-28458	What a Young Woman Ought to Know	Mary Wood-Allen
 28459	In Brief Authority	F. Anstey
 28460	Bolden's Pets	F. L. Wallace
 28461	The Combined Maze	May Sinclair
@@ -23007,8 +22937,6 @@
 28516	The Saracen: The Holy War	Robert Shea
 28517	Hepsey Burke	Frank N. Westcott
 28518	Mex	Laurence M. Janifer
-28521	The Power of Mesmerism: A Highly Erotic Narrative of Voluptuous Facts and Fancies	Anonymous
-28522	Laura Middleton; Her Brother and her Lover	Anonymous
 28524	Nobody	Susan Warner
 28527	The Story of Nathan Hale	Henry Fisk Carlton
 28528	A California Girl	Edward Eldridge
@@ -23219,7 +23147,6 @@
 28803	The Works of Mark Twain: An Index of all Project Gutenberg Editions	Mark Twain
 28804	Oswald Bastable and Others	E. Nesbit
 28805	Dorothy's House Party	Evelyn Raymond
-28812	Every Girl's Book	George Frank Butler
 28813	The Electronic Mind Reader: A Rick Brant Science-Adventure Story	Harold L. Goodwin
 28814	Letters to his wife Mary Borrow	George Borrow
 28815	The Bridge of the Gods: A Romance of Indian Oregon. 19th Edition.	Frederic Homer Balch
@@ -23383,7 +23310,6 @@
 29053	Raiders Invisible	Desmond Winter Hall
 29054	Orthodoxy: Its Truths And Errors	James Freeman Clarke
 29055	The Present State of Virginia	Hugh Jones
-29056	Almost A Man	Mary Wood-Allen
 29057	Address delivered by Hon. Henry H. Crapo, Governor of Michigan, before the Central Michigan Agricultural Society, at their Sheep-shearing Ex	Henry Howland Crapo
 29058	A New Orchard And Garden: or, The best way for planting, grafting, and to make any ground good, for a rich Orchard: Particularly in the Nort	William Lawson
 29059	The World Beyond	Ray Cummings
@@ -24005,7 +23931,6 @@
 29821	Shakespeare Jest-Books: Reprints of the Early and Very Rare Jest-Books Supposed to Have Been Used by Shakespeare	
 29822	Rescue Squad	Thomas J. O'Hara
 29824	Diana	Susan Warner
-29827	The Life and Amours of the Beautiful, Gay and Dashing Kate Percival: The Belle of the Delaware	Kate Percival
 29828	Is He Popenjoy?	Anthony Trollope
 29829	Hair Breadth Escapes: Perilous incidents in the lives of sailors and travelers in Japan, Cuba, East Indies, etc., etc.	T. S. Arthur
 29832	Second Sight	Basil Wells
@@ -24054,11 +23979,9 @@
 29893	History of Religion: A Sketch of Primitive Religious Beliefs and Practices, and of the Origin and Character of the Great Systems	Allan Menzies
 29894	A Romance of the West Indies	Eugène Sue
 29895	Criminal Man, According to the Classification of Cesare Lombroso	Gina Lombroso
-29896	Sex--The Unknown Quantity: The Spiritual Function of Sex	Alexander J. McIvor-Tyndall
 29897	Runaway	Joseph Samachson
 29899	Marriage Enrichment Retreats: Story of a Quaker Project	D. R. Mace
 29902	Changing Winds: A Novel	St. John G. Ervine
-29903	The sexual question	Auguste Forel
 29904	Thoughts on Art and Life	da Vinci Leonardo
 29906	Modern Painters, Volume 2 (of 5)	John Ruskin
 29907	Modern Painters, Volume 1 (of 5)	John Ruskin
@@ -24329,7 +24252,6 @@
 30251	Disqualified	Charles L. Fontenay
 30252	The Four-Faced Visitors of Ezekiel	Arthur W. Orton
 30253	The Philippine Islands, 1493-1898 - Volume 40 of 55, 1690-1691: Explorations by Early Navigators, Descriptions of the Islands and Their Peop	
-30254	The Romance of Lust: A classic Victorian erotic novel	Anonymous
 30255	The Skull	Philip K. Dick
 30256	The Heart of the New Thought	Ella Wheeler Wilcox
 30257	The Founder of New France: A Chronicle of Champlain	Charles W. Colby
@@ -24375,7 +24297,6 @@
 30303	The Passing of Ku Sui	Anthony Gilmore
 30304	Psichopath	Randall Garrett
 30305	DP	Arthur Dekker Savage
-30306	Religion & Sex: Studies in the Pathology of Religious Development	Chapman Cohen
 30307	Hawk Carse	Anthony Gilmore
 30308	Hanging by a Thread	Randall Garrett
 30309	How to Study	George Fillmore Swain
@@ -24742,7 +24663,6 @@
 30746	The Last Straw	William J. Smith
 30747	Seaport in Virginia: George Washington's Alexandria	Gay Montague Moore
 30749	Ringan Gilhaize, or, The Covenanters	John Galt
-30750	The Sex Worship and Symbolism of Primitive Races: An Interpretation	Sanger Brown
 30752	Vestiges of the Mayas: or, Facts Tending to Prove That Communications and Intimate Relations Must Have Existed, in Very Remote Times, Betwee	Augustus Le Plongeon
 30754	The Stones of Venice, Volume 1 (of 3)	John Ruskin
 30755	The Stones of Venice, Volume 2 (of 3),	John Ruskin
@@ -25211,7 +25131,6 @@
 31349	Satan and the Comrades	Ralph Bennitt
 31350	Bible Studies in the Life of Paul, Historical and Constructive	Henry T. Sell
 31351	A Record of Study in Aboriginal American Languages	Daniel G. Brinton
-31352	Sex-education: A series of lectures concerning knowledge of sex in its relation to human life	Maurice A. Bigelow
 31353	Personal recollections of the war of 1861	Charles A. Fuller
 31354	Death	Maurice Maeterlinck
 31355	To Each His Star	Bryce Walton
@@ -25362,8 +25281,6 @@
 31540	Marguerite De Roberval: A Romance of the Days of Jacques Cartier	Thomas Guthrie Marquis
 31542	Pierre and Luce	Romain Rolland
 31543	A Concise Anglo-Saxon Dictionary: For the Use of Students	J. R. Clark Hall
-31545	Studies in Spermatogenesis (Part 1 of 2)	N. M. Stevens
-31546	Studies in Spermatogenesis (Part 2 of 2)	N. M. Stevens
 31547	Youth	Isaac Asimov
 31548	A Succinct Account of the Plague at Marseilles: Its Symptoms and the Methods and Medicines Used for Curing It	François Chicoyneau
 31549	The Battle of the Big Hole: A History of General Gibbon's Engagement with Nez Percés Indians in the Big Hole Valley, Montana, August 9th, 18	G. O. Shields
@@ -25459,7 +25376,6 @@
 31667	The Nephews: A Play, in Five Acts.	August Wilhelm Iffland
 31668	The Serapion Brethren, Vol. II	E. T. A. Hoffmann
 31670	A Discourse for the Time, delivered January 4, 1852 in the First Congregational Unitarian Church	William Henry Furness
-31671	Plain Talks on Avoided Subjects	Henry N. Guernsey
 31672	The Triads of Ireland	
 31673	The Rose of Paradise: Being a detailed account of certain adventures that happened to captain John Mackra, in connection with the famous pir	Howard Pyle
 31674	Comments on the Taxonomic Status of Apodemus peninsulae, with Description of a New Subspecies from North China	J. Knox Jones
@@ -25509,7 +25425,6 @@
 31729	The Apple: The Kansas Apple, the Big Red Apple; the Luscious, Red-Cheeked First Love of the Farmer's Boy; the Healthful, Hearty Heart of the	
 31730	Subspeciation in the Meadow Mouse, Microtus montanus, in Wyoming and Colorado	Sydney Anderson
 31731	Aus meinem Königreich: Tales from the Carpathian Mountains	Carmen Sylva
-31732	The sex side of life	Mary Ware Dennett
 31734	Extract from a Sermon Delivered at the Bulfinch-Street Church, Boston, Jan. 9, 1853, the Sunday Following the Interment of the Late Amos Law	Frederick T. Gray
 31735	The Psilent Partner	Edward S. Staub
 31736	Star Performer	Robert Shea
@@ -25611,7 +25526,6 @@
 31858	Ancestors: A Novel	Gertrude Franklin Horn Atherton
 31859	Blackwood's Edinburgh Magazine, Volume 61, No. 377, March 1847	Various
 31860	The Red Symbol	John Ironside
-31861	Almost a Woman	Mary Wood-Allen
 31862	The Story of Sitka: The Historic Outpost of the Northwest Coast; The Chief Factory of the Russian American Company	Clarence Leroy Andrews
 31864	Henry VIII and His Court: 6th edition	Herbert Beerbohm Tree
 31866	Hansford: A Tale of Bacon's Rebellion	St. George Tucker
@@ -26522,7 +26436,6 @@
 32903	The Victor	Bryce Walton
 32904	The Huddlers	William Campbell Gault
 32905	Mask of Death	Paul Ernst
-32906	Thy Name Is Woman	Bryce Walton
 32907	You Too Can Be A Millionaire	Noel M. Loomis
 32908	The Ruined Cities of Zululand	Hugh Mulleneux Walmsley
 32909	Zero the Slaver: A Romance of Equatorial Africa	Lawrence Fletcher
@@ -27414,7 +27327,6 @@
 33957	The Cabinet Minister: A farce in four acts	Arthur Wing Pinero
 33958	A Sister's Love: A Novel	W. Heimburg
 33959	The Reclaimers	Margaret Hill McCarter
-33960	What a Young Husband Ought to Know	Sylvanus Stall
 33962	The history of Company C, Seventh Regiment, O.V.I	Theodore Wilder
 33963	The Valiants of Virginia	Hallie Erminie Rives
 33964	The Man Who Rose Again	Joseph Hocking
@@ -27646,7 +27558,6 @@
 34238	Rural Rides	William Cobbett
 34240	Nevermore	Rolf Boldrewood
 34242	Chattanooga or Lookout Mountain and Missionary Ridge from Moccasin Point	Bradford Ripley Wood
-34243	The Headswoman	Kenneth Grahame
 34244	The Star-Gazers	George Manville Fenn
 34245	The Khedive's Country	George Manville Fenn
 34246	Of High Descent	George Manville Fenn
@@ -27693,7 +27604,6 @@
 34306	Fighting in Cuban waters	Edward Stratemeyer
 34307	Condensed guide for the Stanford revision of the Binet-Simon intelligence tests	Lewis M. Terman
 34308	Avarice--Anger: Two of the Seven Cardinal Sins	Eugène Sue
-34309	An Outline of Sexual Morality	Kenneth Ingram
 34311	Geographic Range of the Hooded Skunk, Mephitis macroura: With Description of a New Subspecies from Mexico	E. Raymond Hall
 34312	Encyclopaedia Britannica, 11th Edition, "Atherstone" to "Austria": Volume 2, Slice 8	Various
 34313	Literature in the Making, by Some of Its Makers	
@@ -28214,7 +28124,6 @@
 34962	Boon, The Mind of the Race, The Wild Asses of the Devil, and The Last Trump; Being a First Selection from the Literary Remains of George Boo	H. G. Wells
 34965	Irish History and the Irish Question	Goldwin Smith
 34966	Eidola	Frederic Manning
-34967	The Descent of Man and Selection in Relation to Sex, Vol. I	Charles Darwin
 34968	Mystery and Confidence: A Tale. Vol. 2	Elizabeth Sibthorpe Pinchard
 34970	Pierre; or The Ambiguities	Herman Melville
 34971	Among the Forest People	Clara Dillingham Pierson
@@ -28567,7 +28476,6 @@
 35398	Encyclopaedia Britannica, 11th Edition, "Equation" to "Ethics": Volume 9, Slice 7	Various
 35399	The Negro in the South: His Economic Progress in Relation to his Moral and Religious Development	W. E. B. Du Bois
 35400	Presidential Candidates: Containing Sketches, Biographical, Personal and Political, of Prominent Candidates for the Presidency in 1860	D. W. Bartlett
-35401	Friend Island	Francis Stevens
 35402	Poems & Ballads (First Series)	Algernon Charles Swinburne
 35403	From Bapaume to Passchendaele, 1917	Philip Gibbs
 35408	The Religion of Geology and Its Connected Sciences	Edward Hitchcock
@@ -29488,7 +29396,6 @@
 36517	Amusing prose chap-books	
 36518	All Men are Ghosts	L. P. Jacks
 36519	The Childhood of Distinguished Women	Selina A. Bower
-36520	The Descent of Man and Selection in Relation to Sex, Vol. II (1st Edition)	Charles Darwin
 36521	Pietro Vannucci, called Perugino	George C. Williamson
 36522	The Trail of the Axe: A Story of Red Sand Valley	Ridgwell Cullum
 36523	The Last Straw	Harold Titus
@@ -29762,7 +29669,6 @@
 36837	The Lure of the Pen: A Book for Would-Be Authors	Flora Klickmann
 36838	Camp Fires of the Wolf Patrol	Alan Douglas
 36840	The Making of an Apostle	R. J. Campbell
-36841	Mundus Foppensis: The Fop Display'd	
 36842	The Issue: The Case for Sinn Fein	Lector
 36843	The Works of Daniel Webster, Volume 1	Daniel Webster
 36844	In New England Fields and Woods	Rowland Evans Robinson
@@ -29880,7 +29786,6 @@
 36984	Fifty Contemporary One-Act Plays	
 36985	The eBook is 40 (1971-2011)	Marie Lebert
 36988	An Englishman's View of the Battle between the Alabama and the Kearsarge: An Account of the Naval Engagement in the British Channel, on Sund	Frederick Milnes Edge
-36989	Some Phases of Sexual Morality and Church Discipline in Colonial New England	Charles Francis Adams
 36991	The ghosts of their ancestors	Weymer Jay Mills
 36992	The Ontario Archives: Scope of its Operations	Alexander Fraser
 36993	Body, Parentage and Character in History: Notes on the Tudor Period	Furneaux Jordan
@@ -30174,7 +30079,6 @@
 37353	Stories of Great Musicians	Kathrine Lois Scobey
 37354	Condensation of Determinants: Being a New and Brief Method for Computing their Arithmetical Values	Lewis Carroll
 37355	Pray You, Sir, Whose Daughter?	Helen H. Gardener
-37356	Sex-Love, and Its Place in a Free Society	Edward Carpenter
 37357	Annie o' the Banks o' Dee	Gordon Stables
 37358	Determinism or Free-Will?	Chapman Cohen
 37359	Motor Truck Logging Methods: Engineering Experiment Station Series, Bulletin No. 12	Frederick Malcolm Knapp
@@ -30525,7 +30429,6 @@
 37765	Some Pioneers and Pilgrims on the Prairies of Dakota: Or, From the Ox Team to the Aeroplane	John B. Reese
 37766	Strange Stories from the Lodge of Leisures	Songling Pu
 37767	The Phil May Album	Phil May
-37770	Ecstasy, A Study of Happiness: A Novel	Louis Couperus
 37772	Pioneer Day Exercises	Mich.) Ladies' Library Association (Schoolcraft
 37773	A Memoir of Sir Edmund Andros, Knt., Governor of New England, New York and Virginia, &c., &c.	William Henry Whitmore
 37774	Considerations on Religion and Public Education: With remarks on the speech of M. Dupont delivered in the National Convention of France, tog	Hannah More
@@ -30923,7 +30826,6 @@
 38268	Aspects of Modern Opera: Estimates and Inquiries	Lawrence Gilman
 38269	A History of the Philippines	David P. Barrows
 38270	The Atlantic Monthly, Volume 20, No. 120, October, 1867: A Magazine of Literature, Science, Art, and Politics	Various
-38273	Is the Bible Indictable?: Being an Enquiry whether the Bible Comes within the Ruling of the Lord Chief Justice as to Obscene Literature	Annie Besant
 38274	Ecclesiastical Curiosities	
 38275	Are these Things So? (1740) The Great Man's Answer to Are These things So: (1740)	James Miller
 38276	The Cruise of the Snowbird: A Story of Arctic Adventure	Gordon Stables
@@ -31145,7 +31047,6 @@
 38545	The Pilot's Daughter: an account of Elizabeth Cullingham	Francis Cunningham
 38549	The Complete Works of Richard Crashaw, Volume I	Richard Crashaw
 38550	The Complete Works of Richard Crashaw, Volume II	Richard Crashaw
-38551	The Crux: A Novel	Charlotte Perkins Gilman
 38552	Select List of Books ... Relating to the Far East	
 38553	Emmy Lou's Road to Grace: Being a Little Pilgrim's Progress	George Madden Martin
 38554	The Crisis of Eighteen Hundred and Sixty-One in the Government of the United States.: Its Cause, and How It Should Be Met	Abel D. Streight
@@ -32829,7 +32730,6 @@
 40620	Hilda's Mascot: A Tale of "Maryland, My Maryland"	Mary E. Ireland
 40621	Little Tony of Italy	Madeline Brandeis
 40622	Stories from Virgil	Alfred John Church
-40623	Private Sex Advice to Women: For Young Wives and those who Expect to be Married	Robert B. Armitage
 40624	A Scrap-Book of Elementary Mathematics: Notes, Recreations, Essays	William Frank White
 40626	Punch, or the London Charivari, Volume 93, December 24, 1887	Various
 40628	The Iron Ration: Three Years in Warring Central Europe	George Abel Schreiner
@@ -33368,7 +33268,6 @@
 41252	The Assault: Germany Before the Outbreak and England in War-Time	Frederic William Wile
 41253	History of the Reformation of the Sixteenth Century, Volume 3	J. H. Merle d'Aubigné
 41254	Notes and Queries, Vol. V, Number 130, April 24, 1852: A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists,	Various
-41256	Memoirs of Emma Courtney	Mary Hays
 41258	Memoirs of the Life and Labours of the Rev. Samuel Marsden, of Paramatta, Senior Chaplain of New South Wales; and of His Early Connexion wit	Samuel Marsden
 41259	Dan Carter and the Haunted Castle	Mildred A. Wirt
 41260	Dan Carter-- Cub Scout	Mildred A. Wirt
@@ -34057,7 +33956,6 @@
 42072	The Cathedral Builders: The Story of a Great Masonic Guild	Leader Scott
 42073	Electric Gas Lighting: How to Install Electric Gas Ignition Apparatus	H. S. Norrie
 42074	The Spirit Lake Massacre	Thomas Teakle
-42075	Harris's List of Covent Garden Ladies: or Man of Pleasure's Kalendar for the Year, 1788	Anonymous
 42076	Contrasted Songs	Marian Longfellow
 42077	The Boy Scouts at the Panama Canal	John Henry Goldfrap
 42078	The Letters of Jane Austen: Selected from the compilation of her great nephew, Edward, Lord Bradbourne	Jane Austen
@@ -37981,7 +37879,6 @@
 47181	Appletons' Popular Science Monthly, February 1900: Vol. 56, November, 1899 to April, 1900	Various
 47182	The Vitality of Mormonism: Brief Essays on Distinctive Doctrines of the Church of Jesus Christ of Latter-day Saints	James E. Talmage
 47183	Appletons' Popular Science Monthly, April 1900: Vol. 56, Nov. 1899 to April, 1900	Various
-47185	Schenk's Theory: The Determination of Sex	Samuel Leopold Schenk
 47186	Model Women	William Anderson
 47187	Steam Shovels and Steam Shovel Work	Edward Adolph Hermann
 47190	Foot-prints of a letter carrier; or, a history of the world's correspondece	James Rees
@@ -38216,7 +38113,6 @@
 47498	Birds and All Nature, Vol. 4, No. 1, July 1898: Illustrated by Color Photography	Various
 47499	Philosophy in Sport Made Science in Earnest: Being an Attempt to Illustrate the First Principles of Natural Philosophy by the Aid of Popular	John Ayrton Paris
 47500	Bird-Lore, Volume I—1899	Various
-47501	Married Love: A New Contribution to the Solution of Sex Difficulties	Marie Carmichael Stopes
 47505	Louis Pasteur: His Life and Labours	René Vallery-Radot
 47506	The Coming of the Fairies	Arthur Conan Doyle
 47507	Golden Grain Garnered from the World's Great Harvest-field of Knowledge: Comprising Selections from the Ablest Modern Writers of Prose, Poet	
@@ -38550,7 +38446,6 @@
 47942	Chats on Oriental China	J. F. Blacker
 47943	The Curiosities of Dudley and the Black Country, From 1800 to 1860: Also an Account of the Trials and Sufferings of Dud Dudley, with His Met	C. F. G. Clark
 47944	The Admiral: A Romance of Nelson in the Year of the Nile	Douglas Brooke Wheelton Sladen
-47947	Self Knowledge and Guide to Sex Instruction: Vital Facts of Life for All Ages	Thomas W. Shannon
 47948	The archæology and prehistoric annals of Scotland	Daniel Wilson
 47949	A True Account of the Battle of Jutland, May 31, 1916	Thomas Goddard Frothingham
 47950	Main Currents in Nineteenth Century Literature - 5. The Romantic School in France	Georg Brandes
@@ -40100,7 +39995,6 @@
 50042	The Forgery; or, Best Intentions.	G. P. R. James
 50043	Poems	Maurice Maeterlinck
 50044	Romantic legends of Spain	Gustavo Adolfo Bécquer
-50045	The Art of Kissing: Curiously, Historically, Humorously, Poetically Considered	Will Rossiter
 50046	The Writings of Thomas Jefferson, Vol. 2 (of 9): Being His Autobiography, Correspondence, Reports, Messages, Addresses, and Other Writings, 	Thomas Jefferson
 50047	The Old Sixth Regiment, Its War Record, 1861-5	Charles K. Cadwell
 50048	The Diary of a Turk	Çerkesseyhizade Halil Halit
@@ -40819,7 +40713,6 @@
 51009	Picture Bride	Joseph Samachson
 51010	The Novel; what it is	F. Marion Crawford
 51011	The Ghost Camp; or, the Avengers	Rolf Boldrewood
-51015	Moral Poison in Modern Fiction	R. Brimley Johnson
 51016	The Pipes of War: A Record of Achievements of Pipers of Scottish and Overseas Regiments during the War, 1914-18	B. G. Seton
 51017	Anecdotes of the Learned Pig: With Notes, Critical and Explanatory, and Illustrations from Bozzy, Piozzi &c. &c.	James Boswell
 51018	Three Days in the Village, and Other Sketches.: Written from September 1909 to July 1910.	Leo Tolstoy
@@ -40927,7 +40820,6 @@
 51143	The Waterloo Roll Call: With Biographical Notes and Anecdotes	Charles Dalton
 51145	Asmodeus; or, The Devil on Two Sticks	Alain René Le Sage
 51148	Common Denominator	John D. MacDonald
-51150	Venus is a Man's World	William Tenn
 51152	Appointment In Tomorrow	Fritz Leiber
 51153	The Semantic War	Bill Clothier
 51154	Fairlop and Its Founder; or, Facts and Fun for the Forest Frolickers.	Famed First Friday Fairgoer
@@ -41621,7 +41513,6 @@
 52056	The Mysteries of London, v. 3/4	George W. M. Reynolds
 52057	Abandonment; or, Absolute Surrender to Divine Providence	Jean Pierre de Caussade
 52058	Isle of Wight	A. R. Hope Moncrieff
-52059	Anthologica Rarissima: The Way of a Virgin: Being excerpts from rare, curious and diverting books	
 52060	The Sorceress (complete)	Mrs. Oliphant
 52061	A Book of the Pyrenees	S. Baring-Gould
 52066	Verses popular and humorous	Henry Lawson
@@ -42202,7 +42093,6 @@
 52885	Scenes in North Wales: With Historical Illustrations, Legends, and Biographical Notices	G. N. Wright
 52886	My Year of the Great War	Frederick Palmer
 52887	Eclectic Magazine of Foreign Literature, Science, and Art, March 1885	Various
-52888	What Every Girl Should Know	Margaret Sanger
 52889	The chronicles of Enguerrand de Monstrelet, Vol. 04 [of 13]	Enguerrand de Monstrelet
 52891	Motor Matt's Make Up; or, Playing a New Rôle	Stanley R. Matthews
 52896	Life and Travel in India: Being Recollections of a Journey Before the Days of Railroads	Anna Harriette Leonowens
@@ -42250,7 +42140,6 @@
 52956	A Bitter Heritage: A Modern Story of Love and Adventure	John Bloundelle-Burton
 52957	The Land of Bondage: A Romance	John Bloundelle-Burton
 52958	Revelations of Divine Love	of Norwich Julian
-52959	Women's wages	William Smart
 52962	Hugh Gwyeth: A Roundhead Cavalier	Beulah Marie Dix
 52963	Cuchulain, the Hound of Ulster	Eleanor Hull
 52964	Patty's Motor Car	Carolyn Wells
@@ -42371,7 +42260,6 @@
 53117	Motion Picture Directing: The Facts and Theories of the Newest Art	Peter Milne
 53118	Excursions in Victorian Bibliography	Michael Sadleir
 53120	When All the Woods Are Green: A Novel	S. Weir Mitchell
-53121	Love: A Treatise on the Science of Sex-attraction: for the use of Physicians and Students of Medical Jurisprudence	Bernard Simon Talmey
 53122	The Story of the American Merchant Marine	John Randolph Spears
 53123	The Trouble with Truth	Julian F. Grow
 53124	The War of Women, Volume 1	Alexandre Dumas
@@ -42646,7 +42534,6 @@
 53508	Airplane Photography	Herbert Eugene Ives
 53509	Joshua Marvel	B. L. Farjeon
 53510	Sketch of the Sikhs: A Singular Nation Who Inhabit the Provinces of Penjab, Situated Between the Rivers Jumna and Indus	John Malcolm
-53513	Hands Around [Reigen]: A Cycle of Ten Dialogues	Arthur Schnitzler
 53515	The Mystery Boys and Captain Kidd's Message	Van Powell
 53516	This Misery of Boots	H. G. Wells
 53518	Right Tackle Todd	Ralph Henry Barbour
@@ -42821,7 +42708,6 @@
 53756	The Judgement of Valhalla	Gilbert Frankau
 53758	Down South	Duffus Hardy
 53762	The Somme, Volume 2. The Second Battle of the Somme (1918): (Amiens, Montdidier, Compiègne)	
-53763	The Intermediate Sex: A Study of Some Transitional Types of Men and Women	Edward Carpenter
 53764	The Tower Menagerie	Edward Turner Bennett
 53765	Kabumpo in Oz	Ruth Plumly Thompson
 53766	Merry Tales	Eleanor L. Skinner
@@ -43524,7 +43410,6 @@
 54666	International May Day and American Labor Day: A Holiday Expressing Working Class Emancipation Versus a Holiday Exalting Labor's Chains	Boris Reinstein
 54667	Two Centuries of Shipbuilding by the Scotts at Greenock	Scotts' Shipbuilding & Engineering Co. Ltd.
 54669	Kitty Alone: A Story of Three Fires (vol. 2 of 3)	S. Baring-Gould
-54672	Les Bijoux Indiscrets, or, The Indiscreet Toys	Denis Diderot
 54673	Sir Harry: A Love Story	Archibald Marshall
 54674	White Motley: A Novel	Max Pemberton
 54675	Harper's Round Table, March 10, 1896	Various
@@ -45128,7 +45013,6 @@
 56776	Practical Hand Book of Gas, Oil and Steam Engines: Stationary, Marine, Traction; Gas Burners, Oil Burners, Etc.; Farm, Traction, Automobile,	John B. Rathbun
 56777	The Evolution of Naval Armament	Frederick Leslie Robertson
 56778	The Philippine Islands, 1493-1898; Volume 49: Explorations by early navigators, descriptions of the islands and their peoples, their history	
-56779	The Erotic Motive in Literature	Albert Mordell
 56780	The Hemlock Avenue Mystery	Lily A. Long
 56781	Midnight Sunbeams; or, Bits of Travel Through the Land of the Norseman	Edwin Coolidge Kimball
 56783	Thrills of a Bell Boy	Samuel E. Kiser
@@ -45176,7 +45060,6 @@
 56843	Silanus the Christian	Edwin Abbott Abbott
 56844	The Drawings of Leonardo da Vinci	
 56845	Harper's Round Table, April 28, 1896	Various
-56846	What Every Mother Should Know; or, How Six Little Children Were Taught The Truth	Margaret Sanger
 56849	Camp Fire Girls in War and Peace	Isabel Hornibrook
 56850	The Night the Mountain Fell: The Story of the Montana-Yellowstone Earthquake	Edmund Christopherson
 56851	Shakspeare's Mental Photographs	William Shakespeare
@@ -45492,7 +45375,6 @@
 57277	A Dreamer's Tales	Lord Dunsany
 57280	The Fern Bulletin, April 1912: A Quarterly Devoted to Ferns	Various
 57283	The Century of the Child	Ellen Key
-57284	Manual of Classical Erotology (De figuris Veneris)	
 57287	The Diary of a French Private: War-Imprisonment, 1914-1915	Gaston Riou
 57288	Indians of the Mesa Verde	Don Watson
 57289	Studies in Irish history, 1603-1649, second series	
@@ -45637,8 +45519,6 @@
 57456	The Sufferings and Escape of Capt. Chas. H. Brown From an Awful Imprisonment by Chilian Convicts	Charles H. Brown
 57457	The Book of Husbandry	Anthony Fitzherbert
 57458	Sacred Mysteries Among the Mayas and the Quiches, 11,500 Years Ago: Their relation to the sacred mysteries of Egypt, Greece, Chaldea and Ind	Augustus Le Plongeon
-57459	Reprint of Two Tracts: 1. An essay on gleets. 2. An enquiry into the nature, cause, and cure of a singular disease of the eyes	Jean Paul Marat
-57460	The genetic and the operative evidence relating to secondary sexual characters	Thomas Hunt Morgan
 57462	Jacquette, a Sorority Girl	Grace Ethelwyn Cody
 57463	Early Typography	William Skeen
 57464	Ten Degrees Backward	Ellen Thorneycroft Fowler
@@ -45689,7 +45569,6 @@
 57520	Folk Lore Notes. Vol. II—Konkan	A. M. T. Jackson
 57521	The Junior Classics, Volume 2: Folk Tales and Myths	
 57522	The Junior Classics, Volume 9: Stories of To-day	
-57523	Confidential Chats with Boys	William Lee Howard
 57524	Index for Works of Mary Gaunt: Hyperlinks to All Chapters of All Individual Ebooks	Mary Gaunt
 57526	Sarah Winnemucca's Practical Solution of the Indian Problem: A Letter to Dr. Lyman Abbot of the "Christian Union"	Elizabeth Palmer Peabody
 57527	The great white way; a record of an unusual voyage of discovery, and some romantic love affairs amid strange surroundings	Albert Bigelow Paine
@@ -45712,7 +45591,6 @@
 57545	Letter on Corpulence, Addressed to the Public	William Banting
 57546	Émile Zola, Novelist and Reformer: An Account of His Life & Work	Ernest Alfred Vizetelly
 57548	The Principles of Leather Manufacture	H. R. Procter
-57551	Confidential Chats with Girls	William Lee Howard
 57554	The Comedy & Tragedy of the Second Empire: Paris Society in the Sixties; Including Letters of Napoleon III., M. Pietri, and Comte de la Chap	Edward Legge
 57555	The early life of Abraham Lincoln: containing many unpublished documents and unpublished reminiscences of Lincoln's early friends	Ida M. Tarbell
 57556	Doctor Rabbit and Ki-Yi Coyote	Thomas C. Hinkle
@@ -45728,7 +45606,6 @@
 57570	Famous composers and their works, Vol. 2	
 57573	Studies in the Evolutionary Psychology of Feeling	Hiram Miner Stanley
 57574	Sir Edwin Landseer	Frederic George Stephens
-57575	Motherhood and the Relationships of the Sexes	C. Gasquoine Hartley
 57576	A Method of Tanning without Bark	William Maple
 57577	Admiral's Light	Henry Milner Rideout
 57580	On Sunset Highways: A Book of Motor Rambles in California	Thos. D. Murphy
@@ -46380,7 +46257,6 @@
 58471	Partial Portraits	Henry James
 58472	Saint Vincent, with notes and publishers' prices	Francis John Hamilton Scott Napier
 58473	The Good Hope: (In "The Drama: A Quarterly Review of Dramatic Literature")	Herman Heijermans
-58475	Sexual Life of Primitive People	Hans Fehlinger
 58480	Perry's Saints; Or, The Fighting Parson's Regiment in the War of the Rebellion	James Moses Nichols
 58482	The Manchester and Glasgow Road, Volume 2 (of 2): This Way to Gretna Green	Charles G. Harper
 58483	Comenius and the Beginnings of Educational Reform	W. S. Monroe
@@ -47011,7 +46887,6 @@
 59276	Poems	Katherine Mansfield
 59277	Redeemed	Georgie Sheldon
 59282	Buster Bear's Twins	Thornton W. Burgess
-59283	Josiah Allen on the Woman Question	Marietta Holley
 59284	The American Bee Journal, Volume XXXIII, No. 4, January 25, 1894	Various
 59285	Until Life Do Us Part	Winston K. Marks
 59286	The Disadvantages and Opportunities of the Colored Youth	Reverdy C. Ransom
@@ -47192,7 +47067,6 @@
 59510	Dr. Southwood Smith: A Retrospect	Gertrude Hill Lewes
 59511	Sarah Bernhardt as I knew her	Pierre Berton
 59512	In the Wilds of South America	Leo E. Miller
-59514	After Some Tomorrow	Mack Reynolds
 59515	Z	Charles L. Fontenay
 59516	The Scamperers	Charles A. Stearns
 59517	Sink or Swim; or, Harry Raymond's Resolve	Horatio Alger
@@ -47433,7 +47307,6 @@
 59824	Selected Poems	Robert Frost
 59825	A Case of Sunburn	Charles L. Fontenay
 59826	The Unadjusted Girl, With Cases and Standpoint for Behavior Analysis	William Isaac Thomas
-59827	My Life and Loves, Vol. 1 (of 4)	Frank Harris
 59828	The String of Pearls; Or, The Barber of Fleet Street. A Domestic Romance.	James Malcolm Rymer
 59829	The Queer Folk of Fife: Tales from the Kingdom	David Pryde
 59830	History of the Conquest of Mexico; vol. 3/4	William Hickling Prescott
@@ -47752,14 +47625,12 @@
 60215	Galileo Galilei and the Roman Curia: From Authentic Sources	Karl von Gebler
 60216	Wehman Bros.' Irish Yarns Wit and Humor, No. 2	Anonymous
 60217	Souvenir Map and Guide for Tourists in the Black Hills of South Dakota: Maps prepared especially for the use of Automobile Tourists	Mitchell Dakota Engineering Company
-60219	The Sexes in Science and History: An inquiry into the dogma of woman's inferiority to man	Eliza Burt Gamble
 60220	The Camp in the Foot-Hills; or, Oscar on Horseback	Harry Castlemon
 60222	The Raid of Dover: A Romance of the Reign of Woman, A.D. 1940	Douglas Morey Ford
 60225	The preparation & mounting of microscopic objects	Thomas Davies
 60226	Ships & Ways of Other Days	E. Keble Chatterton
 60227	Three Sailor Boys; or, Adrift in the Pacific	Verney Lovett Cameron
 60228	Studies in Life from Jewish Proverbs	W. A. L. Elmslie
-60229	The Priest and the Acolyte: With an Introductory Protest by Stuart Mason	John Francis Bloxam
 60230	The Natural History of Pliny, Volume 2 (of 6)	the Elder Pliny
 60231	Virginia Dare: A Romance of the Sixteenth Century	E. A. B. Shackleford
 60233	The Gray Shadow: A Mystery Story For Boys	Roy J. Snell
@@ -47807,7 +47678,6 @@
 60279	Pele and Hiiaka: A Myth From Hawaii	Nathaniel Bright Emerson
 60280	A London Mosaic	Walter Lionel George
 60282	African Colonization by the Free Colored People of the United States, an Indispensable Auxiliary to African Missions.: A Lecture	David Christy
-60283	The Birds and the Bees	David E. Fisher
 60285	The Delmonico Cook Book: How to Buy Food, How to Cook It, and How to Serve It.	Alexander Filippini
 60286	The collected works of William Hazlitt, Vol. 03 (of 12)	William Hazlitt
 60288	Harper's Round Table, January 5, 1897	Various
@@ -48207,7 +48077,6 @@
 60820	Frances Mary Buss and her work for education	Annie E. Ridley
 60822	Studies on Epidemic Influenza: Comprising Clinical and Laboratory Investigations	University of Pittsburgh. School of Medicine
 60823	Harper's Round Table, March 2, 1897	Various
-60825	The Convent School; Or, Early Experiences of a Young Flagellant	Rosa Belinda Coote
 60826	How to Face Life	Stephen S. Wise
 60829	The Upside-Down Captain	Jim Harmon
 60830	How to Study Architecture	Charles H. Caffin
@@ -48306,7 +48175,6 @@
 60965	A Righted Wrong: A Novel. Volume 2 (of 3)	Edmund Yates
 60966	A Righted Wrong: A Novel. Volume 3 (of 3)	Edmund Yates
 60967	A Change in the Cabinet	Hilaire Belloc
-60968	The Sexual Life of Our Time in Its Relations to Modern Civilization: Translated from the Sixth German Edition	Iwan Bloch
 60969	A Summer in Maryland and Virginia; Or, Campaigning with the 149th Ohio Volunteer Infantry.: A Sketch of Events Connected with the Service of	George Perkins
 60970	Ben Bruce: Scenes in the Life of a Bowery Newsboy	Horatio Alger
 60972	A Practical Hand-book of Drawing for Modern Methods of Reproduction	Charles G. Harper
@@ -48420,7 +48288,6 @@
 61121	The Lay of the Sheriff	Philip Lybbe Powys Lybbe
 61122	Letters from England, Volume 1 (of 3)	Robert Southey
 61123	Shafting, Pulleys, Belting and Rope Transmission	Hubert E. Collins
-61124	Psychoanalysis and Love	André Tridon
 61125	Historical Record of the Nineteenth, or the First Yorkshire North Riding Regiment of Foot: Containing an account of the formation of the reg	Richard Cannon
 61126	Japan and the Pacific, and a Japanese View of the Eastern Question	Manjiro Inagaki
 61127	London and Its Environs Described, vol. 4 (of 6): Containing an Account of Whatever is Most Remarkable for Grandeur, Elegance, Curiosity or 	Anonymous
@@ -48786,7 +48653,6 @@
 61618	Kobiety (Women): A Novel of Polish Life	Zofia Nałkowska
 61619	Six giants and a griffin, and other stories	Sarah Elizabeth Birdsall Otis
 61620	The mark of Zorro	Johnston McCulley
-61621	A Treatise on the Crime of Onan: Illustrated with a Variety of Cases, Together with the Method of Cure	S. A. D. Tissot
 61622	The Discovery of Radium: Address by Madame M. Curie at Vassar College	Marie Curie
 61624	The Fall of Ulysses: An Elephant Story	Charles Dwight Willard
 61625	Fiction Writers on Fiction Writing: Advice, opinions and a statement of their own working methods by more than one hundred authors	
@@ -48857,7 +48723,6 @@
 61726	Through Afro-America: An English Reading of the Race Problem	William Archer
 61727	How to Teach Reading in the Public Schools	S. H. Clark
 61728	Two, by Tricks: A Novel	Edmund Yates
-61729	Sex & Character: Authorised Translation from the Sixth German Edition	Otto Weininger
 61730	Superstitions of the Highlands & Islands of Scotland: Collected Entirely from Oral Sources	John Gregorson Campbell
 61731	The Footprints of the Jesuits	Richard W. Thompson
 61732	Experimental Mechanics: A Course of Lectures Delivered at the Royal College of Science for Ireland	Robert S. Ball
@@ -49271,7 +49136,6 @@
 62297	The Patchwork Papers	E. Temple Thurston
 62298	The Impending Sword: A Novel (Vol. 3 of 3)	Edmund Yates
 62299	A Discourse on Trade, and Other Matters Relative to it	John Cary
-62300	The Plague of Lust, Vol. 1 (of 2): Being a History of Venereal Disease in Classical Antiquity	Julius Rosenbaum
 62301	Canoemates: A Story of the Florida Reef and Everglades	Kirk Munroe
 62303	A winter of content	Laura Lee Davidson
 62304	Black'erchief Dick	Margery Allingham
@@ -49551,7 +49415,6 @@
 62702	The City of the Sacred Well	T. A. Willard
 62703	A Bill of Divorcement: A Play in Three Acts	Clemence Dane
 62704	The Natural History of Pliny, Volume 6 (of 6)	the Elder Pliny
-62705	The Book of Nature: Containing information for young people who think of getting married, on the philosophy of procreation and sexual interc	James Ashton
 62707	A Furnace of Earth	Hallie Erminie Rives
 62708	Canal Reminiscences: Recollections of Travel in the Old Days on the James River & Kanawha Canal	George William Bagby
 62709	Jonah: Christmas 1917	Aldous Huxley
@@ -49823,7 +49686,6 @@
 63076	The Yarn of Old Harbour Town	William Clark Russell
 63077	How To Build A 20-Foot Bi-Plane Glider	Alfred Powell Morgan
 63079	Chambers's Journal of Popular Literature, Science, and Art, No. 746, April 13, 1878	Various
-63081	Love's Coming-of-Age: A series of papers on the relations of the sexes	Edward Carpenter
 63083	The Marquis de Villemer	George Sand
 63084	St. Francis of Assisi	G. K. Chesterton
 63085	The Music of Spain	Carl Van Vechten
@@ -49942,7 +49804,6 @@
 63242	Hellenistic sculpture	Guy Dickins
 63243	Hope Farm Notes	Herbert W. Collingwood
 63245	"White man bery unsartin": "Nigger haint got no friends, no how"; the blackest chapter in the history of the Republican Party; the men who r	F. Colburn Adams
-63246	The Plague of Lust, Vol. 2 (of 2): Being a History of Venereal Disease in Classical Antiquity	Julius Rosenbaum
 63247	Chambers's Journal of Popular Literature, Science, and Art, No. 748, April 27, 1878	Various
 63249	The Philosophical Theory of the State	Bernard Bosanquet
 63250	Across the Chasm	Julia Magruder
@@ -50107,7 +49968,6 @@
 63474	Alien Equivalent	Richard Rein Smith
 63475	The Brides of Ool	Monette Cummings
 63476	A Man of the Moors	Halliwell Sutcliffe
-63477	Image of Splendor	Lu Kella
 63479	The Three Lovers	Frank Swinnerton
 63480	The Two Doves, and Other Tales.: Holiday tales, translated from the German.	Anonymous
 63481	The Baronial Halls, and Ancient Picturesque Edifices of England; Vol. 1 of 2	S. C. Hall
@@ -50179,7 +50039,6 @@
 63572	The Gold Thread; and, Wee Davie: Two Stories for the Young	Norman Macleod
 63573	Trust in God	Anonymous
 63574	The Rise of Universities	Charles Homer Haskins
-63577	Love Potions Through the Ages: A Study of Amatory Devices and Mores	Harry E. Wedeck
 63579	A Narrative of the Life and Travels of Mrs. Nancy Prince	Nancy Prince
 63580	The Loot of Cities: Being the Adventures of a Millionaire in Search of Joy (a Fantasia); and Other Stories	Arnold Bennett
 63581	The Age of Science: A Newspaper of the Twentieth Century	Frances Power Cobbe
@@ -50561,7 +50420,6 @@
 64072	Lake of Fire	Frank Belknap Long
 64073	Dateline: Mars	Richard Wilson
 64074	G. F. Watts	G. K. Chesterton
-64075	Captive of the Centaurianess	Poul Anderson
 64076	Out of the Dark Nebula	Milton L. Coe
 64077	A Description of a New-Invented Stove-Grate: Shewing Its Uses and Advantages Over All Others, Both in Point of Expence, and Every Purpose of	J. Durno
 64078	Nibble Rabbit Makes More Friends	John Breck
@@ -51236,7 +51094,6 @@
 65000	Familiar Studies in Homer	Agnes M. Clerke
 65001	The Story My Doggie Told to Me	Ralph Henry Barbour
 65002	The Birds of Australia, Vol. 1 of 7	John Gould
-65003	Porneiopathology: A Popular Treatise on Venereal and Other Diseases of the Male and Female Genital System; With Remarks on Impotence, Onanis	Robert James Culverwell
 65004	The Alhambra and the Kremlin: The South and the North of Europe	Samuel Irenæus Prime
 65005	An Illustrated Directory of the Specifications of All Domestic and Foreign Motor-cars and Motor Business Wagons, Gasoline, Steam and Electri	the automotive business magazine Motor
 65007	U.S. Marine Operations in Korea, 1950-1953, Volume 1 (of 5): The Pusan Perimeter	Lynn Montross
@@ -51330,7 +51187,6 @@
 65127	Menace From Vega	Randall Garrett
 65128	The Miserly Robot	R. J. Rice
 65129	How to Study Fiorillo: A detailed, descriptive analysis of how to practice these studies, based upon the best teachings of representative, m	Edith Lynwood Winn
-65130	The Power of Sexual Surrender	Marie Nyswander Robinson
 65132	Wild Pastures	Winthrop Packard
 65133	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 10, Vol. I, March 8, 1884	Various
 65134	The Women Who Make Our Novels	Grant M. Overton
@@ -51590,7 +51446,6 @@
 65443	Behind the Scenes in a Hotel	Consumers' League of New York City
 65445	Deep Waters; Or, A Strange Story	R. H. Crozier
 65446	Six Frightened Men	Robert Silverberg
-65447	Woman's World	Robert Silverberg
 65450	The Three Thieves of Japetus	Mark Reinsberg
 65451	Kill Me if You Can!	Randall Garrett
 65452	American Dangers and Duties	A. D. Mayo
@@ -51779,7 +51634,6 @@
 65696	The Girl's Own Paper, Vol. VIII, No. 366, January 1, 1887	Various
 65699	Life and death	A. Dastre
 65700	Report on the Migration of Birds in the Spring and Autumn of 1884. Sixth Report: (Vol. II No. 1)	J. A. Harvie-Brown
-65701	Why not? A book for every woman	Horatio Robinson Storer
 65704	Guide to the Geologic Map of Illinois	Illinois State Geological Survey
 65705	Forest Trees of Illinois (Third Edition)	Robert H. Mohlenbrock
 65706	Money-Saving Main Dishes	United States. Agricultural Research Service. Human Nutrition Research Division
@@ -52059,7 +51913,6 @@
 66038	Wee Wee Songs for Our Little Pets	Leila Lee
 66039	English Poems, Volume 01 (of 2)	Fernando Pessoa
 66040	English Poems, Volume 02 (of 2)	Fernando Pessoa
-66041	The Theory of Psychoanalysis	C. G. Jung
 66042	The Weapon From Eternity	Dwight V. Swain
 66044	Cinders	W. C. Tuttle
 66045	Creepin' Tintypes	W. C. Tuttle
@@ -52183,7 +52036,6 @@
 66180	Sketches	Nathaniel Parker Willis
 66181	Secret History of To-day: Being Revelations of a Diplomatic Spy	Allen Upward
 66182	Notes and Queries, Number 198, August 13, 1853: A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Geneologists, etc.	Various
-66183	Man-Trap	Hal Annas
 66184	His Royal Nibs	Onoto Watanna
 66185	Observations on the Oleum Jecoris Aselli, or Cod-liver Oil: Its nature, properties, mode of preparation, &c.	John Savory
 66186	The collected works of Henrik Ibsen, Vol. 02 (of 11)	Henrik Ibsen
@@ -52491,7 +52343,6 @@
 66562	Mission Work among the Negroes and the Indians: What Is Being Accomplished by Means of the Annual Collection Taken Up for Our Missions	Catholic Church. Commission for Catholic Missions among the Colored People and t
 66563	The Red Man's Rebuke	Simon Pokagon
 66564	The Heart's Domain	Georges Duhamel
-66565	Child Life and Sex Hygiene: A Remarkable Message	Otterbein Oscar Smith
 66566	The History of Philosophy in Islam	T. J. de Boer
 66568	Jane--Our Stranger: A Novel	Mary Borden
 66569	Flight Perilous!	Ray C. Noll
@@ -52828,8 +52679,6 @@
 67020	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 111, Vol. III, February 13, 1886	Various
 67021	The Sabbath: A Sermon	John Warton
 67022	Lyrics & Legends of Christmas-Tide	Clinton Scollard
-67025	Lives of Fair and Gallant Ladies. Vol 1	Pierre de Bourdeille Brantôme
-67026	Lives of Fair and Gallant Ladies. Vol 2.	Pierre de Bourdeille Brantôme
 67027	Turquois mosaic art in ancient Mexico	Marshall H. Saville
 67028	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 112, Vol. III, February 20, 1886	Various
 67029	Minos of Sardanes	Charles B. Stilson
@@ -52837,7 +52686,6 @@
 67031	A Letter to the Parishioners of Fulham	R. G. Baker
 67032	A Sermon preached at St. George's Church, Bolton, on Sunday, 7th January, 1838: occasioned by the death of the Rev. William Thistlewaite	James Slade
 67034	The Child and the Dream: A Christmas Story	Marion Cook Stow
-67035	Stop in Time: A word in season, from a faithful friend, on a very serious subject	Anonymous
 67036	Plain Sermons, preached at Archbishop Tenison's Chapel, Regent Street. Second Series	James Galloway Cowan
 67037	On the inaccuracies which probably exist in the census returns of ages	Thomas A. Welton
 67038	The radio gunner	Alexander Forbes
@@ -53173,7 +53021,6 @@
 67484	A United States Midshipman in Japan	Yates Stirling
 67485	The Little Fig-tree Stories	Mary Hallock Foote
 67486	Life of Christ	Giovanni Papini
-67487	The Stilled Patter	James E. Gunn
 67489	The Wreck of the Mail Steamer	Wilfred Thomason Grenfell
 67490	The old frontier: Te Awamutu, the story of the Waipa Valley: The missionary, the soldier, the pioneer farmer, early colonization, the war in	James Cowan
 67493	Tales of the Air Mail Pilots	Burt M. McConnell
@@ -53183,7 +53030,6 @@
 67497	The Fool	David Mason
 67498	Round-Up Time	Chester Cohen
 67500	A Copper Harvest; or, The Boys who Worked a Deserted Mine	Self-made man
-67501	Adolescence	Stephen Paget
 67502	Africa and the American Flag	Andrew H. Foote
 67503	Parts of Speech: Essays on English	Brander Matthews
 67504	A Woman's Quest: The life of Marie E. Zakrzewska, M.D.	Marie E. Zakrzewska
@@ -53314,7 +53160,6 @@
 67658	White Cockades: An Incident of the "Forty-Five"	Edward Prime-Stevenson
 67659	A Strange, Sad Comedy	Molly Elliot Seawell
 67661	Gallipoli Diary	John Graham Gillam
-67662	Our Changing Morality: A Symposium	
 67663	The Century Illustrated Monthly Magazine (December 1912): Vol. LXXXV: New Series Vol. LXIII, November 1912 to April 1913	
 67667	Ten Essays on Zionism and Judaism	Ahad Ha'am
 67668	Hints to Travellers, Scientific and General, Vol. 2: Tenth edition, revised and corrected	Royal Geographical Society (Great Britain)
@@ -53626,7 +53471,6 @@
 68073	Chambers's Journal of Popular Literature, Science, and Art, Fifth Series, No. 115, Vol. III, March 13, 1886	Various
 68074	Old Indian trails	Walter McClintock
 68075	The Lenni Lenape, or Delaware Indians	Edwin Robert Walker
-68077	Observations on the Operation and Use of Mercury in the Venereal Disease	Andrew Duncan
 68078	Chambers's journal of popular literature, science, and art, fifth series, No. 116, Vol. III, March 20, 1886	Various
 68080	Incidents of childhood	Anonymous
 68081	Address of Hon. Theodore Roosevelt, delivered at Boston, Mass., Saturday, April 27, 1912	Theodore Roosevelt
@@ -54410,7 +54254,6 @@
 69121	An outlaw's diary: revolution	Cécile Tormay
 69124	The hellflower	George O. Smith
 69125	The higher education of women	Emily Davies
-69126	The works of Mr. Thomas Brown, serious and comical : in prose and verse, with his remains in four volumes compleat; vol. II	Thomas Brown
 69127	Bromoil printing and bromoil transfer	Emil Mayer
 69128	The making of a mountaineer	George Ingle Finch
 69129	The story of a sawdust doll	Laura Lee Hope
@@ -55032,7 +54875,6 @@
 69935	The Safety First Club	William Theophilus Nichols
 69937	Shakespeare's Roman plays and their background	Mungo William MacCallum
 69938	Told in the twilight	F. E. Weatherly
-69939	Essays in medical sociology, Volume 1 (of 2)	Elizabeth Blackwell
 69943	The training of an infantry company	E. Kirkpatrick
 69945	Tahiti, the island paradise	Nicholas Senn
 69946	The wolf trail	Roger Pocock
@@ -55078,7 +54920,6 @@
 69994	The triumphs of perseverance and enterprise, recorded as examples for the young	Thomas Cooper
 69995	Report on the lands of the arid region of the United States, with a more detailed account of the lands of Utah	John Wesley Powell
 69996	The dawn in Russia	Henry Woodd Nevinson
-69998	Essays in medical sociology, Volume 2 (of 2)	Elizabeth Blackwell
 70000	Wakeman's handbook of Irish antiquities	W. F. Wakeman
 70002	The eternal savage	Edgar Rice Burroughs
 70004	Raggety	Mary Josephine White
@@ -55290,7 +55131,6 @@
 70280	The story of the Congo Free State	Henry Wellington Wack
 70281	St. Domingo, its revolution and its hero, Toussaint Louverture.	Charles Wyllys Elliott
 70282	Ella, a little schoolgirl of the sixties	Eva March Tappan
-70283	Is it I? A book for every man.	Horatio Robinson Storer
 70284	Dream tapestries	Louise Morey Bowman
 70285	The snow man	Laurence Housman
 70286	From flag to flag	Eliza Ripley
@@ -55920,7 +55760,6 @@
 71094	Re-creations	Grace Livingston Hill
 71095	The Yoga-Vasishtha Maharamayana of Valmiki, Vol. 3 (of 4), Part 1 (of 2)	Valmiki
 71096	The nightingale	H. C. Andersen
-71097	The unwelcome child	Henry Clarke Wright
 71098	Dorothy Harcourt's secret	Emma Dorothy Eliza Nevitte Southworth
 71099	Maggie Lee!	Mary Jane Holmes
 71100	Memoirs of a griffin	Francis John Bellew
@@ -56171,7 +56010,6 @@
 71437	The Chickamauga Dam and its environs	Robert Sparks Walker
 71438	Fine crochet and tatting	Spool Cotton Co.
 71439	Temptations	David Pinski
-71441	Mating center	Frank Belknap Long
 71442	An English woman-sergeant in the Serbian Army	Flora Sandes
 71444	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 127, vol. III, June 5, 1886	Various
 71447	Great Smoky Mountains National Park	United States. National Park Service
@@ -56191,7 +56029,6 @@
 71468	Chambers's Journal of Popular Literature, Science, and Art, fifth series, no. 129, vol. III, June 19, 1886	Various
 71470	Roderick, the last of the Goths	Robert Southey
 71471	Elegy in Autumn	Clinton Scollard
-71475	Jurgen and the law	
 71476	Grandfer's wonderful garden	Eleanora H. Stooke
 71477	Brave Bessie Westland	Emma Leslie
 71478	Railroad building, and other stories	Pansy
@@ -56446,7 +56283,6 @@
 71799	New-Englands plantation	Francis Higginson
 71800	Formula for murder	Milton A. Rothman
 71804	The romance of Isabel Lady Burton	Isabel Burton
-71805	Woman	Anthony M. Ludovici
 71806	Shuddering castle	Wilbur Finley Fauley
 71807	The story of rope	Plymouth Cordage Company
 71808	The binding of the Nile and the new Soudan	Sidney Cornwallis Peel
@@ -56520,7 +56356,6 @@
 71894	The retreat of the ten thousand	C. Witt
 71895	The World Court (Vol. I, No. 2, Sept. 1915)	Various
 71897	History for ready reference, Volume 6	J. N. Larned
-71898	Sexual ethics	Auguste Forel
 71899	Trial of the major war criminals before the International Military Tribunal, Nuremburg, 14 November 1945-1 October 1946, volume 17	Various
 71902	Captain Cranberry	Gladys Ruth Bridgham
 71904	Alcuin of York	G. F. Browne
@@ -56710,7 +56545,6 @@
 72133	The octopus	Henry Lee
 72134	The Bible of nature	Felix L. Oswald
 72138	Early explorers of Plymouth Harbor, 1525-1619	Henry F. Howe
-72140	The home-maker	Dorothy Canfield Fisher
 72141	Mysteries of the Libyan Desert	W. J. Harding King
 72142	Knights and their days	Dr. Doran
 72143	The manufacture of mineral and lake pigments	Josef Bersch
@@ -56775,7 +56609,6 @@
 72220	Pee-wee Harris in camp	Percy Keese Fitzhugh
 72221	Carità	Mrs. Oliphant
 72222	Jefferson and Hamilton	Claude G. Bowers
-72223	Lolly Willowes	Sylvia Townsend Warner
 72224	The Cornhill Magazine (vol. XLII, no. 250 new series, April 1917)	Various
 72225	The Cornhill Magazine (vol. XLII, no. 251 new series, May 1917)	Various
 72226	The first American King	George Gordon Hastings
@@ -57411,7 +57244,6 @@
 73140	Some religious and moral teachings of Al-Ghazzali	Ghazzali
 73141	American short stories	
 73142	"We"	Charles A. Lindbergh
-73144	Lady Chatterley's lover	D. H. Lawrence
 73145	The thought-feeders	R. R. Winterbotham
 73146	Forbidden flight	Chester Cohen
 73147	The legacy	Dick Hank
@@ -57712,7 +57544,6 @@
 73570	The mutual influence of Christianity and the Stoic school	James Henry Bryant
 73572	The shadow girl	Ray Cummings
 73575	The hounds of Tindalos	Frank Belknap Long
-73576	A kiss for the conqueror	Henry Slesar
 73577	My robot	Henry Slesar
 73578	The mystery of Deneb IV	Robert Silverberg
 73579	Marston and me	Thomson Burtis
@@ -58011,7 +57842,6 @@
 74022	Little Sally Waters	Ethel Calvert Phillips
 74023	A notched gun	Walt Coburn
 74024	The ghost of Lancelot Biggs	Nelson S. Bond
-74025	The judging of the priestess	Nelson S. Bond
 74032	The pirate's gold	Gordon Stables
 74033	Omnibuses and cabs	Henry Charles Moore
 74038	The call of the night rider	Albert Lee
@@ -58231,7 +58061,6 @@
 74354	Ancient Egyptian legends	Margaret Alice Murray
 74355	Army Boys marching into Germany	Homer Randall
 74356	Kittens	Svend Fleuron
-74357	The whore	Whore of Quality
 74358	Aircraft	Evan John David
 74359	Domestic medicine	William Buchan
 74360	Shipbuilding from its beginnings. Vol. 1 (of 3)	E. van Konijnenburg
@@ -58343,7 +58172,6 @@
 74550	Great short stories, Volume 3 (of 3)	
 74551	David goes voyaging	David Binney Putnam
 74553	Lycurgus	E. S. P. Haynes
-74554	Sex problems of man in health and disease	Moses Scholtz
 74555	The rhyme and reason of country life	
 74556	One thousand books for children	
 74558	A journey over land to India	Donald Campbell
@@ -58484,7 +58312,6 @@
 74773	The freed boy in Alabama	Anne M. Mitchell
 74774	People of the veil	Francis James Rennell Rodd Rennell of Rodd
 74776	The early court of Queen Victoria	Clare Jerrold
-74778	Keynotes	George Egerton
 74780	The illustrious Dr. Mathéus	Erckmann-Chatrian
 74782	The fate of Fenella	
 74783	Boynton bicycle railway system	Boynton Bicycle Railway Company
@@ -58977,7 +58804,6 @@
 75548	A time of terror	Douglas Morey Ford
 75550	Poppy Ott and the stuttering parrot	Leo Edwards
 75551	Reminiscences of the South Seas	John La Farge
-75552	Wild oats	James Oppenheim
 75553	Among the camps	Thomas Nelson Page
 75556	Little Metacomet	Hezekiah Butterworth
 75557	Merely the patient	Henry Howard Harper
@@ -59465,7 +59291,6 @@
 76394	The love of an uncrowned queen	W. H. Wilkins
 76397	Where the battle was fought	Charles Egbert Craddock
 76398	Women: an inquiry	Willa Muir
-76399	The way of a man	Thomas Dixon
 76400	Evelyn Manwaring	Greville John Chester
 76401	A survey of modernist poetry	Laura Riding
 76403	Provença	Ezra Pound
@@ -59739,7 +59564,6 @@
 76829	How to write photoplays	Embrie Zuver
 76830	Arts and crafts of old Japan	Stewart Dick
 76834	The Arctic legions	A. De Herries Smith
-76836	The common sense of sex	James Oppenheim
 76837	Three essays	Thomas Mann
 76838	Error's chains	Frank S. Dobbins
 76839	A knife in time	Ray Humphreys
@@ -60036,7 +59860,6 @@
 77270	Monthly supplement of the penny magazine of the Society for the Diffusion of Useful Knowledge, issue 37, September 29 to October 31, 1832	
 77271	Margaret Dashwood	Edith C. Hubback
 77274	Historic towns of the middle states	
-77276	Sex variant women in literature	Jeannette H. Foster
 77277	Narrative of the operations and recent discoveries within the pyramids, temples, tombs and excavations in Egypt and Nubia; vol. 1	Giovanni Battista Belzoni
 77278	The motives of men	George Albert Coe
 77279	The dwarf's spectacles, and other fairy tales	Max Simon Nordau
@@ -60463,7 +60286,6 @@
 77880	The Druid Path	Marah Ellis Ryan
 77881	Old Mexico and her lost provinces	William Henry Bishop
 77882	Life of George Washington, volume 4 of 5	Washington Irving
-77883	Is sex necessary?	James Thurber
 77884	The Pacific Coast scenic tour	Henry T. Finck
 77886	An historical account of all the voyages round the world, performed by English navigators, vol. 1 of 4	
 77890	The autobiography of a seaman (volume 2 of 2)	Thomas Cochrane Dundonald
@@ -60476,7 +60298,6 @@
 77900	Vile bodies	Evelyn Waugh
 77901	Puck in pasture	E. MacKinstry
 77902	"Moo-oo-oo-oo!"	Laurence Donovan
-77903	Manhood	Clement Wood
 77910	In the day's work	Daniel Berkeley Updike
 77911	Wolf Pass	William Byron Mowery
 77912	Campaign diary of a French officer	René Nicolas
@@ -60896,12 +60717,10 @@
 78506	Pilgrims of the night	Edward Ernest Swanstrom
 78507	African wanderings	Ferdinand Werne
 78508	The hand of power	Edgar Wallace
-78509	Sex at choice	Monteith Erskine
 78510	How the United States government works	Harry Hibschman
 78511	A comparison between the British sugar colonies and New England, as they relate to the interest of Great Britain	Anonymous
 78512	The golden fleece	A. L. O. E.
 78513	The new gas from radium	Ernest Rutherford
-78514	Homo-sexual life	William J. Fielding
 78515	Five and ten	Fannie Hurst
 78519	The art of scansion	Elizabeth Barrett Browning
 78520	The rise of a star	Edith Ayrton Zangwill
@@ -60944,7 +60763,6 @@
 78565	A mirror of Shalott	Robert Hugh Benson
 78566	A president is born	Fannie Hurst
 78567	Two ways of facing life	Florence E. Burch
-78569	Woman's sexual life	William J. Fielding
 78570	A mission to Gelele, King of Dahome, Vol. 1 (of 2)	Richard Francis Burton
 78571	A mission to Gelele, King of Dahome, Vol. 2 (of 2)	Richard Francis Burton
 78572	Quartet	Jean Rhys
@@ -61031,7 +60849,6 @@
 78684	Some Nigerian fertility cults	Percy Amaury Talbot
 78685	Hashknife and the Fantom Riders	W. C. Tuttle
 78686	Jack Brag, vol. 1 (of 3)	Theodore Edward Hook
-78687	The coming of the Amazons	Owen Johnson
 78688	The contrast, Volume 1 (of 3)	Constantine Henry Phipps Normanby
 78689	The contrast, Volume 2 (of 3)	Constantine Henry Phipps Normanby
 78690	The contrast, Volume 3 (of 3)	Constantine Henry Phipps Normanby
@@ -61520,7 +61337,6 @@
 79345	Stories of adventure, as told by adventurers	Edward Everett Hale
 79349	The geology and geography of Northern Nigeria	J. D. Falconer
 79350	Sketches in Bedlam	John Haslam
-79351	Naked holiday	Don Elliott
 79352	The cosmic cloud	Edmond Hamilton
 79354	How not to be a wallflower	John Woodworth
 79355	Phil's mother	Eglanton Thorne
@@ -61545,7 +61361,6 @@
 79378	Oracles of Nostradamus	Nostradamus
 79380	Collected poems of Alice Meynell	Alice Meynell
 79381	Evidence	Murray Leinster
-79382	Party girl	Don Elliott
 79383	Clever—?	Jack Woodford
 79384	Recluses	Raymond S. Spears
 79385	Five miles to Perdition	Henry Herbert Knibbs
@@ -61598,7 +61413,6 @@
 79449	The conquered	Naomi Mitchison
 79450	The moon era	Jack Williamson
 79452	Please stand by	Joseph I. Lawrence
-79453	Confessions of Zeno	Italo Svevo
 79455	The philosophical and mathematical commentaries of Proclus on the first book of Euclid's elements (Vol. 2 of 2)	Proclus
 79456	The heather field; and, Maeve	Edward Martyn
 79459	Midst granite hills	Eglanton Thorne
@@ -61669,7 +61483,6 @@
 79548	In the scarlet star	Jack Williamson
 79549	Mrs. Rule's foundlings	Annette Lyster
 79550	Kick formation	Ralph Henry Barbour
-79551	Ex-wife	Ursula Parrott
 79552	The castaways	James Otis
 79553	Drift and mastery	Walter Lippmann
 79554	Valiant dust	Katharine Fullerton Gerould
@@ -61721,7 +61534,6 @@
 79615	The poetical works of Anna Seward, Vol. 1 [of 3]	Anna Seward
 79616	The poetical works of Anna Seward, Vol. 2 [of 3]	Anna Seward
 79617	The poetical works of Anna Seward, Vol. 3 [of 3]	Anna Seward
-79620	Tama of the light country	Ray Cummings
 79621	The sewing circle meets at Mrs. Martin's	F. M. Kelly
 79623	Neptune speaks	Frank Richardson Pierce
 79624	Poems	Elizabeth Bibesco
@@ -61769,7 +61581,6 @@
 79677	The lake of life	Edmond Hamilton
 79678	The last woman	Thomas S. Gardner
 79680	Childhood	Alice Meynell
-79681	The hour before the dawn	Josephine Elizabeth Grey Butler
 79682	The ego and the id	Sigmund Freud
 79684	A bear-raising ride	Ray Humphreys
 79685	Brains—but scrambled	Ray Humphreys
@@ -61853,7 +61664,6 @@
 79797	The singular occurence at Styles	John Jakes
 79798	The mother's mission	Lucy Ellen Guernsey
 79799	Buried diamonds, Vol. 1 (of 3)	Sarah Tytler
-79800	Summertime affair	Don Elliott
 79801	Lord of Samarcand	Robert E. Howard
 79803	Climate, considered especially in relation to man	Robert DeCourcy Ward
 79804	White Lily	John Taine
@@ -61954,7 +61764,6 @@
 79912	The reports of the committees of the House of Representatives, made during the first session Thirty-ninth Congress, 1865-'66. Volume 3	United States. Congress
 79913	The next corner	Kate Jordan
 79914	Seasoned traveler	F. L. Wallace
-79915	Sin club	Don Elliott
 79916	Last night of summer	Alfred Coppel
 79917	The gates of pearl	David Mason
 79918	Release	Helen R. Hull
