@@ -1030,5 +1030,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "Value Investing"
+ },
+ {
+  "id": "breakneck-2026122512",
+  "title": "Breakneck",
+  "author": "Dan Wang",
+  "color": "#5a1e1e",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 829,
+  "source": "hourly",
+  "createdAt": 1798221284372,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "China is an engineering state; America a lawyerly society.",
+    "meaning": "Wang's core frame: China is run largely by engineers who solve problems by building, while the US is shaped by lawyers who solve them by procedure. Each mindset explains both what the country does well and where it fails.",
+    "apply": "For one company you cover, ask whether its home market rewards building or blocking. Note how that changes its growth runway."
+   },
+   {
+    "type": "idea",
+    "text": "Engineers at the top treat the country as a construction project.",
+    "meaning": "For decades much of China's senior leadership trained in engineering. That shows in a habit of setting physical targets, such as rail, power and housing, and pushing until they are met, with little patience for objections.",
+    "apply": "Read the background of the board and CEO of one holding. Ask how their training shapes what they choose to measure."
+   },
+   {
+    "type": "idea",
+    "text": "China builds at a speed the West has forgotten.",
+    "meaning": "Wang points to a high-speed rail network built in about fifteen years, plus vast bridges, dams and power capacity. Infrastructure shrinks distances and brings poorer inland regions into the national economy.",
+    "apply": "When valuing an infrastructure or materials name, check how long new projects take to permit and build. Time to build is a real cost."
+   },
+   {
+    "type": "idea",
+    "text": "The lawyerly state protects people but struggles to build anything.",
+    "meaning": "In the US, reviews, lawsuits and veto points give citizens strong protection against the state. The price is that transit lines, housing and power lines take decades and cost many times more than they should.",
+    "apply": "Map the approvals behind one real estate or utility project you follow. Price the delay risk into your case, not just the cost."
+   },
+   {
+    "type": "idea",
+    "text": "Process knowledge lives in workers, not in blueprints.",
+    "meaning": "Manufacturing skill is tacit: it sits in engineers and line workers who solve problems daily. Wang argues the US offshored this know-how and cannot simply buy it back, while places like Shenzhen kept compounding it.",
+    "apply": "List which skills in your team exist only in people's heads. Write down one process this week so the knowledge outlasts the person."
+   },
+   {
+    "type": "idea",
+    "text": "Capacity compounds: making things teaches you to make more things.",
+    "meaning": "Dense supply chains let firms iterate fast, which is why China moved from cheap goods into EVs, batteries and solar. Each new industry draws on suppliers and talent built for the last one.",
+    "apply": "For one industrial or tech holding, map where its key suppliers sit. Concentration there is both a cost edge and a risk."
+   },
+   {
+    "type": "idea",
+    "text": "The same urge to engineer bridges also engineers people.",
+    "meaning": "Wang stresses the dark side: the state applies engineering logic to society itself. The one-child policy, enforced for decades, shows what happens when people are treated as variables to optimise.",
+    "apply": "When a plan looks efficient on paper, ask who bears the cost if it goes wrong. Add that to your risk notes before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Zero-Covid showed the engineering state at its most extreme.",
+    "meaning": "Wang lived through Shanghai's 2022 lockdown, when a city of millions was sealed off. The state's ability to mobilise turned into an inability to stop, a reminder that capacity without restraint is dangerous.",
+    "apply": "Review one policy or rule at work that outlived its purpose. Propose an exit condition so it doesn't run on autopilot."
+   },
+   {
+    "type": "idea",
+    "text": "Building too much is also a failure mode.",
+    "meaning": "Construction-led growth left empty housing, under-used projects and heavy local government debt. The property slump shows that an engineering state can overshoot when it lacks checks to say no.",
+    "apply": "Stress-test one real estate or China-exposed position for a long slump, not a quick dip. Check how much debt it can carry through it."
+   },
+   {
+    "type": "idea",
+    "text": "Neither model is enough on its own.",
+    "meaning": "Wang's argument is that each country needs some of the other: America more willingness to build, China more respect for law and individual rights. The best societies balance both instincts.",
+    "apply": "In your next planning meeting, name who is playing engineer and who is playing lawyer. Make sure both voices are heard."
+   },
+   {
+    "type": "idea",
+    "text": "America and China are more alike than either admits.",
+    "meaning": "Wang sees both peoples as restless, pragmatic and materialist, with a love of big projects and commerce. That similarity is part of why the rivalry feels so intense.",
+    "apply": "When analysing a competitor, list what you share with it, not just how you differ. Shared strengths shape where you'll collide."
+   },
+   {
+    "type": "idea",
+    "text": "To compete, America must relearn how to build.",
+    "meaning": "Wang's prescription for the US is less about tariffs and more about restoring the capacity to make things: faster permitting, more housing and transit, and rebuilding manufacturing know-how at home.",
+    "apply": "Pick one long-term theme, such as grid build-out or reshoring, and identify the companies that win if the US starts building again."
+   }
+  ]
  }
 ]
