@@ -1455,5 +1455,90 @@
     "apply": "Ask how a sudden shock would hit a business already stretched. Firms with thin buffers turn one bad event into a fatal one."
    }
   ]
+ },
+ {
+  "id": "the-end-of-alchemy-2026122517",
+  "title": "The End of Alchemy",
+  "author": "Mervyn King",
+  "color": "#3a1e2e",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 834,
+  "source": "hourly",
+  "createdAt": 1798239187635,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Banking's alchemy turns illiquid loans into 'safe' deposits",
+    "meaning": "King's core claim: banks fund long-term, hard-to-sell assets with deposits that can be withdrawn on demand. That promise of instant liquidity only holds while nobody tests it, so the system rests on a kind of financial alchemy.",
+    "apply": "Pick one holding or fund you own and write down how fast you could sell it in a panic, and at what discount."
+   },
+   {
+    "type": "idea",
+    "text": "Today's banking setup is the worst of all the options",
+    "meaning": "The former Bank of England governor's verdict after 2008: the problem was not a few bad actors but a structure that makes runs and bailouts recurring features. He uses this verdict to argue for reform of the system itself.",
+    "apply": "When you review a bank or lender this week, ask what share of its funding could leave in a single month."
+   },
+   {
+    "type": "idea",
+    "text": "Radical uncertainty, not measurable risk, rules the economy",
+    "meaning": "King separates risk you can assign probabilities to from radical uncertainty, where the future is simply unknown. Models built on known odds gave false comfort before the crisis because they assumed the second kind away.",
+    "apply": "In your next model, add one scenario that no historical data supports and ask what would break."
+   },
+   {
+    "type": "idea",
+    "text": "Under uncertainty, people act on narratives, not optimisation",
+    "meaning": "Since nobody can calculate the best choice in an unknowable world, households and firms rely on stories and rules of thumb. When the shared narrative changes, spending and lending shift abruptly, which models miss.",
+    "apply": "Write the one-paragraph story the market tells about a stock you follow, then list what would make it collapse."
+   },
+   {
+    "type": "idea",
+    "text": "Money is a social contract built on trust",
+    "meaning": "King treats money as a token whose value depends on everyone believing others will accept it, not as a thing with value in itself. That trust can't be engineered quickly, and losing it is what turns a wobble into a crisis.",
+    "apply": "Note which of your assumptions depend on counterparties trusting each other, such as funding lines or deposit stability."
+   },
+   {
+    "type": "idea",
+    "text": "Bank runs are rational, which is why they're dangerous",
+    "meaning": "Each depositor is right to withdraw if they expect others to, even when the bank is sound. King frames this as a coordination problem, so stability can't rely on telling people to stay calm.",
+    "apply": "Look for one position where you'd be forced to sell if others sold first, and size it so you wouldn't be."
+   },
+   {
+    "type": "idea",
+    "text": "The crisis grew from a global imbalance in saving and spending",
+    "meaning": "King argues 2008 was a system failure: high-saving countries such as China and Germany lent to big spenders like the US and UK, pushing real interest rates down and encouraging risky borrowing, not just bad bankers.",
+    "apply": "Check how much of a company's growth depends on cheap credit, and test the case at higher real rates."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap money borrows demand from the future",
+    "meaning": "Low rates work by persuading people to spend now rather than later. Keep doing it and you exhaust the future demand you borrowed, so policy has to stay ever looser, which King calls a paradox of policy.",
+    "apply": "In a forecast you rely on, separate demand pulled forward by low rates from demand that is truly new."
+   },
+   {
+    "type": "idea",
+    "text": "Complex rules breed false confidence in safety",
+    "meaning": "King is sceptical of thousands of pages of risk-weighted capital rules, which banks can game and regulators can't fully check. He prefers simpler measures, such as limits on leverage, that are harder to manipulate.",
+    "apply": "Replace one complex metric in your analysis with a simple ratio, like debt to equity, and see if the view changes."
+   },
+   {
+    "type": "idea",
+    "text": "Make the central bank a 'pawnbroker for all seasons'",
+    "meaning": "His main proposal: banks would pre-position collateral with the central bank, which sets haircuts in advance. Deposits and short-term debt must be covered by that collateral, so a lender of last resort becomes a calm, rules-based pawnbroker.",
+    "apply": "For any business you analyse, ask what assets it could pledge tomorrow and how much they'd fetch after a haircut."
+   },
+   {
+    "type": "idea",
+    "text": "A currency union without political union is fragile",
+    "meaning": "King argues the euro locked very different economies into one interest rate and exchange rate with no fiscal transfers to cushion shocks. Adjustment then falls on wages and jobs, creating years of strain in weaker members.",
+    "apply": "When assessing European exposure, list which country's costs would have to fall if it can't devalue."
+   },
+   {
+    "type": "idea",
+    "text": "Central banks can't be the only game in town",
+    "meaning": "King warns that relying on monetary policy alone can't fix a disequilibrium in the real economy. Lasting recovery needs reforms to trade, saving and investment, and a banking system that doesn't depend on alchemy.",
+    "apply": "Before your next market call, name one non-monetary factor that would have to change for the thesis to work."
+   }
+  ]
  }
 ]
