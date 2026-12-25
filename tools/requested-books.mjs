@@ -40,6 +40,7 @@ export function toBook(html) {
     const s = html.search(/\*\*\*\s*START OF (THE|THIS) PROJECT/i), e = html.search(/\*\*\*\s*END OF (THE|THIS) PROJECT/i);
     if (s >= 0 && e > s) { const from = html.indexOf('***', s + 3) + 3; $('body').html(html.slice(from, e)); }
   }
+  $('img').each((_, el) => { const a = ($(el).attr('alt') || '').trim(); if (/^[“"‘']?[A-Z]$/.test(a)) $(el).replaceWith(a); });   // decorated first letters
   $('script,style,head,img,figcaption,.caption,.figcenter,.figleft,.figright,.pagenum,.pageno,.pgnum,.page-number,.toc,#toc,#pg-header,#pg-footer,.pg-boilerplate,#pg-machine-header,sup a,a.fnanchor,.footnote,.footnotes,.transnote,.tnote').remove();
   $('p,li,table,div,ul').each((_, el) => { const t = $(el).text().replace(/\s/g, ''), l = $(el).find('a[href^="#"]').text().replace(/\s/g, ''); if (l.length > 3 && l.length >= t.length * .6 && !$(el).find('h1,h2,h3').length) $(el).remove(); });   // contents lists
   $('br').replaceWith('\u0001');
