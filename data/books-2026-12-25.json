@@ -769,5 +769,96 @@
     "apply": "Write one rule for your workday, such as no messages during meetings, and keep it for a week."
    }
   ]
+ },
+ {
+  "id": "lycurgus-2026122509",
+  "title": "Lycurgus",
+  "author": "Plutarch",
+  "color": "#123a4a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 826,
+  "source": "hourly",
+  "createdAt": 1798210479065,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Spartan discipline began with one man's reform",
+    "meaning": "Plutarch admits almost nothing about Lycurgus is certain, even when he lived. What he presents is the tradition that one lawgiver remade Sparta's whole way of life, turning a quarrelsome state into the most disciplined society in Greece.",
+    "apply": "Pick one recurring problem on your team and ask whether it is a people problem or a system problem. Write down one rule change that would fix it."
+   },
+   {
+    "type": "idea",
+    "text": "He travelled to study other systems before changing his own",
+    "meaning": "Before reforming Sparta, Lycurgus is said to have visited Crete, Asia and perhaps Egypt, comparing their laws and customs. He borrowed what worked and rejected what bred softness, treating reform as research first.",
+    "apply": "Before redesigning a process, spend an hour studying how two other firms or teams handle the same thing. Note one idea worth borrowing."
+   },
+   {
+    "type": "idea",
+    "text": "A council of elders balanced the kings and the crowd",
+    "meaning": "Lycurgus set up a senate of twenty-eight elders beside Sparta's two kings. Plutarch says it steadied the state, the elders siding with the kings to resist democracy, yet backing the people against kingly tyranny.",
+    "apply": "Check where decisions in your organisation have no counterweight. Propose one review step, like a second sign-off, for your highest-risk calls."
+   },
+   {
+    "type": "idea",
+    "text": "He redistributed land so citizens lived as equals",
+    "meaning": "Plutarch says Lycurgus divided the land into equal lots so that citizens should 'live all together on an equal footing.' Distinction was to come from virtue, not wealth, removing the envy and luxury he saw rotting other cities.",
+    "apply": "Look at what your team actually rewards. If status comes mostly from title or budget, name one way to reward contribution instead."
+   },
+   {
+    "type": "quote",
+    "text": "\"He commanded that all gold and silver coin should be called in.\"",
+    "meaning": "In its place came heavy iron money, almost worthless and too bulky to hoard. Plutarch says theft, bribery and luxury trades faded because wealth could no longer be hidden or enjoyed.",
+    "apply": "Find one incentive in your work that quietly encourages bad behaviour. Ask how you could make that behaviour harder or less rewarding."
+   },
+   {
+    "type": "idea",
+    "text": "Rich and poor ate the same food at common tables",
+    "meaning": "Citizens had to eat together in small messes, sharing plain bread and meat. Plutarch notes this ordinance in particular exasperated the wealthier men, because it stripped riches of their main use: display.",
+    "apply": "Eat lunch with people outside your usual circle this week. Shared, informal time builds trust faster than meetings do."
+   },
+   {
+    "type": "idea",
+    "text": "Struck in the face, he chose mildness over revenge",
+    "meaning": "An angry young man named Alcander put out Lycurgus's eye with a stick. Lycurgus took him into his household, neither did nor said anything severely to him, and won him over into a devoted follower.",
+    "apply": "Next time someone attacks your idea harshly, invite them to help improve it instead of defending. Converting a critic beats defeating one."
+   },
+   {
+    "type": "idea",
+    "text": "Boys entered public training at seven years old",
+    "meaning": "Spartan sons were not raised privately. At seven they were enrolled in companies, trained in hardship, obedience and endurance, eating little and sleeping on rushes. The state, not the family, shaped the citizen.",
+    "apply": "Write down the three habits you most want new hires to absorb in their first month. Then check whether your onboarding actually teaches them."
+   },
+   {
+    "type": "idea",
+    "text": "The boy who hid a stolen fox and died silent",
+    "meaning": "Plutarch tells of a youth who hid a stolen fox under his coat and let it tear him rather than be found out. Boys stole food to learn cunning and were punished only for getting caught. It is a story of endurance pushed to the extreme.",
+    "apply": "Ask where your culture rewards hiding problems over raising them. Make it explicitly safe to report one bad number this week."
+   },
+   {
+    "type": "idea",
+    "text": "Long silence taught boys to answer briefly and sharply",
+    "meaning": "Spartan children were trained to speak little, and Plutarch says they came to give just and sententious answers. This is the origin of 'laconic', from Laconia: few words, each carrying weight.",
+    "apply": "Rewrite your next email or memo at half the length. Keep only the sentences a busy reader would miss if they were cut."
+   },
+   {
+    "type": "quote",
+    "text": "\"The city is well fortified which hath a wall of men instead of brick.\"",
+    "meaning": "Plutarch gives this as Lycurgus's answer to whether Sparta should build walls. Security, he believed, comes from the character and training of people, not from fortifications.",
+    "apply": "Invest in your team's skills before buying another tool. Book one training session or pairing hour this week."
+   },
+   {
+    "type": "idea",
+    "text": "His laws lived in education, not on paper",
+    "meaning": "Plutarch says Lycurgus never wrote his laws down. He thought principles imprinted on the young by good discipline would hold firmer than any written code. Education was, in his view, the true lawgiver.",
+    "apply": "Instead of adding another policy document, model the behaviour you want and explain it in person. Habits spread by example, not by rules."
+   },
+   {
+    "type": "idea",
+    "text": "He swore Sparta to keep his laws, then never returned",
+    "meaning": "Lycurgus made the kings, senate and people swear to keep his constitution until he came back, then went to Delphi. Plutarch says he ended his own life by abstaining from food so the oath would bind them for ever.",
+    "apply": "When you lock in a good decision, add a commitment device: a public pledge, a deadline or an automatic rule that stops easy backsliding."
+   }
+  ]
  }
 ]
