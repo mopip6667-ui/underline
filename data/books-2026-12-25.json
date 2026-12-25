@@ -599,5 +599,90 @@
     "apply": "When you call a period 'stable', ask what keeps it that way. Write down the hidden cost and who pays it."
    }
   ]
+ },
+ {
+  "id": "pharma-2026122507",
+  "title": "Pharma",
+  "author": "Gerald Posner",
+  "color": "#173a2c",
+  "library": "finance",
+  "shelf": "healthcare",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Drugmaking was a business long before it was a science",
+    "meaning": "Posner opens with the patent-medicine era, when tonics were sold on bold claims and little proof. Modern pharma grew out of that sales culture as much as out of the lab, and he argues the habit of selling first never fully left.",
+    "apply": "When you study a drug company, read its sales and marketing spend next to its R&D line. Note which one is growing faster."
+   },
+   {
+    "type": "idea",
+    "text": "Penicillin turned chemical firms into pharmaceutical giants",
+    "meaning": "Wartime demand for penicillin rewarded firms that could mass-produce it, and Pfizer's deep-tank fermentation helped make it possible. Scale manufacturing, not just discovery, built the industry's first great fortunes.",
+    "apply": "In a healthcare name you cover, ask whether its edge is invention or manufacturing scale. Write one line on which moat is more durable."
+   },
+   {
+    "type": "idea",
+    "text": "Arthur Sackler sold medicine by selling to doctors",
+    "meaning": "Arthur Sackler pioneered modern medical advertising, including the hugely successful Valium campaign for Roche. Posner shows how persuading doctors became a core industry skill, a playbook his brothers' company, Purdue, later used for OxyContin.",
+    "apply": "Next time a product looks like a breakout, ask who is actually doing the persuading: the evidence, or the sales force?"
+   },
+   {
+    "type": "idea",
+    "text": "Thalidomide showed what weak drug oversight really costs",
+    "meaning": "The sedative caused thousands of birth defects abroad, while FDA reviewer Frances Kelsey kept it off the US market. The scandal led to the 1962 Kefauver-Harris Amendments, which made firms prove a drug works, not just that it is safe.",
+    "apply": "For any company with a product under review, list what the regulator must see before approval. Treat missing evidence as a real risk."
+   },
+   {
+    "type": "idea",
+    "text": "OxyContin's low-addiction pitch helped ignite the opioid crisis",
+    "meaning": "Purdue launched OxyContin in 1996 and marketed its slow-release design as carrying little risk of addiction. Posner traces how that claim spread through aggressive sales, and how Purdue later pleaded guilty to federal charges in 2007 and again in 2020.",
+    "apply": "Pick one bold claim in a company's marketing this week and trace it to its original source. See whether the evidence really says that."
+   },
+   {
+    "type": "idea",
+    "text": "Philanthropy can polish a reputation built on harm",
+    "meaning": "The Sackler name sat on museum wings and university buildings for decades. Posner argues generous giving helped deflect scrutiny of where the money came from, until public pressure led institutions to drop the name.",
+    "apply": "When judging a company's management, separate its public image from its record. Read lawsuits and settlements, not just press releases."
+   },
+   {
+    "type": "idea",
+    "text": "The watchdog is partly paid by the companies it watches",
+    "meaning": "Since the 1992 Prescription Drug User Fee Act, drugmakers pay fees that fund much of the FDA's drug-review work. Posner argues this sped up approvals but tied the regulator's budget to the industry it polices.",
+    "apply": "Map who funds the key gatekeeper in an industry you follow: regulator, auditor or rater. Ask how that funding shapes its incentives."
+   },
+   {
+    "type": "idea",
+    "text": "Ads for prescription drugs moved the sales pitch to patients",
+    "meaning": "The US is one of very few countries that allow drug ads aimed at consumers, and looser FDA rules in 1997 opened the door to TV spots. Patients began asking for brands by name, shifting pressure onto doctors.",
+    "apply": "Check how much a consumer health company spends on advertising per dollar of revenue. Compare it with a peer that doesn't advertise."
+   },
+   {
+    "type": "idea",
+    "text": "Patent tricks can keep a cheap rival off the shelf",
+    "meaning": "Posner describes how firms extend monopolies with small reformulations, new patents and deals that pay generic makers to delay. These tactics protect profits long after the original invention.",
+    "apply": "For a drugmaker you own or cover, list its top product's patent expiry dates. Model revenue the year after generics arrive."
+   },
+   {
+    "type": "idea",
+    "text": "Americans pay far more for the same medicines",
+    "meaning": "Other rich countries negotiate drug prices nationally, while the US long barred Medicare from negotiating. Posner points to insulin, an old drug whose list price climbed steeply, as a sign that price reflects power more than cost.",
+    "apply": "In a pharma model, separate US from ex-US revenue. Stress-test the US price assumption, since policy is the biggest swing factor."
+   },
+   {
+    "type": "idea",
+    "text": "Lobbying power shapes the rules the industry plays by",
+    "meaning": "Pharma and health-products firms spend more on federal lobbying than almost any other industry. Posner argues this spending helps explain why reforms on pricing and oversight have so often stalled.",
+    "apply": "Look up the lobbying spend of a company you follow on OpenSecrets. Ask which pending rule it is trying to influence."
+   },
+   {
+    "type": "idea",
+    "text": "A pandemic tests the same old incentives at full speed",
+    "meaning": "Posner closes with the race against COVID-19, where public money, liability protections and huge profits all collided. His point is that emergencies magnify the industry's strengths and its conflicts at once.",
+    "apply": "When a sector suddenly benefits from a crisis, ask which gains are lasting and which will fade. Write down your estimate before earnings."
+   }
+  ],
+  "order": 824,
+  "createdAt": 1798203199970
  }
 ]
