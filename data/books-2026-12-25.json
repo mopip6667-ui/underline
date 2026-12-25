@@ -344,5 +344,90 @@
     "apply": "Before signing off on any long-lived asset or contract, write down what the world must look like for it to pay off in year 20. Test that assumption."
    }
   ]
+ },
+ {
+  "id": "an-elegant-puzzle-2026122504",
+  "title": "An Elegant Puzzle",
+  "author": "Will Larson",
+  "color": "#23304a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 821,
+  "source": "hourly",
+  "createdAt": 1798192387173,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Size teams at six to eight, with one manager each.",
+    "meaning": "Larson argues managers can support about six to eight engineers well, and that groups of two or three aren't really teams: they can't absorb on-call, vacations or departures. Sizing is the first lever of organisational design.",
+    "apply": "List your team's size and its manager's span. If either is under four or over nine, sketch the split or merge you'd propose."
+   },
+   {
+    "type": "idea",
+    "text": "Every team is in one of four states.",
+    "meaning": "Teams are falling behind, treading water, repaying debt, or innovating. Naming the state honestly matters because each one needs a different fix, and the wrong fix wastes months.",
+    "apply": "Label each team you work with by state this week, and ask its lead whether they agree."
+   },
+   {
+    "type": "idea",
+    "text": "Falling behind? Hire. Treading water? Cut work in progress.",
+    "meaning": "A team drowning in demand needs more people; a team that is stable but stuck needs to consolidate efforts and finish things before starting new ones. Adding people to the second, or projects to the first, makes both worse.",
+    "apply": "Count the open projects on your team. Close or pause one before anyone starts another."
+   },
+   {
+    "type": "idea",
+    "text": "Repaying debt needs time; innovating needs slack.",
+    "meaning": "Once a team catches its breath, protect time for it to pay down debt, which compounds into speed. Teams that reach innovation need slack to keep it; filling every hour pushes them back to treading water.",
+    "apply": "Block a recurring half-day for debt or exploration and defend it on the calendar for a month."
+   },
+   {
+    "type": "idea",
+    "text": "Fix one team at a time, not all at once.",
+    "meaning": "Spreading new hires thinly across struggling teams leaves every team still behind. Larson recommends concentrating help on one team until it's healthy, then moving to the next.",
+    "apply": "If you have new capacity, assign all of it to the single most overloaded team rather than splitting it."
+   },
+   {
+    "type": "idea",
+    "text": "Model your organisation as stocks and flows.",
+    "meaning": "Borrowing from systems thinking, Larson treats things like hiring, onboarding and code review as flows between stocks. Seeing where work accumulates reveals the real bottleneck rather than the loudest complaint.",
+    "apply": "Draw your team's pipeline as boxes and arrows, and mark where work waits longest. Attack that box first."
+   },
+   {
+    "type": "idea",
+    "text": "Migrations are the only scalable fix to tech debt.",
+    "meaning": "Large codebases accumulate debt faster than heroics can clear it. A well-run migration, moving everyone onto a better system, is how infrastructure teams actually retire old problems.",
+    "apply": "Name one legacy system everyone complains about and write a one-page case for migrating off it."
+   },
+   {
+    "type": "idea",
+    "text": "Derisk, enable, finish.",
+    "meaning": "Larson's migration playbook: derisk with a design doc and the hardest early adopters, enable others with tooling that makes switching cheap, then finish by personally clearing the long tail. Unfinished migrations leave two systems to maintain.",
+    "apply": "For any migration you own, list the stragglers and plan to move the last ones yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Model, document, share.",
+    "meaning": "Rather than mandating a practice, adopt it on your own team, write down how it works, and share the results. Others copy what visibly works, and change spreads without a fight.",
+    "apply": "Pick one process your team does well and write a short guide another team could follow."
+   },
+   {
+    "type": "idea",
+    "text": "Write five design docs, then synthesise a strategy.",
+    "meaning": "Good strategy grows out of concrete decisions. Larson suggests gathering several recent design documents, pulling out their shared choices, and writing those down as strategy; several strategies then inform a longer vision.",
+    "apply": "Collect your team's last few design decisions and write a half-page on the principles they share."
+   },
+   {
+    "type": "idea",
+    "text": "Reorganise only when structure is the problem.",
+    "meaning": "Reorgs are disruptive, so first check that the issue is structural rather than about people or priorities. If it is, plan for the headcount you expect months ahead, not just today's.",
+    "apply": "Before proposing any reorg, write down the problem it solves and why a smaller change wouldn't fix it."
+   },
+   {
+    "type": "idea",
+    "text": "Plan your own succession.",
+    "meaning": "List the work you do, then find someone who could take each part. Delegating it develops your team, removes you as a bottleneck, and frees you to take on the next, bigger problem.",
+    "apply": "Write down three recurring tasks you own and hand one to a teammate this week, with context."
+   }
+  ]
  }
 ]
