@@ -1103,5 +1103,90 @@
     "apply": "Rank your holdings by conviction. Ask whether your top five deserve more capital than your bottom ten."
    }
   ]
+ },
+ {
+  "id": "book-of-optics-2026122613",
+  "title": "The Book of Optics",
+  "author": "Ibn al-Haytham",
+  "color": "#173a2a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 854,
+  "source": "hourly",
+  "createdAt": 1798311203662,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Vision is light coming in, not rays shooting out",
+    "meaning": "Euclid and Ptolemy taught that the eye sends out visual rays. Ibn al-Haytham argued the reverse: light from every point of an object travels to the eye. Written in Cairo in the early 1000s, this flipped the basic model of how sight works.",
+    "apply": "List one assumption your team treats as settled. Ask what evidence would show the opposite is true, and check it."
+   },
+   {
+    "type": "idea",
+    "text": "Solve one problem with every field that touches it",
+    "meaning": "The book fused three traditions that had stayed apart: geometric optics, natural philosophy about light, and Galen's anatomy of the eye. No single field could explain vision alone; together they gave a model that could be tested.",
+    "apply": "On your hardest current problem, ask someone from a different function for their view before you decide."
+   },
+   {
+    "type": "idea",
+    "text": "Only the straight-on rays make a sharp image",
+    "meaning": "If light from every point hit every part of the eye, sight would be a blur. His answer: the rays that strike the eye perpendicularly pass unbent and dominate, so each point of the object maps to one point in the eye.",
+    "apply": "When a report feels noisy, pick the few signals that map directly to the decision and set the rest aside."
+   },
+   {
+    "type": "idea",
+    "text": "Light travels in straight lines, and you can prove it",
+    "meaning": "He checked straight-line travel with sighting tubes and rulers: block the line between eye and object and the object disappears. A claim about nature became something anyone could test with simple equipment.",
+    "apply": "Turn one belief in your plan into a cheap test you can run this week, with a result that could prove you wrong."
+   },
+   {
+    "type": "idea",
+    "text": "A pinhole in a dark room sorts light by its source",
+    "meaning": "He set several lamps outside a small opening into a darkened room. Each lamp made its own spot of light inside, and covering one lamp removed only its spot. This showed light from separate sources travels separately and does not mix.",
+    "apply": "When results blend together, isolate one input at a time, as with one lamp, to see what each actually contributes."
+   },
+   {
+    "type": "idea",
+    "text": "Test claims by controlled experiment, not by authority",
+    "meaning": "Throughout the book he backs arguments with i'tibar, careful testing with purpose-built apparatus, rather than resting on revered authors. Historians often cite this as an early, systematic use of experiment to settle questions in physics.",
+    "apply": "Before accepting an expert forecast or a broker's claim, ask what data or test supports it, and check one number yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Lit objects become sources of light themselves",
+    "meaning": "He distinguished primary light from luminous bodies like the sun from secondary light given off by objects they illuminate. Light and color radiate from every point of a lit surface, which is why we can see things that do not glow.",
+    "apply": "Notice who reflects your team's work to others. Brief them well, because their version is what most people see."
+   },
+   {
+    "type": "idea",
+    "text": "Seeing is judging: the mind infers what the eye senses",
+    "meaning": "He argued that much of perception is not raw sensation but quick inference and recognition, comparing what we see with what we already know. Many judgments of size, distance and identity happen so fast we do not notice reasoning.",
+    "apply": "When you read a chart or a property in seconds, pause and ask what you assumed rather than saw."
+   },
+   {
+    "type": "idea",
+    "text": "Illusions have causes you can name and check",
+    "meaning": "A whole book catalogues errors of sight and ties them to conditions such as distance, poor light, too brief a look, or a faulty eye. Mistakes stop being mysterious once you know which condition was out of range.",
+    "apply": "Write down the conditions under which your key metric misleads, such as small samples or a one-off quarter, and flag them."
+   },
+   {
+    "type": "idea",
+    "text": "Reflection follows equal angles, even in curved mirrors",
+    "meaning": "He worked out reflection in plane, spherical, cylindrical and conical mirrors. Finding the reflection point on a spherical mirror for a given eye and object became known in Europe as Alhazen's problem, a hard geometry puzzle he solved.",
+    "apply": "Take one rule your team uses in simple cases and check whether it still holds in an awkward edge case before you rely on it."
+   },
+   {
+    "type": "idea",
+    "text": "Light bends because denser media resist its motion",
+    "meaning": "The final book studies refraction through air, water and glass with a measuring apparatus. He explained bending by comparing light to a body moving more easily through thinner media. He did not find the exact law of refraction, which came centuries later.",
+    "apply": "When you find a useful pattern, record where it stops being exact so others don't overextend it."
+   },
+   {
+    "type": "idea",
+    "text": "A right method outlives a wrong detail",
+    "meaning": "Translated into Latin around 1200, the book shaped Roger Bacon, Witelo and later Kepler. He placed sensitivity in the eye's lens, and Kepler later showed the image forms on the retina, yet the method of testing carried the field forward.",
+    "apply": "In your next review, praise the process that found an error, not only the people who avoided one."
+   }
+  ]
  }
 ]
