@@ -338,5 +338,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "Risk, Uncertainty and Profit"
+ },
+ {
+  "id": "hooked-2026122604",
+  "title": "Hooked",
+  "author": "Nir Eyal",
+  "color": "#3a2a10",
+  "library": "work",
+  "shelf": "habits",
+  "order": 845,
+  "source": "hourly",
+  "createdAt": 1798278784315,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Habits form where frequency meets perceived usefulness.",
+    "meaning": "Eyal calls it the Habit Zone: a behaviour becomes automatic when it happens often enough and feels valuable enough. Rare actions need very high utility to stick; daily actions can stick with modest value.",
+    "apply": "List the three tools or routines you use daily without thinking. Note which one you'd want to become as automatic for your team."
+   },
+   {
+    "type": "idea",
+    "text": "Every habit runs on a four-step Hook.",
+    "meaning": "Trigger, action, variable reward, investment. Products that cycle users through this loop repeatedly, Eyal argues, shift behaviour from deliberate choice to routine, with little or no advertising needed.",
+    "apply": "Map one product or process you own onto the four steps. Circle the step that is weakest today."
+   },
+   {
+    "type": "idea",
+    "text": "External triggers tell people what to do next.",
+    "meaning": "Eyal sorts them into paid (ads), earned (press), relationship (word of mouth) and owned (an app icon, a newsletter the user opted into). Owned triggers matter most because they keep prompting repeat use.",
+    "apply": "Audit one client or reader relationship: which owned trigger reminds them of you? Add one, like a weekly note they asked for."
+   },
+   {
+    "type": "idea",
+    "text": "The strongest triggers are feelings, not notifications.",
+    "meaning": "Internal triggers are emotions, often negative ones like boredom, loneliness or uncertainty, that become linked with a product. Once that link forms, the feeling itself prompts use, no outside cue required.",
+    "apply": "Ask one customer what they feel just before they reach for your product. Write down the emotion, not the feature."
+   },
+   {
+    "type": "idea",
+    "text": "Behaviour happens when motivation, ability and a trigger align.",
+    "meaning": "Eyal borrows B.J. Fogg's model: behaviour equals motivation, ability and trigger at the same moment. If an action fails to happen, one of the three is missing, and the fix is usually ability, not more persuasion.",
+    "apply": "Take one task colleagues keep skipping. Decide whether it lacks motivation, ability or a trigger, and fix only that."
+   },
+   {
+    "type": "idea",
+    "text": "Make the action easier before making it more appealing.",
+    "meaning": "Simplicity, after Fogg, depends on six factors: time, money, physical effort, brain cycles, social deviance and how far the action breaks routine. Remove the scarcest of these and use rises.",
+    "apply": "Cut one step from a form, report request or approval you control this week. Measure whether completion goes up."
+   },
+   {
+    "type": "idea",
+    "text": "Unpredictable rewards keep people coming back.",
+    "meaning": "Variability drives the search for reward. Eyal names three kinds: rewards of the tribe (social approval), the hunt (resources and information) and the self (mastery and completion).",
+    "apply": "Identify which of the three rewards your work offers clients. Lean into it, e.g. surface a fresh insight in each update."
+   },
+   {
+    "type": "idea",
+    "text": "A reward must scratch the itch that brought the user.",
+    "meaning": "Variability alone isn't enough: the reward has to satisfy the internal trigger. Eyal also warns that users resist feeling coerced, so preserving their sense of choice keeps them engaged.",
+    "apply": "Review your last pitch or memo: did it answer the question the reader came with? Rewrite the first line so it does."
+   },
+   {
+    "type": "idea",
+    "text": "Investment is what brings users back next time.",
+    "meaning": "In the final step, users put something in: data, content, followers, reputation or skill. This stored value makes the product better with use and loads the next trigger, raising the cost of leaving.",
+    "apply": "Ask clients to contribute something small, like their watchlist or goals, so each meeting builds on the last."
+   },
+   {
+    "type": "idea",
+    "text": "Ask for effort only after the reward lands.",
+    "meaning": "Eyal places investment after the variable reward on purpose. People are more willing to do a little work once they've received value, and small commitments make them value the product more.",
+    "apply": "Send the useful analysis first, then ask for the feedback or referral. Never ask before delivering."
+   },
+   {
+    "type": "idea",
+    "text": "Find your habitual users and learn what hooked them.",
+    "meaning": "Habit Testing has three steps: identify who uses the product habitually, codify the path they took, and modify the product so more people follow that path. Data shows what users do; interviews show why.",
+    "apply": "Find the colleague or client who uses your output most. Ask what made them start, and repeat that for others."
+   },
+   {
+    "type": "idea",
+    "text": "Build habits you would use and that improve lives.",
+    "meaning": "Eyal's Manipulation Matrix asks two questions: would you use it yourself, and does it materially improve users' lives? Yes to both makes you a facilitator; otherwise you're a peddler, entertainer or dealer.",
+    "apply": "Apply the two questions to one habit you're designing for a team or customer. If either answer is no, redesign it."
+   }
+  ]
  }
 ]
