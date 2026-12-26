@@ -933,5 +933,90 @@
   ],
   "order": 851,
   "createdAt": 1798300409169
+ },
+ {
+  "id": "being-logical-2026122611",
+  "author": "D. Q. McInerny",
+  "cards": [
+   {
+    "apply": "Before your next decision meeting, write down what you directly observed versus what you assumed. Argue only from the first list.",
+    "meaning": "McInerny begins not with rules but with the mind's preparation. Before you can reason well you must look carefully at what is actually in front of you, because careless observation corrupts every conclusion built on it.",
+    "text": "Clear reasoning starts with paying close attention.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one 'fact' in a current memo or model and trace it to its original source. Flag it if you can't.",
+    "meaning": "An argument is only as good as the facts feeding it. He urges checking whether a claim is a fact at all, or an opinion, inference or rumour dressed up as one.",
+    "text": "Get the facts straight before you argue from them.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next proposal, define its two or three key terms in one line each before making the case.",
+    "meaning": "Much bad reasoning is really bad language: vague terms, or one word quietly shifting meaning mid-argument. Precise, consistent words make hidden disagreements visible.",
+    "text": "Define your words and use them the same way throughout.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project looks bad, describe its status in plain terms with no spin. Decide from that description.",
+    "meaning": "The principle of identity sounds obvious, but it anchors logic in things themselves rather than in our wishes about them. Reasoning has to answer to how things are, not how we'd like them to be.",
+    "text": "A thing is what it is: start from reality as given.",
+    "type": "idea"
+   },
+   {
+    "apply": "Scan a plan you're backing for two goals that contradict each other, such as 'cut costs' and 'expand headcount'. Choose.",
+    "meaning": "This basic law of thought is the test for contradiction. When two claims can't both be true in the same sense at the same time, at least one must go, however attached you are to both.",
+    "text": "Something can't both be and not be in the same respect.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one surprising result this week, a missed forecast or a sudden churn spike, and keep asking why until you hit a real cause.",
+    "meaning": "The principle of sufficient reason drives inquiry: if something exists or occurs, there is an explanation, even if we haven't found it. Shrugging 'it just happened' ends thinking too early.",
+    "text": "Everything that happens has a reason behind it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before crediting a launch or campaign for a metric jump, list two other things that changed in the same period.",
+    "meaning": "Mistaking sequence for causation is one of the most common errors in reasoning. A real cause must be shown to produce the effect, not merely to precede it.",
+    "text": "Coming after something isn't the same as being caused by it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite the core pitch of an idea you're weighing as numbered premises and one conclusion. Gaps usually appear at once.",
+    "meaning": "Logic studies arguments: statements offered as reasons, and a claim they are meant to establish. Spotting which is which is the first step to judging whether the support actually holds.",
+    "text": "An argument is premises that support a conclusion.",
+    "type": "idea"
+   },
+   {
+    "apply": "Label each conclusion in your next analysis 'certain' or 'probable', and size your confidence and bets to match.",
+    "meaning": "In a good deductive argument the conclusion follows necessarily from the premises. Induction generalises from cases, so even strong induction can be overturned by the next example.",
+    "text": "Deduction delivers certainty; induction only delivers probability.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test an investment thesis by attacking its premises, not its logic. Which input, if wrong, sinks the whole case?",
+    "meaning": "Validity is about form: the conclusion follows if the premises are true. Soundness needs true premises too. Neat logic built on a false assumption still misleads.",
+    "text": "A valid argument can still reach a false conclusion.",
+    "type": "idea"
+   },
+   {
+    "apply": "When data 'confirms' your hypothesis, ask what else would have produced the same data before you act on it.",
+    "meaning": "Affirming the consequent is a classic error in conditional reasoning. Many causes can produce the same result, so seeing the result doesn't prove your favoured cause.",
+    "text": "If A implies B, seeing B doesn't prove A.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next debate, notice one fallacy, yours or someone else's, and restate the point without it.",
+    "meaning": "McInerny ends by cataloguing illogical thinking, from attacking the person instead of the argument to false either-or choices and straw men. Naming a fallacy makes it far easier to resist.",
+    "text": "Learn the fallacies so you can catch them, including your own.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1e4a",
+  "createdAt": 1798304076436,
+  "library": "psych",
+  "order": 852,
+  "shelf": "thinking",
+  "source": "hourly",
+  "title": "Being Logical"
  }
 ]
