@@ -508,5 +508,90 @@
     "apply": "For one holding or client, separate how essential its product is from how scarce it is. Base your pricing-power view on the second."
    }
   ]
+ },
+ {
+  "id": "the-great-ceo-within-2026122606",
+  "title": "The Great CEO Within",
+  "author": "Matt Mochary",
+  "color": "#1c3a3a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 847,
+  "source": "hourly",
+  "createdAt": 1798286004359,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A CEO's job shifts from doing work to building the team.",
+    "meaning": "Mochary wrote the book for founders whose companies have outgrown them. The skills that got a startup off the ground — doing everything yourself — become the bottleneck, so the CEO has to learn to set direction, hire and hold people accountable.",
+    "apply": "List the three tasks you did last week that someone else on your team could own. Hand one of them off by Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Move every open loop into one trusted system.",
+    "meaning": "Borrowing from David Allen's Getting Things Done, Mochary urges leaders to capture every task, email and idea in one place and process inboxes to zero. A mind not busy remembering things is free to think.",
+    "apply": "Pick one capture tool today. Spend 30 minutes emptying your email and notes into it, deciding a next action for each."
+   },
+   {
+    "type": "idea",
+    "text": "Audit your energy, not just your time.",
+    "meaning": "Mochary suggests reviewing your calendar and marking each activity as energising or draining. Work that drains you is often a job someone else would enjoy, so it is a candidate to delegate rather than endure.",
+    "apply": "Colour-code last week's calendar green for energising and red for draining. Find one red item to delegate or drop."
+   },
+   {
+    "type": "idea",
+    "text": "Give every area of the business exactly one owner.",
+    "meaning": "When responsibility is shared, it is effectively nobody's. The book recommends a written list of areas of responsibility, each with a single named person who is accountable for results there.",
+    "apply": "Write down your team's key areas and the one owner of each. Any area with two names or none needs fixing this week."
+   },
+   {
+    "type": "idea",
+    "text": "Run the weekly team meeting on metrics and written issues.",
+    "meaning": "Mochary describes a recurring leadership meeting where each leader reviews their numbers and goals, then the team works through problems that were written down in advance. Writing first keeps the meeting short and the discussion focused.",
+    "apply": "Before your next team meeting, ask everyone to post their metrics and top issue in a shared doc the day before."
+   },
+   {
+    "type": "idea",
+    "text": "Decide who decides before you start debating.",
+    "meaning": "Many arguments stall because nobody knows whose call it is. The book stresses naming the decision-maker up front, gathering input, and then committing to the result even if you disagreed.",
+    "apply": "For the next open decision on your team, state in writing who makes the call and by what date."
+   },
+   {
+    "type": "idea",
+    "text": "Hire against a written scorecard, not a gut feeling.",
+    "meaning": "Mochary advises defining the outcomes a role must deliver before interviewing anyone, then testing candidates against those outcomes. A clear scorecard makes interviews comparable and reduces hiring on charm.",
+    "apply": "For your next open role, write three measurable outcomes the hire must achieve in their first year."
+   },
+   {
+    "type": "idea",
+    "text": "Reference checks reveal what interviews hide.",
+    "meaning": "The book treats thorough reference calls as one of the highest-value hiring steps. Former managers and peers can tell you how someone actually performed over years, something a few hours of interviews cannot.",
+    "apply": "On your next hire, call at least two references you found yourself, and ask how the person compares to others in the role."
+   },
+   {
+    "type": "idea",
+    "text": "When someone misses a commitment, get curious before you get angry.",
+    "meaning": "Mochary draws on conscious leadership ideas: approach a miss with genuine curiosity about what happened rather than blame. People defend themselves when attacked but learn when asked honest questions.",
+    "apply": "Next time a deadline slips, open with 'What got in the way?' and listen fully before suggesting a fix."
+   },
+   {
+    "type": "idea",
+    "text": "Feedback works best when it is frequent, specific and two-way.",
+    "meaning": "Rather than saving feedback for reviews, the book encourages leaders to give it regularly and to ask for it about themselves. Specific examples make feedback usable, and asking first makes it safer to receive.",
+    "apply": "Ask one direct report this week: 'What is one thing I could do differently to help you more?' Then act on it."
+   },
+   {
+    "type": "idea",
+    "text": "Act fast when a hire clearly isn't working.",
+    "meaning": "Mochary argues that leaders tend to wait too long to address poor fit, which hurts the team and the person. Once the evidence is clear, a direct and respectful conversation is kinder than drifting.",
+    "apply": "Think of one role where you've been hoping things improve. Write down what evidence would settle it and set a date to decide."
+   },
+   {
+    "type": "idea",
+    "text": "Growth as a leader means facing your own fears.",
+    "meaning": "A recurring theme is that many leadership failures, such as avoiding conflict or hoarding work, come from fear. Mochary encourages noticing that fear and acting anyway, which is why he pairs tactics with self-awareness.",
+    "apply": "Name one conversation you've been avoiding. Put it on your calendar for this week."
+   }
+  ]
  }
 ]
