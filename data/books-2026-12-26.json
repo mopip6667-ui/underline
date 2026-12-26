@@ -1358,5 +1358,90 @@
     "apply": "If you are the lone dissent in a room going along out of fear, say so clearly. One firm voice can change the outcome."
    }
   ]
+ },
+ {
+  "id": "the-power-law-2026122616",
+  "title": "The Power Law",
+  "author": "Sebastian Mallaby",
+  "color": "#1a2a4a",
+  "library": "finance",
+  "shelf": "tech",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Venture returns follow a power law, not a bell curve",
+    "meaning": "In venture capital a tiny share of deals produces most of the profits, and one breakout can return an entire fund. So the job is not avoiding losers but making sure you own the rare outlier.",
+    "apply": "For each idea in your pipeline this week, write down the upside if it works, not only what could go wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Losses are capped at one times; winners are not",
+    "meaning": "A failed startup can only lose the money invested, while a winner can return a hundred times or more. That asymmetry means missing a great company costs far more than backing a dud.",
+    "apply": "Review one opportunity you passed on last year and ask honestly whether fear of a small loss made you miss a big gain."
+   },
+   {
+    "type": "idea",
+    "text": "Arthur Rock turned a defection into an industry",
+    "meaning": "In 1957 Rock helped eight engineers leave Shockley Semiconductor and found Fairchild Semiconductor with outside backing. Mallaby treats this as the start of the Valley habit of funding talent to break away and build.",
+    "apply": "Identify the most talented person on your team who feels boxed in, and ask what they would build if given resources."
+   },
+   {
+    "type": "idea",
+    "text": "Give builders equity and they will act like owners",
+    "meaning": "Early venture firms pushed stock ownership for founders and employees rather than salaries alone. Shared upside aligned engineers with investors and became a core part of Silicon Valley culture.",
+    "apply": "Check whether the incentives on your current project reward the outcome you want, and fix one that doesn't."
+   },
+   {
+    "type": "idea",
+    "text": "Kill the white-hot risk first, then raise more",
+    "meaning": "At Genentech, Tom Perkins of Kleiner Perkins funded a small first step to prove the core science before committing larger sums. Staging capital against the biggest unknown keeps losses small and odds rising.",
+    "apply": "Name the single assumption that would sink your project, and design a cheap test to resolve it before spending more."
+   },
+   {
+    "type": "idea",
+    "text": "Don Valentine bet on giant markets before perfect founders",
+    "meaning": "Sequoia's founder backed companies like Atari, Apple and later Cisco, putting heavy weight on the size of the market. A big market forgives many mistakes; a small one forgives few.",
+    "apply": "When screening a stock or deal, estimate the realistic market size first and drop ideas where it caps the upside."
+   },
+   {
+    "type": "idea",
+    "text": "A prepared mind spots winners before they're obvious",
+    "meaning": "Accel built investment theses about where technology was heading and then hunted for companies that fit, which helped it lead an early Facebook round. Preparation lets investors move fast when the moment comes.",
+    "apply": "Write a one-page thesis on a trend in your sector, then list three companies that would win if it's right."
+   },
+   {
+    "type": "idea",
+    "text": "Dense networks give Silicon Valley its edge",
+    "meaning": "Mallaby argues the Valley's advantage came from its web of investors, engineers and lawyers swapping ideas and people. Venture capitalists act as connectors, linking founders to hires, customers and follow-on money.",
+    "apply": "Make two introductions this week between people in your network who could help each other."
+   },
+   {
+    "type": "idea",
+    "text": "Growth investors traded control for a seat at the table",
+    "meaning": "In 2009 Yuri Milner's DST invested in Facebook without demanding a board seat and bought employee shares too. Founder-friendly money helped companies stay private longer and shifted power toward founders.",
+    "apply": "In your next negotiation, list which terms matter most to the other side and which you can give away cheaply."
+   },
+   {
+    "type": "idea",
+    "text": "The power law went global, from Beijing to Tokyo",
+    "meaning": "Venture spread to China, where investors like Sequoia China's Neil Shen and SoftBank's early backing of Alibaba made fortunes. Mallaby shows the model travelled wherever founders and risk capital met.",
+    "apply": "Look at one international competitor or listed peer in your sector and note what its home market does differently."
+   },
+   {
+    "type": "idea",
+    "text": "Too much easy money weakens governance",
+    "meaning": "Mallaby points to Uber and WeWork, where flush investors and founder control let problems grow, and to SoftBank's huge Vision Fund bets. When capital is abundant, discipline is often the first casualty.",
+    "apply": "For a company you follow, check who can actually overrule the CEO, and treat a weak board as a real risk."
+   },
+   {
+    "type": "idea",
+    "text": "Flawed as it is, venture beats the alternatives",
+    "meaning": "Mallaby criticises the industry's narrow, mostly male networks and lax oversight. Yet he concludes venture capital funds radical innovation better than corporate labs or government planning, which is why it deserves reform, not dismissal.",
+    "apply": "Pick one blind spot in how you source ideas, such as always asking the same people, and widen it once this week."
+   }
+  ],
+  "order": 857,
+  "createdAt": 1798322005743
  }
 ]
