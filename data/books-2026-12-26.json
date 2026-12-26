@@ -253,5 +253,90 @@
     "apply": "When you rely on one source for a research call, ask what that source gains. Find a second, independent check before acting."
    }
   ]
+ },
+ {
+  "id": "risk-uncertainty-and-profit-2026122603",
+  "author": "Frank H. Knight",
+  "cards": [
+   {
+    "apply": "Pick one business you follow and write down the single unknown that, if resolved, would erase its excess returns.",
+    "meaning": "Knight starts from perfect competition and shows that, with full knowledge, competition drives every price to cost and leaves no profit. Profit therefore has to come from something the textbook model assumes away: our ignorance of the future.",
+    "text": "Profit can't exist in a world of perfect foresight",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next memo, label each key assumption as either 'risk' (has odds) or 'uncertainty' (no odds) before arguing for it.",
+    "meaning": "This is the book's central claim. Knight says economists had lumped together two different things under the word risk, and that untangling them is the key to explaining profit, enterprise and the firm.",
+    "text": "Uncertainty must be taken in a sense radically distinct from the familiar notion of Risk",
+    "type": "quote"
+   },
+   {
+    "apply": "List the three biggest unknowns in a current deal and mark which could be priced from data and which are pure judgment.",
+    "meaning": "For Knight, risk is a situation where the distribution of outcomes is known, by calculation or from past statistics. Uncertainty is a situation so unique that no meaningful frequency exists, so any probability is just a judgment.",
+    "text": "Risk has odds; uncertainty has none",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one recurring loss in your model, like vacancies or defaults, and treat it as a fixed cost line rather than a 'risk'.",
+    "meaning": "Once odds are known, a risk can be grouped and turned into a predictable cost. Knight's point is that measurable risk behaves almost like certainty for a large enough business, so it can't be the source of reward.",
+    "text": "a measurable uncertainty, or 'risk' proper... is so far different from an unmeasurable one that it is not in effect an uncertainty at all",
+    "type": "quote"
+   },
+   {
+    "apply": "Check whether a 'risk premium' you're paying for is really for an insurable, pooled risk. If so, ask whether insurance is cheaper.",
+    "meaning": "Knight's example is a producer who knows roughly what share of champagne bottles will burst. With known rates, breakage is budgeted like rent. Fire insurance works the same way, so pooled risks earn only a normal return.",
+    "text": "Known risks become costs, not sources of profit",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next forecast, write which of the three kinds of probability it rests on. Be honest when it is just an estimate.",
+    "meaning": "Knight separates a priori probability, like dice, statistical probability drawn from grouped past cases, and estimates, where no valid grouping exists. Business decisions mostly fall in the third kind, which is why judgment matters.",
+    "text": "Probability comes in three kinds",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one exposure in a portfolio or project and decide which tool fits it best: pool it, hand it to a specialist, or control it.",
+    "meaning": "Society reduces uncertainty through consolidation of many cases, specialisation in forecasting, control of the future, better prediction and spreading risks. Insurance, diversification and large firms all exist partly for this reason.",
+    "text": "We meet uncertainty by grouping, specialising and controlling",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify who actually owns the demand forecast on a project you're on. If nobody does, raise it this week.",
+    "meaning": "When goods are made ahead of demand, someone has to guess what buyers will want and pay. Knight argues this burden of prediction is what creates the specialised role of the entrepreneur in a free-enterprise economy.",
+    "text": "Producing for a market forces someone to forecast",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare your fixed pay with an equity-heavy offer, and ask honestly which side of Knight's bargain suits your judgment.",
+    "meaning": "Knight explains the firm as a deal: entrepreneurs guarantee fixed wages and interest to others, and in return keep whatever is left over. People sort themselves by their appetite for uncertainty and confidence in their judgment.",
+    "text": "the confident and venturesome 'assume the risk' or 'insure' the doubtful and timid",
+    "type": "quote"
+   },
+   {
+    "apply": "In a governance or deal review, check that the party bearing the downside also has the decision rights. Flag any mismatch.",
+    "meaning": "For Knight, the entrepreneur's job isn't routine management but taking responsibility for decisions under true uncertainty. Control and the bearing of uncertainty go together; whoever carries the residual should hold the reins.",
+    "text": "The essence of enterprise is the specialization of the function of responsible direction of economic life",
+    "type": "quote"
+   },
+   {
+    "apply": "When valuing a company, separate contracted costs from the truly residual cash flow, and stress-test only the residual.",
+    "meaning": "Profit is what remains after an entrepreneur pays the agreed prices for labour, capital and land. Because those prices are set before outcomes are known, the residual can be large, small or negative.",
+    "text": "Profit is the residual after all fixed contracts are paid",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one recent win and write down what part was judgment and what part was luck before you repeat the bet.",
+    "meaning": "Since judgment under uncertainty can't be tested against a known distribution, an entrepreneur's returns blend good judgment with good fortune. One success says little on its own about skill.",
+    "text": "Profit mixes skill and luck, and you can't fully separate them",
+    "type": "idea"
+   }
+  ],
+  "color": "#1e2a44",
+  "createdAt": 1798275264872,
+  "library": "psych",
+  "order": 844,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "Risk, Uncertainty and Profit"
  }
 ]
