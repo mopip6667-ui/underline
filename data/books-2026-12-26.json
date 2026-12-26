@@ -678,5 +678,90 @@
    }
   ],
   "createdAt": 1798289606500
+ },
+ {
+  "id": "on-benefits-2026122608",
+  "title": "On Benefits",
+  "author": "Seneca (tr. Aubrey Stewart)",
+  "color": "#3a1f3a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 849,
+  "source": "hourly",
+  "createdAt": 1798293258294,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "While the greatest vices are common, none is more common than ingratitude:",
+    "meaning": "Seneca opens by naming the problem the whole work tries to fix. Ingratitude is everywhere, he argues, partly because people give carelessly and receive carelessly, so the blame is shared.",
+    "apply": "This week, thank one person specifically for something they did months ago that you never acknowledged."
+   },
+   {
+    "type": "idea",
+    "text": "Careless giving turns kindness into bad debts",
+    "meaning": "Seneca uses money language on purpose: benefits given to the wrong people, in the wrong way, \"are badly invested, and become bad debts.\" Before you complain about ungrateful people, look at how you chose and how you gave.",
+    "apply": "Review your last three favours. Note which went to people who valued them and adjust where your effort goes."
+   },
+   {
+    "type": "quote",
+    "text": "A benefit exists, not in that which is done or given, but in the mind of the doer or giver.",
+    "meaning": "The gift itself is just the outward sign. What makes it a benefit is the goodwill behind it, which is why a small thing given warmly can mean more than a large one given grudgingly.",
+    "apply": "When you help a colleague, spend one sentence on why you're doing it. The intent is what they'll remember."
+   },
+   {
+    "type": "quote",
+    "text": "It means that the course of a benefit is from hand to hand, back to the giver;",
+    "meaning": "Seneca reads the Three Graces, dancing hand in hand, as a picture of kindness circulating. A benefit isn't a one-off transaction; it keeps moving through a community and eventually returns.",
+    "apply": "Pass on a favour you received: make the introduction or share the advice someone once gave you."
+   },
+   {
+    "type": "idea",
+    "text": "Give what's needed first, then what's useful, then what pleases",
+    "meaning": "Seneca ranks gifts: first what someone truly needs, then what is useful to them, then what simply delights. The best gift fits the person, not the giver's wish to look generous.",
+    "apply": "Before your next gift or offer of help, ask what the person actually needs right now, not what's easiest for you."
+   },
+   {
+    "type": "idea",
+    "text": "Don't make people beg or wait",
+    "meaning": "\"Neither ought we to give after long delay,\" Seneca writes. Hesitation, grumbling and putting someone off spoil the gift, because the receiver feels every moment they were kept waiting.",
+    "apply": "If you've already decided to say yes to a request, say it today instead of letting it sit in your inbox."
+   },
+   {
+    "type": "idea",
+    "text": "Never let a gift humiliate the person receiving it",
+    "meaning": "A benefit given with arrogance or public fanfare wounds as much as it helps. Seneca advises sparing the receiver's dignity, giving some things quietly so only the person helped knows.",
+    "apply": "Next time you cover for a teammate's mistake, fix it privately rather than mentioning it in the group meeting."
+   },
+   {
+    "type": "idea",
+    "text": "The giver should forget; the receiver should remember",
+    "meaning": "Seneca's rule for both sides: the giver does right \"in forgetting, the receiver in remembering his debt.\" Keeping score poisons generosity, while remembering keeps gratitude alive.",
+    "apply": "Drop any mental ledger of who owes you. Separately, list two people you owe and plan how to repay one."
+   },
+   {
+    "type": "idea",
+    "text": "Choose carefully whom you're willing to owe",
+    "meaning": "Accepting a benefit creates a bond, so Seneca says to be as selective about receiving as about giving. Take favours only from people you'd be glad to be connected to.",
+    "apply": "Before accepting a perk from a vendor or counterparty, ask whether you'd be comfortable owing them."
+   },
+   {
+    "type": "idea",
+    "text": "Receiving gladly is the first step of repaying",
+    "meaning": "For Seneca, gratitude starts the moment you accept a gift openly and warmly. A grudging or embarrassed reception already shortchanges the giver, even before any return is made.",
+    "apply": "When someone helps you this week, thank them immediately and specifically, without downplaying it."
+   },
+   {
+    "type": "idea",
+    "text": "Give for the sake of giving, not for the return",
+    "meaning": "A benefit that aims at repayment is really a loan or an investment. Seneca argues generosity, like virtue, is worth choosing for its own sake, and that the reward is in having given well.",
+    "apply": "Do one useful thing for someone this week who can't possibly repay you, and tell no one."
+   },
+   {
+    "type": "quote",
+    "text": "How many are there who are unworthy of the light of day? and nevertheless the sun rises.",
+    "meaning": "Seneca points to the gods, who give to all alike, including the ungrateful. Some gifts will be wasted, but that's no reason to stop being generous; it's a reason to keep giving like nature does.",
+    "apply": "After a favour goes unthanked, resist the urge to stop helping. Keep your standard and adjust only how you give."
+   }
+  ]
  }
 ]
