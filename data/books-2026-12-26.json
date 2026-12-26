@@ -848,5 +848,90 @@
     "apply": "Judge your own wins by what lasts a year later, not by the day of victory. Review one past success and ask what it built."
    }
   ]
+ },
+ {
+  "id": "the-drug-hunters-2026122610",
+  "title": "The Drug Hunters",
+  "author": "Donald R. Kirsch & Ogi Ogas",
+  "color": "#123a40",
+  "library": "finance",
+  "shelf": "healthcare",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Finding a new drug is searching a near-infinite library",
+    "meaning": "Kirsch compares chemical space to Borges's Library of Babel: countless possible molecules, almost none useful. Despite modern science, most drug discovery is still guided search and luck rather than precise design.",
+    "apply": "When you value a biotech, ask how many shots on goal it has, not just how good one candidate sounds."
+   },
+   {
+    "type": "idea",
+    "text": "The first medicines were plants found by trial and error",
+    "meaning": "For millennia, healers tested roots, barks and saps on patients, keeping what seemed to work. Opium is among the oldest examples. This blind sampling, costly in human harm, was humanity's first drug-discovery engine.",
+    "apply": "List the 'folk remedies' in your own process that persist without evidence, and test one this week."
+   },
+   {
+    "type": "idea",
+    "text": "Cinchona bark showed a natural cure could change history",
+    "meaning": "Quinine, from the Andean cinchona tree, treated malaria and let Europeans survive in tropical regions. A single reliable medicine reshaped trade, war and empire, showing how much value one effective compound can hold.",
+    "apply": "Identify the one 'quinine' product in a portfolio company: the item whose loss would break the whole business."
+   },
+   {
+    "type": "idea",
+    "text": "Ether anaesthesia turned surgery from torture into routine",
+    "meaning": "The 1846 public demonstration of ether at Massachusetts General Hospital let surgeons operate on unconscious patients. Kirsch shows how a crude chemical, used cleverly, could transform an entire field almost overnight.",
+    "apply": "Look for a cheap existing tool your team could apply in a new way, rather than waiting for a breakthrough."
+   },
+   {
+    "type": "idea",
+    "text": "Dye makers became the first modern drug companies",
+    "meaning": "German synthetic-dye firms like Bayer had chemists, labs and factories, and turned them toward medicine. Bayer marketed both aspirin and heroin around 1900. Industrial chemistry, not medicine, built the pharmaceutical industry.",
+    "apply": "Ask which adjacent industry has the capabilities to enter your sector next, and how incumbents would respond."
+   },
+   {
+    "type": "idea",
+    "text": "A poisoned elixir created America's drug-safety law",
+    "meaning": "In 1937 Elixir Sulfanilamide, dissolved in toxic diethylene glycol, killed over 100 people. Public outrage produced the 1938 Food, Drug, and Cosmetic Act, which required makers to show safety before selling.",
+    "apply": "For any healthcare name you follow, note which disaster created its key regulation; that shapes the moat today."
+   },
+   {
+    "type": "idea",
+    "text": "Penicillin needed industry, not just a lucky discovery",
+    "meaning": "Fleming spotted penicillin's effect in 1928, but it sat unused until Florey and Chain purified it. Mass production came only in WWII, when US firms like Pfizer scaled up deep-tank fermentation.",
+    "apply": "Separate 'invented' from 'manufacturable at scale' when judging any new product; diligence the second."
+   },
+   {
+    "type": "idea",
+    "text": "Thalidomide made proof of efficacy a legal requirement",
+    "meaning": "FDA reviewer Frances Kelsey blocked thalidomide in the US while it caused severe birth defects abroad. The 1962 Kefauver-Harris amendments then required drugs to prove they work, raising the cost and length of development.",
+    "apply": "Model regulatory timelines explicitly in any pharma valuation; years of delay can matter more than peak sales."
+   },
+   {
+    "type": "idea",
+    "text": "Psychiatric drugs began with accidents, not theory",
+    "meaning": "Chlorpromazine came from antihistamine research and was first tried to calm surgical patients before doctors saw its effect on psychosis. Many breakthroughs come from noticing an odd side effect.",
+    "apply": "Keep a log of surprising results at work this week; the anomaly may be the real opportunity."
+   },
+   {
+    "type": "idea",
+    "text": "Rational design helps, but serendipity still dominates",
+    "meaning": "Kirsch argues that despite genomics and screening, scientists rarely design a winning drug from first principles. Biology is too complex to predict, so discovery remains a numbers game with frequent surprises.",
+    "apply": "Be sceptical of pitches that promise drugs engineered purely by algorithm; ask for clinical, not modelled, results."
+   },
+   {
+    "type": "idea",
+    "text": "Most drug candidates fail, and failure drives the cost",
+    "meaning": "New drugs take many years and well over a billion dollars, largely because so many candidates fail in trials. The price of the winners pays for all the losers along the way.",
+    "apply": "When reading drug-pricing debates, weigh the cost of failed programmes, not just the cost to make one pill."
+   },
+   {
+    "type": "idea",
+    "text": "Big pharma increasingly buys discoveries instead of making them",
+    "meaning": "Large drug companies have increasingly trimmed in-house discovery and license or acquire molecules from smaller biotechs. Early discovery risk shifts to startups, while incumbents pay up for assets that have already shown promise.",
+    "apply": "Track which biotechs have assets large pharma needs before patent cliffs; that's where deal premiums appear."
+   }
+  ],
+  "order": 851,
+  "createdAt": 1798300409169
  }
 ]
