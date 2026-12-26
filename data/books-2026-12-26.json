@@ -1273,5 +1273,90 @@
     "apply": "When a market looks 'natural', list the subsidies behind it. Ask what happens to values if one of them is removed."
    }
   ]
+ },
+ {
+  "id": "the-song-of-roland-2026122615",
+  "title": "The Song of Roland",
+  "author": "Anonymous (attrib. Turoldus)",
+  "color": "#40281a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 856,
+  "source": "hourly",
+  "createdAt": 1798318727264,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A wounded ego turns a loyal baron into a traitor",
+    "meaning": "When Roland names his stepfather Ganelon as envoy to the Saracen king Marsile, Ganelon reads it as a plot to get him killed. His humiliation becomes the poem's engine: one slighted man brings down an army.",
+    "apply": "Before handing a risky job to a peer, say plainly why you chose them, so it reads as trust, not a trap."
+   },
+   {
+    "type": "idea",
+    "text": "The deadliest betrayal arrives dressed as a peace deal",
+    "meaning": "Ganelon arranges for Marsile to offer submission and hostages so Charlemagne will withdraw to France. The rearguard left behind at Roncevaux is then exposed to a huge ambush that was agreed in advance.",
+    "apply": "On your next deal that looks unusually easy, list who gains if you relax your guard, and keep one safeguard in place."
+   },
+   {
+    "type": "idea",
+    "text": "Roland takes the rearguard because refusing would look like fear",
+    "meaning": "Ganelon nominates Roland for the dangerous rear post, and Roland accepts proudly, taking twenty thousand men rather than more. Honour, not strategy, decides who stands where.",
+    "apply": "When you volunteer for a hard assignment, ask for the resources it actually needs; bravado is not a staffing plan."
+   },
+   {
+    "type": "idea",
+    "text": "Roland is brave, Oliver is wise",
+    "meaning": "The poem's most famous pairing contrasts prowess with judgment in two close friends. It is less a verdict on either man than a claim that a leader needs both, and that either alone is dangerous.",
+    "apply": "Pair your boldest instinct with your most cautious colleague on one decision this week, and let them push back."
+   },
+   {
+    "type": "idea",
+    "text": "Three times Roland refuses to sound the horn",
+    "meaning": "Seeing the vast Saracen host, Oliver begs Roland to blow his horn, the olifant, to recall Charlemagne. Roland refuses each time, fearing shame for himself and his kin in France.",
+    "apply": "If a project is clearly in trouble, escalate now. Asking for help early costs less pride than a public failure later."
+   },
+   {
+    "type": "idea",
+    "text": "Measure is worth more than recklessness",
+    "meaning": "When Roland finally wants to call for help, Oliver says it is too late and blames his rashness for the dead. The poem honours courage but shows that valour without sense is a kind of folly.",
+    "apply": "Review one recent call you made on instinct. Write what a measured version would have looked like, and use it next time."
+   },
+   {
+    "type": "idea",
+    "text": "Roland blows the horn so hard his temples burst",
+    "meaning": "The call for help comes when the battle is already lost. Charlemagne hears it far away and Ganelon tries to talk him out of turning back, but the king returns, too late to save anyone.",
+    "apply": "Set an explicit tripwire for your current risk, a number or date at which you ask for help, before emotions get involved."
+   },
+   {
+    "type": "idea",
+    "text": "Archbishop Turpin fights and blesses in the same breath",
+    "meaning": "Turpin absolves the Franks before battle and then kills pagans with his own lance. The poem fuses faith and war: the fighters see themselves as martyrs, which is both their strength and their blind spot.",
+    "apply": "Notice where a strong team belief makes people braver, and where it stops them questioning the plan. Test one assumption."
+   },
+   {
+    "type": "idea",
+    "text": "Even dying friends forgive the blow that missed its mark",
+    "meaning": "Blinded by blood, Oliver strikes Roland on the helmet by mistake. Roland asks gently if he meant it; Oliver begs pardon and is forgiven at once. Their quarrel over the horn dissolves in loyalty.",
+    "apply": "When a colleague hurts you by accident, ask before assuming intent. A calm question saves a working relationship."
+   },
+   {
+    "type": "idea",
+    "text": "Roland tries to shatter his sword so no enemy claims it",
+    "meaning": "Dying, Roland strikes his sword Durendal against stone, but it will not break. He lies under a pine facing Spain, toward the enemy, and offers his glove to God, which the angel Gabriel takes.",
+    "apply": "Decide what work you want to be remembered for and protect its quality, even when no one is checking."
+   },
+   {
+    "type": "idea",
+    "text": "A real ambush became a legend of holy war",
+    "meaning": "The historic Roncevaux in 778 was an attack on Charlemagne's rearguard by Basques, not a Saracen army. Poets reshaped it over three centuries; the Oxford manuscript dates from around 1100, the age of the First Crusade.",
+    "apply": "When a company's story is told and retold, go back to primary sources, filings or first reports, before you rely on it."
+   },
+   {
+    "type": "idea",
+    "text": "Justice for Ganelon is won in single combat, not by consensus",
+    "meaning": "At Aix the barons, afraid of Ganelon's champion Pinabel, urge acquittal. Only Thierry stands up for the king, wins the trial by combat, and Ganelon is executed. Charles ends the poem weeping, weary of endless war.",
+    "apply": "If you are the lone dissent in a room going along out of fear, say so clearly. One firm voice can change the outcome."
+   }
+  ]
  }
 ]
