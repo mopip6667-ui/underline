@@ -423,5 +423,90 @@
     "apply": "Apply the two questions to one habit you're designing for a team or customer. If either answer is no, redesign it."
    }
   ]
+ },
+ {
+  "id": "salt-2026122605",
+  "title": "Salt",
+  "author": "Mark Kurlansky",
+  "color": "#36402a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 846,
+  "source": "hourly",
+  "createdAt": 1798282402134,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Salt is the one rock humans must eat to live.",
+    "meaning": "Kurlansky opens with biology: our bodies need sodium, and once farming replaced a meat-rich hunting diet, people had to find salt deliberately. That need made salt one of history's first traded and taxed goods.",
+    "apply": "Name one input your business or a company you cover cannot operate without. Check who controls its supply and how concentrated that is."
+   },
+   {
+    "type": "idea",
+    "text": "Where salt was found, towns, roads and wealth followed.",
+    "meaning": "Early settlements and trade routes clustered around brine springs, salt marshes and rock-salt deposits. Kurlansky shows how place names, roads and fortunes trace back to who could produce salt and move it.",
+    "apply": "Map where the key raw material in one sector you follow is produced. Note which locations or routes are single points of failure."
+   },
+   {
+    "type": "idea",
+    "text": "Ancient China drilled deep brine wells with bamboo.",
+    "meaning": "In Sichuan, Chinese engineers bored wells hundreds of feet down using bamboo tools and pipes, and later burned natural gas from the same wells to boil the brine. It was deep-drilling technology centuries ahead of Europe.",
+    "apply": "Look for one 'old' process in your industry that solved a hard problem cheaply. Ask whether its logic could still cut a cost today."
+   },
+   {
+    "type": "idea",
+    "text": "Han China argued over a state salt monopoly in 81 BC.",
+    "meaning": "The Discourses on Salt and Iron record a court debate: officials defended state monopolies as revenue for defence, while Confucian scholars said they squeezed the people. The same argument over state control of essentials recurs through history.",
+    "apply": "When you assess a state-owned or regulated firm, write down who the monopoly really serves: the treasury, the customer or the managers."
+   },
+   {
+    "type": "idea",
+    "text": "Salting food turned perishable harvests into tradeable wealth.",
+    "meaning": "Before refrigeration, salt preserved fish, meat and vegetables, letting food travel, last through winter and supply armies and ships. Salted cod and herring built fleets and fortunes in the North Atlantic and Baltic.",
+    "apply": "Identify the 'preservation' step in a value chain you know, the step that lets a product travel or keep. It is often where margins hide."
+   },
+   {
+    "type": "idea",
+    "text": "Rome built roads and sauces on salt.",
+    "meaning": "The Via Salaria carried salt into Rome, and Romans prized garum, a salted fermented fish sauce. Kurlansky repeats the link between salt and 'salary', though historians dispute the story that soldiers were paid in salt.",
+    "apply": "Before repeating a famous origin story in a pitch or memo, spend five minutes checking whether historians actually support it."
+   },
+   {
+    "type": "idea",
+    "text": "Venice got rich trading salt before it traded spices.",
+    "meaning": "Kurlansky shows Venice building early power by producing and controlling salt in the lagoon and then managing its trade across the region, subsidising other commerce with salt revenue. Control of a staple funded an empire.",
+    "apply": "Ask which 'boring' staple product quietly funds the exciting growth bets at a company you follow. Value that segment on its own."
+   },
+   {
+    "type": "idea",
+    "text": "France's hated salt tax fed the anger behind the Revolution.",
+    "meaning": "The gabelle forced people to buy salt at high, unequal prices set by region, and smuggling and brutal enforcement followed. It became a symbol of royal injustice and was abolished during the Revolution.",
+    "apply": "Review one fee or price you charge that customers see as unfair. Ask whether the revenue is worth the resentment it builds."
+   },
+   {
+    "type": "idea",
+    "text": "Salt helped finance the Erie Canal and shaped wars.",
+    "meaning": "Taxes on salt from the Syracuse area helped pay for the Erie Canal. In the American Civil War the South suffered salt shortages, and Union forces targeted Confederate saltworks such as those at Saltville, Virginia.",
+    "apply": "When analysing a conflict or supply shock, ask which basic input runs short first. Track that, not just the headline commodity."
+   },
+   {
+    "type": "idea",
+    "text": "Gandhi's Salt March turned a tax into a mass protest.",
+    "meaning": "In 1930 Gandhi walked to the sea at Dandi and made salt in defiance of the British salt monopoly. Because everyone used salt, the tax was a grievance every Indian understood, and the march became a turning point.",
+    "apply": "If you need support for a change, frame it around a cost everyone feels daily, not an abstract principle. Draft that one-line framing now."
+   },
+   {
+    "type": "idea",
+    "text": "Geology revealed salt everywhere, and its price collapsed.",
+    "meaning": "Modern drilling and geology showed salt deposits are vast, and salt domes became clues to oil, as at Spindletop in Texas. Once supply proved abundant, salt went from treasure to one of the cheapest goods on earth.",
+    "apply": "Pick one scarce input in your sector. Ask what technology or discovery could make it abundant, and who would lose if it did."
+   },
+   {
+    "type": "idea",
+    "text": "Scarcity, not usefulness, sets a commodity's power.",
+    "meaning": "Salt is as essential today as ever, yet no one fights over it. Kurlansky's arc shows value and political power come from scarcity and control of supply, which fade once production is easy.",
+    "apply": "For one holding or client, separate how essential its product is from how scarce it is. Base your pricing-power view on the second."
+   }
+  ]
  }
 ]
