@@ -1528,5 +1528,90 @@
     "apply": "Credit collaborators explicitly on your next deliverable; clear attribution prevents disputes that outlive the work."
    }
   ]
+ },
+ {
+  "id": "a-piece-of-the-action-2026122618",
+  "title": "A Piece of the Action",
+  "author": "Joseph Nocera",
+  "color": "#0f3a33",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 859,
+  "source": "hourly",
+  "createdAt": 1798329175313,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The 1958 Fresno drop launched the modern credit card",
+    "meaning": "Bank of America mailed tens of thousands of unsolicited BankAmericards to Fresno households in 1958. Nocera treats it as the moment consumer credit stopped being a privilege granted by a banker and became a product pushed to the masses.",
+    "apply": "List every credit line you hold and its rate. Close or pay down the one you'd never have applied for on your own."
+   },
+   {
+    "type": "idea",
+    "text": "Easy credit grew faster than banks learned to manage it",
+    "meaning": "The early card programs were plagued by fraud, delinquencies and losses before they became profitable. Mass distribution came first; the risk controls and underwriting came later, after painful lessons.",
+    "apply": "When a product scales fast, ask what its loss rate looks like in a bad year before you underwrite its growth."
+   },
+   {
+    "type": "idea",
+    "text": "Dee Hock turned a bank's card into a shared network",
+    "meaning": "Dee Hock pushed BankAmericard's licensee banks into a member-owned cooperative that became Visa. A network owned by competitors could grow far faster than any single bank's proprietary card.",
+    "apply": "In a company you follow, ask whether it owns a network others must join or just one product others can copy."
+   },
+   {
+    "type": "idea",
+    "text": "Rate caps quietly taxed ordinary savers",
+    "meaning": "Regulation Q capped what banks could pay on deposits. When 1970s inflation outran those caps, savers who kept money in passbook accounts lost purchasing power every year while the wealthy found better yields.",
+    "apply": "Check the real (after-inflation) return on your cash this week. If it's negative, move idle balances somewhere that pays."
+   },
+   {
+    "type": "idea",
+    "text": "The money market fund gave small savers market rates",
+    "meaning": "Bruce Bent and Henry Brown's Reserve Fund, launched in 1971, pooled small sums to buy instruments only the rich could reach. It let ordinary people escape the deposit caps, and money began flowing out of banks.",
+    "apply": "Compare your bank's savings rate with a government money market fund's yield and note the gap you are giving up."
+   },
+   {
+    "type": "idea",
+    "text": "Fidelity sold investing like a consumer product",
+    "meaning": "Ned Johnson's Fidelity added features like check writing to money funds and marketed funds directly to the public. Mutual funds stopped being a niche for brokers' clients and became something the middle class bought.",
+    "apply": "Review one fund you own: its fees, turnover and what it actually holds, not just its name and past returns."
+   },
+   {
+    "type": "idea",
+    "text": "Merrill's Cash Management Account blurred every line",
+    "meaning": "In 1977 Merrill Lynch, under Don Regan, bundled a brokerage account, a money fund, checks and a card into one account. It showed that the walls between banking and investing were legal fictions, not customer needs.",
+    "apply": "Map where your cash, investments and credit sit. Consolidate anything that adds accounts without adding value."
+   },
+   {
+    "type": "idea",
+    "text": "May Day 1975 broke Wall Street's fixed commissions",
+    "meaning": "When fixed brokerage commissions ended in May 1975, firms could compete on price. Charles Schwab built a discount brokerage for self-directed investors who didn't want advice bundled into their trading costs.",
+    "apply": "Add up what you paid in trading and advisory fees last year. Decide whether the advice was worth the price."
+   },
+   {
+    "type": "idea",
+    "text": "Volcker's high rates taught Americans to chase yield",
+    "meaning": "When the Fed under Paul Volcker drove rates sharply higher to break inflation, double-digit yields made millions of people pay attention to what their money earned. Inertia stopped being free.",
+    "apply": "Set a yearly reminder to re-shop your deposit, mortgage and insurance rates; loyalty rarely gets the best price."
+   },
+   {
+    "type": "idea",
+    "text": "Deregulation without discipline sank the thrifts",
+    "meaning": "Savings and loans freed to pay market rates and make riskier loans, while their deposits stayed government-insured, gambled and failed in large numbers. Nocera shows how freedom paired with a backstop invites recklessness.",
+    "apply": "When analysing a lender, ask who bears the loss if its bets fail. If it's not shareholders, expect more risk-taking."
+   },
+   {
+    "type": "idea",
+    "text": "The middle class moved from saving to investing",
+    "meaning": "By the 1980s money had shifted from bank deposits into funds, brokerage accounts and retirement plans. Ordinary families now carried market risk that once sat with institutions, for better and worse.",
+    "apply": "Write down what share of your net worth is exposed to markets and whether you could stomach a 30% drop in it."
+   },
+   {
+    "type": "idea",
+    "text": "Democratized money demands financial literacy",
+    "meaning": "Nocera's larger point is that the money revolution gave the middle class real choices and real dangers, from card debt to market crashes. Access to sophisticated products is only a gift if people understand them.",
+    "apply": "Pick one financial product you use but can't fully explain, and read its terms until you can explain it simply."
+   }
+  ]
  }
 ]
