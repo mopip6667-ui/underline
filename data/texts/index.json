@@ -51,7 +51,8 @@
   "timaeus-2026122102": "timaeus.json",
   "on-providence-2026122221": "on-providence.json",
   "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json",
-  "laches-2026122523": "laches.json"
+  "laches-2026122523": "laches.json",
+  "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -110,7 +111,8 @@
   "timaeus": "timaeus.json",
   "onprovidence": "on-providence.json",
   "problemsofphilosophy": "the-problems-of-philosophy.json",
-  "laches": "laches.json"
+  "laches": "laches.json",
+  "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json"
  },
  "meta": {
   "apology.json": {
@@ -392,6 +394,11 @@
    "title": "Laches",
    "author": "Plato",
    "chapters": 4
+  },
+  "economic-consequences-of-the-peace.json": {
+   "title": "The Economic Consequences of the Peace",
+   "author": "John Maynard Keynes",
+   "chapters": 8
   }
  }
 }

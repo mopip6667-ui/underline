@@ -83,5 +83,90 @@
   "order": 841,
   "source": "hourly",
   "createdAt": 1798264457984
+ },
+ {
+  "id": "the-economic-consequences-of-the-peace-2026122601",
+  "author": "John Maynard Keynes",
+  "cards": [
+   {
+    "apply": "List three assumptions your business or portfolio relies on, like cheap credit or open supply chains, and note what happens if each one breaks.",
+    "meaning": "Keynes opens by warning that Western Europe's prewar economy was unusual, unstable and temporary, yet people treated it as natural and permanent. Habit hides how much depends on fragile arrangements of trade, credit and trust.",
+    "text": "The prosperity you take for granted is temporary and fragile",
+    "type": "idea"
+   },
+   {
+    "apply": "When you model a company with global suppliers or customers, add a scenario where borders and capital flows tighten sharply.",
+    "meaning": "Keynes's famous picture of pre-1914 globalisation: goods, capital and travel moved freely, almost without passports. The man of 1914 saw this as normal and permanent, and the war ended it within weeks.",
+    "text": "The inhabitant of London could order by telephone, sipping his morning tea in bed, the various products of the whole earth",
+    "type": "quote"
+   },
+   {
+    "apply": "Ask what social or political bargain your industry's profits depend on, and whether it is still holding.",
+    "meaning": "Prewar growth rested on an unspoken bargain: workers accepted little and the rich saved rather than spent, so capital piled up. Keynes argues the war exposed this bargain, and the psychology behind it may not come back.",
+    "text": "The cake was really very small in proportion to the appetites of consumption",
+    "type": "quote"
+   },
+   {
+    "apply": "Before a tough negotiation, write down the other side's core belief about the world. Their terms usually follow from it.",
+    "meaning": "Keynes's portrait of Clemenceau: a realist who believed only in national power and saw Germany as a permanent threat to be crushed. That worldview, Keynes argues, made a harsh, Carthaginian peace inevitable.",
+    "text": "He had one illusion—France; and one disillusion—mankind",
+    "type": "quote"
+   },
+   {
+    "apply": "Never enter a key meeting with only principles. Bring a written draft of the terms you want, so others negotiate from your text.",
+    "meaning": "Wilson arrived with great moral authority and the Fourteen Points, but no detailed plan. Keynes shows how quicker, better-prepared negotiators turned his principles into wording that served their own aims.",
+    "text": "But this blind and deaf Don Quixote was entering a cavern where the swift and glittering blade was in the hands of the adversary",
+    "type": "quote"
+   },
+   {
+    "apply": "When a creditor or buyer demands both concessions and repayment, check whether the concessions destroy the cash flow that funds repayment.",
+    "meaning": "The Treaty stripped Germany of colonies, merchant ships, foreign investments and major coal and iron regions, while demanding huge payments. Keynes argues these terms contradicted each other: you can't cripple an economy's productive base and then expect it to earn the bill.",
+    "text": "Taking a country's coal undercuts its ability to pay",
+    "type": "idea"
+   },
+   {
+    "apply": "Size any debt or deal against the counterparty's realistic capacity to pay, not against what you or your stakeholders would like to receive.",
+    "meaning": "Adding transferable wealth, ceded property and annual payments, Keynes calls $10 billion a safe maximum for Germany's capacity to pay, far below the sums politicians promised voters. Later critics, notably Étienne Mantoux, argued Germany could have paid more.",
+    "text": "Germany could safely pay about $10 billion, not far more",
+    "type": "idea"
+   },
+   {
+    "apply": "For any company with foreign-currency debt, check where the foreign revenue to service it will actually come from.",
+    "meaning": "Reparations had to be paid in foreign money, which Germany could earn only by exporting far more than it imported for decades. Keynes doubts Germany could build such a surplus, or that other countries would accept the flood of German goods.",
+    "text": "A nation pays foreign debts only through an export surplus",
+    "type": "idea"
+   },
+   {
+    "apply": "After any big decision at work, ask who is responsible for the recovery plan, not just the settlement.",
+    "meaning": "The peacemakers focused on frontiers, security and revenge, and ignored how Europe would feed itself, trade and rebuild. Keynes warns of falling output, broken transport and food shortages in the centre and east of the continent.",
+    "text": "The Treaty includes no provisions for the economic rehabilitation of Europe",
+    "type": "quote"
+   },
+   {
+    "apply": "Check how much of your savings and income would lose real value under several years of high inflation, and what real assets would protect you.",
+    "meaning": "Keynes introduces this with 'Lenin is said to have declared', and no reliable source for Lenin saying it has been found. His own point is that inflation quietly and arbitrarily confiscates wealth, wrecks contracts and turns citizens against the system.",
+    "text": "There is no subtler, no surer means of overturning the existing basis of society than to debauch the currency",
+    "type": "quote"
+   },
+   {
+    "apply": "When you hold the upper hand in a dispute, choose terms the other side can live with. A humiliated counterparty becomes a lasting enemy.",
+    "meaning": "Keynes warned that a peace built on punishing Germany would breed upheaval and future conflict. Hyperinflation in 1923 and the rise of extremism later in Germany made the book look prophetic, though historians still debate how much the Treaty itself caused.",
+    "text": "If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp",
+    "type": "quote"
+   },
+   {
+    "apply": "When a partner or client is in distress, ask whether restructuring their obligations would recover more value than enforcing them in full.",
+    "meaning": "Keynes's remedies: fix reparations at $10 billion, cancel debts between the Allies, create a free trade union in Europe and organise an international loan to restart production. A generation later, the Marshall Plan followed similar thinking.",
+    "text": "Cancel war debts and lend to rebuild",
+    "type": "idea"
+   }
+  ],
+  "color": "#402018",
+  "createdAt": 1798268043687,
+  "library": "finance",
+  "order": 842,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Economic Consequences of the Peace"
  }
 ]
