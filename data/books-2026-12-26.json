@@ -1443,5 +1443,90 @@
   ],
   "order": 857,
   "createdAt": 1798322005743
+ },
+ {
+  "id": "west-with-the-night-2026122617",
+  "title": "West with the Night",
+  "author": "Beryl Markham",
+  "color": "#3a2440",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 858,
+  "source": "hourly",
+  "createdAt": 1798325604864,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Leave a place you love quickly, never by slow degrees.",
+    "meaning": "Markham opens with the idea that lingering farewells hurt more than clean breaks. Her life was a run of departures from Kenya, from farms, from people, and she argues that decisiveness is a kind of mercy.",
+    "apply": "If you're winding down a project or role, set a firm end date this week instead of letting it fade out over months."
+   },
+   {
+    "type": "idea",
+    "text": "A childhood in the bush taught her to read danger early.",
+    "meaning": "Raised on her father's farm at Njoro in Kenya, she was mauled by a neighbour's supposedly tame lion as a girl. The episode taught her that familiarity is not the same as safety.",
+    "apply": "List one 'tame' risk in your work you've stopped noticing, like a key client or supplier, and check its actual exposure."
+   },
+   {
+    "type": "idea",
+    "text": "Her real teachers were hunters and herders, not classrooms.",
+    "meaning": "She grew up running with local boys, hunting with spears and learning the land from Arap Ruta and others. Her education was observation, patience and nerve rather than books.",
+    "apply": "Spend an hour this week shadowing someone on the front line of your business and write down three things no report shows."
+   },
+   {
+    "type": "idea",
+    "text": "She ran her own racing stable at eighteen.",
+    "meaning": "After her father's farm failed, she stayed in Kenya and became one of its first licensed women racehorse trainers. Horses taught her to judge character, condition and timing under pressure.",
+    "apply": "Pick one decision you keep deferring to others and own it end to end this week, including the outcome."
+   },
+   {
+    "type": "idea",
+    "text": "African bush flying meant no radio, few maps, no rescue.",
+    "meaning": "Taught by Tom Campbell Black, she flew mail, passengers and supplies across East Africa in the early 1930s. Each landing strip was improvised and every forced landing was a survival problem.",
+    "apply": "Before your next big call or deal, write the plan if your main tool fails: data, model or counterparty."
+   },
+   {
+    "type": "idea",
+    "text": "She spotted elephants from the air for safari hunters.",
+    "meaning": "Markham pioneered aerial scouting for big-game safaris, flying ahead to find herds. She writes about the work with skill and with growing unease about what her edge was being used for.",
+    "apply": "Ask of one edge your team has: who ultimately benefits from it, and would you be comfortable explaining that publicly?"
+   },
+   {
+    "type": "idea",
+    "text": "Night flights to strangers in trouble defined her craft.",
+    "meaning": "She describes flying alone at night to remote camps and searching the bush for a downed pilot. These chapters show flying as service: skill used on someone else's worst day.",
+    "apply": "Offer your sharpest skill to one colleague facing a crunch this week, without being asked."
+   },
+   {
+    "type": "idea",
+    "text": "Alone in the cockpit, solitude sharpens rather than isolates.",
+    "meaning": "Markham's night flights give the book its title and mood. Far above a dark continent, she finds the solitude clarifying, a place where only judgment and attention matter.",
+    "apply": "Block one 90-minute solo session with no phone or messages for your hardest analysis this week."
+   },
+   {
+    "type": "idea",
+    "text": "She flew the Atlantic the hard way: east to west.",
+    "meaning": "In September 1936 she flew solo from England toward New York in a Vega Gull named The Messenger, against the prevailing winds. She became the first woman to fly the Atlantic solo westward, and the first person to fly solo nonstop from England to North America.",
+    "apply": "Identify the 'headwind' version of a goal you're pursuing and estimate honestly how much extra fuel it needs."
+   },
+   {
+    "type": "idea",
+    "text": "When the engine fails, fly the plane all the way down.",
+    "meaning": "After about 20 hours, fuel starvation forced her down short of New York. She crash-landed in a bog on Cape Breton Island, Nova Scotia, injured but alive, and the flight still made history.",
+    "apply": "When a deal or project starts failing, decide your controlled 'landing site' now rather than hoping the engine restarts."
+   },
+   {
+    "type": "idea",
+    "text": "Great work can vanish and return decades later.",
+    "meaning": "Published in 1942 to good reviews, the book faded until a 1983 reissue made it a bestseller. Hemingway had praised it in a letter, saying she could write rings around the rest of them.",
+    "apply": "Revisit one strong idea or memo you shelved years ago; the context may finally be right for it."
+   },
+   {
+    "type": "idea",
+    "text": "Authorship is disputed, but the lessons hold either way.",
+    "meaning": "Some biographers argue her husband Raoul Schumacher heavily edited or ghostwrote parts of the book; others defend her as the author. The debate is unsettled, and the life described is hers regardless.",
+    "apply": "Credit collaborators explicitly on your next deliverable; clear attribution prevents disputes that outlive the work."
+   }
+  ]
  }
 ]
