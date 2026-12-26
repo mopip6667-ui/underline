@@ -1795,5 +1795,90 @@
    }
   ],
   "id": "singletasking-2026122520"
+ },
+ {
+  "id": "the-big-roads-2026122521",
+  "title": "The Big Roads",
+  "author": "Earl Swift",
+  "color": "#3a4a1e",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 838,
+  "source": "hourly",
+  "createdAt": 1798253606181,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The interstates were planned by engineers decades before Eisenhower.",
+    "meaning": "Swift's core argument is that the 1956 law funded a network that federal road engineers had already mapped and justified in the 1930s and 1940s. The president signed it, but the vision belonged to career officials most people never heard of.",
+    "apply": "On your next deal or project, find who actually designed the plan, not who announced it. Talk to them before forming a view."
+   },
+   {
+    "type": "idea",
+    "text": "Carl Fisher sold a coast-to-coast road before it existed.",
+    "meaning": "Fisher, an Indianapolis promoter behind the Speedway, launched the Lincoln Highway in 1913 by raising private pledges and marking existing roads. It was more a branded route than a built highway, yet it proved demand for long-distance driving.",
+    "apply": "Test demand for an idea with a cheap, branded version before funding the full build. A pilot can prove the market."
+   },
+   {
+    "type": "idea",
+    "text": "A 1919 Army convoy showed how bad American roads were.",
+    "meaning": "A military truck convoy took about two months to cross the country, slowed by mud, broken bridges and breakdowns. A young Dwight Eisenhower rode along, and the trip stayed with him for decades.",
+    "apply": "Walk the actual route your product or supply chain takes this week. Firsthand friction teaches more than reports do."
+   },
+   {
+    "type": "idea",
+    "text": "Thomas MacDonald ran America's roads for over thirty years.",
+    "meaning": "As head of the federal Bureau of Public Roads from 1919 to 1953, MacDonald built a professional, data-driven engineering culture. He set standards and worked through state highway departments, shaping the system quietly and patiently.",
+    "apply": "Identify the long-tenured operator who sets the standards in your industry. Their incentives often matter more than any CEO's."
+   },
+   {
+    "type": "idea",
+    "text": "Federal money with state control became the funding model.",
+    "meaning": "Starting with the 1916 Federal Aid Road Act, Washington matched state spending while states built and owned the roads. That partnership let a national network grow without a single national road agency doing the work.",
+    "apply": "When you study an infrastructure or municipal investment, map who pays, who builds and who owns. Misaligned roles show up as risk."
+   },
+   {
+    "type": "idea",
+    "text": "Numbers replaced names on the nation's highways in 1926.",
+    "meaning": "Named trails run by booster groups confused drivers and competed for attention. The US numbered route system brought order, with conventions for odd and even numbers, and turned a patchwork into a readable network.",
+    "apply": "Look for a naming or labeling mess in your team's files or models. Standardise it this week so others can navigate it."
+   },
+   {
+    "type": "idea",
+    "text": "Engineers concluded toll roads could not pay for a national network.",
+    "meaning": "A 1939 report, Toll Roads and Free Roads, found that outside a few busy corridors, tolls would not cover costs. It argued for a free interregional system instead, laying the groundwork for the later interstate plan.",
+    "apply": "Before assuming a user-fee model works, check traffic or usage on the weakest segments, not just the best ones."
+   },
+   {
+    "type": "idea",
+    "text": "The Pennsylvania Turnpike previewed the modern superhighway in 1940.",
+    "meaning": "Built partly on an abandoned railroad route with tunnels through the mountains, it offered limited access, gentle grades and no cross traffic. Drivers loved it, and it showed what a high-speed road could feel like.",
+    "apply": "Find one existing asset in your market that is being reused for a new purpose. Repurposed assets can lower cost and risk."
+   },
+   {
+    "type": "idea",
+    "text": "A dedicated gas tax made the 1956 interstate law possible.",
+    "meaning": "The Federal-Aid Highway Act of 1956 paired an enormous building program with a Highway Trust Fund fed by fuel taxes, with Washington paying most of the cost. Tying spending to a user tax helped win votes in Congress.",
+    "apply": "When pitching a big spend, link it to a clear, dedicated funding source. Approvers say yes faster when the payback is visible."
+   },
+   {
+    "type": "idea",
+    "text": "Highways reshaped where Americans lived, shopped and worked.",
+    "meaning": "By shrinking travel times, the interstates fed suburban growth, trucking and new retail and logistics hubs near interchanges. Land values shifted toward places with access and away from bypassed towns.",
+    "apply": "For any property you study, check its distance to the nearest highway interchange. Access is often the hidden driver of value."
+   },
+   {
+    "type": "idea",
+    "text": "Urban freeways sparked revolts that changed the program.",
+    "meaning": "Routes cut through city neighbourhoods, often poorer ones, displacing residents and splitting communities. Organised opposition in several cities killed or rerouted planned freeways, and planners learned that engineering logic alone was not enough.",
+    "apply": "Before launching a change, list who bears its costs, not just who gains. Talk to one of them before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Great systems outlast their builders and need constant upkeep.",
+    "meaning": "Swift shows that the interstates are the product of generations of planners, promoters and politicians. Their value depends on maintenance and adaptation, not just the original build.",
+    "apply": "Pick one system you rely on at work and schedule time for its upkeep this week. Neglected maintenance quietly compounds."
+   }
+  ]
  }
 ]
