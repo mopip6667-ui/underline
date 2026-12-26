@@ -168,5 +168,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Economic Consequences of the Peace"
+ },
+ {
+  "id": "rome-and-jerusalem-2026122602",
+  "title": "Rome and Jerusalem",
+  "author": "Martin Goodman",
+  "color": "#4a1a20",
+  "library": "history",
+  "shelf": "rome",
+  "order": 843,
+  "source": "hourly",
+  "createdAt": 1798271605122,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Two worlds collided, but the clash was never inevitable.",
+    "meaning": "Goodman argues Romans and Jews lived side by side for generations without conflict. The catastrophe of 70 CE came from specific decisions and accidents, not from some built-in hatred between two civilisations.",
+    "apply": "When a conflict seems 'destined', list the three specific decisions that actually caused it. Fix those, not the story."
+   },
+   {
+    "type": "idea",
+    "text": "First-century Jerusalem was rich, busy and proud.",
+    "meaning": "Before the war, Jerusalem was a major pilgrim city centred on Herod's lavish rebuilt Temple. It drew money and visitors from across the Jewish diaspora, which made it prosperous and very much part of the Roman world.",
+    "apply": "Before judging a market or asset as fragile, check its actual cash flows and visitors. Prosperity often hides right before a shock."
+   },
+   {
+    "type": "idea",
+    "text": "Rome usually tolerated other gods and customs.",
+    "meaning": "Romans did not demand religious uniformity; they absorbed foreign cults and let subjects keep their traditions. Jewish practices like the Sabbath and dietary laws struck Romans as odd, but were generally permitted.",
+    "apply": "In a merger or new team, decide which local customs truly matter to results. Leave the rest alone and you avoid needless friction."
+   },
+   {
+    "type": "idea",
+    "text": "Different values, same empire: the cultures differed deeply.",
+    "meaning": "Much of the book compares how each society thought about identity, community, government, the body and the divine. Romans valued civic status and political power; Jews organised life around law, Temple and covenant.",
+    "apply": "Map a counterpart's core values before a hard negotiation. Ask what they would never trade, then design around it."
+   },
+   {
+    "type": "idea",
+    "text": "A local revolt began with bad governors and street riots.",
+    "meaning": "The revolt of 66 CE grew out of tensions in Judaea under greedy, clumsy procurators and clashes between communities. When the Syrian governor Cestius Gallus retreated from Jerusalem and was mauled, rebellion became open war.",
+    "apply": "Watch for small, repeated failures by one manager or partner. Escalation usually starts with local mismanagement, not grand strategy."
+   },
+   {
+    "type": "idea",
+    "text": "Vespasian's dynasty was built on beating the Jews.",
+    "meaning": "Vespasian was commanding the war in Judaea when he made his bid for the throne in 69 CE. His son Titus then took Jerusalem. The new Flavian dynasty had no noble pedigree, so this victory became its central claim to legitimacy.",
+    "apply": "Ask what an executive's credibility rests on. People defend the story that made them, sometimes long past the point it helps."
+   },
+   {
+    "type": "idea",
+    "text": "The Temple fell in 70 CE, and Rome refused to rebuild.",
+    "meaning": "Titus's army destroyed the Temple in 70 CE. Goodman stresses that Rome often let conquered peoples rebuild shrines, but the Flavians kept the ruin as a trophy. The arch of Titus and triumphal coins celebrated it.",
+    "apply": "Review a decision you made in the heat of a crisis. Is it still serving you, or has it hardened into a symbol you're afraid to revisit?"
+   },
+   {
+    "type": "idea",
+    "text": "A special tax turned defeat into permanent humiliation.",
+    "meaning": "After the war, Jews everywhere paid a tax, the fiscus Judaicus, redirected to the temple of Jupiter in Rome. It marked all Jews, not just the rebels, and was enforced harshly under Domitian before Nerva curbed the abuses.",
+    "apply": "Check whether a penalty or policy you run punishes the many for the acts of a few. Collective blame breeds lasting resentment."
+   },
+   {
+    "type": "idea",
+    "text": "Propaganda can outlive the people who needed it.",
+    "meaning": "Goodman argues that anti-Jewish hostility, useful to the insecure Flavians, settled into Roman policy and attitudes. Later emperors inherited it, so a political convenience became a long-running stance.",
+    "apply": "Audit one 'that's how we do it' rule this week. Find out who created it and why, and whether that reason still exists."
+   },
+   {
+    "type": "idea",
+    "text": "Hadrian's new city sparked the Bar Kokhba revolt.",
+    "meaning": "Hadrian's plan to refound Jerusalem as the pagan colony Aelia Capitolina helped trigger the Bar Kokhba revolt of 132–135 CE. Its brutal suppression devastated Judaea and Jews were barred from the city.",
+    "apply": "Before a big rebrand or restructuring, ask how it lands with those it erases. Overriding identity invites fierce resistance."
+   },
+   {
+    "type": "idea",
+    "text": "Early Christians distanced themselves from a hated people.",
+    "meaning": "Goodman suggests Roman hostility pushed early Christians to stress their separation from Judaism. Defining themselves against Jews made them seem less threatening to Rome, which shaped Christian attitudes for centuries.",
+    "apply": "Notice when your team defines itself mainly by who it's not. Shift the identity to what you build and deliver instead."
+   },
+   {
+    "type": "idea",
+    "text": "Josephus is our key witness, and a biased one.",
+    "meaning": "Much of what we know comes from Josephus, a Jewish rebel commander who went over to the Flavians and wrote under their patronage. Goodman reads him carefully, weighing what he had reason to stress or hide.",
+    "apply": "When you rely on one source for a research call, ask what that source gains. Find a second, independent check before acting."
+   }
+  ]
  }
 ]
