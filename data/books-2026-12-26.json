@@ -1018,5 +1018,90 @@
   "shelf": "thinking",
   "source": "hourly",
   "title": "Being Logical"
+ },
+ {
+  "id": "you-can-be-a-stock-market-genius-2026122612",
+  "title": "You Can Be a Stock Market Genius",
+  "author": "Joel Greenblatt",
+  "color": "#3a3412",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 853,
+  "source": "hourly",
+  "createdAt": 1798307611357,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Fish where the crowds aren't: special situations.",
+    "meaning": "Greenblatt argues outsized returns hide in corporate events most investors ignore: spinoffs, restructurings, mergers, bankruptcies and recapitalizations. These are too small, odd or messy for big funds, so prices can lag value.",
+    "apply": "List every spinoff, rights offering or post-bankruptcy listing announced in your coverage area this quarter. Pick one to read up on this week."
+   },
+   {
+    "type": "idea",
+    "text": "Spinoffs beat the market because sellers don't care about price.",
+    "meaning": "When a parent spins off a division, its holders get shares they never chose. Index funds and institutions often dump them regardless of value because the new company is small or off-mandate, creating forced selling and bargains.",
+    "apply": "For a recent spinoff, check who received the shares and whether index or mandate rules forced them to sell. Note the price action in the first months."
+   },
+   {
+    "type": "idea",
+    "text": "Follow the insiders: what does management own?",
+    "meaning": "The best spinoffs are the ones where the new company's managers are paid heavily in its stock or options. Their incentives tell you whether they want the share price high or low early on.",
+    "apply": "Open the spinoff's Form 10 or proxy and find management's equity grants and when the option prices are set. Write one line on what that implies."
+   },
+   {
+    "type": "idea",
+    "text": "Read the filings nobody else bothers to read.",
+    "meaning": "Spinoff documents, merger proxies and bankruptcy disclosures are long and dull, so few people read them. Greenblatt says that is exactly where the edge is: the facts are public but ignored.",
+    "apply": "Block an hour to read one full proxy or Form 10 instead of an analyst summary. Note one fact the summary missed."
+   },
+   {
+    "type": "idea",
+    "text": "The parent can be the bargain after the spin.",
+    "meaning": "Shedding a weak or confusing division can leave a cleaner parent that the market re-rates. Sometimes the spinoff is used to dump a troubled unit, which makes the remaining company the better buy.",
+    "apply": "When a company announces a spin, value the parent ex-spinoff on its own. Ask whether the remaining business is simpler and stronger."
+   },
+   {
+    "type": "idea",
+    "text": "Rights offerings can be quietly rigged in your favour.",
+    "meaning": "In some rights offerings and partial spinoffs, the insiders designing the deal plan to buy in themselves. Rights that let you buy below value are often ignored or sold by holders who don't understand them.",
+    "apply": "If you hold a stock issuing rights, work out the value per right before discarding it. Check whether insiders are subscribing."
+   },
+   {
+    "type": "idea",
+    "text": "Odd merger securities get sold without a look.",
+    "meaning": "Mergers sometimes pay holders in unusual instruments like preferred stock, warrants or bonds. Many holders sell these immediately because they want plain stock, which can push the securities below fair value.",
+    "apply": "Find one recent deal paid partly in non-common securities. Price what the security is worth versus where it trades."
+   },
+   {
+    "type": "idea",
+    "text": "Risk arbitrage: small gains, occasional big losses.",
+    "meaning": "Betting on announced mergers closing earns modest spreads, but a busted deal can wipe out many wins. Greenblatt treats it as a crowded game where amateurs have little edge and should tread carefully.",
+    "apply": "Before any merger-spread trade, write down the downside if the deal breaks. Size it so a broken deal costs you no more than a planned amount."
+   },
+   {
+    "type": "idea",
+    "text": "In bankruptcy, skip the old stock; watch the new shares.",
+    "meaning": "Old common stock in bankrupt firms often ends up near worthless. But the new stock issued to creditors after reorganization is frequently sold off by banks and bondholders who never wanted equity, creating bargains.",
+    "apply": "Screen for companies that emerged from Chapter 11 in the past year. Check who got the new shares and whether they've been selling."
+   },
+   {
+    "type": "idea",
+    "text": "Restructurings and stub stocks can carry huge upside.",
+    "meaning": "A company that sells off losers or does a leveraged recapitalization can leave a small, heavily indebted 'stub' equity. If the business holds up, the leverage magnifies gains for the remaining stock.",
+    "apply": "For any recapitalization you see, model the equity value at two or three business outcomes. Note how leverage swings the result."
+   },
+   {
+    "type": "idea",
+    "text": "Look down first: protect against loss before chasing gain.",
+    "meaning": "Greenblatt's core rule is to focus first on how much you could lose. If the downside is limited, most other outcomes take care of themselves; a cheap price relative to value is your margin of safety.",
+    "apply": "On your next idea, write the bear-case value before the bull case. Only proceed if the downside is tolerable."
+   },
+   {
+    "type": "idea",
+    "text": "Six to eight great ideas beat a hundred mediocre ones.",
+    "meaning": "He argues that owning a handful of well-researched stocks in different industries removes most company-specific risk. Spreading money thinly over many names mostly dilutes your best ideas.",
+    "apply": "Rank your holdings by conviction. Ask whether your top five deserve more capital than your bottom ten."
+   }
+  ]
  }
 ]
