@@ -1625,5 +1625,90 @@
     "apply": "Before your next investment memo or decision, date each source you rely on. Give more weight to evidence closest to events."
    }
   ]
+ },
+ {
+  "id": "strategy-a-history-2026122519",
+  "title": "Strategy: A History",
+  "author": "Lawrence Freedman",
+  "color": "#2a1f4a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 836,
+  "source": "hourly",
+  "createdAt": 1798246392939,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every plan meets a punch in the mouth.",
+    "meaning": "Freedman opens with Mike Tyson's quip that everyone has a plan until they get hit. Strategy matters precisely because opponents and events refuse to follow your script, so the plan is a starting point, not a prediction.",
+    "apply": "Before your next big project, write down the two things most likely to knock your plan off course and what you'd do on day one if they happen."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy means getting more than your starting power suggests.",
+    "meaning": "Freedman defines strategy as the art of creating power: getting more out of a situation than the initial balance of resources would predict. If the stronger side always won, nobody would need strategy at all.",
+    "apply": "List where your team is weaker than a rival, then name one move that changes the game rather than competing head-on on their strengths."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy is older than writing: chimps and scripture show it.",
+    "meaning": "He starts with chimpanzee coalitions and Bible stories like David and Goliath to show that alliances, deception and cunning are ancient. The basic tools of strategy were in use long before anyone wrote theory about them.",
+    "apply": "Map the informal alliances on your team or deal. Who backs whom? Strategy often starts with coalitions, not spreadsheets."
+   },
+   {
+    "type": "idea",
+    "text": "Force versus guile is the oldest strategic argument.",
+    "meaning": "From the Greek contrast between Achilles' strength and Odysseus' cunning, Freedman traces a long debate over whether to win by might or by trickery. Each has costs: force is expensive, guile is fragile once discovered.",
+    "apply": "In your next negotiation, decide deliberately whether you're leaning on leverage or on creativity, and what happens if that approach is exposed."
+   },
+   {
+    "type": "idea",
+    "text": "Clausewitz: friction ruins tidy plans.",
+    "meaning": "Freedman credits Clausewitz with seeing war as shaped by chance, uncertainty and friction, the countless small problems that make simple things hard. Jomini's neat geometric principles promised more control than reality allows.",
+    "apply": "Add a friction buffer to your next timeline: assume handoffs, approvals and data pulls each take longer than planned, and schedule for it."
+   },
+   {
+    "type": "idea",
+    "text": "The decisive battle is usually a myth.",
+    "meaning": "Military thinkers long chased the single knockout blow that settles a war. Freedman shows how rarely it delivered: wars tend to be won by attrition, alliances and politics, not one brilliant day.",
+    "apply": "Stop betting a quarter on one launch or pitch. Break the goal into several smaller wins you can stack."
+   },
+   {
+    "type": "idea",
+    "text": "Nuclear weapons turned strategy into managing threats.",
+    "meaning": "With the bomb, using maximum force became self-defeating, so strategists like Schelling focused on deterrence, signalling and bargaining. Power came from what you might do, not what you actually did.",
+    "apply": "When you hold leverage, consider whether a clear, credible signal achieves more than actually using it."
+   },
+   {
+    "type": "idea",
+    "text": "Strategy from below: the weak have their own playbook.",
+    "meaning": "A whole section follows revolutionaries, reformers and activists, from Marx to Gandhi and Martin Luther King. With few resources, they relied on organisation, narrative and timing to shift far stronger opponents.",
+    "apply": "If you're the underdog in a market or a meeting, build a coalition and a clear story before you ask for anything."
+   },
+   {
+    "type": "idea",
+    "text": "Nonviolence worked by making opponents look bad.",
+    "meaning": "Freedman analyses how civil-rights campaigns chose targets and moments that exposed injustice to a wider audience. The point wasn't only to persuade the opponent, but to win over the people watching.",
+    "apply": "Ask who the real audience is for your next dispute: often it's the boss, board or client watching, not the person across the table."
+   },
+   {
+    "type": "idea",
+    "text": "Business strategy borrowed military language and overreached.",
+    "meaning": "In the 'strategy from above' section he traces management thinking from Taylor and Sloan to Ansoff, Porter and the consultancies. Big planning frameworks often promised a precision that markets never delivered.",
+    "apply": "Review your team's strategy deck and cut any framework that doesn't change a real decision this year."
+   },
+   {
+    "type": "idea",
+    "text": "Mintzberg was right: strategy often emerges.",
+    "meaning": "Freedman gives weight to Henry Mintzberg's argument that much strategy is emergent, forming from patterns of action rather than a master plan drawn up at the top. Learning as you go is a feature, not a failure.",
+    "apply": "Look back at your last year and write down the strategy you actually followed, then compare it with the one you announced."
+   },
+   {
+    "type": "idea",
+    "text": "Think of strategy as a script with many acts.",
+    "meaning": "Freedman ends by proposing strategy as a story told forward: a series of states, each aiming to reach a better position than the last, rather than a fixed route to a final end. It's closer to a soap opera than a single plot.",
+    "apply": "Instead of a five-year goal, define the next better position you want in 90 days, and plan only that act in detail."
+   }
+  ]
  }
 ]
