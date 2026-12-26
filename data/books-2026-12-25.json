@@ -1965,5 +1965,90 @@
   "source": "hourly",
   "title": "Life's Edge",
   "id": "lifes-edge-2026122522"
+ },
+ {
+  "id": "laches-2026122523",
+  "title": "Laches",
+  "author": "Plato",
+  "color": "#3a1a1a",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 840,
+  "source": "hourly",
+  "createdAt": 1798260864721,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Famous fathers, empty résumés: the dialogue opens with a confession.",
+    "meaning": "Lysimachus and Melesias, sons of great Athenian statesmen, admit they have no deeds of their own to show. They blame being neglected as boys and want to do better by their own sons, so they ask two generals for advice.",
+    "apply": "Ask yourself what you'd show for this year if your track record started today. Pick one piece of work you'll own end to end."
+   },
+   {
+    "type": "idea",
+    "text": "Two expert generals, one question, opposite answers.",
+    "meaning": "Asked whether boys should learn fighting in armour, Nicias praises it while Laches scorns it, noting the Spartans ignore it. Plato shows that credentials alone can't settle a question when the credentialed disagree.",
+    "apply": "When two senior people disagree on a call, stop counting titles. Ask each for the evidence and reasoning behind their view."
+   },
+   {
+    "type": "quote",
+    "text": "“A good decision is based on knowledge and not on numbers.”",
+    "meaning": "Socrates tells Lysimachus not to settle the matter by majority vote among his advisers. One person who truly understands the subject should outweigh many who don't.",
+    "apply": "On your next big decision, find the one person with real hands-on knowledge of the problem and weight their view above the room's."
+   },
+   {
+    "type": "quote",
+    "text": "“If he can show neither teachers nor works, then he should tell them to look out for others.”",
+    "meaning": "Before advising on someone's education, Socrates says, an adviser should prove where his skill came from or point to people he has actually improved. Otherwise he risks experimenting on other people's children.",
+    "apply": "Before giving advice outside your lane, name your evidence: who taught you, or what results you've produced. If you can't, refer them on."
+   },
+   {
+    "type": "quote",
+    "text": "“He will wish and desire to be learning so long as he lives.”",
+    "meaning": "Nicias, drawing on Solon, says a man who spends time with Socrates learns not to think that old age of itself brings wisdom. Being questioned is uncomfortable but useful.",
+    "apply": "Invite one person this week to poke holes in a plan you're confident about, and take notes instead of defending it."
+   },
+   {
+    "type": "idea",
+    "text": "Trust the person whose deeds match their words.",
+    "meaning": "Laches says he loves hearing virtue discussed by a man whose life shows a harmony of words and deeds. He vouches for Socrates because he saw him hold firm in the retreat from Delium, so he will happily be questioned by him.",
+    "apply": "Before trusting someone's pitch, check their record. Before giving yours, make sure your own actions back it."
+   },
+   {
+    "type": "quote",
+    "text": "“He is a man of courage who does not run away, but remains at his post.”",
+    "meaning": "Laches's first definition of courage is a soldier's one. Socrates points out it is only one example: courage also shows in retreat, at sea, in illness, poverty, politics and against pleasure and desire.",
+    "apply": "When you define a goal like 'ownership' for your team, test it against several situations, not just the obvious one."
+   },
+   {
+    "type": "quote",
+    "text": "“Courage is a sort of endurance of the soul.”",
+    "meaning": "Laches tries a broader definition. But Socrates shows foolish endurance can be harmful, while the person who holds on knowing the odds are in his favour seems less brave than one who doesn't know them. The definition starts to tangle.",
+    "apply": "Before pushing on with a hard project, ask whether you're showing wise persistence or just refusing to quit a bad bet."
+   },
+   {
+    "type": "quote",
+    "text": "“We too must endure and persevere in the enquiry, and then courage will not laugh at our faint-heartedness.”",
+    "meaning": "Stuck, Socrates turns the idea on the speakers themselves: if courage is endurance, they should show some by not giving up the argument. Laches admits he feels he knows courage but can't put it into words.",
+    "apply": "Pick a problem you've been circling and write down, in one paragraph, what you actually think. Notice where words fail you."
+   },
+   {
+    "type": "idea",
+    "text": "Courage as knowing what to fear and what to hope for.",
+    "meaning": "Nicias proposes that courage is a kind of wisdom: knowledge of the grounds of fear and hope. Laches objects that doctors and farmers know the dangers of their trade without being brave, and Nicias replies that they know the facts, not what is truly worth fearing.",
+    "apply": "For a risky decision, list what could go wrong, then mark which outcomes truly matter to you. Fear only those."
+   },
+   {
+    "type": "idea",
+    "text": "Define a part well and it can swallow the whole.",
+    "meaning": "Knowing what is to be feared means knowing future goods and evils, and that knowledge seems to cover all good and evil. So courage would become the whole of virtue, not a part. Socrates concludes: “we have not discovered what courage is.”",
+    "apply": "When a project's scope keeps expanding to cover everything, stop and redraw the boundary of what you're actually trying to solve."
+   },
+   {
+    "type": "idea",
+    "text": "No one wins the argument, so everyone goes back to school.",
+    "meaning": "Since all three are equally confused, Socrates says none should be preferred as a teacher; they should seek the best teacher for themselves and the boys. Lysimachus, the oldest, says he is the most eager to go to school with the boys.",
+    "apply": "Admit one gap in your knowledge to your team and book time this week to learn it from someone better."
+   }
+  ]
  }
 ]

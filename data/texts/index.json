@@ -50,7 +50,8 @@
   "an-enquiry-concerning-human-understanding-2026122003": "an-enquiry-concerning-human-understanding.json",
   "timaeus-2026122102": "timaeus.json",
   "on-providence-2026122221": "on-providence.json",
-  "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json"
+  "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json",
+  "laches-2026122523": "laches.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -108,7 +109,8 @@
   "anenquiryconcerninghumanunderstanding": "an-enquiry-concerning-human-understanding.json",
   "timaeus": "timaeus.json",
   "onprovidence": "on-providence.json",
-  "problemsofphilosophy": "the-problems-of-philosophy.json"
+  "problemsofphilosophy": "the-problems-of-philosophy.json",
+  "laches": "laches.json"
  },
  "meta": {
   "apology.json": {
@@ -385,6 +387,11 @@
    "title": "The Problems of Philosophy",
    "author": "Bertrand Russell",
    "chapters": 17
+  },
+  "laches.json": {
+   "title": "Laches",
+   "author": "Plato",
+   "chapters": 4
   }
  }
 }
