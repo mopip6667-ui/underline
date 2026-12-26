@@ -763,5 +763,90 @@
     "apply": "After a favour goes unthanked, resist the urge to stop helping. Keep your standard and adjust only how you give."
    }
   ]
+ },
+ {
+  "id": "masters-of-command-2026122609",
+  "title": "Masters of Command",
+  "author": "Barry Strauss",
+  "color": "#4a1e1a",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 850,
+  "source": "hourly",
+  "createdAt": 1798296797272,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Three generals, one question: what makes a commander great?",
+    "meaning": "Strauss sets Alexander, Hannibal and Caesar side by side and follows each through the same stages of war, from attack to exit. Comparing them exposes which traits won battles and which won (or lost) the wider war.",
+    "apply": "Pick two leaders you admire and compare how each handled the same kind of crisis. Write down the one trait that actually made the difference."
+   },
+   {
+    "type": "idea",
+    "text": "Ambition is the fuel, but judgment steers it.",
+    "meaning": "All three men were driven by enormous ambition for glory. Strauss argues that ambition alone produced risk; what separated success from disaster was the judgment to read the enemy, the terrain and the moment.",
+    "apply": "Before your next big push, list what you want and, separately, what the situation will actually allow. Act where the two overlap."
+   },
+   {
+    "type": "idea",
+    "text": "Alexander led from the front, and his men followed anywhere.",
+    "meaning": "Alexander charged at the head of his Companion cavalry and was wounded repeatedly. That personal courage bound his army to him, but it also put the whole enterprise at risk every time he fought.",
+    "apply": "Show up in person for the hardest part of a project this week. Visible commitment earns more trust than any memo."
+   },
+   {
+    "type": "idea",
+    "text": "Gaugamela: aim the decisive blow at the enemy's leader.",
+    "meaning": "In 331 BC Alexander faced Darius III's far larger army, stretched its line, then drove at the gap toward Darius himself. When the king fled, the Persian army broke. Striking the centre of gravity beat matching numbers.",
+    "apply": "Identify the single decision-maker or bottleneck that would unlock a stalled deal. Focus your effort there instead of everywhere at once."
+   },
+   {
+    "type": "idea",
+    "text": "Hannibal's surprise: the Alps were the road nobody guarded.",
+    "meaning": "In 218 BC Hannibal marched an army with elephants over the Alps into Italy, a route Rome thought impossible. Surprise let a smaller force take the war to the stronger power's home ground.",
+    "apply": "Look for the approach your competitors assume nobody will try. Test one small version of it before they notice."
+   },
+   {
+    "type": "idea",
+    "text": "Cannae shows how a weaker centre can encircle a stronger army.",
+    "meaning": "At Cannae in 216 BC Hannibal let his centre bend back while his flanks and cavalry closed around the Romans. It became one of history's most studied victories, showing how design can beat raw strength.",
+    "apply": "In a negotiation, decide in advance where you can give ground. Planned concessions can draw the other side into your terms."
+   },
+   {
+    "type": "idea",
+    "text": "Winning battles isn't winning wars: Rome's allies held.",
+    "meaning": "Hannibal hoped his victories would break up Rome's network of Italian allies. Most stayed loyal, and Rome kept raising new armies. Strauss's lesson: tactical brilliance fails if the strategy rests on a wrong assumption.",
+    "apply": "Write down the key assumption behind your current strategy. Find one piece of evidence this week that would prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Hannibal's victory, unused: the road to Rome stayed open.",
+    "meaning": "After Cannae Hannibal did not march on Rome. Livy has his cavalry officer Maharbal say he knew how to win a victory but not how to use it. Historians still debate whether a siege could have worked.",
+    "apply": "After your next win, schedule time within 48 hours to decide how to press the advantage before momentum fades."
+   },
+   {
+    "type": "idea",
+    "text": "Caesar's speed was a weapon in itself.",
+    "meaning": "Caesar crossed the Rubicon in 49 BC and moved so fast that Pompey abandoned Italy. Again and again he struck before opponents were ready, turning tempo into an advantage worth more than troops.",
+    "apply": "Pick one decision you've been sitting on and make it today. A good call made quickly often beats a perfect one made late."
+   },
+   {
+    "type": "idea",
+    "text": "Clemency was Caesar's strategy, not just his character.",
+    "meaning": "Caesar pardoned many enemies in the civil war, which encouraged others to change sides instead of fighting to the end. Mercy shrank the opposition, though some he spared later joined the plot to kill him.",
+    "apply": "When you win a dispute at work, offer the other side a graceful way back. Today's opponent can be tomorrow's ally."
+   },
+   {
+    "type": "idea",
+    "text": "Know when to stop: command's hardest part is the exit.",
+    "meaning": "Alexander's exhausted army refused to go further at the Hyphasis River in 326 BC, and he died in 323 BC with no settled succession. Strauss argues great commanders must plan how a war ends, not only how it starts.",
+    "apply": "For any project you lead, write a one-line exit criterion: what result means it's done, and what result means you walk away."
+   },
+   {
+    "type": "idea",
+    "text": "Strauss ranks Caesar first for combining battle and politics.",
+    "meaning": "Strauss judges Caesar the greatest of the three, because he won the war and then took power at home, while Hannibal lost and Alexander's empire split. Yet Caesar's murder shows that even victory needs a lasting settlement.",
+    "apply": "Judge your own wins by what lasts a year later, not by the day of victory. Review one past success and ask what it built."
+   }
+  ]
  }
 ]
