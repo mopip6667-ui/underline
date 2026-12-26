@@ -1710,5 +1710,90 @@
     "apply": "Instead of a five-year goal, define the next better position you want in 90 days, and plan only that act in detail."
    }
   ]
+ },
+ {
+  "title": "Singletasking",
+  "author": "Devora Zack",
+  "color": "#1e3a3a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 837,
+  "source": "hourly",
+  "createdAt": 1798249980577,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Multitasking is a myth: the brain switches, it doesn't split.",
+    "meaning": "Zack argues that when we think we're doing two things at once, the brain is really toggling between them. Each toggle costs time and attention, so 'multitasking' mostly means doing several things badly in quick succession.",
+    "apply": "Tomorrow, time one hour of 'multitasking' work against one hour of single-focus work. Compare what actually got finished."
+   },
+   {
+    "type": "idea",
+    "text": "Every switch carries a hidden restart cost.",
+    "meaning": "Jumping from a report to an email and back forces your mind to reload where you were. Those small restarts add up to a large share of the day, and they leave work riddled with errors you then have to fix.",
+    "apply": "Count how many times you switch tasks before lunch today. Halve that number tomorrow by batching."
+   },
+   {
+    "type": "idea",
+    "text": "Feeling busy is not the same as being productive.",
+    "meaning": "Juggling many things at once creates a rush that feels like efficiency. The book's point is that this sensation is misleading: output and quality drop even while the sense of activity climbs.",
+    "apply": "At day's end, list what you finished, not what you touched. Judge the day by the first list."
+   },
+   {
+    "type": "idea",
+    "text": "Singletasking means one thing, fully, then the next.",
+    "meaning": "Zack's alternative is simple: give your whole attention to one task or one person, finish or reach a clear stopping point, then move on. Depth replaces scattered motion.",
+    "apply": "Pick your hardest task this week and give it a 45-minute block with nothing else open."
+   },
+   {
+    "type": "idea",
+    "text": "Start by managing your own mind.",
+    "meaning": "Distraction often comes from inside: worries, ideas and to-dos that pop up mid-task. Zack suggests acknowledging these thoughts rather than fighting them, then putting them aside so you can return to the work at hand.",
+    "apply": "Keep a notepad beside you. When an unrelated thought appears, jot it down in five words and get back to the task."
+   },
+   {
+    "type": "idea",
+    "text": "Capture stray thoughts so they stop nagging.",
+    "meaning": "Writing a thought down tells the brain it won't be lost, which frees attention for the present task. You deal with the list later, on purpose, instead of chasing each item as it arrives.",
+    "apply": "Review your captured list twice a day at set times, and act on it only then."
+   },
+   {
+    "type": "idea",
+    "text": "Group similar tasks into dedicated blocks.",
+    "meaning": "Rather than answering messages all day, Zack recommends clustering like tasks — calls, email, admin — into set windows. Batching cuts switching costs and protects longer stretches for focused work.",
+    "apply": "Set two email windows tomorrow, say 11:00 and 16:00, and close your inbox outside them."
+   },
+   {
+    "type": "idea",
+    "text": "Shape your surroundings to remove temptations.",
+    "meaning": "Focus is easier when the environment supports it. Closing extra tabs, silencing alerts and clearing the desk removes cues that pull attention away before willpower even gets involved.",
+    "apply": "Turn off all non-essential notifications on your phone and laptop for one full workday."
+   },
+   {
+    "type": "idea",
+    "text": "Set boundaries so others can't fragment your day.",
+    "meaning": "Colleagues interrupt partly because they've learned you'll respond instantly. Zack's advice is to set expectations about when you're available, so focus time is respected without seeming rude.",
+    "apply": "Block a recurring 'focus' slot on your calendar and tell your team when you'll reply to messages."
+   },
+   {
+    "type": "idea",
+    "text": "Give people your full attention when you're with them.",
+    "meaning": "Singletasking applies to relationships too. Checking a phone during a conversation signals that the other person matters less, and you miss what they actually said. Presence builds trust.",
+    "apply": "In your next one-on-one, put your phone out of sight and take notes by hand instead."
+   },
+   {
+    "type": "idea",
+    "text": "Meetings work better when everyone is actually present.",
+    "meaning": "Laptops and side chats in meetings mean half the room is elsewhere. Zack argues for meetings with a clear purpose and real attention, which tend to be shorter and produce clearer decisions.",
+    "apply": "For your next meeting you run, state the single decision needed up front and ask for screens down."
+   },
+   {
+    "type": "idea",
+    "text": "Focus is a skill you rebuild through daily practice.",
+    "meaning": "Years of constant switching weaken our ability to stay with one thing. The book treats attention like a muscle: small, repeated stretches of singletasking gradually restore the capacity for deep work.",
+    "apply": "Start with one 25-minute singletask session a day this week, then add a second next week."
+   }
+  ],
+  "id": "singletasking-2026122520"
  }
 ]
