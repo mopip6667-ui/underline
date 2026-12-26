@@ -19,8 +19,8 @@
        "t": "Quality Investing"
       },
       {
-       "t": "Value Investing",
-       "a": "Bruce Greenwald et al."
+       "t": "You Can Be a Stock Market Genius",
+       "a": "Joel Greenblatt"
       }
      ]
     },
@@ -31,10 +31,6 @@
       {
        "a": "Adam Fisher",
        "t": "Valley of Genius"
-      },
-      {
-       "a": "Dan Wang",
-       "t": "Breakneck"
       }
      ]
     },
@@ -49,10 +45,6 @@
       {
        "a": "Farah Stockman",
        "t": "American Made"
-      },
-      {
-       "t": "The Big Roads",
-       "a": "Earl Swift"
       }
      ]
     },
@@ -61,16 +53,16 @@
      "name": "Aviation",
      "suggest": [
       {
-       "a": "Barnaby Conrad",
-       "t": "Pan Am: An Aviation Legend"
-      },
-      {
        "a": "Victoria Vantoch",
        "t": "The Jet Sex"
       },
       {
        "a": "William Langewiesche",
        "t": "Aloft"
+      },
+      {
+       "t": "Rapid Descent",
+       "a": "Barry Michael Ziff"
       }
      ]
     },
@@ -87,8 +79,8 @@
        "t": "Blood and Oil"
       },
       {
-       "a": "Jeff Goodell",
-       "t": "Big Coal"
+       "t": "Salt",
+       "a": "Mark Kurlansky"
       }
      ]
     },
@@ -133,12 +125,12 @@
      "name": "Consumer & Retail",
      "suggest": [
       {
-       "a": "J.C. Louis and Harvey Yazijian",
-       "t": "The Cola Wars"
-      },
-      {
        "a": "Alecia Swasy",
        "t": "Soap Opera"
+      },
+      {
+       "t": "The Wal-Mart Effect",
+       "a": "Charles Fishman"
       }
      ]
     },
@@ -146,10 +138,6 @@
      "id": "healthcare",
      "name": "Healthcare",
      "suggest": [
-      {
-       "a": "Gerald Posner",
-       "t": "Pharma"
-      },
       {
        "a": "Charles Piller",
        "t": "Doctored"
@@ -193,10 +181,6 @@
       {
        "a": "Abraham Pais",
        "t": "Subtle Is the Lord"
-      },
-      {
-       "a": "Richard S. Westfall",
-       "t": "Never at Rest"
       }
      ]
     },
@@ -223,10 +207,6 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "a": "Carl Zimmer",
-       "t": "Life's Edge"
-      },
-      {
        "t": "The Dark Frontier",
        "a": "Jeffrey Marlow"
       }
@@ -245,16 +225,16 @@
      "name": "Rome & the Ancient World",
      "suggest": [
       {
-       "a": "Tom Holland",
-       "t": "Pax"
-      },
-      {
        "a": "Greg Woolf",
        "t": "Rome: An Empire's Story"
       },
       {
        "a": "Martin Goodman",
        "t": "Rome and Jerusalem"
+      },
+      {
+       "t": "The Fall of Rome",
+       "a": "Bryan Ward-Perkins"
       }
      ]
     },
@@ -265,10 +245,6 @@
       {
        "a": "A. I. Akram",
        "t": "The Sword of Allah"
-      },
-      {
-       "a": "Tom Holland",
-       "t": "In the Shadow of the Sword"
       },
       {
        "a": "Jonathan Phillips",
@@ -354,19 +330,9 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "a": "Baruch Spinoza",
-       "free": true,
-       "t": "Ethics"
-      },
-      {
        "a": "René Descartes",
        "free": true,
        "t": "Discourse on Method"
-      },
-      {
-       "a": "Søren Kierkegaard",
-       "free": true,
-       "t": "Fear and Trembling"
       }
      ]
     }
@@ -387,8 +353,8 @@
        "t": "The Hidden Brain"
       },
       {
-       "a": "Leonard Mlodinow",
-       "t": "Subliminal"
+       "t": "Irrational Exuberance",
+       "a": "Robert J. Shiller"
       }
      ]
     },
@@ -417,10 +383,6 @@
       {
        "a": "D. Q. McInerny",
        "t": "Being Logical"
-      },
-      {
-       "a": "Carl T. Bergstrom & Jevin D. West",
-       "t": "Calling Bullshit"
       }
      ]
     }
@@ -436,10 +398,6 @@
      "id": "strategy",
      "name": "Strategy",
      "suggest": [
-      {
-       "a": "Lawrence Freedman",
-       "t": "Strategy: A History"
-      },
       {
        "a": "Robert Simons",
        "t": "Seven Strategy Questions"
@@ -457,10 +415,6 @@
       {
        "a": "Matt Mochary",
        "t": "The Great CEO Within"
-      },
-      {
-       "a": "Will Larson",
-       "t": "An Elegant Puzzle"
       },
       {
        "t": "Superteams",
@@ -498,14 +452,6 @@
      "id": "focus",
      "name": "Focus & Mastery",
      "suggest": [
-      {
-       "a": "Devora Zack",
-       "t": "Single Tasking"
-      },
-      {
-       "a": "Dave Crenshaw",
-       "t": "The Myth of Multitasking"
-      },
       {
        "t": "Big Time",
        "a": "Laura Vanderkam"
