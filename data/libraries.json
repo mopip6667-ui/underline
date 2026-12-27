@@ -17,10 +17,6 @@
       {
        "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves",
        "t": "Quality Investing"
-      },
-      {
-       "t": "You Can Be a Stock Market Genius",
-       "a": "Joel Greenblatt"
       }
      ]
     },
@@ -45,6 +41,10 @@
       {
        "a": "Farah Stockman",
        "t": "American Made"
+      },
+      {
+       "t": "The Impossible Factory",
+       "a": "Josh Dean"
       }
      ]
     },
@@ -61,8 +61,8 @@
        "t": "Aloft"
       },
       {
-       "t": "Rapid Descent",
-       "a": "Barry Michael Ziff"
+       "a": "Barry Michael Ziff",
+       "t": "Rapid Descent"
       }
      ]
     },
@@ -79,8 +79,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "Salt",
-       "a": "Mark Kurlansky"
+       "t": "The Vanishing Earth",
+       "a": "James Crawford"
       }
      ]
     },
@@ -113,10 +113,6 @@
       {
        "a": "Philip Augar",
        "t": "The Bank That Lived a Little"
-      },
-      {
-       "t": "A Piece of the Action",
-       "a": "Joe Nocera"
       }
      ]
     },
@@ -129,8 +125,12 @@
        "t": "Soap Opera"
       },
       {
-       "t": "The Wal-Mart Effect",
-       "a": "Charles Fishman"
+       "a": "Charles Fishman",
+       "t": "The Wal-Mart Effect"
+      },
+      {
+       "t": "What Could Possibly Go Right?",
+       "a": "Danny Meyer"
       }
      ]
     },
@@ -141,6 +141,10 @@
       {
        "a": "Charles Piller",
        "t": "Doctored"
+      },
+      {
+       "t": "The Vanishing Family",
+       "a": "Robert Kolker"
       }
      ]
     },
@@ -157,8 +161,8 @@
        "t": "Unelected Power"
       },
       {
-       "t": "Capital Wars",
-       "a": "Michael Howell"
+       "a": "Michael Howell",
+       "t": "Capital Wars"
       }
      ]
     }
@@ -175,12 +179,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Daniel J. Boorstin",
-       "t": "The Discoverers"
-      },
-      {
        "a": "Abraham Pais",
        "t": "Subtle Is the Lord"
+      },
+      {
+       "t": "I Told You So!",
+       "a": "Matt Kaplan"
+      },
+      {
+       "t": "The Echoing Universe",
+       "a": "Emma Chapman"
       }
      ]
     },
@@ -195,10 +203,6 @@
       {
        "a": "Nidhal Guessoum",
        "t": "Islam's Quantum Question"
-      },
-      {
-       "a": "Ibn al-Haytham",
-       "t": "The Book of Optics"
       }
      ]
     },
@@ -207,8 +211,16 @@
      "name": "Science for Everyday Life",
      "suggest": [
       {
-       "t": "The Dark Frontier",
-       "a": "Jeffrey Marlow"
+       "a": "Jeffrey Marlow",
+       "t": "The Dark Frontier"
+      },
+      {
+       "t": "Beyond Inheritance",
+       "a": "Roxanne Khamsi"
+      },
+      {
+       "t": "Signals",
+       "a": "Saira Hameed"
       }
      ]
     }
@@ -229,12 +241,12 @@
        "t": "Rome: An Empire's Story"
       },
       {
-       "a": "Martin Goodman",
-       "t": "Rome and Jerusalem"
+       "a": "Bryan Ward-Perkins",
+       "t": "The Fall of Rome"
       },
       {
-       "t": "The Fall of Rome",
-       "a": "Bryan Ward-Perkins"
+       "t": "Talking Classics",
+       "a": "Mary Beard"
       }
      ]
     },
@@ -249,6 +261,10 @@
       {
        "a": "Jonathan Phillips",
        "t": "The Life and Legend of the Sultan Saladin"
+      },
+      {
+       "t": "The Prophet's Heir",
+       "a": "Hassan Abbas"
       }
      ]
     },
@@ -261,12 +277,16 @@
        "t": "Napoleon's Wars"
       },
       {
-       "a": "Barry Strauss",
-       "t": "Masters of Command"
+       "a": "Andrew Roberts",
+       "t": "Napoleon the Great"
       },
       {
-       "t": "Napoleon the Great",
+       "t": "Napoleon and His Marshals",
        "a": "Andrew Roberts"
+      },
+      {
+       "t": "Alexander: God, King, Man",
+       "a": "Edmund Richardson"
       }
      ]
     },
@@ -283,8 +303,8 @@
        "t": "The Spartan Regime"
       },
       {
-       "t": "The Vikings",
-       "a": "Neil Oliver"
+       "a": "Neil Oliver",
+       "t": "The Vikings"
       }
      ]
     }
@@ -301,13 +321,18 @@
      "name": "Ancient Greeks",
      "suggest": [
       {
-       "a": "Plato",
-       "free": true,
-       "t": "The Last Days of Socrates"
-      },
-      {
        "a": "I. F. Stone",
        "t": "The Trial of Socrates"
+      },
+      {
+       "t": "Oeconomicus",
+       "a": "Xenophon",
+       "free": true
+      },
+      {
+       "t": "Cyropaedia",
+       "a": "Xenophon",
+       "free": true
       }
      ]
     },
@@ -330,9 +355,14 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "a": "René Descartes",
-       "free": true,
-       "t": "Discourse on Method"
+       "t": "The Spirit of Laws",
+       "a": "Montesquieu",
+       "free": true
+      },
+      {
+       "t": "Second Treatise of Government",
+       "a": "John Locke",
+       "free": true
       }
      ]
     }
@@ -351,10 +381,6 @@
       {
        "a": "Shankar Vedantam",
        "t": "The Hidden Brain"
-      },
-      {
-       "t": "Irrational Exuberance",
-       "a": "Robert J. Shiller"
       }
      ]
     },
@@ -381,8 +407,8 @@
        "t": "Unfair Advantage"
       },
       {
-       "a": "D. Q. McInerny",
-       "t": "Being Logical"
+       "t": "The Laws of Thought",
+       "a": "Tom Griffiths"
       }
      ]
     }
@@ -403,8 +429,8 @@
        "t": "Seven Strategy Questions"
       },
       {
-       "t": "Inside the Box",
-       "a": "David Epstein"
+       "a": "David Epstein",
+       "t": "Inside the Box"
       }
      ]
     },
@@ -413,12 +439,12 @@
      "name": "Founders & Operators",
      "suggest": [
       {
-       "a": "Matt Mochary",
-       "t": "The Great CEO Within"
+       "a": "Ron Friedman",
+       "t": "Superteams"
       },
       {
-       "t": "Superteams",
-       "a": "Ron Friedman"
+       "t": "Profits, Prophets, Coaches, and Kings",
+       "a": "Jared Diamond"
       }
      ]
     }
@@ -439,12 +465,12 @@
        "t": "The Motivation Myth"
       },
       {
-       "a": "Nir Eyal",
-       "t": "Hooked"
+       "a": "Chris Bailey",
+       "t": "Intentional"
       },
       {
-       "t": "Intentional",
-       "a": "Chris Bailey"
+       "t": "The Art of Pacing",
+       "a": "Elizabeth Svoboda"
       }
      ]
     },
@@ -453,8 +479,12 @@
      "name": "Focus & Mastery",
      "suggest": [
       {
-       "t": "Big Time",
-       "a": "Laura Vanderkam"
+       "a": "Laura Vanderkam",
+       "t": "Big Time"
+      },
+      {
+       "t": "Open to Work",
+       "a": "Ryan Roslansky & Aneesh Raman"
       }
      ]
     }

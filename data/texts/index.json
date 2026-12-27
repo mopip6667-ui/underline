@@ -52,7 +52,8 @@
   "on-providence-2026122221": "on-providence.json",
   "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json",
   "laches-2026122523": "laches.json",
-  "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json"
+  "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json",
+  "charmides-2026122700": "charmides.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -112,7 +113,8 @@
   "onprovidence": "on-providence.json",
   "problemsofphilosophy": "the-problems-of-philosophy.json",
   "laches": "laches.json",
-  "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json"
+  "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json",
+  "charmides": "charmides.json"
  },
  "meta": {
   "apology.json": {
@@ -399,6 +401,11 @@
    "title": "The Economic Consequences of the Peace",
    "author": "John Maynard Keynes",
    "chapters": 8
+  },
+  "charmides.json": {
+   "title": "Charmides",
+   "author": "Plato",
+   "chapters": 4
   }
  }
 }
