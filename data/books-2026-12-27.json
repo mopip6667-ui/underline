@@ -1279,5 +1279,90 @@
     "apply": "Share one useful thing you learned this month with a colleague who would benefit from it."
    }
   ]
+ },
+ {
+  "id": "the-color-of-law-2026122715",
+  "author": "Richard Rothstein",
+  "cards": [
+   {
+    "apply": "When you hear a neighborhood's makeup called 'natural', ask which laws, loans or zoning rules shaped it before accepting that story.",
+    "meaning": "Rothstein argues America's segregated neighborhoods were not mainly the product of private prejudice or income differences. Federal, state and local governments drew the lines on purpose, which makes segregation de jure and, in his view, a constitutional wrong that requires a remedy.",
+    "text": "Housing segregation was government policy, not accident",
+    "type": "idea"
+   },
+   {
+    "apply": "Pull the history of one public housing site in your market and note how its siting still shapes surrounding land values.",
+    "meaning": "New Deal public housing came with a 'neighborhood composition' rule: projects were to match an area's existing racial makeup. Officials built separate projects for white and Black families, and in some places this split neighborhoods that had been mixed.",
+    "text": "Public housing was built to separate, not just to shelter",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat underwriting rules as policy: list the criteria your firm uses to rule out a deal and ask what each one excludes.",
+    "meaning": "From the 1930s the Federal Housing Administration's manual warned against 'inharmonious' racial groups and recommended restrictive covenants. It routinely refused to insure mortgages in Black neighborhoods, or in white ones near them, steering capital away for decades.",
+    "text": "The FHA wrote segregation into its underwriting manual",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a developer, trace who financed its early projects and what conditions came attached to that capital.",
+    "meaning": "Builders such as William Levitt mass-produced suburbs with FHA and VA backing, and that backing came with a condition: no sales to African Americans. Government credit, not just builders' choices, created whole communities closed to Black families.",
+    "text": "Federal money built white suburbs like Levittown",
+    "type": "idea"
+   },
+   {
+    "apply": "Overlay a 1930s HOLC map of your city on today's price data and look at which boundaries still show up.",
+    "meaning": "The Home Owners' Loan Corporation color-coded city neighborhoods by lending risk, and areas with Black residents were typically marked red. The maps made race an official input into how risky a place was to lend in.",
+    "text": "Redlining maps rated Black neighborhoods as hazardous",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the covenants section of the next title report you see; old restrictions often still sit in the record.",
+    "meaning": "Deeds that barred sale to Black buyers were enforced by state courts until Shelley v. Kraemer in 1948 made that unconstitutional. Rothstein shows the FHA kept favoring covenanted developments for a time after the ruling, and covenants stayed in deeds long after.",
+    "text": "Courts enforced racial covenants until 1948",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether a target market's zoning allows anything denser than single-family homes; that rule sets who can afford to arrive.",
+    "meaning": "The Supreme Court struck down explicit racial zoning in Buchanan v. Warley in 1917. Many cities then used zoning that kept industry and pollution near Black neighborhoods and reserved white areas for single-family homes, reaching similar results by other means.",
+    "text": "When racial zoning was banned, economic zoning took over",
+    "type": "idea"
+   },
+   {
+    "apply": "Before buying near a planned highway or redevelopment zone, ask who is being displaced and where demand will move.",
+    "meaning": "Planners often routed interstate highways and 'slum clearance' projects through Black communities, displacing residents and pushing them into denser, more segregated areas. Infrastructure decisions moved people as surely as housing rules did.",
+    "text": "Highways and urban renewal cleared Black neighborhoods",
+    "type": "idea"
+   },
+   {
+    "apply": "In any affordability study, model incomes as a product of policy too, not as a fixed input.",
+    "meaning": "Rothstein argues segregation was reinforced by policies that suppressed Black earnings, from labor laws that let unions exclude Black workers to unequal treatment in federal programs. Lower incomes then made the suburbs harder to buy into even after the rules changed.",
+    "text": "Government also held down Black incomes",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare assessed value to sale price for a few recent deals in different neighborhoods; uneven ratios are a mispricing worth flagging.",
+    "meaning": "He documents cases where homes in Black neighborhoods were assessed at higher values relative to their worth than homes in white areas. Owners paid more tax on homes that appreciated less, a quiet transfer that compounded over years.",
+    "text": "Black homeowners often paid higher property taxes",
+    "type": "idea"
+   },
+   {
+    "apply": "Show a client how 30 years of appreciation on one starter home compounds; it makes the cost of being locked out concrete.",
+    "meaning": "Homes bought in the white suburbs of the 1940s and 1950s rose sharply in value and became families' main source of wealth to pass on. Black families shut out of those purchases missed that appreciation, which helps explain a racial wealth gap far wider than the income gap.",
+    "text": "Home equity is why the wealth gap persists",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one local zoning or housing proposal this week and read what it would change rather than relying on headlines.",
+    "meaning": "When the 1968 Fair Housing Act banned discrimination, the suburbs that had once been affordable to working families had appreciated beyond many Black families' means. Rothstein argues ending a policy does not undo its effects, so active remedies such as reforming exclusionary zoning are needed.",
+    "text": "The Fair Housing Act came after prices moved out of reach",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1a2a",
+  "createdAt": 1798404805715,
+  "library": "finance",
+  "order": 880,
+  "shelf": "realestate",
+  "source": "hourly",
+  "title": "The Color of Law"
  }
 ]
