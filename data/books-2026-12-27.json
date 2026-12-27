@@ -939,5 +939,90 @@
     "apply": "Name the economic assumption behind your biggest decision this quarter, then check where it came from and whether it still holds."
    }
   ]
+ },
+ {
+  "title": "Doctored",
+  "author": "Charles Piller",
+  "color": "#4a1a14",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 876,
+  "source": "hourly",
+  "createdAt": 1798390385263,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Alzheimer's research bet decades on one idea: amyloid.",
+    "meaning": "Piller describes how the amyloid hypothesis, that sticky plaques of beta-amyloid drive the disease, came to dominate funding, journals and drug pipelines. Dissenting theories struggled for grants as one narrative hardened into orthodoxy.",
+    "apply": "List the core assumptions behind your biggest position or project. Mark which ones have been tested independently and which are just consensus."
+   },
+   {
+    "type": "idea",
+    "text": "A 2006 landmark paper anchored the field for years.",
+    "meaning": "Sylvain Lesné's 2006 Nature paper reported a specific amyloid form, Aβ*56, that seemed to cause memory loss in mice. It became one of the most cited papers in the field and helped sustain confidence in amyloid-targeting research.",
+    "apply": "Find the one source your team's thesis leans on most. Check whether anyone outside its original authors has reproduced its result."
+   },
+   {
+    "type": "idea",
+    "text": "An image sleuth spotted what peer review missed.",
+    "meaning": "Neuroscientist Matthew Schrag, examining images while looking into an experimental drug, found signs that western blot images in Lesné's work appeared manipulated. Piller's 2022 Science investigation brought the concerns to wide attention.",
+    "apply": "Before relying on a chart in a pitch deck or report, ask for the underlying data. Inconsistencies hide in visuals more easily than in tables."
+   },
+   {
+    "type": "idea",
+    "text": "The paper was retracted, but only after years.",
+    "meaning": "Nature retracted the 2006 paper in 2024, nearly two decades after publication. Piller shows how slowly journals and institutions act once problems surface, while the flawed work keeps shaping citations and research agendas.",
+    "apply": "Set a rule for your own work: when you find an error in something you've shared, correct it within a week, publicly, to the same audience."
+   },
+   {
+    "type": "idea",
+    "text": "Questionable images turned up beyond one lab.",
+    "meaning": "Piller widens the story to other researchers whose published images drew scrutiny, including Eliezer Masliah, a senior NIH neuroscientist. The pattern suggests systemic weaknesses, not a lone bad actor.",
+    "apply": "When one problem turns up in a vendor, portfolio company or team, audit a sample of similar work before assuming it's isolated."
+   },
+   {
+    "type": "idea",
+    "text": "Incentives reward splashy results over careful ones.",
+    "meaning": "Careers, grants and high-impact journals favour striking positive findings. Piller argues this pressure makes cutting corners tempting and gives institutions reasons to look away rather than investigate their stars.",
+    "apply": "Look at how your team is rewarded. If only big wins get praised, start publicly crediting someone who flagged a risk or killed a weak idea."
+   },
+   {
+    "type": "idea",
+    "text": "Biotech stocks can rise on science that won't replicate.",
+    "meaning": "The book covers Cassava Sciences, whose Alzheimer's drug simufilam drew allegations of manipulated data and later failed in large trials. Investors who trusted early lab results without scrutiny took heavy losses.",
+    "apply": "For any biotech holding, read the key trial design yourself: endpoints, sample size, and who ran the analysis. Note what would prove the thesis wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Regulators approved a drug despite weak evidence.",
+    "meaning": "The FDA's 2021 accelerated approval of aducanumab (Aduhelm) came despite conflicting trial results and an advisory panel that voted against it. Piller treats it as a sign of how badly the field wanted amyloid to work.",
+    "apply": "When a decision feels urgent, write down what evidence you'd need if there were no deadline. Compare that to what you actually have."
+   },
+   {
+    "type": "idea",
+    "text": "Clearing plaque is not the same as helping patients.",
+    "meaning": "Newer anti-amyloid antibodies like lecanemab do reduce plaque and modestly slow decline in trials. Piller stresses the benefit is small, costly, and comes with risks of brain swelling and bleeding, so measures and outcomes must not be confused.",
+    "apply": "Check one KPI you track: does it measure the real outcome, or a proxy? Add the outcome metric to your next report alongside the proxy."
+   },
+   {
+    "type": "idea",
+    "text": "Patients and families pay for scientific misconduct.",
+    "meaning": "Piller keeps returning to people living with Alzheimer's who enrolled in trials or hoped for cures. Wasted years and money on dead ends are not abstract; they delay treatments for millions.",
+    "apply": "When reviewing a project, name the end customer or person affected in one sentence. Let that keep shortcuts in perspective."
+   },
+   {
+    "type": "idea",
+    "text": "Science self-corrects only when people push it to.",
+    "meaning": "The book shows that correction depended on whistleblowers, journalists and outside scientists willing to risk their reputations. Self-correction is not automatic; it needs people who ask uncomfortable questions.",
+    "apply": "Invite one skeptic to review your next major recommendation before it goes out, and ask them specifically to find what's wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Funding should go to diverse ideas, not one theory.",
+    "meaning": "Piller argues that overreliance on amyloid crowded out other approaches, such as work on inflammation, vascular factors and other proteins. A healthier field spreads bets across competing hypotheses.",
+    "apply": "Review your portfolio or roadmap for concentration in one thesis. Allocate a small slice to an alternative view you'd hedge against."
+   }
+  ],
+  "id": "doctored-2026122711"
  }
 ]
