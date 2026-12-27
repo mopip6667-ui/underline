@@ -1534,5 +1534,90 @@
     "apply": "When you size up a competitor, weigh their motivation and independence, not just their resources."
    }
   ]
+ },
+ {
+  "author": "Michael A. Hiltzik",
+  "cards": [
+   {
+    "apply": "Ask what product could make your firm's best earner obsolete. Note who inside is paid to find out.",
+    "meaning": "In 1970 Xerox, rich from its copier monopoly, opened the Palo Alto Research Center far from its East Coast headquarters. The aim was to own whatever came after paper, before someone else did.",
+    "text": "Xerox funded a lab to invent the office of the future",
+    "type": "idea"
+   },
+   {
+    "apply": "List the two strongest people on your team and one distraction you could take off their plate this week.",
+    "meaning": "Bob Taylor, who had funded computer research at ARPA, recruited a small group of top computer scientists. He saw his job as picking talent and shielding them from corporate demands, not directing their work.",
+    "text": "Hire the best people, then guard them from the parent company",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next debate, summarise the other side's view until they agree it's fair before you rebut it.",
+    "meaning": "Taylor split disagreements into two kinds: ones where neither side understood the other, and ones where each could explain the other's view. His weekly 'Dealer' sessions pushed fights from the first kind to the second.",
+    "text": "Argue until each side can state the other's case",
+    "type": "idea"
+   },
+   {
+    "apply": "Use your own product or model the way a customer would for one full day, and write down what annoys you.",
+    "meaning": "Built in 1973, the Alto had a bitmapped screen, a mouse and windows when computers were shared machines in back rooms. PARC built enough for its own staff to use daily, so they lived in the future they were designing.",
+    "text": "The Alto put a personal computer on every researcher's desk",
+    "type": "idea"
+   },
+   {
+    "apply": "When judging a technology company, map which of its inventions only make sense together. That bundle is the real product.",
+    "meaning": "Bob Metcalfe's Ethernet linked the Altos together and to Gary Starkweather's laser printer. Networked desktops printing high-quality pages was the core of the office PARC imagined.",
+    "text": "Ethernet and the laser printer came out of the same hallways",
+    "type": "idea"
+   },
+   {
+    "apply": "Explain your hardest project in terms a teenager would follow. Where you struggle is where the design is still unclear.",
+    "meaning": "Kay's group built Smalltalk and pushed object-oriented programming and the overlapping-window interface. His goal was the Dynabook, a portable computer for learning, years before laptops existed.",
+    "text": "Alan Kay designed software that a child could use",
+    "type": "idea"
+   },
+   {
+    "apply": "Track where knowledge leaves your firm when people do. Write up one process only you know before it walks out the door.",
+    "meaning": "Bravo, written by Butler Lampson and Charles Simonyi, was an early editor that showed documents as they would print. Simonyi later took those ideas to Microsoft, where he led work on Word.",
+    "text": "What you see on screen should match the printed page",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask whether your current business model is filtering out good ideas. Name one you rejected only because it didn't fit.",
+    "meaning": "Hiltzik describes executives far from Palo Alto who judged everything by the copier business: leased machines and per-page revenue. Ideas that did not fit that model struggled to get backing or a sales force.",
+    "text": "Headquarters saw a copier company, not a computer company",
+    "type": "idea"
+   },
+   {
+    "apply": "When you show a partner your work, decide in advance what you want back. A demo is a transfer of value.",
+    "meaning": "In 1979 Xerox let Apple engineers see the Alto and Smalltalk; Xerox had a stake in Apple before its IPO. Jobs grasped the graphical interface at once and Apple built it into the Lisa and Macintosh.",
+    "text": "Steve Jobs saw the future at PARC and moved faster",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a product you cover or sell: who pays, at what price, and does it work alone or only as a full system?",
+    "meaning": "Xerox's Star workstation launched in 1981 with PARC's ideas inside, but it cost about $16,000 per unit and needed a networked office to shine. It sold poorly while cheaper personal computers spread.",
+    "text": "A brilliant product can fail at the wrong price",
+    "type": "idea"
+   },
+   {
+    "apply": "When you judge an R&D budget, count the wins already earned before the ones missed. Both belong in the case.",
+    "meaning": "Hiltzik notes that the laser printer alone earned Xerox far more than PARC ever cost. The real failure was letting the computing revolution go to others, not a lab that produced no returns.",
+    "text": "The myth that Xerox gained nothing is wrong",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what would happen to your team's output if its sponsor left. Build one relationship that gives the work a second champion.",
+    "meaning": "Taylor left PARC in 1983 after clashes with management, and many of his researchers followed him or left for startups. PARC's alumni spread its ideas across the industry instead of inside Xerox.",
+    "text": "Great labs break up when their protector leaves",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1a3a",
+  "createdAt": 1798415596513,
+  "library": "finance",
+  "order": 883,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Dealers of Lightning",
+  "id": "dealers-of-lightning-2026122718"
  }
 ]
