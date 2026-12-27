@@ -54,7 +54,8 @@
   "laches-2026122523": "laches.json",
   "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json",
   "charmides-2026122700": "charmides.json",
-  "the-voyage-of-the-beagle-2026122702": "the-voyage-of-the-beagle.json"
+  "the-voyage-of-the-beagle-2026122702": "the-voyage-of-the-beagle.json",
+  "tusculan-disputations-2026122712": "tusculan-disputations.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -116,7 +117,8 @@
   "laches": "laches.json",
   "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json",
   "charmides": "charmides.json",
-  "voyageofthebeagle": "the-voyage-of-the-beagle.json"
+  "voyageofthebeagle": "the-voyage-of-the-beagle.json",
+  "tusculandisputations": "tusculan-disputations.json"
  },
  "meta": {
   "apology.json": {
@@ -413,6 +415,11 @@
    "title": "The Voyage of the Beagle",
    "author": "Charles Darwin",
    "chapters": 22
+  },
+  "tusculan-disputations.json": {
+   "title": "Tusculan Disputations",
+   "author": "Marcus Tullius Cicero",
+   "chapters": 6
   }
  }
 }

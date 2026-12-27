@@ -1024,5 +1024,90 @@
    }
   ],
   "id": "doctored-2026122711"
+ },
+ {
+  "id": "tusculan-disputations-2026122712",
+  "title": "Tusculan Disputations",
+  "author": "Marcus Tullius Cicero",
+  "color": "#1a3a3a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 877,
+  "source": "hourly",
+  "createdAt": 1798394031999,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Cicero wrote this in grief and turned philosophy into therapy",
+    "meaning": "Composed in 45 BC, months after his daughter Tullia died, the work stages five days of talks at his villa in Tusculum. Each day tackles one thing that disturbs the mind: death, pain, grief, the passions, and whether virtue is enough.",
+    "apply": "Name the one worry eating most of your attention this week, and give it a deliberate 20-minute written argument instead of letting it run in the background."
+   },
+   {
+    "type": "quote",
+    "text": "For the whole life of a philosopher is, as the same philosopher says, a meditation on death.",
+    "meaning": "Cicero borrows the line from Plato's Phaedo. Thinking about death isn't morbid; it strips away what doesn't matter and loosens fear's grip on how you live and decide.",
+    "apply": "Before a big decision, ask: if I had one year left, would this still matter? Let the answer cut your list."
+   },
+   {
+    "type": "idea",
+    "text": "Death is either nothing or a passage; neither is evil",
+    "meaning": "Book I argues that if the soul perishes, there is no one left to suffer; if it survives, it may go somewhere better. On either view, fear of death rests on a mistake.",
+    "apply": "When fear of a worst case paralyses you, write out each possible outcome and what you'd actually do in it. Most fears shrink once spelled out."
+   },
+   {
+    "type": "idea",
+    "text": "Pain is real and hard, but disgrace is worse",
+    "meaning": "Book II concedes pain is bitter and against nature, yet denies it is the greatest evil. People will endure great pain to avoid shame, which shows they already rank honour above comfort.",
+    "apply": "Identify a hard conversation you're dodging to spare yourself discomfort. Ask which you'd regret more: the discomfort or the dodge. Then have it."
+   },
+   {
+    "type": "quote",
+    "text": "arms are the limbs of a soldier",
+    "meaning": "Cicero describes Roman legionaries carrying weeks of rations and stakes as easily as their own bodies. Training and habit turn crushing burdens into routine; toughness is built, not born.",
+    "apply": "Pick one task that feels heavy, like a model rebuild or cold calls, and do a small dose daily this week until it stops feeling like a burden."
+   },
+   {
+    "type": "quote",
+    "text": "Philosophy is certainly the medicine of the soul",
+    "meaning": "Doctors treat the body, Cicero says, but the mind needs its own medicine, and unlike bodily cures, we must apply it ourselves. Reasoned reflection is the treatment for disordered emotion.",
+    "apply": "Keep a five-minute evening note: what upset you today, and what judgment about it caused the upset. Treat it as a daily dose."
+   },
+   {
+    "type": "quote",
+    "text": "those very evils themselves arise more from opinion than nature",
+    "meaning": "Following the Stoics, Cicero holds that much of our distress comes from our judgment that something is terrible, not from the event itself. Change the judgment and the suffering changes.",
+    "apply": "When a deal or trade goes wrong, separate the fact from your story about it. Write both, then act only on the fact."
+   },
+   {
+    "type": "quote",
+    "text": "I knew that my son was mortal",
+    "meaning": "Anaxagoras's reply on hearing of his son's death. Cicero uses it to show that evils we have thought through in advance strike softer than those that catch us unprepared.",
+    "apply": "Run a ten-minute premortem on your biggest project: assume it failed and list why. Plan for the top two causes now."
+   },
+   {
+    "type": "idea",
+    "text": "Much grief is voluntary, kept alive by daily rehearsal",
+    "meaning": "Cicero notes that time softens grief even though the loss is unchanged, so its force must come from how often we dwell on it. Mourning is partly something we choose to continue, believing it is owed.",
+    "apply": "Notice a setback you keep replaying. Schedule one review to extract the lesson, then decline further replays."
+   },
+   {
+    "type": "idea",
+    "text": "Four passions, all rooted in false opinions of good and evil",
+    "meaning": "Book IV sorts disturbances into four: lust and elation spring from opinions of good, fear and distress from opinions of evil. Each is a judgment gone wrong, so each can be corrected by reason.",
+    "apply": "When you feel euphoric or panicky about a position or offer, label which of the four you're in and wait a day before acting."
+   },
+   {
+    "type": "idea",
+    "text": "The sword of Damocles: power cannot buy peace of mind",
+    "meaning": "Book V tells how the tyrant Dionysius let a flatterer, Damocles, enjoy his luxuries beneath a sword hung by a single horsehair. Wealth and power, held in fear, make no one happy.",
+    "apply": "List what your current ambition would cost in constant worry. If the price is permanent anxiety, rethink the goal."
+   },
+   {
+    "type": "idea",
+    "text": "Virtue alone is enough for a happy life",
+    "meaning": "The final book defends the Stoic claim that a good person is happy whatever fortune brings, since the only true goods are within our control. Cicero ends the work on that hopeful note.",
+    "apply": "Write down one standard of conduct you'll keep this week regardless of outcomes, and judge your week by it, not by results."
+   }
+  ]
  }
 ]
