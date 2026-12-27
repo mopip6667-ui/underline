@@ -678,5 +678,90 @@
     "apply": "Write your one-sentence purpose today. At Friday's end, ask whether this week moved you toward it."
    }
   ]
+ },
+ {
+  "id": "loonshots-2026122708",
+  "title": "Loonshots",
+  "author": "Safi Bahcall",
+  "color": "#1a2f4a",
+  "library": "business",
+  "shelf": "operators",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Great ideas start out looking crazy",
+    "meaning": "Bahcall calls them loonshots: neglected projects whose champions get dismissed as unhinged. The breakthroughs that change industries usually pass through this stage, so an organisation that kills everything that looks odd will also kill its future.",
+    "apply": "List one idea your team rejected this year because it sounded strange. Spend 30 minutes asking what would have to be true for it to work."
+   },
+   {
+    "type": "idea",
+    "text": "Teams flip like water freezing into ice",
+    "meaning": "Borrowing from physics, Bahcall argues groups undergo phase transitions. The same people can be a loose, inventive team one year and a rigid, political machine the next, once size and incentives cross a tipping point. Culture follows structure.",
+    "apply": "Instead of blaming culture for stalled ideas, map how your team's size and reward system changed over the past two years."
+   },
+   {
+    "type": "idea",
+    "text": "Separate the artists from the soldiers",
+    "meaning": "The first Bush-Vail rule: keep the group nurturing loonshots apart from the group running the franchise. Each needs different pacing, metrics and tolerance for failure; mixing them lets the franchise crush the fragile new idea.",
+    "apply": "Give one exploratory project its own budget line and success metrics, separate from your core quarterly targets."
+   },
+   {
+    "type": "idea",
+    "text": "Love your artists and soldiers equally",
+    "meaning": "Separation alone fails if one camp looks down on the other. Vannevar Bush, who ran US wartime research, succeeded by respecting both scientists and military leaders. Contempt in either direction blocks the hand-off that turns ideas into products.",
+    "apply": "This week, publicly credit someone on the execution side and someone on the exploratory side for the same win."
+   },
+   {
+    "type": "idea",
+    "text": "Manage the transfer, not the technology",
+    "meaning": "Bush did not pick which inventions to fund in detail; he focused on moving ideas smoothly from labs to the field and feedback back again. Leaders add most value as gardeners of the hand-off, not as champions of their favourite project.",
+    "apply": "Identify the weakest hand-off in your workflow, research to product or analyst to PM, and fix one step of it."
+   },
+   {
+    "type": "idea",
+    "text": "Watch for the Moses trap",
+    "meaning": "When one visionary leader personally decides which loonshots live, the firm thrives until the leader's taste misfires. Bahcall points to Pan Am's Juan Trippe and Polaroid's Edwin Land: brilliant runs that ended when the system depended on one judge.",
+    "apply": "If your team's big bets all pass through one person, propose a second review path or a small budget others can allocate."
+   },
+   {
+    "type": "idea",
+    "text": "Loonshots die three deaths before they succeed",
+    "meaning": "Promising ideas typically fail several times on the way: bad early data, sceptical reviewers, lack of funding. Bahcall tells how Akira Endo's statin work was nearly abandoned. Persistence, paired with honest investigation of each failure, separates real loonshots from duds.",
+    "apply": "Before killing a project, ask whether the failure came from the idea itself or from how it was tested."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the False Fail",
+    "meaning": "A False Fail is a negative result that reflects a flawed test rather than a flawed idea. Many breakthroughs were shelved after one bad experiment. Teams should probe why something failed before drawing conclusions.",
+    "apply": "Re-examine one negative result your team accepted quickly. Check the sample, setup and assumptions behind it."
+   },
+   {
+    "type": "idea",
+    "text": "P-type and S-type loonshots need different protection",
+    "meaning": "P-type loonshots are new products or technologies; S-type are new strategies or business models that look trivial. Firms often guard against P-type surprises but get blindsided by S-type ones, as when Walmart's distribution model reshaped retail.",
+    "apply": "Ask whether a competitor could beat you with a cheaper business model, not a better product. Write down the most plausible one."
+   },
+   {
+    "type": "idea",
+    "text": "Adopt a system mindset, not an outcome mindset",
+    "meaning": "An outcome mindset asks why a decision went wrong. A system mindset asks how the process that made the decision went wrong. Bahcall argues the second question is what lets a team improve how it decides, not just regret what it chose.",
+    "apply": "After your next missed target, run a short review on the decision process, not just the decision."
+   },
+   {
+    "type": "idea",
+    "text": "Politics win when rank beats stake",
+    "meaning": "Bahcall models incentives as a tug-of-war: stake in the project's success against perks from climbing the ladder. As teams grow, the pull of promotion tends to win and people lobby instead of building. This crossover sets a team's 'magic number'.",
+    "apply": "Look at how people on your team get promoted. Change one criterion so it rewards project results over visibility."
+   },
+   {
+    "type": "idea",
+    "text": "Raise the magic number with smart design",
+    "meaning": "Leaders can delay the slide into politics: match people's skills to projects, widen spans of control for exploratory groups, reward milestones with real equity and reduce the payoff from lobbying. Small structural tweaks keep large groups inventive.",
+    "apply": "Pick one lever this week: a better skill-project match, or a reward tied to a concrete milestone for a creative group."
+   }
+  ],
+  "order": 873,
+  "createdAt": 1798379918550
  }
 ]
