@@ -1613,5 +1613,90 @@
     "apply": "Pick one financial product you use but can't fully explain, and read its terms until you can explain it simply."
    }
   ]
+ },
+ {
+  "author": "Life and reign",
+  "cards": [
+   {
+    "apply": "List what you inherited in your role versus what you built. Protect the first deliberately; don't assume it runs itself.",
+    "meaning": "Harun became caliph in 786, still in his early twenties, after his brother al-Hadi died suddenly. His reign to 809 is remembered as the high point of Abbasid power, when Baghdad was among the largest and richest cities on earth.",
+    "text": "An empire inherited at its peak and held for 23 years",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one area you still micromanage and hand it to a trusted colleague with clear goals and a weekly check-in.",
+    "meaning": "For about 17 years Harun left daily government to Yahya ibn Khalid the Barmakid and his sons Ja'far and al-Fadl, who had backed him for the throne. They ran finance, provinces and patronage with real skill.",
+    "text": "Delegate to people you trust: the Barmakid years",
+    "type": "idea"
+   },
+   {
+    "apply": "Check where your team or portfolio leans on one person or position. Spread that dependence before it forces a drastic fix.",
+    "meaning": "In 803 Harun had Ja'far executed and Yahya and al-Fadl imprisoned, seizing the family's wealth. Chroniclers give many motives; historians mostly see a ruler taking back power from ministers who had grown too mighty.",
+    "text": "The sudden fall of the Barmakids in 803",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where your business sits in its value chain. Ask which 'route' you control that others must pass through.",
+    "meaning": "Founded by his grandfather al-Mansur in 762, Baghdad under Harun sat on routes linking China, India and the Mediterranean. Paper-making took hold there in this era, cheapening books, records and government.",
+    "text": "Baghdad became the hub of the world's trade",
+    "type": "idea"
+   },
+   {
+    "apply": "Fund learning on purpose: book one course, mentor or set of papers this week that compounds your team's know-how.",
+    "meaning": "Harun's court drew poets, jurists, physicians and translators, and his palace library is often seen as the forerunner of the Bayt al-Hikma that flourished under his son al-Ma'mun. Greek, Persian and Indian learning began flowing into Arabic.",
+    "text": "Patronage of scholars seeded the House of Wisdom",
+    "type": "idea"
+   },
+   {
+    "apply": "Show up on the front line once this week: join a client call, site visit or support shift instead of reading the summary.",
+    "meaning": "Harun led raids into Byzantine Anatolia in person and in 806 took Heraclea with a large army, forcing Emperor Nicephorus I to pay tribute. He also organised a fortified frontier zone, the 'Awasim, to hold the border.",
+    "text": "The warrior caliph led campaigns himself",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one counterpart outside your usual circle who shares a competitor or problem, and open a conversation.",
+    "meaning": "Embassies passed between Harun and Charlemagne, and Frankish annals record an elephant named Abul-Abbas arriving at Aachen in 802. Both faced the same rivals: Byzantium and the Umayyads of Spain.",
+    "text": "Diplomacy that reached as far as Charlemagne",
+    "type": "idea"
+   },
+   {
+    "apply": "Tie one visible action to the values you claim, such as funding a team need, so people see them rather than hear them.",
+    "meaning": "Harun made the hajj repeatedly, a visible sign of the caliph's religious role. His wife Zubaydah funded wells and rest stations along the pilgrim road from Kufa to Mecca, still known as Darb Zubaydah.",
+    "text": "Piety performed in public: pilgrimage and charity",
+    "type": "idea"
+   },
+   {
+    "apply": "Review a far-flung project or holding. Decide whether to run it closely, license it out, or let it go on fair terms.",
+    "meaning": "In Harun's time the Idrisids took Morocco (788) and he granted the Aghlabids hereditary rule of Ifriqiya (800) in return for tribute. Direct control of such a vast realm was becoming too costly.",
+    "text": "Cracks at the edges: provinces drifted away",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down who covers your key responsibilities if you're out, with one clear owner each. Ambiguity breeds conflict.",
+    "meaning": "Harun named al-Amin heir, with al-Ma'mun to govern the east and succeed him, and hung the agreement in the Kaaba in 802. After Harun died at Tus in 809, the brothers fought a civil war that ravaged Baghdad.",
+    "text": "A split succession plan broke the empire",
+    "type": "idea"
+   },
+   {
+    "apply": "When you research a famous leader or company, separate the story told later from the record. Read one primary source.",
+    "meaning": "Later storytellers made Harun the caliph of the Thousand and One Nights, wandering Baghdad in disguise with Ja'far and Masrur. Those tales took shape centuries later; the real Harun was capable and at times ruthless.",
+    "text": "The legend outgrew the man in the Arabian Nights",
+    "type": "idea"
+   },
+   {
+    "apply": "While things are going well, list three structural risks in your work or portfolio and fix the cheapest one now.",
+    "meaning": "Harun's reign joined wealth, learning and military strength, yet the Barmakid purge, breakaway provinces and a divided inheritance all came out of it. Peak years are when structural risks are cheapest to fix.",
+    "text": "Golden ages carry the seeds of their own crises",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1430",
+  "createdAt": 1798332808085,
+  "library": "history",
+  "order": 860,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Harun al-Rashid",
+  "id": "harun-al-rashid-2026122619"
  }
 ]
