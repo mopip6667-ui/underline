@@ -1959,5 +1959,90 @@
     "apply": "Write a one-page plan for a 4-week learning project: goal, resources, weekly hours and how you'll test yourself."
    }
   ]
+ },
+ {
+  "id": "my-years-with-general-motors-2026122623",
+  "author": "Alfred P. Sloan Jr.",
+  "cards": [
+   {
+    "apply": "List the businesses or projects you oversee and write who actually decides on each. Any blank is a control gap to fix this week.",
+    "meaning": "Sloan opens with Billy Durant, who assembled GM by buying companies but ran it on instinct. By the 1920 slump GM had piled up inventory it couldn't sell, and Durant lost control. Sloan's point: growth by acquisition fails without a system to manage what you bought.",
+    "text": "Durant built an empire; nobody could steer it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one decision you approve that a team could own. Hand it over with a clear budget and a monthly review instead.",
+    "meaning": "Sloan's 1919–20 Organization Study kept divisions autonomous, each running its own business, while a small central office set policy, allocated capital and checked results. This balance between freedom and oversight became the model for the multidivisional company.",
+    "text": "Decentralise operations, coordinate the control.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map your firm's or a portfolio company's products on one price axis. Mark overlaps where you compete with yourself and gaps rivals can fill.",
+    "meaning": "GM's 1921 product policy, later summed up in this slogan, arranged its brands as a price ladder from Chevrolet to Cadillac, each covering a range instead of competing with its siblings. It let GM attack Ford's single Model T from every side.",
+    "text": "A car for every purse and purpose.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a market leader, ask what the customer one step up would pay a bit more for. That's often where a challenger wins.",
+    "meaning": "Rather than undercut Ford on price, Sloan aimed Chevrolet just above the Model T, offering more car for a little more money. As buyers grew richer and used cars got cheap, that slightly-better slot became the mass market.",
+    "text": "Don't copy the leader; attack the gap above it.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break one holding's or unit's ROIC into margin and turnover. Ask which lever moved last year and which one management can still pull.",
+    "meaning": "Finance chief Donaldson Brown, from Du Pont, brought in the return-on-investment method: profit margin times capital turnover. It let GM compare very different divisions on one scale and steer money to the best uses.",
+    "text": "Measure every division by its return on capital.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one forecast you rely on and add a short-cycle reality check: a weekly or monthly actual you compare against it.",
+    "meaning": "After the 1920 inventory disaster, GM had dealers report retail sales every ten days and set output from those numbers. Forecasts became a range adjusted to actual demand, so the company stopped building cars nobody had ordered.",
+    "text": "Match production to real sales, not hopes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the one assumption your best product depends on. Ask what data would show buyers have already moved past it.",
+    "meaning": "Sloan describes the 1920s shift to a replacement market: used cars, trade-ins, instalment credit and closed bodies. Ford kept selling the same basic Model T and lost the lead to GM by the late 1920s, then shut down for months to retool.",
+    "text": "The car market changed, and Ford didn't.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a predictable refresh cycle you could give a product, report or service so customers have a reason to come back.",
+    "meaning": "GM hired Harley Earl and created its Art and Colour Section in 1927. Yearly model changes gave owners a reason to upgrade and built a steady rhythm for engineering, tooling and dealers, turning design into a competitive weapon.",
+    "text": "Styling and the annual model became strategy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before pushing your next initiative, get the people who must run it to test it and tell you what will break.",
+    "meaning": "Charles Kettering's copper-cooled engine was pushed on the divisions from the top and failed in the field in 1923. Sloan took the lesson that engineering ideas need the operating divisions' commitment, and stronger central staff work, before launch.",
+    "text": "A brilliant engine still failed without buy-in.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort your meetings into policy and execution. Cut any execution topic from a policy meeting and give it a single named owner.",
+    "meaning": "GM split broad policy, set by committees drawing on staff experts, from day-to-day running, left to division managers. Sloan argued that groups make better policy, while individuals must carry out decisions and be accountable.",
+    "text": "Separate policy from administration.",
+    "type": "idea"
+   },
+   {
+    "apply": "Back your next proposal with one page of numbers and invite the toughest critic to poke holes before you decide.",
+    "meaning": "Sloan prized decisions grounded in data and argued that a manager should sell ideas rather than dictate them. Even as chief executive he worked through committees and evidence, believing consensus built on facts lasted longer.",
+    "text": "Rule by facts and persuasion, not command.",
+    "type": "idea"
+   },
+   {
+    "apply": "Document one process only you know how to run, so a colleague could do it next week without you.",
+    "meaning": "Sloan's final message is that GM's success came less from any single car than from its organisation: policies, controls and people trained to run them. Good systems let ordinary managers produce extraordinary, durable results.",
+    "text": "Management is a profession you can systematise.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a2a3e",
+  "createdAt": 1798347536511,
+  "library": "finance",
+  "order": 864,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "My Years with General Motors"
  }
 ]
