@@ -1109,5 +1109,90 @@
     "apply": "Write down one standard of conduct you'll keep this week regardless of outcomes, and judge your week by it, not by results."
    }
   ]
+ },
+ {
+  "id": "the-influence-of-sea-power-upon-history-2026122713",
+  "author": "Alfred Thayer Mahan",
+  "cards": [
+   {
+    "apply": "Ask of one competitive fight in your market: who controls the channel everyone else must pass through? Write it down.",
+    "meaning": "Mahan's opening line. He treats control of the sea as a struggle for commerce and position, and argues historians had overlooked how much maritime strength decided great wars on land.",
+    "text": "The history of Sea Power is largely, though by no means solely, a narrative of contests between nations",
+    "type": "quote"
+   },
+   {
+    "apply": "Map the cheapest 'highway' your customers or suppliers use. Note who owns the toll points on it.",
+    "meaning": "Mahan's image for the sea: open to all, yet crossed along well-worn routes. Because water carries goods far more cheaply than land, whoever can use and protect those routes gains a lasting economic edge.",
+    "text": "a great highway; or better, perhaps, of a wide common",
+    "type": "quote"
+   },
+   {
+    "apply": "Check one big spend this week: is it defending real revenue, or prestige? Tie each defensive cost to the cash flow it protects.",
+    "meaning": "Mahan writes that the need for a navy springs from the existence of peaceful shipping. Military power at sea follows commercial interest; a nation with little trade has little reason for a fleet.",
+    "text": "Navies exist to protect trade, not the other way round",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch your business as production, distribution and outposts. Which link is weakest? Spend an hour on that one.",
+    "meaning": "Mahan saw three linked things: making goods to exchange, ships to carry them, and colonies or bases to extend and secure the trade. Break one link and maritime power weakens.",
+    "text": "Production, shipping and colonies form one chain",
+    "type": "idea"
+   },
+   {
+    "apply": "Score a company you follow on six moat factors: position, assets, scale, talent, culture and governance. Find the weakest.",
+    "meaning": "Mahan lists them: geographical position, physical conformation, extent of territory, number of population, character of the people, and character of the government. Geography sets the board; people and policy decide how it is played.",
+    "text": "Six conditions decide whether a nation can rule the sea",
+    "type": "idea"
+   },
+   {
+    "apply": "List the fronts your team is fighting on. Drop or delegate one so the main effort gets full resources.",
+    "meaning": "England needed no great army to guard land borders, so it could pour resources into its fleet. France, facing threats on the continent, kept splitting its effort between land and sea.",
+    "text": "An island without land frontiers can focus on the sea",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one policy in your firm that discourages initiative. Propose a change that rewards people who find new business.",
+    "meaning": "Mahan argued that a trading, enterprising people builds maritime strength naturally, while governments can nurture or squander it. The Dutch and French examples show wealth and fleets fading through policy and neglect.",
+    "text": "National character and government shape sea power as much as ships",
+    "type": "idea"
+   },
+   {
+    "apply": "Stop counting small wins against a rival. Ask what decisive move would change the market share picture, and plan it.",
+    "meaning": "Mahan held that attacking enemy merchant ships (the French guerre de course) harasses but rarely decides. Lasting results come from a fleet able to control the sea and defeat the enemy's main force.",
+    "text": "Commerce raiding alone cannot win a war",
+    "type": "idea"
+   },
+   {
+    "apply": "Count the projects your team runs in parallel. Pause the bottom third and put people on the top priority.",
+    "meaning": "Throughout the battles he studies, Mahan stresses concentration: a force spread thin across many stations invites defeat piece by piece. The decisive point deserves the bulk of one's strength.",
+    "text": "Keep the fleet concentrated; divided forces are beaten in detail",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a rival or deal where your edge is controlling the short route. Make sure you are not the one stuck on the long road.",
+    "meaning": "In his introduction Mahan argues that Roman control of the western Mediterranean kept Carthage from reinforcing Hannibal by sea, so he marched through Gaul and lost much of his army before reaching Italy.",
+    "text": "Roman sea control forced Hannibal onto the long land road",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the one moment this quarter where a short window of control decides the outcome. Prepare for it now.",
+    "meaning": "Mahan shows how de Grasse's French fleet briefly held the Chesapeake, cutting Cornwallis off from British help. That temporary command of the sea made the American victory at Yorktown possible.",
+    "text": "Sea control at Chesapeake Bay sealed Yorktown in 1781",
+    "type": "idea"
+   },
+   {
+    "apply": "When a new tool arrives in your field, list what it changes and what it does not. Plan around the parts that stay constant.",
+    "meaning": "Writing as steam replaced sail, Mahan argued that tactics change with technology, but the lessons of strategy drawn from the age of sail still hold. History is useful because its principles outlast its tools.",
+    "text": "Weapons change; the principles of strategy endure",
+    "type": "idea"
+   }
+  ],
+  "color": "#123048",
+  "createdAt": 1798397676022,
+  "library": "history",
+  "order": 878,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "The Influence of Sea Power upon History"
  }
 ]
