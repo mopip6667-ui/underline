@@ -253,5 +253,90 @@
     "apply": "Plan one trip in the next quarter, to a customer, factory or market you cover, purely to see it with your own eyes."
    }
   ]
+ },
+ {
+  "id": "the-joys-of-compounding-2026122703",
+  "title": "The Joys of Compounding",
+  "author": "Gautam Baid",
+  "color": "#3d1a1a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 868,
+  "source": "hourly",
+  "createdAt": 1798361589262,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Compounding applies to knowledge and character, not just money.",
+    "meaning": "Baid frames the book around a simple claim: the same math that grows capital also grows skills, judgement and reputation. Small daily gains in learning, kept up for decades, produce outsized results that look sudden from the outside.",
+    "apply": "Pick one skill tied to your work and give it 30 minutes a day this week. Log what you learned each evening."
+   },
+   {
+    "type": "idea",
+    "text": "Become a learning machine: read widely, every day.",
+    "meaning": "Following Charlie Munger, Baid argues that investors win by accumulating knowledge faster than others. Reading across history, psychology, science and business builds the pattern recognition that a single discipline cannot.",
+    "apply": "Block a daily reading slot on your calendar and protect it like a meeting. Choose one book outside finance for this week."
+   },
+   {
+    "type": "idea",
+    "text": "Build a latticework of mental models from many fields.",
+    "meaning": "Rather than one formula, good decisions draw on a set of big ideas: incentives, inversion, opportunity cost, compounding, margin of safety. Combining them helps you see what a narrow spreadsheet view misses.",
+    "apply": "Before your next investment memo, list three models from different fields and test the thesis against each one."
+   },
+   {
+    "type": "idea",
+    "text": "Live by an inner scorecard, not the crowd's applause.",
+    "meaning": "Borrowing Buffett's idea, Baid says lasting success comes from judging yourself by your own standards. Investors chasing outside approval tend to herd, overtrade and abandon sound positions at the worst moments.",
+    "apply": "Write down your own definition of a good decision, separate from its outcome. Grade last month's calls against it."
+   },
+   {
+    "type": "idea",
+    "text": "Spend less than you earn; let savings do the lifting.",
+    "meaning": "Frugality is treated as a lever, not a sacrifice: a high savings rate gives you capital to compound and the freedom to wait. Lifestyle creep quietly destroys the long runway compounding needs.",
+    "apply": "Review last month's spending and cut one recurring cost. Automate the saved amount into your investment account."
+   },
+   {
+    "type": "idea",
+    "text": "Time in the market, not timing, drives the returns.",
+    "meaning": "Compounding is back-loaded: most of the gain arrives in the later years. Baid stresses that the investor's main job is to stay in the game and avoid interrupting the process with fear-driven exits.",
+    "apply": "Chart one long-term holding's value over 10+ years. Note how much of the gain came in the final third of the period."
+   },
+   {
+    "type": "idea",
+    "text": "Margin of safety is the investor's first line of defence.",
+    "meaning": "Echoing Graham, Baid insists on buying with a cushion between price and conservative value. The margin protects against errors in your own analysis and against bad luck you cannot foresee.",
+    "apply": "For each holding, write a bear-case value. If today's price leaves no cushion against it, flag the position for review."
+   },
+   {
+    "type": "idea",
+    "text": "Favour quality businesses run by honest, capable managers.",
+    "meaning": "Baid prefers firms with durable advantages, high returns on capital and room to reinvest. Management integrity matters most of all, because a great business in dishonest hands rarely rewards minority owners.",
+    "apply": "Read the last three shareholder letters of one company you own. Check whether past promises were actually kept."
+   },
+   {
+    "type": "idea",
+    "text": "Avoid big mistakes; you don't need many brilliant calls.",
+    "meaning": "Long-run returns depend more on dodging permanent losses than on finding winners. Leverage, fraud, fads and overpaying are the traps Baid repeatedly warns against, since one wipeout can erase years of gains.",
+    "apply": "Make a 'never again' checklist from your past losses. Run your next idea through it before you buy."
+   },
+   {
+    "type": "idea",
+    "text": "Patience is an edge because few can sit still.",
+    "meaning": "Most investors are pushed by quarterly pressure and news flow to act constantly. Baid argues that the willingness to hold good businesses for years, and wait for fat pitches, is a rare and valuable advantage.",
+    "apply": "Set a rule this week: no trade without a written thesis and a 48-hour cooling-off period."
+   },
+   {
+    "type": "idea",
+    "text": "Learn from your mistakes and keep an investment journal.",
+    "meaning": "Recording why you made each decision lets you separate skill from luck later. Baid treats honest post-mortems as a core habit, since memory tends to rewrite our reasoning in our favour.",
+    "apply": "Start a decision journal entry for your next buy or sell: thesis, risks, expected outcome, and what would prove you wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Wealth is a means to freedom, health and generosity.",
+    "meaning": "Baid closes by putting money in its place: the real goal is time, relationships, peace of mind and the ability to give. An investor who wins financially but loses these has compounded the wrong things.",
+    "apply": "Write down what 'enough' means for you in concrete terms. Schedule one block of time this week for people who matter."
+   }
+  ]
  }
 ]
