@@ -1449,5 +1449,90 @@
     "apply": "When you coach a colleague this week, ask them to walk you through their reasoning before you give your answer."
    }
   ]
+ },
+ {
+  "id": "germania-2026122717",
+  "title": "Germania",
+  "author": "Tacitus",
+  "color": "#20302a",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 882,
+  "source": "hourly",
+  "createdAt": 1798412350629,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Rome's frontier ethnography, written in AD 98",
+    "meaning": "Tacitus's short treatise describes the peoples beyond the Rhine and Danube: their land, customs and tribes. He likely never visited, drawing on earlier writers and traders, so read it as a Roman's portrait, part fact and part mirror held up to Rome.",
+    "apply": "Before trusting a report on a market or rival, ask where the author's information came from and what agenda colours it."
+   },
+   {
+    "type": "idea",
+    "text": "Kings are chosen for birth, war leaders for courage",
+    "meaning": "In chapter 7 Tacitus says the Germans pick kings for noble descent but generals for valour. Leaders in battle command by example, out in front, rather than by formal power to punish.",
+    "apply": "Lead your next hard project from the front: do the first ugly piece of work yourself before asking the team to."
+   },
+   {
+    "type": "idea",
+    "text": "Dropping your shield is the ultimate disgrace",
+    "meaning": "Chapter 6 says abandoning one's shield is the worst shame; men who did so were barred from rites and assemblies, and many hanged themselves. Honour, not law, enforced discipline in the line.",
+    "apply": "Name the one commitment your team must never abandon under pressure, and make it explicit this week."
+   },
+   {
+    "type": "idea",
+    "text": "Assemblies debate; the chief persuades rather than orders",
+    "meaning": "Minor matters go to the chiefs, major ones to the whole armed assembly (ch. 11). A leader is heard for his age, rank or eloquence; men clash weapons to approve and murmur to reject.",
+    "apply": "In your next decision meeting, make the case for your view instead of leaning on your title, and see what it changes."
+   },
+   {
+    "type": "idea",
+    "text": "The war band: shame to be outdone in valour",
+    "meaning": "Chapter 14 describes the comitatus: a chief fights for victory, his companions for their chief. It is shameful for the chief to be surpassed in courage and for followers not to match him.",
+    "apply": "Ask what your team would need from you to give its best, then match the effort you expect of them."
+   },
+   {
+    "type": "idea",
+    "text": "Why sweat for what blood can win?",
+    "meaning": "Tacitus says these warriors thought it lazy to earn by toil what could be taken by blood (ch. 14). Between wars they idled, leaving farm and home to women, elders and the weak, a sharp contrast he draws with Rome.",
+    "apply": "Audit where your time goes: are you doing the dull compounding work, or only chasing the dramatic wins?"
+   },
+   {
+    "type": "idea",
+    "text": "Women at the battle line, and as counsel",
+    "meaning": "Families stood near the fighting, and warriors' mothers and wives tended wounds and urged them on (ch. 7–8). Tacitus adds that Germans thought women had something holy and prophetic about them and heeded their advice.",
+    "apply": "Seek out the person closest to the consequences of a decision and ask their view before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Good customs count for more than good laws",
+    "meaning": "Praising marriage and chastity, Tacitus writes that good morals there are worth more than good laws elsewhere (ch. 19). It is a jab at Rome, where laws on morality were many and observed little.",
+    "apply": "Pick one team norm you rely on rules to enforce, and model it yourself so culture, not policy, carries it."
+   },
+   {
+    "type": "idea",
+    "text": "Debate over drink, decide in the cold light of day",
+    "meaning": "At feasts they discuss feuds, marriages, chiefs, even war and peace, because no one can pretend then (ch. 22). They settle matters next day, when they cannot err; each time serves its purpose.",
+    "apply": "Brainstorm openly and loosely, but sleep on it before you sign off on any big investment decision."
+   },
+   {
+    "type": "idea",
+    "text": "Hospitality as a duty, feuds settled with cattle",
+    "meaning": "No people, Tacitus says, is more lavish to guests; refusing anyone shelter is wicked (ch. 21). Even killings could be compensated with cattle, so feuds were not endless, which he thought useful in a free society.",
+    "apply": "Design a way to settle disputes in your team that lets people move on without lasting grudges."
+   },
+   {
+    "type": "idea",
+    "text": "Grief suits women; remembering suits men",
+    "meaning": "Funerals were simple: no ornate tombs, just turf mounds, since monuments burdened the dead (ch. 27). He sums up that women may mourn openly while men honour the dead by keeping their memory.",
+    "apply": "Mark the end of a failed project briefly, then write down what to remember from it and move on."
+   },
+   {
+    "type": "idea",
+    "text": "The tribes, and Rome's long fear",
+    "meaning": "The second half (ch. 28–46) catalogues tribes from the Batavi to the Suebi. Tacitus warns that Rome had fought Germany for over two centuries and that German liberty was a fiercer foe than Parthian kings (ch. 37).",
+    "apply": "When you size up a competitor, weigh their motivation and independence, not just their resources."
+   }
+  ]
  }
 ]
