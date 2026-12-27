@@ -1194,5 +1194,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "The Influence of Sea Power upon History"
+ },
+ {
+  "id": "the-chemical-history-of-a-candle-2026122714",
+  "title": "The Chemical History of a Candle",
+  "author": "Michael Faraday",
+  "color": "#3a2a10",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 879,
+  "source": "hourly",
+  "createdAt": 1798401596415,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "There is no better, there is no more open door by which you can enter into the study of natural philosophy",
+    "meaning": "Faraday opens his 1860–61 Christmas lectures for young people by arguing that one ordinary candle touches nearly every law of nature. Science begins with close attention to everyday things.",
+    "apply": "Pick one routine process at work, like a monthly close, and trace every step of how it really happens before you try to improve it."
+   },
+   {
+    "type": "idea",
+    "text": "The candle's cup is carved by rising air",
+    "meaning": "The rising current of air cools the outside of the candle, so the rim stays solid while the centre melts into a little cup of liquid fuel. Without that steady draught the candle would gutter and drip.",
+    "apply": "Notice which quiet forces keep your best system stable. Write down one and protect it before changing anything nearby."
+   },
+   {
+    "type": "idea",
+    "text": "The wick lifts fuel by capillary attraction",
+    "meaning": "Melted wax climbs the wick the way coloured brine climbs a column of salt. The flame never touches solid wax: it burns only fuel carried up to it, a little at a time.",
+    "apply": "Feed big goals in small, steady amounts. Set one daily 20-minute block that moves your main project forward."
+   },
+   {
+    "type": "idea",
+    "text": "A flame burns vapour, not wax",
+    "meaning": "Faraday puts a glass tube into the dark centre of the flame and draws off wax vapour that he lights at the far end. The fuel must turn to gas before it burns, and the heat sits in a thin ring where vapour meets air.",
+    "apply": "Find where the real action happens in a process. Measure the conversion step, not just inputs and outputs."
+   },
+   {
+    "type": "idea",
+    "text": "Air is the other half of every fire",
+    "meaning": "A candle under a jar dies once the fresh air is used up. A lamp that lets air into the middle of its flame burns brighter. Combustion is a partnership between fuel and oxygen.",
+    "apply": "Ask which missing input is starving your team's output: time, data or decisions. Supply it before pushing harder."
+   },
+   {
+    "type": "idea",
+    "text": "Brightness comes from glowing solid soot",
+    "meaning": "Faraday shows that a flame shines because tiny solid particles of carbon heat white-hot inside it. Burning hydrogen alone gives little light; the carbon makes the candle bright.",
+    "apply": "Look for the small ingredient that makes your work visible. Add one clear chart or number to your next update."
+   },
+   {
+    "type": "idea",
+    "text": "Burning a candle makes water",
+    "meaning": "Cold surfaces held over the flame collect drops of water. Faraday proves the candle's hydrogen joins oxygen from the air to make it, a striking product to find from fire.",
+    "apply": "Check what your process actually produces, not what it is meant to. Audit one output this week against its stated goal."
+   },
+   {
+    "type": "idea",
+    "text": "Water splits into two gases, two to one",
+    "meaning": "Using a battery, Faraday breaks water into hydrogen and oxygen in a two-to-one volume, then sparks them back into water. Taking something apart and putting it back together is the surest proof of what it is.",
+    "apply": "Test your understanding of a business by rebuilding it: draft a one-page model from its parts and see if it reproduces the reported numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Air is mostly nitrogen, a calm diluting gas",
+    "meaning": "Air is roughly one part oxygen to four of nitrogen by bulk. In pure oxygen, iron and phosphorus blaze fiercely; nitrogen tempers the air so fires burn at a usable pace.",
+    "apply": "Build moderating checks into fast-moving work. Add one review step that slows the riskiest decision without stopping it."
+   },
+   {
+    "type": "idea",
+    "text": "Carbonic acid: the candle's invisible exhaust",
+    "meaning": "Lime-water turns milky in the gas from a candle, revealing carbonic acid (carbon dioxide). It is heavier than air: it tips a balance and floats a soap bubble.",
+    "apply": "Name one hidden cost your work emits, like rework or delay. Make it visible with a simple weekly count."
+   },
+   {
+    "type": "quote",
+    "text": "The candle combines with parts of the air, forming carbonic acid, and evolves heat;",
+    "meaning": "Faraday's key analogy: breathing is slow burning. Our lungs combine carbon from food with oxygen and give off carbonic acid, and plants take it back from the air, closing the cycle.",
+    "apply": "Map one cycle in your field where one party's waste is another's input. Look for an opportunity hidden in that loop."
+   },
+   {
+    "type": "quote",
+    "text": "that you may, like it, shine as lights to those about you;",
+    "meaning": "Faraday closes by wishing his young audience could be fit to compare to a candle, giving light and doing their duty to others. Knowledge, for him, should be put to use for people around us.",
+    "apply": "Share one useful thing you learned this month with a colleague who would benefit from it."
+   }
+  ]
  }
 ]
