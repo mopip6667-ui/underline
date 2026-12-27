@@ -53,7 +53,8 @@
   "the-problems-of-philosophy-2026122315": "the-problems-of-philosophy.json",
   "laches-2026122523": "laches.json",
   "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json",
-  "charmides-2026122700": "charmides.json"
+  "charmides-2026122700": "charmides.json",
+  "the-voyage-of-the-beagle-2026122702": "the-voyage-of-the-beagle.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -114,7 +115,8 @@
   "problemsofphilosophy": "the-problems-of-philosophy.json",
   "laches": "laches.json",
   "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json",
-  "charmides": "charmides.json"
+  "charmides": "charmides.json",
+  "voyageofthebeagle": "the-voyage-of-the-beagle.json"
  },
  "meta": {
   "apology.json": {
@@ -406,6 +408,11 @@
    "title": "Charmides",
    "author": "Plato",
    "chapters": 4
+  },
+  "the-voyage-of-the-beagle.json": {
+   "title": "The Voyage of the Beagle",
+   "author": "Charles Darwin",
+   "chapters": 22
   }
  }
 }
