@@ -848,5 +848,96 @@
     "apply": "Check whether your firm or portfolio has a stance on payment transparency in resource deals, and raise it if not."
    }
   ]
+ },
+ {
+  "id": "the-general-theory-of-employment-interest-and-money-2026122710",
+  "title": "The General Theory of Employment, Interest and Money",
+  "author": "John Maynard Keynes",
+  "color": "#4a3210",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 875,
+  "source": "hourly",
+  "createdAt": 1798386800242,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Total spending decides how many people have jobs",
+    "meaning": "Keynes's core claim is 'effective demand': firms hire based on the spending they expect, so employment depends on how much households, businesses and government plan to spend, not just on wages or prices.",
+    "apply": "Before your next forecast, list who is actually spending on your sector this year and whether that spending is rising or falling."
+   },
+   {
+    "type": "idea",
+    "text": "Supply does not automatically create its own demand",
+    "meaning": "Keynes attacked Say's Law, the classical belief that producing goods guarantees enough income to buy them. Income that is saved and not invested leaks out, so an economy can produce less than it could for a long time.",
+    "apply": "When a company says demand will follow capacity, ask for evidence of buyers, not just of output."
+   },
+   {
+    "type": "idea",
+    "text": "An economy can get stuck with mass unemployment",
+    "meaning": "The classical view saw unemployment as temporary or voluntary. Keynes argued the economy can settle at an equilibrium well below full employment, with willing workers idle and no automatic force to fix it.",
+    "apply": "Stress-test one investment thesis against a slow, flat economy lasting several years, not only a quick dip and rebound."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting wages may deepen a slump, not cure it",
+    "meaning": "Money wages are sticky, and even when they fall, workers' lower incomes cut spending. Keynes argued general wage cuts mostly lower prices and demand together rather than reliably restoring jobs.",
+    "apply": "When a firm plans cost cuts, model what happens to its own customers' budgets if every competitor cuts too."
+   },
+   {
+    "type": "idea",
+    "text": "When everyone saves more at once, income can fall",
+    "meaning": "Saving is prudent for one household, but if all cut spending together, firms sell less, lay people off and total income drops. In Keynes's system saving and investment are brought into line by changes in income.",
+    "apply": "Check whether your sector depends on consumer spending that would shrink if households turned cautious together."
+   },
+   {
+    "type": "idea",
+    "text": "Each new dollar of investment multiplies into more income",
+    "meaning": "Spending becomes someone else's income, part of which is spent again. Keynes's multiplier says the final rise in income exceeds the first outlay, by more when people spend a larger share of extra income.",
+    "apply": "For a big local project, trace who gets paid second and third: suppliers, landlords, shops. That is where knock-on demand lands."
+   },
+   {
+    "type": "idea",
+    "text": "Interest rewards giving up cash, not abstaining from spending",
+    "meaning": "Keynes's liquidity preference theory says the interest rate is the price people demand for parting with ready money. It is set by the demand for and supply of money, not by thrift alone.",
+    "apply": "When rates move, ask whether it reflects a shift in people's appetite to hold cash, and note which assets suffer when that appetite jumps."
+   },
+   {
+    "type": "idea",
+    "text": "Investing is a beauty contest about other people's guesses",
+    "meaning": "In chapter 12 Keynes compares the market to a newspaper contest where you win by picking the faces others will pick. Professionals often focus on predicting average opinion, not long-term value.",
+    "apply": "For one stock you own, separate what you think the business is worth from what you think others will soon believe."
+   },
+   {
+    "type": "idea",
+    "text": "Failing with the crowd beats succeeding alone, for reputations",
+    "meaning": "Keynes explains why fund managers herd: being wrong with the crowd is forgiven, being wrong alone is not. This bias makes markets more conventional and short-term than sound long-term investing would be.",
+    "apply": "Write down one position where you're following the crowd mainly to stay safe, and decide whether you'd hold it alone."
+   },
+   {
+    "type": "idea",
+    "text": "Animal spirits, not cold maths, drive much investment",
+    "meaning": "Keynes argued that the long-term future is so uncertain that many investment decisions rest on spontaneous optimism rather than calculated probabilities. When confidence breaks, investment can collapse fast.",
+    "apply": "Track one confidence measure for your market, such as capex plans or loan demand, alongside the hard numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Below some rate, extra money may not lower interest",
+    "meaning": "Keynes noted that when rates are very low, people may simply hoard any new money, so monetary policy loses grip. Later economists named this the 'liquidity trap'; Keynes described it as a possibility, not a common fact.",
+    "apply": "When central banks are near zero, give more weight to fiscal policy and less to rate-cut hopes in your outlook."
+   },
+   {
+    "type": "idea",
+    "text": "The state should steady investment when private demand fails",
+    "meaning": "In his concluding notes Keynes called for a 'somewhat comprehensive socialisation of investment', meaning government should help keep total investment high enough for full employment while leaving most enterprise private.",
+    "apply": "Map which of your holdings depend on public infrastructure or stimulus spending, and how exposed they are if it stops."
+   },
+   {
+    "type": "idea",
+    "text": "Economists' ideas quietly rule practical decision-makers",
+    "meaning": "The book ends by arguing ideas matter more than vested interests: practical people who think themselves free of theory often follow some long-dead economist. Changing ideas changes policy, slowly.",
+    "apply": "Name the economic assumption behind your biggest decision this quarter, then check where it came from and whether it still holds."
+   }
+  ]
  }
 ]
