@@ -763,5 +763,90 @@
   ],
   "order": 873,
   "createdAt": 1798379918550
+ },
+ {
+  "id": "the-oil-curse-2026122709",
+  "title": "The Oil Curse",
+  "author": "Michael L. Ross",
+  "color": "#1f2430",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 874,
+  "source": "hourly",
+  "createdAt": 1798383205939,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Oil wealth is a curse of revenue, not of oil itself",
+    "meaning": "Michael Ross argues the problem isn't the commodity but the money it pays governments. Oil revenue is unusually large, unstable and secret, and it reaches states without taxing their citizens. Those four traits shape how oil states behave.",
+    "apply": "For any resource-heavy holding, ask where the government's revenue comes from and how hidden it is. Note it in your risk section."
+   },
+   {
+    "type": "idea",
+    "text": "The curse began in the 1970s, when governments took control",
+    "meaning": "Ross finds that oil states weren't clearly worse off before the 1970s. The wave of nationalisations and price spikes moved oil money from foreign companies to governments, and that is when the curse appeared.",
+    "apply": "When reviewing an emerging-market energy name, check who captures the rent: the company, the state, or a state firm."
+   },
+   {
+    "type": "idea",
+    "text": "Rulers who don't tax don't have to listen",
+    "meaning": "Because oil money flows straight to the state, leaders can fund patronage and security without asking citizens for taxes. Ross links this to oil states being less likely to become democracies since the 1970s.",
+    "apply": "Map who pays the bills for any project you back. Whoever funds it usually gets the say, so line up decision rights with that."
+   },
+   {
+    "type": "idea",
+    "text": "Secrecy lets leaders hide how much they earn",
+    "meaning": "Oil revenues are easy to conceal: national oil companies and off-budget accounts can keep citizens from knowing the real size of the windfall. Hidden money is harder to hold anyone accountable for.",
+    "apply": "Favour companies and countries that publish payments to governments. Add disclosure quality as a line in your screening checklist."
+   },
+   {
+    "type": "idea",
+    "text": "Volatile prices make volatile budgets and weak planning",
+    "meaning": "Oil prices swing sharply, so oil states face booms and busts in government income. Spending ramps up in good years and is cut painfully in bad ones, which makes long-term planning hard.",
+    "apply": "Stress-test any energy-linked model at a price well below today's strip. If it only works at high prices, size it smaller."
+   },
+   {
+    "type": "idea",
+    "text": "Oil can hold back women's place in the workforce",
+    "meaning": "Ross argues oil booms crowd out export industries like textiles that historically hired many women. Fewer such jobs means lower female labour participation and, in turn, less political influence for women in many oil states.",
+    "apply": "Look past headline GDP growth in a market you cover. Ask which sectors are shrinking because one export dominates."
+   },
+   {
+    "type": "idea",
+    "text": "Oil money raises the risk of civil war in poorer states",
+    "meaning": "In low- and middle-income countries, Ross finds oil is linked to more civil conflict, especially when reserves sit in regions with separate identities. Oil gives rebels something to fight over and money to fight with.",
+    "apply": "For assets in fragile regions, check where reserves lie relative to contested territory, not just the national risk rating."
+   },
+   {
+    "type": "idea",
+    "text": "Oil states grow at a normal pace, not a stellar one",
+    "meaning": "Ross challenges the idea that oil economies grow unusually slowly. Their growth has been roughly normal, but given their windfall it should have been better, and fast population growth has kept income per person from rising much.",
+    "apply": "Judge a windfall by what it should have bought. Compare a company's returns on a boom with what disciplined peers did."
+   },
+   {
+    "type": "idea",
+    "text": "Booms tempt governments to spend beyond their means",
+    "meaning": "When prices are high, oil states expand payrolls, subsidies and big projects that are hard to unwind. When prices fall, they borrow or slash, and the boom leaves debt behind instead of savings.",
+    "apply": "If your income spikes this year, decide in advance what share is saved before you spend any of it."
+   },
+   {
+    "type": "idea",
+    "text": "Saving windfalls abroad can smooth the swings",
+    "meaning": "Ross points to funds that save oil revenue and spend it gradually, like Norway's, as a way to tame volatility. Smoothing spending makes budgets steadier and leaves less money sitting around to be grabbed.",
+    "apply": "Set up a simple rule for lumpy income: bank windfalls in a separate account and pay yourself a fixed draw from it."
+   },
+   {
+    "type": "idea",
+    "text": "Transparency is the most practical cure",
+    "meaning": "Ross argues that making oil revenues visible, through disclosure of what companies pay governments and open budgets, helps citizens hold leaders to account. Sunlight attacks the secrecy at the root of the curse.",
+    "apply": "In your next memo, cite the source of any government revenue figure. If you can't find one, flag that opacity as a risk."
+   },
+   {
+    "type": "idea",
+    "text": "Oil importers and companies shape the curse too",
+    "meaning": "Ross notes that consumers, oil companies and rich countries are part of the system that funds these states. Disclosure rules in importing nations and pressure on companies can change incentives far from the wells.",
+    "apply": "Check whether your firm or portfolio has a stance on payment transparency in resource deals, and raise it if not."
+   }
+  ]
  }
 ]
