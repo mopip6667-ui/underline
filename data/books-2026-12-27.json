@@ -423,5 +423,90 @@
     "apply": "Before your next purchase or vendor choice, weigh one factor besides price. Then decide if it's worth paying for."
    }
   ]
+ },
+ {
+  "id": "the-history-of-rome-2026122705",
+  "title": "The History of Rome",
+  "author": "Livy",
+  "color": "#3a1a22",
+  "library": "history",
+  "shelf": "rome",
+  "order": 870,
+  "source": "hourly",
+  "createdAt": 1798368803861,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Study history for examples to copy and warnings to avoid",
+    "meaning": "Livy's preface says history's value is its record of every kind of human conduct. He wrote, under Augustus, to show how Rome's virtues built it and how its vices were now undoing it.",
+    "apply": "Before your next big decision, find one past deal or project like it and note what to copy and what to avoid."
+   },
+   {
+    "type": "idea",
+    "text": "Founding stories are told to shape the present",
+    "meaning": "Livy admits the tales of Romulus, Remus and the she-wolf are closer to poetry than proof. He tells them anyway because a people's story about its origins shapes how it behaves.",
+    "apply": "Write down the founding story your team tells about itself. Ask whether it still pushes people toward the right behaviour."
+   },
+   {
+    "type": "idea",
+    "text": "Lucretia's fall turned one outrage into the end of kings",
+    "meaning": "When Sextus Tarquinius assaulted Lucretia and she took her own life, Brutus swore to drive out the royal family. In Livy, the Republic is born from a single abuse of power that people refused to accept.",
+    "apply": "Notice the small abuse your organisation tolerates. Name it to the person who can fix it before it becomes the crisis."
+   },
+   {
+    "type": "idea",
+    "text": "Horatius held the bridge so the city could cut it",
+    "meaning": "Horatius Cocles held off the Etruscan army at the Sublician bridge while Romans destroyed it behind him. Livy's point: one person holding a narrow line can buy time for everyone else to act.",
+    "apply": "Identify the one bottleneck that protects your plan this week, and assign a single owner to guard it."
+   },
+   {
+    "type": "idea",
+    "text": "Cincinnatus took power, saved Rome, and went home",
+    "meaning": "Called from his plough to be dictator, Cincinnatus defeated the Aequi and laid down supreme power within about sixteen days. Livy holds him up as proof that authority should serve a task, then be returned.",
+    "apply": "Set an end date for any special authority or task force you create, and hand it back when the job is done."
+   },
+   {
+    "type": "idea",
+    "text": "Rome's real constitution was a long fight between orders",
+    "meaning": "Much of Livy's early Rome is plebeians and patricians struggling over debt, land, tribunes and law, from the secession of the plebs to the Twelve Tables. The Republic grew stronger by bargaining its way through conflict.",
+    "apply": "When two groups at work keep clashing, write down what each side needs and propose one rule both can live with."
+   },
+   {
+    "type": "quote",
+    "text": "Vae victis — \"Woe to the conquered.\"",
+    "meaning": "In Livy, the Gallic chief Brennus says this as he throws his sword onto the scales while Rome pays its ransom of gold. It captures how terms are set by whoever holds power, which is why Livy has Camillus arrive to refuse the deal.",
+    "apply": "Before any negotiation, list what leverage you hold. If you have little, work to build it before talks begin."
+   },
+   {
+    "type": "idea",
+    "text": "Camillus shows a leader exiled, recalled and forgiving",
+    "meaning": "Camillus captured Veii, was driven into exile, then came back to rescue Rome from the Gauls and talked Romans out of abandoning their burned city. Livy uses him as a model of service over grievance.",
+    "apply": "If you've been passed over, still offer your best help when the team needs it. Your reputation grows in that moment."
+   },
+   {
+    "type": "idea",
+    "text": "Hannibal crossed the Alps because no one thought he could",
+    "meaning": "Livy's account of the Second Punic War follows Hannibal over the Alps into Italy, then to crushing wins at Trebia, Lake Trasimene and Cannae. Surprise came from doing what rivals judged impossible.",
+    "apply": "Ask which option your competitors would rule out as too hard. Spend an hour testing whether it is really impossible."
+   },
+   {
+    "type": "idea",
+    "text": "Fabius won by refusing the battle Hannibal wanted",
+    "meaning": "Quintus Fabius Maximus shadowed Hannibal and avoided pitched battles, earning the mocking name Cunctator, the Delayer. Livy shows patience wearing down a stronger opponent when bold attacks had failed.",
+    "apply": "When you're outmatched, pick the slow, steady strategy for one quarter and track whether it drains your rival's edge."
+   },
+   {
+    "type": "quote",
+    "text": "\"Vincere scis, Hannibal; victoria uti nescis.\"",
+    "meaning": "After Cannae, Livy has the cavalry commander Maharbal tell Hannibal: you know how to win a victory, but not how to use one. Hannibal did not march on Rome, and Rome recovered.",
+    "apply": "After your next win, write down the follow-up move that turns it into lasting advantage, and do it within a week."
+   },
+   {
+    "type": "idea",
+    "text": "Scipio ended the war by striking Carthage itself",
+    "meaning": "Instead of chasing Hannibal in Italy, Scipio took the war to Spain and then Africa, forcing Carthage to recall him. At Zama in 202 BC Scipio won. Livy shows how shifting the battlefield can decide a long war.",
+    "apply": "If a problem keeps dragging on, ask where its real source is and aim your next effort there instead."
+   }
+  ]
  }
 ]
