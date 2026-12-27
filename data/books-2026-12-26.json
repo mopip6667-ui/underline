@@ -1698,5 +1698,96 @@
   "source": "hourly",
   "title": "Harun al-Rashid",
   "id": "harun-al-rashid-2026122619"
+ },
+ {
+  "id": "discourse-on-method-2026122620",
+  "title": "Discourse on Method",
+  "author": "René Descartes",
+  "color": "#1f3340",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 861,
+  "source": "hourly",
+  "createdAt": 1798336699105,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Good sense is shared out evenly; method is what differs.",
+    "meaning": "Descartes opens by noting that everyone thinks they have enough good sense. The gap between people, he argues, comes less from raw intelligence than from how they direct their thinking.",
+    "apply": "Before blaming a bad call on not being smart enough, write down the process you used to reach it and find the weak step."
+   },
+   {
+    "type": "idea",
+    "text": "A good mind is useless without applying it well.",
+    "meaning": "Descartes says the greatest minds are capable of the greatest errors as well as virtues. Walking slowly on the right road beats running fast on the wrong one.",
+    "apply": "Slow down on one important analysis this week: define the question precisely before you open a spreadsheet."
+   },
+   {
+    "type": "idea",
+    "text": "His schooling left him with more doubts than answers.",
+    "meaning": "He describes an elite education that taught him eloquence, history and philosophy, yet philosophy seemed to settle nothing. So he resolved to seek knowledge in himself and in the great book of the world.",
+    "apply": "List three beliefs about your industry you absorbed in training. Test one against current data."
+   },
+   {
+    "type": "idea",
+    "text": "Travel showed him how much belief is just custom.",
+    "meaning": "Seeing other nations taught him that ways that seem absurd to us are reasonable to others. He learned not to trust too firmly what he had been taught only by example and custom.",
+    "apply": "Ask a colleague from another firm or market how they'd value a deal you're working on. Note where their defaults differ."
+   },
+   {
+    "type": "idea",
+    "text": "Works built by one designer beat patchwork ones.",
+    "meaning": "Sitting alone in a stove-heated room, he reflects that towns and laws planned by one mind tend to be more orderly than those patched together over time. He applies this to his own beliefs, not to society.",
+    "apply": "Rebuild one messy model or process from a blank page instead of adding another patch to it."
+   },
+   {
+    "type": "idea",
+    "text": "Rule one: accept nothing as true unless it is evident.",
+    "meaning": "His first rule is to avoid haste and prejudice, and to include in judgments only what is so clear and distinct that it leaves no reason for doubt.",
+    "apply": "For your next recommendation, mark each claim as verified, estimated or assumed. Share only the verified ones as facts."
+   },
+   {
+    "type": "idea",
+    "text": "Break each difficulty into as many parts as needed.",
+    "meaning": "The second rule is analysis: divide a problem into the smallest parts that help solve it. The third is to proceed in order, from the simplest to the most complex.",
+    "apply": "Split a hard question into five sub-questions and answer the easiest first; let each answer feed the next."
+   },
+   {
+    "type": "idea",
+    "text": "Review so completely that nothing is left out.",
+    "meaning": "The fourth rule is to make enumerations so complete and reviews so general that you are sure of omitting nothing. Thoroughness is the final check on the chain of reasoning.",
+    "apply": "Before sending a memo, run a checklist: every driver, risk and assumption listed? Add what's missing."
+   },
+   {
+    "type": "idea",
+    "text": "Live by a provisional morality while you rebuild.",
+    "meaning": "Before tearing down his old house of beliefs, he builds a temporary shelter: obey his country's laws and customs, and follow the most moderate opinions of sensible people.",
+    "apply": "When rethinking a strategy, write down the interim rules you'll follow until the new plan is ready."
+   },
+   {
+    "type": "idea",
+    "text": "Lost in a forest? Pick a direction and keep walking.",
+    "meaning": "His second maxim is to be firm in action once decided, even on doubtful opinions. A traveller lost in a forest should walk straight in one direction, not wander in circles.",
+    "apply": "Pick one stalled decision, choose the most probable option and commit to it for a set period before reviewing."
+   },
+   {
+    "type": "idea",
+    "text": "Master yourself rather than fortune.",
+    "meaning": "His third maxim is to change his desires rather than the order of the world. Since only our thoughts are fully in our power, regret over what is out of reach is wasted.",
+    "apply": "Sort this week's worries into 'mine to act on' and 'not mine'. Drop the second list from your planning."
+   },
+   {
+    "type": "idea",
+    "text": "I think, therefore I am: the one certainty doubt can't touch.",
+    "meaning": "Doubting everything, even his senses and his body, he finds he cannot doubt that he is doubting. From this he takes his first principle: he exists as a thinking thing. The famous Latin 'cogito ergo sum' appears in his later works.",
+    "apply": "Find the one fact in a murky situation that's certain, and build your reasoning outward from it."
+   },
+   {
+    "type": "idea",
+    "text": "Knowledge should make us masters of nature.",
+    "meaning": "In the final part he argues for a practical philosophy that could make people masters and possessors of nature, especially by advancing medicine. He calls for experiments and shared results.",
+    "apply": "Turn one insight from your work into a small experiment with a measurable result, then share it with your team."
+   }
+  ]
  }
 ]
