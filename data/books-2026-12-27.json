@@ -593,5 +593,90 @@
     "apply": "Track this week's decisions by how well you followed your process, not by whether they turned out well."
    }
   ]
+ },
+ {
+  "id": "drive-2026122707",
+  "title": "Drive",
+  "author": "Daniel H. Pink",
+  "color": "#2f3a14",
+  "library": "work",
+  "shelf": "habits",
+  "order": 872,
+  "source": "hourly",
+  "createdAt": 1798376310399,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Motivation's operating system needs an upgrade",
+    "meaning": "Pink sorts motivation into versions: 1.0 was survival, 2.0 was carrots and sticks for routine factory work. He argues most modern work is creative and judgement-heavy, so the old reward-and-punish system is increasingly buggy.",
+    "apply": "List your team's main incentives. Mark each one as fitting routine work or creative work, and flag any mismatch."
+   },
+   {
+    "type": "idea",
+    "text": "There is a third drive beyond reward and fear",
+    "meaning": "In 1949 Harry Harlow saw monkeys solve puzzles with no food reward, apparently for the pleasure of it. Edward Deci later found the same in people. Pink calls this intrinsic motivation the third drive.",
+    "apply": "Notice which task this week you did with nobody asking. Ask what made it engaging and how to build more of that in."
+   },
+   {
+    "type": "idea",
+    "text": "Paying people can switch off their interest",
+    "meaning": "In Deci's puzzle studies, students paid to solve puzzles spent less free time on them once payment stopped. A reward can turn play into work, so the activity loses its pull once the money is gone.",
+    "apply": "Before you attach a bonus to something people already enjoy, ask whether it might crowd out the reason they do it."
+   },
+   {
+    "type": "idea",
+    "text": "If-then rewards narrow focus and hurt creative work",
+    "meaning": "In the candle problem, people offered cash for speed solved it more slowly. Contingent rewards sharpen focus, which helps on simple tasks but blocks the wide view needed for creative ones.",
+    "apply": "For a thorny problem this week, drop the deadline pressure for one session and explore options without judging them."
+   },
+   {
+    "type": "idea",
+    "text": "Carrots and sticks have seven hidden side effects",
+    "meaning": "Pink lists the flaws: rewards can kill intrinsic motivation, lower performance, crush creativity, crowd out good behaviour, invite cheating, become addictive and encourage short-term thinking. They still work for dull, rule-based tasks.",
+    "apply": "Review one metric your team is paid on. Write down how someone could hit it while hurting the business."
+   },
+   {
+    "type": "idea",
+    "text": "For routine tasks, explain why and give autonomy",
+    "meaning": "When rewards are needed for boring work, Pink advises giving a rationale, acknowledging the task is dull, and letting people do it their own way. Unexpected 'now that' praise works better than promised 'if-then' prizes.",
+    "apply": "Next time you delegate a tedious task, explain why it matters and let the person choose how to do it."
+   },
+   {
+    "type": "idea",
+    "text": "Type I people are fuelled by the work itself",
+    "meaning": "Pink contrasts Type X behaviour, driven by external rewards, with Type I, driven by the inherent satisfaction of the task. Type I is learned, not fixed, and he argues it tends to bring better results over time.",
+    "apply": "Rate your current projects from 1 to 10 on how much you would do them unpaid. Protect time for the high scorers."
+   },
+   {
+    "type": "idea",
+    "text": "Autonomy over task, time, technique and team",
+    "meaning": "The first element of Type I motivation is autonomy. Pink points to Atlassian's FedEx Days, Google's 20% time and Best Buy's results-only work environment, where people are judged on outcomes rather than hours.",
+    "apply": "Agree with your manager or a report on one outcome to deliver, and let the 'how' and 'when' be theirs."
+   },
+   {
+    "type": "idea",
+    "text": "Mastery is a mindset, it hurts and is never finished",
+    "meaning": "Pink's three laws of mastery: it needs a growth mindset, it demands effortful practice, and it is an asymptote you approach but never reach. That endless pursuit is part of the appeal.",
+    "apply": "Choose one skill central to your job, such as modelling or writing, and schedule two short deliberate-practice sessions."
+   },
+   {
+    "type": "idea",
+    "text": "Seek Goldilocks tasks for flow",
+    "meaning": "Drawing on Csikszentmihalyi, Pink says engagement peaks when a task is neither too easy nor too hard. Matching challenge to skill puts people in flow, where time disappears and learning accelerates.",
+    "apply": "If a task bores you, add a constraint or stretch goal. If it overwhelms you, break it into a smaller first step."
+   },
+   {
+    "type": "idea",
+    "text": "Purpose keeps the other two pointed somewhere",
+    "meaning": "The third element is purpose: tying work to something larger than oneself. Pink argues organisations increasingly pursue purpose alongside profit, and people work harder for a cause they believe in.",
+    "apply": "In your next update, connect one piece of routine work to who it ultimately helps, such as clients or end users."
+   },
+   {
+    "type": "idea",
+    "text": "Sum up your life's work in one sentence",
+    "meaning": "Pink borrows a challenge from Clare Boothe Luce: what's your sentence? Naming the one line you want to describe your life sharpens purpose, and asking 'was I better than yesterday?' keeps progress honest.",
+    "apply": "Write your one-sentence purpose today. At Friday's end, ask whether this week moved you toward it."
+   }
+  ]
  }
 ]
