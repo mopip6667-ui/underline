@@ -1874,5 +1874,90 @@
     "apply": "Check whether any single asset class or country exceeds your planned weight, and set a date to rebalance if it does."
    }
   ]
+ },
+ {
+  "id": "ultralearning-2026122622",
+  "title": "Ultralearning",
+  "author": "Scott H. Young",
+  "color": "#1e3a2a",
+  "library": "work",
+  "shelf": "focus",
+  "order": 863,
+  "source": "hourly",
+  "createdAt": 1798343589650,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Aggressive, self-directed learning is a career superpower",
+    "meaning": "Young defines ultralearning as a strategy for acquiring skills that is both self-directed and intense. He argues that as work rewards rarer skills, people who can learn hard things quickly gain an outsized edge.",
+    "apply": "Name one skill that would raise your value most in a year, and block two hours this week to start learning it on purpose."
+   },
+   {
+    "type": "idea",
+    "text": "Young compressed MIT's computer science curriculum into about a year",
+    "meaning": "His MIT Challenge used free course materials and the real final exams to learn the four-year curriculum in roughly twelve months. The point isn't the stunt but the method: clear goals, real tests, relentless pace.",
+    "apply": "Find a real test for something you're learning, like a certification exam or past case study, and use it as your yardstick."
+   },
+   {
+    "type": "idea",
+    "text": "Metalearning: map the territory before you march",
+    "meaning": "Before starting, research how the skill is usually learned, what concepts, facts and procedures it requires, and how experts got good. Young suggests spending around 10% of your time on this planning.",
+    "apply": "Before your next learning project, spend an hour interviewing someone skilled or reading three syllabi to draw a map of it."
+   },
+   {
+    "type": "idea",
+    "text": "Focus is a skill: start, sustain and sharpen it",
+    "meaning": "Young treats procrastination, distraction and the wrong level of mental arousal as the three focus problems. Starting small, removing distractions and matching intensity to the task all help you sit with hard material.",
+    "apply": "Set a 25-minute timer for your hardest learning task tomorrow morning, with your phone in another room."
+   },
+   {
+    "type": "idea",
+    "text": "Directness: learn by doing the actual thing",
+    "meaning": "Skills learned in a classroom often fail to transfer to real situations. Young urges learning in the context where you'll use the skill, through projects, immersion or simulations, rather than abstract study.",
+    "apply": "Instead of another course, build one real deliverable this week, like a model or memo, using the skill you're developing."
+   },
+   {
+    "type": "idea",
+    "text": "Drill the weakest link until it stops limiting you",
+    "meaning": "Once you're practicing directly, isolate the component holding back overall performance and practice it alone. Then return to the full task, so the drill serves the whole skill rather than replacing it.",
+    "apply": "Identify the one sub-skill that slows your work most, such as Excel shortcuts or a formula, and drill it for 15 minutes a day."
+   },
+   {
+    "type": "idea",
+    "text": "Retrieval beats rereading",
+    "meaning": "Testing yourself, by recalling answers without looking, builds stronger memories than passively reviewing notes, even though it feels harder. Young cites research showing retrieval practice outperforms more review time.",
+    "apply": "After your next reading session, close the book and write down the key points from memory before checking."
+   },
+   {
+    "type": "idea",
+    "text": "Seek feedback, even when it stings",
+    "meaning": "Accurate feedback shows what to fix, but Young warns it must be the right kind: outcome, informational or corrective. Too little feedback leaves you guessing; overreacting to noisy feedback can mislead you.",
+    "apply": "Ask one colleague for specific corrective feedback on a recent piece of work, framed as 'what would you change first?'"
+   },
+   {
+    "type": "idea",
+    "text": "Retention: plan for forgetting from the start",
+    "meaning": "Memories decay, so Young recommends spaced repetition, overlearning core skills and turning knowledge into procedures. Skills you keep using and practice beyond the bare minimum tend to stick.",
+    "apply": "Put the five most important facts from your current learning into a spaced-repetition app like Anki today."
+   },
+   {
+    "type": "idea",
+    "text": "Intuition comes from deep understanding, not memorized tricks",
+    "meaning": "Young draws on Richard Feynman's habit of struggling with problems and explaining ideas simply. Proving things to yourself and avoiding illusions of competence builds real understanding.",
+    "apply": "Try explaining a concept from your field in plain words to a non-expert; note where you stumble and study that gap."
+   },
+   {
+    "type": "idea",
+    "text": "Experimentation: once you're good, test new methods",
+    "meaning": "Early on, copying proven approaches works best. As you advance, progress requires trying new resources, techniques and styles, and comparing results like small experiments.",
+    "apply": "Pick one way you usually practice and try a different method for a week, then compare what you learned."
+   },
+   {
+    "type": "idea",
+    "text": "Design your own ultralearning project",
+    "meaning": "Young closes with a practical blueprint: research the skill, schedule the time, execute with the principles, then review and maintain. Learning hard things is less about talent than about a deliberate plan.",
+    "apply": "Write a one-page plan for a 4-week learning project: goal, resources, weekly hours and how you'll test yourself."
+   }
+  ]
  }
 ]
