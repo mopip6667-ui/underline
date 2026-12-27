@@ -83,5 +83,90 @@
   ],
   "order": 865,
   "createdAt": 1798350854688
+ },
+ {
+  "id": "the-mythical-man-month-2026122701",
+  "title": "The Mythical Man-Month",
+  "author": "Frederick P. Brooks Jr.",
+  "color": "#3a2a1a",
+  "library": "business",
+  "shelf": "operators",
+  "order": 866,
+  "source": "hourly",
+  "createdAt": 1798354706275,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The man-month is a dangerously deceptive unit of progress",
+    "meaning": "Brooks argues that cost scales with people times months, but progress does not. Treating people and months as interchangeable only works for tasks with no communication between workers, which software never is.",
+    "apply": "On your next estimate, list which tasks can truly run in parallel and which can't before you size the team."
+   },
+   {
+    "type": "quote",
+    "text": "Adding manpower to a late software project makes it later.",
+    "meaning": "This is Brooks's Law. New people must be trained by the experienced ones and add communication paths, so the immediate effect of rescuing a late project with headcount is to slow it down further.",
+    "apply": "If a deliverable is slipping, cut scope or reset the date before you reach for extra staff."
+   },
+   {
+    "type": "idea",
+    "text": "Some work can't be split, however many hands you add",
+    "meaning": "Brooks notes that sequential tasks take the time they take: bearing a child takes nine months no matter how many people are assigned. Much debugging and design work has this sequential character.",
+    "apply": "Mark the critical path in one current project and protect the people on it from interruptions."
+   },
+   {
+    "type": "idea",
+    "text": "All programmers are optimists, and schedules pay for it",
+    "meaning": "Brooks says builders assume each task will go well, yet a large project chains many tasks, so the chance that all go well is tiny. Estimates built on the happy path are almost always too short.",
+    "apply": "Add an explicit buffer to your next estimate and write down the two most likely things to go wrong."
+   },
+   {
+    "type": "idea",
+    "text": "Coding is only a sixth of the schedule",
+    "meaning": "From his experience on IBM's OS/360, Brooks's rule of thumb is one third planning, one sixth coding, one quarter component testing and one quarter system testing. Most teams under-budget testing badly.",
+    "apply": "Check your current plan: if testing and integration get less than half the time, rebalance it now."
+   },
+   {
+    "type": "idea",
+    "text": "Communication costs grow faster than team size",
+    "meaning": "If every member must coordinate with every other, the number of channels is n(n-1)/2. Ten people have 45 pairs to keep in sync, so the extra effort of communicating can swamp the extra hands.",
+    "apply": "Map who actually needs to talk to whom on your team and cut meetings that connect people who don't."
+   },
+   {
+    "type": "idea",
+    "text": "Build teams around one surgeon, not many equal hands",
+    "meaning": "Brooks endorses Harlan Mills's 'surgical team': one chief programmer does the core design and code, supported by specialists like a co-pilot, toolsmith and tester. It keeps one mind in charge while scaling output.",
+    "apply": "For your next deliverable, name one owner for the core work and give others clear supporting roles."
+   },
+   {
+    "type": "idea",
+    "text": "Conceptual integrity matters more than extra features",
+    "meaning": "Brooks calls conceptual integrity the most important consideration in system design. A system that reflects one coherent set of ideas beats one with more features that don't fit together, so design should come from one or a few minds.",
+    "apply": "Before adding a feature or report section, ask whether it fits the core idea; drop it if it doesn't."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the second system: it's the most dangerous one",
+    "meaning": "After a lean first success, designers tend to pile every idea they held back into the second system. Brooks warns this second-system effect produces bloated, over-designed products.",
+    "apply": "On a follow-up project, write the list of 'things we always wanted' and deliberately cut half."
+   },
+   {
+    "type": "quote",
+    "text": "plan to throw one away; you will, anyhow.",
+    "meaning": "Brooks argued the first version of a new system will be flawed, so plan for a pilot you will discard. In the 1995 anniversary edition he said this was too simple and favoured incremental, iterative building instead.",
+    "apply": "Treat your first model or draft as a prototype: build it fast, learn from it, and budget time to redo it."
+   },
+   {
+    "type": "idea",
+    "text": "Projects slip one day at a time, so make milestones sharp",
+    "meaning": "Brooks says disasters come not from one big blow but from small daily slippages that no one flags. Fuzzy milestones hide them; concrete, measurable ones that are either done or not make delays visible early.",
+    "apply": "Rewrite your next milestone so anyone could judge it done or not done, then track it weekly."
+   },
+   {
+    "type": "idea",
+    "text": "There is no silver bullet for software productivity",
+    "meaning": "In his 1986 essay, added to the 1995 edition, Brooks argued no single technique would bring a tenfold gain within a decade. The hard part is the essential complexity of the problem itself, not the tools.",
+    "apply": "Be sceptical of any tool pitched as a 10x fix; ask which part of the actual problem it makes easier."
+   }
+  ]
  }
 ]
