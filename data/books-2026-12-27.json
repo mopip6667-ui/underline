@@ -508,5 +508,90 @@
     "apply": "If a problem keeps dragging on, ask where its real source is and aim your next effort there instead."
    }
   ]
+ },
+ {
+  "id": "market-wizards-2026122706",
+  "title": "Market Wizards",
+  "author": "Jack D. Schwager",
+  "color": "#401a2e",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 871,
+  "source": "hourly",
+  "createdAt": 1798372492440,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "There is no single winning method, only one that fits you.",
+    "meaning": "Jack Schwager's 1989 interviews cover trend followers, value hunters, floor traders and chartists. Their methods clash, yet each made a fortune. The lesson is to find an approach that suits your temperament and stick to it.",
+    "apply": "Write one paragraph describing how you actually make investment or business decisions, and note where you drift from it."
+   },
+   {
+    "type": "idea",
+    "text": "Michael Marcus blew up early, then learned to survive.",
+    "meaning": "Marcus lost his first stakes repeatedly before working beside Ed Seykota, who taught him to cut losses and ride winners. He went on to turn a small account at Commodities Corporation into a fortune.",
+    "apply": "Look back at your worst decision of the year and write down the single rule that would have prevented it."
+   },
+   {
+    "type": "idea",
+    "text": "Cut losses short and let winners run.",
+    "meaning": "Almost every trader Schwager meets repeats some version of this. Being right half the time can still pay well if losses are kept small and gains are allowed to grow. Hope is not a reason to hold.",
+    "apply": "Review your open positions or projects and close one you're only keeping in the hope it comes back."
+   },
+   {
+    "type": "idea",
+    "text": "Risk only a small, fixed slice on any single bet.",
+    "meaning": "Larry Hite of Mint Investment describes risking about 1% of total equity on each trade. With losses capped that tightly, no single mistake can end the game, and staying in the game is what lets an edge pay off.",
+    "apply": "Calculate the most you could lose on your largest single position as a share of your total capital."
+   },
+   {
+    "type": "idea",
+    "text": "Play defence first; protect what you have.",
+    "meaning": "Paul Tudor Jones stresses that avoiding big losses matters more than chasing gains. He cuts his position size when trading badly and, famously, positioned for the 1987 crash and profited from it.",
+    "apply": "If your results have been poor lately, cut the size of your next commitment instead of trying to win it back."
+   },
+   {
+    "type": "idea",
+    "text": "Ed Seykota let a system, not his feelings, make the calls.",
+    "meaning": "Seykota was an early computerised trend follower who recorded huge returns for clients. He argues that a trader's results reflect what they secretly want, so mastering your own psychology matters as much as any rule.",
+    "apply": "Before your next big decision, write down what you'd feel if it went wrong. If fear or ego is driving it, pause."
+   },
+   {
+    "type": "idea",
+    "text": "Know where you're wrong before you get in.",
+    "meaning": "Bruce Kovner describes deciding where his stop goes before placing a trade, setting it at a level the market shouldn't reach if his view is right. Planning the exit in advance keeps a loss from becoming a disaster.",
+    "apply": "For your next investment or project, write the specific sign that would prove you wrong and what you'll do then."
+   },
+   {
+    "type": "idea",
+    "text": "Richard Dennis showed trading rules can be taught.",
+    "meaning": "Dennis bet his partner William Eckhardt that good trading could be learned. He recruited and trained a group of novices, the 'Turtles', and several went on to trade successfully using his rules.",
+    "apply": "Turn one judgment call your team makes often into a written checklist a new hire could follow."
+   },
+   {
+    "type": "idea",
+    "text": "Jim Rogers waits for the obvious opportunity.",
+    "meaning": "Rogers, Soros's former partner at the Quantum Fund, describes doing nothing until a big mispricing is plain to see. Most of the time the right move is to wait; acting only on clear chances is a form of risk control.",
+    "apply": "Write down your criteria for a 'must act' opportunity and say no to anything this week that doesn't meet them."
+   },
+   {
+    "type": "idea",
+    "text": "William O'Neil buys strength and sells losers fast.",
+    "meaning": "O'Neil, founder of Investor's Business Daily, looks for growth stocks breaking to new highs, not bargains. He sells any stock that falls about 7–8% below his purchase price, no exceptions, to keep mistakes small.",
+    "apply": "Set a pre-agreed loss limit on one holding today and put it in writing so you can't argue with it later."
+   },
+   {
+    "type": "idea",
+    "text": "Marty Schwartz won once he changed his method.",
+    "meaning": "Schwartz spent years losing as a fundamental analyst, then became consistently profitable when he switched to technical analysis and strict money management. He also describes cutting back hard after a big loss.",
+    "apply": "If an approach has failed for years, list what you'd change if you started fresh, and test one change this month."
+   },
+   {
+    "type": "idea",
+    "text": "Discipline, not prediction, is the common thread.",
+    "meaning": "Schwager concludes that the winners differ in method but share strict risk control, patience and the ability to admit mistakes. Forecasting skill matters less than how you handle being wrong.",
+    "apply": "Track this week's decisions by how well you followed your process, not by whether they turned out well."
+   }
+  ]
  }
 ]
