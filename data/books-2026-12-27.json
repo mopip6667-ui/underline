@@ -1364,5 +1364,90 @@
   "shelf": "realestate",
   "source": "hourly",
   "title": "The Color of Law"
+ },
+ {
+  "id": "how-we-think-2026122716",
+  "title": "How We Think",
+  "author": "John Dewey",
+  "color": "#3a3014",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 881,
+  "source": "hourly",
+  "createdAt": 1798408444697,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Active, persistent, and careful consideration of any belief or supposed form of knowledge in the light of the grounds that support it",
+    "meaning": "Dewey's definition of reflective thought from Chapter I. Most beliefs arrive by habit, authority or repetition; reflection means asking what supports a belief and what follows from it before you lean on it.",
+    "apply": "Pick one belief driving a decision this week and write down the evidence behind it. If the list is thin, treat the belief as a hypothesis."
+   },
+   {
+    "type": "idea",
+    "text": "Not every passing thought is thinking",
+    "meaning": "Dewey separates loose daydreaming and unexamined belief from reflective thought, where one idea is accepted because something else vouches for it. The difference is the link between a conclusion and its grounds.",
+    "apply": "When you state a conclusion in a meeting, add the word 'because' and finish the sentence. Notice which claims can't be finished."
+   },
+   {
+    "type": "quote",
+    "text": "Thinking begins in what may fairly enough be called a forked-road situation",
+    "meaning": "Reflection starts when the path ahead is ambiguous and choices compete. Where the way is smooth, there is nothing to reflect on, so the habit runs unchecked.",
+    "apply": "List the open forks in your current project, the places where two options still look plausible. Those, not the routine tasks, deserve your best hours."
+   },
+   {
+    "type": "quote",
+    "text": "the origin of thinking is some perplexity, confusion, or doubt",
+    "meaning": "Dewey argues thought is triggered by a felt problem rather than by instruction to 'think'. You can't generate real reasoning in a vacuum; it needs a genuine difficulty to push against.",
+    "apply": "Before brainstorming, write the problem as a specific question that is actually bothering you. Vague prompts produce vague thinking."
+   },
+   {
+    "type": "quote",
+    "text": "Reflective thinking, in short, means judgment suspended during further inquiry",
+    "meaning": "The first idea that comes to mind wants to be accepted at once. Holding off the verdict long enough to gather more facts is uncomfortable, yet that pause is where good judgment is made.",
+    "apply": "On your next important call, set a rule: no conclusion until you have checked one fact that could prove your first idea wrong."
+   },
+   {
+    "type": "quote",
+    "text": "To maintain the state of doubt and to carry on systematic and protracted inquiry",
+    "meaning": "Dewey calls this the essential part of thinking. Doubt is unpleasant, so people rush to end it; trained thinkers can tolerate it while they keep investigating.",
+    "apply": "When an analysis feels unresolved, resist forcing a tidy answer. Write down what you don't know yet and the next step to find out."
+   },
+   {
+    "type": "idea",
+    "text": "A complete act of thought moves through five steps",
+    "meaning": "In Chapter VI Dewey breaks reflection into a felt difficulty, defining it, suggesting a possible solution, reasoning out what the suggestion implies, and testing it by observation or experiment until it is accepted or rejected.",
+    "apply": "Run your next problem through all five steps on paper. Most people jump from difficulty to solution and skip defining and testing."
+   },
+   {
+    "type": "idea",
+    "text": "Observation tests ideas, not just collects facts",
+    "meaning": "Dewey's examples show people looking for a specific reason: to check whether a suggested explanation holds. Purposeful observation is guided by a hypothesis, which is what makes it efficient.",
+    "apply": "Before your next data pull or site visit, write the one question it should answer. Then look for evidence that would confirm or sink it."
+   },
+   {
+    "type": "quote",
+    "text": "the tendency to suppose that there is a fact wherever there is a word",
+    "meaning": "Dewey draws this from Francis Bacon's account of errors. Language lets us plan and calculate, but a confident label can pass for knowledge when nothing real sits behind it.",
+    "apply": "Scan a report you're reviewing for jargon terms like 'synergy' or 'demand'. Ask what measurable thing each one actually refers to."
+   },
+   {
+    "type": "idea",
+    "text": "Curiosity is the raw fuel of thinking",
+    "meaning": "Dewey calls curiosity the most vital factor in supplying the material from which suggestions arise. Teaching and work that kill curiosity starve thought of its starting point.",
+    "apply": "Keep a running list this week of questions that genuinely puzzle you about your field. Spend twenty minutes chasing one."
+   },
+   {
+    "type": "idea",
+    "text": "Thought moves both ways: from facts to ideas and back",
+    "meaning": "Dewey describes reflection as a double movement: building an idea up from observed particulars, then developing and testing it against new particulars. Induction and deduction are two halves of one process.",
+    "apply": "After forming a thesis on an investment or project, derive one prediction it makes and check it against data you didn't use to build it."
+   },
+   {
+    "type": "idea",
+    "text": "The aim of education is a habit of reflective thought",
+    "meaning": "Dewey's larger point is that schools should train the method of thinking, not just deliver information. Facts age; the disciplined habit of inquiry keeps paying off.",
+    "apply": "When you coach a colleague this week, ask them to walk you through their reasoning before you give your answer."
+   }
+  ]
  }
 ]
