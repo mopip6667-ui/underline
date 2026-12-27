@@ -1789,5 +1789,90 @@
     "apply": "Turn one insight from your work into a small experiment with a measurable result, then share it with your team."
    }
   ]
+ },
+ {
+  "id": "irrational-exuberance-2026122621",
+  "title": "Irrational Exuberance",
+  "author": "Robert J. Shiller",
+  "color": "#2e1840",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 862,
+  "source": "hourly",
+  "createdAt": 1798339988949,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Bubbles are feedback loops, not mysteries",
+    "meaning": "Shiller argues rising prices create enthusiasm, which draws in more buyers, which pushes prices higher still. The price rise itself becomes the story that justifies the next rise, until the supply of new believers runs out.",
+    "apply": "Look at one asset you own that has run up a lot. Write down whether your thesis would still hold if the price had stayed flat."
+   },
+   {
+    "type": "idea",
+    "text": "Long-run earnings expose a market's real price",
+    "meaning": "Shiller divides prices by ten-year average inflation-adjusted earnings to smooth out booms and busts. When that ratio was far above its history, as in 1929 and 2000, the following decade's returns tended to be poor.",
+    "apply": "Check the current cyclically adjusted P/E for your main market and note how it compares with its long-run average before adding new money."
+   },
+   {
+    "type": "idea",
+    "text": "Many small forces lined up to inflate the 1990s",
+    "meaning": "The book lists precipitating factors: the internet, capitalism's post-Cold War triumph, cheap online trading, mutual funds, 401(k) plans, falling inflation and rosy analysts. None alone explains a bubble; together they amplify each other.",
+    "apply": "List the tailwinds behind a sector you cover. Ask which ones are temporary and what happens to valuations when they fade."
+   },
+   {
+    "type": "idea",
+    "text": "Retirement plans turned workers into stock-pickers",
+    "meaning": "The shift from pensions to defined-contribution plans like 401(k)s put millions of ordinary savers directly into equities. Shiller argues this steady, price-insensitive demand helped lift stocks and made more people emotionally tied to the market.",
+    "apply": "Review your own retirement allocation this week and make sure it reflects a deliberate plan, not just whatever has performed best lately."
+   },
+   {
+    "type": "idea",
+    "text": "The news media spreads markets' moods",
+    "meaning": "Shiller shows financial news rarely causes big moves directly, but it frames stories, repeats price records and hunts for explanations. That attention keeps speculative ideas in circulation and makes recent moves feel meaningful.",
+    "apply": "For one week, note every market headline you react to. Afterward, check how many actually changed a company's cash flows."
+   },
+   {
+    "type": "idea",
+    "text": "Every boom comes with a new-era story",
+    "meaning": "Before major peaks, commentators explain why old valuation rules no longer apply: new technology, new management, new global order. Shiller finds these new-era arguments recur across 1901, 1929, the 1960s and the 1990s.",
+    "apply": "When you hear 'this time is different' about an asset, write down the specific mechanism. If you can't, treat the claim as a warning."
+   },
+   {
+    "type": "idea",
+    "text": "Investors anchor on round numbers and past prices",
+    "meaning": "Without a firm sense of true value, people lean on quantitative anchors like recent price levels or milestones such as Dow 10,000. Prices then drift relative to those reference points rather than to fundamentals.",
+    "apply": "Before setting a price target, build it from cash flows first, then compare it with recent prices, not the other way round."
+   },
+   {
+    "type": "idea",
+    "text": "Stories move people more than statistics do",
+    "meaning": "Shiller calls these moral anchors: people decide whether to invest based on compelling narratives about the economy, not careful calculations. A good story about the future can outweigh a sober look at valuation.",
+    "apply": "Rewrite your favourite investment idea as plain numbers, without the narrative. See if it still looks as attractive."
+   },
+   {
+    "type": "idea",
+    "text": "Herd behaviour can be rational and still wrong",
+    "meaning": "Following others makes sense when you assume they know something. But when everyone relies on the crowd, little independent information enters prices, and ideas spread like an epidemic through word of mouth.",
+    "apply": "On your next decision, gather one piece of evidence yourself rather than relying on what peers or the consensus believe."
+   },
+   {
+    "type": "idea",
+    "text": "Efficient markets theory overstates how rational prices are",
+    "meaning": "Shiller grants that prices are hard to predict day to day, but argues they swing far more than dividends and earnings justify. Short-term unpredictability is not proof that prices equal fundamental value.",
+    "apply": "Separate two questions in your work: can I time this market, and is it fairly priced? Answer them independently."
+   },
+   {
+    "type": "idea",
+    "text": "Bubbles spread to housing and bonds too",
+    "meaning": "Later editions extend the argument: the second, in 2005, warned of a housing bubble before the 2008 crash, and the third covers bond markets. The same feedback loops can inflate any asset people expect to keep rising.",
+    "apply": "Pull local house price-to-rent and price-to-income ratios for a market you follow and compare them with their history."
+   },
+   {
+    "type": "idea",
+    "text": "Protect against bubbles by spreading risk widely",
+    "meaning": "Shiller urges investors to diversify across assets and countries rather than betting heavily on hot markets. He also calls for policy and financial tools that let ordinary people share risks more broadly.",
+    "apply": "Check whether any single asset class or country exceeds your planned weight, and set a date to rebalance if it does."
+   }
+  ]
  }
 ]
