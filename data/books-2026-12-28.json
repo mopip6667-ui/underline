@@ -1194,5 +1194,90 @@
     "apply": "Audit your own role for mission creep this week. Drop or hand back one task that falls outside what you were hired to do."
    }
   ]
+ },
+ {
+  "id": "blood-and-oil-2026122814",
+  "title": "Blood and Oil",
+  "author": "Bradley Hope & Justin Scheck",
+  "color": "#4a3210",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 903,
+  "source": "hourly",
+  "createdAt": 1798487585315,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A 30-something prince rewired a kingdom built on consensus.",
+    "meaning": "Mohammed bin Salman rose fast after his father became king in 2015, taking the defence ministry and then, in 2017, the crown-prince title from his older cousin. The authors show how Saudi rule shifted from slow family consensus to one man's will.",
+    "apply": "In any company you cover, map who actually decides. If one person holds every lever, write that key-person risk into your thesis."
+   },
+   {
+    "type": "idea",
+    "text": "Vision 2030: an oil state tries to outgrow oil.",
+    "meaning": "Announced in 2016, the plan promised to diversify the economy, open entertainment and tourism, and shrink dependence on crude. The book treats it as both a real economic necessity and a branding exercise aimed at Western investors.",
+    "apply": "When management unveils a grand transformation plan, list which targets are measurable and dated. Track only those."
+   },
+   {
+    "type": "idea",
+    "text": "The Aramco IPO showed what happens when valuation is decreed.",
+    "meaning": "The prince wanted the world's largest oil company valued at $2 trillion. Foreign investors balked, a global listing was shelved, and Aramco floated locally in late 2019 with heavy reliance on domestic buyers.",
+    "apply": "Before you anchor on a seller's headline valuation, build your own from cash flows and see how wide the gap is."
+   },
+   {
+    "type": "idea",
+    "text": "The sovereign fund became the prince's main tool of power.",
+    "meaning": "The Public Investment Fund was turned from a sleepy holding company into a vehicle for giant bets abroad, including a $45 billion commitment to SoftBank's Vision Fund and a stake in Uber. Money bought influence as well as returns.",
+    "apply": "When a deal has a sovereign or strategic investor, ask what that investor wants besides return. It can shape exit terms and governance."
+   },
+   {
+    "type": "idea",
+    "text": "Silicon Valley and Wall Street lined up for Saudi cash.",
+    "meaning": "Bankers, consultants and tech founders courted the kingdom, flattered by the scale of its cheques. The authors show how the hunger for capital softened scrutiny of who was writing them and why.",
+    "apply": "Check where your fund's or deal's capital comes from this week. Know the source well enough to explain it to a sceptical client."
+   },
+   {
+    "type": "idea",
+    "text": "Davos in the Desert sold a reformer to global elites.",
+    "meaning": "The 2017 Future Investment Initiative in Riyadh gathered top CEOs and financiers to hear about mega-projects. The conference was a stage for the prince's modernising image, with the kingdom's wealth as the draw.",
+    "apply": "After your next conference, separate what was announced from what was funded. Follow up only on the funded items."
+   },
+   {
+    "type": "idea",
+    "text": "NEOM: a $500 billion city announced before it was designed.",
+    "meaning": "The prince unveiled a futuristic city on the Red Sea in 2017, promising robots, flying taxis and a new economy. The book uses it to show how vision outran planning, with consultants filling decks faster than builders filled sites.",
+    "apply": "For any big project you analyse, ask for the spend-to-date and the next 12 months of milestones, not the end-state renderings."
+   },
+   {
+    "type": "idea",
+    "text": "The Ritz-Carlton purge mixed anti-corruption with seizure of power.",
+    "meaning": "In November 2017 hundreds of princes, ministers and tycoons were held at Riyadh's Ritz-Carlton and pressed to sign over assets. Officials called it an anti-corruption drive; the authors show it also removed rivals and centralised wealth.",
+    "apply": "Where rule of law is weak, price in confiscation risk. Ask how your exposure would fare if a key partner fell from favour overnight."
+   },
+   {
+    "type": "idea",
+    "text": "Bold moves abroad followed the same pattern as at home.",
+    "meaning": "As defence minister the prince led the 2015 intervention in Yemen, and in 2017 Saudi Arabia joined a blockade of Qatar. Quick, aggressive decisions with few internal checks produced long, costly entanglements.",
+    "apply": "Review one decision your team made quickly this quarter. Write down what a dissenting view would have said, and whether it still holds."
+   },
+   {
+    "type": "idea",
+    "text": "Khashoggi's murder exposed the cost of unchecked power.",
+    "meaning": "In October 2018 the journalist Jamal Khashoggi was killed inside the Saudi consulate in Istanbul. Many executives pulled out of that year's investment conference, and the prince's reformer image cracked worldwide.",
+    "apply": "Add reputational risk to your due diligence checklist: what event could make your partners or clients unwilling to be seen with this name?"
+   },
+   {
+    "type": "idea",
+    "text": "Capital has a short memory.",
+    "meaning": "The boycotts after Khashoggi's death faded, and bankers and funds soon returned to Riyadh because the money was too large to ignore. The authors suggest that, for markets, ethical lines often bend to the size of the cheque.",
+    "apply": "Decide your own red lines on clients or deals now, in writing, before a big cheque tests them."
+   },
+   {
+    "type": "idea",
+    "text": "Speed without checks is both the strength and the risk.",
+    "meaning": "The book's overall portrait is of a leader who moved faster than his predecessors ever could, but with no one able to say no. That concentration made bold reform possible and blunders more likely.",
+    "apply": "When you assess any leader, weigh decision speed against who can overrule them. Note both in your next investment memo."
+   }
+  ]
  }
 ]
