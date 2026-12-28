@@ -1024,5 +1024,90 @@
     "apply": "Pick one critical dependency in your work, tool or vendor, and draft a one-page fallback plan this week."
    }
   ]
+ },
+ {
+  "id": "risk-intelligence-2026122812",
+  "title": "Risk Intelligence",
+  "author": "Dylan Evans",
+  "color": "#2a1f4a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 901,
+  "source": "hourly",
+  "createdAt": 1798480486678,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Risk intelligence is the skill of estimating odds well",
+    "meaning": "Evans defines risk intelligence as the ability to estimate probabilities accurately, especially when information is patchy. It is a distinct skill: being clever or well-informed doesn't guarantee it.",
+    "apply": "This week, attach a percentage to one forecast you'd normally state as a hunch, like a deal closing or a project landing on time."
+   },
+   {
+    "type": "idea",
+    "text": "The core question: how much do you really know?",
+    "meaning": "Risk intelligence is less about knowing facts than about judging the limits of your own knowledge. The useful question is not 'am I right?' but 'how confident should I be?'",
+    "apply": "Before your next big call, write down what you know, what you're guessing, and how sure you are of each."
+   },
+   {
+    "type": "idea",
+    "text": "Calibration: your 70% should come true about 70% of the time",
+    "meaning": "A well-calibrated person's confidence matches reality across many judgements. If the things you call 'nine in ten' only happen half the time, your confidence is miscalibrated, however smart you are.",
+    "apply": "Start a simple log of predictions with a confidence level. After a month, check whether your 80% calls hit about 80%."
+   },
+   {
+    "type": "idea",
+    "text": "Weather forecasters are calibrated because feedback is fast and clear",
+    "meaning": "Studies of US weather forecasters found their rain probabilities closely matched how often it rained. They make many forecasts and learn tomorrow whether they were right, which tunes their judgement.",
+    "apply": "Find one recurring estimate in your work, such as quarterly numbers, and compare it with the actual result every time."
+   },
+   {
+    "type": "idea",
+    "text": "Many experts are poorly calibrated, often overconfident",
+    "meaning": "Where feedback is slow, vague or missing, experts rarely learn how accurate their confidence is. Evans argues that expertise and status can make overconfidence worse, not better.",
+    "apply": "Ask an expert you rely on how often their confident calls turn out right. If they don't know, discount their certainty."
+   },
+   {
+    "type": "idea",
+    "text": "Skill with odds doesn't track IQ",
+    "meaning": "Evans cites research on racetrack handicappers whose sophisticated odds-making had little to do with their IQ scores. Estimating risk is a practised skill, built through repetition and feedback.",
+    "apply": "Don't assume your sharpest colleague is your best forecaster. Judge people's predictions by their track record."
+   },
+   {
+    "type": "idea",
+    "text": "Underconfidence is an error too",
+    "meaning": "Overconfidence gets the attention, but hedging everything and refusing to commit also wastes knowledge you actually have. Good calibration means being as sure as the evidence allows, no more and no less.",
+    "apply": "Look for one decision you've delayed out of excess caution where the evidence is already strong, and make it."
+   },
+   {
+    "type": "idea",
+    "text": "Not knowing is fine; not knowing you don't know is costly",
+    "meaning": "Ignorance is unavoidable, and admitting it is a strength. The danger lies in hidden ignorance: blind spots you're unaware of, which leave you confident where you should be careful.",
+    "apply": "In your next review, ask 'what would we need to know that we don't?' and list the answers before deciding."
+   },
+   {
+    "type": "idea",
+    "text": "Vivid, dreadful risks feel bigger than they are",
+    "meaning": "Fear and vivid stories distort our sense of probability. Rare but dramatic dangers get overweighted, while common, dull risks get ignored, so effort goes to the wrong places.",
+    "apply": "For one risk that worries you, look up the base rate. Compare it with a dull risk you've been ignoring."
+   },
+   {
+    "type": "idea",
+    "text": "Weigh the odds and the stakes together",
+    "meaning": "A good decision considers both how likely an outcome is and how much it matters. A low-probability event with a huge downside can deserve more attention than a likely but trivial one.",
+    "apply": "For an investment or project, sketch the main outcomes with rough probabilities and payoffs before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Judge decisions by their reasoning, not just their results",
+    "meaning": "In an uncertain world, good decisions sometimes turn out badly and bad ones get lucky. Thinking in odds means learning from the quality of a judgement, not only from how one case happened to end.",
+    "apply": "In your next post-mortem, separate what was bad luck from what was a bad estimate, and learn from the second."
+   },
+   {
+    "type": "idea",
+    "text": "Risk intelligence can be measured and trained",
+    "meaning": "Evans argues calibration improves with practice: making many explicit estimates and getting honest feedback. Keeping score turns vague hunches into a skill you can actually sharpen.",
+    "apply": "Make five dated predictions about your industry this week, each with a probability, and set a reminder to score them."
+   }
+  ]
  }
 ]
