@@ -338,5 +338,90 @@
     "apply": "Pick one of these four contrasts that your team most lacks, and name one step to move toward it this month."
    }
   ]
+ },
+ {
+  "id": "the-descent-of-man-2026122804",
+  "title": "The Descent of Man",
+  "author": "Charles Darwin",
+  "color": "#1e3a24",
+  "library": "science",
+  "shelf": "life",
+  "order": 893,
+  "source": "hourly",
+  "createdAt": 1798451931514,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Humans are part of nature's tree, not separate from it",
+    "meaning": "Darwin's 1871 book applies his theory of evolution directly to people, a step he had largely avoided in the Origin of Species. He argues that humans descend, with modification, from earlier forms, by the same processes that shaped every other species.",
+    "apply": "Pick one belief your team treats as an exception to the normal rules. Ask what changes if it is not special."
+   },
+   {
+    "type": "quote",
+    "text": "Ignorance more frequently begets confidence than does knowledge.",
+    "meaning": "From the introduction. Darwin was answering critics who declared that human origins could never be explained by science. He notes that those who know little are the quickest to say a problem is unsolvable.",
+    "apply": "This week, when someone says a question can't be answered, ask what evidence they have actually looked at."
+   },
+   {
+    "type": "idea",
+    "text": "Our bodies carry clues to our ancestry",
+    "meaning": "Darwin lists evidence from anatomy and embryology: the human body shares its basic plan with other mammals, human embryos resemble those of other vertebrates early on, and we carry rudimentary organs such as the tailbone that make sense only as inheritance.",
+    "apply": "When auditing a process, look for leftover steps that serve no purpose today. They often reveal how the system evolved."
+   },
+   {
+    "type": "idea",
+    "text": "Variation and inheritance work in people as in animals",
+    "meaning": "Humans vary in body and mind, and many of those differences are passed on. Because more are born than can thrive, Darwin argues, the same pressures that act on animals have acted on human populations over immense spans of time.",
+    "apply": "Map the real variation in your team's work habits before standardising. The outliers may hold the improvement."
+   },
+   {
+    "type": "idea",
+    "text": "Mental powers differ from animals' in degree, not kind",
+    "meaning": "Darwin collects observations suggesting animals show curiosity, memory, attention, imitation and even rudiments of reasoning. He concludes that the gap between human and animal minds, though vast, is one of degree rather than a different kind of thing.",
+    "apply": "Instead of sorting colleagues into 'gets it' and 'doesn't', ask what small step would close the gap in each case."
+   },
+   {
+    "type": "idea",
+    "text": "Conscience is the most important human difference",
+    "meaning": "Darwin agrees with writers who hold that the moral sense is the greatest difference between people and other animals. But he tries to explain how it could arise naturally rather than treating it as beyond explanation.",
+    "apply": "Write down the one rule you would keep at work even if no one would ever find out. Use it to settle a pending decision."
+   },
+   {
+    "type": "idea",
+    "text": "Morality grows from social instincts plus memory and reason",
+    "meaning": "He suggests any animal with strong social instincts would develop a conscience once its intellect let it recall past actions and compare them with lasting instincts. Regret is the clash between a brief impulse and a durable social feeling.",
+    "apply": "After your next frustrating meeting, wait a day before replying. Let the lasting goal, not the passing impulse, write the email."
+   },
+   {
+    "type": "idea",
+    "text": "Groups of cooperators can outcompete groups of loners",
+    "meaning": "Darwin argues that tribes whose members were loyal, sympathetic and willing to aid one another would tend to prevail over less cohesive tribes. This is an early form of the idea, still debated, that selection can act on groups.",
+    "apply": "Look at your team's incentives. Do they reward helping a colleague, or only individual output? Fix one that punishes cooperation."
+   },
+   {
+    "type": "idea",
+    "text": "Sympathy widens over time, circle by circle",
+    "meaning": "Darwin traces how concern starts with family and tribe and, as civilisation advances, can extend to whole nations, all races and finally to other animals. He treats this widening as one of the noblest developments of human morality.",
+    "apply": "Name one group your decisions affect that rarely gets a voice, such as a supplier or end user, and ask them for input this week."
+   },
+   {
+    "type": "idea",
+    "text": "Sexual selection shapes traits survival alone can't explain",
+    "meaning": "More than half the book covers sexual selection: competition for mates and choice by mates. Darwin uses it to explain features like the peacock's tail, antlers and birdsong, which seem costly for survival but win in the contest to reproduce.",
+    "apply": "When a product feature seems wasteful, ask whether it is winning customers' choice rather than serving function. Measure both."
+   },
+   {
+    "type": "idea",
+    "text": "Darwin explained human group differences through mate choice",
+    "meaning": "Darwin proposed sexual selection as a main cause of differences in appearance between human populations. Some of his views on race and sex reflect Victorian prejudices that modern science rejects, so the book is best read critically.",
+    "apply": "When you rely on a respected source, separate its strong evidence from the assumptions of its era. Note one of each."
+   },
+   {
+    "type": "quote",
+    "text": "Man still bears in his bodily frame the indelible stamp of his lowly origin.",
+    "meaning": "The book's closing line. Darwin admires human intellect and sympathy, yet insists that honesty requires admitting where we came from. He saw no shame in it, only the truth as far as reason could reach.",
+    "apply": "Write a short, honest origin story for a project you lead, including the messy parts. Share it with a new team member."
+   }
+  ]
  }
 ]
