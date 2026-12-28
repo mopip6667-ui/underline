@@ -1959,5 +1959,90 @@
   "shelf": "foundations",
   "source": "hourly",
   "title": "Quality Investing"
+ },
+ {
+  "id": "medici-money-2026122723",
+  "title": "Medici Money",
+  "author": "Tim Parks",
+  "color": "#1c1c40",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 888,
+  "source": "hourly",
+  "createdAt": 1798433607013,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Banking was born under a moral cloud.",
+    "meaning": "In 15th-century Florence the Church condemned usury, so lending at interest was a sin. Parks shows the Medici built Europe's leading bank while constantly working around a rule that said their core business was wrong.",
+    "apply": "Name one practice in your industry that is legal but uneasy. Decide this week how you would defend it in plain words to a sceptic."
+   },
+   {
+    "type": "idea",
+    "text": "The bill of exchange hid interest inside currency.",
+    "meaning": "Instead of an open loan, a banker paid florins in Florence and was repaid in another currency in Bruges or London months later. The profit sat inside the exchange rates, so theologians could call it a trade, not a loan.",
+    "apply": "When you review a deal, rewrite its cash flows as a simple loan. Note the true rate it implies before you judge the structure."
+   },
+   {
+    "type": "idea",
+    "text": "Clever structures can drift into pure fiction.",
+    "meaning": "Some deals, the so-called dry exchange, sent no money abroad at all; the bills existed only to dress up a loan. Parks uses them to show how financial form can float free of any real transaction.",
+    "apply": "Pick one product or vehicle you hold or cover. Ask what real economic activity sits underneath it, and flag it if the answer is vague."
+   },
+   {
+    "type": "idea",
+    "text": "The Pope was the Medici's most profitable client.",
+    "meaning": "Acting as banker to the papal court in Rome brought deposits, transfers of Church revenue and political cover. Much of the bank's profit came from this one relationship, which made the firm rich and exposed.",
+    "apply": "List your top three clients or revenue sources by share. If one is far above the rest, write down what you would do if it left."
+   },
+   {
+    "type": "idea",
+    "text": "Branches as separate partnerships contained the damage.",
+    "meaning": "Each branch was its own partnership, with the Medici as senior partners and a local manager holding a stake. Historians compare it to a holding company: managers had skin in the game and one branch's losses stayed walled off.",
+    "apply": "Check how your team's incentives are set up. Find one place where the person taking the risk doesn't share in the downside, and raise it."
+   },
+   {
+    "type": "idea",
+    "text": "Cosimo ruled Florence without holding the top job.",
+    "meaning": "Cosimo de' Medici steered the republic through allies, loans and favours while mostly avoiding formal office. Money bought influence quietly, and staying out of the spotlight made the power harder to attack.",
+    "apply": "Map who actually makes decisions on a project you care about, not who holds the titles. Spend time this week with the real decision-maker."
+   },
+   {
+    "type": "idea",
+    "text": "Art and churches were partly conscience money.",
+    "meaning": "Cosimo paid for buildings such as the convent of San Marco, partly to atone for the sin of usury. Parks argues patronage served many ends at once: piety, prestige, and turning cash into lasting public goodwill.",
+    "apply": "Look at a company's philanthropy or ESG spending you follow. Ask what it buys besides goodwill, such as licence to operate or political access."
+   },
+   {
+    "type": "idea",
+    "text": "Tax records made the banker's wealth visible.",
+    "meaning": "Florence's 1427 catasto required households to declare their assets and debts. The Medici had to manage how much of their fortune the state could see and tax, an early clash between private finance and public power.",
+    "apply": "Before your next tax or disclosure deadline, list what your filing reveals about you. Make sure the story it tells is accurate and intended."
+   },
+   {
+    "type": "idea",
+    "text": "A bank is only as strong as its far-off managers.",
+    "meaning": "The bank relied on branch managers in Bruges, London, Venice and Rome who were weeks away by courier. Good letters, ledgers and trust held it together; when a distant manager chased business recklessly, Florence learned too late.",
+    "apply": "Set up one regular, simple report from a team or holding you can't watch daily. Decide which single number would warn you early."
+   },
+   {
+    "type": "idea",
+    "text": "Lending to princes is the fastest way to lose capital.",
+    "meaning": "The Bruges branch under Tommaso Portinari lent heavily to the Duke of Burgundy, and London lent to Edward IV during the Wars of the Roses. Rulers who don't need to repay often don't, and those losses drained the bank.",
+    "apply": "Review any exposure you have to borrowers who can change the rules, from governments to dominant customers. Price in that power."
+   },
+   {
+    "type": "idea",
+    "text": "Rival bankers turned business conflict into bloodshed.",
+    "meaning": "In the 1478 Pazzi conspiracy, a rival banking family, with the support of Pope Sixtus IV, murdered Lorenzo's brother Giuliano in the cathedral. Banking, politics and the papacy were so tangled that a lost account could become a war.",
+    "apply": "Write down the competitors who would gain most if your firm stumbled. Consider whether any of your dependencies give them leverage."
+   },
+   {
+    "type": "idea",
+    "text": "Neglect, not one crisis, ended the Medici Bank.",
+    "meaning": "Lorenzo the Magnificent cared more for politics and poetry than ledgers, and relied on managers who failed to rein in bad loans. By the time the Medici were expelled from Florence in 1494, the bank was already collapsing.",
+    "apply": "Block one hour this week to read the raw numbers of something you own or run. Don't rely only on someone else's summary."
+   }
+  ]
  }
 ]
