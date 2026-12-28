@@ -83,5 +83,90 @@
     "apply": "Spend 30 minutes this week learning from a field far outside yours. Note one idea you could borrow for your own work."
    }
   ]
+ },
+ {
+  "title": "The Procrastination Equation",
+  "author": "Piers Steel",
+  "color": "#2a1f3d",
+  "library": "work",
+  "shelf": "focus",
+  "order": 890,
+  "source": "hourly",
+  "createdAt": 1798441119105,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Procrastination is irrational delay, and it is near-universal",
+    "meaning": "Steel, a psychologist who studies motivation, defines procrastination as voluntarily delaying something despite expecting to be worse off. He cites research suggesting nearly everyone does it sometimes and around one in five adults do it chronically.",
+    "apply": "Name one task you've delayed for over a week and write down what the delay is costing you."
+   },
+   {
+    "type": "idea",
+    "text": "Motivation follows an equation you can actually work",
+    "meaning": "Steel's 'temporal motivation theory' says motivation rises with Expectancy and Value and falls with Impulsiveness and Delay. Each of the four terms is a lever, so beating procrastination means finding which one is broken.",
+    "apply": "For your stalled task, score each of the four factors 1–5 and attack the weakest one first."
+   },
+   {
+    "type": "idea",
+    "text": "Low confidence quietly kills effort before it starts",
+    "meaning": "Expectancy is your belief that you can succeed. When people doubt they can pull it off, they delay. Steel recommends building small, real wins so that belief rests on evidence.",
+    "apply": "Break a daunting project into a first step you're sure to finish today, and finish it."
+   },
+   {
+    "type": "idea",
+    "text": "Boring tasks get postponed; make them matter or make them fun",
+    "meaning": "Value is how rewarding a task feels. Dull work loses to anything more pleasant. Steel suggests linking the task to goals you care about, adding challenge, or pairing it with something enjoyable.",
+    "apply": "Turn a dull report into a game: set a timer and try to beat yesterday's pace."
+   },
+   {
+    "type": "idea",
+    "text": "Impulsiveness is the strongest predictor of chronic delay",
+    "meaning": "Steel's research reviews find impulsiveness, being easily distracted and acting on whims, links to procrastination more strongly than other traits. Procrastinators aren't lazy so much as easily pulled toward what's in front of them.",
+    "apply": "Notice the three things that hijack you most often this week and write them down."
+   },
+   {
+    "type": "idea",
+    "text": "Distant rewards feel weak, so bring deadlines closer",
+    "meaning": "Delay is the time until a payoff. We discount the far future steeply, so a deadline months away barely registers. Breaking goals into near-term milestones keeps the reward in view.",
+    "apply": "Convert one quarterly goal into weekly checkpoints with a specific Friday deliverable."
+   },
+   {
+    "type": "idea",
+    "text": "Set goals that are specific, challenging and near",
+    "meaning": "Steel draws on goal-setting research: vague intentions like 'do better' invite delay, while concrete, measurable targets with close deadlines focus effort. A goal you can see progress on keeps pulling you forward.",
+    "apply": "Rewrite one vague aim as a number and a date, such as 'draft five pages by Wednesday'."
+   },
+   {
+    "type": "idea",
+    "text": "Precommit: tie your future self to the mast",
+    "meaning": "Like Ulysses binding himself to resist the Sirens, Steel advises locking in choices before temptation arrives. Commitment devices, from public promises to removing options, make the easy path the right one.",
+    "apply": "Schedule tomorrow's hardest task as a calendar meeting with yourself, and tell a colleague."
+   },
+   {
+    "type": "idea",
+    "text": "Distance yourself from temptation; willpower is limited",
+    "meaning": "Steel argues it's easier to avoid cues than to resist them. Keeping your phone, email and games out of sight cuts impulsive switching, so less effort goes into self-control.",
+    "apply": "Work the next two hours with your phone in another room and email closed."
+   },
+   {
+    "type": "idea",
+    "text": "Make work a habit, not a fresh decision every day",
+    "meaning": "Routines remove the daily choice of whether to start. When a task happens at the same time and place, the environment cues it and procrastination has less room to creep in.",
+    "apply": "Pick a fixed daily slot for your most important work and protect it for five days."
+   },
+   {
+    "type": "idea",
+    "text": "The cost of delay compounds over a career",
+    "meaning": "Steel links procrastination to lower pay, weaker savings and poorer health, partly because late retirement saving and skipped checkups add up. Small, repeated delays grow into large losses.",
+    "apply": "Automate one money or health action you keep postponing, such as a pension increase."
+   },
+   {
+    "type": "idea",
+    "text": "Don't aim to never procrastinate; aim to delay less",
+    "meaning": "Steel stresses that the goal isn't perfection. Slip-ups are normal, and harsh self-blame can feed more avoidance. Recovering quickly and adjusting the levers is what changes results.",
+    "apply": "When you catch yourself delaying, forgive it in one line and start a five-minute version now."
+   }
+  ],
+  "id": "the-procrastination-equation-2026122801"
  }
 ]
