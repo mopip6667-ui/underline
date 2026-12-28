@@ -11,12 +11,12 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "Gautam Baid",
-       "t": "The Joys of Compounding"
+       "t": "A Random Walk Down Wall Street",
+       "a": "Burton Malkiel"
       },
       {
-       "a": "Lawrence Cunningham, Torkell Eide & Patrick Hargreaves",
-       "t": "Quality Investing"
+       "t": "Same as Ever",
+       "a": "Morgan Housel"
       }
      ]
     },
@@ -27,6 +27,10 @@
       {
        "a": "Adam Fisher",
        "t": "Valley of Genius"
+      },
+      {
+       "t": "Apple in China",
+       "a": "Patrick McGee"
       }
      ]
     },
@@ -43,8 +47,8 @@
        "t": "American Made"
       },
       {
-       "t": "The Impossible Factory",
-       "a": "Josh Dean"
+       "a": "Josh Dean",
+       "t": "The Impossible Factory"
       }
      ]
     },
@@ -79,8 +83,8 @@
        "t": "Blood and Oil"
       },
       {
-       "t": "The Vanishing Earth",
-       "a": "James Crawford"
+       "a": "James Crawford",
+       "t": "The Vanishing Earth"
       }
      ]
     },
@@ -125,12 +129,12 @@
        "t": "Soap Opera"
       },
       {
-       "a": "Charles Fishman",
-       "t": "The Wal-Mart Effect"
+       "a": "Danny Meyer",
+       "t": "What Could Possibly Go Right?"
       },
       {
-       "t": "What Could Possibly Go Right?",
-       "a": "Danny Meyer"
+       "t": "The Big Fat Surprise",
+       "a": "Nina Teicholz"
       }
      ]
     },
@@ -139,12 +143,12 @@
      "name": "Healthcare",
      "suggest": [
       {
-       "a": "Charles Piller",
-       "t": "Doctored"
+       "a": "Robert Kolker",
+       "t": "The Vanishing Family"
       },
       {
-       "t": "The Vanishing Family",
-       "a": "Robert Kolker"
+       "t": "A Giant Leap",
+       "a": "Robert Wachter"
       }
      ]
     },
@@ -183,12 +187,12 @@
        "t": "Subtle Is the Lord"
       },
       {
-       "t": "I Told You So!",
-       "a": "Matt Kaplan"
+       "a": "Matt Kaplan",
+       "t": "I Told You So!"
       },
       {
-       "t": "The Echoing Universe",
-       "a": "Emma Chapman"
+       "a": "Emma Chapman",
+       "t": "The Echoing Universe"
       }
      ]
     },
@@ -215,12 +219,12 @@
        "t": "The Dark Frontier"
       },
       {
-       "t": "Beyond Inheritance",
-       "a": "Roxanne Khamsi"
+       "a": "Roxanne Khamsi",
+       "t": "Beyond Inheritance"
       },
       {
-       "t": "Signals",
-       "a": "Saira Hameed"
+       "a": "Saira Hameed",
+       "t": "Signals"
       }
      ]
     }
@@ -245,8 +249,8 @@
        "t": "The Fall of Rome"
       },
       {
-       "t": "Talking Classics",
-       "a": "Mary Beard"
+       "a": "Mary Beard",
+       "t": "Talking Classics"
       }
      ]
     },
@@ -263,8 +267,8 @@
        "t": "The Life and Legend of the Sultan Saladin"
       },
       {
-       "t": "The Prophet's Heir",
-       "a": "Hassan Abbas"
+       "a": "Hassan Abbas",
+       "t": "The Prophet's Heir"
       }
      ]
     },
@@ -281,12 +285,12 @@
        "t": "Napoleon the Great"
       },
       {
-       "t": "Napoleon and His Marshals",
-       "a": "Andrew Roberts"
+       "a": "Andrew Roberts",
+       "t": "Napoleon and His Marshals"
       },
       {
-       "t": "Alexander: God, King, Man",
-       "a": "Edmund Richardson"
+       "a": "Edmund Richardson",
+       "t": "Alexander: God, King, Man"
       }
      ]
     },
@@ -325,14 +329,14 @@
        "t": "The Trial of Socrates"
       },
       {
-       "t": "Oeconomicus",
        "a": "Xenophon",
-       "free": true
+       "free": true,
+       "t": "Oeconomicus"
       },
       {
-       "t": "Cyropaedia",
        "a": "Xenophon",
-       "free": true
+       "free": true,
+       "t": "Cyropaedia"
       }
      ]
     },
@@ -355,13 +359,18 @@
      "name": "Classics & Strategy",
      "suggest": [
       {
-       "t": "The Spirit of Laws",
        "a": "Montesquieu",
+       "free": true,
+       "t": "The Spirit of Laws"
+      },
+      {
+       "t": "Democracy in America",
+       "a": "Alexis de Tocqueville",
        "free": true
       },
       {
-       "t": "Second Treatise of Government",
-       "a": "John Locke",
+       "t": "Reflections on the Revolution in France",
+       "a": "Edmund Burke",
        "free": true
       }
      ]
@@ -407,8 +416,8 @@
        "t": "Unfair Advantage"
       },
       {
-       "t": "The Laws of Thought",
-       "a": "Tom Griffiths"
+       "a": "Tom Griffiths",
+       "t": "The Laws of Thought"
       }
      ]
     }
@@ -443,8 +452,8 @@
        "t": "Superteams"
       },
       {
-       "t": "Profits, Prophets, Coaches, and Kings",
-       "a": "Jared Diamond"
+       "a": "Jared Diamond",
+       "t": "Profits, Prophets, Coaches, and Kings"
       }
      ]
     }
@@ -469,8 +478,8 @@
        "t": "Intentional"
       },
       {
-       "t": "The Art of Pacing",
-       "a": "Elizabeth Svoboda"
+       "a": "Elizabeth Svoboda",
+       "t": "The Art of Pacing"
       }
      ]
     },
@@ -483,8 +492,8 @@
        "t": "Big Time"
       },
       {
-       "t": "Open to Work",
-       "a": "Ryan Roslansky & Aneesh Raman"
+       "a": "Ryan Roslansky & Aneesh Raman",
+       "t": "Open to Work"
       }
      ]
     }
