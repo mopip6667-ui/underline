@@ -854,5 +854,90 @@
     "apply": "Add one 'what if this ends?' scenario to your next plan or model, and note the early signs you would watch."
    }
   ]
+ },
+ {
+  "id": "great-by-choice-2026122810",
+  "title": "Great by Choice",
+  "author": "Jim Collins & Morten T. Hansen",
+  "color": "#4a1a1a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 899,
+  "source": "hourly",
+  "createdAt": 1798473212018,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Luck doesn't explain why some companies thrive in chaos.",
+    "meaning": "Collins and Morten Hansen studied companies that beat their industry index by at least 10 times over 15+ years in volatile markets, each paired with a peer facing similar conditions. Both groups met similar luck; the difference was behaviour.",
+    "apply": "Pick a rival that faced the same market as your company or a stock you cover. List three choices that made the gap, not the circumstances."
+   },
+   {
+    "type": "idea",
+    "text": "10Xers aren't bigger risk-takers or bolder visionaries.",
+    "meaning": "The leaders of the winning companies were not more creative, more visionary or more willing to bet big than their peers. They were more disciplined, more empirical and more paranoid, and the book calls that trio the core of 10X behaviour.",
+    "apply": "Before your next big call, write down which trait you're leaning on: courage or evidence. If it's courage alone, gather one more data point."
+   },
+   {
+    "type": "idea",
+    "text": "Fanatic discipline: hold your course whatever the conditions.",
+    "meaning": "10Xers act consistently with their values, goals and methods, and refuse to be pushed off course by hype, panic or social pressure. Discipline here means consistency of action, not obedience to rules.",
+    "apply": "Write the one standard you won't break this quarter, such as your valuation discipline or deal criteria, and keep it where you'll see it daily."
+   },
+   {
+    "type": "idea",
+    "text": "The 20 Mile March: steady targets in good years and bad.",
+    "meaning": "Like walking 20 miles a day across a continent no matter the weather, 10X firms set demanding minimums they hit every year and caps they refuse to exceed in boom times. Stryker and Southwest Airlines are among the book's examples.",
+    "apply": "Set a weekly minimum for your most important output, such as two company models or one memo, and a ceiling so you don't burn out in busy weeks."
+   },
+   {
+    "type": "idea",
+    "text": "Amundsen prepared for the race; Scott hoped for good weather.",
+    "meaning": "The book opens with the 1911 race to the South Pole. Amundsen trained, packed big supply buffers and marched steadily; Scott's party died on the way back. Both faced the same conditions, so preparation decided the outcome.",
+    "apply": "For one project this week, ask what you'd need if conditions turned bad, then build that buffer now rather than later."
+   },
+   {
+    "type": "idea",
+    "text": "Empirical creativity: let evidence, not opinion, guide bold moves.",
+    "meaning": "10Xers innovate, but they test ideas against what actually happens before betting heavily. They look at data and direct experience rather than following conventional wisdom or what peers are doing.",
+    "apply": "Before backing a thesis, find one hard data point that could prove it wrong and check it first."
+   },
+   {
+    "type": "idea",
+    "text": "Fire bullets, then cannonballs.",
+    "meaning": "Small, cheap, low-risk tests (bullets) show what works; only then do you concentrate resources on a big bet (a cannonball). The danger is firing uncalibrated cannonballs, big bets with no evidence behind them.",
+    "apply": "Turn your next large idea into a small test you can run in a week, such as one pilot client or a single sample deal."
+   },
+   {
+    "type": "idea",
+    "text": "Innovation alone rarely wins; 10Xers innovate just enough.",
+    "meaning": "Surprisingly, the 10X companies were often not more innovative than their peers. They crossed a threshold of innovation needed in their industry, then combined it with discipline to scale what worked.",
+    "apply": "Ask whether your edge needs more novelty or better execution of what already works, and spend this week on the weaker one."
+   },
+   {
+    "type": "idea",
+    "text": "Productive paranoia: prepare for the storm before it comes.",
+    "meaning": "10Xers assume conditions will turn against them without warning. They keep large cash reserves and shock absorbers, which the book compares to oxygen canisters on Everest, and channel fear into preparation rather than panic.",
+    "apply": "Check your own or a portfolio company's liquidity: how many months could it last if revenue fell sharply? Note the answer."
+   },
+   {
+    "type": "idea",
+    "text": "Watch the death line: avoid risks that could sink you.",
+    "meaning": "The book separates death-line risk, which could kill or severely damage the enterprise, from ordinary risk. 10Xers take fewer risks of this kind and manage time-based risk, sensing when danger is closing in.",
+    "apply": "For a current investment or plan, name the single scenario that would wipe it out, and decide what would make you act."
+   },
+   {
+    "type": "idea",
+    "text": "SMaC: a specific, methodical and consistent recipe.",
+    "meaning": "10X companies codify a short set of durable operating practices and rarely change them. When they do amend the recipe, they change it carefully, keeping most of it intact.",
+    "apply": "Write your own 5–8 line recipe for how you do your best work, such as how you screen deals, and test this week against it."
+   },
+   {
+    "type": "idea",
+    "text": "Return on luck: what you do with luck matters most.",
+    "meaning": "Both groups got good and bad luck in similar amounts. The 10Xers earned a higher return on luck: they seized good breaks and survived bad ones that others mishandled.",
+    "apply": "Recall one recent stroke of luck at work. Write down how you could still press it further this week."
+   }
+  ]
  }
 ]
