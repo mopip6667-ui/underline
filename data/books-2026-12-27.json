@@ -1789,5 +1789,90 @@
     "apply": "When a project ends, write down the skills and processes it built. Carry those into the next bet rather than the product itself."
    }
   ]
+ },
+ {
+  "id": "second-treatise-of-government-2026122721",
+  "title": "Second Treatise of Government",
+  "author": "John Locke",
+  "color": "#2a2a14",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 886,
+  "source": "hourly",
+  "createdAt": 1798426408925,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Before government, people are free, equal and bound by reason",
+    "meaning": "Locke starts with a 'state of nature' where no one rules anyone by birth. It is not lawless: a natural law of reason forbids harming others. Government has to justify itself against this baseline of equal freedom.",
+    "apply": "Before adding a rule or approval step to your team's process, write one line on what harm it prevents. If you can't, drop it."
+   },
+   {
+    "type": "quote",
+    "text": "No one ought to harm another in his life, health, liberty, or possessions.",
+    "meaning": "This is the core of Locke's law of nature, and the root of the later 'life, liberty and property' formula. Rights come first; governments exist to secure them, not to grant them.",
+    "apply": "When a decision affects colleagues or clients, check it against these four: does it damage anyone's wellbeing, freedom or assets?"
+   },
+   {
+    "type": "idea",
+    "text": "Without a neutral judge, every dispute risks becoming war",
+    "meaning": "In the state of nature each person judges and punishes their own case, and people are biased in their own favour. Locke says escaping this, by setting up a common judge, is the main reason people form civil society.",
+    "apply": "For a recurring conflict between two teams, agree on a neutral arbiter and a written rule now, before the next blow-up."
+   },
+   {
+    "type": "quote",
+    "text": "The labour of his body, and the work of his hands, we may say, are properly his.",
+    "meaning": "Everyone owns their own person, so whatever they mix their labour with becomes theirs. This labour theory of property became central to liberal and later economic thought, including debates over who deserves the value work creates.",
+    "apply": "Track where your own hours actually add value this week. List the three outputs that would not exist without your work."
+   },
+   {
+    "type": "idea",
+    "text": "Take only what you can use before it spoils",
+    "meaning": "Locke limits natural appropriation: you may take from the commons only what you can use, and only if 'enough, and as good' is left for others. Hoarding what rots is theft from everyone else.",
+    "apply": "Audit inventory, licences or budget lines you hold but don't use. Release one this week to someone who will."
+   },
+   {
+    "type": "idea",
+    "text": "Labour, not land, creates most of the value",
+    "meaning": "Locke argues that improved, cultivated land yields many times what wild land does, so work accounts for most of a thing's worth. Raw resources matter less than what people do with them.",
+    "apply": "On your next property or company analysis, separate the value of the raw asset from the value added by management and improvement."
+   },
+   {
+    "type": "quote",
+    "text": "Thus in the beginning all the world was America, and more so than that is now.",
+    "meaning": "Locke pictures early humanity as he imagined pre-colonial America: plenty of land, no money. The line also reveals the colonial assumptions in his argument, which treated Native land as unimproved and open to claim.",
+    "apply": "When a model treats something as 'free' or unclaimed, ask whose interests that assumption ignores."
+   },
+   {
+    "type": "idea",
+    "text": "Money let people store wealth beyond what they could use",
+    "meaning": "Gold and silver don't spoil, so by tacitly agreeing to value them people could accumulate without waste. Locke says this consent to money is what made large inequalities of property possible and acceptable.",
+    "apply": "Look at one asset you hold and ask what it stores: real productive value, or only a shared agreement to price it?"
+   },
+   {
+    "type": "idea",
+    "text": "Legitimate power rests on consent, decided by the majority",
+    "meaning": "No one can be put under another's political power without their own consent. Once people agree to form a community, it must act as one body, so the majority decides. Consent can be tacit, as when you live under and use a country's laws.",
+    "apply": "For your next group decision, agree upfront how it will be decided, then commit to the result even if you're outvoted."
+   },
+   {
+    "type": "quote",
+    "text": "Where there is no law, there is no freedom.",
+    "meaning": "Locke sets this line in quotation marks to argue that law, rightly made, enlarges freedom rather than restricting it. Liberty means being safe from others' arbitrary will, which only settled, known rules can provide.",
+    "apply": "Write down the unwritten rules your team actually works by. Clear rules free people to act without asking permission."
+   },
+   {
+    "type": "idea",
+    "text": "Government is a trust that can be forfeited",
+    "meaning": "The legislature holds only a 'fiduciary' power for set ends: protecting life, liberty and property through known laws and fair judges. It cannot take property without consent or rule by arbitrary decree. Breaking that trust dissolves its authority.",
+    "apply": "If you manage people or capital for others, list the specific purposes you were trusted with and check this week's decisions against them."
+   },
+   {
+    "type": "quote",
+    "text": "Tyranny is the exercise of power beyond right, which nobody can have a right to.",
+    "meaning": "Tyranny is using power for private advantage rather than for those under it. After 'a long train of abuses', Locke says the people may resist and form a new government. The Declaration of Independence echoes this argument closely.",
+    "apply": "Notice one place where a small abuse of process is being tolerated. Raise it now, before it becomes a pattern."
+   }
+  ]
  }
 ]

@@ -55,7 +55,8 @@
   "the-economic-consequences-of-the-peace-2026122601": "economic-consequences-of-the-peace.json",
   "charmides-2026122700": "charmides.json",
   "the-voyage-of-the-beagle-2026122702": "the-voyage-of-the-beagle.json",
-  "tusculan-disputations-2026122712": "tusculan-disputations.json"
+  "tusculan-disputations-2026122712": "tusculan-disputations.json",
+  "second-treatise-of-government-2026122721": "second-treatise-of-government.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -118,7 +119,8 @@
   "economicconsequencesofthepeace": "economic-consequences-of-the-peace.json",
   "charmides": "charmides.json",
   "voyageofthebeagle": "the-voyage-of-the-beagle.json",
-  "tusculandisputations": "tusculan-disputations.json"
+  "tusculandisputations": "tusculan-disputations.json",
+  "secondtreatiseofgovernment": "second-treatise-of-government.json"
  },
  "meta": {
   "apology.json": {
@@ -420,6 +422,11 @@
    "title": "Tusculan Disputations",
    "author": "Marcus Tullius Cicero",
    "chapters": 6
+  },
+  "second-treatise-of-government.json": {
+   "title": "Second Treatise of Government",
+   "author": "John Locke",
+   "chapters": 19
   }
  }
 }
