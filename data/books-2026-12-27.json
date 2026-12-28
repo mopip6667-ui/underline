@@ -1704,5 +1704,90 @@
     "apply": "Keep backups of your key work and relationships; a position that depends on one patron is fragile."
    }
   ]
+ },
+ {
+  "id": "liftoff-2026122720",
+  "title": "Liftoff",
+  "author": "Eric Berger",
+  "color": "#263848",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 885,
+  "source": "hourly",
+  "createdAt": 1798422808992,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Mars dream turned into a rocket company",
+    "meaning": "Musk set out in 2001 to send a small greenhouse to Mars and tried to buy refurbished Russian missiles to launch it. The prices and the haggling convinced him the real problem was that launch itself cost far too much.",
+    "apply": "Look past the project you want to do to the bottleneck that makes it expensive. Write down which constraint, if solved, would unlock the most."
+   },
+   {
+    "type": "idea",
+    "text": "Rockets cost far more than their materials",
+    "meaning": "Musk reckoned the raw materials in a rocket were a small fraction of its price. The rest was supplier markups, legacy processes and cost-plus contracts, which suggested a new entrant could build much cheaper.",
+    "apply": "For one product you analyse, compare the cost of inputs to the selling price. Ask who captures the gap and whether it can be competed away."
+   },
+   {
+    "type": "idea",
+    "text": "Build it in-house when suppliers set the pace",
+    "meaning": "SpaceX made engines, tanks and much of its avionics itself rather than buying from aerospace vendors. Vertical integration cut costs and let engineers change designs in days instead of waiting months on outside contracts.",
+    "apply": "Pick one outsourced step that slows your team down. Estimate what doing it internally would cost in money versus time saved."
+   },
+   {
+    "type": "idea",
+    "text": "Hire a few great engineers and hand them real work",
+    "meaning": "The early company was small and young, and people like propulsion chief Tom Mueller owned whole systems. Responsibility was given early, and decisions were made by the people closest to the hardware.",
+    "apply": "Give one capable junior person full ownership of a deliverable this week, including the decision rights, not just the tasks."
+   },
+   {
+    "type": "idea",
+    "text": "A remote atoll became the launch pad",
+    "meaning": "Falcon 1 flew from Omelek, a tiny island in the Kwajalein Atoll in the Pacific. The isolation meant shipping everything in, improvising repairs and living with the team, which forged a hard-working, close-knit culture.",
+    "apply": "When resources are thin, list what you can fix yourselves on the spot. Self-reliance often matters more than ideal conditions."
+   },
+   {
+    "type": "idea",
+    "text": "The first launch died from a corroded nut",
+    "meaning": "In March 2006 Falcon 1's first flight failed seconds after liftoff when a fuel leak, traced to a corroded fitting, started a fire. Small details in harsh environments can sink a huge effort.",
+    "apply": "Run a pre-mortem on your next big deliverable: list the small, boring failure points, not just the big risks, and check each one."
+   },
+   {
+    "type": "idea",
+    "text": "Each failure got the rocket further",
+    "meaning": "The second flight in 2007 reached space before propellant slosh ended it; the third in 2008 failed at stage separation. Every attempt was treated as data, fixing one problem and exposing the next.",
+    "apply": "After your next setback, write down exactly what you learned and the single fix it implies. Measure progress by problems retired."
+   },
+   {
+    "type": "idea",
+    "text": "Three failures left almost no runway",
+    "meaning": "By mid-2008 SpaceX had money for roughly one more try, and Musk's own fortune was stretched across SpaceX and Tesla. The company's survival hung on a single launch, which concentrated minds.",
+    "apply": "Know your own runway. Calculate how many more attempts your budget or patience allows before you commit to the next one."
+   },
+   {
+    "type": "idea",
+    "text": "Flight four reached orbit and made history",
+    "meaning": "On 28 September 2008 Falcon 1 reached orbit, the first privately developed liquid-fuelled rocket to do so. The fourth rocket was readied in weeks, with the team racing to fly before the money ran out.",
+    "apply": "When the deadline is real, cut scope rather than quality. Decide today which nice-to-haves can wait for the next version."
+   },
+   {
+    "type": "idea",
+    "text": "A NASA contract saved the company",
+    "meaning": "In December 2008 NASA awarded SpaceX a cargo contract worth about $1.6 billion to resupply the space station. A proven orbital launch turned the startup into a credible government supplier at its most desperate moment.",
+    "apply": "Track which proof point unlocks your biggest customer. Focus effort on demonstrating that one thing before pitching more widely."
+   },
+   {
+    "type": "idea",
+    "text": "Selling launches before they could fly",
+    "meaning": "Gwynne Shotwell, an early hire, sold Falcon 1 missions to customers while the rocket was still unproven. Early revenue and customer commitments gave the engineering effort credibility and a deadline.",
+    "apply": "Find one customer willing to commit to an early version of your idea. A real buyer sharpens priorities faster than any plan."
+   },
+   {
+    "type": "idea",
+    "text": "Small rocket, big lessons for Falcon 9",
+    "meaning": "SpaceX retired Falcon 1 after only a few flights and put its people into Falcon 9. The small rocket's real product was a team and a method: test hard, fail cheaply and iterate fast.",
+    "apply": "When a project ends, write down the skills and processes it built. Carry those into the next bet rather than the product itself."
+   }
+  ]
  }
 ]
