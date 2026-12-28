@@ -514,5 +514,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "The Crowd"
+ },
+ {
+  "id": "oeconomicus-2026122806",
+  "author": "Xenophon",
+  "cards": [
+   {
+    "apply": "Treat your own finances as a craft this week: write down the three decisions that most shape your household balance sheet and review one.",
+    "meaning": "Xenophon's title, Oikonomikos, means skill in managing an oikos: a household and its estate. For him, economics is a practical craft, like carpentry, that anyone can learn and improve, not an abstract theory.",
+    "text": "Economics began as the art of running a household well",
+    "type": "idea"
+   },
+   {
+    "apply": "List one asset you hold but aren't using well, a stock, a subscription, a skill, and decide: use it, improve it, or sell it.",
+    "meaning": "Socrates argues that a thing counts as wealth only if its owner knows how to use it well. A flute is wealth to a skilled player but a burden to someone who cannot play and won't sell it.",
+    "text": "\"wealth is that, and that only, whereby a man may be benefited\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Find the one habit that quietly leaks your money or time most, and set a hard rule against it for the next seven days.",
+    "meaning": "Socrates points to men who know how to get rich yet stay poor, enslaved to luxury, drink and idleness. These inner masters drain the estate and the man together, and unlike human masters they never let go.",
+    "text": "Your passions can be harsher masters than any enemy",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare two similar companies or teams you know with very different results, and name the operating habit that separates them.",
+    "meaning": "Socrates contrasts people with the same resources and opposite outcomes: one finds everything, the other loses everything; one farmer profits, the other goes broke. The difference is method and care, not luck.",
+    "text": "Order and disorder produce wildly different results from equal means",
+    "type": "idea"
+   },
+   {
+    "apply": "Do one piece of front-line work yourself this week, a model, a site visit, a customer call, instead of only reviewing others' output.",
+    "meaning": "Cyrus the Younger shows the Spartan Lysander his beautiful park at Sardis, and astonishes him by claiming he laid it out and planted trees himself. A prince who works the soil earns Xenophon's respect.",
+    "text": "\"Know then, Lysander, it is I who measured and arranged it all.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one long-term project where effort compounds slowly, and schedule steady weekly work on it rather than a single burst.",
+    "meaning": "Farming is Xenophon's model occupation: the land rewards honest effort and punishes neglect, and it trains the body for defence. It teaches that results follow care, which is a moral as well as a practical lesson.",
+    "text": "\"earth of her own will gives lessons in justice and uprightness to all who can understand her meaning\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Spend 20 minutes explaining a process you own to a colleague so they could run it without you, then let them try.",
+    "meaning": "Ischomachus, the model gentleman, explains how he trained his young wife to run the household, using the queen bee who sends workers out and guards what they bring in. The view of roles is ancient, but the point is shared responsibility through teaching.",
+    "text": "Teach your partner the business, don't just hand over chores",
+    "type": "idea"
+   },
+   {
+    "apply": "Reorganise one shared folder, checklist or model so a newcomer could find any item in under a minute.",
+    "meaning": "Ischomachus says an orderly chorus, army or warship works better and looks better than a jumble. Order isn't fussiness: it is what lets a group act quickly and find what it needs.",
+    "text": "\"there is nothing in human life so serviceable, nought so beautiful as order\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Make a one-page index of your key documents or holdings, where each lives and when you last checked it.",
+    "meaning": "Ischomachus admired a Phoenician trading ship whose huge cargo was stowed in a small space, every item known and ready to hand. The ship's mate could find anything instantly and checked it all routinely.",
+    "text": "Stow everything in its place, like a Phoenician merchant ship",
+    "type": "idea"
+   },
+   {
+    "apply": "Visit one operation, team or property you're responsible for in person this week and notice what reports never show.",
+    "meaning": "Ischomachus trains stewards with praise, rewards and close attention, and warns that people ruled by drink, sleep or lust can't be trained. Personal attention from the owner draws out effort no rulebook can.",
+    "text": "there is nothing like \"the master's eye\" to call forth latent qualities",
+    "type": "quote"
+   },
+   {
+    "apply": "Look for one 'neglected' asset in your coverage or market whose problem is poor management, not a broken business model.",
+    "meaning": "Ischomachus insists farming methods are widely known; farmers and generals fail through carelessness, not ignorance. His father profited by buying neglected land and improving it, a classic value-add play.",
+    "text": "Prosperity comes from diligence, not secret techniques",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask yourself whether your team works harder when you show up or when you leave, and change one thing that would make it the former.",
+    "meaning": "The book ends on leadership: the true leader gets willing effort, so that people work harder when he appears. Xenophon calls this gift partly divine, while ruling unwilling subjects is like the torment of Tantalus.",
+    "text": "\"by no means is it, in its entirety, a merely human quality, but it is in part divine\"",
+    "type": "quote"
+   }
+  ],
+  "color": "#3b1530",
+  "createdAt": 1798458911543,
+  "library": "mind",
+  "order": 895,
+  "shelf": "greeks",
+  "source": "hourly",
+  "title": "Oeconomicus"
  }
 ]
