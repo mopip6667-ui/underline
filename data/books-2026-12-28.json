@@ -1534,5 +1534,90 @@
   "order": 906,
   "createdAt": 1798498378326,
   "id": "subtle-is-the-lord-2026122817"
+ },
+ {
+  "id": "on-clemency-2026122818",
+  "title": "On Clemency",
+  "author": "Seneca (tr. Aubrey Stewart)",
+  "color": "#40261a",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 907,
+  "source": "hourly",
+  "createdAt": 1798502037367,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Real power is measured by what you choose not to do",
+    "meaning": "Seneca writes as a 'mirror' for the young Nero, who holds life and death over millions. His point: anyone can punish; only the powerful can hold back, so restraint is the truest sign of strength. Written around AD 55, years before Nero became a byword for cruelty.",
+    "apply": "Before your next decision that affects someone junior, ask what you could do and then what you should do. Act on the second."
+   },
+   {
+    "type": "quote",
+    "text": "To pardon everyone is as great cruelty as to pardon none",
+    "meaning": "Seneca is no softie: forgiving everything breeds disorder, and forgiving nothing crushes people who could reform. He asks for judgement about who can change, and when you must err, to err on the side of humanity.",
+    "apply": "Review one standing rule you enforce with zero exceptions. Decide which cases genuinely deserve flexibility and write that down."
+   },
+   {
+    "type": "quote",
+    "text": "Cruelty in a private man can do but very little harm; but the ferocity of princes is war.",
+    "meaning": "The same temper does far more damage at the top. A boss's bad mood ripples through everyone below, so the higher you rise, the more self-control you owe the people around you.",
+    "apply": "Notice the next time you're irritated in a meeting you lead. Pause before speaking; your tone sets the room's."
+   },
+   {
+    "type": "idea",
+    "text": "Every harsh punishment recruits new enemies",
+    "meaning": "Seneca compares a cruel king to a gardener lopping trees that then sprout more branches: the family and friends of each victim step into his place. Severity feels decisive but quietly multiplies opposition.",
+    "apply": "Before you make an example of someone, map who else will feel it: their team, allies, clients. Weigh that cost too."
+   },
+   {
+    "type": "idea",
+    "text": "Augustus spared his would-be assassin, and the plots stopped",
+    "meaning": "Told of Cinna's conspiracy, Augustus took Livia's advice, confronted Cinna privately, spared him and later made him consul. Seneca says Cinna became his most loyal supporter and no one plotted against Augustus again.",
+    "apply": "When someone works against you, try a private, direct conversation that lays out the facts before you escalate."
+   },
+   {
+    "type": "quote",
+    "text": "Crimes must be safeguarded by fresh crimes.",
+    "meaning": "Seneca calls this the worst feature of cruelty: once you rule by fear you can't turn back, because every act needs another to protect it. The tyrant ends up more anxious than any prisoner in the dock.",
+    "apply": "If you've bent a rule to cover a mistake, stop the chain now. Own the original error before it needs a second cover-up."
+   },
+   {
+    "type": "idea",
+    "text": "Correct like a good parent: reform before you condemn",
+    "meaning": "No sane father disinherits a son for a first offence; he tries many times to steer him first. Seneca warns that whoever condemns quickly is close to wanting to condemn, and an excessive penalty is near to an unjust one.",
+    "apply": "For a struggling team member, set one clear, specific correction and a check-in date before any formal step."
+   },
+   {
+    "type": "quote",
+    "text": "The one fortification which cannot be stormed is the love of his countrymen.",
+    "meaning": "Walls, guards and citadels can't make a feared ruler safe, since he must fear as much as he frightens. Seneca argues security comes from making others secure: a leader is safe only where people are safe from him.",
+    "apply": "Ask yourself honestly: would your team warn you of a problem early? If not, find out what makes speaking up feel risky."
+   },
+   {
+    "type": "idea",
+    "text": "Punish often and you teach people the crime is normal",
+    "meaning": "Seneca notes that when everyone is punished, shame fades because offenders see how many share their guilt. Rome, he claims, saw more parricides after a special law named the crime. It is dangerous to show a state how many bad people it holds.",
+    "apply": "Before broadcasting a crackdown on a bad habit, consider praising the many who get it right instead."
+   },
+   {
+    "type": "quote",
+    "text": "Many executions are as disgraceful to a sovereign as many funerals are to a physician",
+    "meaning": "Lots of punishment isn't proof of strength; it's evidence of failed leadership, just as many deaths reflect badly on a doctor. Seneca adds that people follow more readily than they can be dragged, like horses on a loose rein.",
+    "apply": "Count how many escalations or write-ups your team had this quarter. Treat a high number as a signal about you, not just them."
+   },
+   {
+    "type": "idea",
+    "text": "Mercy uses reason; pity just reacts to tears",
+    "meaning": "In Book II Seneca separates mercy, a reasoned choice to lessen punishment, from pity, which he calls a disorder that ignores why someone suffers. The wise person helps the shipwrecked and the needy with a calm mind instead of drowning in their distress.",
+    "apply": "When someone brings you a hard situation, help with one concrete step rather than only sympathising."
+   },
+   {
+    "type": "idea",
+    "text": "Straighten crooked trees instead of cutting them down",
+    "meaning": "The surviving text ends with good farmers who prop up bent trees, prune overgrown ones and give air to the shaded. The wise leader likewise matches the remedy to the person and saves those whose faults are curable.",
+    "apply": "Pick one underperformer and diagnose the cause: skill, will, or circumstance. Tailor your support to that cause."
+   }
+  ]
  }
 ]

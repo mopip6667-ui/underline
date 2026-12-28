@@ -57,7 +57,8 @@
   "the-voyage-of-the-beagle-2026122702": "the-voyage-of-the-beagle.json",
   "tusculan-disputations-2026122712": "tusculan-disputations.json",
   "second-treatise-of-government-2026122721": "second-treatise-of-government.json",
-  "the-crowd-2026122805": "le-bon-the-crowd.json"
+  "the-crowd-2026122805": "le-bon-the-crowd.json",
+  "on-clemency-2026122818": "on-clemency.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -122,7 +123,8 @@
   "voyageofthebeagle": "the-voyage-of-the-beagle.json",
   "tusculandisputations": "tusculan-disputations.json",
   "secondtreatiseofgovernment": "second-treatise-of-government.json",
-  "crowd": "le-bon-the-crowd.json"
+  "crowd": "le-bon-the-crowd.json",
+  "onclemency": "on-clemency.json"
  },
  "meta": {
   "apology.json": {
@@ -434,6 +436,11 @@
    "title": "The Crowd",
    "author": "Gustave Le Bon",
    "chapters": 35
+  },
+  "on-clemency.json": {
+   "title": "On Clemency",
+   "author": "Seneca",
+   "chapters": 33
   }
  }
 }
