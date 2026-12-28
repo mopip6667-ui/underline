@@ -253,5 +253,90 @@
     "apply": "Put one strategic uncertainty on your next team meeting agenda. Ask everyone to bring one piece of evidence on it."
    }
   ]
+ },
+ {
+  "id": "the-principles-of-scientific-management-2026122803",
+  "title": "The Principles of Scientific Management",
+  "author": "Frederick Winslow Taylor",
+  "color": "#2a3418",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 892,
+  "source": "hourly",
+  "createdAt": 1798448305260,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Management's job is shared prosperity, not a zero-sum fight",
+    "meaning": "Taylor opens by arguing that employers and workers both win only when output per worker rises. He saw high wages and low unit costs as compatible, not opposed, and blamed bad management for treating them as enemies.",
+    "apply": "Pick one process your team runs and ask: if it got twice as productive, who would share the gains? Write down the answer."
+   },
+   {
+    "type": "idea",
+    "text": "The biggest waste is invisible: effort quietly held back",
+    "meaning": "Taylor called it \"soldiering\": workers deliberately going slow, partly from fear that faster work would cost jobs or cut piece rates. Unlike wasted materials, this loss leaves no pile of scrap to notice.",
+    "apply": "Ask your team where incentives quietly punish speed, like more work for the fastest person, and fix one of them."
+   },
+   {
+    "type": "idea",
+    "text": "Rule of thumb hides huge gains in ordinary work",
+    "meaning": "Most trades were learned by imitation, so dozens of methods existed for each task and nobody knew which was best. Taylor argued even simple labour has a science that careful study can uncover.",
+    "apply": "Time how three colleagues do the same routine task. Compare methods and adopt the fastest as the team default."
+   },
+   {
+    "type": "quote",
+    "text": "In the past the man has been first; in the future the system must be first.",
+    "meaning": "Taylor's most famous line from the introduction. He did not mean people don't matter; he meant great results should come from well-designed methods, not from hunting for rare star performers.",
+    "apply": "Before hiring to fix a problem, ask whether a better process would let your current team solve it."
+   },
+   {
+    "type": "idea",
+    "text": "Measure the work, then redesign it",
+    "meaning": "Taylor's method was to break a job into its motions, time each with a stopwatch, drop useless steps and combine the best ones. Time-and-motion study became the root of industrial engineering.",
+    "apply": "Map one recurring workflow step by step this week, and cut the single step that adds the least value."
+   },
+   {
+    "type": "idea",
+    "text": "Pig iron: from about 12½ tons a day to 47½",
+    "meaning": "At Bethlehem Steel, Taylor's team studied men loading pig iron. With planned rest breaks and coached movements, a worker he called Schmidt loaded about 47½ tons a day instead of 12½, and his pay rose from $1.15 to $1.85.",
+    "apply": "When you analyse an industrial company, look for where better process design, not capital spending, could lift output per worker."
+   },
+   {
+    "type": "idea",
+    "text": "Scheduled rest raises output",
+    "meaning": "A surprising part of the pig-iron result was rest: workers were told when to stop, so fatigue never built up. Taylor treated rest as part of the method, not a reward for finishing.",
+    "apply": "Block short breaks between deep-work sessions this week and compare what you finish against a normal day."
+   },
+   {
+    "type": "idea",
+    "text": "Right tool, right load: the science of shoveling",
+    "meaning": "Taylor found a first-class shoveler did the most work with a load of about 21 pounds, so he supplied different shovels for light and heavy materials. Small, studied tool choices added up to large savings.",
+    "apply": "Audit the tools your team uses daily. Replace one that forces a workaround with one built for the actual job."
+   },
+   {
+    "type": "idea",
+    "text": "Pick people for the work, then train them",
+    "meaning": "Taylor's second principle was scientific selection and development of workers. Instead of letting people choose their own methods, management should match people to tasks and teach them the best way.",
+    "apply": "Write a one-page guide for the task new hires most often get wrong, and use it at the next onboarding."
+   },
+   {
+    "type": "idea",
+    "text": "Plan the task in advance and in writing",
+    "meaning": "Taylor's \"task idea\": management plans each worker's job ahead of time, with written instructions on what to do, how, and how long it should take, plus a bonus for hitting the standard.",
+    "apply": "Each evening this week, write tomorrow's top three tasks with a time estimate, then check how close you got."
+   },
+   {
+    "type": "idea",
+    "text": "Split the work: planners plan, doers do",
+    "meaning": "Taylor shifted planning from the shop floor to a planning department, giving management an equal share of the responsibility. Critics later argued this stripped workers of judgment and made jobs dull.",
+    "apply": "Notice where your team's best ideas come from. Make sure the people doing the work still have a say in how it's designed."
+   },
+   {
+    "type": "idea",
+    "text": "Science, harmony, cooperation, maximum output",
+    "meaning": "Taylor closes by summing up his system: science instead of rule of thumb, harmony instead of discord, cooperation instead of individualism, and maximum output instead of restricted output. Its legacy runs through lean and Six Sigma.",
+    "apply": "Pick one of these four contrasts that your team most lacks, and name one step to move toward it this month."
+   }
+  ]
  }
 ]
