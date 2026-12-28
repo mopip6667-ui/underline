@@ -168,5 +168,90 @@
    }
   ],
   "id": "the-procrastination-equation-2026122801"
+ },
+ {
+  "id": "seven-strategy-questions-2026122802",
+  "title": "Seven Strategy Questions",
+  "author": "Robert Simons",
+  "color": "#1f3a2e",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 891,
+  "source": "hourly",
+  "createdAt": 1798444386646,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Strategy fails in execution, so ask the questions that force choices.",
+    "meaning": "Robert Simons, a Harvard Business School professor, argues most strategies die not from bad ideas but from managers dodging hard trade-offs. His seven questions are built to make leaders commit to choices about customers, values, measures, limits and risk.",
+    "apply": "Pick one plan you own and list the trade-offs it avoids naming. Write down which one you'll decide on this week."
+   },
+   {
+    "type": "idea",
+    "text": "Question one: who is your primary customer?",
+    "meaning": "Simons insists a business must name one primary customer type and allocate resources to win them. Trying to serve everyone equally spreads effort thin and leaves no group truly well served.",
+    "apply": "Name the single customer your team most exists to serve. Check whether last month's spending actually matches that answer."
+   },
+   {
+    "type": "idea",
+    "text": "Customer choice shapes structure, not just marketing.",
+    "meaning": "Once the primary customer is chosen, Simons says the organisation should be built around them: who sits closest to the customer, which units get resources, and how work is organised. Structure is a strategic decision.",
+    "apply": "Map who on your team touches the primary customer directly. Ask if they have the authority and resources to act."
+   },
+   {
+    "type": "idea",
+    "text": "Question two: how do your values rank shareholders, employees and customers?",
+    "meaning": "Simons argues every firm must decide whose interests come first when they conflict. Different answers, such as customers first or shareholders first, are all viable, but leaving it vague leaves people guessing in hard moments.",
+    "apply": "Write down which stakeholder wins when interests clash in your work. Share it with your team and see if they agree."
+   },
+   {
+    "type": "idea",
+    "text": "Question three: which critical performance variables are you tracking?",
+    "meaning": "Not every metric matters. Simons asks managers to identify the few variables that, if they go wrong, would make the strategy fail, and to watch those closely rather than drown in dashboards.",
+    "apply": "Cut your report to the three numbers that would sink your strategy if they slipped. Review only those for a week."
+   },
+   {
+    "type": "idea",
+    "text": "Measure what could kill the strategy, not just what's easy.",
+    "meaning": "Simons warns that firms often track what is convenient to count. A good performance variable links directly to the strategy's success and gives early warning, so managers can act before results collapse.",
+    "apply": "For each metric you track, ask what decision it would change. Drop any that change nothing."
+   },
+   {
+    "type": "idea",
+    "text": "Question four: what strategic boundaries have you set?",
+    "meaning": "Simons says clear limits on what the company will not do free people to be creative within safe territory. Boundaries guard against wasted effort and against risks that could damage the business or its reputation.",
+    "apply": "Write a short 'we don't do this' list for your team, covering deals, clients or tactics you'll decline."
+   },
+   {
+    "type": "idea",
+    "text": "Telling people what not to do frees them to innovate.",
+    "meaning": "Rather than dictating every move, Simons favours setting firm boundaries and then letting employees experiment inside them. This balances control with the freedom that entrepreneurial ideas need.",
+    "apply": "Give one teammate a clear boundary and full freedom inside it on a current task. Don't prescribe the method."
+   },
+   {
+    "type": "idea",
+    "text": "Question five: how are you generating creative tension?",
+    "meaning": "Simons argues comfortable organisations stagnate. Leaders should deliberately create pressure, such as stretch goals, internal competition or market feedback, so people keep searching for better ways to win.",
+    "apply": "Set one stretch target for a project that can't be hit by working harder alone. Ask the team how they'd reach it."
+   },
+   {
+    "type": "idea",
+    "text": "Question six: how committed are employees to helping each other?",
+    "meaning": "Simons distinguishes self-interest, which drives individual effort, from a shared responsibility to help colleagues succeed. Strategies needing collaboration require incentives and norms that reward helping, not just personal targets.",
+    "apply": "Check whether your incentives reward helping colleagues. Publicly credit one person who unblocked someone else this week."
+   },
+   {
+    "type": "idea",
+    "text": "Question seven: what strategic uncertainties keep you awake at night?",
+    "meaning": "Simons asks leaders to name the emerging threats or shifts that could invalidate their strategy, then to make sure the organisation is gathering information about them and debating them openly.",
+    "apply": "List two developments that could break your thesis on a key project or holding. Assign someone to monitor each."
+   },
+   {
+    "type": "idea",
+    "text": "Use uncertainty to start conversations, not to freeze.",
+    "meaning": "Simons calls the systems leaders use to focus attention on uncertainties 'interactive controls'. By personally engaging with a few uncertainties, managers signal priorities and pull new ideas up from across the organisation.",
+    "apply": "Put one strategic uncertainty on your next team meeting agenda. Ask everyone to bring one piece of evidence on it."
+   }
+  ]
  }
 ]
