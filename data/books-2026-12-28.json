@@ -939,5 +939,90 @@
     "apply": "Recall one recent stroke of luck at work. Write down how you could still press it further this week."
    }
   ]
+ },
+ {
+  "id": "apple-in-china-2026122811",
+  "title": "Apple in China",
+  "author": "Patrick McGee",
+  "color": "#1e3a2a",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 900,
+  "source": "hourly",
+  "createdAt": 1798476811007,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Apple's hidden genius was manufacturing at unmatched scale.",
+    "meaning": "McGee argues Apple's real edge after 2000 was not just design but an unmatched ability to build hundreds of millions of complex devices a year. That capability was created almost entirely inside China.",
+    "apply": "In your next company review, ask how much of its moat lives in operations rather than product, and who physically holds that know-how."
+   },
+   {
+    "type": "idea",
+    "text": "Apple stopped owning factories and started running other people's.",
+    "meaning": "After closing its own US plants, Apple outsourced assembly but kept control: it bought machinery, set specs and placed engineers on supplier lines. It was outsourcing in name, deep involvement in practice.",
+    "apply": "When a company says it is asset-light, check its purchase commitments and supplier prepayments for hidden capital tied up elsewhere."
+   },
+   {
+    "type": "idea",
+    "text": "Apple engineers effectively taught China to make advanced electronics.",
+    "meaning": "Thousands of Apple engineers flew in to solve problems on factory floors, transferring precision manufacturing skills to suppliers. McGee calls this one of the largest transfers of know-how in business history.",
+    "apply": "Map where your team's tacit knowledge sits. Document one critical process this week so it doesn't live in a single person or partner."
+   },
+   {
+    "type": "idea",
+    "text": "Training millions of workers built China's tech industry, not just Apple's.",
+    "meaning": "McGee estimates Apple's supply chain trained millions of Chinese workers. Those skills and tooling spread to the local suppliers that later served Huawei, Xiaomi, Oppo and Vivo.",
+    "apply": "When analysing a supplier-heavy firm, list which competitors buy from the same suppliers and could inherit its process gains."
+   },
+   {
+    "type": "idea",
+    "text": "Foxconn's flexibility was the secret weapon behind every iPhone launch.",
+    "meaning": "Huge, fast-scaling workforces could ramp up for a launch and shrink afterward in ways US or European plants could not. That elasticity made Apple's yearly launch cycle possible.",
+    "apply": "Model a peak-season scenario for a business you cover: what capacity it needs, who supplies it, and what happens if that buffer vanishes."
+   },
+   {
+    "type": "idea",
+    "text": "Efficiency created dependence: one country became a single point of failure.",
+    "meaning": "By concentrating assembly and much of its component base in China, Apple got superb cost and speed but lost leverage. Moving production out proved slow and partial.",
+    "apply": "Run a concentration check on one portfolio holding: share of revenue, production or suppliers tied to one country or customer."
+   },
+   {
+    "type": "idea",
+    "text": "The more Apple relied on China, the more leverage China gained.",
+    "meaning": "Beijing came to see Apple as both a teacher and a target. McGee describes how the company had to court officials and make commitments to protect its access to the market and its factories.",
+    "apply": "Add a 'host-country leverage' line to your risk notes: what a government could demand of the company, and what it could refuse."
+   },
+   {
+    "type": "idea",
+    "text": "Cook's 2016 pledge showed how much Apple was willing to concede.",
+    "meaning": "McGee covers a reported 2016 agreement in which Tim Cook committed to large investments in China, said to be about $275 billion over five years, after regulatory pressure. It was a price paid to keep operating smoothly.",
+    "apply": "Read the geopolitical risk section of one 10-K you follow and note any commitments made to governments in exchange for access."
+   },
+   {
+    "type": "idea",
+    "text": "Compliance with Beijing came with real costs to Apple's principles.",
+    "meaning": "Apple pulled VPN apps from its China App Store in 2017 and moved Chinese users' iCloud data to a state-linked local operator in 2018. McGee frames these as the trade-offs of deep dependence.",
+    "apply": "When a firm markets values like privacy, test them against what it does in its hardest market before pricing in a 'trust' premium."
+   },
+   {
+    "type": "idea",
+    "text": "Apple helped build the rivals it now fights in China.",
+    "meaning": "The supply base Apple upgraded gave Chinese brands access to near-iPhone quality components and assembly. The 'red supply chain' moved up the value chain on skills Apple had seeded.",
+    "apply": "For any company that trains its suppliers, ask whether those suppliers could become competitors, and how fast."
+   },
+   {
+    "type": "idea",
+    "text": "Leaving China is far harder than entering it.",
+    "meaning": "Efforts to shift production to India and Vietnam have grown, but McGee argues much of the component ecosystem, tooling and skilled labour remain in China. Diversification is measured in years, not quarters.",
+    "apply": "Be sceptical of 'supply chain diversification' headlines. Look for actual capex, unit volumes and supplier moves before updating a thesis."
+   },
+   {
+    "type": "idea",
+    "text": "The lesson: whoever holds the know-how holds the power.",
+    "meaning": "McGee's broader warning is that Western firms optimised for margins and handed over capabilities that are hard to win back. Strategic dependence can quietly outgrow the company that created it.",
+    "apply": "Pick one critical dependency in your work, tool or vendor, and draft a one-page fallback plan this week."
+   }
+  ]
  }
 ]
