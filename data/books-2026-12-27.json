@@ -1619,5 +1619,90 @@
   "source": "hourly",
   "title": "Dealers of Lightning",
   "id": "dealers-of-lightning-2026122718"
+ },
+ {
+  "id": "al-kindi-2026122719",
+  "title": "Al-Kindi",
+  "author": "Life and work",
+  "color": "#0f3b33",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 884,
+  "source": "hourly",
+  "createdAt": 1798419203052,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The first great philosopher to write in Arabic",
+    "meaning": "Al-Kindi (c. 801–873), born to an Arab noble family of the Kinda tribe, was later called 'the Philosopher of the Arabs.' Working in Abbasid Baghdad, he set out to show that Greek philosophy and Islamic thought could stand together.",
+    "apply": "Pick one idea from outside your field this week and write a paragraph on how it fits with what you already believe."
+   },
+   {
+    "type": "idea",
+    "text": "He turned translation into a research program",
+    "meaning": "Al-Kindi led a circle of translators who rendered Aristotle, Plotinus and other Greek works into Arabic. He did not just preserve texts: he corrected, explained and built on them, coining much of the Arabic philosophical vocabulary.",
+    "apply": "When you adopt a framework from a book or a competitor, write your own one-page version that adapts it to your business."
+   },
+   {
+    "type": "idea",
+    "text": "Truth is worth taking from wherever it comes",
+    "meaning": "In On First Philosophy he argued that no one should be ashamed to accept truth from earlier peoples and foreign nations. Knowledge builds on the work of predecessors, and each generation adds a little to what it inherits.",
+    "apply": "Find one practice from a rival firm or another industry that works better than yours, and borrow it without ego."
+   },
+   {
+    "type": "idea",
+    "text": "Philosophy's highest aim is to know the First Cause",
+    "meaning": "For al-Kindi, first philosophy studies the true One, the cause of all things. Unlike Aristotle he argued the world is not eternal: time and the universe must have a beginning, since an actual infinite cannot exist.",
+    "apply": "Before your next big decision, trace the chain of causes back to the one root driver that matters most."
+   },
+   {
+    "type": "idea",
+    "text": "He wrote the oldest known guide to codebreaking",
+    "meaning": "His treatise on deciphering cryptographic messages is the earliest surviving description of frequency analysis: count how often each letter appears in a coded text and match it to the letter frequencies of the language.",
+    "apply": "Look for frequency patterns in your own data: which complaint, cost or customer shows up most, and what is it telling you?"
+   },
+   {
+    "type": "idea",
+    "text": "Spreading Indian numerals through the Islamic world",
+    "meaning": "Al-Kindi wrote a work on using the Indian (Hindu) numerals, alongside al-Khwarizmi's. Their books helped carry place-value digits through the Islamic world and, via Latin translations, into Europe.",
+    "apply": "Simplify one report this week so its key numbers can be read and compared at a glance."
+   },
+   {
+    "type": "idea",
+    "text": "Sight works by rays leaving the eye",
+    "meaning": "In his optics, known in Latin as De aspectibus, al-Kindi argued that vision travels in straight-line rays radiating in every direction. His geometric approach influenced later thinkers like Ibn al-Haytham, who overturned his emission theory.",
+    "apply": "Test one assumption your team treats as settled; even a wrong theory can be valuable if it is precise enough to check."
+   },
+   {
+    "type": "idea",
+    "text": "Medicine dosed by mathematics",
+    "meaning": "In a work on the degrees of compound drugs, al-Kindi tried to calculate the strength of a mixed remedy from its ingredients, applying mathematics to pharmacology centuries before this became standard.",
+    "apply": "Replace one gut-feel estimate in your work with a simple calculation from its components."
+   },
+   {
+    "type": "idea",
+    "text": "Music as mathematics you can hear",
+    "meaning": "He wrote several treatises on music theory, linking notes to numerical ratios and the strings of the oud to the humours and the cosmos. He was among the first to bring Greek harmonic theory into Arabic.",
+    "apply": "Look for the hidden ratios in your business, such as cost to revenue or effort to result, and track one weekly."
+   },
+   {
+    "type": "idea",
+    "text": "A skeptic of turning metals into gold",
+    "meaning": "Al-Kindi is reported to have written a work arguing that alchemists could not truly transmute base metals into gold or silver. Practical chemistry like distillation was one thing; promises of magic wealth were another.",
+    "apply": "When a pitch promises returns that seem too good, ask what exactly is being transformed and who has checked it."
+   },
+   {
+    "type": "idea",
+    "text": "Sorrow comes from losing what was never ours",
+    "meaning": "In On the Art of Dispelling Sorrows, al-Kindi argued that grief comes from clinging to external things that can always be lost. Only goods of the mind are truly ours, an idea close to the Stoics.",
+    "apply": "Write down one setback that is bothering you, then list what you still control. Put your energy there."
+   },
+   {
+    "type": "idea",
+    "text": "Even court favour could not shield his library",
+    "meaning": "Al-Kindi served the caliphs al-Ma'mun and al-Mu'tasim and tutored a prince. Under al-Mutawakkil, rivals reportedly turned the court against him and his library was seized for a time before being returned.",
+    "apply": "Keep backups of your key work and relationships; a position that depends on one patron is fragile."
+   }
+  ]
  }
 ]
