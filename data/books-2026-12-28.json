@@ -599,5 +599,90 @@
   "shelf": "greeks",
   "source": "hourly",
   "title": "Oeconomicus"
+ },
+ {
+  "id": "scientific-advertising-2026122807",
+  "title": "Scientific Advertising",
+  "author": "Claude C. Hopkins",
+  "color": "#3a1420",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 896,
+  "source": "hourly",
+  "createdAt": 1798462462703,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "The time has come when advertising has in some hands reached the status of a science.",
+    "meaning": "Hopkins opens by claiming advertising can be run on proven principles, not hunches. Writing in 1923, he argued that results measured over many campaigns showed what reliably sells and what doesn't.",
+    "apply": "Pick one marketing or pitch habit your team takes on faith and write down what evidence would prove it works."
+   },
+   {
+    "type": "quote",
+    "text": "The only purpose of advertising is to make sales.",
+    "meaning": "For Hopkins an ad is judged only by what it sells, not by awards, applause or how clever it sounds. Treat it as a salesman: would that salesman earn his cost?",
+    "apply": "For one campaign or deck you own, name the single action it should trigger and how you'll count it."
+   },
+   {
+    "type": "idea",
+    "text": "Write ads the way a top salesman talks to one buyer",
+    "meaning": "Hopkins calls advertising multiplied salesmanship. The test of any line is whether it would help a good salesman close a sale face to face, so drop anything you'd never say to a real customer.",
+    "apply": "Read your latest pitch aloud as if to one client across a desk. Cut every line you'd feel silly saying."
+   },
+   {
+    "type": "idea",
+    "text": "Offer service, not a demand to buy",
+    "meaning": "Ads that simply say \"buy me\" put people on guard. The ones that work show what the buyer gains and often offer something first, such as information, a sample or help choosing.",
+    "apply": "Rewrite one outreach email so its first line gives the reader something useful before any ask."
+   },
+   {
+    "type": "idea",
+    "text": "Mail-order ads teach the truth because every dollar is traced",
+    "meaning": "Mail-order sellers knew exactly which ads paid, since orders came back keyed to each ad. Hopkins says their ads drop fancy art and wasted space and every other advertiser should learn from them.",
+    "apply": "Tag one channel you use (a link, code or form) so you can see which message actually produces leads."
+   },
+   {
+    "type": "quote",
+    "text": "The purpose of a headline is to pick out people you can interest.",
+    "meaning": "Most readers skim headlines and stop only at the ones aimed at them. A headline should call out the right prospects, not try to please everyone, since the copy below only works on those who stop.",
+    "apply": "Rewrite the subject line of your next important email so the right reader knows instantly it's for them."
+   },
+   {
+    "type": "quote",
+    "text": "Platitudes and generalities roll off the human understanding like water from a duck.",
+    "meaning": "Claims like \"best in the world\" are discounted on sight because everyone makes them. Hopkins says vague boasts suggest you're stretching the truth, while precise claims sound like you've measured something.",
+    "apply": "Swap one vague claim in your investment memo or pitch (\"strong growth\") for an exact figure and its source."
+   },
+   {
+    "type": "quote",
+    "text": "Specific facts, when stated, have their full weight and effect.",
+    "meaning": "A specific number or detail is believed and remembered in a way a superlative never is. His own campaigns leaned on concrete facts about how a product was made rather than adjectives.",
+    "apply": "Find the most surprising true fact about your product or thesis and lead with it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Tell the full story; interested readers want more, not less",
+    "meaning": "Hopkins rejected the idea that people won't read long copy. Someone actually considering a purchase wants every relevant fact, and an ad may be your one chance to give them the full case.",
+    "apply": "For a decision-maker who's already interested, send the complete case, not a teaser. Then ask for the decision."
+   },
+   {
+    "type": "quote",
+    "text": "Ads are not written to interest, please or amuse.",
+    "meaning": "He warns against frivolity, fine writing and art that draws attention to itself. Pictures and wit earn their space only if they help sell; spending money on spectacle is a common, costly mistake.",
+    "apply": "Look at one slide or visual you're proud of and ask: does it help the reader say yes? If not, cut it."
+   },
+   {
+    "type": "idea",
+    "text": "Let the product sell itself through samples",
+    "meaning": "Hopkins saw samples as one of the strongest tools, letting the product argue its own case. But he notes people barely value what they didn't ask for, so samples should go to those who requested them.",
+    "apply": "Offer a prospect a small free trial of your work (a one-page analysis, a pilot) only after they show interest."
+   },
+   {
+    "type": "quote",
+    "text": "We learn the principles and prove them by repeated tests.",
+    "meaning": "Hopkins urged testing ideas on a small scale, by town or by keyed ad, before spending big. The market's answer settles arguments that opinions never can, and losses stay small while you learn.",
+    "apply": "Before a big rollout, run the cheapest test that could prove you wrong, and decide the pass mark in advance."
+   }
+  ]
  }
 ]
