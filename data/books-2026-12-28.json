@@ -1279,5 +1279,90 @@
     "apply": "When you assess any leader, weigh decision speed against who can overrule them. Note both in your next investment memo."
    }
   ]
+ },
+ {
+  "id": "belisarius-2026122815",
+  "title": "Belisarius",
+  "author": "Life and campaigns",
+  "color": "#33163f",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 904,
+  "source": "hourly",
+  "createdAt": 1798491203638,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Justinian's general who tried to win back the lost West",
+    "meaning": "Belisarius (c. 500–565) commanded for the Eastern Roman emperor Justinian I. In about a decade he fought Persia, crushed a revolt in the capital, and retook North Africa and much of Italy, with armies far smaller than the dream they served.",
+    "apply": "Write the one-line mission your team is serving this quarter. Check whether your resources actually match its size."
+   },
+   {
+    "type": "idea",
+    "text": "At Dara, he dug the battlefield before the enemy arrived",
+    "meaning": "In 530, facing a larger Persian army at Dara, Belisarius built ditches to shape where the enemy could attack and hid cavalry to strike their flank. Preparing the ground in advance turned a weaker force into the winner.",
+    "apply": "Before your next negotiation or pitch, set the agenda, data and frame yourself, so the other side argues on ground you chose."
+   },
+   {
+    "type": "idea",
+    "text": "Even great commanders lose: Callinicum came a year later",
+    "meaning": "In 531 his army was pushed into battle at Callinicum, partly by impatient troops, and was beaten. He kept his career because Dara had built trust, and because he learned to control when he fought, not just how.",
+    "apply": "Keep a short log of a recent loss: what you controlled and what you let others decide. Reclaim one of those decisions."
+   },
+   {
+    "type": "idea",
+    "text": "In the Nika riots, a cornered emperor chose to stay",
+    "meaning": "In 532 rioters in Constantinople burned much of the city and nearly toppled Justinian. Procopius says Empress Theodora talked him out of fleeing. Belisarius then trapped the crowd in the Hippodrome; tens of thousands died, a reminder of how brutal this loyalty could be.",
+    "apply": "When a crisis hits, name the one decision-maker and the one plan before acting. Panic spreads fastest where nobody owns the call."
+   },
+   {
+    "type": "idea",
+    "text": "He took back North Africa with about 15,000 men",
+    "meaning": "In 533 he sailed against the Vandal kingdom with a small expedition. He won at Ad Decimum, entered Carthage, and beat King Gelimer at Tricamarum. Strict discipline toward local Romans kept the population from turning against him.",
+    "apply": "Treat the customers or staff of a company you acquire or join like allies, not spoils. Their goodwill is part of the asset."
+   },
+   {
+    "type": "idea",
+    "text": "A rare honour: a triumph for a general, not an emperor",
+    "meaning": "Back in Constantinople in 534 he led captured Vandal treasure and Gelimer himself through the city. Such triumphs had long been reserved for emperors, so the honour also planted the suspicion that would follow him for life.",
+    "apply": "When you get public credit, share it upward and sideways the same day. Visible success without allies invites distrust."
+   },
+   {
+    "type": "idea",
+    "text": "He entered Naples through an old aqueduct",
+    "meaning": "During the Gothic War in 536, the siege of Naples stalled until soldiers crept through a disused aqueduct into the city. Belisarius won by looking for the overlooked route rather than adding force to the obvious one.",
+    "apply": "List the ways everyone attacks a problem you face, then spend 30 minutes on the route nobody uses: a channel, a data source, a buyer."
+   },
+   {
+    "type": "idea",
+    "text": "Holding Rome for a year against a much larger Gothic army",
+    "meaning": "After taking Rome, he was besieged there by King Vitiges from 537 to 538. With too few men he repaired walls, rationed food, sent for reinforcements and used mounted archers to raid. The Goths gave up first.",
+    "apply": "In a downturn, extend your runway before you need it: cut a cost, secure a credit line or lock in a key client now."
+   },
+   {
+    "type": "idea",
+    "text": "Offered a throne at Ravenna, he used it as a trick",
+    "meaning": "In 540 the besieged Goths offered to make him emperor of the West. He appeared to accept, entered Ravenna, and handed it to Justinian instead. His loyalty held, but the offer itself made the emperor wary of him.",
+    "apply": "If a rival or recruiter makes you a tempting offer, tell your boss early. Transparency protects trust better than quiet loyalty."
+   },
+   {
+    "type": "idea",
+    "text": "Under-supplied in his second Italian war, he could not win",
+    "meaning": "Sent back to Italy in 544 against the Gothic king Totila, he was given few troops and little money. Years of stalemate followed. The lesson: even the best operator fails when the sponsor won't fund the mission.",
+    "apply": "Before taking on a project, write down the budget and people it truly needs. Ask for them up front or reset the scope."
+   },
+   {
+    "type": "idea",
+    "text": "In old age, a few hundred veterans saved the capital",
+    "meaning": "In 559 Kutrigur raiders reached the outskirts of Constantinople. Recalled from retirement, Belisarius used a small core of veterans, ambush and noise to make his force seem larger, and drove them off.",
+    "apply": "Identify the few experienced people your team relies on in a crisis. Make sure their knowledge is written down this week."
+   },
+   {
+    "type": "idea",
+    "text": "The blind beggar story is a legend, not history",
+    "meaning": "He was accused of plotting in 562 and briefly disgraced, then restored, dying in 565. The tale that Justinian blinded him and left him begging appears centuries later. Much of what we know comes from Procopius, his secretary, who also wrote the hostile Secret History.",
+    "apply": "When a famous story drives a decision, find its original source. Check one 'everyone knows' claim in your next report."
+   }
+  ]
  }
 ]
