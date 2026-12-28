@@ -684,5 +684,90 @@
     "apply": "Before a big rollout, run the cheapest test that could prove you wrong, and decide the pass mark in advance."
    }
   ]
+ },
+ {
+  "id": "the-motivation-myth-2026122808",
+  "author": "Jeff Haden",
+  "cards": [
+   {
+    "apply": "Start one stalled task today for 20 minutes without waiting to feel ready, and notice how your mood changes after.",
+    "meaning": "Haden flips the usual order: we wait to feel inspired before starting, but the feeling mostly arrives after we see ourselves improve. Small successes create motivation, which fuels more effort and more success.",
+    "text": "Motivation is a result of progress, not its cause.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your quarterly goal once, then list the 2–3 daily actions it requires and track only those this week.",
+    "meaning": "A big goal is useful for choosing direction, but staring at it daily is discouraging because the gap looks huge. Once you have it, shift attention to the daily process that will get you there.",
+    "text": "Set the goal, then forget it and focus on routine.",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one goal into a fixed schedule: what you'll do, when, and for how long, written on your calendar.",
+    "meaning": "Results are the sum of countless repetitions of the right routine. If the process is sound and you follow it, the outcome largely takes care of itself.",
+    "text": "The process is where success actually happens.",
+    "type": "idea"
+   },
+   {
+    "apply": "Break this week's biggest deliverable into pieces small enough that you can finish one every day.",
+    "meaning": "Daily evidence of progress is what sustains effort over months. Haden argues for designing routines so you can succeed at something every day, building a habit of winning.",
+    "text": "Small wins keep you coming back tomorrow.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick tomorrow's first work task tonight and leave it open on your desk or screen.",
+    "meaning": "Relying on discipline in the moment invites failure when you're tired or busy. Deciding in advance what you'll do, and when, removes the daily negotiation with yourself.",
+    "text": "Willpower is unreliable; design your days instead.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one person who has done what you want, study their routine, and copy one element this week.",
+    "meaning": "Most goals have been reached by others who left a path. Following an established plan from someone successful beats improvising, especially early on when you don't know what works.",
+    "text": "Borrow a proven process rather than inventing your own.",
+    "type": "idea"
+   },
+   {
+    "apply": "For your current goal, write down the specific hours and activities you'll trade away to make room for it.",
+    "meaning": "Every serious goal demands time taken from something else. Haden suggests deciding up front what you're willing to give up, so the sacrifice doesn't ambush and derail you later.",
+    "text": "Count the cost before you commit to a goal.",
+    "type": "idea"
+   },
+   {
+    "apply": "List your active goals and pause all but one for the next month; tell anyone affected.",
+    "meaning": "Spreading effort across many ambitions dilutes progress on each and makes it harder to see wins. Concentrating on one lets the motivation from success build quickly.",
+    "text": "Focus on one major goal at a time.",
+    "type": "idea"
+   },
+   {
+    "apply": "Start a simple log of whether you completed your daily process, and review it every Friday.",
+    "meaning": "Tracking turns invisible improvement into something you can see, which is exactly what generates motivation. The measure should be the routine itself, not only the distant result.",
+    "text": "Measure your effort daily so progress becomes visible.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one skill you assume you're 'not good at' and schedule three short practice sessions this week.",
+    "meaning": "Haden argues that most people overrate innate gifts and underrate what consistent practice compounds into. Ordinary people achieve remarkable things by sticking with a sound process.",
+    "text": "Talent matters less than repeated, deliberate effort.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your daily routine and raise the difficulty of one element by about 10 percent.",
+    "meaning": "A process that is too easy produces no growth; one that is too hard leads to quitting. The sweet spot is challenging enough to improve yet achievable enough to repeat.",
+    "text": "Your routine should stretch you, but not break you.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick the smallest version of something you've been postponing and complete it before lunch today.",
+    "meaning": "Because motivation follows action, you don't need a special moment or burst of inspiration. Begin small, succeed, feel good, and repeat; the loop builds on itself.",
+    "text": "Success is a cycle you can start anywhere, any day.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a3a1a",
+  "createdAt": 1798466337102,
+  "library": "work",
+  "order": 897,
+  "shelf": "habits",
+  "source": "hourly",
+  "title": "The Motivation Myth"
  }
 ]
