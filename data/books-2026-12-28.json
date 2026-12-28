@@ -1109,5 +1109,90 @@
     "apply": "Make five dated predictions about your industry this week, each with a probability, and set a reminder to score them."
    }
   ]
+ },
+ {
+  "id": "unelected-power-2026122813",
+  "title": "Unelected Power",
+  "author": "Paul Tucker",
+  "color": "#14304a",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 902,
+  "source": "hourly",
+  "createdAt": 1798483985058,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Independent agencies need legitimacy, not just good results.",
+    "meaning": "Tucker, a former Bank of England deputy governor, argues that unelected power is only acceptable if it fits democratic values. Delivering low inflation is not enough; the public must be able to see why the power was handed over and how it is checked.",
+    "apply": "Pick one regulator or central bank decision that hits your portfolio this year. Write down who delegated that power and who can take it back."
+   },
+   {
+    "type": "idea",
+    "text": "Delegate only where commitment is worth more than flexibility.",
+    "meaning": "Handing a job to insulated technocrats makes sense when politicians face a strong temptation to break promises, as with printing money before elections. Where no credibility problem exists, elected officials should keep the decision.",
+    "apply": "When you assess a policy risk, ask whether the decision-maker can credibly commit. Price more volatility where the answer is no."
+   },
+   {
+    "type": "idea",
+    "text": "Society must have settled the goal before handing it off.",
+    "meaning": "Agencies should not be asked to pick among contested values. Delegation works only once the public broadly agrees on the objective, such as price stability, leaving the agency to deliver it rather than define it.",
+    "apply": "In your next team project, confirm the goal with the decision owner before you delegate execution. Don't let the doer quietly set the target."
+   },
+   {
+    "type": "idea",
+    "text": "The Principles for Delegation: purpose, powers, procedures, openness, emergencies.",
+    "meaning": "Tucker's design checklist says a regime needs a clear purpose and a monitorable objective, defined powers, set procedures, transparency, and a plan for what happens in a crisis. Missing any one invites mission creep or a loss of trust.",
+    "apply": "Run Tucker's five tests on one mandate you work with, such as a fund's investment policy. Flag the weakest element and propose a fix."
+   },
+   {
+    "type": "idea",
+    "text": "A target you can't monitor can't be held to account.",
+    "meaning": "If an agency's objective is vague, no one can tell whether it succeeded, so accountability turns into theatre. A numerical inflation target is powerful precisely because outsiders can check it.",
+    "apply": "Turn one vague goal on your desk into a number someone else could verify. Share it with your manager."
+   },
+   {
+    "type": "idea",
+    "text": "Keep distributional choices with elected politicians.",
+    "meaning": "Decisions that create clear winners and losers, like who gets bailed out or how fiscal costs are shared, are for elected leaders. Technocrats lack the mandate to decide who pays.",
+    "apply": "When modelling a stress scenario, separate what a central bank can do from what needs a fiscal decision. Treat the second as political risk, not a given."
+   },
+   {
+    "type": "idea",
+    "text": "Central banks risk becoming an overmighty citizen.",
+    "meaning": "After 2008, central banks gained power over credit, banks and asset prices. Tucker worries that if they become the default fixer for every problem, they turn into a third branch of government without the checks that come with one.",
+    "apply": "List the assets you hold that depend on central bank support. Ask what happens to each if that support is withdrawn or limited."
+   },
+   {
+    "type": "idea",
+    "text": "Monetary and credit policy form one money-credit constitution.",
+    "meaning": "Tucker treats money, banking regulation and crisis lending as a single system. Because private banks create most money, the rules on banks and the central bank's tools must be designed together, not as separate silos.",
+    "apply": "When analysing a bank stock, read its capital and liquidity rules alongside the rate outlook. They move the same earnings line."
+   },
+   {
+    "type": "idea",
+    "text": "In a crisis, lend only to fundamentally solvent firms.",
+    "meaning": "Following Bagehot's tradition, Tucker says a lender of last resort should lend to solvent but illiquid firms against good collateral. Lending to the insolvent hands public money to failing shareholders and creditors.",
+    "apply": "For any lender you cover, check how much high-quality collateral it could pledge in a run. That buffer is its real crisis lifeline."
+   },
+   {
+    "type": "idea",
+    "text": "Plan emergency powers before the emergency arrives.",
+    "meaning": "Crises tempt agencies to improvise far beyond their mandate. Tucker wants the limits of emergency action, and the point where the finance ministry must step in, written down in advance so improvisation stays legitimate.",
+    "apply": "Write a one-page playbook for a sharp market drawdown: what you'll do, what needs sign-off, and who decides. Agree it before it's needed."
+   },
+   {
+    "type": "idea",
+    "text": "Transparency and hearings keep unelected power honest.",
+    "meaning": "Tucker argues agencies must explain their reasoning publicly and face regular legislative scrutiny. Openness lets citizens judge the agency and lets markets anticipate it, which also makes policy more effective.",
+    "apply": "Read the minutes or testimony from the last central bank meeting relevant to you. Note one phrase that signals the next move."
+   },
+   {
+    "type": "idea",
+    "text": "Independence survives only if agencies resist mission creep.",
+    "meaning": "The more jobs central banks take on, the more political their choices become and the more their independence is questioned. Staying within a narrow, clear remit is what protects their freedom to act in their core area.",
+    "apply": "Audit your own role for mission creep this week. Drop or hand back one task that falls outside what you were hired to do."
+   }
+  ]
  }
 ]
