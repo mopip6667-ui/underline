@@ -1874,5 +1874,90 @@
     "apply": "Notice one place where a small abuse of process is being tolerated. Raise it now, before it becomes a pattern."
    }
   ]
+ },
+ {
+  "id": "quality-investing-2026122722",
+  "author": "Lawrence A. Cunningham, Torkell T. Eide & Patrick Hargreaves",
+  "cards": [
+   {
+    "apply": "List your five largest holdings and mark each 'compounder' or 'cheap'. Ask whether the cheap ones get better or worse the longer you hold them.",
+    "meaning": "The authors, from the London fund AKO Capital, argue that long-term returns come mostly from owning companies that compound value, not from buying mediocre ones at a discount. Time is the friend of a great business and the enemy of a poor one.",
+    "text": "Own great businesses, not cheap stocks",
+    "type": "idea"
+   },
+   {
+    "apply": "For one company you follow, chart ROIC against WACC over ten years. Note whether the gap is stable, widening or shrinking.",
+    "meaning": "A quality company earns returns on capital well above its cost of capital, and keeps doing so for years. The durability matters more than the peak level, because it lets profits be reinvested at high rates again and again.",
+    "text": "Quality starts with high, durable returns on capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Before praising a company's growth rate, check the incremental return on the capital it took to get there.",
+    "meaning": "Growth is welcome only when each extra unit of capital earns more than it costs. Growth at low returns can destroy value even while sales and headlines look impressive.",
+    "text": "Growth only creates value when returns beat the cost of capital",
+    "type": "idea"
+   },
+   {
+    "apply": "Write one sentence naming the specific advantage behind a stock's margins. If you can't, treat the margins as temporary.",
+    "meaning": "High margins alone prove little; the investor must identify why rivals can't compete them away. The book looks for concrete sources such as brands, switching costs, scale, networks and intangible know-how.",
+    "text": "A moat must be explained, not just observed",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the top three competitors and largest customers for one holding. Note who has the bargaining power.",
+    "meaning": "Consolidated industries with rational competitors, high entry barriers and little buyer power let good companies keep their returns. Fragmented, commoditised fields tend to compete returns down, however good the management.",
+    "text": "Industry structure shapes what any company can earn",
+    "type": "idea"
+   },
+   {
+    "apply": "Look up how a holding's prices moved during the last inflation spike, and whether volumes held up afterwards.",
+    "meaning": "A business that can raise prices without losing customers has value the customer can't easily replace. The authors favour products that are a small share of a customer's cost but important to the outcome.",
+    "text": "Pricing power is the clearest sign of strength",
+    "type": "idea"
+   },
+   {
+    "apply": "Estimate what share of a company's revenue recurs each year without a new sale, and track it over time.",
+    "meaning": "Repeat purchases, consumables, subscriptions and high switching costs make earnings more predictable. Predictable earnings let a company plan, invest through downturns and avoid desperate decisions.",
+    "text": "Recurring revenue and sticky customers reduce risk",
+    "type": "idea"
+   },
+   {
+    "apply": "Read a CEO's last three letters and list what they did with free cash flow. Compare it with what they said they would do.",
+    "meaning": "After funding operations, management chooses among reinvestment, acquisitions, dividends and buybacks. The book treats this choice as a core test of quality, since poor allocation can waste a great franchise.",
+    "text": "Judge managers by how they allocate capital",
+    "type": "idea"
+   },
+   {
+    "apply": "For any serial acquirer you own, compare organic growth with total growth and check returns on acquired capital.",
+    "meaning": "Large deals often transfer value to the seller, add complexity and dilute returns. Quality companies usually grow by reinvesting in their own business or through small, related deals they understand.",
+    "text": "Beware acquisitions that buy growth",
+    "type": "idea"
+   },
+   {
+    "apply": "Check a holding's proxy statement: what metrics drive executive bonuses, and over what time horizon?",
+    "meaning": "Durable companies tend to have aligned incentives, a long-term owner mindset and a culture that protects the customer relationship. Pay schemes tied to short-term earnings can quietly erode the franchise.",
+    "text": "Culture and incentives sustain an edge",
+    "type": "idea"
+   },
+   {
+    "apply": "For a quality stock on your watchlist, compute the growth implied by today's price and decide if it is realistic.",
+    "meaning": "Quality lowers risk but does not make price irrelevant. The authors still value companies on cash flows and accept that paying a very high multiple can leave years of weak returns.",
+    "text": "Even great companies can be bought too dear",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down the two developments that would break your thesis on a holding, and set a reminder to review them quarterly.",
+    "meaning": "Technology shifts, regulation and changing customer habits can erode moats that once looked permanent. The authors stress reviewing the thesis and learning from mistakes rather than holding on out of loyalty.",
+    "text": "The biggest risks are disruption and complacency",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a2414",
+  "createdAt": 1798429998258,
+  "library": "finance",
+  "order": 887,
+  "shelf": "foundations",
+  "source": "hourly",
+  "title": "Quality Investing"
  }
 ]
