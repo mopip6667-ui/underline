@@ -1364,5 +1364,90 @@
     "apply": "When a famous story drives a decision, find its original source. Check one 'everyone knows' claim in your next report."
    }
   ]
+ },
+ {
+  "id": "better-2026122816",
+  "author": "Atul Gawande",
+  "cards": [
+   {
+    "apply": "Score your own job on those three: where are you careless, where are you cutting ethical corners, where have you stopped trying new things?",
+    "meaning": "Gawande frames the whole book around three demands on anyone whose work carries risk. None needs genius; each needs steady attention to things that are easy to neglect when you are busy.",
+    "text": "Success in medicine rests on diligence, doing right, and ingenuity",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick the one boring control in your process (a checklist, a reconciliation) and audit how often it is actually done this week.",
+    "meaning": "Hospital infections kill many patients, yet staff wash their hands far less often than they should. Gawande shows that the hard part is not knowing what to do but doing a dull thing every single time.",
+    "text": "Hand-washing is simple, and hospitals still fail at it",
+    "type": "idea"
+   },
+   {
+    "apply": "Break your biggest goal into the repetitive field work it requires, then schedule that work as fixed blocks.",
+    "meaning": "Gawande follows vaccination drives in India where huge teams went door to door to immunise millions of children in days. Big results came from relentless, unglamorous logistics, not new science.",
+    "text": "Eradicating polio meant reaching every child, again and again",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next project, review the data on what went wrong and change one routine because of it.",
+    "meaning": "In Iraq and Afghanistan, military surgeons kept a much larger share of wounded soldiers alive than in past wars. Body armour, fast stabilising surgery near the front and quick evacuation, plus constant data review, drove it.",
+    "text": "Battlefield surgeons cut deaths by changing simple practices",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one grey-area situation in your role and decide now, in writing, how you will handle it.",
+    "meaning": "Gawande examines hard cases, such as physicians asked to take part in executions and the use of chaperones in intimate exams. Doing right means facing awkward situations directly rather than hiding behind rules.",
+    "text": "Doctors must decide where their duty ends",
+    "type": "idea"
+   },
+   {
+    "apply": "When a mistake happens on your team, disclose it early and fix it, rather than waiting to see who notices.",
+    "meaning": "Gawande argues the lawsuit system is slow, costly and erratic: many injured patients never get compensated, while doctors live in fear. He points toward approaches that pay injured patients more reliably.",
+    "text": "Malpractice suits rarely help the patients who were harmed",
+    "type": "idea"
+   },
+   {
+    "apply": "Map how your firm earns money from each product, then ask which incentives quietly steer your daily choices.",
+    "meaning": "Doctors spend real time and money fighting insurers over billing, and pay varies widely by specialty. Gawande is frank that money shapes what medicine gets practised and where doctors choose to work.",
+    "text": "Getting paid is a hidden part of medicine",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one losing project or position and set a clear rule for when you will cut it.",
+    "meaning": "Gawande writes about patients and doctors who push for aggressive treatment when it no longer helps. Sometimes the better act is to step back, though deciding when is genuinely hard.",
+    "text": "Knowing when to stop fighting is also a skill",
+    "type": "idea"
+   },
+   {
+    "apply": "Invent a simple 0-10 score for the outcome you care most about, and record it weekly.",
+    "meaning": "Virginia Apgar's ten-point score for newborns gave obstetrics a number to improve. Gawande shows how measuring outcomes pushed the field to standardise delivery and sharply reduce infant deaths.",
+    "text": "A simple score transformed childbirth",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the top performer in your field and study exactly what they do differently, not just their results.",
+    "meaning": "Gawande studied cystic fibrosis centres and found outcomes varied widely, with a few far ahead. Most care was average; the best centres were simply more relentless about every detail.",
+    "text": "Performance in medicine follows a bell curve",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one metric where you are average and set a target that puts you in the top tenth.",
+    "meaning": "At a leading cystic fibrosis centre, Gawande watched a doctor push patients and staff hard over small gains in lung function. Small, compounding improvements separated top results from the rest.",
+    "text": "The best practitioners hate being merely average",
+    "type": "idea"
+   },
+   {
+    "apply": "This week, count one thing about your work you have never measured, and write a short note on what you learn.",
+    "meaning": "Gawande ends with advice: ask an unscripted question, don't complain, count something, write something, and change. Each keeps you curious, measuring and improving instead of drifting.",
+    "text": "Five habits for becoming a positive deviant",
+    "type": "idea"
+   }
+  ],
+  "color": "#14403a",
+  "createdAt": 1798494793137,
+  "library": "finance",
+  "order": 905,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Better"
  }
 ]
