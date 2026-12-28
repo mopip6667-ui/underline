@@ -423,5 +423,96 @@
     "apply": "Write a short, honest origin story for a project you lead, including the messy parts. Share it with a new team member."
    }
   ]
+ },
+ {
+  "id": "the-crowd-2026122805",
+  "author": "Gustave Le Bon",
+  "cards": [
+   {
+    "apply": "List the 'crowds' your work answers to this week: markets, customers, social feeds. Ask which decision you're making to please them, not on the merits.",
+    "meaning": "Writing in 1895, Le Bon argued that as old religious and political beliefs crumbled, the masses were becoming the decisive force in politics. The book shaped Freud and was studied by later propagandists; its claims about race have long been discredited.",
+    "text": "The age we are about to enter will in truth be the era of crowds.",
+    "type": "quote"
+   },
+   {
+    "apply": "Before your next big group meeting, have everyone write their view privately first. Compare the notes with where the room ends up.",
+    "meaning": "Le Bon's 'law of the mental unity of crowds': once people gather around a shared focus, conscious personality fades and a collective mind takes over, with traits none of the individuals would show alone.",
+    "text": "A crowd develops one mind, unlike any of its members",
+    "type": "idea"
+   },
+   {
+    "apply": "For a hard call, ask the one person with the deepest expertise for a written view before the committee debates it.",
+    "meaning": "A crowd can only pool the ordinary qualities everyone shares, so Le Bon claims even an assembly of distinguished specialists decides general questions little better than an average gathering. Brilliance doesn't add up; mediocrity does.",
+    "text": "In crowds it is stupidity and not mother-wit that is accumulated.",
+    "type": "quote"
+   },
+   {
+    "apply": "Notice one moment this week when you agreed with a group faster than you would have alone. Revisit that view tomorrow, on your own.",
+    "meaning": "Isolated, a person may be cultivated; in a crowd, Le Bon says, he acts by instinct, with the violence and the enthusiasm of primitive beings, and can be led against his own obvious interests.",
+    "text": "By the mere fact that he forms part of an organised crowd, a man descends several rungs in the ladder of civilisation.",
+    "type": "quote"
+   },
+   {
+    "apply": "Put a name next to every action item and every recommendation in your next memo. Shared ownership often means no ownership.",
+    "meaning": "Because a crowd is anonymous, and so irresponsible, the feeling of accountability that restrains individuals disappears. Numbers also give each member a sense of invincible power, freeing instincts he would otherwise check.",
+    "text": "Anonymity dissolves the sense of responsibility",
+    "type": "idea"
+   },
+   {
+    "apply": "When a market or office rumour spreads, trace it to its first source before acting. Ask what you'd believe if you'd heard it alone.",
+    "meaning": "Le Bon compares the crowd member to a hypnotised subject: suggestion and contagion bend every mind the same way, so strongly that even personal interest gives way. He adds that contagion can act at a distance, without physical gathering.",
+    "text": "Feelings spread through a crowd like contagion",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next pitch to a wide audience, give the simple message first, then put the caveats in writing for the people who decide.",
+    "meaning": "Crowds feel in extremes and only respond to excessive sentiments, so they demand the same exaggeration from their heroes. Nuance, which needs doubt, has no hold on them.",
+    "text": "The simplicity and exaggeration of the sentiments of crowds have for result that a throng knows neither doubt nor uncertainty.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one shared cause on your team and frame it as a mission, not a metric. People give more to a purpose than to a target.",
+    "meaning": "Le Bon insists crowds are not only destructive: skilfully influenced, they show devotion and self-sacrifice no individual reasoner would. Such heroism is largely unconscious, he says, but it is the kind from which history is made.",
+    "text": "Crowds can rise to heroism as easily as to cruelty",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn the key number in your next report into one concrete picture: a single customer, a single deal, a single building.",
+    "meaning": "Crowds aren't moved by reasoning but by vivid pictures: a single striking event impresses them more than a hundred quiet facts. Whoever wants to sway them must make ideas visible.",
+    "text": "A crowd thinks in images, and the image itself immediately calls up a series of other images, having no logical connection with the first.",
+    "type": "quote"
+   },
+   {
+    "apply": "Find one buzzword in your company's strategy deck. Write down what it concretely commits you to; if you can't, replace it.",
+    "meaning": "Words like democracy, liberty or equality, Le Bon notes, carry a mysterious power precisely because their meaning is vague. Their images shift from age to age and people to people while the formulas stay the same.",
+    "text": "The power of words is bound up with the images they evoke, and is quite independent of their real significance.",
+    "type": "quote"
+   },
+   {
+    "apply": "When an investment story feels exciting, separate the narrative from the cash flows. Price only what you can verify.",
+    "meaning": "Le Bon says the masses have never thirsted after truth and turn aside from evidence they dislike. Illusions, he argues, have driven civilisations more than reason, which is why those who sell hope gain followers.",
+    "text": "Whoever can supply them with illusions is easily their master; whoever attempts to destroy their illusions is always their victim.",
+    "type": "quote"
+   },
+   {
+    "apply": "Audit one belief you hold because you've heard it often. Look for the original evidence behind it this week.",
+    "meaning": "Leaders, often themselves hypnotised by an idea, persuade by bold assertion free of proof, repeated until it is taken as truth, then spread by contagion. Over time this gives an idea prestige, the force that silences criticism.",
+    "text": "Leaders win crowds by affirmation, repetition and contagion",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask one 'obvious' question about an expert's or a company's reputation you've been taking for granted. See whether the answer holds up.",
+    "meaning": "Prestige, from name, fortune or personal magnetism, works by paralysing our critical faculty. Once it is openly doubted, Le Bon says, it collapses, and failure destroys it quickly.",
+    "text": "From the moment prestige is called in question it ceases to be prestige.",
+    "type": "quote"
+   }
+  ],
+  "color": "#3a2a14",
+  "createdAt": 1798455256041,
+  "library": "psych",
+  "order": 894,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "The Crowd"
  }
 ]
