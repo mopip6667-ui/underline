@@ -1194,5 +1194,90 @@
     "apply": "If you manage someone, give them one stretch assignment this month and schedule a feedback chat for when it's done."
    }
   ]
+ },
+ {
+  "id": "information-rules-2026122914",
+  "title": "Information Rules",
+  "author": "Carl Shapiro & Hal R. Varian",
+  "color": "#1b2f52",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 927,
+  "source": "hourly",
+  "createdAt": 1798573994412,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Technology changes. Economic laws do not.",
+    "meaning": "Writing at the height of the dot-com boom, two economists argued the internet needed no 'new economy'. Old tools like pricing, switching costs and network effects explain who wins in tech, if you know where to look.",
+    "apply": "Take the hottest tech story you're following and name the plain economic force behind it: scale, lock-in, or network effects."
+   },
+   {
+    "type": "idea",
+    "text": "Information is expensive to make and almost free to copy.",
+    "meaning": "Software, music and data carry high fixed costs and near-zero marginal costs. That cost structure pushes competitive markets toward price wars, so lasting profits need differentiation, scale or lock-in.",
+    "apply": "For one digital business you cover, estimate fixed versus marginal cost. If marginal cost is near zero, ask what stops prices falling to it."
+   },
+   {
+    "type": "idea",
+    "text": "Price by value to the buyer, not by cost.",
+    "meaning": "Because copying costs almost nothing, cost-plus pricing makes no sense for information goods. The authors urge pricing to customer value, which differs widely from one buyer to the next.",
+    "apply": "For one product you sell or analyse, list two customer groups and what each would really pay. Note how far apart the numbers are."
+   },
+   {
+    "type": "idea",
+    "text": "Offer versions so customers sort themselves by price.",
+    "meaning": "Versioning means selling the same core product in tiers: faster, fuller or earlier for those who value it most. Buyers reveal what they'll pay by which version they choose.",
+    "apply": "Look at a SaaS company's pricing page. Identify which feature separates the tiers and who each tier is built to capture."
+   },
+   {
+    "type": "idea",
+    "text": "When unsure, offer three versions: many buyers choose the middle.",
+    "meaning": "The authors call this the Goldilocks approach. People tend to avoid extremes, so adding a premium tier can lift sales of the middle one, and makes the middle look reasonable.",
+    "apply": "If you're pitching a fee or a deal structure this week, frame it as three options with your preferred one in the middle."
+   },
+   {
+    "type": "idea",
+    "text": "Learn about customers, then tailor prices and products.",
+    "meaning": "Digital sales let firms observe what each buyer looks at and buys. That data supports personalised offers and prices, which mass-market sellers could never do.",
+    "apply": "Check what customer data your own team collects but never uses for pricing or targeting. Pick one use to test."
+   },
+   {
+    "type": "idea",
+    "text": "Lock-in appears wherever switching costs are high.",
+    "meaning": "Contracts, training, data formats, durable purchases and loyalty schemes all make switching costly. Lock-in is the norm in information industries, not the exception, and it shapes the whole customer relationship.",
+    "apply": "List the switching costs a customer faces leaving a company you cover: data, retraining, contracts. Rank them by size."
+   },
+   {
+    "type": "idea",
+    "text": "A customer is worth roughly their switching costs plus your edge.",
+    "meaning": "The authors argue the value of a locked-in customer roughly equals total switching costs plus any quality or cost advantage you hold. Firms often overpay to win customers who aren't truly locked in.",
+    "apply": "When a company touts customer acquisition, compare the price paid per customer with a realistic estimate of what keeps them."
+   },
+   {
+    "type": "idea",
+    "text": "Network effects make the strong stronger and the weak weaker.",
+    "meaning": "When a product grows more useful as more people use it, positive feedback sets in. Small leads can snowball into dominance, which is why many network markets tip to one winner.",
+    "apply": "For a platform you follow, ask whether each new user makes it better for existing ones. If not, its moat may be weaker than it looks."
+   },
+   {
+    "type": "idea",
+    "text": "In network markets, expectations can decide the winner.",
+    "meaning": "Buyers want to join the network they expect to win, so belief becomes self-fulfilling. Firms fight with preannouncements, alliances and visible commitments to convince the market they will prevail.",
+    "apply": "In your next pitch, show evidence of momentum, such as partners, adoption or commitments, rather than only product features."
+   },
+   {
+    "type": "idea",
+    "text": "Choose between a small share of a big pie or control.",
+    "meaning": "Opening a technology to rivals can grow the market faster, while keeping control captures more of a smaller one. The authors frame this openness-versus-control trade-off as central to tech strategy.",
+    "apply": "For a company with its own ecosystem, ask whether opening up would grow total value more than it shrinks its share."
+   },
+   {
+    "type": "idea",
+    "text": "Protect intellectual property to maximise its value, not its lockup.",
+    "meaning": "Strict rights control can cost more than it saves. The authors note Hollywood fought the VCR, yet video rentals became a major source of studio revenue. Free samples and easy sharing can widen the market.",
+    "apply": "Find one piece of your work or product kept behind a wall. Consider whether a free sample would bring in more paying users."
+   }
+  ]
  }
 ]
