@@ -593,5 +593,90 @@
   "source": "hourly",
   "title": "Lise Meitner: A Life in Physics",
   "id": "lise-meitner-a-life-in-physics-2026122906"
+ },
+ {
+  "author": "J. Bradford DeLong",
+  "cards": [
+   {
+    "apply": "Pick one cost line in your work that has fallen for decades. Ask what it would mean for your forecasts if that trend stopped.",
+    "meaning": "DeLong calls 1870 to 2010 the 'long twentieth century'. For the first time, productivity grew faster than population could swallow it, so living standards in rich countries rose roughly twentyfold.",
+    "text": "Around 1870, humanity finally escaped the poverty trap.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a business reports growth, split it into volume versus per-unit gains. Only the second makes each customer or worker better off.",
+    "meaning": "Pre-industrial technology improved slowly, and each gain led to more children rather than higher incomes. Most people stayed near subsistence for millennia, which is why the break after 1870 is so remarkable.",
+    "text": "Before 1870, Malthus won: gains became more mouths, not better lives.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which of the three your company relies on most: R&D pipeline, organisational scale, or global reach. Is that the one you invest in most?",
+    "meaning": "The industrial research lab made invention a routine process, the modern corporation scaled it, and cheap shipping and the telegraph spread it worldwide. Together they turned discovery into a steady engine.",
+    "text": "Three inventions unlocked growth: research labs, corporations, globalization.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before overriding a price signal in a model, list the information the market might have that you don't.",
+    "meaning": "DeLong credits Hayek's insight that prices pool scattered knowledge no planner could gather. Markets coordinate billions of decisions and drive growth with no one in charge.",
+    "text": "Hayek: the market is a powerful crowdsourcing calculator.",
+    "type": "idea"
+   },
+   {
+    "apply": "When sizing a market, separate people who need the product from people able to pay. Your TAM is the second group.",
+    "meaning": "A market serves wants backed by purchasing power, not needs. DeLong stresses that this makes the market efficient yet indifferent to fairness, which is why its outcomes can be unjust even when they are productive.",
+    "text": "But markets only hear people who have money.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at a cost-cutting plan you're backing. Note which workers or communities lose, and how they might respond.",
+    "meaning": "Karl Polanyi argued people expect stable communities, decent incomes and secure jobs. When markets tear these up, people push back, sometimes through politics that threatens the market order itself.",
+    "text": "Polanyi: people believe they have rights markets won't honour.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one supply chain or holding for a sudden break in trade between two major economies.",
+    "meaning": "Before World War I, trade, migration and capital flowed freely. The war, and the failure to rebuild that order afterwards, wrecked decades of integration and set up the economic chaos that followed.",
+    "text": "The first globalization died in the trenches of 1914.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reading a recession forecast, check what it assumes about central bank and fiscal response. That often decides the outcome.",
+    "meaning": "DeLong argues that clinging to the gold standard and austerity turned a downturn into a catastrophe. Keynes' lesson was that governments must sustain total demand when private spending collapses.",
+    "text": "The Great Depression was above all a failure of policy.",
+    "type": "idea"
+   },
+   {
+    "apply": "Read one long-run chart of real wages versus productivity for your country. Note when the two lines began to separate.",
+    "meaning": "Post-war social democracy paired markets with welfare states, strong unions and Keynesian management. The result was the fastest broad-based growth rich countries had ever seen, a period the French call the Thirty Glorious Years.",
+    "text": "After 1945, the North Atlantic married Hayek and Polanyi.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare a company's margins today with the 1970s. Ask how much of the gain came from labour's bargaining power shrinking.",
+    "meaning": "High inflation and slowing growth discredited the post-war deal. From around 1980, leaders like Thatcher and Reagan leaned harder on markets, cutting taxes, unions and regulation, with growth that was less widely shared.",
+    "text": "The 1970s inflation opened the door to the neoliberal turn.",
+    "type": "idea"
+   },
+   {
+    "apply": "When pricing emerging-market risk, look at institutional quality, not just GDP growth. It shaped who caught up.",
+    "meaning": "Most of the long century's gains went to the North Atlantic and later parts of East Asia. Many countries saw gaps with rich nations widen, because institutions and access to technology diverged.",
+    "text": "Growth never spread evenly; the global South largely fell behind.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down what 'enough' looks like for you this year. Then name one thing beyond money you want to improve.",
+    "meaning": "By 2010, rich countries had the material means for a good life for all, yet growth slowed after the 2008 crisis and anxiety rose. DeLong's verdict: baking the bigger pie proved easier than slicing and enjoying it.",
+    "text": "We got the wealth, but we are only slouching towards utopia.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1f45",
+  "createdAt": 1798548780570,
+  "library": "finance",
+  "order": 920,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "Slouching Towards Utopia",
+  "id": "slouching-towards-utopia-2026122907"
  }
 ]
