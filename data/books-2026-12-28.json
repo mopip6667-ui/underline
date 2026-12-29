@@ -1619,5 +1619,90 @@
     "apply": "Pick one underperformer and diagnose the cause: skill, will, or circumstance. Tailor your support to that cause."
    }
   ]
+ },
+ {
+  "id": "the-spartan-regime-2026122819",
+  "title": "The Spartan Regime",
+  "author": "Paul A. Rahe",
+  "color": "#3a1a10",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 908,
+  "source": "hourly",
+  "createdAt": 1798505583370,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Sparta was a regime, not just an army",
+    "meaning": "Rahe reads Sparta the way ancient political thinkers did: as a whole way of life designed by law. Its famous soldiers were the product of a deliberate constitution, education and social order, not of raw toughness alone.",
+    "apply": "Look at one team result you admire and map the system behind it: hiring, training, incentives. Copy one piece of the system, not the result."
+   },
+   {
+    "type": "idea",
+    "text": "Every institution served one aim: survival as free men",
+    "meaning": "The Spartans' overriding goal was to stay independent and never fall under another's rule. Rahe argues that this single purpose explains customs that otherwise look strange or cruel.",
+    "apply": "Write your team's one non-negotiable goal in a sentence. Then check whether each recurring meeting or process actually serves it."
+   },
+   {
+    "type": "idea",
+    "text": "The helots were Sparta's permanent internal danger",
+    "meaning": "A small citizen body ruled a far larger subject population of helots in Laconia and Messenia. Fear of a helot revolt, Rahe shows, shaped Spartan life at home and its caution abroad.",
+    "apply": "Name the biggest internal risk your business carries, like a key-person or customer concentration. Note how it should limit the risks you take elsewhere."
+   },
+   {
+    "type": "idea",
+    "text": "A mixed constitution balanced kings, elders and ephors",
+    "meaning": "Sparta had two kings, a council of elders, annually elected ephors and an assembly of citizens. Ancient writers admired how these parts checked one another and kept the regime stable for centuries.",
+    "apply": "Before a big decision, make sure at least two people with different roles must sign off. Balanced checks catch what a single owner misses."
+   },
+   {
+    "type": "idea",
+    "text": "The agoge turned boys into equals",
+    "meaning": "Spartan boys went through a hard, communal state education that drilled endurance, obedience and shame at failure. Its purpose was to make citizens think of themselves as 'Equals' bound to the city before family.",
+    "apply": "Design a short onboarding ritual that every new hire goes through the same way. Shared hardship or shared standards build a common identity fast."
+   },
+   {
+    "type": "idea",
+    "text": "Common messes made citizenship a daily habit",
+    "meaning": "Each Spartan man belonged to a dining group and had to contribute food to it. Missing contributions could cost him full citizenship, so public duty was tied to the most ordinary part of daily life.",
+    "apply": "Attach one small, regular team habit to your core values, like a weekly review everyone contributes to. Values stick when they are routine."
+   },
+   {
+    "type": "idea",
+    "text": "Lycurgus is a founding legend more than a person",
+    "meaning": "Spartans credited their laws to the lawgiver Lycurgus, but ancient sources disagree on when or whether he lived. Historians still debate how much of the system was one man's work and how much grew over time.",
+    "apply": "When you tell your company's origin story, separate the myth from the record. Myths can inspire, but decisions should rest on what actually happened."
+   },
+   {
+    "type": "idea",
+    "text": "Moderation and piety were civic virtues",
+    "meaning": "Spartans prized self-restraint, reverence for the gods and respect for elders. Religious festivals and omens could delay campaigns, which outsiders mocked but which reinforced discipline and unity.",
+    "apply": "Pick one restraint you will keep this week, like no reactive decisions after 6 p.m. Self-control is a competitive edge when others act on impulse."
+   },
+   {
+    "type": "idea",
+    "text": "Small numbers forced a cautious grand strategy",
+    "meaning": "Because full citizens were few and hard to replace, every battle risked the regime itself. Rahe argues Sparta therefore preferred defense, deterrence and alliances over adventures far from home.",
+    "apply": "Before committing scarce people to a new project, ask what happens if it fails. Protect the irreplaceable core before chasing growth."
+   },
+   {
+    "type": "idea",
+    "text": "The Peloponnesian League was a defensive shield",
+    "meaning": "Sparta built a web of allies across the Peloponnese, above all to contain its rival Argos and keep helots from finding outside help. The alliance kept enemies away from Spartan territory.",
+    "apply": "List the partners who protect your weakest flank, such as suppliers or distributors. Invest in one of those relationships this week."
+   },
+   {
+    "type": "idea",
+    "text": "Persia forced Sparta onto a wider stage",
+    "meaning": "When the Persian Empire threatened Greece, Sparta reluctantly took the lead of the Greek resistance. Rahe shows the strain this put on a regime built to stay close to home.",
+    "apply": "When an outside shock pulls you beyond your core, decide upfront how long you will stay out there and what you will hand back to others."
+   },
+   {
+    "type": "idea",
+    "text": "Strength built on rigidity carries hidden costs",
+    "meaning": "The same strict order that made Sparta formidable also made it slow to adapt and fearful of change. Rahe's portrait invites readers to weigh discipline against flexibility.",
+    "apply": "Find one rule on your team that made sense once but now slows you down. Propose a review of it rather than defending it by habit."
+   }
+  ]
  }
 ]
