@@ -1279,5 +1279,90 @@
     "apply": "Find one piece of your work or product kept behind a wall. Consider whether a free sample would bring in more paying users."
    }
   ]
+ },
+ {
+  "title": "The Big Fat Surprise",
+  "author": "Nina Teicholz",
+  "color": "#4a2c0e",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 928,
+  "source": "hourly",
+  "createdAt": 1798577596658,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A whole nation's diet rested on a shaky hypothesis.",
+    "meaning": "Teicholz argues that the advice to cut fat, especially saturated fat, became official policy long before strong evidence existed. Her book traces how one idea, the diet-heart hypothesis, hardened into consensus and reshaped what Americans ate.",
+    "apply": "Pick one 'everyone knows' assumption in your sector thesis and trace it back to its original evidence."
+   },
+   {
+    "type": "idea",
+    "text": "Ancel Keys won the argument through force of personality.",
+    "meaning": "Physiologist Ancel Keys championed the idea that dietary fat raises cholesterol and causes heart disease. Teicholz shows how his drive and status, including a seat on an American Heart Association committee and a 1961 Time cover, helped his view prevail over doubters.",
+    "apply": "When one expert dominates a debate, read the strongest critic too before you form a view."
+   },
+   {
+    "type": "idea",
+    "text": "Selective data can make a weak link look strong.",
+    "meaning": "Keys's early chart linking fat intake to heart deaths used a handful of countries; critics Yerushalmy and Hilleboe noted the link weakened when more nations were included. Teicholz says his later Seven Countries Study also chose its populations rather than sampling them.",
+    "apply": "Ask for the full dataset behind any striking chart in a pitch, not just the points shown."
+   },
+   {
+    "type": "idea",
+    "text": "Some famous data came from people who were fasting.",
+    "meaning": "Teicholz highlights that part of the Crete diet survey in the Seven Countries Study was taken during Lent, when Orthodox Christians avoid meat and dairy. That may have understated how much animal food Cretans normally ate, weakening a core pillar of the low-fat case.",
+    "apply": "Check when and how a key data series was collected before extrapolating it."
+   },
+   {
+    "type": "idea",
+    "text": "Correlation studies can't carry the weight of policy.",
+    "meaning": "Most early evidence came from observational studies, which show associations but not cause. Teicholz argues that big policy decisions were built on such studies, while the controlled trials that could test cause were small, short or inconclusive.",
+    "apply": "Label each driver in your model as 'proven cause' or 'correlation' and stress-test the latter."
+   },
+   {
+    "type": "idea",
+    "text": "Contrary evidence was often sidelined, not refuted.",
+    "meaning": "Teicholz recounts researchers such as George Mann, who studied the high-fat diet of the Maasai, and Pete Ahrens, who questioned the hypothesis. She argues their findings were ignored or their funding suffered, rather than their arguments being answered.",
+    "apply": "Keep a running file of facts that contradict your thesis and review it monthly."
+   },
+   {
+    "type": "idea",
+    "text": "Official guidelines turned a hypothesis into national advice.",
+    "meaning": "The 1977 McGovern Senate committee's Dietary Goals and the 1980 Dietary Guidelines told Americans to eat less fat and more carbohydrates. Teicholz argues this locked the low-fat view into schools, hospitals and food labels for decades.",
+    "apply": "When a regulator codifies a view, map which companies win and lose if that view later reverses."
+   },
+   {
+    "type": "idea",
+    "text": "The biggest low-fat trial disappointed its backers.",
+    "meaning": "The Women's Health Initiative put tens of thousands of women on a low-fat diet. Teicholz notes it found no significant drop in heart disease or breast cancer, a result she says should have prompted a rethink but largely did not.",
+    "apply": "Write down in advance what result would prove your thesis wrong, then honour it."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting animal fat pushed industry toward trans fats.",
+    "meaning": "As butter and lard fell out of favour, food makers turned to partially hydrogenated vegetable oils, pioneered by Crisco in 1911. Teicholz shows that advocacy groups even promoted these trans fats, which were later found harmful and phased out in the US.",
+    "apply": "For any product reformulation in your coverage, ask what the substitute ingredient's own risks are."
+   },
+   {
+    "type": "idea",
+    "text": "Swapping fats creates new, less-studied problems.",
+    "meaning": "Teicholz argues that replacing trans fats with heated liquid vegetable oils in fryers can produce oxidation products such as aldehydes. Her point is that each fix was adopted faster than its side effects were studied.",
+    "apply": "Before backing a 'safer' alternative, look for long-run data on it, not just the old product's flaws."
+   },
+   {
+    "type": "idea",
+    "text": "The Mediterranean diet's evidence is thinner than its fame.",
+    "meaning": "Teicholz argues the Mediterranean diet was popularised through conferences and promotion, some backed by the olive oil industry, and that its trial support is weaker than its reputation. Many nutrition scientists dispute her reading and still favour it.",
+    "apply": "Check who funded the research behind a popular consumer trend before sizing its market."
+   },
+   {
+    "type": "idea",
+    "text": "Fat may not be the villain; carbs deserve scrutiny.",
+    "meaning": "Teicholz concludes that trials such as Israel's DIRECT study, where a low-carb diet did as well or better than low-fat, suggest refined carbohydrates matter more than fat. Critics say she understates saturated fat's risks, so the debate remains open.",
+    "apply": "Revisit one consensus view in your field this week and ask what would change if it flipped."
+   }
+  ],
+  "id": "the-big-fat-surprise-2026122915"
  }
 ]
