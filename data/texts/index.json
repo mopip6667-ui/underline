@@ -59,7 +59,8 @@
   "second-treatise-of-government-2026122721": "second-treatise-of-government.json",
   "the-crowd-2026122805": "le-bon-the-crowd.json",
   "on-clemency-2026122818": "on-clemency.json",
-  "how-the-other-half-lives-2026122820": "how-the-other-half-lives.json"
+  "how-the-other-half-lives-2026122820": "how-the-other-half-lives.json",
+  "reflections-on-the-revolution-in-france-2026122909": "reflections-on-the-revolution-in-france.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -126,7 +127,8 @@
   "secondtreatiseofgovernment": "second-treatise-of-government.json",
   "crowd": "le-bon-the-crowd.json",
   "onclemency": "on-clemency.json",
-  "howtheotherhalflives": "how-the-other-half-lives.json"
+  "howtheotherhalflives": "how-the-other-half-lives.json",
+  "reflectionsontherevolutioninfrance": "reflections-on-the-revolution-in-france.json"
  },
  "meta": {
   "apology.json": {
@@ -448,6 +450,11 @@
    "title": "How the Other Half Lives",
    "author": "Jacob A. Riis",
    "chapters": 30
+  },
+  "reflections-on-the-revolution-in-france.json": {
+   "title": "Reflections on the Revolution in France",
+   "author": "Edmund Burke",
+   "chapters": 13
   }
  }
 }

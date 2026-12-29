@@ -763,5 +763,96 @@
     "apply": "When someone says 'we'll figure it out once we start', ask for the plan for the two biggest unknowns first."
    }
   ]
+ },
+ {
+  "id": "reflections-on-the-revolution-in-france-2026122909",
+  "title": "Reflections on the Revolution in France",
+  "author": "Edmund Burke",
+  "color": "#2a3a12",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 922,
+  "source": "hourly",
+  "createdAt": 1798556012058,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Principles mean nothing until you see the circumstances.",
+    "meaning": "Burke opens by refusing to cheer French 'liberty' in the abstract. Circumstances, he writes, give every political principle its colour; the same freedom can bless or ruin depending on how it is joined to order, morals and sound government.",
+    "apply": "Before backing a bold proposal at work this week, write down the specific conditions it needs to succeed, and check whether they exist here."
+   },
+   {
+    "type": "quote",
+    "text": "A state without the means of some change is without the means of its conservation.",
+    "meaning": "Burke is often cast as simply anti-change, but he argues the opposite: a system that cannot correct itself will eventually break. England's 1688 settlement worked because it reformed the faulty part while keeping the rest intact.",
+    "apply": "Pick one process you defend at work and name one small fix that would make it last longer. Propose that fix rather than waiting for a rebuild."
+   },
+   {
+    "type": "idea",
+    "text": "Treat your liberties as an inheritance, not a blank slate.",
+    "meaning": "From Magna Carta to the 1689 Declaration of Right, Burke says, the English claimed freedoms as an 'entailed inheritance' from their ancestors. Framing rights as inherited gives them weight, continuity and a duty to pass them on improved.",
+    "apply": "When you inherit a team, client or codebase, list what previous owners got right before you change anything. Keep those and build on them."
+   },
+   {
+    "type": "quote",
+    "text": "People will not look forward to posterity, who never look backward to their ancestors.",
+    "meaning": "Burke links respect for the past to care for the future. A generation that sees itself as the first to think will feel no duty to those who follow; inheritance, he says, secures what is gained 'without at all excluding a principle of improvement.'",
+    "apply": "Read the history of one decision your firm made years ago before overturning it. Ask what the people who made it knew that you might not."
+   },
+   {
+    "type": "idea",
+    "text": "Perfect theories of rights break down in practice.",
+    "meaning": "Burke grants that natural rights exist, but says 'their abstract perfection is their practical defect.' Claim a right to everything and you want everything; real government must balance competing needs, including the need to restrain passions.",
+    "apply": "When a debate stalls on principle, move it to trade-offs: what does each option cost, and who bears it? Put numbers on the table."
+   },
+   {
+    "type": "quote",
+    "text": "Government is a contrivance of human wisdom to provide for human wants.",
+    "meaning": "For Burke, government is a practical tool, not a philosophical proof. Its test is whether it meets real needs, and one of those needs is a check on our own appetites, which no one can supply for themselves.",
+    "apply": "Judge one internal rule or policy this week by a single test: which real need does it meet? Scrap or simplify any that meet none."
+   },
+   {
+    "type": "quote",
+    "text": "To be attached to the subdivision, to love the little platoon we belong to in society, is the first principle (the germ, as it were) of public affections.",
+    "meaning": "Love of country and of mankind, Burke argues, grows outward from loyalty to the small groups we actually belong to: family, town, trade. Destroy those attachments and public spirit has nothing to grow from.",
+    "apply": "Invest in your own 'little platoon' this week: one concrete act for your immediate team, such as unblocking a colleague or crediting their work publicly."
+   },
+   {
+    "type": "quote",
+    "text": "But the age of chivalry is gone. That of sophisters, economists, and calculators has succeeded",
+    "meaning": "Writing of the mob that seized Marie Antoinette at Versailles in 1789, Burke mourns a lost code of honour and restraint. Critics like Thomas Paine mocked the passage as pity for the plumage while forgetting the dying bird.",
+    "apply": "Notice where pure calculation is driving a decision in your work. Ask what unwritten norms of trust or decency the numbers are ignoring."
+   },
+   {
+    "type": "idea",
+    "text": "Prejudice is a bank of wisdom built over ages.",
+    "meaning": "Burke defends 'prejudice' as habits and instincts that store the lessons of generations. Each person's private stock of reason is small, so it is wiser to draw on 'the general bank and capital of nations and of ages' than to reason everything afresh.",
+    "apply": "Before discarding an industry rule of thumb, such as a valuation norm or underwriting limit, find out why it arose. Test it on past data first."
+   },
+   {
+    "type": "quote",
+    "text": "Kings will be tyrants from policy, when subjects are rebels from principle.",
+    "meaning": "Burke warns that a society that treats rebellion as a duty invites rulers to rule by fear. His prediction was dark but prescient: the Terror followed in 1793–94, and he foresaw a popular general seizing power, as Napoleon later did.",
+    "apply": "When a team loses trust in its leaders, fix the cause early. Hold one candid conversation this week before suspicion hardens on both sides."
+   },
+   {
+    "type": "quote",
+    "text": "Rage and frenzy will pull down more in half an hour than prudence, deliberation, and foresight can build up in a hundred years.",
+    "meaning": "Destruction, Burke notes, needs no skill; any mob can do it. The real test of statesmanship is reforming while preserving, which is slow and difficult. Defects in old institutions are easy to point out, and easy to overvalue.",
+    "apply": "Before you cancel a project or reorganise a team, write what took years to build and would be lost. Weigh that before acting."
+   },
+   {
+    "type": "quote",
+    "text": "Good order is the foundation of all good things.",
+    "meaning": "Near the end, discussing public finance, Burke says a state must balance what citizens can earn against what it demands of them. Prosperity, learning and liberty all depend first on stable order and respected law.",
+    "apply": "In any investment or property thesis, check the rule of law: contract enforcement, property rights and tax stability. Flag weak spots in your notes."
+   },
+   {
+    "type": "idea",
+    "text": "The famous 'triumph of evil' line is not in this book.",
+    "meaning": "'The only thing necessary for the triumph of evil is for good men to do nothing' is widely credited to Burke, but no source in his writings has been found. His closest real thought, from 1770, is that bad men combine, so good men must associate.",
+    "apply": "Before quoting a famous line in a deck or memo, spend two minutes checking its source. Use the verified wording, or drop it."
+   }
+  ]
  }
 ]
