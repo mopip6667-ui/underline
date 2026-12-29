@@ -423,5 +423,90 @@
     "apply": "Add a 20-minute walk to your lunch break this week and see if your afternoon focus changes."
    }
   ]
+ },
+ {
+  "id": "cyropaedia-2026122905",
+  "title": "Cyropaedia",
+  "author": "Xenophon",
+  "color": "#5a1e1e",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 918,
+  "source": "hourly",
+  "createdAt": 1798541696388,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Ruling people is harder than ruling any other creature.",
+    "meaning": "Xenophon opens by noting that herds obey herdsmen, while men revolt against nearly every ruler. Cyrus is his test case: a leader whom vast, varied peoples followed willingly. The whole book asks how that is possible.",
+    "apply": "List the people who report to you or rely on you. For each, ask: do they follow because they must, or because they want to?"
+   },
+   {
+    "type": "quote",
+    "text": "\"We could not but conclude that man is by nature fitted to govern all creatures, except his fellow-man.\"",
+    "meaning": "Xenophon's starting puzzle (Book I). Command over others is easy to claim and hard to keep; consent is the rare thing. He then argues Cyrus proves it can be won by knowledge and character, not force alone.",
+    "apply": "Before your next team decision, explain your reasoning in two sentences people can agree or disagree with, instead of just announcing it."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders are formed by early training in self-restraint and fairness.",
+    "meaning": "Xenophon describes an idealised Persian education where boys learn justice, obedience, endurance and moderate eating in public schools. He is partly describing Sparta-like ideals he admired, not a reliable record of real Persia.",
+    "apply": "Pick one discipline you want your habits to model, such as punctuality or plain speaking, and hold it every day this week."
+   },
+   {
+    "type": "quote",
+    "text": "\"Whereupon, without more ado, the boy Cyrus took first one dish and then another and gave them to the attendants\"",
+    "meaning": "At his grandfather Astyages' luxurious Median court, young Cyrus gives away the rich dishes to servants who had helped him. Generosity towards those who serve you is shown as an instinct of leadership from the start.",
+    "apply": "Thank one person whose quiet work helped you this month, specifically and in front of others."
+   },
+   {
+    "type": "quote",
+    "text": "\"...they will obey with joy the man whom they believe to be wiser than themselves.\"",
+    "meaning": "Cambyses tells his son that people follow most gladly whoever they think understands their interests better than they do (Book I). Authority that rests on competence lasts longer than authority that rests on rank or fear.",
+    "apply": "Find one area where your team depends on you and deepen your expertise in it with an hour of focused study."
+   },
+   {
+    "type": "quote",
+    "text": "\"None quicker, my lad, than this: wherever you wish to seem wise, be wise.\"",
+    "meaning": "Asked for the shortest road to a reputation for wisdom, Cambyses says there is no shortcut: the reputation must be earned by real knowledge. Bluffing is eventually exposed, and then trust collapses.",
+    "apply": "Name one topic where you sound more confident than you are. Close the gap this week or stop claiming it."
+   },
+   {
+    "type": "idea",
+    "text": "Provide for your people before asking them for effort.",
+    "meaning": "Cambyses stresses that a general must see to supplies, health and pay, because soldiers who are cared for will endure hardship. Cyrus wins allies by sharing spoils and looking after their needs before his own.",
+    "apply": "Ask each direct report what single thing would make their work easier, then remove one obstacle by Friday."
+   },
+   {
+    "type": "idea",
+    "text": "Win former enemies by treating them justly.",
+    "meaning": "After defeating the Armenian king, Cyrus judges him openly, then restores him and gains a loyal ally. Throughout the book, defeated peoples join Cyrus because he offers them better terms than their old rulers did.",
+    "apply": "In your next tough negotiation, look for terms that leave the other side better off than their alternative."
+   },
+   {
+    "type": "quote",
+    "text": "\"If I make my friends rich they will be my treasures themselves\"",
+    "meaning": "When Croesus urges him to hoard gold, Cyrus replies that wealth given to friends works better than a locked treasury (Book VIII). Shared gains buy loyalty and information that money in a vault never could.",
+    "apply": "Look at how rewards are split on your team or deal. Is anyone who carried real weight under-rewarded? Fix it."
+   },
+   {
+    "type": "quote",
+    "text": "\"His own temperance and the knowledge of it made others more temperate.\"",
+    "meaning": "In ruling his empire, Cyrus leads by visible example (Book VIII). Xenophon argues that conduct at the top sets the culture below, more powerfully than any rule or speech can.",
+    "apply": "Choose one standard you expect from others and model it publicly, without comment, for a full week."
+   },
+   {
+    "type": "quote",
+    "text": "\"Remember my last saying: show kindness to your friends\"",
+    "meaning": "On his deathbed Cyrus urges his sons to stay loyal to each other and to the friends who served him (Book VIII). His final lesson is that power is held together by trusted relationships, not by force alone.",
+    "apply": "Reach out this week to an old colleague or mentor you haven't spoken to in a year, with no request attached."
+   },
+   {
+    "type": "quote",
+    "text": "\"For what the leaders are, that, as a rule, will the men below them be.\"",
+    "meaning": "In the epilogue Xenophon shows Persia decaying after Cyrus's death as his successors grow corrupt and soft. Institutions built around one leader's character are fragile unless that character is passed on.",
+    "apply": "Write down how your team would run if you were away for a month, and train someone on the most fragile part."
+   }
+  ]
  }
 ]
