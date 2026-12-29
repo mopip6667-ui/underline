@@ -83,5 +83,90 @@
   "source": "hourly",
   "title": "The Courage to Act",
   "id": "the-courage-to-act-2026122900"
+ },
+ {
+  "title": "Inside the Box",
+  "author": "Drew Boyd & Jacob Goldenberg",
+  "color": "#2b1f4a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 914,
+  "source": "hourly",
+  "createdAt": 1798527500745,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Creativity is a skill you can learn, not a gift.",
+    "meaning": "Boyd and Goldenberg argue that inventive ideas follow repeatable patterns. Their method, Systematic Inventive Thinking (SIT), grew from studying thousands of successful products and finding the same few templates again and again.",
+    "apply": "Pick one stuck problem at work this week and run it through a single SIT technique instead of waiting for inspiration."
+   },
+   {
+    "type": "idea",
+    "text": "Think inside the box, not outside it.",
+    "meaning": "Unbounded brainstorming tends to produce vague or impractical ideas. The authors say constraints focus the mind, so the best answers usually come from rearranging what is already in front of you.",
+    "apply": "Before your next brainstorm, list the components you already have and ban any idea that needs new resources."
+   },
+   {
+    "type": "idea",
+    "text": "The Closed World: solutions hide in what's nearby.",
+    "meaning": "Inventive products tend to use parts already in the product or its immediate surroundings. Staying inside this 'closed world' keeps ideas cheap, feasible and surprising, because the answer was there all along.",
+    "apply": "Map every component, user and resource within reach of one product or process, then hunt for a fix using only those."
+   },
+   {
+    "type": "idea",
+    "text": "Function follows form: change the thing, then find the use.",
+    "meaning": "Normally we start with a need and design toward it. SIT flips this: alter a product first using a template, then ask what benefit the odd new form could deliver and who would want it.",
+    "apply": "Take a report or workflow you own, mangle it with one template, then spend ten minutes asking who might value the result."
+   },
+   {
+    "type": "idea",
+    "text": "Subtraction: remove an essential part and see what's left.",
+    "meaning": "Take away a component everyone assumes is vital, not a trivial one, and imagine the product without it. The early Sony Walkman, for instance, dropped the recording function and speaker that tape players were expected to have.",
+    "apply": "Strip one 'essential' section from a recurring deliverable, like a slide deck, and test whether anyone misses it."
+   },
+   {
+    "type": "idea",
+    "text": "Division: split a product and rearrange the pieces.",
+    "meaning": "Break something into its components, or into smaller copies of itself, then put them back in a new place or time. Detachable remotes and modular furniture both come from dividing a whole.",
+    "apply": "Divide a long meeting or process into parts and ask which piece could happen at a different time or by a different person."
+   },
+   {
+    "type": "idea",
+    "text": "Multiplication: copy a part, then change the copy.",
+    "meaning": "Duplicate a component but alter it in some way, so the new copy does a different job. The authors cite the multi-blade razor, where added blades each do slightly different work.",
+    "apply": "Duplicate one step of your process, like a review, and give the copy a different purpose, such as checking only risks."
+   },
+   {
+    "type": "idea",
+    "text": "Task Unification: give an existing part an extra job.",
+    "meaning": "Assign a new task to a component that is already there, so nothing extra is added. Think of packaging that also serves as the product's display, or a feature that does double duty.",
+    "apply": "Find one tool, report or person-hour already in your workflow and give it a second job that removes another step."
+   },
+   {
+    "type": "idea",
+    "text": "Attribute Dependency: link two things that used to be unrelated.",
+    "meaning": "Make one variable change when another does, such as a price that changes with time of day or glasses that darken in sunlight. Creating new dependencies, or breaking old ones, opens fresh product ideas.",
+    "apply": "List two variables in your business, like customer type and service level, and sketch one offer where one depends on the other."
+   },
+   {
+    "type": "idea",
+    "text": "Fixedness is the enemy: we see objects only as they're used.",
+    "meaning": "Psychologists call it functional fixedness: once we know what something is for, we struggle to see it any other way. SIT's templates are tools to break that habit on purpose.",
+    "apply": "When a problem feels stuck, describe each part by its physical traits rather than its usual purpose, then look again."
+   },
+   {
+    "type": "idea",
+    "text": "Weird ideas first, judgment second.",
+    "meaning": "The templates often produce odd 'virtual products' that look silly at first. The authors stress holding back criticism long enough to ask what benefit the strange form might offer before discarding it.",
+    "apply": "In your next idea session, give every odd proposal two minutes of 'who would want this?' before anyone critiques it."
+   },
+   {
+    "type": "idea",
+    "text": "Innovation as daily practice, not a special event.",
+    "meaning": "Because the method is structured, teams can use it routinely on products, services and processes. The aim is to make inventive thinking part of how a company works, not an occasional offsite.",
+    "apply": "Schedule a 30-minute monthly slot where your team applies one template to a live business problem."
+   }
+  ],
+  "id": "inside-the-box-2026122901"
  }
 ]
