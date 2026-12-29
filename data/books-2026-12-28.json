@@ -1874,5 +1874,90 @@
     "apply": "Revisit an old project or file you abandoned. Pull out one idea still worth using and put it to work."
    }
   ]
+ },
+ {
+  "title": "How to Lie with Statistics",
+  "author": "Darrell Huff",
+  "color": "#3b2f0b",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 911,
+  "source": "hourly",
+  "createdAt": 1798516399948,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Every statistic starts with a sample, and samples lie quietly.",
+    "meaning": "Huff opens with a survey of Yale's class of 1924 that reported a striking average income, gathered only from graduates who could be found and chose to reply. A sample tilted toward the willing and successful can make any conclusion look solid.",
+    "apply": "Before trusting a survey in a deck this week, ask who was left out of it and whether they'd answer differently."
+   },
+   {
+    "type": "idea",
+    "text": "Bias hides in who answers, not just in who asks.",
+    "meaning": "Even an honest pollster gets a skewed picture when some people are easier to reach or more eager to talk. Huff points to the Literary Digest's 1936 poll, which confidently called the election for Landon from a list that leaned toward better-off voters.",
+    "apply": "For any customer feedback you rely on, note the response rate and who never replied."
+   },
+   {
+    "type": "idea",
+    "text": "\"Average\" can mean three different numbers.",
+    "meaning": "Mean, median and mode can be far apart, especially for incomes or home prices where a few big values drag the mean upward. Huff shows how a seller can quote whichever average flatters the story without technically lying.",
+    "apply": "When someone quotes an average rent, salary or deal size, ask whether it's the mean or the median."
+   },
+   {
+    "type": "idea",
+    "text": "Small samples make big claims cheap.",
+    "meaning": "Huff mocks toothpaste ads boasting far fewer cavities: run enough tiny trials and one will eventually show a dramatic result by luck alone. Publish that one and bury the rest, and chance becomes 'proof'.",
+    "apply": "Ask how many cases sit behind any striking percentage you see, and how many tests were run."
+   },
+   {
+    "type": "idea",
+    "text": "A difference smaller than the error is no difference.",
+    "meaning": "Every measurement has a margin of error. Huff's example is two IQ scores a few points apart: within the test's error, ranking one child above the other is meaningless, yet people treat the gap as real.",
+    "apply": "Next time two metrics are 'close', check the error range before declaring a winner."
+   },
+   {
+    "type": "idea",
+    "text": "Chop the axis and a ripple becomes a cliff.",
+    "meaning": "In 'The Gee-Whiz Graph', Huff shows how cutting off the bottom of a chart or stretching its scale turns a modest change into a dramatic one. The numbers stay accurate; the picture misleads.",
+    "apply": "Look at the y-axis of every chart you present this week and start it at zero unless you say why not."
+   },
+   {
+    "type": "idea",
+    "text": "Bigger pictures grow faster than the numbers behind them.",
+    "meaning": "Draw one moneybag twice as tall as another and it looks far more than twice as big, because area and volume grow too. Huff calls this the one-dimensional picture, a favourite trick of infographics.",
+    "apply": "Replace any icon-sized comparisons in your slides with plain bars of honest length."
+   },
+   {
+    "type": "idea",
+    "text": "Watch for a figure that proves something next door.",
+    "meaning": "Huff's 'semiattached figure' is a number that sounds relevant but measures something else, like a cold remedy that 'kills germs in a test tube'. Swap the subject quietly and an impressive stat supports a claim it never tested.",
+    "apply": "When a stat backs an argument, restate exactly what it measured and see if that still proves the point."
+   },
+   {
+    "type": "idea",
+    "text": "Comparisons mislead when the groups aren't alike.",
+    "meaning": "Huff notes a claim that serving in the Navy during the Spanish-American War was safer than living in New York City, based on death rates. But sailors were young and fit, while the city included infants, the old and the sick.",
+    "apply": "Before comparing two cohorts, funds or markets, check they share the same mix of ages, sizes or risks."
+   },
+   {
+    "type": "idea",
+    "text": "Things that move together don't cause each other.",
+    "meaning": "In 'Post Hoc Rides Again', Huff warns that correlation can come from chance, from a hidden third factor, or from cause running the other way. Plenty of popular findings confuse 'goes with' for 'because of'.",
+    "apply": "Pick one 'X drives Y' belief in your work and name a third factor that could drive both."
+   },
+   {
+    "type": "idea",
+    "text": "Percentages without a base hide the real story.",
+    "meaning": "A jump of 100% sounds huge until you learn it went from one case to two. Huff shows how switching between percentages, percentage points and raw counts lets the same facts sound alarming or trivial.",
+    "apply": "Whenever you quote a percentage change this week, put the starting number right next to it."
+   },
+   {
+    "type": "idea",
+    "text": "Five questions to talk back to any statistic.",
+    "meaning": "Huff's closing chapter offers a defence: Who says so? How does he know? What's missing? Did somebody change the subject? Does it make sense? Asking these routinely catches most of the tricks in the book.",
+    "apply": "Paste the five questions above your desk and run the next report you receive through them."
+   }
+  ],
+  "id": "how-to-lie-with-statistics-2026122822"
  }
 ]
