@@ -1534,5 +1534,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Subutai"
+ },
+ {
+  "id": "oil-power-and-war-2026122918",
+  "title": "Oil, Power, and War",
+  "author": "Matthieu Auzanneau",
+  "color": "#362c0a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 931,
+  "source": "hourly",
+  "createdAt": 1798588424561,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Oil is the hidden engine of modern history.",
+    "meaning": "Auzanneau, a French journalist, argues that the wars, booms and empires of the last 150 years make sense only once you follow the flow of crude. Cheap, dense energy multiplied what every worker and machine could do, and whoever controlled it held the upper hand.",
+    "apply": "Pick one company you follow and estimate how much of its cost base moves with energy prices. Write that number at the top of your model."
+   },
+   {
+    "type": "idea",
+    "text": "Rockefeller won by owning refining and transport, not wells.",
+    "meaning": "Standard Oil let others take the drilling risk while it consolidated refineries and won secret rebates from railroads. By controlling the bottleneck it came to dominate US refining, until the Supreme Court broke it up in 1911.",
+    "apply": "Map the value chain of a sector you cover and circle the chokepoint. Ask who earns the steadiest margin there, not who owns the raw resource."
+   },
+   {
+    "type": "idea",
+    "text": "Switching navies to oil made petroleum a matter of state.",
+    "meaning": "Before World War I, Churchill pushed the Royal Navy from coal to oil for faster, longer-range ships, and Britain bought a stake in the Anglo-Persian Oil Company, the future BP. Energy security became foreign policy.",
+    "apply": "List the one input your business cannot run without. Check whether you have a second source or a buffer if supply is cut for a month."
+   },
+   {
+    "type": "idea",
+    "text": "Trucks and tankers won World War I as much as troops.",
+    "meaning": "Allied armies moved on motor transport fed by American oil, while Germany ran short. Lord Curzon remarked after the war that the Allies had floated to victory on a wave of oil. Mobility had become a function of fuel.",
+    "apply": "When comparing two competitors, look past headcount to logistics. Note which one can move product faster and cheaper, and why."
+   },
+   {
+    "type": "idea",
+    "text": "In World War II, armies marched toward the oil fields.",
+    "meaning": "Germany drove for the Caucasus fields and Japan struck toward the Dutch East Indies after the 1941 US oil embargo. Auzanneau shows how fuel shortages shaped strategy and helped decide the outcome for both Axis powers.",
+    "apply": "For an investment you hold, ask what scarce input a rival or regulator could cut off. Write down your response plan before it happens."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap oil built the postwar boom and the suburbs.",
+    "meaning": "From the late 1940s to the early 1970s, abundant crude fed cars, plastics, fertiliser and air travel. Rich countries enjoyed decades of fast growth that felt normal but rested on energy that was cheap and seemingly endless.",
+    "apply": "Identify one assumption in your forecasts that only holds if a key input stays cheap. Run the model once with that input doubled."
+   },
+   {
+    "type": "idea",
+    "text": "Hubbert predicted the US peak, and few believed him.",
+    "meaning": "In 1956 geologist M. King Hubbert forecast that oil output in the lower 48 states would peak around 1970. He was widely dismissed, yet US production did peak in 1970 and then fell for decades until shale arrived.",
+    "apply": "Find a forecast in your field that experts dismiss but that rests on solid physical data. Read the original argument rather than its critics' summary."
+   },
+   {
+    "type": "idea",
+    "text": "The 1973 embargo showed who held the tap.",
+    "meaning": "After the Yom Kippur War, Arab OPEC members cut supplies to the US and others, and oil prices roughly quadrupled. With American output already past its peak, power shifted to the producers and the West's long boom ended in stagflation.",
+    "apply": "Stress-test a portfolio or budget for a sudden price shock in one commodity. Note which positions break first and size them accordingly."
+   },
+   {
+    "type": "idea",
+    "text": "Growth tracks energy more closely than economists admit.",
+    "meaning": "Auzanneau argues that GDP and oil use have moved together for a century, and that slower oil supply growth since the 1970s helps explain slower economic growth. Finance and debt can stretch the link but cannot cut it.",
+    "apply": "When a company claims growth without more inputs, check its energy and materials use. Ask management directly how output per unit of energy has changed."
+   },
+   {
+    "type": "idea",
+    "text": "Conventional crude output plateaued in the mid-2000s.",
+    "meaning": "The International Energy Agency said in 2010 that conventional crude production had reached its all-time high in 2006. Since then, growth has come from costlier sources, which Auzanneau sees as a turning point most people missed.",
+    "apply": "Separate 'cheap' supply from 'total' supply in any resource market you analyse. Track the marginal cost of the last barrel or unit, not just volumes."
+   },
+   {
+    "type": "idea",
+    "text": "Shale and tar sands are expensive, fast-fading substitutes.",
+    "meaning": "Shale wells decline steeply after their first years, so producers must keep drilling just to stand still, often funded by debt. Tar sands need heavy energy inputs. Both buy time, Auzanneau argues, but at lower net energy and higher cost.",
+    "apply": "For an energy or materials name, compare decline rates and sustaining capex to reported cash flow. See how much 'growth' is just replacing depletion."
+   },
+   {
+    "type": "idea",
+    "text": "Depletion and climate point to the same choice.",
+    "meaning": "Whether limited by geology or by the need to cut emissions, Auzanneau concludes, societies will have to run on less oil. Planning for that transition early is cheaper than having it forced on them by a shock.",
+    "apply": "Write one paragraph on how your business or portfolio would fare with oil use falling steadily. Pick one step this week that reduces that exposure."
+   }
+  ]
  }
 ]
