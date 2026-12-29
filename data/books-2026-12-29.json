@@ -1024,5 +1024,90 @@
     "apply": "When valuing a tech company, ask who captures the productivity it creates: its customers' gains are what sustain demand."
    }
   ]
+ },
+ {
+  "author": "Barry Strauss",
+  "cards": [
+   {
+    "apply": "Next time a sudden 'shock' hits your market or company, trace the months of planning or pressure that led to it before calling it random.",
+    "meaning": "Strauss argues the killing of Caesar in 44 BC was a carefully organised plot by some sixty senators, with timing, weapons and backup all arranged. Treating it as a spontaneous outburst hides how deliberate political violence usually is.",
+    "text": "The Ides of March was a planned operation, not a frenzy",
+    "type": "idea"
+   },
+   {
+    "apply": "When you win a negotiation, give the other side a genuine stake, not just forgiveness; check one recent 'win' for lingering resentment.",
+    "meaning": "Caesar pardoned many who had fought for Pompey, including Brutus and Cassius, and promoted them. Strauss shows that mercy without real power-sharing left proud men indebted and resentful rather than loyal.",
+    "text": "Clemency turned pardoned enemies into his assassins",
+    "type": "idea"
+   },
+   {
+    "apply": "List who in your organisation holds the most trust and access, and make sure critical decisions don't rely on any single one of them.",
+    "meaning": "Strauss puts Decimus Brutus, one of Caesar's most trusted generals, at the centre of the conspiracy alongside Marcus Brutus and Cassius. Betrayal by insiders who know your habits is far more dangerous than open enemies.",
+    "text": "The forgotten man of the plot was Decimus Brutus",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one place where your authority has quietly grown; ask whether colleagues now see it as permanent and how they feel about it.",
+    "meaning": "Early in 44 BC Caesar took the title of perpetual dictator, and his face appeared on coins, a first for a living Roman. Strauss shows how these honours convinced many senators the Republic was finished for good.",
+    "text": "Dictator for life was the step too far",
+    "type": "idea"
+   },
+   {
+    "apply": "When a decision keeps slipping, set a real deadline tied to an event; urgency often reveals who is truly committed.",
+    "meaning": "Caesar planned to leave Rome around March 18 for a long war against Parthia. Once gone, guarded by his army for years, he would be out of reach, so the plotters had only days to act.",
+    "text": "A deadline forced the conspirators' hand",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one risk you've been dismissing because addressing it feels like weakness, and take one cheap precaution this week.",
+    "meaning": "Ancient sources say Caesar sent away his Spanish guard and brushed off omens, including the soothsayer Spurinna and his wife Calpurnia's fears. Strauss suggests overconfidence and pride in appearing fearless left him exposed.",
+    "text": "Caesar dismissed his bodyguard and ignored the warnings",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a high-stakes yes, ask who persuaded you and what they gain; get one independent view before committing.",
+    "meaning": "When Caesar wavered about attending the Senate that morning, it was Decimus who came to his house and persuaded him to go. Strauss shows the plot depended on exploiting personal trust at the decisive moment.",
+    "text": "The trusted friend talked him into the trap",
+    "type": "idea"
+   },
+   {
+    "apply": "For your next important meeting, choose the venue deliberately; ask how the setting helps or hurts your goal.",
+    "meaning": "The meeting was held in the Curia of Pompey, inside his theatre complex, where Decimus had gladiators nearby. Caesar fell at the foot of a statue of his old rival, a setting rich in symbolism and practical cover.",
+    "text": "Location mattered: the Senate met in Pompey's hall",
+    "type": "idea"
+   },
+   {
+    "apply": "Before using a famous quote in a presentation or report, spend two minutes verifying who actually said it.",
+    "meaning": "Caesar was stabbed 23 times. Suetonius says he only groaned, though some reported he said 'You too, child?' in Greek. The famous Latin line is Shakespeare's invention, a reminder to check where famous quotes come from.",
+    "text": "'Et tu, Brute?' comes from Shakespeare, not history",
+    "type": "idea"
+   },
+   {
+    "apply": "For any big move you're planning, write the 'day after' plan: who reacts, how, and what you do next.",
+    "meaning": "Marcus Brutus insisted only Caesar should die, so Mark Antony was spared. With no plan to seize the city, the conspirators lost the initiative, and Antony used Caesar's funeral to turn the crowd against them.",
+    "text": "They planned the killing but not the day after",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one overlooked junior player in your industry or team who holds a key asset, and consider how they could change the game.",
+    "meaning": "Caesar's will adopted his great-nephew Octavian, then 18, as his heir. The conspirators underestimated him; he used the name and Caesar's veterans to become Augustus, Rome's first emperor.",
+    "text": "An unknown teenager inherited Caesar's name",
+    "type": "idea"
+   },
+   {
+    "apply": "When a problem seems to be one person, map the incentives that put them there before you push for their removal.",
+    "meaning": "The assassins claimed to save the Republic, but their act set off new civil wars, including Philippi in 42 BC, and finally one-man rule. Strauss shows how removing a person rarely fixes the system that produced him.",
+    "text": "Killing the tyrant ended the Republic anyway",
+    "type": "idea"
+   }
+  ],
+  "color": "#521616",
+  "createdAt": 1798566792140,
+  "library": "history",
+  "order": 925,
+  "shelf": "rome",
+  "source": "hourly",
+  "title": "The Death of Caesar",
+  "id": "the-death-of-caesar-2026122912"
  }
 ]
