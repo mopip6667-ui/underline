@@ -1959,5 +1959,90 @@
    }
   ],
   "id": "how-to-lie-with-statistics-2026122822"
+ },
+ {
+  "id": "herb-kelleher-2026122823",
+  "title": "Herb Kelleher",
+  "author": "Life and leadership",
+  "color": "#0f3a3a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 912,
+  "source": "hourly",
+  "createdAt": 1798520011143,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A lawyer sketched an airline and refused to quit",
+    "meaning": "San Antonio lawyer Herb Kelleher and client Rollin King set up Air Southwest in 1967 to link Dallas, Houston and San Antonio. The famous napkin sketch is often retold with varying details; the point is that a simple triangle of routes became a business model.",
+    "apply": "Write your next idea as a one-line sketch: who it serves, where, and why it's cheaper or better. If it won't fit, it isn't clear yet."
+   },
+   {
+    "type": "idea",
+    "text": "Four years of lawsuits before the first flight",
+    "meaning": "Rival airlines sued to keep Southwest on the ground. Kelleher fought through the Texas courts, won, and the planes finally flew in June 1971. Incumbents often defend markets with lawyers before they compete on price.",
+    "apply": "List the non-market barriers (rules, permits, contracts) a new rival would face in a sector you cover. That is part of the moat, and it can erode."
+   },
+   {
+    "type": "idea",
+    "text": "Flying only inside Texas freed fares from federal control",
+    "meaning": "Before 1978 deregulation, the Civil Aeronautics Board set interstate fares. By staying intrastate, Southwest could price as it liked and undercut regulated carriers. A rule's edges can be the opening.",
+    "apply": "Ask where regulation in your industry stops. Find one firm profiting in that gap and note how deregulation or new rules would change its edge."
+   },
+   {
+    "type": "idea",
+    "text": "The ten-minute turn turned three planes into four",
+    "meaning": "Short of cash in the early 1970s, Southwest sold one of its four jets but kept the schedule by turning planes at the gate in about ten minutes. Planes earn only in the air, so fast turns became a permanent cost advantage.",
+    "apply": "Find the costly asset in your work or a company you follow. Measure how many hours it actually earns, and look for one idle block to cut."
+   },
+   {
+    "type": "idea",
+    "text": "One aircraft type keeps everything simple",
+    "meaning": "Southwest flew only Boeing 737s. Any pilot, mechanic or spare part fits any plane, which cuts training, inventory and scheduling headaches. Complexity is a cost that rarely shows up as one line item.",
+    "apply": "Count the product lines, vendors or tools your team juggles. Propose dropping one that adds complexity but little revenue."
+   },
+   {
+    "type": "idea",
+    "text": "Point-to-point flying beats the hub at its own cost",
+    "meaning": "Rivals funnelled passengers through big hubs. Southwest flew direct between city pairs, often from secondary airports like Dallas Love Field and Houston Hobby, avoiding congestion and delays that waste aircraft time.",
+    "apply": "When comparing two business models, map where each one waits: queues, handoffs, transfers. The one with less waiting usually has lower unit costs."
+   },
+   {
+    "type": "idea",
+    "text": "The real competitor was the car, not other airlines",
+    "meaning": "Kelleher priced short flights to compete with driving. When Southwest entered a route, fares fell and traffic jumped, a pattern the US Department of Transportation called the Southwest Effect in the 1990s.",
+    "apply": "Define your product's real alternative, including doing nothing. Price or pitch against that, not just against the obvious rival."
+   },
+   {
+    "type": "idea",
+    "text": "Employees first, customers second, shareholders third",
+    "meaning": "Kelleher argued that well-treated staff treat customers well, and happy customers reward shareholders. He saw the order as a chain of cause and effect rather than a rejection of profit.",
+    "apply": "This week, fix one daily annoyance for the people closest to your customers. Then watch whether service metrics move."
+   },
+   {
+    "type": "idea",
+    "text": "Rivals copied the planes but never the culture",
+    "meaning": "In the 1990s big carriers launched low-cost offshoots such as Continental Lite, United Shuttle and Delta Express. Most faded. They could copy fares and jets, but not Southwest's culture, pay deals and work habits.",
+    "apply": "When judging a moat, ask what a well-funded rival could not buy in two years. If the answer is 'nothing', the edge is thinner than it looks."
+   },
+   {
+    "type": "idea",
+    "text": "He settled a trademark fight with an arm-wrestling match",
+    "meaning": "In 1992 Stevens Aviation said Southwest's 'Just Plane Smart' copied its slogan. Instead of suing, Kelleher arm-wrestled its chairman in 'Malice in Dallas'. He lost, yet both firms kept using the line and gained huge free publicity, with money going to charity.",
+    "apply": "Before escalating your next dispute, ask whether a cheaper, friendlier resolution could create goodwill for both sides."
+   },
+   {
+    "type": "quote",
+    "text": "We have a strategic plan. It's called doing things.",
+    "meaning": "A line widely attributed to Kelleher, capturing his impatience with long planning. Southwest's strategy lived in a few clear choices executed relentlessly, not in thick documents.",
+    "apply": "Turn one item on your planning list into an action you can finish by Friday, and ship it."
+   },
+   {
+    "type": "idea",
+    "text": "Low debt let Southwest stay profitable through crises",
+    "meaning": "Southwest kept a conservative balance sheet. After 9/11 it avoided layoffs and still reported a profit for 2001, and it posted annual profits for decades in a brutal industry. Kelleher stepped down as CEO in 2001 and died in 2019.",
+    "apply": "Check the leverage of a cyclical company you own or cover. Ask whether it could survive a year of revenue falling by a third."
+   }
+  ]
  }
 ]
