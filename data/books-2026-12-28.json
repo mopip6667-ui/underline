@@ -1789,5 +1789,90 @@
     "apply": "Build a simple model for an upgrade to an asset you own or cover: lower vacancy and repairs against capex. Let the numbers make the case."
    }
   ]
+ },
+ {
+  "id": "ulugh-beg-2026122821",
+  "title": "Ulugh Beg",
+  "author": "Life and work",
+  "color": "#3a1a2e",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 910,
+  "source": "hourly",
+  "createdAt": 1798512797286,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A prince who would rather measure stars than rule",
+    "meaning": "Ulugh Beg (born Muhammad Taraghay, 1394) was a grandson of Timur and governed Samarkand from his teens. His title means 'great ruler', but his real ambition was astronomy, and he spent decades building the finest science centre of his age.",
+    "apply": "Write down the work you'd do even if no one promoted you for it. Block two hours this week to do it on purpose."
+   },
+   {
+    "type": "idea",
+    "text": "He built a school before he built an observatory",
+    "meaning": "Around 1417–1420 he founded a madrasa on Samarkand's Registan square where mathematics and astronomy sat beside religious studies. He recruited top scholars and is said to have lectured there himself, growing the talent his later projects needed.",
+    "apply": "Before launching your next big project, invest in the people who will run it: mentor one junior colleague on a core skill this week."
+   },
+   {
+    "type": "idea",
+    "text": "Hire the best minds and let them argue",
+    "meaning": "He gathered scholars such as Jamshid al-Kashi, Qadi Zada al-Rumi and later Ali Qushji. Al-Kashi computed pi to about 16 decimal places, a record that stood for well over a century. Talent density, not the patron's own brilliance, drove the results.",
+    "apply": "List the three sharpest people you know in your field. Invite one to review your current analysis and push back hard."
+   },
+   {
+    "type": "idea",
+    "text": "Bigger instruments mean smaller errors",
+    "meaning": "His observatory, built in the 1420s on a hill outside Samarkand, centred on a vast meridian arc with a radius of roughly 40 metres, sunk partly into a trench. Scale let observers read the sun's and stars' positions far more finely than handheld tools allowed.",
+    "apply": "Find the 'instrument' that limits your precision, a crude model or a thin data set, and upgrade it before refining conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "Re-measure the sky instead of copying the ancients",
+    "meaning": "For over a thousand years, star tables largely recycled Ptolemy's catalogue. Ulugh Beg's team observed most of their roughly 1,000 stars afresh, producing the first major independent star catalogue since antiquity.",
+    "apply": "Pick one assumption your team inherits from an old report or model. Re-derive it from current primary data this week."
+   },
+   {
+    "type": "idea",
+    "text": "The Zij-i Sultani: data built to be used",
+    "meaning": "Completed around 1437, his Zij-i Sultani combined the star catalogue with tables for calendars, planetary motion and trigonometry. It was a working tool for astronomers, timekeepers and prayer-time calculation, not just a record of observations.",
+    "apply": "Turn your latest research into something colleagues can use directly: a one-page table or template, not just a memo."
+   },
+   {
+    "type": "idea",
+    "text": "A year measured to within a minute",
+    "meaning": "His team put the sidereal year at 365 days, 6 hours, 10 minutes and 8 seconds, less than a minute off the modern value. They achieved this with careful naked-eye observation, patience and large instruments, centuries before telescopes.",
+    "apply": "Track one recurring metric precisely for a month instead of estimating it. Small, careful measurements beat rough guesses."
+   },
+   {
+    "type": "idea",
+    "text": "Precision is a habit, not a gadget",
+    "meaning": "The accuracy came from repeated observations over years, cross-checked by a disciplined team, not from one lucky reading. Good instruments only paid off because the method around them was rigorous.",
+    "apply": "Add one check to your workflow, a second source or a reconciliation step, and use it on every analysis this week."
+   },
+   {
+    "type": "idea",
+    "text": "Brilliant scholar, fragile politician",
+    "meaning": "After his father Shah Rukh died in 1447, Ulugh Beg inherited a contested empire and proved weak at war and court politics. His son Abd al-Latif rebelled, and in 1449 Ulugh Beg was killed on his son's orders.",
+    "apply": "Notice where your strengths stop. If a role needs skills you lack, like negotiation, find a partner before it becomes a crisis."
+   },
+   {
+    "type": "idea",
+    "text": "Institutions can die with their patron",
+    "meaning": "After his death the observatory fell into ruin and the scholars scattered. Because the whole enterprise depended on one protector, it collapsed when he did, a warning about key-person risk.",
+    "apply": "Identify one process at work that depends on a single person. Document it or cross-train someone this week."
+   },
+   {
+    "type": "idea",
+    "text": "Knowledge survives by travelling",
+    "meaning": "Ali Qushji carried the Samarkand tradition west, later teaching in Istanbul under Mehmed II. The star catalogue reached Europe too: Thomas Hyde published it at Oxford in 1665, and astronomers there valued its accuracy.",
+    "apply": "Share one useful insight from your work outside your team, in a short note or talk, so it isn't lost if your project ends."
+   },
+   {
+    "type": "idea",
+    "text": "Buried for centuries, the arc was found in 1908",
+    "meaning": "The archaeologist Vasily Vyatkin located the observatory's remains in 1908, uncovering the surviving underground section of the great arc. Today it is a landmark of Samarkand and a reminder of Central Asia's scientific golden age.",
+    "apply": "Revisit an old project or file you abandoned. Pull out one idea still worth using and put it to work."
+   }
+  ]
  }
 ]
