@@ -58,7 +58,8 @@
   "tusculan-disputations-2026122712": "tusculan-disputations.json",
   "second-treatise-of-government-2026122721": "second-treatise-of-government.json",
   "the-crowd-2026122805": "le-bon-the-crowd.json",
-  "on-clemency-2026122818": "on-clemency.json"
+  "on-clemency-2026122818": "on-clemency.json",
+  "how-the-other-half-lives-2026122820": "how-the-other-half-lives.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -124,7 +125,8 @@
   "tusculandisputations": "tusculan-disputations.json",
   "secondtreatiseofgovernment": "second-treatise-of-government.json",
   "crowd": "le-bon-the-crowd.json",
-  "onclemency": "on-clemency.json"
+  "onclemency": "on-clemency.json",
+  "howtheotherhalflives": "how-the-other-half-lives.json"
  },
  "meta": {
   "apology.json": {
@@ -441,6 +443,11 @@
    "title": "On Clemency",
    "author": "Seneca",
    "chapters": 33
+  },
+  "how-the-other-half-lives.json": {
+   "title": "How the Other Half Lives",
+   "author": "Jacob A. Riis",
+   "chapters": 30
   }
  }
 }

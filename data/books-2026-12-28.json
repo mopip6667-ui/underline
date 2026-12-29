@@ -1704,5 +1704,90 @@
     "apply": "Find one rule on your team that made sense once but now slows you down. Propose a review of it rather than defending it by habit."
    }
   ]
+ },
+ {
+  "id": "how-the-other-half-lives-2026122820",
+  "title": "How the Other Half Lives",
+  "author": "Jacob A. Riis",
+  "color": "#1c3340",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 909,
+  "source": "hourly",
+  "createdAt": 1798509258651,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Long ago it was said that “one half of the world does not know how the other half lives.”",
+    "meaning": "Riis, a New York police reporter, opens his 1890 exposé with an old saying and argues it no longer excuses anyone. His prose and flash photographs forced comfortable readers to see the tenements directly.",
+    "apply": "Spend an hour this week with the people who actually use your product, building or portfolio company, not just its reports."
+   },
+   {
+    "type": "idea",
+    "text": "Slums began as fine houses carved up for rent",
+    "meaning": "As wealthy families moved uptown, their old downtown homes were split into rooms for incoming immigrants. Owners spent nothing on upkeep, then filled back yards with cheap 'rear houses' built only to collect rent.",
+    "apply": "When you look at an older asset, ask what it was built for and what it is used for now. The gap often explains its condition."
+   },
+   {
+    "type": "idea",
+    "text": "Landlords chasing 15–30% returns let buildings rot",
+    "meaning": "Riis cites an inquiry finding most tenements held by speculators expecting 15 to 30 percent a year. Asked for repairs, tenants were told to pay or leave; agents were simply ordered to collect rent in advance or evict.",
+    "apply": "When a property's yield looks unusually high, check its capex history. Deferred maintenance often hides inside that return."
+   },
+   {
+    "type": "quote",
+    "text": "“Philanthropy and five percent” is the penance exacted.",
+    "meaning": "Riis says the capital that built the slums must help undo them: decent homes for workers, financed by investors who accept a modest return of about five percent instead of a heartless one.",
+    "apply": "Compare one impact or affordable-housing deal to market returns. Is the gap a sacrifice, or just a lower but steady yield?"
+   },
+   {
+    "type": "quote",
+    "text": "The tenements today are New York, harboring three-fourths of its population.",
+    "meaning": "Riis insists the tenement is not a fringe problem but the city's main way of housing people. By 1890 he counts over 37,000 tenements holding more than 1.2 million people.",
+    "apply": "Size the real base of any market you study. The 'niche' segment is sometimes most of the demand."
+   },
+   {
+    "type": "quote",
+    "text": "A barrack downtown where he has to live because he is poor brings in a third more rent than a decent flat house in Harlem.",
+    "meaning": "The worst buildings were the most profitable, because tenants tied to downtown jobs had nowhere else to go. Bad housing persisted because it paid, not by accident.",
+    "apply": "In an underwriting this week, ask whether a high yield comes from real value or from tenants who simply have no alternative."
+   },
+   {
+    "type": "idea",
+    "text": "The people with the fewest options paid the highest rents",
+    "meaning": "Riis shows Black tenants charged more than white tenants had paid for the same poor rooms, even though agents called them clean, orderly and 'profitable'. Discrimination narrowed their choices, and landlords priced that in.",
+    "apply": "Look for where a lack of choice, not quality, props up a price you rely on. That premium is a regulatory and reputational risk."
+   },
+   {
+    "type": "idea",
+    "text": "High rents fill homes with lodgers and push out children",
+    "meaning": "To meet the rent, families took in boarders who slept in the same few rooms. Riis writes that in such homes the lodger takes the child's place, because the lodger pays the rent.",
+    "apply": "Track rent as a share of income in any housing market you cover. When it climbs, expect crowding and turnover to follow."
+   },
+   {
+    "type": "quote",
+    "text": "The true line to be drawn between pauperism and honest poverty is the clothesline.",
+    "meaning": "Riis saw washing hung out in the worst alleys as a sign of families still fighting to keep their dignity. He separates the working poor, who kept trying, from those the slums had already broken.",
+    "apply": "Notice small signals of effort in people and teams under pressure. They tell you who is still fighting and worth backing."
+   },
+   {
+    "type": "quote",
+    "text": "Air and sunlight have a legal claim, and the day of rear tenements is past.",
+    "meaning": "New laws banned rear tenements and barracks covering a whole lot. Riis credits these rules but says the law needs public opinion behind it to be enforced.",
+    "apply": "Read the current code or zoning rules for one asset you follow. Know what could no longer be built today."
+   },
+   {
+    "type": "quote",
+    "text": "In any event, to succeed, reform by law must aim at making it unprofitable to own a bad tenement.",
+    "meaning": "Riis argues that rules only work when they change the owner's economics. Fines and arrests matter because they make neglect cost more than repair.",
+    "apply": "When designing a policy or incentive at work, ask how it changes the money for the person who has to act."
+   },
+   {
+    "type": "quote",
+    "text": "That it will pay to do it. As an investment, I mean, and in hard cash.",
+    "meaning": "In his closing case Riis claims decent housing for workers can be good business, citing a company that kept paying five percent. Reform, he says, needs owners who see that it pays.",
+    "apply": "Build a simple model for an upgrade to an asset you own or cover: lower vacancy and repairs against capex. Let the numbers make the case."
+   }
+  ]
  }
 ]
