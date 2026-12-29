@@ -508,5 +508,90 @@
     "apply": "Write down how your team would run if you were away for a month, and train someone on the most fragile part."
    }
   ]
+ },
+ {
+  "author": "Ruth Lewin Sime",
+  "cards": [
+   {
+    "apply": "Identify the credential or skill gap blocking your next move and book the first study session for it this week.",
+    "meaning": "Meitner, born in Vienna in 1878, had to study privately to pass the university entrance exam, since girls' schools didn't prepare students for it. In 1906 she became one of the first women to earn a physics doctorate at the University of Vienna.",
+    "text": "She chose physics when Austrian universities barely admitted women",
+    "type": "idea"
+   },
+   {
+    "apply": "Don't wait for the ideal setup. Start the project you've postponed with the tools and space you have now.",
+    "meaning": "In 1907 she joined Otto Hahn in Berlin, but women weren't allowed in Emil Fischer's institute labs, so they worked in a converted woodshop with a separate entrance. Sime shows how much she achieved from that marginal position.",
+    "text": "She started in Berlin working from a basement carpentry shop",
+    "type": "idea"
+   },
+   {
+    "apply": "Find a colleague whose strengths cover your blind spot, such as a modeller pairing with a sector expert, and propose one joint piece of work.",
+    "meaning": "For three decades Meitner supplied the physics and Hahn the chemistry. Sime argues their complementary skills, not either alone, produced results like the 1917 identification of protactinium.",
+    "text": "A physicist and a chemist made one of science's great partnerships",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep a running log of your results so your track record is visible when promotion or pay decisions are made.",
+    "meaning": "Meitner was unpaid at first, later became head of the physics section at the Kaiser Wilhelm Institute for Chemistry and, in 1926, a professor at the University of Berlin, a first for a woman in physics in Germany.",
+    "text": "Recognition came late and grudgingly, then all at once",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what you're tolerating at work only because leaving is inconvenient, and write down the point at which you'd walk away.",
+    "meaning": "Her Austrian citizenship shielded her after 1933, and she stayed for her work. Sime treats this as a moral compromise Meitner herself later regretted, since staying lent quiet cover to the regime.",
+    "text": "She later regretted staying in Nazi Germany so long",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your own contingency plans, such as emergency savings and key documents, and fix one gap this week.",
+    "meaning": "After Germany annexed Austria in 1938 she lost that protection. With help from Dutch physicist Dirk Coster she slipped across the border in July with little more than a small bag, then settled in Stockholm.",
+    "text": "The 1938 escape: a train to the Dutch border",
+    "type": "idea"
+   },
+   {
+    "apply": "When data defies your model, write down the most radical explanation that fits it before dismissing the result as an error.",
+    "meaning": "In December 1938 Hahn wrote that he and Fritz Strassmann had found barium after bombarding uranium. Over Christmas, Meitner and her nephew Otto Frisch worked out that the nucleus had split in two.",
+    "text": "Fission was explained on a snowy walk in Sweden",
+    "type": "idea"
+   },
+   {
+    "apply": "Sanity-check your next big claim with a back-of-envelope calculation, as an analyst would check revenue against market size.",
+    "meaning": "They pictured the nucleus as a wobbling charged drop that could split. Meitner used the mass difference between uranium and its fragments to estimate about 200 million electron volts released, and Frisch named the process fission.",
+    "text": "A liquid drop and E=mc² made the numbers work",
+    "type": "idea"
+   },
+   {
+    "apply": "When you contribute to a shared result, make sure your role is written into the memo or deck, not just mentioned in passing.",
+    "meaning": "Hahn and Strassmann published first, as chemists, and the Meitner–Frisch explanation appeared separately in Nature in 1939. Sime shows how her absence from Berlin made her contribution easy to overlook.",
+    "text": "Exile let Hahn present the discovery as pure chemistry",
+    "type": "idea"
+   },
+   {
+    "apply": "When you judge a team's success, ask who did the unglamorous analysis behind it and credit them by name.",
+    "meaning": "Hahn received the 1944 chemistry prize, announced in 1945. Sime and historians who later examined the Nobel archives argue the committees' disciplinary blind spots and wartime conditions led them to overlook Meitner.",
+    "text": "The Nobel Prize went to Hahn alone",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide in advance one line you won't cross at work for a client or a bonus, and write it down.",
+    "meaning": "Meitner declined to join the Allied atomic bomb effort, even though her own work made it possible. After the war she was blunt that German scientists, Hahn included, had failed morally by continuing to work under Hitler.",
+    "text": "She refused to have anything to do with the bomb",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one way to make your work reflect your values, such as honest assumptions in a model, and practise it this week.",
+    "meaning": "This is the inscription on her gravestone in England, written by Otto Frisch. It sums up Sime's portrait: rigorous science alongside moral seriousness. Element 109, meitnerium, was named for her in 1997.",
+    "text": "Lise Meitner: a physicist who never lost her humanity",
+    "type": "quote"
+   }
+  ],
+  "color": "#3b1f3a",
+  "createdAt": 1798545187461,
+  "library": "science",
+  "order": 919,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "Lise Meitner: A Life in Physics",
+  "id": "lise-meitner-a-life-in-physics-2026122906"
  }
 ]
