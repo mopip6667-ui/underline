@@ -678,5 +678,90 @@
   "source": "hourly",
   "title": "Slouching Towards Utopia",
   "id": "slouching-towards-utopia-2026122907"
+ },
+ {
+  "id": "how-big-things-get-done-2026122908",
+  "title": "How Big Things Get Done",
+  "author": "Bent Flyvbjerg & Dan Gardner",
+  "color": "#3a2410",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 921,
+  "source": "hourly",
+  "createdAt": 1798552713211,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Big projects fail predictably: over budget, over time, under benefits.",
+    "meaning": "Flyvbjerg's database of 16,000+ projects shows only about 8.5% hit both budget and schedule, and roughly 0.5% also deliver the promised benefits. He calls this the iron law of projects. Failure isn't bad luck; it's the base rate.",
+    "apply": "Pull the last five projects your team ran and compare planned vs actual cost and time. That gap is your real starting estimate."
+   },
+   {
+    "type": "idea",
+    "text": "Think slow, act fast.",
+    "meaning": "Planning is cheap and safe; delivery is expensive and exposed to risk. The authors argue you should spend as long as it takes getting the plan right, then execute quickly so fewer things can go wrong in the window.",
+    "apply": "Before your next launch, add one more round of planning and stress-testing, then set a short, firm delivery window."
+   },
+   {
+    "type": "idea",
+    "text": "Delivery is the window where black swans fly in.",
+    "meaning": "The longer a project stays open, the more time there is for price spikes, strikes, lawsuits or political changes to hit it. Speed in execution isn't recklessness; it shrinks exposure to the unexpected.",
+    "apply": "List the outside events that could hurt a deal or project you own if it drags on six more months, and cut one dependency that slows it."
+   },
+   {
+    "type": "idea",
+    "text": "Start with the end goal and work right to left.",
+    "meaning": "Ask why you're doing the project and what success looks like before choosing a solution. The book cites Amazon's habit of writing the press release first and Frank Gehry's questioning of clients to find the real purpose.",
+    "apply": "Write a one-paragraph 'press release' for your current project as if it had succeeded. Check every task against it."
+   },
+   {
+    "type": "idea",
+    "text": "Pixar planning: iterate cheaply before you build.",
+    "meaning": "Pixar storyboards and re-cuts a film many times before expensive animation begins. Gehry did the same with physical and digital models for Guggenheim Bilbao, which came in close to budget and on time.",
+    "apply": "Build the cheapest possible mock-up of your next deliverable — a sketch model, a draft deck — and test it with one user."
+   },
+   {
+    "type": "idea",
+    "text": "The Sydney Opera House shows the cost of starting before planning.",
+    "meaning": "Construction began before the design was solved, and the project ran years late with a cost overrun of about 1,400%; architect Jørn Utzon left before it was finished. A beautiful outcome hid a planning disaster.",
+    "apply": "Don't commit capital until the hardest technical question on your project has an answer, not just an owner."
+   },
+   {
+    "type": "idea",
+    "text": "Your project is not unique: find its reference class.",
+    "meaning": "Uniqueness bias makes planners ignore how similar projects actually turned out. Reference-class forecasting, drawing on Kahneman's outside view, anchors estimates on the results of comparable past projects, then adjusts.",
+    "apply": "For your next model or estimate, find 5–10 comparable deals or projects and use their actual outcomes as the base case."
+   },
+   {
+    "type": "idea",
+    "text": "Watch out for fat tails, not just averages.",
+    "meaning": "In many project types — IT, nuclear, Olympics — overruns aren't normally distributed; a few blow up by hundreds of percent. Planning for the average leaves you exposed to the disaster, so mitigate the tail risks directly.",
+    "apply": "Ask what the worst 10% outcome looks like for a current investment or project, and name one step that caps it."
+   },
+   {
+    "type": "idea",
+    "text": "Experience is the most underrated asset in delivery.",
+    "meaning": "Teams and masterbuilders who have done the job before make fewer costly mistakes. The book praises seasoned leaders and builders, and warns against choosing untested technology or first-time contractors to look bold.",
+    "apply": "On your next hire or vendor choice, weight 'has done exactly this before' above polish in the pitch."
+   },
+   {
+    "type": "idea",
+    "text": "Get a team that owns the outcome.",
+    "meaning": "At Heathrow's Terminal 5, BAA took on the risk itself and worked with contractors as one team instead of fighting over contracts. Aligned incentives let people solve problems rather than assign blame.",
+    "apply": "In your next partnership or contract, add one shared goal that both sides are paid or judged on."
+   },
+   {
+    "type": "idea",
+    "text": "What's your Lego? Small, repeatable units scale best.",
+    "meaning": "Modular projects — solar farms, wind turbines, data centres, school building programmes — tend to come in on time and budget, because each unit is repeated and improved. Giant one-off builds can't learn as they go.",
+    "apply": "Find the repeatable unit in your work — a template, a model, a checklist — and improve it a little every time you reuse it."
+   },
+   {
+    "type": "idea",
+    "text": "Hirschman's 'hiding hand' is a dangerous excuse.",
+    "meaning": "Economist Albert Hirschman suggested underestimating difficulty can be useful because it gets projects started and people rise to the challenge. Flyvbjerg's data show most such projects simply end up as costly overruns, not happy surprises.",
+    "apply": "When someone says 'we'll figure it out once we start', ask for the plan for the two biggest unknowns first."
+   }
+  ]
  }
 ]
