@@ -1109,5 +1109,90 @@
   "source": "hourly",
   "title": "The Death of Caesar",
   "id": "the-death-of-caesar-2026122912"
+ },
+ {
+  "id": "talent-is-overrated-2026122913",
+  "title": "Talent Is Overrated",
+  "author": "Geoff Colvin",
+  "color": "#1a3a5a",
+  "library": "work",
+  "shelf": "habits",
+  "order": 926,
+  "source": "hourly",
+  "createdAt": 1798570733907,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Years of experience don't make you great at your job.",
+    "meaning": "Colvin opens with research showing that many professionals stop improving early, and some get worse with time. Experience alone builds routine, not excellence; how you spend the time matters more than how much of it you log.",
+    "apply": "List the core skill your job rewards most. Ask honestly whether you are better at it than two years ago, and how you know."
+   },
+   {
+    "type": "idea",
+    "text": "Innate talent explains far less than we assume.",
+    "meaning": "Looking across music, sport, chess and business, Colvin argues the evidence for a specific inborn gift is weak. Top performers rarely showed early signs of greatness that others lacked; what separated them was what they did over many years.",
+    "apply": "Drop one 'I'm just not a numbers person' type of belief this week and treat that skill as something trainable."
+   },
+   {
+    "type": "idea",
+    "text": "The best violinists had simply practised alone the longest.",
+    "meaning": "In Anders Ericsson's study of Berlin violin students, the best group had accumulated far more hours of solitary, focused practice by age 18 than the merely good. Total time playing for fun didn't separate them; deliberate work did.",
+    "apply": "Track how many minutes this week you spend practising a skill on purpose, separate from simply doing your job."
+   },
+   {
+    "type": "idea",
+    "text": "Raw memory and IQ aren't the secret either.",
+    "meaning": "A student in an Ericsson experiment raised his memory for random digits from about seven to around eighty through training. General intelligence predicts early performance in a field, Colvin notes, but its link to top-level results fades with experience.",
+    "apply": "Pick one task you assume needs 'a better brain' and design a small drill for it instead, like rehearsing a model build from memory."
+   },
+   {
+    "type": "idea",
+    "text": "Deliberate practice is designed, repeated, measured and hard.",
+    "meaning": "Colvin's definition: activity built specifically to improve performance, often with a teacher's help, repeated a lot, with continuous feedback, mentally exhausting, and not much fun. That last part is why so few people do it.",
+    "apply": "Choose one weakness, design a 20-minute drill aimed only at it, and repeat it three times this week with a way to score yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Mozart and Tiger Woods were built, not born.",
+    "meaning": "Both started very young under demanding fathers who were expert teachers, Leopold Mozart and Earl Woods. Colvin argues their early masterpieces and wins came after years of intense, guided practice, not out of nowhere.",
+    "apply": "Find the 'Leopold' for your field: one experienced person who can watch your work and tell you exactly what to fix. Ask them for a session."
+   },
+   {
+    "type": "idea",
+    "text": "Franklin taught himself to write by rebuilding great essays.",
+    "meaning": "Young Benjamin Franklin took notes on Spectator essays, set them aside, rewrote them from his notes and compared his version to the original to see where he fell short. It's a model of practice with built-in feedback.",
+    "apply": "Take a memo or research note you admire, summarise it in bullets, rewrite it from the bullets tomorrow, then compare line by line."
+   },
+   {
+    "type": "idea",
+    "text": "Practise at the edge: the learning zone, not comfort or panic.",
+    "meaning": "Colvin borrows a three-zone picture: in the comfort zone nothing changes, in the panic zone you can't learn, and growth lives in the stretch between. Work must be pitched just beyond what you can already do.",
+    "apply": "Look at your week and move one task from comfort to stretch, such as presenting the numbers yourself instead of preparing slides for someone else."
+   },
+   {
+    "type": "idea",
+    "text": "Use your daily work as practice: before, during, after.",
+    "meaning": "Before a task, set specific goals for how you'll do it, not just what. During, observe your own thinking. After, compare the result against a clear standard and decide what to change next time.",
+    "apply": "Before your next meeting, write one skill goal. Afterward, spend five minutes grading yourself against it."
+   },
+   {
+    "type": "idea",
+    "text": "Great performers see more, sooner, from less.",
+    "meaning": "Experts notice cues others miss, look further ahead and build rich mental models of their domain. A top tennis player reads the server's body before the ball is struck; a top analyst spots what a filing's footnotes imply.",
+    "apply": "When you review a company or deal, write down what you expect to find before reading, then check where your predictions missed."
+   },
+   {
+    "type": "idea",
+    "text": "Breakthroughs come after years of deep domain knowledge.",
+    "meaning": "Colvin challenges the idea that expertise stifles creativity. Studies of creative work suggest major innovations typically arrive after around a decade of immersion, because you need deep knowledge to see what is genuinely new.",
+    "apply": "Keep a running file of anomalies in your field: things that don't fit the usual pattern. Review it monthly for ideas."
+   },
+   {
+    "type": "idea",
+    "text": "Passion grows from the work, and organisations can build it.",
+    "meaning": "Deliberate practice is so hard that only strong drive sustains it. Colvin suggests that drive often grows as skill and early successes compound, and that firms can develop people by giving stretch roles and honest feedback.",
+    "apply": "If you manage someone, give them one stretch assignment this month and schedule a feedback chat for when it's done."
+   }
+  ]
  }
 ]
