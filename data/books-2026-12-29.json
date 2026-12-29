@@ -338,5 +338,90 @@
     "apply": "Set up an automatic monthly contribution to a low-cost index fund and a yearly calendar reminder to rebalance."
    }
   ]
+ },
+ {
+  "id": "the-productivity-project-2026122904",
+  "title": "The Productivity Project",
+  "author": "Chris Bailey",
+  "color": "#1f3d2b",
+  "library": "work",
+  "shelf": "focus",
+  "order": 917,
+  "source": "hourly",
+  "createdAt": 1798538297808,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Productivity means accomplishing what you intend to",
+    "meaning": "Bailey spent a year running productivity experiments on himself and concluded it isn't about speed or busyness. You're productive when you get done what you set out to do, which makes intention the starting point.",
+    "apply": "Before opening email tomorrow, write down what a productive day would mean for you in one sentence."
+   },
+   {
+    "type": "idea",
+    "text": "Time, attention and energy are the three ingredients",
+    "meaning": "Managing time alone isn't enough. You also need the attention to focus and the energy to act. Most productivity advice covers time; Bailey argues the other two often decide the result.",
+    "apply": "This week, note which of the three ran out first on your worst afternoon, and plan around that one."
+   },
+   {
+    "type": "idea",
+    "text": "Find the few tasks that create most of your value",
+    "meaning": "If you could do only two or three things all day, which would add the most? Bailey calls these high-return tasks and argues most of the rest can be shrunk, delegated or dropped.",
+    "apply": "List everything you do in a week, circle the 2–3 tasks that matter most, and protect time for them first."
+   },
+   {
+    "type": "idea",
+    "text": "Use the Rule of 3 every day and week",
+    "meaning": "Each morning, pick three things you want done by day's end; each Monday, pick three for the week. The constraint forces you to choose what really matters rather than writing an endless list.",
+    "apply": "Write tomorrow's three outcomes on a sticky note tonight and check them off before anything else."
+   },
+   {
+    "type": "idea",
+    "text": "Schedule hard work for your biological prime time",
+    "meaning": "Energy rises and falls in a daily rhythm that differs by person. Bailey tracked his energy hourly and moved his most demanding work into his peak hours, saving routine tasks for the lulls.",
+    "apply": "Rate your energy every hour for three days, then book your toughest analysis into your top two hours."
+   },
+   {
+    "type": "idea",
+    "text": "Procrastination flares when a task has certain traits",
+    "meaning": "Bailey lists six: tasks that are boring, frustrating, difficult, unstructured, lacking personal meaning or lacking intrinsic reward. The more traits a task has, the more we put it off.",
+    "apply": "Take the task you're avoiding, name which triggers it hits, and change one, e.g. break it into clear steps."
+   },
+   {
+    "type": "idea",
+    "text": "Make friends with your future self",
+    "meaning": "We tend to treat our future selves almost like strangers, so we leave them the hard work. Picturing your future self vividly, and the payoff they'll feel, makes it easier to act now.",
+    "apply": "Write a two-line note from you in six months thanking you for what you start this week."
+   },
+   {
+    "type": "idea",
+    "text": "Shrink or delegate the unimportant tasks",
+    "meaning": "Low-value work still has to happen, but it shouldn't spread across your best hours. Batch it, cut it down, delegate it or simply stop doing it, and see what actually breaks.",
+    "apply": "Pick one recurring low-value task, such as a status report, and batch, automate or hand it off this week."
+   },
+   {
+    "type": "idea",
+    "text": "Batch low-return chores into one maintenance day",
+    "meaning": "Bailey groups errands, admin and chores into a single block so they stop interrupting productive time. Dealing with them together is faster and frees the rest of the week.",
+    "apply": "Choose a 90-minute slot on Friday for expenses, bookings and admin, and park those tasks there until then."
+   },
+   {
+    "type": "idea",
+    "text": "Empty your head into a trusted system",
+    "meaning": "Your mind is for having ideas, not holding them. Capturing every open loop, task and worry in one external place frees attention and calms the nagging feeling of things forgotten.",
+    "apply": "Spend 20 minutes writing every open commitment on one list, then decide the next action for each."
+   },
+   {
+    "type": "idea",
+    "text": "Your attention is easily hijacked by novelty",
+    "meaning": "Email, phones and the internet feed our hunger for new stimuli, so we switch tasks constantly. Bailey found that limiting these interruptions made his focus stronger and his work faster.",
+    "apply": "Turn off notifications and check email at set times, e.g. three times a day, for the next five working days."
+   },
+   {
+    "type": "idea",
+    "text": "Energy comes from food, movement and sleep",
+    "meaning": "Productivity rests on the body. Bailey stresses eating steadily, staying hydrated, exercising and sleeping enough, because without energy even the best plan and schedule fall apart.",
+    "apply": "Add a 20-minute walk to your lunch break this week and see if your afternoon focus changes."
+   }
+  ]
  }
 ]
