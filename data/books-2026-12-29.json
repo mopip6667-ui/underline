@@ -253,5 +253,90 @@
     "apply": "When someone cites a famous example to win an argument, check what actually happened before you accept the comparison."
    }
   ]
+ },
+ {
+  "id": "a-random-walk-down-wall-street-2026122903",
+  "title": "A Random Walk Down Wall Street",
+  "author": "Burton G. Malkiel",
+  "color": "#0f2f4a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 916,
+  "source": "hourly",
+  "createdAt": 1798534373353,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Value assets by fundamentals, or by what others will pay",
+    "meaning": "Malkiel opens with two camps: the firm-foundation view, where a stock is worth its future dividends and growth, and the castle-in-the-air view, where price depends on what the next buyer will pay. Most market drama comes from the second.",
+    "apply": "For one holding this week, write which camp your thesis really belongs to: cash flows, or someone paying more later."
+   },
+   {
+    "type": "idea",
+    "text": "Bubbles repeat because crowd psychology never changes",
+    "meaning": "From Dutch tulips and the South Sea Company to the dot-com era, Malkiel shows the same pattern: a new story, easy money, rising prices that pull in latecomers, then collapse. The assets change; the human behaviour does not.",
+    "apply": "List any asset you own mainly because it has gone up. Ask what it would be worth if the story stopped working."
+   },
+   {
+    "type": "idea",
+    "text": "Chart patterns have little power to predict future prices",
+    "meaning": "Malkiel reviews technical analysis and finds that past price moves tell you little about the next ones. Studies of trading rules show that after costs and taxes they rarely beat simply buying and holding.",
+    "apply": "If you trade on charts, backtest one rule against buy-and-hold after realistic costs before using it again."
+   },
+   {
+    "type": "idea",
+    "text": "Even good analysts struggle to forecast earnings growth",
+    "meaning": "Fundamental analysis is sounder than chart reading, but Malkiel argues it is limited: the future is uncertain, data can be misleading, analysts make errors, and a correct value may not be recognised by the market for years.",
+    "apply": "In your next model, show a bear and bull case for growth and check how much the valuation swings between them."
+   },
+   {
+    "type": "idea",
+    "text": "Markets price in news so fast that bargains rarely last",
+    "meaning": "The efficient-market idea, at the heart of the book, holds that public information is reflected in prices quickly. Price changes then follow a 'random walk' because only genuinely new, unpredictable news moves them.",
+    "apply": "Before acting on a headline, ask what the market already knows and what you know that it doesn't."
+   },
+   {
+    "type": "idea",
+    "text": "A dartboard portfolio can match the experts",
+    "meaning": "Malkiel's famous image is a blindfolded monkey throwing darts at the stock pages and doing as well as professional pickers. The point is not that analysis is useless, but that beating a broad market after fees is very hard.",
+    "apply": "Compare your own picks over three years against a total-market index fund, including all fees and taxes."
+   },
+   {
+    "type": "idea",
+    "text": "Most active funds trail the index over the long run",
+    "meaning": "The book's evidence shows that, over long periods, the majority of actively managed funds underperform a low-cost index, and last decade's winners seldom repeat. Fees and trading costs are a large part of the gap.",
+    "apply": "Look up the expense ratios of your funds this week and total what they cost you per year in dollars."
+   },
+   {
+    "type": "idea",
+    "text": "Diversification cuts risk without giving up expected return",
+    "meaning": "Drawing on modern portfolio theory, Malkiel explains that combining assets that don't move together lowers the swings of the whole portfolio. Spreading across stocks, sectors and countries removes risk that isn't rewarded.",
+    "apply": "Check how much of your net worth sits in one company, sector or country, including your employer's stock."
+   },
+   {
+    "type": "idea",
+    "text": "Higher expected returns come only with more risk",
+    "meaning": "Malkiel stresses that risk and return are linked: you get paid for bearing risk that can't be diversified away. Any product promising high returns with little risk deserves deep suspicion.",
+    "apply": "When pitched a high-yield deal, write down exactly which risk you are being paid to take before you decide."
+   },
+   {
+    "type": "idea",
+    "text": "Investor biases lead to costly trading mistakes",
+    "meaning": "Behavioral finance gets its due: overconfidence, herding, loss aversion and selling winners too early lead people to trade too much and buy high. Malkiel sees these flaws as real but hard to profit from consistently.",
+    "apply": "Set a rule for yourself, such as a 48-hour wait before any trade made after a big market move."
+   },
+   {
+    "type": "idea",
+    "text": "Your age and nerves should set your stock-bond mix",
+    "meaning": "Malkiel's life-cycle guide ties asset allocation to your time horizon, income and capacity for risk. Younger investors with steady pay can hold more stocks; those close to needing the money should hold more bonds and cash.",
+    "apply": "Write your target stock-bond split based on when you need the money, then compare it to what you actually hold."
+   },
+   {
+    "type": "idea",
+    "text": "Keep costs low, rebalance and stay the course",
+    "meaning": "The book's practical advice: keep a cash reserve, buy broad low-cost index funds, invest regularly through dollar-cost averaging, use tax-advantaged accounts and rebalance once a year. Simple, boring discipline beats clever trading.",
+    "apply": "Set up an automatic monthly contribution to a low-cost index fund and a yearly calendar reminder to rebalance."
+   }
+  ]
  }
 ]
