@@ -11,12 +11,16 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "t": "A Random Walk Down Wall Street",
-       "a": "Burton Malkiel"
+       "a": "Burton Malkiel",
+       "t": "A Random Walk Down Wall Street"
       },
       {
-       "t": "Same as Ever",
-       "a": "Morgan Housel"
+       "a": "Morgan Housel",
+       "t": "Same as Ever"
+      },
+      {
+       "t": "Pioneering Portfolio Management",
+       "a": "David F. Swensen"
       }
      ]
     },
@@ -29,8 +33,12 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Apple in China",
-       "a": "Patrick McGee"
+       "t": "Careless People",
+       "a": "Sarah Wynn-Williams"
+      },
+      {
+       "t": "The Optimist",
+       "a": "Keach Hagey"
       }
      ]
     },
@@ -79,10 +87,6 @@
        "t": "Oil, Power, and War"
       },
       {
-       "a": "Bradley Hope & Justin Scheck",
-       "t": "Blood and Oil"
-      },
-      {
        "a": "James Crawford",
        "t": "The Vanishing Earth"
       }
@@ -117,6 +121,14 @@
       {
        "a": "Philip Augar",
        "t": "The Bank That Lived a Little"
+      },
+      {
+       "t": "The House of Rothschild",
+       "a": "Niall Ferguson"
+      },
+      {
+       "t": "A Monetary History of the United States",
+       "a": "Milton Friedman & Anna Schwartz"
       }
      ]
     },
@@ -133,8 +145,8 @@
        "t": "What Could Possibly Go Right?"
       },
       {
-       "t": "The Big Fat Surprise",
-       "a": "Nina Teicholz"
+       "a": "Nina Teicholz",
+       "t": "The Big Fat Surprise"
       }
      ]
     },
@@ -147,8 +159,12 @@
        "t": "The Vanishing Family"
       },
       {
-       "t": "A Giant Leap",
-       "a": "Robert Wachter"
+       "a": "Robert Wachter",
+       "t": "A Giant Leap"
+      },
+      {
+       "t": "Tripping Over the Truth",
+       "a": "Travis Christofferson"
       }
      ]
     },
@@ -161,12 +177,16 @@
        "t": "Chokepoints"
       },
       {
-       "a": "Paul Tucker",
-       "t": "Unelected Power"
-      },
-      {
        "a": "Michael Howell",
        "t": "Capital Wars"
+      },
+      {
+       "t": "Slouching Towards Utopia",
+       "a": "J. Bradford DeLong"
+      },
+      {
+       "t": "The Economic Weapon",
+       "a": "Nicholas Mulder"
       }
      ]
     }
@@ -183,16 +203,16 @@
      "name": "Great Scientists",
      "suggest": [
       {
-       "a": "Abraham Pais",
-       "t": "Subtle Is the Lord"
-      },
-      {
        "a": "Matt Kaplan",
        "t": "I Told You So!"
       },
       {
        "a": "Emma Chapman",
        "t": "The Echoing Universe"
+      },
+      {
+       "t": "Lise Meitner: A Life in Physics",
+       "a": "Ruth Lewin Sime"
       }
      ]
     },
@@ -207,6 +227,10 @@
       {
        "a": "Nidhal Guessoum",
        "t": "Islam's Quantum Question"
+      },
+      {
+       "t": "Ibn Khaldun: An Intellectual Biography",
+       "a": "Robert Irwin"
       }
      ]
     },
@@ -245,12 +269,12 @@
        "t": "Rome: An Empire's Story"
       },
       {
-       "a": "Bryan Ward-Perkins",
-       "t": "The Fall of Rome"
-      },
-      {
        "a": "Mary Beard",
        "t": "Talking Classics"
+      },
+      {
+       "t": "The Death of Caesar",
+       "a": "Barry Strauss"
       }
      ]
     },
@@ -303,12 +327,12 @@
        "t": "Samurai: The World of the Warrior"
       },
       {
-       "a": "Paul A. Rahe",
-       "t": "The Spartan Regime"
-      },
-      {
        "a": "Neil Oliver",
        "t": "The Vikings"
+      },
+      {
+       "t": "Carnage and Culture",
+       "a": "Victor Davis Hanson"
       }
      ]
     }
@@ -331,12 +355,12 @@
       {
        "a": "Xenophon",
        "free": true,
-       "t": "Oeconomicus"
+       "t": "Cyropaedia"
       },
       {
-       "a": "Xenophon",
-       "free": true,
-       "t": "Cyropaedia"
+       "t": "The Peloponnesian War",
+       "a": "Thucydides",
+       "free": true
       }
      ]
     },
@@ -351,6 +375,10 @@
       {
        "a": "John Sellars",
        "t": "Stoicism"
+      },
+      {
+       "t": "Right Thing, Right Now",
+       "a": "Ryan Holiday"
       }
      ]
     },
@@ -364,14 +392,14 @@
        "t": "The Spirit of Laws"
       },
       {
-       "t": "Democracy in America",
        "a": "Alexis de Tocqueville",
-       "free": true
+       "free": true,
+       "t": "Democracy in America"
       },
       {
-       "t": "Reflections on the Revolution in France",
        "a": "Edmund Burke",
-       "free": true
+       "free": true,
+       "t": "Reflections on the Revolution in France"
       }
      ]
     }
@@ -390,6 +418,10 @@
       {
        "a": "Shankar Vedantam",
        "t": "The Hidden Brain"
+      },
+      {
+       "t": "Elastic",
+       "a": "Leonard Mlodinow"
       }
      ]
     },
@@ -398,12 +430,12 @@
      "name": "Risk & Uncertainty",
      "suggest": [
       {
-       "a": "Dylan Evans",
-       "t": "Risk Intelligence"
-      },
-      {
        "a": "Agustin Lebron",
        "t": "The Laws of Trading"
+      },
+      {
+       "t": "Iceberg Risk",
+       "a": "Kent Osband"
       }
      ]
     },
@@ -418,6 +450,10 @@
       {
        "a": "Tom Griffiths",
        "t": "The Laws of Thought"
+      },
+      {
+       "t": "The Great Mental Models",
+       "a": "Shane Parrish"
       }
      ]
     }
@@ -434,12 +470,12 @@
      "name": "Strategy",
      "suggest": [
       {
-       "a": "Robert Simons",
-       "t": "Seven Strategy Questions"
-      },
-      {
        "a": "David Epstein",
        "t": "Inside the Box"
+      },
+      {
+       "t": "Thinking in New Boxes",
+       "a": "Luc de Brabandere & Alan Iny"
       }
      ]
     },
@@ -454,6 +490,10 @@
       {
        "a": "Jared Diamond",
        "t": "Profits, Prophets, Coaches, and Kings"
+      },
+      {
+       "t": "Hit Refresh",
+       "a": "Satya Nadella"
       }
      ]
     }
@@ -469,10 +509,6 @@
      "id": "habits",
      "name": "Habits & Discipline",
      "suggest": [
-      {
-       "a": "Jeff Haden",
-       "t": "The Motivation Myth"
-      },
       {
        "a": "Chris Bailey",
        "t": "Intentional"

@@ -1,0 +1,87 @@
+[
+ {
+  "author": "Ben S. Bernanke",
+  "cards": [
+   {
+    "apply": "Before your next big decision, reread one historical case that resembles it. Write down which lessons transfer and which don't.",
+    "meaning": "Bernanke spent his academic career studying the 1930s, arguing that bank failures deepened the Depression by choking off credit. He became Fed chair in 2006 and soon faced a crisis that tested those theories in real time.",
+    "text": "A Depression scholar was handed the next great panic",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify one risk your team is watching passively. Decide what action you'd take if it worsened, and set the trigger now.",
+    "meaning": "Following Friedman and Schwartz, Bernanke argues the Fed let the money supply collapse and thousands of banks fail. That passivity, not some unstoppable force, turned a recession into a Depression. The title is a rebuke to that inaction.",
+    "text": "The Fed's original sin was doing too little in the 1930s",
+    "type": "idea"
+   },
+   {
+    "apply": "Map where a company you cover gets its short-term funding. Ask what happens if that source vanishes for 30 days.",
+    "meaning": "Depositors no longer queued outside banks; instead wholesale lenders pulled repo and commercial-paper funding overnight. The run hit investment banks, money funds and other shadow banks that had no deposit insurance or central-bank backstop.",
+    "text": "2008 was an old-fashioned bank run in new clothes",
+    "type": "idea"
+   },
+   {
+    "apply": "When a client or partner hits a liquidity squeeze, separate cash-flow timing from true insolvency before deciding how to help.",
+    "meaning": "Bernanke leans on Walter Bagehot's 19th-century rule for central banks: stop a run by lending heavily, at a penalty rate, to solvent firms with sound collateral. Much of the Fed's crisis toolkit was an improvised modern version of that rule.",
+    "text": "In a panic, lend freely against good collateral",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next deal, write down who bears the downside if things go wrong. Hidden backstops change how everyone behaves.",
+    "meaning": "In March 2008 the Fed helped JPMorgan buy Bear Stearns by taking on about $29 billion of its riskier assets. Bernanke defends it as preventing a disorderly collapse, while admitting it fed fears of moral hazard.",
+    "text": "Bear Stearns: rescuing a firm to protect the system",
+    "type": "idea"
+   },
+   {
+    "apply": "Check which of your contingency plans depend on powers or approvals you don't actually have. Close one gap this week.",
+    "meaning": "Bernanke says the Fed could only lend against adequate collateral, and Lehman lacked it with no buyer willing to step in. Critics argue the Fed chose not to act; he insists the law left no option.",
+    "text": "Lehman failed, Bernanke says, because the Fed lacked legal tools",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three counterparties whose failure would hurt you most. Ask how concentrated your exposure to each really is.",
+    "meaning": "Days after Lehman, the Fed lent AIG $85 billion because its insurance and derivatives ties ran through the whole financial system. Bernanke says the rescue angered him, yet he judged it necessary to avoid wider collapse.",
+    "text": "Interconnection made AIG too dangerous to drop",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a troubled firm, judge whether it needs time (liquidity) or money (equity). The cure differs.",
+    "meaning": "Bernanke pushed Congress for fiscal muscle, and the $700 billion TARP let the Treasury inject capital into banks. He stresses that lending stops failures, but only capital fixes insolvency.",
+    "text": "Monetary policy alone could not end the crisis",
+    "type": "idea"
+   },
+   {
+    "apply": "Review how your valuation work treats rates. Run one scenario where long yields stay low far longer than expected.",
+    "meaning": "With short rates near zero by December 2008, the Fed turned to large-scale asset purchases, later called QE, and to guidance about future rates. Bernanke argues these tools eased financial conditions despite fierce criticism.",
+    "text": "When rates hit zero, the Fed bought bonds and talked",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one holding or project: model a bad-case downturn and see whether it survives without new capital.",
+    "meaning": "In 2009 regulators tested the largest banks against a severe downturn and published the results. Showing who needed capital, and forcing them to raise it, did much to restore confidence in the system.",
+    "text": "Stress tests turned uncertainty into numbers",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next update to stakeholders, state your target, your reasoning and what would change your mind.",
+    "meaning": "Bernanke championed openness: an explicit 2% inflation target in 2012 and regular press conferences from 2011. He believed markets work better when the central bank's reasoning is clear.",
+    "text": "A secretive Fed learned to explain itself",
+    "type": "idea"
+   },
+   {
+    "apply": "Before an unpopular but necessary call, write a one-page rationale. It forces clear thinking and helps you defend it later.",
+    "meaning": "The rescues angered the left as bailouts for Wall Street and the right as government overreach. Bernanke accepts the backlash as the price of preventing something far worse.",
+    "text": "Doing the right thing can make you unpopular on all sides",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1c2c",
+  "createdAt": 1798523608608,
+  "library": "finance",
+  "order": 913,
+  "shelf": "banking",
+  "source": "hourly",
+  "title": "The Courage to Act",
+  "id": "the-courage-to-act-2026122900"
+ }
+]
