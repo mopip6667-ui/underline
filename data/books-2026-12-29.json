@@ -854,5 +854,90 @@
     "apply": "Before quoting a famous line in a deck or memo, spend two minutes checking its source. Use the verified wording, or drop it."
    }
   ]
+ },
+ {
+  "title": "How Not to Be Wrong",
+  "author": "Jordan Ellenberg",
+  "color": "#123a4a",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 923,
+  "source": "hourly",
+  "createdAt": 1798559609198,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Mathematics is common sense, sharpened into a tool",
+    "meaning": "Ellenberg argues maths isn't a set of rules handed down from on high. It's ordinary reasoning made rigorous, so you can trust it where intuition stumbles. Most of its power is in everyday questions, not exams.",
+    "apply": "Pick one gut-feel decision this week and write the numbers behind it. See if the arithmetic agrees with your instinct."
+   },
+   {
+    "type": "idea",
+    "text": "Armour the planes where the bullet holes aren't",
+    "meaning": "In WWII, Abraham Wald saw returning bombers had few hits on their engines. Planes hit there never made it home, so the missing holes marked the real weak spot. Survivorship bias hides the data that matters most.",
+    "apply": "When studying winners (funds, deals, hires), ask what the losers that dropped out of the sample looked like."
+   },
+   {
+    "type": "idea",
+    "text": "Not every relationship is a straight line",
+    "meaning": "The Laffer curve shows tax revenue is zero at 0% and at 100%, so more tax isn't always more or less revenue. The real argument is where on the curve you are. Many policy fights skip that question.",
+    "apply": "Before arguing 'more X is better', sketch the curve and mark where you think you are on it today."
+   },
+   {
+    "type": "idea",
+    "text": "Extend a trend far enough and it turns absurd",
+    "meaning": "A 2008 study projected that every American adult would be overweight by 2048 by extending a line. Curves look straight up close, but straight-line extrapolation ignores limits. Short-run trends say little about the long run.",
+    "apply": "Check any model's long-range forecast for obvious ceilings or floors, like market size, capacity or 100%."
+   },
+   {
+    "type": "idea",
+    "text": "Small samples throw up the most extreme results",
+    "meaning": "States with the highest and lowest brain-cancer rates are often small ones, simply because few cases make rates swing wildly. The law of large numbers only kicks in with enough data. Extremes in small groups are often noise.",
+    "apply": "Before ranking branches, funds or reps, note sample size next to each result and discount the tiny ones."
+   },
+   {
+    "type": "idea",
+    "text": "The Baltimore stockbroker: perfect records can be manufactured",
+    "meaning": "A scammer mails thousands of predictions, half 'up' and half 'down', then keeps writing only to the winners. After ten rounds a few people see a flawless streak. Unlikely events become certain when you try enough times.",
+    "apply": "When shown a great track record, ask how many other strategies, managers or tries were left out of view."
+   },
+   {
+    "type": "idea",
+    "text": "A dead salmon can light up a brain scan",
+    "meaning": "Researchers scanned a dead salmon and found 'significant' brain activity by running thousands of comparisons. Test enough things and some will pass by chance. This is why p-hacking produces findings that don't replicate.",
+    "apply": "When a report flags one striking result, ask how many variables or cuts were tested before it was found."
+   },
+   {
+    "type": "idea",
+    "text": "Statistically significant doesn't mean important",
+    "meaning": "Significance tests ask whether an effect is likely to be more than chance, not whether it's big or worth acting on. A tiny effect in a huge sample can be 'significant'. Ellenberg urges looking at size, not just p-values.",
+    "apply": "For your next data claim, report the effect size in plain units (dollars, days, percent) alongside significance."
+   },
+   {
+    "type": "idea",
+    "text": "Expected value tells you which bets are worth taking",
+    "meaning": "Massachusetts' Cash WinFall lottery paid out extra when the jackpot 'rolled down', which made tickets worth more than they cost. Groups including MIT students bought tickets in bulk and profited. Expected value reveals hidden edges.",
+    "apply": "Write the expected value of one pending decision: probability times payoff for each outcome, minus cost."
+   },
+   {
+    "type": "idea",
+    "text": "Extreme performers drift back toward average",
+    "meaning": "In 1933 Horace Secrist claimed businesses were sliding into mediocrity, as top firms worsened and weak ones improved. It was regression to the mean, which Galton had described decades earlier. Luck fades, so extremes soften.",
+    "apply": "Before crediting a fix for a rebound in a bad unit, ask whether it would have recovered on its own."
+   },
+   {
+    "type": "idea",
+    "text": "Selection can create links that aren't really there",
+    "meaning": "Ellenberg asks why handsome men seem like jerks. If you only date men who are handsome or nice, the pool you see shows a false trade-off. This is Berkson's fallacy: filtering a sample manufactures correlations.",
+    "apply": "When two traits look opposed in your data, ask how the sample was screened before you trust the pattern."
+   },
+   {
+    "type": "idea",
+    "text": "'What the public wants' may not exist",
+    "meaning": "Each voter can have consistent preferences while the majority prefers A to B, B to C, and C to A. This is Condorcet's paradox. Majority opinion can be incoherent, so claims about 'the people's will' deserve care.",
+    "apply": "In your next group decision, rank options by pairwise votes and watch for cycles before declaring a winner."
+   }
+  ],
+  "id": "how-not-to-be-wrong-2026122910"
  }
 ]
