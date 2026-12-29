@@ -1449,5 +1449,90 @@
     "apply": "Pick one recurring task where an error would be costly and add a simple checklist or second-reviewer step this week."
    }
   ]
+ },
+ {
+  "id": "subutai-2026122917",
+  "author": "Life and campaigns",
+  "cards": [
+   {
+    "apply": "In your next staffing decision, write down the evidence of ability for each candidate before you look at titles or pedigree.",
+    "meaning": "Subutai was born around 1175 into the Uriankhai, a forest clan, the son of a smith. His elder brother Jelme already served Temüjin, and Subutai joined as a youth. In Genghis Khan's system, ability, not noble birth, decided who led.",
+    "text": "A blacksmith's son rose to command Mongol armies on merit",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the two or three people you'd trust to run a project with no check-ins. Give one of them a real mandate this week.",
+    "meaning": "The Secret History of the Mongols names four fierce generals, Jebe, Khubilai, Jelme and Subutai, as the khan's hounds. They were trusted to act alone far from the khan, which made them the cutting edge of his conquests.",
+    "text": "He was one of Genghis Khan's four 'hounds'",
+    "type": "idea"
+   },
+   {
+    "apply": "Treat your next exploratory project as reconnaissance too: list what you want to learn about the market, not just what you want to sell.",
+    "meaning": "Sent with Jebe to hunt the fleeing Khwarazm Shah, Subutai kept going: through Persia, Georgia and over the Caucasus into the steppe north of the Black Sea. It was a campaign and a reconnaissance at once, mapping lands no Mongol army had seen.",
+    "text": "The great raid: a 1220–23 ride around the Caspian",
+    "type": "idea"
+   },
+   {
+    "apply": "When a competitor or counterparty seems to be backing off, ask whether they're drawing you into overextending. Check your own lines first.",
+    "meaning": "In 1223 a large Rus' and Cuman army chased the Mongols for days. Subutai and Jebe withdrew until the pursuers were strung out and divided, then turned and routed them at the Kalka. The feigned retreat was a classic steppe tactic used at scale.",
+    "text": "At the Kalka River, retreat was the trap",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a big pitch or investment, spend an hour mapping the players, incentives and rivalries. Knowing the terrain is half the win.",
+    "meaning": "The raid of the 1220s gave the Mongols firsthand knowledge of the western steppe and the Rus' principalities. When they returned in force over a decade later, they knew the ground, the rivers and the rival princes.",
+    "text": "Intelligence before invasion",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one long-stalled goal and break it into the next decisive step. Big wars, and projects, end with focused blows, not drift.",
+    "meaning": "Under Ögedei, Subutai helped crush the Jin field army at Sanfengshan in 1232 and then besieged their capital Kaifeng, which fell in 1233. The Jin state collapsed in 1234, ending a war Genghis Khan had begun two decades earlier.",
+    "text": "He broke the Jin dynasty in northern China",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for the moment rivals assume nothing happens, like a holiday lull or quiet quarter, and use it to ship or close something.",
+    "meaning": "In the western campaign of 1236–42, led nominally by Batu, the Mongols struck the Rus' in winter 1237–38. Frozen rivers became roads for their horses, while defenders expected a pause. Ryazan and Vladimir fell within months.",
+    "text": "Winter was a season to attack, not rest",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next multi-team push, agree a shared plan and dates up front, then let each team act without waiting for permission.",
+    "meaning": "In April 1241 a northern Mongol force beat a Polish-German army at Legnica, while the main army under Batu and Subutai destroyed the Hungarians at Mohi two days later. Coordinating forces hundreds of miles apart kept Europe's kings from uniting.",
+    "text": "Two armies, two victories, two days apart",
+    "type": "idea"
+   },
+   {
+    "apply": "In a negotiation, give the other side a face-saving exit. People cornered fight hardest; people offered a path tend to take it.",
+    "meaning": "The Hungarians camped behind wagons by the Sajó river. Once surrounded, they found a gap in the Mongol ring and fled through it, only to be cut down on the road. An escape route turned a desperate last stand into a rout.",
+    "text": "At Mohi, he left the enemy a way out",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one recurring task your team does by hand and build a simple standard process for it. Repeatable systems create speed.",
+    "meaning": "Mongol riders kept several remounts each, lived off herds and the land, and were organised in units of tens, hundreds and thousands. That structure let armies move fast and fight in coordinated blocks across huge distances.",
+    "text": "Speed came from a system, not just horses",
+    "type": "idea"
+   },
+   {
+    "apply": "If you're the expert behind a senior sponsor, make the plan clear and let them own it. Influence matters more than the title.",
+    "meaning": "Batu, Genghis Khan's grandson, held the title in the West, while the veteran Subutai shaped much of the plan. Chinese sources record friction between them around Mohi. He accepted being second in rank while driving the operation.",
+    "text": "A field commander who served under princes",
+    "type": "idea"
+   },
+   {
+    "apply": "When you explain a past result, list at least two causes before settling on one. Single neat stories often hide the real drivers.",
+    "meaning": "The army withdrew in 1242. The common explanation is Ögedei's death in late 1241 and the succession politics that followed; some historians stress supply, pasture or other factors. Subutai died in 1248, having fought from northern China to Hungary.",
+    "text": "Why the Mongols left Europe is still debated",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3b2e",
+  "createdAt": 1798584815644,
+  "library": "history",
+  "order": 930,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Subutai"
  }
 ]
