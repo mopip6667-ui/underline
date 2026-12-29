@@ -1364,5 +1364,90 @@
    }
   ],
   "id": "the-big-fat-surprise-2026122915"
+ },
+ {
+  "id": "the-invisible-gorilla-2026122916",
+  "title": "The Invisible Gorilla",
+  "author": "Christopher Chabris and Daniel Simons",
+  "color": "#2c3d14",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 929,
+  "source": "hourly",
+  "createdAt": 1798581217540,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Half the viewers never saw the gorilla walk past.",
+    "meaning": "Chabris and Simons asked people to count basketball passes in a short video. A student in a gorilla suit strolled through the scene, yet about half the viewers missed it entirely. Focusing hard on one task can leave us blind to something obvious.",
+    "apply": "Before your next big review, ask a colleague who wasn't counting the 'passes' to look at it with fresh eyes."
+   },
+   {
+    "type": "idea",
+    "text": "The illusion of attention: we see far less than we think.",
+    "meaning": "The real surprise is not that people miss things, but that they are sure they wouldn't. We feel we take in the whole scene, when attention only grabs a small slice of it. That false confidence is what makes the blindness dangerous.",
+    "apply": "When you say 'I would have noticed', treat it as a guess. Add a checklist step for anything that truly can't be missed."
+   },
+   {
+    "type": "idea",
+    "text": "Looking is not seeing, even for trained experts.",
+    "meaning": "The authors cite a police officer chasing a suspect who ran right past a brutal beating and said he didn't see it, and a submarine crew that surfaced into a fishing ship. Expertise and good intentions don't switch off the limits of attention.",
+    "apply": "In high-stakes work, assign one person whose only job is to watch for the unexpected, not to do the main task."
+   },
+   {
+    "type": "idea",
+    "text": "Hands-free phones still steal the attention driving needs.",
+    "meaning": "The problem with phoning while driving is not your hands but your mind. A conversation with someone who can't see the road pulls attention away, so drivers miss things right in front of them. Passengers help because they pause when traffic gets tricky.",
+    "apply": "This week, make one commute call-free and notice how much more of the road you actually register."
+   },
+   {
+    "type": "idea",
+    "text": "Change blindness: swap the person and many won't notice.",
+    "meaning": "In one study a stranger asked for directions, and mid-conversation a different person took his place behind a passing door. Many people kept talking without noticing the swap. We store far fewer details of a scene than we assume.",
+    "apply": "When handing over work, write down the key details explicitly rather than trusting others to have noticed them."
+   },
+   {
+    "type": "idea",
+    "text": "The illusion of memory: vivid recall can still be wrong.",
+    "meaning": "Memories are rebuilt each time we recall them, filling gaps with what seems likely. Studies of vivid 9/11 memories found people's stories drifted over time while their confidence stayed high. Feeling certain about a memory says little about its accuracy.",
+    "apply": "Settle disputes about 'what was agreed' with notes or emails, not memory. Send a short recap after each key meeting."
+   },
+   {
+    "type": "idea",
+    "text": "Confident people get believed, whether or not they're right.",
+    "meaning": "We treat confidence as a sign of skill, but the two are only loosely linked. The authors describe a rape victim who confidently picked the wrong man, Ronald Cotton, who was later cleared by DNA. Confidence is a personality trait as much as a signal of knowledge.",
+    "apply": "In your next decision meeting, ask the most confident person what evidence would change their mind."
+   },
+   {
+    "type": "idea",
+    "text": "The least skilled are often the most overconfident.",
+    "meaning": "Drawing on research like the Dunning-Kruger studies and chess ratings, the authors show weaker performers often overrate themselves most. Skill brings the ability to see your own errors, so beginners lack the tools to judge themselves.",
+    "apply": "Ask for a blunt outside rating of one skill you think you're strong in, and compare it to your own score."
+   },
+   {
+    "type": "idea",
+    "text": "The illusion of knowledge: we understand less than we feel.",
+    "meaning": "Ask people how a zipper or a toilet works and they feel sure until asked to explain step by step. This illusion of explanatory depth spreads to markets and projects, where familiarity is mistaken for understanding and plans run late.",
+    "apply": "Before trusting your view of a company or deal, try explaining exactly how it makes money, step by step, in writing."
+   },
+   {
+    "type": "idea",
+    "text": "The illusion of cause: patterns and stories fool us.",
+    "meaning": "Our minds see patterns in noise, read cause into mere correlation, and assume that what came first caused what followed. The authors use the vaccine-autism scare as a case where a vivid story beat the evidence. A good narrative is not proof.",
+    "apply": "When a chart shows two things moving together, list three other explanations before concluding one drove the other."
+   },
+   {
+    "type": "idea",
+    "text": "The illusion of potential: no quick hacks for a smarter brain.",
+    "meaning": "Claims like the 'Mozart effect' or brain-training games promise easy gains in general intelligence. The authors argue the evidence is weak: practice mostly improves the exact task practised. Real ability grows through effortful, specific practice.",
+    "apply": "Skip the brain-training app. Spend that time practising the exact skill you need at work, with feedback."
+   },
+   {
+    "type": "idea",
+    "text": "Know the limits of your mind and design around them.",
+    "meaning": "The book's message is not that we are stupid, but that intuitions about our own minds are often wrong. Once you know where they fail, you can add checklists, second opinions and records to catch what attention and memory miss.",
+    "apply": "Pick one recurring task where an error would be costly and add a simple checklist or second-reviewer step this week."
+   }
+  ]
  }
 ]
