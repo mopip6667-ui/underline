@@ -939,5 +939,90 @@
    }
   ],
   "id": "how-not-to-be-wrong-2026122910"
+ },
+ {
+  "id": "hit-refresh-2026122911",
+  "title": "Hit Refresh",
+  "author": "Satya Nadella",
+  "color": "#3a1430",
+  "library": "business",
+  "shelf": "operators",
+  "order": 924,
+  "source": "hourly",
+  "createdAt": 1798563185782,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Hit refresh means renewing, not erasing, what you are.",
+    "meaning": "Nadella borrows the browser button as a metaphor: a refresh keeps the page but reloads it fresh. He argues people and companies renew best by rediscovering their core purpose rather than abandoning their identity.",
+    "apply": "Write one sentence on what your team is fundamentally for. Use it to judge which project to drop this week."
+   },
+   {
+    "type": "idea",
+    "text": "Cricket taught him that leaders must lift their teammates' confidence.",
+    "meaning": "Growing up in Hyderabad, Nadella played competitive cricket. He recalls a captain who took a bowler off and bowled himself, then handed the ball back to restore the player's belief. Leadership, he concludes, is about building others' confidence.",
+    "apply": "Find a colleague who had a rough week and give them a visible, winnable assignment rather than taking it over."
+   },
+   {
+    "type": "idea",
+    "text": "Empathy grew from caring for his son, not a management course.",
+    "meaning": "Nadella's son Zain was born with cerebral palsy. He writes that learning to see the world through his son's needs changed him, and that empathy became central to how he leads and how he thinks about products.",
+    "apply": "Before your next design or deal review, spend 20 minutes with the actual end user and list what frustrates them."
+   },
+   {
+    "type": "quote",
+    "text": "Our industry does not respect tradition—it only respects innovation.",
+    "meaning": "Nadella wrote this in his first email to employees as CEO in February 2014, and returns to it in the book. A long record of past wins guarantees nothing; incumbents have to keep earning their place.",
+    "apply": "Name one product, process or holding you defend mainly because it worked before. Re-underwrite it as if starting fresh."
+   },
+   {
+    "type": "idea",
+    "text": "Culture is the job: move from know-it-alls to learn-it-alls.",
+    "meaning": "Drawing on Carol Dweck's growth-mindset research, Nadella says Microsoft's biggest problem was a culture of proving you were the smartest in the room. He made curiosity and learning from mistakes the standard instead.",
+    "apply": "In your next meeting, ask one genuine question before offering an opinion, and say plainly what you don't yet know."
+   },
+   {
+    "type": "idea",
+    "text": "A mission should say why you exist, not what you sell.",
+    "meaning": "Nadella reframed Microsoft's purpose as empowering every person and organisation on the planet to achieve more. A mission built around customers' outcomes, not a product line like Windows, freed the company to compete on new platforms.",
+    "apply": "Rewrite your team's goal in terms of the customer's result, not your output, and share it in your next update."
+   },
+   {
+    "type": "idea",
+    "text": "Mobile-first, cloud-first: bet on where computing is going.",
+    "meaning": "Nadella shifted Microsoft's centre of gravity from the Windows PC to cloud services like Azure and Office 365 running on any device. The point was to follow the customer's workload rather than protect an old franchise.",
+    "apply": "When analysing a company, chart revenue by platform for five years. Ask whether management is funding the growing one or the legacy one."
+   },
+   {
+    "type": "idea",
+    "text": "Partner with rivals when it serves customers.",
+    "meaning": "Nadella put Office on the iPhone and iPad, worked with Linux and open source, and appeared alongside former foes. He argues customers want products that work together, and old feuds only shrink the market you can serve.",
+    "apply": "List one competitor whose tools your clients also use. Identify one way to make your work easier to use alongside theirs."
+   },
+   {
+    "type": "idea",
+    "text": "Three long bets: mixed reality, AI and quantum computing.",
+    "meaning": "Beyond the cloud, Nadella describes Microsoft investing in HoloLens-style mixed reality, artificial intelligence, and quantum computing. He frames them as patient bets that could define the next era, even if payoffs are years away.",
+    "apply": "Reserve a small slice of your week or portfolio for one long-horizon idea, and set a review date rather than judging it monthly."
+   },
+   {
+    "type": "idea",
+    "text": "AI should augment people, and its failures teach hard lessons.",
+    "meaning": "Nadella discusses Tay, Microsoft's 2016 chatbot that users quickly taught to post offensive content. He uses it to argue AI must be designed for transparency, fairness and accountability, with humans kept in charge.",
+    "apply": "Before automating a task, write down how it could go wrong in public and who will check the output."
+   },
+   {
+    "type": "idea",
+    "text": "Trust is a product feature: privacy and security are not optional.",
+    "meaning": "Nadella argues technology only spreads if people trust it. He discusses balancing law enforcement requests with customer privacy and calls for clearer rules for data that crosses borders, rather than leaving firms to improvise.",
+    "apply": "Audit one client or company dataset you handle: who can access it, and would the customer be comfortable if they knew?"
+   },
+   {
+    "type": "idea",
+    "text": "Technology should spread growth widely, not just to its makers.",
+    "meaning": "In closing, Nadella argues the measure of tech's success is whether it raises productivity and opportunity across the whole economy, including for people and regions left behind, not just profits in a few hubs.",
+    "apply": "When valuing a tech company, ask who captures the productivity it creates: its customers' gains are what sustain demand."
+   }
+  ]
  }
 ]
