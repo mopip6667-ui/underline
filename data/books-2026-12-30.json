@@ -854,5 +854,90 @@
   "shelf": "islamic-empire",
   "source": "hourly",
   "title": "Empires of the Sea"
+ },
+ {
+  "id": "out-of-the-crisis-2026123010",
+  "title": "Out of the Crisis",
+  "author": "W. Edwards Deming",
+  "color": "#2a2e4a",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 947,
+  "source": "hourly",
+  "createdAt": 1798646316547,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Quality goes up, costs go down: the chain reaction",
+    "meaning": "Deming argues that improving quality cuts rework, delays and waste, so productivity rises and costs fall. Better quality at lower cost wins markets, keeps the business alive and creates jobs. Quality is not a cost to be traded off; it is the engine.",
+    "apply": "Pick one process with frequent rework and count how many hours it eats each week. That number is your first quality-driven cost saving."
+   },
+   {
+    "type": "idea",
+    "text": "Create constancy of purpose, not quarterly panic",
+    "meaning": "His first point asks leaders to commit to long-term improvement of products and service, funding research, training and innovation. Chasing short-term profit and dividends, he warns, starves the future of the firm.",
+    "apply": "Write one sentence on what your team must be better at in three years, and cut one task this week that serves only the next report."
+   },
+   {
+    "type": "idea",
+    "text": "Stop depending on inspection to achieve quality",
+    "meaning": "Inspecting finished goods only sorts bad from good after the money is spent. Deming wants quality built into the process from the start, so defects are prevented rather than caught at the end.",
+    "apply": "Find one check you do at the end of a workflow and ask what upstream change would make that error impossible."
+   },
+   {
+    "type": "idea",
+    "text": "Stop awarding business on price tag alone",
+    "meaning": "Buying from the cheapest bidder often brings poor quality and hidden costs. Deming urges working with fewer suppliers in long-term relationships built on loyalty, trust and shared improvement.",
+    "apply": "When comparing vendors or brokers, list total cost: errors, delays and switching. Rank them on that, not the quoted fee."
+   },
+   {
+    "type": "idea",
+    "text": "Most problems belong to the system, not the worker",
+    "meaning": "Deming estimated that the large majority of defects come from the system that management designs, and only a small share from individual workers. Blaming people for system faults fixes nothing and breeds fear.",
+    "apply": "Next time a mistake happens, ask \"what in the process allowed this?\" before asking who did it."
+   },
+   {
+    "type": "idea",
+    "text": "Know common causes from special causes",
+    "meaning": "Every process varies. Common-cause variation is built into the system; special causes are unusual events. Reacting to ordinary noise as if it were a signal, which he called tampering, makes results worse.",
+    "apply": "Plot a key metric for the last 20 periods before reacting to this month's number. Only act if it falls clearly outside its usual range."
+   },
+   {
+    "type": "idea",
+    "text": "Drive out fear so people speak up",
+    "meaning": "When people fear blame, they hide problems, fudge numbers and avoid asking questions. Deming saw fear as a direct cause of losses, because nobody can fix what nobody will report.",
+    "apply": "In your next team meeting, thank someone publicly for raising a problem early, and act on it."
+   },
+   {
+    "type": "idea",
+    "text": "Break down barriers between departments",
+    "meaning": "Design, sales, production and finance must work as one team to foresee problems. Departments optimising their own targets can sink the whole system.",
+    "apply": "Invite one person from a neighbouring team to review your next deliverable before it ships."
+   },
+   {
+    "type": "idea",
+    "text": "Eliminate slogans, targets and numerical quotas",
+    "meaning": "Exhortations like \"zero defects\" demand results without giving the means. Quotas push people to hit the number at the cost of quality, and treat a system problem as a motivation problem.",
+    "apply": "Replace one target on your team with a question: what method will we change to improve this result?"
+   },
+   {
+    "type": "idea",
+    "text": "Annual ratings do more harm than good",
+    "meaning": "Deming listed performance reviews and merit rating among management's deadly diseases. They judge people on results shaped mostly by the system, foster rivalry and short-term thinking, and leave people bitter.",
+    "apply": "Swap one rating conversation for a coaching one: ask what in the work is getting in their way."
+   },
+   {
+    "type": "idea",
+    "text": "Institute training and lifelong self-improvement",
+    "meaning": "He asked firms to train people properly on the job and to support continual education for everyone. Workers who understand the process and the customer can improve it.",
+    "apply": "Block one hour this week to learn a tool or method that would make your core work faster or more accurate."
+   },
+   {
+    "type": "idea",
+    "text": "Transformation is everybody's job, led from the top",
+    "meaning": "The last of the 14 points says management must act to make the change, and everyone in the company has a part. A quality transformation cannot be delegated to a department.",
+    "apply": "Choose one of the 14 points your team breaks most often and agree on one change to try for a month."
+   }
+  ]
  }
 ]
