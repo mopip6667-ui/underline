@@ -1455,5 +1455,90 @@
     "apply": "Write down one habit or system you want to outlast your role. Make sure someone else can run it without you."
    }
   ]
+ },
+ {
+  "id": "chokepoints-2026123017",
+  "title": "Chokepoints: American Power in the Age of Economic Warfare",
+  "author": "Edward Fishman",
+  "color": "#2a3a14",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 954,
+  "source": "hourly",
+  "createdAt": 1798671189526,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Economic warfare is now America's weapon of first resort.",
+    "meaning": "Fishman argues that since the 2000s, Washington has reached for sanctions and export controls before bombs. Fighting through markets is cheaper and quicker than war, and voters find it easier to accept.",
+    "apply": "In your next macro note, list sanctions and export-control risk as its own line item, separate from general geopolitics."
+   },
+   {
+    "type": "idea",
+    "text": "Power flows from chokepoints, not from sheer economic size.",
+    "meaning": "US leverage comes from owning nodes everyone else depends on: the dollar, the banks that clear it, and key technologies. Control of those few nodes lets one country squeeze another without firing a shot.",
+    "apply": "Map one portfolio company's dependencies: which currency, payment rail, or supplier could it not operate without?"
+   },
+   {
+    "type": "idea",
+    "text": "The dollar's plumbing turns banks into enforcers.",
+    "meaning": "Almost every international dollar payment passes through US-linked correspondent banks. Treasury doesn't need to seize money abroad; it only has to threaten a bank's access to dollars, and the bank polices its own clients.",
+    "apply": "Check how much of a holding's revenue is settled in dollars through counterparties in high-risk jurisdictions."
+   },
+   {
+    "type": "idea",
+    "text": "Iran showed that persuading banks beats passing laws.",
+    "meaning": "Treasury officials toured foreign banks in the late 2000s, warning them about the risk of dealing with Iran. Many cut ties voluntarily, and fear of losing dollar access did more than formal rules did.",
+    "apply": "When assessing a sanctions-exposed name, look at how counterparties behave, not just what the law technically allows."
+   },
+   {
+    "type": "idea",
+    "text": "Secondary sanctions force the world to pick a side.",
+    "meaning": "By penalising third-country firms that deal with a target, the US makes outsiders choose between the target and the American market. Almost everyone chooses America, which magnifies the sanctions far beyond US borders.",
+    "apply": "Ask management of any emerging-market holding how they would respond if a key customer were sanctioned."
+   },
+   {
+    "type": "idea",
+    "text": "Cutting Iran off from SWIFT helped bring it to the table.",
+    "meaning": "In 2012 Iranian banks were expelled from the SWIFT messaging network, and oil buyers were pushed to cut purchases. The squeeze on Iran's economy fed into the talks that produced the 2015 nuclear deal.",
+    "apply": "Study one historical sanctions episode and chart the target's currency and bond yields through it."
+   },
+   {
+    "type": "idea",
+    "text": "Crimea in 2014 taught the cost of half-measures.",
+    "meaning": "After Russia seized Crimea, the West imposed targeted sectoral sanctions designed to sting without causing a shock. Fishman, who helped design them, argues they were too timid to change Moscow's course.",
+    "apply": "Revisit a past thesis where you sized a risk as 'contained.' Was it really contained, or did you underweight it?"
+   },
+   {
+    "type": "idea",
+    "text": "Freezing Russia's central bank reserves broke a taboo.",
+    "meaning": "In 2022 the West immobilised roughly $300 billion of Russia's foreign reserves. Treating a major power's reserves as frozen signalled that holding money in Western currencies carries political risk.",
+    "apply": "Note how central-bank gold buying has trended since 2022, and what that implies for reserve diversification."
+   },
+   {
+    "type": "idea",
+    "text": "The oil price cap aimed to cut revenue, not supply.",
+    "meaning": "Instead of banning Russian oil outright and spiking global prices, the G7 let it be shipped only if sold below a cap. Western insurers and shippers were the chokepoint. Evasion through a 'shadow fleet' limited its bite.",
+    "apply": "For energy names, track how shipping and insurance rules, not just OPEC, move realised oil prices."
+   },
+   {
+    "type": "idea",
+    "text": "Chips became the new front line with China.",
+    "meaning": "US export controls on Huawei, and from 2022 on advanced chips and chipmaking tools, used American dominance in semiconductor design and equipment. The goal shifted from punishing behaviour to slowing a rival's technology.",
+    "apply": "For any semiconductor holding, quantify China revenue at risk from a further tightening of export rules."
+   },
+   {
+    "type": "idea",
+    "text": "Overused chokepoints push rivals to route around them.",
+    "meaning": "Each sanction gives targets a reason to build alternatives: yuan payment systems, gold reserves, domestic chip supply. Fishman warns that leverage is a wasting asset if used carelessly.",
+    "apply": "Add one 'de-dollarisation' indicator to your dashboard and review it quarterly."
+   },
+   {
+    "type": "idea",
+    "text": "Sanctions work best with allies, clear goals and an exit.",
+    "meaning": "The most effective campaigns were coordinated with partners and tied to specific demands the target could meet to win relief. Without an off-ramp, sanctions harden into permanent economic siege.",
+    "apply": "When a new sanctions package drops, ask: what would have to happen for it to be lifted? Price that scenario."
+   }
+  ]
  }
 ]
