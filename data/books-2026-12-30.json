@@ -423,5 +423,96 @@
   "shelf": "focus",
   "source": "hourly",
   "title": "How to Live on 24 Hours a Day"
+ },
+ {
+  "id": "a-monetary-history-of-the-united-states-2026123005",
+  "title": "A Monetary History of the United States",
+  "author": "Milton Friedman & Anna Jacobson Schwartz",
+  "color": "#4a2a12",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 942,
+  "source": "hourly",
+  "createdAt": 1798628010794,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Money's quantity moves prices and income, with a lag",
+    "meaning": "Tracing the US money stock from 1867 to 1960, Friedman and Schwartz found that big swings in money were tied closely to swings in nominal income and prices, and usually came first. Money was a driving force, not a passive mirror of business.",
+    "apply": "Next time you build a macro view, chart broad money growth next to nominal GDP and note how far each turn led the other."
+   },
+   {
+    "type": "idea",
+    "text": "Falling prices don't have to mean hard times",
+    "meaning": "Between the Civil War and the return to gold in 1879, prices fell sharply while real output grew fast. The authors use this to show that deflation and strong growth can coexist when productivity is surging.",
+    "apply": "When a sector's prices are falling, check whether volumes and margins are rising too before calling it distress."
+   },
+   {
+    "type": "idea",
+    "text": "Doubt about the monetary standard is itself a shock",
+    "meaning": "In the 1890s, the push for free silver made investors fear the US would leave gold. Capital fled, gold drained out and money tightened. Uncertainty about the rules of money did real damage on its own.",
+    "apply": "List one policy rule your holdings depend on (a peg, a rate path, a subsidy). Ask what happens if markets start doubting it."
+   },
+   {
+    "type": "idea",
+    "text": "1907's panic showed the cost of no lender of last resort",
+    "meaning": "In the 1907 panic, banks restricted the conversion of deposits into cash. The authors argue this restriction actually limited bank failures. Still, the crisis led to the Federal Reserve Act of 1913.",
+    "apply": "Map who would provide liquidity to your firm or a key counterparty in a panic, and how fast."
+   },
+   {
+    "type": "idea",
+    "text": "The Fed was built to supply an elastic currency",
+    "meaning": "The Federal Reserve Act aimed 'to furnish an elastic currency': money that could expand in a panic. The authors' central charge is that in its greatest test, the new system failed to do the one job it was created for.",
+    "apply": "Pick one safeguard your team relies on and test whether it would actually work under stress, not just on paper."
+   },
+   {
+    "type": "idea",
+    "text": "Leadership matters: Strong's death left a vacuum",
+    "meaning": "The authors argue Benjamin Strong of the New York Fed understood the need to act in a crisis. After he died in 1928, power shifted to cautious regional banks and a divided board, and no one took decisive action.",
+    "apply": "Identify one decision in your group that depends on a single person, and write down who decides if they're gone."
+   },
+   {
+    "type": "idea",
+    "text": "The Great Contraction: money fell by about a third",
+    "meaning": "From 1929 to 1933 the US money stock fell by roughly a third. The authors argue this collapse turned a bad recession into the Great Depression, and that the Fed had the tools to stop it.",
+    "apply": "When reading a downturn, separate the original shock from the policy response, and judge which one did more damage."
+   },
+   {
+    "type": "idea",
+    "text": "Bank runs spread when no one stops the first fires",
+    "meaning": "Waves of bank failures began in late 1930, including the Bank of United States. Each run made the public hoard cash and banks hoard reserves, which shrank the money stock further. The failures fed on themselves.",
+    "apply": "For any lender you analyse, check how much of its funding could leave in a week and what would replace it."
+   },
+   {
+    "type": "idea",
+    "text": "Defending gold in 1931 deepened the slump",
+    "meaning": "After Britain left gold in September 1931, the Fed sharply raised its discount rate to stop gold outflows. That protected the dollar's peg but tightened money in the middle of a banking collapse.",
+    "apply": "Notice when a policymaker is protecting an external target, like a currency, at the cost of the domestic economy."
+   },
+   {
+    "type": "idea",
+    "text": "Doubling reserve requirements helped cause the 1937 relapse",
+    "meaning": "In 1936 and 1937 the Fed doubled reserve requirements, mopping up what it saw as excess reserves. Banks cut lending to rebuild cushions, money growth stalled, and a sharp recession followed in 1937 to 1938.",
+    "apply": "When a central bank tightens early in a recovery, stress-test your positions for a renewed slowdown."
+   },
+   {
+    "type": "idea",
+    "text": "Velocity fell as Americans grew richer",
+    "meaning": "Over the long run, the authors found the velocity of money declined as real income rose. People held more money relative to income as they got wealthier, treating it almost like a luxury good.",
+    "apply": "Don't assume money and spending move one-for-one; check how velocity has been trending before using money data to forecast."
+   },
+   {
+    "type": "idea",
+    "text": "The 1951 Accord freed the Fed from pegging bond prices",
+    "meaning": "During and after World War II, the Fed held Treasury yields low by buying bonds, which made it an engine of money growth. The 1951 Treasury–Fed Accord ended the peg and restored its control over monetary policy.",
+    "apply": "Look at a market where yields are held down by policy, and ask what happens to prices if that support ends."
+   },
+   {
+    "type": "idea",
+    "text": "The verdict: the Depression proved money matters",
+    "meaning": "Many economists had concluded money was powerless in the 1930s. Friedman and Schwartz turned that around: the collapse showed how much damage bad monetary policy can do. In 2002, Ben Bernanke publicly agreed the Fed was to blame.",
+    "apply": "Write one sentence on how your current thesis would change if central bank policy turned sharply against it."
+   }
+  ]
  }
 ]
