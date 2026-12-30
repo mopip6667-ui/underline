@@ -11,16 +11,12 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "Burton Malkiel",
-       "t": "A Random Walk Down Wall Street"
-      },
-      {
        "a": "Morgan Housel",
        "t": "Same as Ever"
       },
       {
-       "t": "Pioneering Portfolio Management",
-       "a": "David F. Swensen"
+       "a": "David F. Swensen",
+       "t": "Pioneering Portfolio Management"
       }
      ]
     },
@@ -33,12 +29,12 @@
        "t": "Valley of Genius"
       },
       {
-       "t": "Careless People",
-       "a": "Sarah Wynn-Williams"
+       "a": "Sarah Wynn-Williams",
+       "t": "Careless People"
       },
       {
-       "t": "The Optimist",
-       "a": "Keach Hagey"
+       "a": "Keach Hagey",
+       "t": "The Optimist"
       }
      ]
     },
@@ -83,12 +79,12 @@
      "name": "Materials & Energy",
      "suggest": [
       {
-       "a": "Matthieu Auzanneau",
-       "t": "Oil, Power, and War"
-      },
-      {
        "a": "James Crawford",
        "t": "The Vanishing Earth"
+      },
+      {
+       "t": "Power Metal",
+       "a": "Vince Beiser"
       }
      ]
     },
@@ -123,12 +119,12 @@
        "t": "The Bank That Lived a Little"
       },
       {
-       "t": "The House of Rothschild",
-       "a": "Niall Ferguson"
+       "a": "Niall Ferguson",
+       "t": "The House of Rothschild"
       },
       {
-       "t": "A Monetary History of the United States",
-       "a": "Milton Friedman & Anna Schwartz"
+       "a": "Milton Friedman & Anna Schwartz",
+       "t": "A Monetary History of the United States"
       }
      ]
     },
@@ -145,8 +141,8 @@
        "t": "What Could Possibly Go Right?"
       },
       {
-       "a": "Nina Teicholz",
-       "t": "The Big Fat Surprise"
+       "t": "Brandwashed",
+       "a": "Martin Lindstrom"
       }
      ]
     },
@@ -163,8 +159,8 @@
        "t": "A Giant Leap"
       },
       {
-       "t": "Tripping Over the Truth",
-       "a": "Travis Christofferson"
+       "t": "Deep Medicine",
+       "a": "Eric Topol"
       }
      ]
     },
@@ -181,12 +177,8 @@
        "t": "Capital Wars"
       },
       {
-       "t": "Slouching Towards Utopia",
-       "a": "J. Bradford DeLong"
-      },
-      {
-       "t": "The Economic Weapon",
-       "a": "Nicholas Mulder"
+       "a": "Nicholas Mulder",
+       "t": "The Economic Weapon"
       }
      ]
     }
@@ -211,8 +203,8 @@
        "t": "The Echoing Universe"
       },
       {
-       "t": "Lise Meitner: A Life in Physics",
-       "a": "Ruth Lewin Sime"
+       "t": "The Man from the Future",
+       "a": "Ananyo Bhattacharya"
       }
      ]
     },
@@ -229,8 +221,8 @@
        "t": "Islam's Quantum Question"
       },
       {
-       "t": "Ibn Khaldun: An Intellectual Biography",
-       "a": "Robert Irwin"
+       "a": "Robert Irwin",
+       "t": "Ibn Khaldun: An Intellectual Biography"
       }
      ]
     },
@@ -273,8 +265,8 @@
        "t": "Talking Classics"
       },
       {
-       "t": "The Death of Caesar",
-       "a": "Barry Strauss"
+       "t": "The Romans",
+       "a": "Edward J. Watts"
       }
      ]
     },
@@ -287,12 +279,12 @@
        "t": "The Sword of Allah"
       },
       {
-       "a": "Jonathan Phillips",
-       "t": "The Life and Legend of the Sultan Saladin"
-      },
-      {
        "a": "Hassan Abbas",
        "t": "The Prophet's Heir"
+      },
+      {
+       "t": "Empires of the Sea",
+       "a": "Roger Crowley"
       }
      ]
     },
@@ -331,8 +323,8 @@
        "t": "The Vikings"
       },
       {
-       "t": "Carnage and Culture",
-       "a": "Victor Davis Hanson"
+       "t": "Empire of the Summer Moon",
+       "a": "S. C. Gwynne"
       }
      ]
     }
@@ -353,13 +345,13 @@
        "t": "The Trial of Socrates"
       },
       {
-       "a": "Xenophon",
+       "a": "Thucydides",
        "free": true,
-       "t": "Cyropaedia"
+       "t": "The Peloponnesian War"
       },
       {
-       "t": "The Peloponnesian War",
-       "a": "Thucydides",
+       "t": "The Oresteia",
+       "a": "Aeschylus",
        "free": true
       }
      ]
@@ -375,10 +367,6 @@
       {
        "a": "John Sellars",
        "t": "Stoicism"
-      },
-      {
-       "t": "Right Thing, Right Now",
-       "a": "Ryan Holiday"
       }
      ]
     },
@@ -397,9 +385,9 @@
        "t": "Democracy in America"
       },
       {
-       "a": "Edmund Burke",
-       "free": true,
-       "t": "Reflections on the Revolution in France"
+       "t": "Two Treatises of Government",
+       "a": "John Locke",
+       "free": true
       }
      ]
     }
@@ -420,8 +408,12 @@
        "t": "The Hidden Brain"
       },
       {
-       "t": "Elastic",
-       "a": "Leonard Mlodinow"
+       "a": "Leonard Mlodinow",
+       "t": "Elastic"
+      },
+      {
+       "t": "Why We Click",
+       "a": "Kate Murphy"
       }
      ]
     },
@@ -434,8 +426,12 @@
        "t": "The Laws of Trading"
       },
       {
-       "t": "Iceberg Risk",
-       "a": "Kent Osband"
+       "a": "Kent Osband",
+       "t": "Iceberg Risk"
+      },
+      {
+       "t": "Red-Blooded Risk",
+       "a": "Aaron Brown"
       }
      ]
     },
@@ -452,8 +448,8 @@
        "t": "The Laws of Thought"
       },
       {
-       "t": "The Great Mental Models",
-       "a": "Shane Parrish"
+       "a": "Shane Parrish",
+       "t": "The Great Mental Models"
       }
      ]
     }
@@ -470,12 +466,12 @@
      "name": "Strategy",
      "suggest": [
       {
-       "a": "David Epstein",
-       "t": "Inside the Box"
+       "a": "Luc de Brabandere & Alan Iny",
+       "t": "Thinking in New Boxes"
       },
       {
-       "t": "Thinking in New Boxes",
-       "a": "Luc de Brabandere & Alan Iny"
+       "t": "The Knot",
+       "a": "Seth Godin"
       }
      ]
     },
@@ -492,8 +488,8 @@
        "t": "Profits, Prophets, Coaches, and Kings"
       },
       {
-       "t": "Hit Refresh",
-       "a": "Satya Nadella"
+       "t": "The Price of Becoming",
+       "a": "Ryan Hawk"
       }
      ]
     }
@@ -516,6 +512,10 @@
       {
        "a": "Elizabeth Svoboda",
        "t": "The Art of Pacing"
+      },
+      {
+       "t": "How to Be Good at Life",
+       "a": "Ben Meer"
       }
      ]
     },
@@ -530,6 +530,10 @@
       {
        "a": "Ryan Roslansky & Aneesh Raman",
        "t": "Open to Work"
+      },
+      {
+       "t": "Life in Perspective",
+       "a": "Tiago Forte"
       }
      ]
     }

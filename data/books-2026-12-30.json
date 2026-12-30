@@ -1,0 +1,87 @@
+[
+ {
+  "id": "tripping-over-the-truth-2026123000",
+  "author": "Travis Christofferson",
+  "cards": [
+   {
+    "apply": "Pick one consensus view in your sector and write down the strongest rival hypothesis and the evidence that would favour it.",
+    "meaning": "Christofferson sets the dominant view, that cancer is driven by accumulated gene mutations, against an older rival: that damaged mitochondria and faulty energy production come first. The book traces how that idea was sidelined and why it is returning.",
+    "text": "Cancer may be a disease of broken energy metabolism.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company's numbers show an anomaly, ask what single root cause would explain it before patching the symptom.",
+    "meaning": "In the 1920s German biochemist Otto Warburg found that cancer cells break down glucose by fermentation even when oxygen is available, now called the Warburg effect. He concluded that damaged respiration was cancer's root cause.",
+    "text": "Warburg saw tumours ferment sugar even with oxygen present.",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit one idea your team dropped years ago: was it actually disproven, or just abandoned?",
+    "meaning": "Warburg won the 1931 Nobel Prize for work on the respiratory enzyme, yet after DNA's structure was decoded in 1953, research turned to genes and his metabolic theory faded. Christofferson argues fashion and funding, more than refutation, buried it.",
+    "text": "A Nobel laureate's theory was eclipsed, not disproved.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which single scientific or economic paradigm underpins most of the valuations in a sector you cover.",
+    "meaning": "The discovery of oncogenes and tumour-suppressor genes from the 1970s built the somatic mutation theory: cancer begins when mutations pile up in a cell's DNA. It shaped decades of drug development and the research money behind it.",
+    "text": "The oncogene era promised cures by targeting mutations.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before backing a platform story, check whether its showcase win came from an unusually simple case.",
+    "meaning": "Imatinib (Gleevec), approved in 2001, blocks the protein made by the BCR-ABL fusion gene behind chronic myeloid leukaemia, turning a deadly cancer into a manageable one for many. The book treats it as the gene theory's triumph, and a rare case with one dominant driver.",
+    "text": "Gleevec showed what precision targeting can do.",
+    "type": "idea"
+   },
+   {
+    "apply": "When new data contradicts your thesis, rewrite the thesis in writing instead of explaining the data away.",
+    "meaning": "Large efforts such as The Cancer Genome Atlas found that tumours carry many mutations that differ between patients and even within one tumour. Christofferson argues this undercut hopes of a short list of targetable drivers for most cancers.",
+    "text": "Genome sequencing found chaos, not a tidy mutation code.",
+    "type": "idea"
+   },
+   {
+    "apply": "Design one test this week that could tell two competing explanations apart, rather than one that fits both.",
+    "meaning": "Seyfried and Christofferson cite experiments in which a tumour cell's nucleus placed in healthy cytoplasm gave rise to normal cells. They read this as a sign that mitochondria, not nuclear genes, sit at the origin of cancer.",
+    "text": "Transplant experiments pointed to the cytoplasm, not the nucleus.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a signal your industry already uses operationally but ignores strategically, and ask what it implies.",
+    "meaning": "PET imaging injects a radioactive glucose analogue, FDG; tumours light up because they absorb far more glucose than normal tissue. The book notes that medicine uses Warburg's insight every day to find cancer while largely ignoring it in treatment.",
+    "text": "PET scans already exploit the Warburg effect.",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the strongest critic of your favourite thesis in full, not a summary of them.",
+    "meaning": "Boston College biologist Thomas Seyfried's 2012 book Cancer as a Metabolic Disease argued that mitochondrial damage starts cancer and that gene mutations are largely downstream effects. He is the central figure of the modern metabolic school in the book.",
+    "text": "Thomas Seyfried revived cancer as a metabolic disease.",
+    "type": "idea"
+   },
+   {
+    "apply": "In diligence on a biotech, ask who owns the IP and whether the inventors and institution are aligned.",
+    "meaning": "At Johns Hopkins, Young Hee Ko, working in Peter Pedersen's lab, studied 3-bromopyruvate, a compound that attacks cancer cells' energy supply. The book describes striking animal results and a bitter fight over patents and credit that slowed its progress.",
+    "text": "3-bromopyruvate: a promising molecule caught in a lab feud.",
+    "type": "idea"
+   },
+   {
+    "apply": "In any pitch, separate 'promising' from 'proven': ask for the controlled trial, not the anecdote.",
+    "meaning": "Metabolic researchers propose lowering blood glucose with ketogenic diets and pairing it with drugs or hyperbaric oxygen to stress cancer cells. The book presents this as promising but still short of large, rigorous clinical trials.",
+    "text": "Starving tumours of fuel: diet plus drugs, 'press-pulse'.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask who is paid to keep the current consensus alive in a market you invest in, and weigh their views accordingly.",
+    "meaning": "Christofferson argues entrenched research programmes resist anomalies until the evidence is overwhelming. Most oncologists still see cancer as primarily genetic, so read the book as an advocate's case; its lesson about incentives reaches well beyond medicine.",
+    "text": "Paradigms shift slowly when careers and money depend on them.",
+    "type": "idea"
+   }
+  ],
+  "color": "#123d3a",
+  "createdAt": 1798610137350,
+  "library": "finance",
+  "order": 937,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "Tripping Over the Truth"
+ }
+]
