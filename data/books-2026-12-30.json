@@ -1115,5 +1115,90 @@
     "apply": "When assessing a hot product or theme, ask whether demand is a fad or a multi-year trend, and whether the company can fund the push."
    }
   ]
+ },
+ {
+  "id": "gut-feelings-2026123013",
+  "title": "Gut Feelings: The Intelligence of the Unconscious",
+  "author": "Gerd Gigerenzer",
+  "color": "#12403a",
+  "library": "psych",
+  "shelf": "behavioral",
+  "order": 950,
+  "source": "hourly",
+  "createdAt": 1798656876586,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A gut feeling is a fast rule of thumb, not magic",
+    "meaning": "Gigerenzer defines a gut feeling as a judgment that appears quickly, whose reasons we are not fully aware of, and that is strong enough to act on. Behind it sit simple heuristics that exploit abilities the brain already has.",
+    "apply": "Next time a hunch hits in a meeting, write down the one cue it seems to rest on. Then check whether that cue is actually reliable."
+   },
+   {
+    "type": "idea",
+    "text": "Catching a ball uses one cue, not physics",
+    "meaning": "Fielders don't compute a ball's trajectory. They fix their gaze on it and adjust running speed so the angle of gaze stays constant, the gaze heuristic. A single well-chosen cue replaces a page of equations.",
+    "apply": "For one recurring decision, find the single signal that best tracks the outcome and steer by it instead of a ten-factor checklist."
+   },
+   {
+    "type": "idea",
+    "text": "Less information can produce better judgments",
+    "meaning": "In uncertain environments, complex models fit past noise and then predict the future poorly. Ignoring part of the information is often a strength, not a flaw. Gigerenzer calls this the less-is-more effect.",
+    "apply": "Take a forecast you built this quarter and rerun it with only its two strongest drivers. Compare how each would have done on last year's data."
+   },
+   {
+    "type": "idea",
+    "text": "Mere recognition can beat expertise",
+    "meaning": "The recognition heuristic says: if you recognise one option and not the other, infer the recognised one scores higher. Asked which of two US cities was larger, German students did about as well as or better than Americans, who knew too much to use it.",
+    "apply": "When screening unfamiliar companies, notice whether name recognition is doing the work. It is a fair cue for size, a weak one for value."
+   },
+   {
+    "type": "idea",
+    "text": "Decide on the single best reason, then stop",
+    "meaning": "Take-the-best ranks cues by how well they predict, checks them one at a time and stops at the first that separates the options. In many prediction tests it matched or beat multiple regression on new data.",
+    "apply": "Rank your hiring or deal criteria by importance. Next time two options tie on the first, move to the second, and stop as soon as one wins."
+   },
+   {
+    "type": "idea",
+    "text": "Even Markowitz split his savings evenly",
+    "meaning": "Harry Markowitz won a Nobel for portfolio optimisation, yet for his own retirement money he simply divided it between stocks and bonds. Gigerenzer notes studies where naive 1/N allocation held up against optimised models out of sample.",
+    "apply": "Before adding complexity to a portfolio model, benchmark it against an equal-weight version over the same period. Make the complex one earn its place."
+   },
+   {
+    "type": "idea",
+    "text": "Three yes-or-no questions beat a complex triage tool",
+    "meaning": "At a Michigan hospital, a simple fast-and-frugal tree for chest-pain patients sent fewer people to the coronary care unit than a statistical instrument while still catching the real heart attacks. Doctors could also understand and use it.",
+    "apply": "Turn one judgment your team makes often into a two- or three-question decision tree, and test it against past cases."
+   },
+   {
+    "type": "idea",
+    "text": "Defaults quietly decide for most people",
+    "meaning": "Countries where citizens are organ donors unless they opt out have far higher donor rates than opt-in countries. Most people don't weigh the choice; they follow the default, which acts as a powerful rule of thumb.",
+    "apply": "Audit one default you set, such as a form setting or a standard contract term. Ask if it's the option most people would pick if they thought about it."
+   },
+   {
+    "type": "idea",
+    "text": "A heuristic is only as smart as its environment",
+    "meaning": "Gigerenzer calls this ecological rationality: no rule of thumb is good or bad in itself. Recognition, imitation or one-reason rules work when they fit the structure of the world and fail when they don't.",
+    "apply": "List two rules of thumb you rely on at work. For each, name the conditions under which it would mislead you."
+   },
+   {
+    "type": "idea",
+    "text": "Experts often choose worse when they deliberate longer",
+    "meaning": "In a study of skilled handball players, the first option that came to mind was usually better than the one they picked after more thought. Experience trains good first choices; second-guessing can override them.",
+    "apply": "In your area of real expertise, note your first instinct before analysing. Track for a month how often it was the better call."
+   },
+   {
+    "type": "idea",
+    "text": "Defensive decisions protect the decider, not the client",
+    "meaning": "Gigerenzer shows doctors ordering tests and treatments mainly to shield themselves from blame or lawsuits. The same instinct drives managers to pick the safe-for-me option rather than the best one.",
+    "apply": "On your next recommendation, ask: would I choose this if no one could blame me for the outcome? If not, say why openly."
+   },
+   {
+    "type": "idea",
+    "text": "Intuition proposes, reasoning checks",
+    "meaning": "Gigerenzer doesn't reject deliberation. Gut feelings are fast and often right in familiar settings, while reasoning helps test them when the stakes are high or the environment is new. The skill is knowing which to lean on.",
+    "apply": "For your next big decision, write your gut answer first, then do the analysis. If they disagree, find out exactly why before deciding."
+   }
+  ]
  }
 ]
