@@ -1200,5 +1200,90 @@
     "apply": "For your next big decision, write your gut answer first, then do the analysis. If they disagree, find out exactly why before deciding."
    }
   ]
+ },
+ {
+  "id": "the-progress-principle-2026123014",
+  "title": "The Progress Principle",
+  "author": "Teresa Amabile & Steven Kramer",
+  "color": "#401a2c",
+  "library": "work",
+  "shelf": "habits",
+  "order": 951,
+  "source": "hourly",
+  "createdAt": 1798660758346,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Progress on meaningful work is the top daily motivator.",
+    "meaning": "Amabile and Kramer analysed nearly 12,000 daily diary entries from 238 people on 26 project teams. On people's best days, the single most common event was making progress on work they cared about, even a small step forward.",
+    "apply": "At the end of each day this week, write one line on what moved forward. Notice how it shifts your mood."
+   },
+   {
+    "type": "idea",
+    "text": "Inner work life drives performance more than most managers think.",
+    "meaning": "Inner work life is the private mix of perceptions, emotions and motivation people have as they work. The diaries showed people were more creative and productive when it was positive, so how work feels is not soft, it shows up in output.",
+    "apply": "Ask one teammate how their week is really going on the project, and listen for what is helping or blocking them."
+   },
+   {
+    "type": "idea",
+    "text": "Managers rank 'supporting progress' last, and they are wrong.",
+    "meaning": "In a survey of 669 managers asked to rank five workplace motivators, supporting progress came dead last; most picked recognition. Yet the diary data showed progress mattered most, revealing a large blind spot in how leaders think about motivation.",
+    "apply": "Before your next one-on-one, prepare one way to remove an obstacle for that person rather than just praising them."
+   },
+   {
+    "type": "idea",
+    "text": "Small wins count more than their size suggests.",
+    "meaning": "Even minor steps forward lifted inner work life a lot, and minor setbacks hurt even more. The emotional effect of a setback was stronger than the effect of a similar-sized win, so protecting people from small frustrations matters.",
+    "apply": "Break a stalled task into a piece you can finish today, and finish it before lunch."
+   },
+   {
+    "type": "idea",
+    "text": "Setbacks weigh more heavily than equal progress.",
+    "meaning": "The authors found the negative effect of a setback on happiness was more than twice as strong as the positive effect of progress. Bad days were dominated by stuck work, which makes clearing blockers one of the highest-return things a leader can do.",
+    "apply": "List the three things that stalled you most last month and fix or escalate one of them this week."
+   },
+   {
+    "type": "idea",
+    "text": "Catalysts are actions that directly help the work.",
+    "meaning": "Catalysts include clear goals, autonomy, enough resources and time, help with the work, learning from problems and the free flow of ideas. Their opposites, inhibitors, block the work itself and quietly drain motivation.",
+    "apply": "Check one project you lead: does everyone know the goal and have what they need? Fill one gap."
+   },
+   {
+    "type": "idea",
+    "text": "Nourishers support the person doing the work.",
+    "meaning": "Nourishers are interpersonal events: respect, encouragement, emotional support and affiliation. Their opposites, toxins, include disrespect, discouragement and neglect. People need both catalysts for the work and nourishers for themselves.",
+    "apply": "Give one specific, sincere acknowledgement of a colleague's effort on a hard problem today."
+   },
+   {
+    "type": "idea",
+    "text": "The progress loop: good work and good feelings feed each other.",
+    "meaning": "Progress boosts inner work life, and a positive inner work life fuels more progress. The loop also runs in reverse, so a team can spiral down when setbacks and toxins pile up. Leaders shape which way the loop turns.",
+    "apply": "Start your team's next meeting by naming one recent win before discussing problems."
+   },
+   {
+    "type": "idea",
+    "text": "Meaning doesn't require curing cancer.",
+    "meaning": "Work feels meaningful when people see it contributing value to someone, whether customers, colleagues or the craft. It can be destroyed when work is dismissed, ownership is taken away, or projects are cancelled without explanation.",
+    "apply": "Tell your team who uses the output of a current task and what difference it makes for them."
+   },
+   {
+    "type": "idea",
+    "text": "Negative events stick to inner work life longer.",
+    "meaning": "The diaries showed that a single bad event, like a careless remark or a reversed decision, could colour someone's day and even the next. Leaders' small, casual actions carry outsized weight because people notice and remember them.",
+    "apply": "Before you change a decision your team acted on, explain the reason to them directly."
+   },
+   {
+    "type": "idea",
+    "text": "Use a daily progress checklist for leaders.",
+    "meaning": "The authors offer a short end-of-day checklist: what progress and setbacks happened, which catalysts, nourishers, inhibitors and toxins showed up, and what you can do tomorrow. It turns attention to progress into a habit.",
+    "apply": "For five days, spend five minutes each evening answering: what helped and what hindered my team today?"
+   },
+   {
+    "type": "idea",
+    "text": "Keep a work diary to see your own patterns.",
+    "meaning": "The research itself rested on daily diaries, and the authors suggest individuals keep one too. Writing briefly about each day reveals what fuels and drains you, and builds a record of progress that is easy to forget.",
+    "apply": "Open a notes file and write three sentences tonight about the day's progress, obstacles and feelings."
+   }
+  ]
  }
 ]
