@@ -83,5 +83,90 @@
   "shelf": "healthcare",
   "source": "hourly",
   "title": "Tripping Over the Truth"
+ },
+ {
+  "id": "a-man-for-all-markets-2026123001",
+  "author": "Edward O. Thorp",
+  "cards": [
+   {
+    "apply": "Pick one 'everyone knows' assumption in your current model or thesis and test it against the raw data this week.",
+    "meaning": "Thorp grew up in the Depression teaching himself science through home experiments. When textbooks said casino games couldn't be beaten, he checked the maths himself instead of accepting it. Much of his fortune came from testing claims others took on faith.",
+    "text": "Don't take the experts' word for it. Run the experiment.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a situation at work where conditions change as events unfold, and note what signal tells you the odds have shifted.",
+    "meaning": "Unlike roulette, each blackjack hand changes what is left in the deck. Thorp used computer simulations to show that tracking which cards had gone told you when the player held the edge. He published the system in Beat the Dealer in 1962.",
+    "text": "Blackjack has a memory, so the odds shift as cards leave.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before committing fully to a new strategy or process, run a small live pilot and write down what result would prove you wrong.",
+    "meaning": "Thorp tested his counting system in Nevada casinos with money from backers, keeping bets small while the odds were against him and raising them when the count was favourable. Theory became conviction only once it survived the real world.",
+    "text": "Prove the edge with small, real stakes before scaling up.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check your largest position or project bet: would a bad outcome knock you out of the game? If so, size it down.",
+    "meaning": "Thorp adopted the Kelly criterion, which sizes each bet in proportion to your edge. Bet too little and you leave growth on the table; bet too much and a run of bad luck can wipe you out even when the odds favour you. He often bet less than full Kelly to cut volatility.",
+    "text": "Bet size matters as much as having an edge.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask where your industry treats something as pure chance, and whether better measurement could turn it into a forecastable edge.",
+    "meaning": "With information theorist Claude Shannon, Thorp built a tiny timing computer to predict where a roulette ball would land. It worked in tests, but wiring problems made it impractical in casinos. The lesson: even 'random' systems can hide exploitable patterns.",
+    "text": "A wearable roulette computer, built with Claude Shannon.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the advantages your firm or portfolio relies on today and estimate how long each will last before competitors close the gap.",
+    "meaning": "After Beat the Dealer became a bestseller, casinos changed rules, shuffled more often and barred counters; Thorp even wore disguises. Every edge he found, at the tables or in markets, eventually faded as others copied it or the house adapted.",
+    "text": "Edges don't last. Once others notice, they get competed away.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one idea you like, ask what the pure mispricing is and what other risks you could hedge out to isolate it.",
+    "meaning": "Thorp moved from cards to markets, finding mispriced warrants and hedging them by trading the stock against them. With Sheen Kassouf he set out the method in Beat the Market in 1967. Hedging let him profit from mispricing while cutting exposure to the market's direction.",
+    "text": "Wall Street is the biggest casino, with better odds.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before sharing a hard-won analytical edge widely, decide deliberately what you gain by keeping it, and what by sharing it.",
+    "meaning": "Thorp worked out a formula for valuing warrants and options in the late 1960s, close to the one Black and Scholes published in 1973. He chose to trade on it rather than publish, a reminder that a private insight is worth most before it becomes common knowledge.",
+    "text": "He priced options before Black-Scholes, then traded instead of publishing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate your returns this year into market moves and true skill. Be honest about how much was just the tide.",
+    "meaning": "Thorp's Princeton Newport Partners, founded in 1969, used hedged arbitrage in convertibles, warrants and options. It delivered unusually steady returns for nearly two decades by betting on price gaps closing rather than on the market rising.",
+    "text": "Market-neutral investing can compound with little drama.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one key partner, vendor or counterparty this week: what happens to you if they behave badly?",
+    "meaning": "Princeton Newport was raided in 1987 in a federal investigation of trading by staff at its Princeton office. Thorp, who ran the California side, was never charged, but the fund wound down in 1988. Partner and counterparty risk can sink a sound strategy.",
+    "text": "Your biggest risk may be your partners, not the market.",
+    "type": "idea"
+   },
+   {
+    "apply": "For any investment with suspiciously steady results, verify one trade or figure against an independent source rather than the manager's report.",
+    "meaning": "Asked to review a client's holdings in 1991, Thorp examined a fund run by Bernard Madoff and found that reported option trades did not match market records. He advised the client to pull out, years before the fraud collapsed in 2008.",
+    "text": "If returns look too smooth, check whether the trades exist.",
+    "type": "idea"
+   },
+   {
+    "apply": "Total the fees you pay on your own savings this week and see how much a low-cost index fund would save you each year.",
+    "meaning": "Despite a career of beating markets, Thorp argues most investors are better off in cheap index funds, because costs and poor decisions eat active returns. He also stresses that time, health and relationships matter more than squeezing out extra wealth.",
+    "text": "For most people, a cheap index fund beats stock picking.",
+    "type": "idea"
+   }
+  ],
+  "color": "#1a2e44",
+  "createdAt": 1798613625290,
+  "library": "psych",
+  "order": 938,
+  "shelf": "risk",
+  "source": "hourly",
+  "title": "A Man for All Markets"
  }
 ]
