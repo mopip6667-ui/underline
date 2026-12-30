@@ -1619,5 +1619,90 @@
     "apply": "Write one paragraph on how your business or portfolio would fare with oil use falling steadily. Pick one step this week that reduces that exposure."
    }
   ]
+ },
+ {
+  "author": "Ryan Holiday",
+  "cards": [
+   {
+    "apply": "Pick one skill you're proud of and write down who, beyond you, it served this month.",
+    "meaning": "Holiday's final book in his series on the four Stoic virtues argues that courage, temperance and wisdom matter most when used for justice. A brave or self-controlled person who serves only themselves has missed the point of virtue.",
+    "text": "Justice is the virtue that gives the other three their point",
+    "type": "idea"
+   },
+   {
+    "apply": "Before judging a company or leader this week, check one place where your own standard has slipped.",
+    "meaning": "The book moves outward in three parts: the self, the few around us, and the many. Holiday's claim is that public goodness is built on private integrity, and that you can't fix society while cutting corners in your own life.",
+    "text": "Doing right starts with you, then your circle, then the world",
+    "type": "idea"
+   },
+   {
+    "apply": "When a colleague drops the ball, assume the charitable reason first, then ask what you could have done better.",
+    "meaning": "Holiday draws on Marcus Aurelius, who held himself to hard standards while trying to be patient with others' failings. Stoic justice isn't about policing people; it's about demanding more of the one person you control.",
+    "text": "Be strict with yourself and generous with everyone else",
+    "type": "idea"
+   },
+   {
+    "apply": "Recheck one figure you'd planned to round in your favour in a model or report, and state it exactly.",
+    "meaning": "No one becomes honest in a crisis who wasn't honest in trivial moments. Holiday stresses that the small calls nobody notices, an expense claim or a rounded-up number, are where character is actually formed.",
+    "text": "Integrity is decided in small, unseen choices",
+    "type": "idea"
+   },
+   {
+    "apply": "List the commitments you've made this week and close out or renegotiate any you're quietly letting slide.",
+    "meaning": "Holiday treats promise-keeping as the bedrock of justice: trust is the currency every relationship and institution runs on. A promise kept only when convenient isn't really a promise.",
+    "text": "Keep your word even when it costs you",
+    "type": "idea"
+   },
+   {
+    "apply": "If your team accepts a shortcut you disagree with, put your objection in writing, politely, once.",
+    "meaning": "Holiday tells how Truman rose through Kansas City's Pendergast machine without taking its money for himself, later leading a Senate committee that rooted out waste in war spending. Proximity to corruption didn't have to mean taking part.",
+    "text": "Harry Truman shows a decent man can survive a crooked system",
+    "type": "idea"
+   },
+   {
+    "apply": "Give one junior person on your team specific credit, in front of others, for work that went unnoticed.",
+    "meaning": "In the section on the people around us, Holiday argues that how we treat family, friends and colleagues is where justice is most often practised or neglected. Generosity and patience with those close to us count as moral acts.",
+    "text": "Kindness is a form of justice, not a weakness",
+    "type": "idea"
+   },
+   {
+    "apply": "Use whatever leverage you have this week to open one door for someone: an intro, a reference or a seat at a meeting.",
+    "meaning": "Holiday looks at leaders and mentors who used their influence to lift people rather than protect themselves. The more power you hold, he argues, the larger your obligation to use it well.",
+    "text": "Power and position are a trust to use for others",
+    "type": "idea"
+   },
+   {
+    "apply": "When weighing a deal or decision, ask who outside the room bears its cost, and whether you'd defend that openly.",
+    "meaning": "Holiday leans on Marcus Aurelius (Meditations 6.54), whose wording varies by translation. Stoics saw people as parts of one community, so harming the whole to benefit yourself is ultimately self-defeating.",
+    "text": "What harms the hive harms the bee",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one broken process at work and commit to fixing a single piece of it before the month ends.",
+    "meaning": "Holiday's reformers rarely win through a single grand gesture. They grind away at institutions, statistics and persuasion for years, accepting slow progress over dramatic failure.",
+    "text": "Changing the world usually means patient, unglamorous work",
+    "type": "idea"
+   },
+   {
+    "apply": "Act today on one thing you've known was right but kept postponing, such as a hard conversation or an apology.",
+    "meaning": "The title is the argument: justice delayed until it's safe or convenient tends never to arrive. Holiday urges acting in the moment, even imperfectly, rather than waiting for someone else to go first.",
+    "text": "Doing the right thing now beats waiting for perfect conditions",
+    "type": "idea"
+   },
+   {
+    "apply": "Judge your week by one decision you're proud of, regardless of how it turned out.",
+    "meaning": "Echoing the Stoic split between what is and isn't up to us, Holiday reminds readers that outcomes are uncertain but our conduct is ours. Doing right is worthwhile even when it goes unrewarded.",
+    "text": "Character, not results, is what you finally control",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1a47",
+  "createdAt": 1798592001042,
+  "library": "mind",
+  "order": 932,
+  "shelf": "stoicism",
+  "source": "hourly",
+  "title": "Right Thing, Right Now",
+  "id": "right-thing-right-now-2026122919"
  }
 ]
