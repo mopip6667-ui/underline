@@ -769,5 +769,90 @@
    }
   ],
   "createdAt": 1798638784756
+ },
+ {
+  "id": "empires-of-the-sea-2026123009",
+  "author": "Roger Crowley",
+  "cards": [
+   {
+    "apply": "Name the rival you 'beat' last year who is still in your market. Spend 20 minutes on what they've rebuilt since.",
+    "meaning": "In 1522 Suleiman besieged the Knights of St John on Rhodes for months until they surrendered and were allowed to sail away. Crowley opens here because that exile set up the contest: the Knights, later granted Malta, became the Ottomans' most stubborn enemy at sea.",
+    "text": "Suleiman's sea war began at Rhodes in 1522.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the 'water and harbours' your plan depends on: suppliers, staff, cash runway. Check the one with the least slack.",
+    "meaning": "Oared galleys needed fresh water, rowers and calm weather, so fleets hugged shorelines and fought mostly between spring and autumn. Crowley shows how these limits shaped strategy: bases and harbours mattered as much as ships.",
+    "text": "Galleys tied every fleet to the coast and the calendar.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for someone outside your formal team with field skill you lack. Offer them a real role, not a consultancy.",
+    "meaning": "Hayreddin Barbarossa, a North African corsair, joined the Ottomans and was made grand admiral. His raids and his win at Preveza in 1538 over a Christian fleet under Andrea Doria gave the sultan command of much of the sea for decades.",
+    "text": "Barbarossa turned a corsair into an imperial admiral.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you read a sector's headline numbers this week, ask what hidden labour or cost keeps them running.",
+    "meaning": "Between the big battles, both sides ran constant raids, seizing ships and coastal villagers to sell or ransom. Crowley stresses that galleys on both sides were rowed largely by captives, so human misery was the engine of the whole contest.",
+    "text": "Raiding and slavery were the war's everyday reality.",
+    "type": "idea"
+   },
+   {
+    "apply": "Stress-test one position for a sudden 50% loss. Write down what you'd do the next morning.",
+    "meaning": "A Spanish-led expedition to the island of Djerba was caught by the Ottoman fleet under Piyale Pasha and smashed, with thousands captured. The disaster left Spain exposed and convinced Suleiman the time was right to strike Malta.",
+    "text": "Djerba in 1560 showed how fast a fleet could vanish.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map the chokepoint in your industry, the asset everyone must pass through. Ask who owns it and what it would cost.",
+    "meaning": "Malta sits between Sicily and North Africa, the narrow gap linking the eastern and western Mediterranean. Taking it would have given the Ottomans a base on Europe's doorstep, which is why a rocky island drew a huge invasion in 1565.",
+    "text": "Malta was small, but it guarded the strait.",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the small, cheap delay that would protect your big deadline, like an early review, and put it on the calendar.",
+    "meaning": "The Ottomans expected the small fort of St Elmo to fall in days; it held for about a month before being overrun in June 1565. The delay cost the attackers heavily, including the veteran corsair Dragut, and wrecked their timetable.",
+    "text": "Fort St Elmo bought time by refusing to fall.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next tough week, show up in person where the pressure is highest rather than managing it by email.",
+    "meaning": "Grand Master Jean de Valette, around seventy, refused all terms and kept the defenders fighting through summer heat, bombardment and assaults. Crowley credits his resolve as much as walls for Malta's survival until relief came from Sicily.",
+    "text": "Valette's leadership held a starving garrison together.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether your project has a hidden 'season': a budget cycle, a renewal date. Plan backwards from it.",
+    "meaning": "With losses mounting, autumn approaching and a relief force landing in September, the Ottoman commanders withdrew. Crowley shows how weather, disease and supply decided the outcome as much as courage on the walls.",
+    "text": "The siege failed when the season ran out.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find one competitor with whom you share a bigger threat. Sketch one narrow thing you could do together.",
+    "meaning": "In 1570 the Ottomans invaded Venetian Cyprus; Famagusta surrendered in 1571 and its commander Bragadin was brutally killed. The loss pushed Venice, Spain and the Papacy into an uneasy Holy League despite deep mutual distrust.",
+    "text": "Cyprus fell first, and it forged the Holy League.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask where a tool upgrade, not more effort, would change your team's results. Pilot it on one workflow this week.",
+    "meaning": "At Lepanto Don John of Austria led the League fleet against Ali Pasha. Heavily gunned Venetian galleasses disrupted the Ottoman line before the galleys closed to fight hand to hand; Ali Pasha died and most of his fleet was taken or sunk.",
+    "text": "Lepanto, 1571: guns broke the line before boarding began.",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next big win, write down what actually changed in market share or cash, separate from the headlines.",
+    "meaning": "The Ottomans rebuilt their fleet within a year, and Venice soon made a separate peace that gave up Cyprus. Crowley argues Lepanto mattered by ending the drive for total control: the sea split into spheres while Europe looked to the Atlantic.",
+    "text": "A famous victory changed less than it seemed.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2b1a10",
+  "createdAt": 1798642398375,
+  "library": "history",
+  "order": 946,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Empires of the Sea"
  }
 ]
