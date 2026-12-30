@@ -684,5 +684,90 @@
     "apply": "Write down the 'instructions' for one process you run so someone else could rebuild it without you."
    }
   ]
+ },
+ {
+  "id": "pioneering-portfolio-management-2026123008",
+  "title": "Pioneering Portfolio Management",
+  "author": "David F. Swensen",
+  "color": "#0f3446",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 945,
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Institutions die by investing as if their horizon were short",
+    "meaning": "Swensen argues an endowment must preserve purchasing power forever while funding today's operations. That 'intergenerational equity' goal shapes every decision: earn enough to spend and still keep pace with inflation.",
+    "apply": "Write down the real horizon and real-return target for the money you manage, then check if the current mix can plausibly hit it."
+   },
+   {
+    "type": "idea",
+    "text": "Asset allocation drives results more than picking securities",
+    "meaning": "Swensen ranks the tools of investing: asset allocation first, then market timing and security selection. The policy portfolio, decided calmly in advance, does most of the work, so it deserves most of the thinking.",
+    "apply": "Before debating a single stock, review your target allocation by asset class and decide if it still fits your goals."
+   },
+   {
+    "type": "idea",
+    "text": "Long horizons call for a strong bias toward equity",
+    "meaning": "Over decades, owning businesses has far outpaced bonds and cash. An investor who can sit through bad years should lean on equity-like assets, because the cost of being too cautious compounds silently.",
+    "apply": "Compare your portfolio's equity share to your true time horizon. If they're mismatched, note why before changing anything."
+   },
+   {
+    "type": "idea",
+    "text": "Diversify widely so no single bet sinks you",
+    "meaning": "Swensen spreads Yale's money across several distinct asset classes, each with a meaningful weight. Diversification is the one free lunch: it lowers risk without giving up expected return.",
+    "apply": "List your holdings by what really drives them (rates, growth, property, commodities) and spot any hidden concentration."
+   },
+   {
+    "type": "idea",
+    "text": "Illiquidity can be a source of extra return",
+    "meaning": "Long-lived institutions don't need to sell quickly, so they can own private equity, venture and real assets that others avoid. Accepting illiquidity can earn a premium, but only if the commitment truly matches the horizon.",
+    "apply": "Ask whether you're paying for liquidity you'll never use. Sketch how much capital could safely be locked up for ten years."
+   },
+   {
+    "type": "idea",
+    "text": "Active management pays only in inefficient markets",
+    "meaning": "In liquid, well-studied markets like large-cap stocks and Treasuries, managers barely differ and fees eat the edge. In private markets the gap between the best and worst managers is huge, so skill matters.",
+    "apply": "Index the efficient parts of your portfolio and save your research hours for the corners where information is scarce."
+   },
+   {
+    "type": "idea",
+    "text": "Pick managers for alignment, not just track records",
+    "meaning": "Swensen favours managers who invest their own money alongside clients, run focused firms and accept fair fees. Misaligned incentives, like asset-gathering or fees on committed capital, quietly transfer returns to the manager.",
+    "apply": "For any fund or advisor you use, find out how they're paid and how much of their own money is in the same strategy."
+   },
+   {
+    "type": "idea",
+    "text": "Rebalance with discipline, especially when it hurts",
+    "meaning": "Markets push a portfolio away from its targets. Rebalancing forces you to sell what has run up and buy what has fallen, the opposite of what emotions suggest, and it keeps risk where you chose it.",
+    "apply": "Set a rule today, such as rebalancing when any asset class drifts five points from target, and put a calendar check on it."
+   },
+   {
+    "type": "idea",
+    "text": "Smooth spending so markets don't whipsaw the budget",
+    "meaning": "Yale's spending rule blends last year's spending, adjusted for inflation, with a target rate applied to the current endowment value. It keeps the budget stable while still linking spending to long-run wealth.",
+    "apply": "If you draw income from investments, base withdrawals on a multi-year average, not this year's market value."
+   },
+   {
+    "type": "idea",
+    "text": "Contrarian conviction needs a sturdy governance structure",
+    "meaning": "Doing the unpopular thing, like buying after a crash, requires an investment committee that trusts staff and judges results over years. Weak governance pushes institutions toward safe-looking herd behaviour.",
+    "apply": "Agree in writing, before the next downturn, what you will do and who decides, so panic doesn't make the call."
+   },
+   {
+    "type": "idea",
+    "text": "Bonds belong in the portfolio as protection, not return",
+    "meaning": "Swensen keeps high-quality government bonds as a hedge against deflation and financial crisis. Corporate and other credit bonds, he argues, add risk that tends to show up just when equities also fall.",
+    "apply": "Check what your fixed-income holdings are for. If they're meant as a crash hedge, confirm they're truly high quality."
+   },
+   {
+    "type": "idea",
+    "text": "Unconventional choices beat consensus only when well researched",
+    "meaning": "Yale's edge came from moving early into areas like absolute return and private assets, backed by deep work. Being different without insight is just risk; being different with conviction is where returns hide.",
+    "apply": "Pick one idea where you differ from consensus and write a one-page case with the evidence that would prove you wrong."
+   }
+  ],
+  "createdAt": 1798638784756
  }
 ]
