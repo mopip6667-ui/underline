@@ -514,5 +514,90 @@
     "apply": "Write one sentence on how your current thesis would change if central bank policy turned sharply against it."
    }
   ]
+ },
+ {
+  "id": "the-oresteia-2026123006",
+  "title": "The Oresteia",
+  "author": "Aeschylus",
+  "color": "#4a1022",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 943,
+  "source": "hourly",
+  "createdAt": 1798631641695,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "A great ox hath laid his weight Across my tongue.",
+    "meaning": "The palace watchman knows something is rotten in the house but dares not say it. Aeschylus opens the trilogy with a man silenced by fear, and that silence about wrongs everyone senses drives the tragedy.",
+    "apply": "Name one problem on your team that everyone feels but nobody says. Raise it plainly in your next one-on-one."
+   },
+   {
+    "type": "quote",
+    "text": "Zeus, who did ordain Man by Suffering shall Learn.",
+    "meaning": "The chorus states the trilogy's core belief: wisdom is not handed over painlessly, it is earned through hard experience, often against our will. Pain here is a teacher, not just a punishment.",
+    "apply": "After your next setback, write three lessons it taught you before moving on, so the cost buys something."
+   },
+   {
+    "type": "idea",
+    "text": "A leader sacrificed his own daughter to get his war.",
+    "meaning": "Becalmed at Aulis, Agamemnon kills his daughter Iphigenia so the fleet can sail for Troy. The chorus treats this choice of ambition over family as the deed that sets the whole cycle of revenge in motion.",
+    "apply": "Before a big push, list what it will cost the people closest to you. Decide openly whether the goal is worth that price."
+   },
+   {
+    "type": "quote",
+    "text": "Gold cannot save one who spurneth Justice.",
+    "meaning": "The chorus reflects on Troy's fall: wealth and power are no shield for someone who breaks the moral order. Paris's crime brought ruin to his whole city, however rich it was.",
+    "apply": "When a deal looks lucrative but feels wrong, assume the wrongness will cost more than the gain. Walk away or fix it."
+   },
+   {
+    "type": "quote",
+    "text": "Justice shineth in a house low-wrought With smoke-stained wall, And honoureth him who filleth his own lot",
+    "meaning": "Aeschylus contrasts proud, swollen houses with humble ones. Justice favours the person who does their own part well, not the grandest household, and great wealth tends to breed the pride that ruins it.",
+    "apply": "Judge a company or colleague by how they handle their own duties, not by how big or impressive they look."
+   },
+   {
+    "type": "idea",
+    "text": "The conqueror walks home on a carpet into his own ruin.",
+    "meaning": "Clytemnestra coaxes the returning Agamemnon to tread on rich tapestries meant for the gods. He hesitates, then gives in, and the act marks his pride just before she kills him in his bath.",
+    "apply": "Notice when flattery is steering you toward a showy choice. Ask who benefits if you say yes."
+   },
+   {
+    "type": "idea",
+    "text": "Cassandra sees the truth clearly and no one believes her.",
+    "meaning": "The captive prophetess foresees Agamemnon's murder and her own, yet the elders cannot grasp her warnings. Aeschylus shows that being right is useless if the message cannot land with the listeners.",
+    "apply": "If your warnings keep being ignored, change the delivery: lead with evidence and one clear ask, not a prophecy."
+   },
+   {
+    "type": "idea",
+    "text": "Each killer calls it justice, so the killing never ends.",
+    "meaning": "Clytemnestra avenges her daughter; in The Libation Bearers, Orestes avenges his father by killing his mother. Every act of private retribution claims to be just and creates a new grievance demanding the next.",
+    "apply": "In a workplace feud, stop arguing about who started it. Propose a process that settles the issue going forward."
+   },
+   {
+    "type": "quote",
+    "text": "God’s justice crieth: “For the blow Of death the blow of death atone.”",
+    "meaning": "The chorus voices the old law of blood for blood. Aeschylus lets this logic run to its end to show its trap: Orestes obeys it and is at once hunted by his mother's Furies.",
+    "apply": "Check whether a rule you follow just repeats harm. If so, look for one that resolves the problem instead."
+   },
+   {
+    "type": "idea",
+    "text": "Athena replaces vendetta with a court of citizens.",
+    "meaning": "In The Eumenides, Athena sets up a jury of Athenians on the Areopagus to try Orestes. The votes are evenly split, and her casting vote acquits him, turning endless family revenge into public judgment.",
+    "apply": "For a recurring dispute, set a neutral decision process in advance, with who decides and how, before tempers flare."
+   },
+   {
+    "type": "quote",
+    "text": "Reverence and her sister, Fear, In darkness as in daylight shall restrain From all unrighteousness the sons of men",
+    "meaning": "Athena wants the new court to keep a healthy awe, so people behave well even when unseen. Aeschylus argues that a city needs both institutions and a respected check on wrongdoing, neither tyranny nor chaos.",
+    "apply": "Build one real consequence into a team norm that matters, so it holds even when no one is watching."
+   },
+   {
+    "type": "quote",
+    "text": "I praise Persuasion gentle-eyed, Who guarded well my lips and tongue",
+    "meaning": "The angry Furies threaten to poison Athens, but Athena wins them over with patient argument and offers them honour in the city. They become the Kindly Ones, and the trilogy ends in reconciliation, not conquest.",
+    "apply": "With an angry stakeholder, offer them a respected role in the solution rather than trying to beat them."
+   }
+  ]
  }
 ]
