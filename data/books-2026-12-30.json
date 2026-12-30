@@ -338,5 +338,90 @@
   "shelf": "operators",
   "source": "hourly",
   "title": "The First 90 Days"
+ },
+ {
+  "id": "how-to-live-on-24-hours-a-day-2026123004",
+  "author": "Arnold Bennett",
+  "cards": [
+   {
+    "apply": "Tomorrow morning, before email, write down how you mean to spend the first hour you own outright.",
+    "meaning": "Bennett calls time the daily miracle: everyone gets exactly the same amount, nobody can be paid more of it, and you can't waste tomorrow's in advance. Each new day starts as a fresh, unspent allowance, whatever you did with yesterday.",
+    "text": "Every morning your purse is refilled with 24 hours.",
+    "type": "idea"
+   },
+   {
+    "apply": "Name one thing outside work you keep saying you'll get to someday. Write it at the top of this week's list.",
+    "meaning": "He writes for the clerk who does a decent job yet has a nagging sense of a life left unlived. That restlessness is the urge to do more than your job asks, and he treats it as worth acting on, not as discontent to be calmed.",
+    "text": "Most people feel they haven't really lived their day.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick a habit you're sure you can keep three times this week, then stop there. Add more next week only if it held.",
+    "meaning": "Bennett warns that ambitious resolutions fail fast, and that the failure can kill the whole effort. Begin modestly, expect the first weeks to feel awkward, and protect your confidence by keeping commitments you can actually keep.",
+    "text": "Start with a small plan, not a heroic one.",
+    "type": "idea"
+   },
+   {
+    "apply": "Tonight, sketch your evening as if it were a workday, with a start time and one goal for it.",
+    "meaning": "The usual mistake is to treat the 10-to-6 job as 'the day' and the other sixteen hours as leftovers. Bennett turns that around: the hours outside the office are a second, private day that is entirely yours to direct.",
+    "text": "Your working hours are not your whole day.",
+    "type": "idea"
+   },
+   {
+    "apply": "Block one evening slot on your calendar this week as a meeting with yourself, and treat it as seriously as a client call.",
+    "meaning": "He suggests treating your free hours as a separate day with their own purpose, kept apart from work. The point is to spend them on purpose instead of letting them drain away into idle drift.",
+    "text": "Carve out a day within a day.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose your three evenings now and put them in your calendar, 90 minutes each, for the next month.",
+    "meaning": "Bennett's concrete prescription is about an hour and a half on three weeknight evenings, kept clear for serious mental work. It's small enough to sustain and big enough to compound over months.",
+    "text": "Ninety minutes, three evenings a week, changes a life.",
+    "type": "idea"
+   },
+   {
+    "apply": "On tomorrow's commute, put the phone away and think through one problem from start to finish.",
+    "meaning": "He points to the morning journey, time most people waste on the newspaper, as a chance to practise concentration. Holding your mind on one chosen subject for the whole trip builds the attention every other goal depends on.",
+    "text": "Use the commute to train your mind.",
+    "type": "idea"
+   },
+   {
+    "apply": "Each time your attention drifts today, note it and bring it back. Count how many times.",
+    "meaning": "Bennett says the mind wanders wherever it likes unless trained to come back, and that patient practice makes focus a skill. He points readers to Marcus Aurelius and Epictetus as guides to this inner control.",
+    "text": "The mind can be disciplined like a muscle.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your walk home or before bed, ask: what did I do today that I'd change, and why?",
+    "meaning": "He urges a habit of looking back over your day, testing your actions against your principles. Without reflection people drift, going through the motions without ever checking whether their lives match their beliefs.",
+    "text": "Spend time reflecting on how you actually live.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick something routine at work, like a price or a delay, and trace its causes back three steps.",
+    "meaning": "Bennett argues that the dullest street or routine becomes interesting when you trace why it is the way it is. Curiosity about cause and effect turns ordinary life into a source of endless study.",
+    "text": "Nothing is humdrum once you see cause and effect.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one hard book this week. After each session, write two lines on what you took from it.",
+    "meaning": "For the evening hours he suggests serious reading, poetry or a demanding subject, instead of light novels. He also advises spending real time thinking over what you've read, not just turning pages.",
+    "text": "Read things that ask effort of you.",
+    "type": "idea"
+   },
+   {
+    "apply": "If you miss a planned session this week, skip the guilt and simply resume at the next one.",
+    "meaning": "Bennett's closing warnings: don't lecture others about your self-improvement, and don't let the schedule turn into a tyrant that makes you anxious and rushed. The plan exists to serve your life, not the other way round.",
+    "text": "Don't become a prig or a slave to your programme.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1f40",
+  "createdAt": 1798624716164,
+  "library": "work",
+  "order": 941,
+  "shelf": "focus",
+  "source": "hourly",
+  "title": "How to Live on 24 Hours a Day"
  }
 ]
