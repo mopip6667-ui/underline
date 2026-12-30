@@ -168,5 +168,90 @@
   "shelf": "risk",
   "source": "hourly",
   "title": "A Man for All Markets"
+ },
+ {
+  "id": "yeager-an-autobiography-2026123002",
+  "title": "Yeager: An Autobiography",
+  "author": "Chuck Yeager & Leo Janos",
+  "color": "#3a3410",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 939,
+  "source": "hourly",
+  "createdAt": 1798617210545,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Start as the mechanic and you'll fly like an engineer",
+    "meaning": "Yeager joined the Army Air Forces in 1941 as an aircraft mechanic, not a pilot. Knowing engines and airframes from the inside gave him a feel for what a machine could take, and he leaned on that knowledge for his whole flying career.",
+    "apply": "Spend an hour this week with the people who build or run the thing you analyse. Ask what breaks first and why."
+   },
+   {
+    "type": "idea",
+    "text": "Natural talent is a myth; flying well is hard work",
+    "meaning": "Yeager rejects the idea that he was a born pilot. He credits endless hours, practice and attention to detail. His edge came from flying more than anyone else and learning every quirk of each aircraft.",
+    "apply": "Pick one core skill and log deliberate practice on it daily this week, even 20 minutes, rather than waiting to feel gifted."
+   },
+   {
+    "type": "idea",
+    "text": "Shot down over France, he walked his way back",
+    "meaning": "On his eighth combat mission in March 1944 his P-51 was shot down. With help from the French Resistance he evaded capture and crossed the Pyrenees into Spain, helping a wounded airman along the way.",
+    "apply": "When a plan collapses, list the people who could help you get back on track and contact one of them today."
+   },
+   {
+    "type": "idea",
+    "text": "Argue your case up the chain when the rule doesn't fit",
+    "meaning": "Pilots who evaded capture were normally kept from flying combat again, in case they were caught and forced to expose the people who had hidden them. Yeager pressed his case all the way to Eisenhower and was allowed back into combat.",
+    "apply": "If a policy blocks good work, write a short, respectful case for an exception and send it to whoever can decide."
+   },
+   {
+    "type": "idea",
+    "text": "Ace in a day: five kills on one mission",
+    "meaning": "In October 1944 Yeager shot down five German fighters on a single mission. He credits sharp eyesight, aggressive positioning and knowing his Mustang's limits, and later also downed an Me 262 jet.",
+    "apply": "When an opportunity opens, commit fully. Prepare this week so you can act fast when your market moment arrives."
+   },
+   {
+    "type": "idea",
+    "text": "Test flying rewards calm, methodical nerve",
+    "meaning": "After the war Yeager became a test pilot. The job was to push aircraft step by step toward the unknown, report exactly what happened and survive to fly again. Bravado got people killed; discipline kept them alive.",
+    "apply": "Break a risky project into small, testable steps and set a clear stop rule for each before you begin."
+   },
+   {
+    "type": "idea",
+    "text": "Breaking the sound barrier with two cracked ribs",
+    "meaning": "On 14 October 1947 Yeager flew the rocket-powered Bell X-1 past Mach 1, dropped from a B-29. Days earlier he had cracked ribs riding a horse and hid it from the doctors, fearing he would lose the flight.",
+    "apply": "Know which commitments you'd push through discomfort for, and which ones aren't worth it. Write down your top two."
+   },
+   {
+    "type": "idea",
+    "text": "A broom handle solved the hatch problem",
+    "meaning": "His injury left him unable to close the X-1's hatch. Engineer Jack Ridley cut down a broom handle so Yeager could lever it shut with his good arm. A simple fix saved the mission.",
+    "apply": "Before buying an expensive solution, ask your team for the cheapest fix that could work and test it first."
+   },
+   {
+    "type": "idea",
+    "text": "Trust the engineer beside you",
+    "meaning": "Yeager stresses that Ridley's calculations and judgment made the X-1 programme work. The pilot got the headlines, but success depended on a pilot and engineer who trusted each other completely.",
+    "apply": "Name the colleague whose work makes yours possible and thank them publicly, with specifics, this week."
+   },
+   {
+    "type": "idea",
+    "text": "The record stayed secret while the work went on",
+    "meaning": "The Air Force kept the supersonic flight classified for months. Yeager kept flying, pushing later aircraft to new speeds. Recognition came late; the work itself was what mattered to him.",
+    "apply": "Do one valuable piece of work this week that no one will notice yet, simply because it compounds."
+   },
+   {
+    "type": "idea",
+    "text": "Near-disaster at Mach 2.4 taught respect for limits",
+    "meaning": "In December 1953 he flew the X-1A to about Mach 2.4, then lost control as it tumbled violently and fell miles before he recovered. Pushing past the edge revealed dangers no one had predicted.",
+    "apply": "Stress-test your best idea: write down what happens if it goes twice as far as expected, in both directions."
+   },
+   {
+    "type": "idea",
+    "text": "Live to fly another day",
+    "meaning": "Yeager survived crashes, an ejection and decades of risk. His philosophy blends preparation, luck and refusing to panic. Longevity, not one heroic moment, defined his career and the respect he earned.",
+    "apply": "Review your biggest risk exposure and cut anything that could knock you out of the game entirely."
+   }
+  ]
  }
 ]
