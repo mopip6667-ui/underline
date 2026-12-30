@@ -1370,5 +1370,90 @@
     "apply": "Build work others can extend. Document one process you own so a colleague could pick it up without you."
    }
   ]
+ },
+ {
+  "id": "gaius-marius-2026123016",
+  "title": "Gaius Marius",
+  "author": "Life and campaigns",
+  "color": "#3d1010",
+  "library": "history",
+  "shelf": "rome",
+  "order": 953,
+  "source": "hourly",
+  "createdAt": 1798667950599,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The outsider who broke Rome's old-money ceiling",
+    "meaning": "Marius came from Arpinum, a country town, and had no consular ancestors: a 'new man' in a Senate run by a few old families. He won the consulship for 107 BC by attacking the nobles' failures. Talent from outside the club can beat pedigree when the club is visibly failing.",
+    "apply": "Think of one problem your team's insiders keep getting wrong. Write the case an outsider would make, then make it yourself."
+   },
+   {
+    "type": "idea",
+    "text": "He won the job by promising to finish a stalled war",
+    "meaning": "The war against Jugurtha of Numidia had dragged on through bribery and half-hearted generals. Marius campaigned on ending it, and the popular assembly overrode the Senate to give him the command. By 105 BC Jugurtha was captured. He was judged on results.",
+    "apply": "Pick the longest-stalled project you own. Commit to one dated, visible milestone and tell your manager the date."
+   },
+   {
+    "type": "idea",
+    "text": "Open the army to men with nothing",
+    "meaning": "Short of recruits, Marius enlisted the capite censi, the poor citizens who owned too little property to qualify for service. It solved the manpower problem. It also gave Rome soldiers whose future depended on their general rather than on the state.",
+    "apply": "When you widen a hiring or supplier pool, write down whose interests the new group will follow. Fix the incentives before you scale."
+   },
+   {
+    "type": "idea",
+    "text": "Loyalty follows whoever pays the pension",
+    "meaning": "Landless veterans needed land when they retired, and their generals, not the Senate, fought to get it for them. Historians see this as one root of the private armies that later served Sulla, Pompey and Caesar. Who controls the rewards ends up controlling the people.",
+    "apply": "Map who actually decides pay and promotion for your reports. If it isn't the person they answer to, flag the misalignment."
+   },
+   {
+    "type": "idea",
+    "text": "'Marius's mules' carried their own kit",
+    "meaning": "Marius is credited with making legionaries carry their own gear and rations, earning them the nickname 'Marius's mules'. Fewer baggage trains meant a faster army. Some of the 'Marian reforms' may be later tidying-up by ancient writers, so treat the list as tradition, not a blueprint.",
+    "apply": "Find one dependency that slows your team's delivery. Remove it or bring it in-house for one sprint and measure the speed."
+   },
+   {
+    "type": "idea",
+    "text": "A crisis can rewrite the rules for one man",
+    "meaning": "After the Cimbri and Teutones wiped out a Roman army at Arausio in 105 BC, a frightened Rome elected Marius consul five years in a row, 104 to 100 BC. Term limits that had held for generations gave way. Emergencies tend to concentrate power, and the power rarely gives itself back.",
+    "apply": "When you get emergency authority at work, write down the date it ends and the conditions for handing it back."
+   },
+   {
+    "type": "idea",
+    "text": "Train first, fight later",
+    "meaning": "Rather than rush the northern tribes, Marius spent his early consulships drilling the army and building infrastructure, including a canal at the Rhône mouth. When the battles came, at Aquae Sextiae in 102 and Vercellae in 101 BC, the invaders were destroyed. The preparation was the victory.",
+    "apply": "Before your next big launch or pitch, schedule one full dry run with a skeptic in the room."
+   },
+   {
+    "type": "idea",
+    "text": "Great generals can be poor politicians",
+    "meaning": "Back in Rome, Marius was out of his depth. In his sixth consulship in 100 BC he allied with the radical tribune Saturninus, then had to crush him when the violence got out of hand. He ended up distrusted by both the populares and the nobles.",
+    "apply": "If you're moving from doing the work to managing people, list the political skills you lack and find one mentor who has them."
+   },
+   {
+    "type": "idea",
+    "text": "A protégé can become your rival",
+    "meaning": "Sulla served as Marius's quaestor and personally captured Jugurtha, then let everyone know it. The credit dispute grew into a bitter feud. When the Social War and the command against Mithridates came, the two men were rivals, and Rome paid for their quarrel.",
+    "apply": "Credit the people under you publicly and specifically this week. It costs you little and removes the reason for a feud."
+   },
+   {
+    "type": "idea",
+    "text": "The command that started a civil war",
+    "meaning": "In 88 BC a tribune moved the command against Mithridates from Sulla to the aging Marius. Sulla marched his army on Rome, something no Roman general had done, and Marius fled. One grab for a prize command broke a taboo that never fully recovered.",
+    "apply": "Before you go around a decision-maker to win a point, ask what precedent it sets for the next person who wants to go around you."
+   },
+   {
+    "type": "idea",
+    "text": "Exile, then bloody revenge",
+    "meaning": "Marius escaped through the marshes near Minturnae and reached Africa. Plutarch has him tell a Roman official to report that he had seen Marius sitting among the ruins of Carthage. In 87 BC he returned with Cinna, and their followers hunted down his enemies in a wave of killings.",
+    "apply": "Next time a setback stings, wait 48 hours before you respond. Decide what you want to build, not just who you want to punish."
+   },
+   {
+    "type": "idea",
+    "text": "Seven consulships, then dead within weeks",
+    "meaning": "Marius took a record seventh consulship in 86 BC and died about two weeks into it. He left a lasting model: the popular general with a loyal army who can override the Senate. His wife's nephew, Julius Caesar, would take that model all the way.",
+    "apply": "Write down one habit or system you want to outlast your role. Make sure someone else can run it without you."
+   }
+  ]
  }
 ]
