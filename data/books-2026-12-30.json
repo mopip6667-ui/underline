@@ -1540,5 +1540,90 @@
     "apply": "When a new sanctions package drops, ask: what would have to happen for it to be lifted? Price that scenario."
    }
   ]
+ },
+ {
+  "id": "the-biggest-bluff-2026123018",
+  "title": "The Biggest Bluff",
+  "author": "Maria Konnikova",
+  "color": "#3a2a0e",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 955,
+  "source": "hourly",
+  "createdAt": 1798674805721,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Life is a game of incomplete information, like poker.",
+    "meaning": "Konnikova took up poker after a run of family misfortune, wanting to learn how much of life we really control. Chess shows every piece; poker, like life, hides cards and mixes skill with chance.",
+    "apply": "List three decisions you face this week and write down what you can't know yet for each. Decide with that gap in mind instead of pretending it isn't there."
+   },
+   {
+    "type": "idea",
+    "text": "Game theory's founder modelled life on poker, not chess.",
+    "meaning": "John von Neumann saw bluffing, hidden information and guessing what others think as the core of real decisions. That insight shaped game theory, and it pulled Konnikova toward the card table.",
+    "apply": "Before your next negotiation, write down what the other side likely believes you want. Plan around their read of you, not just the facts."
+   },
+   {
+    "type": "idea",
+    "text": "Judge your decisions, not your results.",
+    "meaning": "A good decision can lose and a bad one can win, especially over a short run. Konnikova learned to grade how she played a hand separately from whether the cards came through.",
+    "apply": "Review one recent win and one loss at work. For each, ask whether the process was sound, apart from how it turned out."
+   },
+   {
+    "type": "idea",
+    "text": "Odds you read about feel different from odds you live.",
+    "meaning": "She draws on research showing people who learn probabilities from description overweight rare events, while people who learn from experience tend to underweight them. Poker's endless hands build a felt sense of odds.",
+    "apply": "When modelling a downside case, check whether you've actually lived through one. If not, study a real historical example before trusting your gut."
+   },
+   {
+    "type": "idea",
+    "text": "Watch closely before you play.",
+    "meaning": "Her mentor, champion Erik Seidel, pushed her to observe: how opponents bet, what patterns they repeat, and what she herself was noticing. Attention, not cleverness, was the first skill to build.",
+    "apply": "In your next meeting, say less and track who speaks, who defers and what changes minds. Note one pattern you'd have missed."
+   },
+   {
+    "type": "idea",
+    "text": "Nobody wants to hear your bad-beat story.",
+    "meaning": "Retelling unlucky losses feels good but teaches nothing; it puts the blame on fate. The useful question is what you could have done differently with the information you had.",
+    "apply": "Next time a deal or project goes wrong, skip the 'unlucky' story. Write one thing you'd change in your own process."
+   },
+   {
+    "type": "idea",
+    "text": "Tilt, not the opponent, is what beats you.",
+    "meaning": "Emotions from a painful loss, or a big win, leak into the next decisions. Konnikova learned to spot her own tilt and step away rather than chase losses.",
+    "apply": "Set a rule: after a bad call or a sharp market move, wait an hour before making the next big decision."
+   },
+   {
+    "type": "idea",
+    "text": "Being too cautious is also a costly choice.",
+    "meaning": "She started out passive, folding and calling when she should have bet. Poker taught her that timid play lets others set the terms and quietly bleeds your edge.",
+    "apply": "Pick one situation where you've been waiting to be asked. Make the proposal or push for the decision yourself this week."
+   },
+   {
+    "type": "idea",
+    "text": "Feeling in control doesn't mean you are.",
+    "meaning": "People tend to believe skill or rituals can sway pure chance, a bias psychologists call the illusion of control. Konnikova shows how it tempts smart people to overrate their influence.",
+    "apply": "Look at one forecast you're proud of. Ask how much was skill and how much the market simply cooperated."
+   },
+   {
+    "type": "idea",
+    "text": "Know your edge, and play only stakes you can afford.",
+    "meaning": "Bankroll management keeps any single loss from knocking you out of the game. Skill only pays if you survive the bad runs long enough for it to show.",
+    "apply": "Check your largest position or bet. If losing it would force you out of the game, size it down."
+   },
+   {
+    "type": "idea",
+    "text": "How others read you is information you can use.",
+    "meaning": "Opponents often underestimated her as a newcomer and a woman. She learned to notice those assumptions and play against them instead of being thrown by them.",
+    "apply": "Ask a colleague how you come across in meetings. Use that read to your advantage instead of fighting it."
+   },
+   {
+    "type": "idea",
+    "text": "Skill shows over the long run; luck rules the short.",
+    "meaning": "About a year after she started, Konnikova won a major tournament title and turned pro. Her lesson is that the edge from better decisions only shows across many hands, never in one.",
+    "apply": "Judge your process over a quarter of decisions, not a single week. Track decisions and outcomes in a simple log."
+   }
+  ]
  }
 ]
