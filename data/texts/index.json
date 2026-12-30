@@ -61,7 +61,8 @@
   "on-clemency-2026122818": "on-clemency.json",
   "how-the-other-half-lives-2026122820": "how-the-other-half-lives.json",
   "reflections-on-the-revolution-in-france-2026122909": "reflections-on-the-revolution-in-france.json",
-  "the-oresteia-2026123006": "aeschylus-oresteia.json"
+  "the-oresteia-2026123006": "aeschylus-oresteia.json",
+  "on-the-firmness-of-the-wise-person-2026123011": "firmness-of-the-wise-person.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -130,7 +131,8 @@
   "onclemency": "on-clemency.json",
   "howtheotherhalflives": "how-the-other-half-lives.json",
   "reflectionsontherevolutioninfrance": "reflections-on-the-revolution-in-france.json",
-  "oresteia": "aeschylus-oresteia.json"
+  "oresteia": "aeschylus-oresteia.json",
+  "onthefirmnessofthewiseperson": "firmness-of-the-wise-person.json"
  },
  "meta": {
   "apology.json": {
@@ -462,6 +464,11 @@
    "title": "The Oresteia",
    "author": "Aeschylus",
    "chapters": 3
+  },
+  "firmness-of-the-wise-person.json": {
+   "title": "On the Firmness of the Wise Person",
+   "author": "Seneca",
+   "chapters": 19
   }
  }
 }

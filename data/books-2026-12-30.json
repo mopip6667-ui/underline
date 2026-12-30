@@ -939,5 +939,96 @@
     "apply": "Choose one of the 14 points your team breaks most often and agree on one change to try for a month."
    }
   ]
+ },
+ {
+  "id": "on-the-firmness-of-the-wise-person-2026123011",
+  "title": "On the Firmness of the Wise Person",
+  "author": "Seneca",
+  "color": "#3d3a12",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 948,
+  "source": "hourly",
+  "createdAt": 1798649646807,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The steep path is only steep at the start",
+    "meaning": "Seneca admits the Stoic road looks sheer from a distance, but says the cliffs flatten as you approach. Hard disciplines feel impossible mostly at the first step, before the terrain reveals itself.",
+    "apply": "Pick one skill you've avoided because it looks too steep. Spend 20 minutes on its very first step this week."
+   },
+   {
+    "type": "quote",
+    "text": "The invulnerable is not that which is never struck, but that which is never wounded.",
+    "meaning": "Seneca's central claim: strength isn't the absence of attacks but the ability to absorb them without damage. Untested power is untrustworthy; resilience proven under fire is the kind to rely on.",
+    "apply": "Next time a deal or project gets hit, judge yourself on whether your core judgment held, not on whether the blow landed."
+   },
+   {
+    "type": "idea",
+    "text": "Injury and insult are different problems",
+    "meaning": "Seneca splits the essay in two: injury does real harm, insult only stings pride. Many people find a slight more bitter than a real loss, suffering, as he says, from the idea of pain rather than pain itself.",
+    "apply": "When something upsets you at work, label it: real damage or bruised ego? Respond to the first; let the second pass."
+   },
+   {
+    "type": "quote",
+    "text": "No, I carry all my property about me.",
+    "meaning": "The philosopher Stilbo said this after Demetrius sacked Megara and asked what he'd lost. His goods were plundered, yet he counted only his character as truly his; everything else belonged to Fortune.",
+    "apply": "List what you'd still have if your job, title and portfolio vanished tomorrow. Invest a little more time in those things."
+   },
+   {
+    "type": "idea",
+    "text": "Fortune can only take back what she gave",
+    "meaning": "Virtue isn't handed out by luck, so luck can't confiscate it. Seneca argues that whoever invests everything in their own character has an asset no market crash or rival can mark down.",
+    "apply": "Separate your 'external' assets from your 'internal' ones in a quick note. Make one decision this week that compounds the internal side."
+   },
+   {
+    "type": "idea",
+    "text": "Wrongs can be done without being received",
+    "meaning": "A thief who steals from your country house but leaves the goods in your town house commits theft, yet you lose nothing. Seneca says an attempted harm can fail to land, so the attacker is guilty while you stay whole.",
+    "apply": "When someone acts badly toward you, note what they actually took. If it's nothing essential, don't hand them the win by reacting."
+   },
+   {
+    "type": "idea",
+    "text": "Use attacks as a test of your own strength",
+    "meaning": "The wise man doesn't flee hard people or circumstances; he uses injury to try himself and test his virtue. Seneca compares him to athletes who win by patiently absorbing blows until the opponent tires.",
+    "apply": "Treat your toughest stakeholder this week as a training rep. Stay calm through one hard meeting and note what held up."
+   },
+   {
+    "type": "idea",
+    "text": "Most slights are the whinings of a queasy spirit",
+    "meaning": "Not being admitted to someone's house, a laugh at your words, a worse seat at dinner: Seneca calls these complaints of the idle and prosperous. People pressed by real troubles have no time to notice them.",
+    "apply": "Next time you feel snubbed by an unanswered email or a missed invite, wait 24 hours before deciding it meant anything."
+   },
+   {
+    "type": "quote",
+    "text": "He does not revenge himself, but corrects them.",
+    "meaning": "Seneca answers the obvious objection: if the wise can't be insulted, why punish anyone? Because correction aims to stop future wrongs, the way a rider trains a horse without anger, not to soothe wounded pride.",
+    "apply": "If a colleague crosses a line, give feedback aimed at fixing the behaviour, not at making them feel your hurt."
+   },
+   {
+    "type": "idea",
+    "text": "Treat rude people the way a doctor treats patients",
+    "meaning": "No physician takes offence at a feverish patient's curses. Seneca says the wise person sees the arrogant and powerful as sick with folly, so he neither prizes their praise nor resents their scorn.",
+    "apply": "Before replying to a hostile message, picture the sender as stressed or unwell. Draft the calm reply you'd give a patient."
+   },
+   {
+    "type": "quote",
+    "text": "If deservedly, it is not an insult, but a judicial sentence; if undeservedly, then he who does injustice ought to blush, not I.",
+    "meaning": "Seneca's two-question test works even for those far from wise. Fair criticism is information to act on; unfair criticism shames the critic, not you. Either way there's nothing to be wounded by.",
+    "apply": "Run your last harsh review through this test. Act on the fair parts and drop the rest without a rebuttal."
+   },
+   {
+    "type": "quote",
+    "text": "No one is laughed at who begins by laughing at himself.",
+    "meaning": "Owning your flaws first steals the ammunition from mockers. Seneca notes that hiding something like poverty makes it a reproach; admitting it openly cuts the ground from under the sneer.",
+    "apply": "Name one of your known weaknesses openly and lightly in your next team setting, and see how much its sting fades."
+   },
+   {
+    "type": "idea",
+    "text": "Freedom is rising above injury, not avoiding it",
+    "meaning": "Seneca ends by saying freedom isn't suffering nothing; it's a mind whose pleasures come from itself. Fear of insult makes people neglect their duties, so he urges holding the post nature assigned: being a person.",
+    "apply": "Identify one task you've dodged for fear of criticism. Do it this week and let the reaction land where it lands."
+   }
+  ]
  }
 ]
