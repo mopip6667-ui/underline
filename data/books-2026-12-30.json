@@ -1285,5 +1285,90 @@
     "apply": "Open a notes file and write three sentences tonight about the day's progress, obstacles and feelings."
    }
   ]
+ },
+ {
+  "id": "al-idrisi-2026123015",
+  "title": "Al-Idrisi",
+  "author": "Life and work",
+  "color": "#14304a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 952,
+  "source": "hourly",
+  "createdAt": 1798664023895,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A North African scholar shaped by Córdoba",
+    "meaning": "Al-Idrisi was born around 1100, probably in Ceuta, into a family claiming descent from the Idrisid rulers of Morocco. He is said to have studied in Córdoba and travelled widely in Iberia, North Africa and Anatolia before he was twenty.",
+    "apply": "Note where your own training came from and what it lets you see that colleagues can't. Bring that angle to one problem this week."
+   },
+   {
+    "type": "idea",
+    "text": "A Christian king hired a Muslim mapmaker",
+    "meaning": "Roger II, the Norman king of Sicily, invited al-Idrisi to Palermo around 1138. His court mixed Latin, Greek and Arabic learning, and he wanted the best account of the known world, whoever could produce it.",
+    "apply": "Hire or consult for the skill, not the background. Ask one person outside your usual circle to review a piece of your work."
+   },
+   {
+    "type": "idea",
+    "text": "Fifteen years to describe the world",
+    "meaning": "The commission took roughly fifteen years and was finished in 1154, just before Roger died. The result, Nuzhat al-mushtaq (\"The Pleasure of Him Who Longs to Cross the Horizons\"), became known as the Book of Roger.",
+    "apply": "Big syntheses take years. Pick one long project and set a small weekly step you can keep for a year."
+   },
+   {
+    "type": "idea",
+    "text": "Trust reports only when they agree",
+    "meaning": "Accounts say al-Idrisi and his team questioned merchants, sailors and pilgrims passing through Palermo and kept only what several independent witnesses agreed on. Ptolemy and earlier Arabic geographers supplied the frame; testimony filled it in.",
+    "apply": "Before you rely on a number in a model, find a second independent source for it. Flag any figure that rests on one source."
+   },
+   {
+    "type": "idea",
+    "text": "Seven climates, seventy sections",
+    "meaning": "He split the inhabited world into the seven latitude 'climates' of Greek tradition, then cut each into ten longitudinal sections. That gave about seventy regional maps, each with a written description of towns, routes and distances.",
+    "apply": "Break a sprawling problem into a grid. List your market or portfolio by two dimensions and write a short note on each cell."
+   },
+   {
+    "type": "idea",
+    "text": "A map is a database, not a picture",
+    "meaning": "The text is the core of the work: distances between towns in days' travel, what each place traded, its crops and crafts. The maps are an index to that information, which is why merchants and rulers found it useful.",
+    "apply": "Pair every chart you make with the table behind it. A reader should be able to check and reuse the data."
+   },
+   {
+    "type": "idea",
+    "text": "South at the top, Earth a sphere",
+    "meaning": "Like many Islamic maps, his are oriented with south at the top. He treated the Earth as a globe, following the scholarly consensus of his time, and gave a circumference figure drawn from earlier astronomers.",
+    "apply": "Flip a familiar view on purpose. Sort your usual report by a different column and see what stands out."
+   },
+   {
+    "type": "idea",
+    "text": "A silver planisphere, now lost",
+    "meaning": "Sources describe a large disc of silver engraved with the world map, made for Roger. It has not survived; it is commonly said to have been destroyed in the unrest after Roger's death, though that is not certain.",
+    "apply": "Keep a durable copy of your best work in a format others can open. Back up one key file or model today."
+   },
+   {
+    "type": "idea",
+    "text": "Strong on the near, hazy on the far",
+    "meaning": "Europe, North Africa and the Mediterranean are mapped in rich detail. Far regions such as sub-Saharan Africa and East Asia lean on older sources, Ptolemy's Mountains of the Moon as the Nile's source included.",
+    "apply": "Mark which parts of your analysis are firsthand and which are borrowed. Spend your next research hour on the weakest part."
+   },
+   {
+    "type": "idea",
+    "text": "Geography served trade and power",
+    "meaning": "Roger ruled a crossroads kingdom that lived on Mediterranean commerce. Knowing routes, ports and products was strategic intelligence, and the Book of Roger was a practical tool as much as a scholarly one.",
+    "apply": "Ask what decision your research is meant to serve. Cut one section of a current report that doesn't feed that decision."
+   },
+   {
+    "type": "idea",
+    "text": "He also wrote on plants and medicine",
+    "meaning": "Al-Idrisi compiled a work on medicinal plants, giving their names in several languages, including Arabic, Greek, Latin and Berber. For William I he produced a later geography that survives only in fragments or summaries.",
+    "apply": "Learn the vocabulary your counterparts use. Write down three terms from a client's or partner's field and what they mean."
+   },
+   {
+    "type": "idea",
+    "text": "Read and copied for centuries",
+    "meaning": "His geography circulated in Arabic manuscripts for centuries, and Ibn Khaldun drew on it. An abridged Arabic edition was printed in Rome in 1592, and a Latin translation followed in 1619, bringing it to European readers.",
+    "apply": "Build work others can extend. Document one process you own so a colleague could pick it up without you."
+   }
+  ]
  }
 ]
