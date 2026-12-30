@@ -253,5 +253,90 @@
     "apply": "Review your biggest risk exposure and cut anything that could knock you out of the game entirely."
    }
   ]
+ },
+ {
+  "id": "the-first-90-days-2026123003",
+  "author": "Michael D. Watkins",
+  "cards": [
+   {
+    "apply": "If you've started anything new lately, write down what 'net positive' would look like at day 90 and work back from it.",
+    "meaning": "Watkins says every new leader starts out consuming value: salary, others' time, mistakes. The breakeven point is when your contribution finally exceeds what you've taken. A deliberate transition plan gets you there sooner and with fewer costly missteps.",
+    "text": "A transition's goal is reaching the breakeven point faster",
+    "type": "idea"
+   },
+   {
+    "apply": "List three tasks you still do from your previous role. Hand off or stop at least one of them this week.",
+    "meaning": "The skills that earned the promotion are rarely the ones the new role needs. Many leaders keep doing their old job because it feels competent and safe. Watkins urges a clean mental break, deciding which habits to keep and which to drop.",
+    "text": "Promote yourself: let go of the job you just left",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask five people the same three questions: biggest challenges, biggest opportunities, and what they'd do in your seat.",
+    "meaning": "Leaders often fail by learning too slowly or by arriving with the answer already decided. Watkins recommends a learning plan: what you need to know about markets, culture and politics, and whom to ask. Structured listening early saves expensive reversals later.",
+    "text": "Accelerate your learning before you start acting",
+    "type": "idea"
+   },
+   {
+    "apply": "Label the team or business you work in with one STARS letter, then ask whether your current approach fits it.",
+    "meaning": "Watkins sorts business situations into start-up, turnaround, accelerated growth, realignment and sustaining success. Each calls for a different approach: a turnaround needs fast, decisive cuts, while a realignment needs persuasion that change is needed at all.",
+    "text": "Diagnose the situation first with the STARS model",
+    "type": "idea"
+   },
+   {
+    "apply": "Split your coverage list or portfolio into STARS categories and note one action that differs between two of them.",
+    "meaning": "A division can be in turnaround on one product line and sustaining success on another. Treating the whole portfolio with one playbook damages the parts that don't fit. Watkins advises mapping each piece and leading each accordingly.",
+    "text": "Most units contain several situations at once",
+    "type": "idea"
+   },
+   {
+    "apply": "Book 30 minutes with your manager and ask: 'What would make my first quarter a clear success in your eyes?'",
+    "meaning": "Rather than waiting to be judged, new leaders should actively shape expectations with their manager. Watkins frames it as five conversations: the situation, expectations, working style, resources and your own development. Holding them deliberately prevents silent misalignment.",
+    "text": "Negotiate success with your new boss",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one visible, fixable problem your team complains about and commit to solving it within 30 days.",
+    "meaning": "Early wins create momentum and earn you the right to bigger changes. Watkins warns that they should serve your longer-term goals and be won in a way that models the behaviour you want. A flashy win achieved the wrong way can undermine you.",
+    "text": "Secure early wins that build credibility",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your team's top priority, then check whether meetings, metrics and roles actually support it. Note one mismatch.",
+    "meaning": "Organisations underperform when strategy points one way and structure, processes or skills point another. Watkins argues new leaders should check these fit before reorganising. Restructuring before the strategy is clear just moves the confusion around.",
+    "text": "Fix the alignment of strategy, structure, systems and skills",
+    "type": "idea"
+   },
+   {
+    "apply": "Write the two or three criteria that matter most on your team, and assess each team member against them, not gut feel.",
+    "meaning": "Inheriting a team means assessing people quickly but fairly against clear criteria such as competence, judgement and energy. Watkins says delaying necessary changes is a common and costly error. Your team's quality caps how much you can achieve.",
+    "text": "Build your team deliberately, and early",
+    "type": "idea"
+   },
+   {
+    "apply": "Sketch who influences a decision you need this month and have one coffee with the most persuadable skeptic.",
+    "meaning": "Much of what a leader needs depends on people who don't report to them. Watkins recommends mapping influence networks: who supports, who opposes, who is persuadable. Winning over key influencers often matters more than winning arguments.",
+    "text": "Create coalitions beyond your formal authority",
+    "type": "idea"
+   },
+   {
+    "apply": "Set up a weekly 20-minute review: what went well, what didn't, and what you'll change next week.",
+    "meaning": "Transitions are stressful, and stress erodes the judgement a new role demands. Watkins advises building personal disciplines: planning, deliberate focus, knowing when to stop, and advisers you trust. A leader who loses perspective makes avoidable mistakes.",
+    "text": "Keep your balance or your judgement will slip",
+    "type": "idea"
+   },
+   {
+    "apply": "Give the newest person on your team a one-page guide: key people, unwritten rules and early priorities.",
+    "meaning": "Organisations are constantly absorbing new hires, transfers and promotions, and each one goes through the same breakeven curve. Watkins argues that a shared transition method speeds up everyone. Leaders who help others onboard multiply the value of the whole team.",
+    "text": "Help everyone around you transition faster too",
+    "type": "idea"
+   }
+  ],
+  "color": "#20402a",
+  "createdAt": 1798621119534,
+  "library": "business",
+  "order": 940,
+  "shelf": "operators",
+  "source": "hourly",
+  "title": "The First 90 Days"
  }
 ]
