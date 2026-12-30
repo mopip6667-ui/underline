@@ -1030,5 +1030,90 @@
     "apply": "Identify one task you've dodged for fear of criticism. Do it this week and let the reaction land where it lands."
    }
   ]
+ },
+ {
+  "id": "the-22-immutable-laws-of-marketing-2026123012",
+  "title": "The 22 Immutable Laws of Marketing",
+  "author": "Al Ries & Jack Trout",
+  "color": "#4a1630",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 949,
+  "source": "hourly",
+  "createdAt": 1798653207016,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "It's better to be first than it is to be better.",
+    "meaning": "The Law of Leadership: the first brand into a category tends to stay the leader, because people remember the first one they met. Charles Lindbergh is remembered for flying the Atlantic solo first; almost nobody recalls who did it second.",
+    "apply": "List the categories your firm or product line leads. For any where you are not first, write down what it would take to be first somewhere."
+   },
+   {
+    "type": "idea",
+    "text": "Can't be first? Create a new category you can lead.",
+    "meaning": "The Law of the Category: rather than fighting a leader head-on, define a fresh category and be first in that. Prospects are open to what's new, but defensive about what's merely better.",
+    "apply": "When pitching a product or investment idea this week, describe it as the first of something rather than a better version of an incumbent."
+   },
+   {
+    "type": "idea",
+    "text": "Being first in the mind beats being first in market.",
+    "meaning": "The Law of the Mind: launching first only helps if you also get into people's heads first. A pioneer that never builds awareness can lose to a later entrant that does.",
+    "apply": "Ask three customers or colleagues which brand they think of first in your category. Treat their answer as your real competitive position."
+   },
+   {
+    "type": "quote",
+    "text": "Marketing is not a battle of products, it's a battle of perceptions.",
+    "meaning": "The Law of Perception, the book's core claim. There's no objective reality in the market that matters more than what customers believe, so arguing about specs is usually wasted effort.",
+    "apply": "Before your next comparison chart, write one sentence on what buyers currently believe about you. Aim your message at that belief, not the spec sheet."
+   },
+   {
+    "type": "idea",
+    "text": "Own one word in the prospect's mind.",
+    "meaning": "The Law of Focus: the strongest brands are tied to a single simple idea, such as Volvo and safety. Narrowing your message lets it stick; trying to stand for everything leaves you standing for nothing.",
+    "apply": "Pick the one word you want clients to associate with you or your team, and cut a slide or sentence that dilutes it."
+   },
+   {
+    "type": "idea",
+    "text": "You can't take a word a competitor already owns.",
+    "meaning": "The Law of Exclusivity: once a rival is firmly linked to an idea, spending money to claim the same idea usually fails and can even reinforce the rival. Find a different word instead.",
+    "apply": "Check your current positioning against your top competitor's. If you're claiming their word, draft an alternative you could own."
+   },
+   {
+    "type": "idea",
+    "text": "Every category settles into a ladder, then a two-horse race.",
+    "meaning": "The Laws of the Ladder and Duality: customers rank brands in each category, and over time most markets become a contest between two leaders, like Coke and Pepsi. Your strategy depends on your rung.",
+    "apply": "In a sector you cover or compete in, name the two leaders and the rung each other player holds. Note who is at risk of being squeezed out."
+   },
+   {
+    "type": "idea",
+    "text": "If you're number two, become the opposite of the leader.",
+    "meaning": "The Law of the Opposite: a challenger shouldn't copy the leader but turn its strength into a weakness. Pepsi cast Coke as old and itself as the choice of a new generation.",
+    "apply": "List your main rival's biggest strength, then write how that same trait could look like a drawback to some buyers."
+   },
+   {
+    "type": "idea",
+    "text": "Line extensions blur a brand and weaken it.",
+    "meaning": "The Law of Line Extension: putting a strong name on more and more products feels efficient, but it erodes what the name means. The authors argue less is often more.",
+    "apply": "Review your product, service or fund lineup. Identify one offering that stretches the brand and consider dropping or renaming it."
+   },
+   {
+    "type": "idea",
+    "text": "To gain something, you have to give something up.",
+    "meaning": "The Law of Sacrifice: focused players give up product breadth, target markets and constant change. Specialists beat generalists because sacrifice makes their position clear.",
+    "apply": "Name one customer segment or service you will deliberately stop chasing this quarter, and tell your team why."
+   },
+   {
+    "type": "idea",
+    "text": "Admit a negative and customers trust the positive.",
+    "meaning": "The Law of Candor: an honest admission disarms buyers, as with Avis's line 'We're No. 2, we try harder.' The candor must quickly turn into a benefit, or it just hurts you.",
+    "apply": "In your next pitch, state one real limitation up front, then show the advantage that comes with it."
+   },
+   {
+    "type": "idea",
+    "text": "Ride trends, not fads, and fund your idea fully.",
+    "meaning": "The Laws of Acceleration and Resources: fads spike and vanish, while durable trends build slowly. Even a great idea goes nowhere without the money to get it into people's minds.",
+    "apply": "When assessing a hot product or theme, ask whether demand is a fad or a multi-year trend, and whether the company can fund the push."
+   }
+  ]
  }
 ]
