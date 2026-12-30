@@ -599,5 +599,90 @@
     "apply": "With an angry stakeholder, offer them a respected role in the solution rather than trying to beat them."
    }
   ]
+ },
+ {
+  "id": "the-man-from-the-future-2026123007",
+  "title": "The Man from the Future",
+  "author": "Ananyo Bhattacharya",
+  "color": "#2a1f4a",
+  "library": "science",
+  "shelf": "pioneers",
+  "order": 944,
+  "source": "hourly",
+  "createdAt": 1798635199648,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Budapest prodigy shaped by a golden age of schooling",
+    "meaning": "Von Neumann grew up in early-1900s Budapest, part of a cluster of Hungarian scientists later nicknamed 'the Martians'. Bhattacharya credits elite gymnasiums and devoted tutors that treated maths as a game, not a chore.",
+    "apply": "Pick one skill your team needs and turn practice into a game: a weekly puzzle, a timed drill, or a friendly leaderboard."
+   },
+   {
+    "type": "idea",
+    "text": "He tried to put all of mathematics on solid axioms",
+    "meaning": "As a young man he worked on Hilbert's programme to prove mathematics complete and consistent. Gödel's incompleteness theorems in 1931 showed that dream was impossible, and von Neumann was among the first to grasp it and move on.",
+    "apply": "When new evidence kills a project's core assumption, write a one-line post-mortem and redirect the effort within a week."
+   },
+   {
+    "type": "idea",
+    "text": "He gave quantum mechanics its rigorous mathematical home",
+    "meaning": "His 1932 book on the mathematical foundations of quantum mechanics recast the theory in the language of Hilbert space operators. It turned competing, messy formulations into one clean framework physicists still use.",
+    "apply": "Take two competing reports or models on your desk and write one page showing the shared structure underneath them."
+   },
+   {
+    "type": "idea",
+    "text": "Speed of thought was his trademark",
+    "meaning": "Colleagues told stories of him solving in his head problems that took others days. The book uses these anecdotes to show how his speed let him hop between fields, but stresses that breadth, not just raw speed, was his real edge.",
+    "apply": "Spend an hour this week reading outside your sector; note one tool or idea you could borrow for your own work."
+   },
+   {
+    "type": "idea",
+    "text": "Implosion: maths that made the plutonium bomb work",
+    "meaning": "At Los Alamos he helped design the implosion method, using precisely shaped explosive lenses to squeeze a plutonium core. It was a problem in shock waves and fluid dynamics, his specialism.",
+    "apply": "Find the hardest technical bottleneck on a current deal or project and ask who in your network is a specialist in exactly that."
+   },
+   {
+    "type": "idea",
+    "text": "Game theory: strategy as mathematics",
+    "meaning": "His 1928 minimax theorem proved that two-player zero-sum games have a stable optimal strategy. With Oskar Morgenstern he wrote Theory of Games and Economic Behavior (1944), founding a field that reshaped economics.",
+    "apply": "Before your next negotiation, list the other side's options and payoffs, and choose the move that limits your worst case."
+   },
+   {
+    "type": "idea",
+    "text": "Beyond zero-sum: Nash and the games of real life",
+    "meaning": "Von Neumann focused on zero-sum and cooperative games. John Nash's equilibrium extended the theory to non-zero-sum settings, which proved more useful for markets, auctions and arms races. The book traces how the field outgrew its founder.",
+    "apply": "In a pricing or bidding decision, ask whether it is really zero-sum, or whether a deal exists where both sides gain."
+   },
+   {
+    "type": "idea",
+    "text": "Cold War strategy was built on his ideas",
+    "meaning": "At RAND and in government, game theory fed nuclear strategy and deterrence thinking. Von Neumann also championed intercontinental ballistic missiles and sat on the Atomic Energy Commission.",
+    "apply": "Stress-test one plan by writing how a smart rival would respond, then adjust before you commit capital."
+   },
+   {
+    "type": "idea",
+    "text": "The stored-program computer took his name",
+    "meaning": "His 1945 draft report on the EDVAC described a machine holding both data and instructions in memory, now called the von Neumann architecture. The report bore his name alone, which upset ENIAC builders Eckert and Mauchly.",
+    "apply": "When you share a team's work, credit every contributor by name; it costs nothing and protects trust."
+   },
+   {
+    "type": "idea",
+    "text": "Monte Carlo: beat hard problems with random sampling",
+    "meaning": "With Stanislaw Ulam and others he developed Monte Carlo methods, running many random trials on early computers to estimate outcomes too complex to solve exactly. The technique now powers finance, physics and engineering.",
+    "apply": "Replace a single-point forecast with a quick simulation: run 1,000 scenarios on key inputs and look at the spread of results."
+   },
+   {
+    "type": "idea",
+    "text": "He used computers to forecast the weather",
+    "meaning": "Von Neumann saw weather as a test of computing's power. His team ran the first computer weather forecasts on ENIAC in 1950, launching numerical weather prediction.",
+    "apply": "Pick one recurring judgement call at work and ask whether a simple model with real data could make it more reliable."
+   },
+   {
+    "type": "idea",
+    "text": "Machines that copy themselves",
+    "meaning": "Late in life he designed a theory of self-reproducing automata, showing a machine could carry a description of itself and build a copy. It anticipated the logic of DNA and later fed cellular automata and artificial life. He died in 1957, aged 53.",
+    "apply": "Write down the 'instructions' for one process you run so someone else could rebuild it without you."
+   }
+  ]
  }
 ]
