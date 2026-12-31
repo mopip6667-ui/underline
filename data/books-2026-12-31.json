@@ -678,5 +678,90 @@
   ],
   "order": 968,
   "createdAt": 1798721706142
+ },
+ {
+  "id": "the-housing-boom-and-bust-2026123108",
+  "title": "The Housing Boom and Bust",
+  "author": "Thomas Sowell",
+  "color": "#3a2e10",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 969,
+  "source": "hourly",
+  "createdAt": 1798725242647,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Prices exploded where land-use rules choked new building.",
+    "meaning": "Sowell notes that the steepest pre-2006 price spikes clustered in coastal areas, especially California, with heavy limits on building, while much of the interior stayed affordable. He reads the boom as a supply problem first.",
+    "apply": "For any market you study, put building-permit counts and zoning rules next to the price chart before drawing conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "The house costs about the same; the land is what differs.",
+    "meaning": "Construction costs vary modestly across the country, Sowell argues, so huge price gaps between metros mostly reflect land. And land is expensive where local rules make it scarce.",
+    "apply": "On your next deal, split the value into land and structure. Ask what keeps the land side scarce and whether that could change."
+   },
+   {
+    "type": "idea",
+    "text": "'Open space' laws quietly reward the people already inside.",
+    "meaning": "Restricting development raises the value of existing homes, benefiting current owners, while young families and newcomers pay more. Sowell argues such rules are often sold as environmental but work as protection for incumbents.",
+    "apply": "When a local growth limit is proposed, list who gains and who pays. It sharpens your read on where values will go."
+   },
+   {
+    "type": "idea",
+    "text": "Officials made housing unaffordable, then pushed easier credit as the cure.",
+    "meaning": "Instead of easing limits on building, Sowell argues, politicians pressed lenders to relax standards so more people could borrow. High prices were met with more debt rather than more homes.",
+    "apply": "If a market's affordability rests on looser lending rather than new supply, treat its prices as more fragile."
+   },
+   {
+    "type": "idea",
+    "text": "Lower lending standards, sold as fairness, invited defaults.",
+    "meaning": "In Sowell's account, regulators, the Community Reinvestment Act and Fannie and Freddie's affordable-housing goals pushed down payments and credit checks lower. This is contested; many economists blame private lenders and Wall Street more.",
+    "apply": "Read one opposing account of 2008 this week, then note which causes both sides agree on."
+   },
+   {
+    "type": "idea",
+    "text": "Creative mortgages hid the true cost of overpriced homes.",
+    "meaning": "Interest-only, adjustable-rate and low-down-payment loans let buyers cover monthly payments on homes they couldn't otherwise afford. When rates reset and prices fell, those borrowers had no cushion and defaults surged.",
+    "apply": "Stress-test any financing you use at the reset rate, not the teaser rate, and with prices 20% lower."
+   },
+   {
+    "type": "idea",
+    "text": "Securitization spread the risk until no one knew where it sat.",
+    "meaning": "Mortgages were bundled into securities and sold worldwide, so losses from local housing markets landed in banks and funds far away. When values dropped, uncertainty about who held what froze credit.",
+    "apply": "For one structured product or fund you own or cover, trace what the underlying loans actually are."
+   },
+   {
+    "type": "idea",
+    "text": "Fannie and Freddie mixed private profit with a public guarantee.",
+    "meaning": "The two government-sponsored enterprises borrowed cheaply on an implied federal backstop and grew enormous. Sowell argues politicians used them for policy goals while taxpayers held the risk, which came due when both were taken over in 2008.",
+    "apply": "When a company's edge depends on an implicit government guarantee, model what happens if that support is pulled."
+   },
+   {
+    "type": "idea",
+    "text": "Owning a home is not automatically building wealth.",
+    "meaning": "Buying at an inflated price with almost no equity can leave a family worse off than renting. Sowell argues the drive to raise ownership rates ignored whether buyers could afford what they bought.",
+    "apply": "Run a rent-versus-buy comparison for your own situation, including maintenance, taxes and the cost of your down payment."
+   },
+   {
+    "type": "idea",
+    "text": "Rescuing reckless lenders teaches the next boom to be reckless.",
+    "meaning": "Sowell warns that bailouts can create moral hazard: if losses are absorbed by the public, lenders and borrowers have less reason to be careful next time. He sees this as a cost hidden by short-term relief.",
+    "apply": "When you weigh a risk, ask whether you're counting on someone else to absorb the downside. Price it as if no one will."
+   },
+   {
+    "type": "idea",
+    "text": "'Something must be done' often sets up the next crisis.",
+    "meaning": "Sowell argues rushed interventions, such as new mandates and foreclosure moratoria, can delay the market's adjustment and add uncertainty. Supporters reply that inaction in 2008 risked a far deeper collapse.",
+    "apply": "Before reacting to a market shock, write down what you'd do if you waited a week. Compare the two plans."
+   },
+   {
+    "type": "idea",
+    "text": "Judge a policy by its incentives, not its intentions.",
+    "meaning": "A theme across Sowell's work: good goals like home ownership for all don't guarantee good results. Ask what behavior a rule rewards and who bears the cost when it fails.",
+    "apply": "Pick one rule at your workplace and trace the behavior it actually rewards. Propose one change if it rewards the wrong thing."
+   }
+  ]
  }
 ]
