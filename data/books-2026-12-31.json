@@ -168,5 +168,90 @@
     "apply": "Build systems, not heroics. Write a one-page playbook for a process so it runs even when you are away."
    }
   ]
+ },
+ {
+  "id": "deep-medicine-2026123102",
+  "title": "Deep Medicine",
+  "author": "Eric Topol",
+  "color": "#4a1c0a",
+  "library": "finance",
+  "shelf": "healthcare",
+  "order": 963,
+  "source": "hourly",
+  "createdAt": 1798703603873,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Medicine has become shallow: rushed, error-prone and impersonal",
+    "meaning": "Topol argues modern care runs on brief visits, overtesting and frequent misdiagnosis, with doctors racing the clock. He calls this shallow medicine and treats it as the problem AI must actually solve.",
+    "apply": "Time one routine meeting or review you run this week. Ask what a rushed version is costing in errors you never see."
+   },
+   {
+    "type": "idea",
+    "text": "Misdiagnosis is common, and pattern-matching humans miss things",
+    "meaning": "He cites research estimating around 12 million US adults a year get a diagnostic error in outpatient care. Fast, intuitive judgment under time pressure is a big reason why.",
+    "apply": "For your next big call, write down the evidence that would prove you wrong before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Deep phenotyping: each person is a stack of data layers",
+    "meaning": "Genome, microbiome, sensor readings, scans and records together describe a person far better than one lab panel. Topol says medicine should read all of those layers, not just averages from trials.",
+    "apply": "Pick one client or company you cover and list the data layers you ignore. Add one new source to your model."
+   },
+   {
+    "type": "idea",
+    "text": "Deep learning reads images as well as many specialists",
+    "meaning": "Algorithms trained on large labeled sets now match experts on tasks like spotting diabetic eye disease or classifying skin lesions in studies. Pattern-heavy fields are where AI moves first.",
+    "apply": "List the most pattern-matching parts of your job. Those are where tools will change your work first, so learn them now."
+   },
+   {
+    "type": "idea",
+    "text": "Beware the hype: most medical AI lacks real-world proof",
+    "meaning": "Topol stresses that many algorithms were tested only on past data, not in prospective trials with real patients. He points to high-profile disappointments like IBM Watson's oncology push as a warning.",
+    "apply": "When a company pitches an AI edge, ask for live, out-of-sample results, not backtests. Discount claims that lack them."
+   },
+   {
+    "type": "idea",
+    "text": "Algorithms inherit the biases of their training data",
+    "meaning": "If the data underrepresents groups or encodes past bad decisions, the model repeats them at scale. Black-box outputs make these errors harder to catch, so transparency and auditing matter.",
+    "apply": "Check one dataset you rely on for who or what is missing from it. Note how that gap could skew your conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "Doctors of patterns can become information specialists",
+    "meaning": "Radiologists and pathologists, who mostly interpret images, face the biggest change. Topol suggests they shift toward integrating results and advising clinicians and patients rather than being replaced outright.",
+    "apply": "Write one sentence on how your role would look if a tool did the first pass. Start building that higher-level skill."
+   },
+   {
+    "type": "idea",
+    "text": "Free the doctor from the keyboard",
+    "meaning": "Clinicians spend huge chunks of their day on electronic records, often more than with patients. Topol sees speech recognition and automated note-taking as a fast, practical win for AI.",
+    "apply": "Find the one admin task eating most of your week and test a tool or template that cuts it in half."
+   },
+   {
+    "type": "idea",
+    "text": "A virtual coach tailored to your own body",
+    "meaning": "Studies show people's blood sugar responds very differently to the same food. Topol imagines AI coaches that use personal data to give individual advice instead of one-size-fits-all rules.",
+    "apply": "Track one personal metric, like sleep or focus, against a habit for a week. Let your own data, not generic advice, decide."
+   },
+   {
+    "type": "idea",
+    "text": "Your phone may reveal your mental state",
+    "meaning": "Typing speed, voice and movement patterns can carry signals about depression or stress. Topol sees promise in this digital phenotyping but flags real privacy and consent risks.",
+    "apply": "Review which apps collect your behavioral data and switch off one you would not want analyzed."
+   },
+   {
+    "type": "idea",
+    "text": "The real prize is the gift of time",
+    "meaning": "Topol's central claim is that AI's best use is giving clinicians time back to listen and examine. The danger is that health systems pocket the savings by booking more patients per hour instead.",
+    "apply": "If a tool saves you an hour this week, decide in advance what that hour goes to, before it gets filled with more of the same."
+   },
+   {
+    "type": "idea",
+    "text": "Make healthcare human again through empathy and presence",
+    "meaning": "He ends by arguing that machines can handle data, but trust, touch and compassion remain the doctor's job. Deep medicine means pairing deep data with deep empathy.",
+    "apply": "For an investment angle, favor health businesses where tech frees staff to serve patients, not just to cut costs."
+   }
+  ]
  }
 ]
