@@ -15,8 +15,12 @@
        "t": "Same as Ever"
       },
       {
-       "a": "David F. Swensen",
-       "t": "Pioneering Portfolio Management"
+       "t": "Fooling Some of the People All of the Time",
+       "a": "David Einhorn"
+      },
+      {
+       "t": "The Elements of Investing",
+       "a": "Burton G. Malkiel & Charles D. Ellis"
       }
      ]
     },
@@ -33,8 +37,8 @@
        "t": "Careless People"
       },
       {
-       "a": "Keach Hagey",
-       "t": "The Optimist"
+       "t": "Competing in the Age of AI",
+       "a": "Marco Iansiti & Karim R. Lakhani"
       }
      ]
     },
@@ -83,8 +87,8 @@
        "t": "The Vanishing Earth"
       },
       {
-       "t": "Power Metal",
-       "a": "Vince Beiser"
+       "a": "Vince Beiser",
+       "t": "Power Metal"
       }
      ]
     },
@@ -121,10 +125,6 @@
       {
        "a": "Niall Ferguson",
        "t": "The House of Rothschild"
-      },
-      {
-       "a": "Milton Friedman & Anna Schwartz",
-       "t": "A Monetary History of the United States"
       }
      ]
     },
@@ -141,8 +141,8 @@
        "t": "What Could Possibly Go Right?"
       },
       {
-       "t": "Brandwashed",
-       "a": "Martin Lindstrom"
+       "a": "Martin Lindstrom",
+       "t": "Brandwashed"
       }
      ]
     },
@@ -159,8 +159,8 @@
        "t": "A Giant Leap"
       },
       {
-       "t": "Deep Medicine",
-       "a": "Eric Topol"
+       "a": "Eric Topol",
+       "t": "Deep Medicine"
       }
      ]
     },
@@ -169,16 +169,16 @@
      "name": "Macro & Markets",
      "suggest": [
       {
-       "a": "Edward Fishman",
-       "t": "Chokepoints"
-      },
-      {
        "a": "Michael Howell",
        "t": "Capital Wars"
       },
       {
        "a": "Nicholas Mulder",
        "t": "The Economic Weapon"
+      },
+      {
+       "t": "Grand Pursuit",
+       "a": "Sylvia Nasar"
       }
      ]
     }
@@ -203,8 +203,8 @@
        "t": "The Echoing Universe"
       },
       {
-       "t": "The Man from the Future",
-       "a": "Ananyo Bhattacharya"
+       "t": "The Disappearing Spoon",
+       "a": "Sam Kean"
       }
      ]
     },
@@ -265,8 +265,8 @@
        "t": "Talking Classics"
       },
       {
-       "t": "The Romans",
-       "a": "Edward J. Watts"
+       "a": "Edward J. Watts",
+       "t": "The Romans"
       }
      ]
     },
@@ -283,8 +283,8 @@
        "t": "The Prophet's Heir"
       },
       {
-       "t": "Empires of the Sea",
-       "a": "Roger Crowley"
+       "t": "Muhammad and the Believers",
+       "a": "Fred M. Donner"
       }
      ]
     },
@@ -323,8 +323,8 @@
        "t": "The Vikings"
       },
       {
-       "t": "Empire of the Summer Moon",
-       "a": "S. C. Gwynne"
+       "t": "The Comanche Empire",
+       "a": "Pekka Hämäläinen"
       }
      ]
     }
@@ -350,8 +350,8 @@
        "t": "The Peloponnesian War"
       },
       {
-       "t": "The Oresteia",
-       "a": "Aeschylus",
+       "t": "Oedipus Rex",
+       "a": "Sophocles",
        "free": true
       }
      ]
@@ -367,6 +367,10 @@
       {
        "a": "John Sellars",
        "t": "Stoicism"
+      },
+      {
+       "t": "Dying Every Day",
+       "a": "James Romm"
       }
      ]
     },
@@ -380,13 +384,13 @@
        "t": "The Spirit of Laws"
       },
       {
-       "a": "Alexis de Tocqueville",
+       "a": "John Locke",
        "free": true,
-       "t": "Democracy in America"
+       "t": "Two Treatises of Government"
       },
       {
-       "t": "Two Treatises of Government",
-       "a": "John Locke",
+       "t": "On Crimes and Punishments",
+       "a": "Cesare Beccaria",
        "free": true
       }
      ]
@@ -412,8 +416,8 @@
        "t": "Elastic"
       },
       {
-       "t": "Why We Click",
-       "a": "Kate Murphy"
+       "a": "Kate Murphy",
+       "t": "Why We Click"
       }
      ]
     },
@@ -430,8 +434,8 @@
        "t": "Iceberg Risk"
       },
       {
-       "t": "Red-Blooded Risk",
-       "a": "Aaron Brown"
+       "a": "Aaron Brown",
+       "t": "Red-Blooded Risk"
       }
      ]
     },
@@ -470,8 +474,12 @@
        "t": "Thinking in New Boxes"
       },
       {
-       "t": "The Knot",
-       "a": "Seth Godin"
+       "a": "Seth Godin",
+       "t": "The Knot"
+      },
+      {
+       "t": "Simple Rules",
+       "a": "Donald Sull & Kathleen M. Eisenhardt"
       }
      ]
     },
@@ -488,8 +496,8 @@
        "t": "Profits, Prophets, Coaches, and Kings"
       },
       {
-       "t": "The Price of Becoming",
-       "a": "Ryan Hawk"
+       "a": "Ryan Hawk",
+       "t": "The Price of Becoming"
       }
      ]
     }
@@ -514,8 +522,8 @@
        "t": "The Art of Pacing"
       },
       {
-       "t": "How to Be Good at Life",
-       "a": "Ben Meer"
+       "a": "Ben Meer",
+       "t": "How to Be Good at Life"
       }
      ]
     },
@@ -532,8 +540,8 @@
        "t": "Open to Work"
       },
       {
-       "t": "Life in Perspective",
-       "a": "Tiago Forte"
+       "a": "Tiago Forte",
+       "t": "Life in Perspective"
       }
      ]
     }

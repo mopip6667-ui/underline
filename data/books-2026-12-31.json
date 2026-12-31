@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Platform Revolution",
+  "author": "Geoffrey G. Parker, Marshall W. Van Alstyne & Sangeet Paul Choudary",
+  "color": "#123a4a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 961,
+  "source": "hourly",
+  "createdAt": 1798696413112,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Pipelines push value down a line; platforms let users create it.",
+    "meaning": "Traditional firms create a product and push it step by step to customers. Platforms instead build infrastructure where outside producers and consumers meet and exchange value, so the firm orchestrates rather than manufactures.",
+    "apply": "Map one business you cover as a pipeline or a platform. Note who creates the value and who captures it."
+   },
+   {
+    "type": "idea",
+    "text": "Network effects are the engine of platform value.",
+    "meaning": "Each new user makes the platform more useful to others. The authors split these into same-side effects (users attract users) and cross-side effects (buyers attract sellers and back), and warn that both can turn negative too.",
+    "apply": "For one company you follow, name its strongest cross-side network effect and what could make it reverse."
+   },
+   {
+    "type": "idea",
+    "text": "Design the core interaction before anything else.",
+    "meaning": "Every platform rests on one repeated exchange between a producer and a consumer. It has three parts: the participants, the value unit being swapped, and the filter that decides who sees which unit.",
+    "apply": "Write your product's core interaction in one line: who gives what to whom, and how it gets matched."
+   },
+   {
+    "type": "idea",
+    "text": "A platform must pull, facilitate and match.",
+    "meaning": "Platforms do three jobs: pull users in, make it easy for them to interact, and match the right producers with the right consumers. Weakness in any one stalls the whole system.",
+    "apply": "Score a platform you use 1–5 on pull, facilitate and match. The lowest score is where to look for problems."
+   },
+   {
+    "type": "idea",
+    "text": "Solve the chicken-or-egg problem on purpose.",
+    "meaning": "Neither side joins until the other is there. The book lists launch tactics: follow the rabbit, piggyback on an existing network, seed one side yourself, court marquee users, or win a micromarket first.",
+    "apply": "If you're launching anything two-sided, pick one launch tactic and name the first 20 users it would bring."
+   },
+   {
+    "type": "idea",
+    "text": "Win a small market completely before going broad.",
+    "meaning": "Liquidity, enough matches that most users succeed, matters more early than size. Starting in a narrow niche, like Facebook at Harvard, gets you dense, active networks that can then spread.",
+    "apply": "Shrink your target market to the smallest group you could fully serve this quarter and focus there."
+   },
+   {
+    "type": "idea",
+    "text": "Monetise without killing the network effects.",
+    "meaning": "Charging the wrong side, or charging too early, can drive away the users who create value. Options include transaction fees, access fees, enhanced access and curation fees for extra quality.",
+    "apply": "List who pays on a platform you study. Ask if the charge slows growth on the side that matters most."
+   },
+   {
+    "type": "idea",
+    "text": "Openness is a dial, not a switch.",
+    "meaning": "Platforms must decide who can join, build on top, and share in the value. Too closed limits innovation; too open invites low quality and abuse. Successful platforms adjust access over time.",
+    "apply": "Pick one rule on your team's tools or product that limits who can contribute, and ask if it still fits."
+   },
+   {
+    "type": "idea",
+    "text": "Good governance keeps an ecosystem healthy.",
+    "meaning": "Because platforms don't control their producers, they must shape behaviour through rules, curation and incentives. The authors stress fairness and transparency so users trust the system and stay.",
+    "apply": "Write the three rules your users would most want enforced. Check whether you actually enforce them."
+   },
+   {
+    "type": "idea",
+    "text": "Measure interactions, not just revenue or sales.",
+    "meaning": "Pipeline metrics like cash flow and inventory turns miss what drives a platform. Better gauges are liquidity, matching quality, how often users interact and how much they trust each other.",
+    "apply": "For a platform in your coverage, track one engagement metric alongside revenue in your next model update."
+   },
+   {
+    "type": "idea",
+    "text": "Competition moves from owning resources to orchestrating them.",
+    "meaning": "Pipelines win by controlling scarce assets. Platforms win by connecting outside assets, so strategy shifts from internal optimisation to external interaction, and from customer value to whole-ecosystem value.",
+    "apply": "Ask of a company you analyse: which key assets does it not own but still relies on and profits from?"
+   },
+   {
+    "type": "idea",
+    "text": "Platforms are reshaping industry after industry.",
+    "meaning": "The book argues the model is spreading from tech into education, healthcare, energy and finance. Industries with fragmented supply, high information costs or idle assets are most open to platform disruption.",
+    "apply": "Name one industry you know with idle assets or messy information. Sketch who could build a platform there."
+   }
+  ],
+  "id": "platform-revolution-2026123100"
+ }
+]
