@@ -1710,5 +1710,90 @@
     "apply": "List one consensus view in your field, then write the strongest evidence that it's wrong."
    }
   ]
+ },
+ {
+  "title": "The Optimist",
+  "author": "Keach Hagey",
+  "color": "#3a0f2e",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 957,
+  "source": "hourly",
+  "createdAt": 1798682003974,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A Midwestern kid who treated the future as a project",
+    "meaning": "Hagey traces Altman's drive to his St. Louis childhood, where he got his first Mac at eight and grew up convinced technology could solve almost anything. That optimism, more than any technical skill, becomes the engine of his career.",
+    "apply": "Write one sentence on the future you are betting your career on. Check whether this week's calendar actually serves it."
+   },
+   {
+    "type": "idea",
+    "text": "Loopt failed as a product but built the founder",
+    "meaning": "Altman left Stanford to start Loopt, a location-sharing app in Y Combinator's first batch. It never found mass adoption and sold in 2012 for roughly what investors had put in, but it gave him a network, credibility and a feel for dealmaking.",
+    "apply": "When you review a failed investment or project, list the assets it left behind: relationships, skills, data. Write them down before you write it off."
+   },
+   {
+    "type": "idea",
+    "text": "Paul Graham saw a power broker, not just a founder",
+    "meaning": "Y Combinator's co-founder Paul Graham chose the young Altman to run YC in 2014. Hagey shows how Altman used the role to widen YC's reach and to sit at the centre of Silicon Valley's flow of founders, capital and ideas.",
+    "apply": "Map who sits at the centre of deal flow in your sector. Pick one of them and find a way to be useful to them this month."
+   },
+   {
+    "type": "idea",
+    "text": "Fundraising and storytelling are Altman's real superpowers",
+    "meaning": "A theme of the book is that Altman's genius lies less in engineering than in persuasion: framing a huge vision, recruiting talent and raising money for it. Hagey treats this as both his greatest gift and a source of trouble.",
+    "apply": "Pitch your best idea in three sentences: the future, why now, why you. Test it on a colleague and note where they lose interest."
+   },
+   {
+    "type": "idea",
+    "text": "OpenAI began as a nonprofit hedge against Google",
+    "meaning": "In 2015 Altman, Elon Musk, Greg Brockman, Ilya Sutskever and others launched OpenAI as a nonprofit lab, fearing that powerful AI would be controlled by a single company. The mission was to make advanced AI benefit everyone.",
+    "apply": "For any company you cover, write down its founding mission. Then check whether its current incentives still match it."
+   },
+   {
+    "type": "idea",
+    "text": "Musk's exit showed the founding coalition was fragile",
+    "meaning": "Musk left OpenAI's board in 2018 after a struggle over control and direction. His departure removed a major funder and pushed Altman to find a new way to pay for the enormous computing power the research demanded.",
+    "apply": "List the single largest backer or customer your business depends on. Sketch what you would do if they walked away tomorrow."
+   },
+   {
+    "type": "idea",
+    "text": "The capped-profit structure tried to buy compute without selling out",
+    "meaning": "In 2019 OpenAI created a 'capped-profit' arm so it could raise outside capital while a nonprofit board kept control. Microsoft soon invested $1 billion. Hagey shows how this hybrid solved the money problem but planted governance tensions.",
+    "apply": "When you analyse an unusual corporate structure, draw who controls what and who gets paid. Note where those two diverge."
+   },
+   {
+    "type": "idea",
+    "text": "Compute is the bottleneck, so capital becomes strategy",
+    "meaning": "Training frontier models needs vast amounts of chips and electricity. Hagey shows that this turned AI into a capital-raising race, which played to Altman's strengths and tied OpenAI ever closer to Microsoft.",
+    "apply": "For one AI-exposed holding, estimate how much of its spending goes to compute and power. Ask who captures that spend."
+   },
+   {
+    "type": "idea",
+    "text": "ChatGPT turned a research lab into a consumer giant overnight",
+    "meaning": "OpenAI released ChatGPT in November 2022 almost as a low-key research preview. It reached an estimated 100 million users within about two months, transforming OpenAI's commercial prospects and setting off an industry-wide race.",
+    "apply": "Look for one internal tool or report you could release to a wider audience as a quick test. Real usage beats internal debate."
+   },
+   {
+    "type": "quote",
+    "text": "“Not consistently candid in his communications”",
+    "meaning": "These were the words OpenAI's board used in November 2023 when it fired Altman as CEO. Hagey reconstructs the board's concerns about his openness with them, a charge that echoes earlier criticisms from colleagues.",
+    "apply": "Before your next update to a boss or client, ask: would they feel blindsided later? Add the uncomfortable detail now."
+   },
+   {
+    "type": "idea",
+    "text": "Employees, not the board, decided who ran OpenAI",
+    "meaning": "Within days of the firing, most of OpenAI's staff signed a letter threatening to leave, and Microsoft offered to hire them. Altman returned as CEO and the board was reshaped. Formal authority lost to loyalty and leverage.",
+    "apply": "When you assess governance, ask who could actually walk out with the value. That group holds the real power, whatever the org chart says."
+   },
+   {
+    "type": "idea",
+    "text": "Optimism is a strategy, and it carries risks",
+    "meaning": "Hagey closes on Altman's faith that technology will bring abundance, from AI to his investments in nuclear energy. The book leaves readers to weigh that vision against the concentration of power it requires.",
+    "apply": "Take one bullish thesis you hold and write the strongest bear case beside it. Decide what evidence would change your mind."
+   }
+  ],
+  "id": "the-optimist-2026123020"
  }
 ]
