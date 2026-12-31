@@ -1358,5 +1358,90 @@
         "apply": "Choose your top three priorities for the quarter and set a weekly check on each, with one named owner."
       }
     ]
+  },
+  {
+    "id": "dying-every-day-2026123116",
+    "title": "Dying Every Day: Seneca at the Court of Nero",
+    "author": "James Romm",
+    "color": "#33261a",
+    "library": "mind",
+    "shelf": "stoicism",
+    "order": 977,
+    "source": "hourly",
+    "createdAt": 1798753991623,
+    "cards": [
+      {
+        "type": "idea",
+        "text": "The philosopher who taught tyranny's student",
+        "meaning": "Romm frames Seneca's life as a paradox: Rome's leading moral writer spent fifteen years at the side of Nero. The book asks whether his Stoic ideals were compromised, sincere, or both at once.",
+        "apply": "List one place where your daily work cuts against a principle you state. Write down what you'd change if you took the principle literally."
+      },
+      {
+        "type": "idea",
+        "text": "Exile on Corsica taught him to write about loss",
+        "meaning": "In 41 AD Claudius banished Seneca to Corsica on a charge of adultery with the emperor's niece. He spent eight years there and wrote consolations urging calm, while also appealing for a recall to Rome.",
+        "apply": "When a setback hits this week, write two lines: what you'd advise a colleague in your place, and what you actually want. Notice the gap."
+      },
+      {
+        "type": "idea",
+        "text": "Agrippina recalled him to shape a future emperor",
+        "meaning": "In 49 AD Agrippina, now married to Claudius, brought Seneca back to tutor her son Nero. The appointment gave him access, prestige and danger, tying his fate to a palace run on intrigue.",
+        "apply": "Before taking a role that raises your profile, ask who placed you there and what they expect in return. Write the answer down."
+      },
+      {
+        "type": "idea",
+        "text": "A mocking satire for a dead emperor",
+        "meaning": "After Claudius died in 54 AD, a satire widely attributed to Seneca, the Apocolocyntosis, ridiculed his deification. Romm reads it as a flash of the courtier's sharp, politic wit serving the new regime.",
+        "apply": "Before mocking a former boss or rival in public, ask who the joke really serves. Save sharp lines for private notes."
+      },
+      {
+        "type": "idea",
+        "text": "The good early years had two minders",
+        "meaning": "With the prefect Burrus, Seneca steered Nero's first years, remembered later as a relatively good period. His treatise On Clemency urged the young ruler to restrain power through mercy.",
+        "apply": "If you advise a senior leader, put one guiding principle in writing for them, as Seneca did, so it can be cited later."
+      },
+      {
+        "type": "idea",
+        "text": "Silence after Britannicus's death",
+        "meaning": "In 55 AD Nero's stepbrother Britannicus died suddenly at dinner, almost certainly poisoned. Seneca stayed at court, and Romm uses the episode to show how each compromise made the next one easier.",
+        "apply": "Name one small thing at work you've stopped objecting to. Decide this week whether to raise it or knowingly accept it."
+      },
+      {
+        "type": "idea",
+        "text": "He helped explain away a mother's murder",
+        "meaning": "After Nero had Agrippina killed in 59 AD, a letter to the Senate blamed her for plotting against him. Tacitus reports that Seneca was believed to have written it, a low point Romm does not soften.",
+        "apply": "Before you draft a message that spins bad news, ask whether you'd sign it under your own name. If not, push back."
+      },
+      {
+        "type": "idea",
+        "text": "Preaching simplicity while holding a fortune",
+        "meaning": "Seneca became one of Rome's richest men, and critics like Suillius attacked him for lending at interest while praising poverty. Romm treats the charge of hypocrisy as fair but incomplete.",
+        "apply": "Check one of your spending or investing habits against what you tell others about money. Fix one mismatch or stop preaching it."
+      },
+      {
+        "type": "idea",
+        "text": "Trying to hand back the wealth and leave",
+        "meaning": "After Burrus died in 62 AD, Seneca's position weakened. Tacitus says he asked Nero to take back his wealth and let him retire; refused, he largely withdrew from public life anyway.",
+        "apply": "Plan your exit from a role before you need it. Write down what you'd give up to leave cleanly."
+      },
+      {
+        "type": "idea",
+        "text": "The letters are a man preparing to die",
+        "meaning": "In retirement Seneca wrote the Moral Letters to Lucilius. The book's title echoes them: we die a little every day, since time already lived is gone. He urges treating each day as complete.",
+        "apply": "Tonight, write down what you'd want today to have held if it were your last workday. Do one item tomorrow morning."
+      },
+      {
+        "type": "idea",
+        "text": "Ordered to die after the Pisonian plot",
+        "meaning": "In 65 AD a conspiracy to replace Nero with Gaius Calpurnius Piso was exposed. Seneca was implicated, perhaps unfairly, and ordered to take his own life. His nephew Lucan also died after the plot.",
+        "apply": "Review where your reputation depends on one powerful person. Start one relationship or skill this week that stands on its own."
+      },
+      {
+        "type": "idea",
+        "text": "A slow, staged Stoic death",
+        "meaning": "Tacitus describes Seneca opening his veins, then taking poison, then a hot bath, while dictating to scribes. His wife Paulina tried to die with him until Nero ordered her saved. Romm notes how the scene echoes Socrates.",
+        "apply": "Ask what you want people to say you stood for when you leave your current job. Act on one piece of that this week."
+      }
+    ]
   }
 ]
