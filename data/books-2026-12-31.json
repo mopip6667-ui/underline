@@ -253,5 +253,90 @@
     "apply": "For an investment angle, favor health businesses where tech frees staff to serve patients, not just to cut costs."
    }
   ]
+ },
+ {
+  "id": "the-great-mental-models-volume-1-2026123103",
+  "title": "The Great Mental Models, Volume 1",
+  "author": "Shane Parrish & Rhiannon Beaubien",
+  "color": "#2c1a3f",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 964,
+  "source": "hourly",
+  "createdAt": 1798707198177,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A latticework of models beats one clever tool.",
+    "meaning": "Parrish argues that most bad decisions come from seeing the world through too few lenses. Borrowing durable ideas from many fields, as Charlie Munger urged, lets you see more of a problem before you act.",
+    "apply": "Before your next big call, write down which two or three models you used to frame it. If it's only one, add another and look again."
+   },
+   {
+    "type": "idea",
+    "text": "The map is not the territory.",
+    "meaning": "Every model, spreadsheet or report is a simplification of reality, useful precisely because it leaves things out. The danger is forgetting what was left out and trusting the map when the ground has changed.",
+    "apply": "Pick one model you rely on, like a DCF or a KPI dashboard, and list three real-world facts it can't capture."
+   },
+   {
+    "type": "idea",
+    "text": "Know the edges of your circle of competence.",
+    "meaning": "Inside your circle you know what you don't know; outside it you can't even see the gaps. The book stresses that the circle's value comes from being honest about where it ends, not from how big it is.",
+    "apply": "Name one decision this week that sits outside your expertise and ask someone who lives inside that circle before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Strip problems down to first principles.",
+    "meaning": "Instead of reasoning by analogy or convention, break a problem into the facts you're sure of and rebuild from there. It's how you separate real constraints from assumptions everyone simply inherited.",
+    "apply": "Take one 'that's how it's done' process at work and list which steps are physical or legal constraints versus habit."
+   },
+   {
+    "type": "idea",
+    "text": "Run the experiment in your head first.",
+    "meaning": "Thought experiments let you test ideas that are too costly, slow or impossible to try for real, as Einstein and Galileo did. Imagining 'what if' carefully exposes hidden assumptions and likely outcomes.",
+    "apply": "Before launching a project, spend ten minutes imagining it a year from now and walk through what happened step by step."
+   },
+   {
+    "type": "idea",
+    "text": "Ask 'and then what?' to find second-order effects.",
+    "meaning": "Most people stop at the immediate result of a decision. Second-order thinking traces the consequences of the consequences, where many costly surprises and the best opportunities hide.",
+    "apply": "For one decision on your plate, write the first effect, then the effect of that effect. Change course if the second line worries you."
+   },
+   {
+    "type": "idea",
+    "text": "Think in probabilities, not certainties.",
+    "meaning": "The future is a range of outcomes, not a single forecast. Parrish covers Bayesian updating, fat-tailed distributions and asymmetries, urging you to weigh how likely and how large each outcome is.",
+    "apply": "Put rough odds on your next forecast and note what new evidence would move them up or down."
+   },
+   {
+    "type": "idea",
+    "text": "Update beliefs with new evidence, Bayes-style.",
+    "meaning": "Bayesian thinking means starting from what you already know, the base rate, then adjusting as information arrives rather than overreacting to the latest headline. Prior knowledge and fresh data both count.",
+    "apply": "When a surprising data point lands this week, ask first how often things like it happen before you change your view."
+   },
+   {
+    "type": "idea",
+    "text": "Invert: work out how to fail, then avoid it.",
+    "meaning": "Borrowing from the mathematician Jacobi and from Munger, inversion means approaching a goal backwards. Listing what would guarantee failure often reveals obstacles that forward planning misses.",
+    "apply": "Write three ways your current project could definitely fail, then check whether you're already doing any of them."
+   },
+   {
+    "type": "idea",
+    "text": "Prefer the simpler explanation first.",
+    "meaning": "Occam's razor says that when several explanations fit the facts, the one needing fewest assumptions is usually the better bet. It's a heuristic, not a law, but it saves time chasing elaborate stories.",
+    "apply": "When diagnosing a problem this week, test the simplest explanation before the complex one."
+   },
+   {
+    "type": "idea",
+    "text": "Don't assume malice where stupidity will do.",
+    "meaning": "Hanlon's razor warns against reading bad intent into ordinary mistakes. Most slights and errors come from carelessness or ignorance, and assuming otherwise poisons relationships and clouds judgment.",
+    "apply": "Next time a colleague drops the ball, assume a simple cause and ask about it before reacting."
+   },
+   {
+    "type": "idea",
+    "text": "Models only help if you use them on real decisions.",
+    "meaning": "The book closes by stressing practice: models become useful when you apply them repeatedly, reflect on outcomes and refine your understanding. Knowing the names isn't the same as thinking with them.",
+    "apply": "Keep a short decision journal: record one decision, the models used and expected outcome, and review it in a month."
+   }
+  ]
  }
 ]
