@@ -423,5 +423,90 @@
     "apply": "Schedule a short, informal check-in with your most important client or investor. Ask what they'd change before they have to ask."
    }
   ]
+ },
+ {
+  "id": "peak-performance-2026123105",
+  "title": "Peak Performance",
+  "author": "Brad Stulberg & Steve Magness",
+  "color": "#3a1a2e",
+  "library": "work",
+  "shelf": "focus",
+  "order": 966,
+  "source": "hourly",
+  "createdAt": 1798714399076,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stress plus rest equals growth.",
+    "meaning": "The book's central equation, drawn from athletes and scientists alike: you improve by pushing hard, then recovering fully. Stress without rest leads to burnout; rest without stress leads to stagnation.",
+    "apply": "Look at this week's calendar and mark one hard push and one genuine recovery block. Protect both."
+   },
+   {
+    "type": "idea",
+    "text": "Aim for challenges that are just manageable.",
+    "meaning": "Growth happens at the edge of your ability, where a task is hard enough to stretch you but not so hard you shut down. Too easy breeds boredom; far too hard breeds anxiety.",
+    "apply": "Pick one task this week slightly beyond your comfort zone, like owning a model section you usually hand off."
+   },
+   {
+    "type": "idea",
+    "text": "Single-task: real focus beats busy multitasking.",
+    "meaning": "The authors argue that switching between tasks erodes the quality of each. Deep, uninterrupted blocks are where hard problems get solved and skills actually build.",
+    "apply": "Block 60 minutes for your hardest analysis, close email and chat, and work on that one thing only."
+   },
+   {
+    "type": "idea",
+    "text": "Keep your phone out of sight, not just silent.",
+    "meaning": "They cite research suggesting a smartphone merely within view can drain attention, because part of the mind keeps monitoring it. Distance removes the pull entirely.",
+    "apply": "During your next deep-work block, put your phone in another room or a drawer, not face-down on the desk."
+   },
+   {
+    "type": "idea",
+    "text": "Practise deliberately, not on autopilot.",
+    "meaning": "Repetition only helps when you work on specific weaknesses with full attention and quick feedback. Going through the motions feels productive but builds little.",
+    "apply": "After your next deliverable, ask a senior colleague for one specific weakness and drill it on the next one."
+   },
+   {
+    "type": "idea",
+    "text": "Rest is part of the work, not a reward for it.",
+    "meaning": "Recovery is when adaptation happens: muscles rebuild and the brain consolidates learning. Treating rest as laziness undermines the very gains effort is meant to produce.",
+    "apply": "Schedule two short breaks between focus blocks tomorrow and treat them as non-negotiable meetings."
+   },
+   {
+    "type": "idea",
+    "text": "Step away to let insights arrive.",
+    "meaning": "Many breakthroughs come when the mind wanders, on walks, in the shower or away from the desk. Letting go of a problem gives the subconscious room to connect ideas.",
+    "apply": "When stuck on a thesis or a deal problem, take a 15-minute walk without your phone and jot down what surfaces."
+   },
+   {
+    "type": "idea",
+    "text": "Sleep is the ultimate performance enhancer.",
+    "meaning": "The authors stress that consistent, sufficient sleep improves learning, mood, decisions and physical output. Cutting sleep to work more usually costs more than it gains.",
+    "apply": "Set a fixed wind-down time this week and keep screens away for the last 30 minutes before bed."
+   },
+   {
+    "type": "idea",
+    "text": "Build recovery into your weeks and seasons.",
+    "meaning": "Elite athletes cycle hard periods with easier ones so gains can stick. The same applies to knowledge work: sustained intensity without breaks quietly erodes performance.",
+    "apply": "After a heavy deal or earnings season, plan a lighter few days ahead of time instead of rolling straight into the next sprint."
+   },
+   {
+    "type": "idea",
+    "text": "Prime yourself with a pre-performance routine.",
+    "meaning": "Consistent rituals before important work cue the body and mind that it's time to perform. Over time, the routine itself triggers focus and calm.",
+    "apply": "Create a 5-minute ritual before key meetings or pitches, such as reviewing three points and a short walk, and repeat it."
+   },
+   {
+    "type": "idea",
+    "text": "Reframe stress as a challenge, not a threat.",
+    "meaning": "Drawing on research into stress mindsets, they argue that seeing stress as energy for meeting a demand can improve performance. The same racing heart can help or hurt, depending on the story.",
+    "apply": "Before your next high-stakes call, tell yourself out loud that the nerves mean you care and are ready."
+   },
+   {
+    "type": "idea",
+    "text": "A purpose beyond yourself unlocks more effort.",
+    "meaning": "When work serves something bigger than ego, such as a team, family or mission, people push through fatigue and fear more effectively. Self-transcending purpose is a performance tool.",
+    "apply": "Write one sentence on who benefits from your work and read it before your toughest task this week."
+   }
+  ]
  }
 ]
