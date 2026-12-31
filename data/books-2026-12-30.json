@@ -1625,5 +1625,90 @@
     "apply": "Judge your process over a quarter of decisions, not a single week. Track decisions and outcomes in a simple log."
    }
   ]
+ },
+ {
+  "id": "sam-walton-made-in-america-2026123019",
+  "title": "Sam Walton: Made in America",
+  "author": "Sam Walton with John Huey",
+  "color": "#1f3a5c",
+  "library": "finance",
+  "shelf": "consumer",
+  "order": 956,
+  "source": "hourly",
+  "createdAt": 1798678395149,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Lose a lease, keep the lessons: start again smarter.",
+    "meaning": "Walton's first Ben Franklin store in Newport, Arkansas, thrived, but a lease without a renewal option let the landlord take it back. He moved to Bentonville and rebuilt. He calls it the low point of his career and the moment he learned to read every contract.",
+    "apply": "Pull one key contract or lease you rely on this week and check renewal, termination and change-of-control clauses."
+   },
+   {
+    "type": "idea",
+    "text": "Cut the price and volume can more than pay for it.",
+    "meaning": "In Newport he found that an item bought for 80 cents sold far more at $1 than at $1.20. He earned less per item but much more in total. That simple lesson in price, volume and turnover became the core of Walmart.",
+    "apply": "For one product or service you price, sketch the profit at today's price and at 15% lower, with realistic volume for each."
+   },
+   {
+    "type": "idea",
+    "text": "Steal shamelessly from competitors' stores.",
+    "meaning": "Walton constantly walked rival stores, notepad in hand, asking managers and clerks how they did things. He says most of what he built was copied from others and improved. Curiosity about competitors beat pride in his own ideas.",
+    "apply": "Spend an hour studying a competitor's product or filings and write down one practice worth copying."
+   },
+   {
+    "type": "idea",
+    "text": "Go where the giants won't: small towns first.",
+    "meaning": "Big discounters like Kmart focused on larger cities and passed over small towns. Walton saw them as underserved markets where one good discount store would dominate. Being first in a small market can be safer than being third in a big one.",
+    "apply": "Look for a niche in your market that big players skip because it seems too small, and size it."
+   },
+   {
+    "type": "idea",
+    "text": "Saturate a region, then build the warehouse to feed it.",
+    "meaning": "Walmart grew outward in rings, with stores placed within a day's drive of a distribution center. Density cut freight and advertising costs and let the chain restock fast. Logistics, not just low prices, was the hidden edge.",
+    "apply": "When you analyse a retailer or operator, map its sites against its warehouses and ask how dense the network is."
+   },
+   {
+    "type": "idea",
+    "text": "Treat expenses as the enemy of the customer.",
+    "meaning": "Walton ran famously lean: cheap offices, shared hotel rooms on buying trips, tight overhead as a share of sales. Every dollar wasted, he argued, was a dollar the customer had to pay. Low cost is what makes low prices durable.",
+    "apply": "Find one recurring cost in your team's budget that no customer would pay for and propose cutting it."
+   },
+   {
+    "type": "idea",
+    "text": "Call employees partners, then actually share the profits.",
+    "meaning": "Walmart called its staff associates and offered profit sharing and stock purchase plans. Walton admits he was slow and stingy with pay early on and regretted it. Owners who share the upside get people who act like owners.",
+    "apply": "Ask one person on your team what would make them feel like an owner of their work, and act on one answer."
+   },
+   {
+    "type": "idea",
+    "text": "Exceed expectations and customers come back.",
+    "meaning": "Walton insisted the customer is the real boss who can fire everyone by shopping elsewhere. Greeters, the 'ten-foot rule' of speaking to nearby shoppers, and easy returns all came from that idea. Service and price went together.",
+    "apply": "Pick one point where your clients or colleagues wait or get confused and fix it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Bet on technology early if it serves the store.",
+    "meaning": "Walmart spent heavily on computers, barcode scanning and a private satellite network in the 1980s, long before most retailers. Walton was no techie, but he backed tools that gave faster data on what was selling. Information became inventory savings.",
+    "apply": "Name one manual report you rebuild every week and find a way to automate it."
+   },
+   {
+    "type": "idea",
+    "text": "Communicate everything; the numbers belong to everyone.",
+    "meaning": "Walton shared store results widely with associates, held Saturday morning meetings and visited stores constantly. He believed the more people know, the more they understand and care. Secrecy breeds distrust; openness breeds ideas.",
+    "apply": "Share one key metric with your team this week and ask what they would do to move it."
+   },
+   {
+    "type": "idea",
+    "text": "Listen to the people closest to the customer.",
+    "meaning": "Many of Walmart's best ideas came from clerks and store managers, not headquarters. Walton flew his own plane between stores to hear them firsthand. Front-line people see problems first, if anyone asks them.",
+    "apply": "Ask someone who deals directly with customers or tenants for the one thing they'd change, and write it down."
+   },
+   {
+    "type": "idea",
+    "text": "Swim upstream: ignore conventional wisdom when it's wrong.",
+    "meaning": "The last of Walton's ten rules for building a business is to go the other way when everyone else is doing the same thing. Discount stores in small towns looked foolish to experts. Contrarian bets need evidence, but they're where the big wins hide.",
+    "apply": "List one consensus view in your field, then write the strongest evidence that it's wrong."
+   }
+  ]
  }
 ]
