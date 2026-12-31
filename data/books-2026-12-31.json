@@ -1528,5 +1528,90 @@
     "apply": "Set a fixed weekly rhythm for your team, such as a short Monday kickoff, and keep it consistent."
    }
   ]
+ },
+ {
+  "id": "grand-pursuit-2026123118",
+  "title": "Grand Pursuit",
+  "author": "Sylvia Nasar",
+  "color": "#2a3a12",
+  "library": "finance",
+  "shelf": "macro",
+  "order": 979,
+  "source": "hourly",
+  "createdAt": 1798761199784,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Economics began as a bet that poverty wasn't destiny.",
+    "meaning": "Nasar argues modern economics was born when thinkers stopped accepting Malthus's verdict that most people must live near starvation. The new question was whether humanity could take charge of its own material circumstances.",
+    "apply": "Pick one problem at work everyone treats as fixed. Write down what would have to change for it to be solvable."
+   },
+   {
+    "type": "idea",
+    "text": "Victorian London showed the misery the new science had to explain.",
+    "meaning": "The book opens in the 1840s with Dickens, Henry Mayhew and Friedrich Engels describing London's poor. Their reporting made poverty visible, but none of them had a theory of how wages could rise for everyone.",
+    "apply": "Before forming a view on a market or a city, spend an hour on ground-level detail: site visits, customer calls or raw data."
+   },
+   {
+    "type": "idea",
+    "text": "Marshall: wages rise when productivity rises.",
+    "meaning": "Alfred Marshall's key insight was that competition pushes firms to keep improving, and higher output per worker is what lets pay rise over time. Living standards became something that could grow, not a fixed pie.",
+    "apply": "For a company you follow, track revenue per employee over five years. It tells you more than headcount growth."
+   },
+   {
+    "type": "idea",
+    "text": "Beatrice Webb imagined a state that guarantees a minimum.",
+    "meaning": "Webb and her circle argued that government could set a floor under health, income and education. Her 1909 Minority Report on the Poor Laws sketched ideas later built into Britain's welfare state.",
+    "apply": "When you analyse a sector, list which costs are carried by government programmes. Policy floors shape demand more than people think."
+   },
+   {
+    "type": "idea",
+    "text": "Irving Fisher showed how money and debt move the economy.",
+    "meaning": "Fisher, America's leading economist, built theories of interest and the price level. After losing his fortune in the 1929 crash, he explained how falling prices make debts heavier and deepen a slump.",
+    "apply": "Check the debt maturities of your largest holding. Ask what happens to the business if its prices fall 10% while the debt stays fixed."
+   },
+   {
+    "type": "idea",
+    "text": "Even geniuses get markets wrong in public.",
+    "meaning": "Just before the 1929 crash Fisher declared stock prices had reached a permanently high plateau. Nasar uses his ruin as a warning that sophisticated models don't protect anyone from overconfidence.",
+    "apply": "Write down your most confident market call this year and the evidence that would prove it wrong. Revisit it monthly."
+   },
+   {
+    "type": "idea",
+    "text": "Schumpeter: innovators drive growth by destroying the old.",
+    "meaning": "Joseph Schumpeter put the entrepreneur at the centre of economics. New products and methods displace old ones, so growth is uneven and disruptive by nature, not a smooth march.",
+    "apply": "Name the one new entrant that could make your industry's best company obsolete. Estimate how long it would take."
+   },
+   {
+    "type": "idea",
+    "text": "Keynes warned the peace of 1919 would wreck Europe.",
+    "meaning": "In The Economic Consequences of the Peace, Keynes argued that crushing reparations on Germany would impoverish Europe and breed instability. The book made him famous and his warning proved largely right.",
+    "apply": "When a deal or policy squeezes one side hard, ask how that side will react in two years, not just how the numbers look today."
+   },
+   {
+    "type": "idea",
+    "text": "In a slump, spending must come from somewhere.",
+    "meaning": "Keynes's General Theory argued that economies can get stuck with high unemployment because demand is too weak. Government spending or lower interest rates can fill the gap when private spending won't.",
+    "apply": "In your next macro view, separate supply problems from demand problems. They call for different responses and hit sectors differently."
+   },
+   {
+    "type": "idea",
+    "text": "Hayek: no planner knows what prices know.",
+    "meaning": "Friedrich Hayek argued that knowledge is scattered among millions of people, and prices pass it along. Central planning fails because no authority can gather that information, and it erodes freedom.",
+    "apply": "Before overriding a market price in a model, write down what the market might know that you don't."
+   },
+   {
+    "type": "idea",
+    "text": "The Great Depression was also a monetary failure.",
+    "meaning": "After the war, Milton Friedman and Anna Schwartz argued the Federal Reserve turned a downturn into a depression by letting the money supply collapse. That reshaped how central banks fight crises.",
+    "apply": "Add the central bank balance sheet and credit growth to your weekly dashboard. Liquidity often moves asset prices first."
+   },
+   {
+    "type": "idea",
+    "text": "Sen: famines are failures of politics, not just food.",
+    "meaning": "Nasar closes with Amartya Sen, who showed famines can occur even when food is available, because people lose the means to buy it. He noted that working democracies with a free press have avoided major famines.",
+    "apply": "When a crisis hits a market, ask who lost purchasing power and why, not just what supply fell."
+   }
+  ]
  }
 ]
