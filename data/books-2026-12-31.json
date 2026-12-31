@@ -338,5 +338,90 @@
     "apply": "Keep a short decision journal: record one decision, the models used and expected outcome, and review it in a month."
    }
   ]
+ },
+ {
+  "id": "kelly-johnson-2026123104",
+  "title": "Kelly Johnson",
+  "author": "Life and work",
+  "color": "#1a2a4a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 965,
+  "source": "hourly",
+  "createdAt": 1798710802539,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Question the wind tunnel, even as a junior engineer",
+    "meaning": "Fresh out of Michigan in 1933, Johnson told Lockheed its new Electra airliner had stability problems. His fix, a twin-tail layout, became a Lockheed signature and earned him a seat at the table early.",
+    "apply": "This week, write up one assumption on your team's model you think is wrong, with the evidence. Bring it to the owner politely but directly."
+   },
+   {
+    "type": "idea",
+    "text": "Radical designs win when the mission demands them",
+    "meaning": "The P-38 Lightning's twin-boom layout looked odd, but it gave the range and speed the Army asked for. It became one of the key American fighters of World War II.",
+    "apply": "When a brief looks impossible with the usual template, sketch one unconventional option before settling on the standard one."
+   },
+   {
+    "type": "idea",
+    "text": "143 days: a jet fighter built from nothing",
+    "meaning": "In 1943 Johnson promised the XP-80 Shooting Star in 180 days and delivered in 143, working in a rented circus tent next to a smelly plastics plant. That team became the Skunk Works.",
+    "apply": "Pick one stalled project and set a hard, public deadline with a small team. Watch what scope gets cut once time is real."
+   },
+   {
+    "type": "idea",
+    "text": "Keep the team small, almost viciously",
+    "meaning": "Johnson's rules said the number of people on a project should be restricted 'in an almost vicious manner.' Fewer people meant faster decisions, less coordination and clearer ownership.",
+    "apply": "Before adding a person to your next deal or project, ask what you'd drop instead. Keep the core team to a number that fits at one table."
+   },
+   {
+    "type": "idea",
+    "text": "Give one manager real authority",
+    "meaning": "His first rule: the program manager must have practically complete control in every respect. Speed came from one person who could decide without layers of approval.",
+    "apply": "For your next project, name a single decision-maker in writing and list which calls they can make without asking anyone."
+   },
+   {
+    "type": "idea",
+    "text": "Minimum reports, but track the money monthly",
+    "meaning": "Kelly hated paperwork yet insisted on recording important work and reviewing costs monthly. He cut ceremony, not accountability, so problems surfaced early without drowning engineers in forms.",
+    "apply": "Replace one recurring status deck with a one-page monthly tracker of spend versus plan and the top three risks."
+   },
+   {
+    "type": "idea",
+    "text": "Put designers beside the shop floor",
+    "meaning": "Engineers at the Skunk Works sat steps from the machinists who built their parts. Mistakes were caught in minutes, not weeks, because the people drawing and the people making talked constantly.",
+    "apply": "Spend an hour this week with the people who execute your work, such as ops, sales or site staff, and note one fix to how you hand things off."
+   },
+   {
+    "type": "idea",
+    "text": "Be quick, be quiet, and be on time",
+    "meaning": "This became the Skunk Works motto. Speed mattered, secrecy protected the programs, and keeping promises built the trust that let the Air Force and CIA give Lockheed hard jobs.",
+    "apply": "Audit your last three commitments. For any that slipped, tell the stakeholder early and reset a date you can actually hit."
+   },
+   {
+    "type": "idea",
+    "text": "Keep it simple, the KISS principle",
+    "meaning": "'Keep it simple, stupid' is widely credited to Johnson. The idea was that a jet should be repairable by an average mechanic in the field with basic tools, not just by experts in a hangar.",
+    "apply": "Take your most complex model or process and simplify one step so a new colleague could run it without you."
+   },
+   {
+    "type": "idea",
+    "text": "The U-2: spying from above the interceptors",
+    "meaning": "Built in secret for the CIA and first flown in 1955, the U-2 flew so high it could photograph the Soviet Union from altitudes interceptors of the day could not reach. It came together in about eight months.",
+    "apply": "Define what 'good enough to fly' means for your next deliverable and ship that version first, then improve it."
+   },
+   {
+    "type": "idea",
+    "text": "Blackbird: Mach 3 meant inventing new materials",
+    "meaning": "The A-12 and SR-71 cruised above Mach 3, hot enough to need titanium, much of it reportedly sourced from the Soviet Union. Lockheed had to learn new ways to machine and work the metal.",
+    "apply": "When a goal is far beyond today's tools, list what new capability you must build first, then fund that step explicitly."
+   },
+   {
+    "type": "idea",
+    "text": "Trust between buyer and builder speeds everything",
+    "meaning": "Johnson's rules called for mutual trust and close daily contact between the customer and the contractor. With that trust, specs could change fast and misunderstandings got fixed before they grew costly.",
+    "apply": "Schedule a short, informal check-in with your most important client or investor. Ask what they'd change before they have to ask."
+   }
+  ]
  }
 ]
