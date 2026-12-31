@@ -1273,5 +1273,90 @@
       }
     ],
     "id": "the-house-of-rothschild-2026123114"
+  },
+  {
+    "id": "who-says-elephants-cant-dance-2026123115",
+    "title": "Who Says Elephants Can't Dance?",
+    "author": "Louis V. Gerstner Jr.",
+    "color": "#0f2a4a",
+    "library": "business",
+    "shelf": "operators",
+    "order": 976,
+    "source": "hourly",
+    "createdAt": 1798750412049,
+    "cards": [
+      {
+        "type": "idea",
+        "text": "He arrived to find IBM being carved up, and stopped it",
+        "meaning": "When Gerstner became CEO in April 1993, IBM was organising its divisions into independent 'Baby Blues' ready to spin off. He reversed course, betting that customers wanted one firm able to integrate everything.",
+        "apply": "Before splitting or selling a business unit, ask three key customers what they'd lose if it stood alone."
+      },
+      {
+        "type": "quote",
+        "text": "\"The last thing IBM needs right now is a vision.\"",
+        "meaning": "Gerstner's line at a July 1993 press briefing shocked the press. He meant that a dying company needs cash, cost cuts and customer wins first; grand strategy can wait until the bleeding stops.",
+        "apply": "This week, swap one long-range planning hour for fixing the single most urgent cash or customer problem."
+      },
+      {
+        "type": "idea",
+        "text": "Listen to customers before you write the strategy",
+        "meaning": "Through 'Operation Bear Hug', each of IBM's top 50 executives had to visit at least five big customers within three months and report back. Gerstner wanted decisions grounded in what buyers actually said.",
+        "apply": "Call two clients or end users this week and ask what nearly made them leave. Write the answers down verbatim."
+      },
+      {
+        "type": "idea",
+        "text": "Cut the price of your cash cow to save it",
+        "meaning": "IBM's mainframes were priced so high that customers were fleeing to cheaper machines. Gerstner slashed System/390 prices and backed a costly switch to cheaper CMOS chips, giving up margin to keep the franchise alive.",
+        "apply": "Check where your premium pricing may be driving customers away, and model what a deliberate cut does to lifetime revenue."
+      },
+      {
+        "type": "idea",
+        "text": "Raise cash fast and sell what isn't core",
+        "meaning": "He cut tens of thousands of jobs, sold buildings, parts of the corporate art collection and the Federal Systems unit, and trimmed costs by billions. Survival came before reinvention.",
+        "apply": "List every asset or project that isn't core to your plan and estimate the cash or time it would free if dropped."
+      },
+      {
+        "type": "idea",
+        "text": "Size is an asset once you learn to move",
+        "meaning": "The title answers critics who said big firms can't be agile. Gerstner argued IBM's scale, research and customer reach were advantages, if the company could act fast and as one.",
+        "apply": "Name one advantage your firm's size gives you that a startup can't copy, and one habit that wastes it."
+      },
+      {
+        "type": "idea",
+        "text": "Sell solutions, not boxes",
+        "meaning": "Gerstner made services the growth engine. IBM Global Services would run and integrate customers' systems, even with rivals' hardware, turning IBM from a box seller into a partner paid to solve problems.",
+        "apply": "Rewrite one product pitch around the customer's problem and outcome instead of your product's features."
+      },
+      {
+        "type": "idea",
+        "text": "Bet on the network, not the PC desktop war",
+        "meaning": "Rather than fight Microsoft and Intel for the PC, Gerstner bet that networked computing would win. IBM pushed open standards, middleware and 'e-business', and bought Lotus in a 1995 hostile bid.",
+        "apply": "Ask where your industry's value is moving next, and stop spending on a fight where the winner is already decided."
+      },
+      {
+        "type": "idea",
+        "text": "Turf wars kill big companies from within",
+        "meaning": "He describes a culture of fiefdoms where units fought each other and staff could formally 'non-concur' to block decisions. Gerstner tied executive pay to IBM-wide results to make people work as one firm.",
+        "apply": "Spot one decision stuck in a cross-team standoff and get the owners in a room with a shared goal and deadline."
+      },
+      {
+        "type": "quote",
+        "text": "\"Culture isn't just one aspect of the game, it is the game.\"",
+        "meaning": "Gerstner admits he arrived thinking culture was a soft topic. He concluded that strategy and structure matter little unless people's daily behaviour changes, and that is the hardest work a leader does.",
+        "apply": "Pick one behaviour you want your team to show more often and model it publicly every day this week."
+      },
+      {
+        "type": "idea",
+        "text": "Write down the principles, then live them visibly",
+        "meaning": "He set out eight principles, starting with 'the marketplace drives everything', and repeated them constantly. Gerstner argued that leaders change culture through what they do and reward, not through memos alone.",
+        "apply": "Write three principles that should guide your team's decisions and use one to explain a real call this week."
+      },
+      {
+        "type": "idea",
+        "text": "Execution beats a brilliant plan",
+        "meaning": "Gerstner's verdict is that IBM's revival came less from a clever strategy than from relentless execution, clear priorities and accountability. By 2002 IBM was profitable again and a leader in services.",
+        "apply": "Choose your top three priorities for the quarter and set a weekly check on each, with one named owner."
+      }
+    ]
   }
 ]
