@@ -508,5 +508,90 @@
     "apply": "Write one sentence on who benefits from your work and read it before your toughest task this week."
    }
   ]
+ },
+ {
+  "id": "the-greatest-show-on-earth-2026123106",
+  "title": "The Greatest Show on Earth",
+  "author": "Richard Dawkins",
+  "color": "#1d3a2a",
+  "library": "science",
+  "shelf": "life",
+  "order": 967,
+  "source": "hourly",
+  "createdAt": 1798718007024,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Evolution is as proven as the existence of ancient Rome.",
+    "meaning": "Dawkins compares teaching evolution to a history teacher forced to argue that Rome existed. Nobody saw it happen, yet the evidence left behind is overwhelming and mutually consistent.",
+    "apply": "Pick a belief you hold on 'evidence left behind' and list three independent traces that support it. Weak spots will show where you lack corroboration."
+   },
+   {
+    "type": "idea",
+    "text": "In science, a 'theory' is not a hunch.",
+    "meaning": "He separates everyday 'theory' (a guess) from scientific theory, closer to a mathematical theorem: an explanation backed by so much evidence it is treated as fact. He coins 'theorum' to make the distinction.",
+    "apply": "Next time someone says 'it's just a theory', ask what evidence would change their mind. Label your own work claims as guess, model or established."
+   },
+   {
+    "type": "idea",
+    "text": "Dog breeds show selection's power within a few centuries.",
+    "meaning": "From wolf ancestors, humans bred Chihuahuas and Great Danes in historical time just by choosing who mates. If people can do that so fast, nature selecting over millions of years can do far more.",
+    "apply": "Notice what your team 'breeds' for by what it rewards. Write down one behaviour you praise and ask whether it is the one you actually want more of."
+   },
+   {
+    "type": "idea",
+    "text": "Wild cabbage became broccoli, kale and sprouts through selection.",
+    "meaning": "Broccoli, cauliflower, kale and Brussels sprouts all come from one wild cabbage, shaped by farmers favouring different parts. Small consistent nudges, repeated each generation, add up to huge change.",
+    "apply": "Choose one metric you care about and improve it 1% this week. Track it so the compounding is visible."
+   },
+   {
+    "type": "idea",
+    "text": "We have watched evolution happen in the lab.",
+    "meaning": "Richard Lenski's E. coli cultures, run since 1988 for tens of thousands of generations, evolved measurable changes, including one line that learned to digest citrate, a new ability.",
+    "apply": "Run a small, repeatable experiment on a process at work this week. Keep a log so you can see change you'd otherwise miss."
+   },
+   {
+    "type": "idea",
+    "text": "Guppies change colour within years when predators change.",
+    "meaning": "John Endler moved guppies between streams with and without predators. Where predators were few, males grew brighter within a few generations, because showy mates won more than they lost.",
+    "apply": "Ask what 'predators' shape your behaviour: a boss, a client, a metric. Spot one habit that exists only because of a pressure that's gone."
+   },
+   {
+    "type": "idea",
+    "text": "Rocks keep time: radioactive clocks date the earth.",
+    "meaning": "Radioactive elements decay at known, fixed rates, so their ratios in rock work like clocks. Several independent clocks agree the earth is about 4.5 billion years old, plenty of time for evolution.",
+    "apply": "When valuing anything, cross-check with two independent methods, like DCF and comparables. Agreement raises confidence; divergence is a signal to dig."
+   },
+   {
+    "type": "idea",
+    "text": "'Missing links' aren't missing; fossils fill the gaps.",
+    "meaning": "Dawkins shows transitional fossils such as Tiktaalik, a fish with limb-like fins, and the sequence of whale ancestors that walked on land. Each find made the 'gap' argument smaller.",
+    "apply": "Before claiming a gap in an argument or a dataset, search for the missing piece for ten minutes. Often it exists and you just haven't looked."
+   },
+   {
+    "type": "idea",
+    "text": "Embryos build themselves by local rules, with no blueprint.",
+    "meaning": "Bodies are not built from a master plan but by cells following simple local instructions, like birds flocking. Complex forms emerge from many small interactions.",
+    "apply": "Instead of a detailed master plan, give your team three clear local rules for a process. See what organised behaviour emerges."
+   },
+   {
+    "type": "idea",
+    "text": "Islands are natural experiments in evolution.",
+    "meaning": "Island species like Galápagos finches resemble the nearest mainland, yet have diverged to fill local niches. That pattern makes sense only if species descend from colonists and adapt.",
+    "apply": "Compare one market or branch with its 'mainland' peer. List what's different there and what local pressure explains it."
+   },
+   {
+    "type": "idea",
+    "text": "Bad design is evidence: the giraffe's detour nerve.",
+    "meaning": "The recurrent laryngeal nerve loops from the brain down around a chest artery and back up to the larynx, metres in a giraffe. Inherited from fish ancestors, it's a botch no designer would choose.",
+    "apply": "Find one process at work that exists only for historical reasons. Ask whether you'd design it that way today, and fix one detour."
+   },
+   {
+    "type": "idea",
+    "text": "Arms races drive endless escalation without progress.",
+    "meaning": "Predators and prey, parasites and hosts, keep evolving to outdo each other. Cheetahs and gazelles both get faster, yet neither is better off. The race itself is costly.",
+    "apply": "Spot an arms race you're in, such as longer reports or more meetings. Propose a truce with peers that saves everyone effort."
+   }
+  ]
  }
 ]
