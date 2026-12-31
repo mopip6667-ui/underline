@@ -1965,5 +1965,90 @@
     "apply": "After a setback, list the skills you still own that transfer. Pitch one of them in a new setting this week."
    }
   ]
+ },
+ {
+  "id": "the-power-of-gold-2026123023",
+  "title": "The Power of Gold",
+  "author": "Peter L. Bernstein",
+  "color": "#4a3a0a",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 960,
+  "source": "hourly",
+  "createdAt": 1798692799920,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Gold's power is psychological before it is economic.",
+    "meaning": "Bernstein frames gold as a story of human obsession: a soft, mostly useless metal that people have trusted, hoarded and fought over for millennia. Its value rests on shared belief, which is exactly why that belief is worth studying.",
+    "apply": "For one asset you own, write down what share of its price rests on cash flows and what rests on belief. Revisit it when sentiment turns."
+   },
+   {
+    "type": "idea",
+    "text": "Coinage turned a sacred metal into money.",
+    "meaning": "Gold began as an ornament for gods and kings. Lydia, in what is now Turkey, is credited with the first stamped coins around the 7th century BC, and a guaranteed weight let strangers trade without weighing and testing metal each time.",
+    "apply": "Look for a place in your work where a trusted standard could replace case-by-case checking, like a template or a pre-agreed spec."
+   },
+   {
+    "type": "idea",
+    "text": "Midas is the warning built into the whole story.",
+    "meaning": "Bernstein returns to the myth of the king whose touch turned everything, even his food, to gold. Wealth in a form you cannot eat, use or spend wisely becomes a curse, and gold's history keeps rediscovering that lesson.",
+    "apply": "Ask of one large cash pile or idle asset you manage: what is it actually for? Give it a job or a deadline."
+   },
+   {
+    "type": "idea",
+    "text": "Trusted coins became the dollars of their age.",
+    "meaning": "The Byzantine solidus, later Florence's florin and Venice's ducat, held their gold content for centuries. Merchants across continents accepted them because they were not debased, showing that reliability is what makes a currency spread.",
+    "apply": "Audit one promise your team makes to clients. Consistency over years builds more trust than any single impressive result."
+   },
+   {
+    "type": "idea",
+    "text": "More gold made Spain poorer, not richer.",
+    "meaning": "Silver and gold from the Americas flooded into Spain in the 1500s. Prices rose across Europe, and Spain spent the windfall on wars and imports instead of building industry. Bullion is not the same thing as productive wealth.",
+    "apply": "When a company reports a windfall, check whether it is reinvested in capacity or simply spent. Model the business without it."
+   },
+   {
+    "type": "idea",
+    "text": "Isaac Newton accidentally put Britain on gold.",
+    "meaning": "As Master of the Mint, Newton set the gold guinea's value in silver in 1717 slightly too high. Silver drained abroad and gold became Britain's working money, decades before the gold standard was made law in 1816–1821.",
+    "apply": "Small pricing errors compound. Recheck one fixed rate or assumption in a model you use that has not been revisited in years."
+   },
+   {
+    "type": "idea",
+    "text": "The gold standard worked because Britain anchored it.",
+    "meaning": "In the 19th century London's credit and the Bank of England's discipline made the system credible. Countries joined because sterling was as good as gold, and trade and capital flowed freely under one rule.",
+    "apply": "Identify the anchor institution in your market, the one whose behaviour everyone else follows, and track its moves closely."
+   },
+   {
+    "type": "idea",
+    "text": "Gold rushes reshaped economies far from the mines.",
+    "meaning": "California in 1848 and South Africa's Witwatersrand from 1886 added huge new supply. The new gold eased deflation, funded railroads and cities, and showed how a supply shock in one place spreads through world prices.",
+    "apply": "Map one supply shock in a sector you cover and trace who gains second-hand, such as suppliers, lenders and landlords nearby."
+   },
+   {
+    "type": "idea",
+    "text": "Gold's discipline was also a cross for debtors.",
+    "meaning": "Under a fixed gold standard, falling prices raised the real burden of debt on farmers. William Jennings Bryan's 1896 'Cross of Gold' speech captured that anger: the rule that protected creditors squeezed borrowers.",
+    "apply": "For any fixed rule you rely on, list who wins and who pays when conditions change. Rules always have a losing side."
+   },
+   {
+    "type": "idea",
+    "text": "Clinging to gold deepened the Great Depression.",
+    "meaning": "Restored after World War I at prewar rates, the gold standard forced central banks to tighten as the economy collapsed. Countries that left gold earlier, like Britain in 1931, generally recovered sooner than those that held on.",
+    "apply": "Name one policy or strategy you defend mainly because it worked before. Test it against today's conditions, not past ones."
+   },
+   {
+    "type": "idea",
+    "text": "Bretton Woods tied the world to gold through the dollar.",
+    "meaning": "After 1944, currencies were pegged to the dollar and the dollar to gold at $35 an ounce. The system held while America ran surpluses, but as dollars piled up abroad the promise became impossible, and Nixon closed the gold window in 1971.",
+    "apply": "Check any peg or guarantee you depend on: does the issuer have the reserves to honour it if everyone asks at once?"
+   },
+   {
+    "type": "idea",
+    "text": "The obsession survives the end of the gold standard.",
+    "meaning": "No major currency is backed by gold today, yet central banks and investors still hold it as insurance against inflation, war and lost faith in paper money. Gold's role shifted from money to a measure of fear.",
+    "apply": "Decide in advance what role, if any, gold or other hedges play in a portfolio you manage, and size it to that purpose."
+   }
+  ]
  }
 ]
