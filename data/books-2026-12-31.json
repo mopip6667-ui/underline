@@ -848,5 +848,90 @@
    }
   ],
   "createdAt": 1798728806082
+ },
+ {
+  "title": "Same as Ever",
+  "author": "Morgan Housel",
+  "color": "#123a3a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 971,
+  "source": "hourly",
+  "createdAt": 1798732413498,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "History is hanging by a thread of tiny accidents.",
+    "meaning": "Housel opens by showing how small, random events reshape the world in ways no one predicts. If luck and chance drive so much, forecasting specific events is futile; studying what stays the same across centuries is far more useful.",
+    "apply": "List the three assumptions your current plan depends on most. Next to each, note what you'd do if a random shock broke it."
+   },
+   {
+    "type": "idea",
+    "text": "The biggest risk is the one nobody is talking about.",
+    "meaning": "Events like the Depression, 9/11 and COVID were devastating because almost no one saw them coming. Risks everyone worries about tend to get priced and prepared for; the ones that hurt most come from outside the forecast.",
+    "apply": "Add a 'nobody's modelling this' line to your next risk review, and hold extra cash or slack for shocks you can't name."
+   },
+   {
+    "type": "idea",
+    "text": "Happiness is results minus expectations.",
+    "meaning": "Living standards have risen enormously, yet people don't feel much better, because expectations rise just as fast. Growing your wealth without managing what you expect from it can leave you no happier than before.",
+    "apply": "Before your next raise or good quarter, decide in writing what 'enough' looks like, so success doesn't just reset the bar."
+   },
+   {
+    "type": "idea",
+    "text": "The best story wins, not the best idea or fact.",
+    "meaning": "People decide with narratives, not spreadsheets. An idea with weak storytelling loses to a weaker idea told well, which is why data alone rarely changes minds in markets, politics or meetings.",
+    "apply": "Turn your next pitch or investment memo into a story: one person, one problem, one turning point, then the numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Calm plants the seeds of crazy.",
+    "meaning": "Drawing on economist Hyman Minsky, Housel argues that stability makes people comfortable taking more risk, and that risk-taking builds the next crisis. Good times are not a sign the danger has passed; they create it.",
+    "apply": "When a market or deal feels safest, check your leverage and position sizes. That's the moment to tighten, not relax."
+   },
+   {
+    "type": "idea",
+    "text": "Push good things too fast and they break.",
+    "meaning": "Most things have a natural pace of growth. Companies, careers and investments that try to grow faster than that pace, through leverage or shortcuts, often destroy what made them work.",
+    "apply": "Pick one goal you're forcing. Set a slower, sustainable pace for it and remove one shortcut that adds fragility."
+   },
+   {
+    "type": "idea",
+    "text": "Stress and crisis are where breakthroughs come from.",
+    "meaning": "Housel notes that urgent problems focus effort in a way comfort never does; much innovation came from war and hardship. Terrible times can also be strangely productive ones.",
+    "apply": "Next time a project hits a crisis, write down which changes you'd keep even after it passes. Crises are when fixes stick."
+   },
+   {
+    "type": "idea",
+    "text": "Bad news is sudden; good news compounds out of sight.",
+    "meaning": "Setbacks arrive in an instant and grab headlines, while progress builds slowly over years and goes unnoticed. That's why the world often feels worse than it is, and why pessimism sounds smarter than it is.",
+    "apply": "Track one slow metric in your work or portfolio over five years, not five days, and review it when the news feels grim."
+   },
+   {
+    "type": "idea",
+    "text": "Small, steady gains add up to something magnificent.",
+    "meaning": "Big outcomes rarely come from big moves; they come from tiny improvements compounding for a long time. The trick is that small steps look unimpressive, so people quit before they pay off.",
+    "apply": "Choose one 1% improvement to repeat every week this quarter, like one extra customer call or one more filing read."
+   },
+   {
+    "type": "idea",
+    "text": "Every competitive advantage erodes, so keep running.",
+    "meaning": "Success attracts competition and breeds complacency, so a lead never lasts by itself. Firms and people who stay on top keep acting as if they're still catching up.",
+    "apply": "Ask of a company you own or cover: what is it doing now to defend its edge in five years? If nothing, mark it down."
+   },
+   {
+    "type": "idea",
+    "text": "Incentives are the most powerful force in the world.",
+    "meaning": "People can justify almost anything when they're paid, praised or pressured to. Housel warns that incentives bend judgment quietly, including your own, so honest people can still reach bad conclusions.",
+    "apply": "Before trusting a forecast or recommendation, write down who gets paid if you act on it, including yourself."
+   },
+   {
+    "type": "idea",
+    "text": "Some lessons are only learned by living through them.",
+    "meaning": "Reading about a crash is nothing like losing money in one. Housel argues people truly change behaviour only after experiencing pain, which is why each generation repeats mistakes earlier ones warned about.",
+    "apply": "Write a short note to yourself today on how you'd act in a 30% drawdown. Read it before acting when one comes."
+   }
+  ],
+  "id": "same-as-ever-2026123110"
  }
 ]
