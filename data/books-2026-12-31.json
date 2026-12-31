@@ -83,5 +83,90 @@
    }
   ],
   "id": "platform-revolution-2026123100"
+ },
+ {
+  "id": "gustavus-adolphus-2026123101",
+  "title": "Gustavus Adolphus",
+  "author": "Life and campaigns",
+  "color": "#1a3a26",
+  "library": "history",
+  "shelf": "commanders",
+  "order": 962,
+  "source": "hourly",
+  "createdAt": 1798700020613,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A boy-king inherits three wars and a broke kingdom",
+    "meaning": "Gustavus took Sweden's throne in 1611 at sixteen, facing wars with Denmark, Russia and Poland. He settled them one by one, buying peace where he had to, before taking on anything larger.",
+    "apply": "List the fights your team is in right now. Close or pause the weakest one this week so you can focus on the one that matters."
+   },
+   {
+    "type": "idea",
+    "text": "He paired himself with a brilliant administrator",
+    "meaning": "Chancellor Axel Oxenstierna ran the government, finances and diplomacy while Gustavus ran the army. The partnership let a small country of about a million people sustain a continental war.",
+    "apply": "Identify the operator who complements your strengths. Book an hour this week to divide responsibilities explicitly."
+   },
+   {
+    "type": "idea",
+    "text": "Learn from the enemy who beats you",
+    "meaning": "Polish cavalry mauled the Swedes in the 1620s. Gustavus studied them and dropped the slow pistol caracole, training his horsemen to charge home with the sword, backed by musketeers between squadrons.",
+    "apply": "Find the competitor who beat you on a deal last year. Write down one thing they did better and copy it."
+   },
+   {
+    "type": "idea",
+    "text": "Thinner lines, more firepower, faster decisions",
+    "meaning": "He shrank deep pike squares into shallower formations with more musketeers firing, and drilled them to volley together. Smaller units could manoeuvre and respond on the battlefield far faster than Spanish-style blocks.",
+    "apply": "Look for a big, slow team or process. Split one piece into a smaller unit with a clear owner and see if it moves faster."
+   },
+   {
+    "type": "idea",
+    "text": "Light guns that keep up with the infantry",
+    "meaning": "Swedish regiments got light field guns that a few men and horses could move, so artillery could follow the battle instead of sitting where it started. Combining guns, shot and horse was his signature.",
+    "apply": "Ask which of your capabilities are stuck in one place. Make one tool or report portable enough to go where decisions happen."
+   },
+   {
+    "type": "idea",
+    "text": "A national army, not just hired swords",
+    "meaning": "Sweden raised soldiers by conscription from its parishes, paid them more reliably and drilled them hard, then added foreign regiments. Discipline and regular pay made the core far steadier than typical mercenary armies.",
+    "apply": "Check whether your key people are paid and recognised on time. Fix one late bonus, review or promotion this week."
+   },
+   {
+    "type": "idea",
+    "text": "Money decides how long you can fight",
+    "meaning": "Sweden could not fund war in Germany alone. In 1631 Cardinal Richelieu's France agreed to subsidise him, and the army increasingly lived off German territory. Strategy was constrained by cash at every turn.",
+    "apply": "Before committing to a big bet, map the funding runway. Write how many months you can sustain it and who backs you if it runs long."
+   },
+   {
+    "type": "idea",
+    "text": "1630: landing in Germany with a small army",
+    "meaning": "Gustavus landed in Pomerania to defend Protestant Germany and Swedish Baltic interests. Hesitant German princes held back until events forced their hand, and he had to build alliances while already committed.",
+    "apply": "When you launch, line up allies before you need them. Message two stakeholders this week whose support you will need in month three."
+   },
+   {
+    "type": "idea",
+    "text": "Magdeburg: the cost of moving too slowly",
+    "meaning": "In May 1631 imperial forces stormed Protestant Magdeburg and the city burned with huge loss of life while Gustavus was still negotiating passage. The disaster shocked Europe and pushed Saxony toward him.",
+    "apply": "Name one decision you are stalling while waiting for perfect alignment. Set a deadline for it and stick to it."
+   },
+   {
+    "type": "idea",
+    "text": "Breitenfeld: the new system beats the old",
+    "meaning": "In September 1631 near Leipzig, his Saxon allies fled, yet the Swedes re-formed their flank and crushed Tilly's veteran army. It was the first great Protestant victory of the war and made his reputation.",
+    "apply": "Stress-test your plan for the moment a partner fails. Write the fallback you would use if your biggest ally walked away."
+   },
+   {
+    "type": "idea",
+    "text": "Lead from the front, and pay for it",
+    "meaning": "Gustavus fought in person and was wounded several times. At Lützen in November 1632 he rode into the fog and was killed, though his army won the field against Wallenstein.",
+    "apply": "Being visible builds trust, but don't make yourself a single point of failure. Document one thing only you know how to do."
+   },
+   {
+    "type": "idea",
+    "text": "Great captains studied him for centuries",
+    "meaning": "Napoleon listed Gustavus among the great commanders worth studying, and he is often called a father of modern warfare. His real legacy was a system of combined arms, drill and logistics that outlived him.",
+    "apply": "Build systems, not heroics. Write a one-page playbook for a process so it runs even when you are away."
+   }
+  ]
  }
 ]
