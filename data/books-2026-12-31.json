@@ -1103,5 +1103,90 @@
   "source": "hourly",
   "title": "The Disappearing Spoon",
   "id": "the-disappearing-spoon-2026123112"
+ },
+ {
+  "id": "my-life-and-work-2026123113",
+  "title": "My Life and Work",
+  "author": "Henry Ford with Samuel Crowther",
+  "color": "#0e3324",
+  "library": "finance",
+  "shelf": "industrials",
+  "order": 974,
+  "source": "hourly",
+  "createdAt": 1798743328531,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Failure is only the opportunity more intelligently to begin again.",
+    "meaning": "Ford lists this first among the principles in his Introduction. He had two failed car companies behind him before Ford Motor Company in 1903, so he treats failure as tuition, not a verdict.",
+    "apply": "Take one project that flopped this year and write three things you would do differently on a restart. Then pick one to try."
+   },
+   {
+    "type": "quote",
+    "text": "There is no disgrace in honest failure; there is disgrace in fearing to fail.",
+    "meaning": "Ford argues that fear of failure, not failure itself, is what freezes people and businesses. Someone afraid to fail sticks with the known way and stops improving.",
+    "apply": "Name one decision you have delayed out of fear of looking wrong. Set a date this week to make it."
+   },
+   {
+    "type": "quote",
+    "text": "Money comes naturally as the result of service.",
+    "meaning": "Ford's core claim: a business that puts service before profit ends up with more profit. Chase the money first and you cut corners and lose the customer.",
+    "apply": "In your next pitch or memo, lead with what the client or user gains before you mention fees or returns."
+   },
+   {
+    "type": "idea",
+    "text": "Waste and greed block real service.",
+    "meaning": "Ford says the two enemies of good business are waste (of materials, time and labour) and greed (grabbing a high price now). Both raise what the customer pays without making the product better.",
+    "apply": "Find one step in your weekly workflow that adds time but no value for whoever receives the work, and cut it."
+   },
+   {
+    "type": "quote",
+    "text": "That is why I never employ an expert in full bloom.",
+    "meaning": "Ford distrusted experts because they know too well what can't be done. He wanted people who hadn't yet learned that a problem was impossible, so they would still try new ways.",
+    "apply": "Before your next big call, ask someone outside your field how they'd approach it. Write down one assumption their answer questions."
+   },
+   {
+    "type": "idea",
+    "text": "Money should come after the work, never before it.",
+    "meaning": "In 'What I Learned About Business' Ford attacks firms run for financiers rather than for the product. Thinking about money first, he says, brings fear of failure and short-term choices.",
+    "apply": "When you judge an investment, read the product and operations section before the financial projections. Rate it on that alone first."
+   },
+   {
+    "type": "quote",
+    "text": "The public should always be wondering how it is possible to give so much for the money.",
+    "meaning": "Ford's goal was value so obvious that customers are surprised. He believed price cuts should come from economies in making the product, not from falling demand.",
+    "apply": "Ask one client what would make them feel they got far more than they paid for. Add one such extra to your next delivery."
+   },
+   {
+    "type": "quote",
+    "text": "Any customer can have a car painted any colour that he wants so long as it is black.",
+    "meaning": "Ford's 1909 remark when he committed to a single model, the Model T. Making one standard design let him concentrate every effort on making it better and cheaper, though a lack of variety later cost Ford ground to GM.",
+    "apply": "List the variants your team supports. Pick one to retire so effort can go into the version most people actually use."
+   },
+   {
+    "type": "idea",
+    "text": "Cut the price, sell more, and the volume pays for it.",
+    "meaning": "Ford kept lowering the Model T's price as costs fell. He cut the touring car from $950 to $780 and sold 34,528 cars, even as materials and wages rose.",
+    "apply": "For a company you follow, look up price versus unit volume over five years. Ask whether cutting prices grew the market or just shrank margins."
+   },
+   {
+    "type": "quote",
+    "text": "The first step forward in assembly came when we began taking the work to the men instead of the men to the work.",
+    "meaning": "In 'Getting Into Production' Ford describes how bringing parts to fixed workers, and then a moving line, cut wasted walking and handling. That idea underlies modern mass production.",
+    "apply": "Map one recurring task you do. Note where you go hunting for files or inputs, and set them up so they come to you."
+   },
+   {
+    "type": "idea",
+    "text": "The $5 day: pay well, and pay for output.",
+    "meaning": "In January 1914 Ford set a $5 minimum daily wage, about double the going rate, with an eight-hour day. He insists high wages can only be paid when the work earns them.",
+    "apply": "When you review a firm, compare pay and productivity per employee with its peers. Ask whether high pay is earned or just a growing cost."
+   },
+   {
+    "type": "quote",
+    "text": "A low wage business is always insecure.",
+    "meaning": "Ford's point is partly about loyalty and partly about customers: badly paid workers leave often and can't buy what industry makes. Well-paid workers are steadier and form a market.",
+    "apply": "Check your team's turnover. If a key role keeps emptying, estimate what rehiring costs against a pay rise."
+   }
+  ]
  }
 ]
