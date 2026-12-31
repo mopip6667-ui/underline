@@ -593,5 +593,90 @@
     "apply": "Spot an arms race you're in, such as longer reports or more meetings. Propose a truce with peers that saves everyone effort."
    }
   ]
+ },
+ {
+  "id": "oedipus-rex-2026123107",
+  "title": "Oedipus Rex",
+  "author": "Sophocles",
+  "color": "#3a1424",
+  "library": "mind",
+  "shelf": "greeks",
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A great leader answers a crisis before he is asked.",
+    "meaning": "Thebes is dying of plague, and Oedipus, the clever outsider who once solved the Sphinx's riddle, has already sent Creon to Apollo's oracle before the priests finish pleading. Sophocles shows his real virtues first: energy, care for his people and a promise to act.",
+    "apply": "Pick the problem your team keeps raising and send the first concrete step on it today, before the next meeting asks."
+   },
+   {
+    "type": "quote",
+    "text": "who seeks shall find; Who sits with folded hands or sleeps is blind.",
+    "meaning": "Creon reports the god's answer: the plague will lift once Laius's killer is found, and the search depends on effort. It is the play's engine, and its irony, since the man who seeks hardest will find himself.",
+    "apply": "Write down the one question about your work you have avoided investigating, and spend an hour this week gathering the facts."
+   },
+   {
+    "type": "idea",
+    "text": "He curses the killer before knowing who the killer is.",
+    "meaning": "Oedipus proclaims that the murderer must be shunned by every household and exiled, and even curses himself should the killer share his hearth. The verdict comes before the evidence, and every word will land on him.",
+    "apply": "Before you announce a judgment on a failure, ask what you would decide if the person responsible turned out to be you."
+   },
+   {
+    "type": "quote",
+    "text": "Alas, alas, what misery to be wise When wisdom profits nothing!",
+    "meaning": "The blind prophet Teiresias knows the truth and begs to leave without speaking it. Sophocles sets up a painful theme: knowledge nobody is willing to hear only brings grief to the one who holds it.",
+    "apply": "If you hold an unwelcome finding, decide how to deliver it so it can actually be used, rather than staying silent or blurting it."
+   },
+   {
+    "type": "idea",
+    "text": "The sharpest mind in Thebes cannot see himself.",
+    "meaning": "When Teiresias names him as the killer, Oedipus mocks the seer as blind in eye, ear and wit. Teiresias turns it around: Oedipus has eyes yet cannot see the misery he has fallen into. Intelligence pointed outward is no protection against self-deception.",
+    "apply": "Ask a trusted colleague what they think your biggest blind spot is, and listen without arguing."
+   },
+   {
+    "type": "idea",
+    "text": "Under threat, he invents a conspiracy against himself.",
+    "meaning": "Rather than weigh the prophet's words, Oedipus decides Creon has bribed Teiresias to steal his throne. Anger turns bad news into a plot, which lets him avoid looking at the evidence at all.",
+    "apply": "When criticism stings, write out the most innocent explanation for it before assuming anyone's motives."
+   },
+   {
+    "type": "quote",
+    "text": "I am not so infatuate as to grasp The shadow when I hold the substance fast.",
+    "meaning": "Creon defends himself: he already enjoys real influence without a king's burdens, so why would he want the crown? It is a cool argument about incentives, and a reminder that titles are the shadow and power the substance.",
+    "apply": "When you suspect someone's motive, list what they would actually gain. If the answer is little, look for another explanation."
+   },
+   {
+    "type": "quote",
+    "text": "for time alone reveals the just; A villain is detected in a day.",
+    "meaning": "Creon asks not to be condemned on bare suspicion. Character is proved over a long record, while wrongdoing tends to surface fast. Rash verdicts made in anger ignore that difference.",
+    "apply": "Before you write someone off, check their track record over years, not their worst week."
+   },
+   {
+    "type": "idea",
+    "text": "The comfort meant to calm him supplies the fatal clue.",
+    "meaning": "To prove prophecies worthless, Jocasta says Laius was killed by robbers where three roads meet. That detail chills Oedipus, who once killed an old man at such a crossroads. Reassurance can carry the very fact you needed.",
+    "apply": "When someone reassures you, note the specific details they mention. Check the one that surprised you."
+   },
+   {
+    "type": "quote",
+    "text": "Why should a mortal man, the sport of chance, With no assured foreknowledge, be afraid?",
+    "meaning": "Jocasta urges Oedipus to live from day to day and ignore oracles. Her advice sounds sensible, yet it is a refusal to look. As the truth closes in, she begs him to drop the search entirely.",
+    "apply": "Notice where you dismiss a risk as unknowable to avoid studying it. Pick one and put a rough number on it this week."
+   },
+   {
+    "type": "quote",
+    "text": "Let the storm burst, my fixed resolve still holds, To learn my lineage, be it ne’er so low.",
+    "meaning": "When the messenger reveals he was adopted, Oedipus pushes on, assuming the worst would be humble birth. His courage to know the truth is real and admirable, even though it destroys him.",
+    "apply": "Run the review you have been dreading, such as a post-mortem on a deal or a project, and commit in advance to act on whatever it finds."
+   },
+   {
+    "type": "quote",
+    "text": "Therefore wait to see life’s ending ere thou count one mortal blest;",
+    "meaning": "The closing lines echo Solon's advice in Herodotus: call no one happy until their life is over. Oedipus, once envied by all, ends blinded by his own hand and asking for exile. Fortune can turn completely.",
+    "apply": "Stress-test your best-performing holding or project: write down what would have to go wrong for it to fail."
+   }
+  ],
+  "order": 968,
+  "createdAt": 1798721706142
  }
 ]

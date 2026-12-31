@@ -62,7 +62,8 @@
   "how-the-other-half-lives-2026122820": "how-the-other-half-lives.json",
   "reflections-on-the-revolution-in-france-2026122909": "reflections-on-the-revolution-in-france.json",
   "the-oresteia-2026123006": "aeschylus-oresteia.json",
-  "on-the-firmness-of-the-wise-person-2026123011": "firmness-of-the-wise-person.json"
+  "on-the-firmness-of-the-wise-person-2026123011": "firmness-of-the-wise-person.json",
+  "oedipus-rex-2026123107": "oedipus-rex.json"
  },
  "titles": {
   "apology": "apology.json",
@@ -132,7 +133,8 @@
   "howtheotherhalflives": "how-the-other-half-lives.json",
   "reflectionsontherevolutioninfrance": "reflections-on-the-revolution-in-france.json",
   "oresteia": "aeschylus-oresteia.json",
-  "onthefirmnessofthewiseperson": "firmness-of-the-wise-person.json"
+  "onthefirmnessofthewiseperson": "firmness-of-the-wise-person.json",
+  "oedipusrex": "oedipus-rex.json"
  },
  "meta": {
   "apology.json": {
@@ -469,6 +471,11 @@
    "title": "On the Firmness of the Wise Person",
    "author": "Seneca",
    "chapters": 19
+  },
+  "oedipus-rex.json": {
+   "title": "Oedipus Rex",
+   "author": "Sophocles",
+   "chapters": 13
   }
  }
 }
