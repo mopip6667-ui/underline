@@ -1018,5 +1018,90 @@
     "apply": "When studying any institution, ask how its identity changed over its first decades. Founders rarely foresee the final shape."
    }
   ]
+ },
+ {
+  "author": "Sam Kean",
+  "cards": [
+   {
+    "apply": "Pick one dry data table you use at work and find the story behind one number in it. Lead your next update with that story.",
+    "meaning": "Kean reads the periodic table as a storybook of people, wars and accidents. The title comes from an old prank: spoons made of gallium, which melts around 30°C, vanish when stirred into hot tea.",
+    "text": "Every element on the periodic table carries a human story.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort your portfolio or pipeline into 'columns' of similar drivers. Expect items in the same group to react alike to the next shock.",
+    "meaning": "Elements in the same column share their outer electrons, so they behave alike. That's why the noble gases barely react, and why silicon, sitting under carbon, is the usual candidate for alien life.",
+    "text": "An element's position on the table predicts its personality.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one specific, testable prediction from your model this week. Revisit it in a month to see whether the framework earns trust.",
+    "meaning": "He left blanks for elements nobody had found and forecast their properties. When gallium turned up in 1875, it fit his 'eka-aluminium', and he even insisted its first measured density was wrong. It was.",
+    "text": "Mendeleev left gaps in his table, and they became predictions.",
+    "type": "idea"
+   },
+   {
+    "apply": "Find an indirect signal for something you can't measure directly, such as hiring, web traffic or permits as a read on a company's sales.",
+    "meaning": "Bunsen and Kirchhoff found that each element glows with its own lines of colour, and used it to discover cesium and rubidium. Helium was spotted in the Sun's spectrum decades before anyone found it on Earth.",
+    "text": "Light can reveal what you can never touch.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before chasing new sources, ask whether your best existing source has been fully mined. Spend an hour going deeper into it.",
+    "meaning": "The mine at Ytterby yielded a run of rare earths, and yttrium, terbium, erbium and ytterbium are all named after the village. Digging deep into one rich source paid off again and again.",
+    "text": "One Swedish quarry gave its name to four elements.",
+    "type": "idea"
+   },
+   {
+    "apply": "When something looks like it appeared from nowhere, trace the slow process that built it. Map the inputs behind one 'overnight' success in your field.",
+    "meaning": "The Big Bang left mostly hydrogen and helium. Heavier elements were fused in stars and scattered by exploding ones, an idea set out in a famous 1957 paper by Burbidge, Burbidge, Fowler and Hoyle.",
+    "text": "Nearly every element was forged inside stars.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one tool or product you work on, list its worst plausible misuse. Raise one safeguard with your team.",
+    "meaning": "Fritz Haber worked out how to pull nitrogen from the air for fertiliser, which supports billions of people. He also led Germany's chlorine gas attacks in the First World War. Kean uses him to show that chemistry cuts both ways.",
+    "text": "The same chemist helped feed the world and gas soldiers.",
+    "type": "idea"
+   },
+   {
+    "apply": "Notice who gets to name things in your organisation: projects, metrics, deals. Credit the person who did the work by name this week.",
+    "meaning": "Marie Curie named polonium after Poland, then erased from the map by its neighbours. Later, rival labs in the US, the Soviet Union and Germany fought for decades over who discovered, and could name, the heaviest elements.",
+    "text": "Naming an element is an act of politics.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for an 'imitator' risk in your work: a metric or asset that looks like the real thing but isn't. Check one against its true source.",
+    "meaning": "Elements such as cadmium and thallium are toxic partly because they mimic elements the body needs, slipping into its machinery. Cadmium waste from mining in Japan caused 'itai-itai', or 'ouch-ouch', disease.",
+    "text": "The table's 'poisoner's corridor' kills by imitation.",
+    "type": "idea"
+   },
+   {
+    "apply": "When valuing a scarce commodity or asset, ask what process change could collapse its cost. Name one for a holding or deal this week.",
+    "meaning": "Aluminium is the most abundant metal in Earth's crust, yet it was once pricier than gold, and the Washington Monument was capped with it in 1884. Cheap electrolysis, invented in 1886, soon made it ordinary.",
+    "text": "Price reflects the cost to extract, not scarcity underground.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one fuzzy measure your team uses and define it precisely in a sentence. Shared definitions prevent long arguments later.",
+    "meaning": "Since 1967 the official second has been defined by vibrations of the cesium-133 atom. Atomic clocks keep time so precisely that GPS, finance and the internet rely on them.",
+    "text": "The official second is now set by one element.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a result surprises you, ask whether luck played a part before crediting skill. Write one honest post-mortem of a recent win.",
+    "meaning": "Kean's chemists squabble over credit, chase wrong ideas and stumble onto discoveries by accident. The periodic table we take for granted is the product of very human people.",
+    "text": "Science runs on ego, rivalry and luck as much as genius.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2e1a3d",
+  "createdAt": 1798739661172,
+  "library": "science",
+  "order": 973,
+  "shelf": "pioneers",
+  "source": "hourly",
+  "title": "The Disappearing Spoon",
+  "id": "the-disappearing-spoon-2026123112"
  }
 ]
