@@ -763,5 +763,90 @@
     "apply": "Pick one rule at your workplace and trace the behavior it actually rewards. Propose one change if it rewards the wrong thing."
    }
   ]
+ },
+ {
+  "id": "the-comanche-empire-2026123109",
+  "title": "The Comanche Empire",
+  "author": "Pekka Hämäläinen",
+  "color": "#3a2416",
+  "library": "history",
+  "shelf": "warrior",
+  "order": 970,
+  "source": "hourly",
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Native power could be imperial, not just resistant.",
+    "meaning": "Hämäläinen argues the Comanches were not merely victims of colonialism but built a dominant power on the southern plains. For over a century they shaped the fate of Spanish, Mexican and American frontiers around them.",
+    "apply": "In your next market review, ask which 'peripheral' player is actually setting the terms, not just reacting to the incumbents."
+   },
+   {
+    "type": "idea",
+    "text": "A small Shoshone offshoot moved south and seized the plains.",
+    "meaning": "In the early 1700s, Comanche bands split from the Shoshones and pushed from the central Rockies onto the southern plains. They displaced the Apaches and claimed a vast homeland, Comanchería, spanning much of today's Texas, Oklahoma and New Mexico.",
+    "apply": "Map one niche your team could move into early, before bigger players notice it is valuable."
+   },
+   {
+    "type": "idea",
+    "text": "The horse turned hunters into a continental power.",
+    "meaning": "Horses that spread north from Spanish New Mexico let the Comanches hunt bison efficiently, move fast and raid far. Adopting a new technology fully, rather than partly, transformed their economy, war-making and reach.",
+    "apply": "Pick one new tool your team uses half-heartedly and commit to using it fully for a week."
+   },
+   {
+    "type": "idea",
+    "text": "Their empire ran on trade and extraction, not territory.",
+    "meaning": "The Comanches did not govern colonies or build an administration. Their power came from controlling the flow of horses, bison robes, guns and captives, and from raiding or bargaining with neighbours who depended on that flow.",
+    "apply": "In a company you cover, identify who controls the key bottleneck in its supply chain, because that player holds the real power."
+   },
+   {
+    "type": "idea",
+    "text": "They were the hub of a vast commercial network.",
+    "meaning": "Comanchería sat between Spanish and Mexican settlements, French and later American traders, and other Native nations. Comanches traded horses and mules outward and drew in manufactured goods, guns and metal, making themselves indispensable middlemen.",
+    "apply": "Look for a role in your work where you connect two groups that need each other, and strengthen it."
+   },
+   {
+    "type": "idea",
+    "text": "Raid and trade were two tools of one strategy.",
+    "meaning": "The Comanches raided some settlements for horses and captives, then traded the proceeds elsewhere. They switched between violence and diplomacy depending on which paid better, keeping neighbours off balance and dependent.",
+    "apply": "When negotiating this week, list your options if talks fail, as strong alternatives give you leverage at the table."
+   },
+   {
+    "type": "idea",
+    "text": "Spain bought peace with gifts that worked like tribute.",
+    "meaning": "After years of costly war, New Mexico's governor Juan Bautista de Anza agreed a peace with the Comanches in 1786. Spanish officials kept it through regular gifts and trade fairs, a relationship that resembled tribute to a stronger power.",
+    "apply": "Check one recurring cost in your business that is really a payment to a stronger counterparty, and ask whether it is still worth it."
+   },
+   {
+    "type": "idea",
+    "text": "Captives became labour, kin and a source of growth.",
+    "meaning": "The Comanches took many captives, Mexican and Native, who worked herding horses and processing hides. Some were sold, while many were adopted and absorbed, helping the nation replace population lost to war and disease.",
+    "apply": "Think about how your team brings newcomers in, and make one change that helps a recent hire feel part of it faster."
+   },
+   {
+    "type": "idea",
+    "text": "Loose bands, not a central state, held it together.",
+    "meaning": "Comanche politics rested on many bands and divisions led by respected chiefs who worked by consensus. This flexible structure let them act locally yet gather in large councils when a shared threat or opportunity arose.",
+    "apply": "Give one team the authority to decide a local issue without escalating it, and set clear shared goals instead."
+   },
+   {
+    "type": "idea",
+    "text": "Their raids hollowed out northern Mexico before 1846.",
+    "meaning": "From the 1830s, Comanche war parties struck deep into northern Mexico, killing, taking captives and driving off livestock. Hämäläinen argues this left the region weak and divided just before the US invaded in the Mexican-American War.",
+    "apply": "When analysing a takeover or market entry, ask what earlier pressures weakened the target, not just who struck last."
+   },
+   {
+    "type": "idea",
+    "text": "Over-reliance on bison and horses became a fatal weakness.",
+    "meaning": "Huge horse herds competed with bison for grass and water, while drought, the robe trade and outside hunters thinned the bison. Epidemics such as smallpox and cholera also cut population. Their economy rested on resources it was wearing out.",
+    "apply": "Name the single resource your portfolio or business depends on most, and stress-test what happens if it shrinks by half."
+   },
+   {
+    "type": "idea",
+    "text": "The empire fell to ecology and a stronger rival together.",
+    "meaning": "Weakened by bison collapse and disease, the Comanches faced a US army freed by the end of the Civil War. After the Red River War of 1874–75, the last bands, including Quanah Parker's, moved to the reservation.",
+    "apply": "Review one long-held advantage you rely on and ask what would erode it if a better-funded competitor arrived."
+   }
+  ],
+  "createdAt": 1798728806082
  }
 ]
