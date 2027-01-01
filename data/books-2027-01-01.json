@@ -1,0 +1,87 @@
+[
+ {
+  "id": "power-metal-2027010100",
+  "title": "Power Metal",
+  "author": "Vince Beiser",
+  "color": "#4a2a12",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 985,
+  "source": "hourly",
+  "createdAt": 1798782820739,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Clean energy runs on a lot of digging.",
+    "meaning": "Beiser's core point: electric cars, batteries, wind turbines and power grids swap oil for metals like lithium, cobalt, nickel, copper and rare earths. Every one of them has to be mined, so the green transition is also a global mining boom.",
+    "apply": "Pick one 'green' company you follow and list the mined metals its product depends on and where they come from."
+   },
+   {
+    "type": "idea",
+    "text": "Copper is the quiet backbone of electrification.",
+    "meaning": "Motors, cables, chargers and grid upgrades all need copper, and an electric car uses several times more than a petrol one. Demand climbs as grids expand, while ore grades fall and new mines are slow to open.",
+    "apply": "Check how exposed a business you cover is to copper prices, directly or through its suppliers' costs."
+   },
+   {
+    "type": "idea",
+    "text": "Lithium pits water against batteries.",
+    "meaning": "Much lithium is pumped as brine from salt flats in South America's 'lithium triangle', then evaporated in desert regions where farms and Indigenous communities already compete for water. Hard-rock projects, such as Thacker Pass in Nevada, face their own local fights.",
+    "apply": "When a project pitches 'clean' supply, ask who else relies on its water and land, and whether they agreed."
+   },
+   {
+    "type": "idea",
+    "text": "Cobalt's hidden cost is paid in Congo.",
+    "meaning": "Most of the world's cobalt comes from the Democratic Republic of Congo. Alongside big industrial mines, informal diggers, children among them, work in dangerous pits. Beiser shows the human toll sitting inside our phones and car batteries.",
+    "apply": "Ask one supplier or holding how it traces its cobalt and which independent audits back that claim up."
+   },
+   {
+    "type": "idea",
+    "text": "Nickel is remaking Indonesia, and not gently.",
+    "meaning": "Indonesia banned raw nickel ore exports to force processing at home. Chinese-backed smelter parks followed, often powered by coal, with cleared forest and polluted coasts. Policy and foreign capital can redraw a supply chain in a few years.",
+    "apply": "Track one country's export rules for a key resource; they can move prices more than demand does."
+   },
+   {
+    "type": "idea",
+    "text": "Rare earths aren't rare; refining them is the hard part.",
+    "meaning": "The elements used in the powerful magnets of EV motors and wind turbines are fairly common in the crust but seldom concentrated. Separating them is chemically messy and polluting, which helped push production to China.",
+    "apply": "Don't judge scarcity by reserves alone; ask where the ore is processed and how costly that step is."
+   },
+   {
+    "type": "idea",
+    "text": "China owns the middle of the chain.",
+    "meaning": "China doesn't mine everything, but it dominates refining and processing of rare earths, lithium, cobalt and graphite. That chokepoint gives Beijing leverage, as its export curbs on certain minerals have shown.",
+    "apply": "For a company you analyse, map where its critical inputs are refined, not just mined, and flag single points of failure."
+   },
+   {
+    "type": "idea",
+    "text": "Seabed mining promises metals with no neighbours.",
+    "meaning": "Potato-sized nodules rich in nickel, cobalt, copper and manganese lie on the deep Pacific floor. Companies pitch harvesting them as cleaner than land mines; scientists warn it could wreck barely studied ecosystems for a very long time.",
+    "apply": "When a pitch claims 'no impact', ask what hasn't been measured yet before you price in the upside."
+   },
+   {
+    "type": "idea",
+    "text": "Mines take years to open, so supply lags price.",
+    "meaning": "Finding a deposit, permitting, financing and building a mine often takes a decade or more. Supply can't respond quickly to a price spike, which feeds the boom-and-bust cycles of metal markets.",
+    "apply": "In any commodity model, separate what supply can do in two years from what it can do in ten."
+   },
+   {
+    "type": "idea",
+    "text": "Old batteries can become the next mine.",
+    "meaning": "Battery metals can be recovered at high rates, and firms like Redwood Materials, started by former Tesla CTO JB Straubel, aim to close the loop. But until many EVs reach end of life, recycled supply stays small next to demand.",
+    "apply": "Find out what happens to your company's end-of-life electronics and whether a recycler could recover value."
+   },
+   {
+    "type": "idea",
+    "text": "We can't skip mining, so we must mine better.",
+    "meaning": "Beiser doesn't pretend the energy transition can happen without new mines. He argues for tougher standards, real consent from affected communities and enforcement, instead of pushing the damage out of sight.",
+    "apply": "Add one supply-chain or community-risk question to your next due-diligence checklist."
+   },
+   {
+    "type": "idea",
+    "text": "The cleanest metal is the one you don't need.",
+    "meaning": "His strongest case is for cutting demand: smaller batteries, fewer private cars, more transit and bikes, devices built to last. Swapping every petrol car for an electric one still leaves a huge mining bill.",
+    "apply": "This week, delay one gadget upgrade or pick a smaller option, and notice how little you miss."
+   }
+  ]
+ }
+]

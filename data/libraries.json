@@ -11,16 +11,16 @@
      "name": "Investing Foundations",
      "suggest": [
       {
-       "a": "Morgan Housel",
-       "t": "Same as Ever"
+       "a": "David Einhorn",
+       "t": "Fooling Some of the People All of the Time"
       },
       {
-       "t": "Fooling Some of the People All of the Time",
-       "a": "David Einhorn"
+       "a": "Burton G. Malkiel & Charles D. Ellis",
+       "t": "The Elements of Investing"
       },
       {
-       "t": "The Elements of Investing",
-       "a": "Burton G. Malkiel & Charles D. Ellis"
+       "t": "Just Keep Buying",
+       "a": "Nick Maggiulli"
       }
      ]
     },
@@ -37,8 +37,8 @@
        "t": "Careless People"
       },
       {
-       "t": "Competing in the Age of AI",
-       "a": "Marco Iansiti & Karim R. Lakhani"
+       "a": "Marco Iansiti & Karim R. Lakhani",
+       "t": "Competing in the Age of AI"
       }
      ]
     },
@@ -87,8 +87,8 @@
        "t": "The Vanishing Earth"
       },
       {
-       "a": "Vince Beiser",
-       "t": "Power Metal"
+       "t": "The Alchemy of Us",
+       "a": "Ainissa Ramirez"
       }
      ]
     },
@@ -123,8 +123,8 @@
        "t": "The Bank That Lived a Little"
       },
       {
-       "a": "Niall Ferguson",
-       "t": "The House of Rothschild"
+       "t": "Firefight",
+       "a": "Ben Bernanke, Timothy Geithner & Henry Paulson"
       }
      ]
     },
@@ -141,8 +141,8 @@
        "t": "What Could Possibly Go Right?"
       },
       {
-       "a": "Martin Lindstrom",
-       "t": "Brandwashed"
+       "t": "Cheap",
+       "a": "Ellen Ruppel Shell"
       }
      ]
     },
@@ -159,8 +159,8 @@
        "t": "A Giant Leap"
       },
       {
-       "a": "Eric Topol",
-       "t": "Deep Medicine"
+       "t": "An American Sickness",
+       "a": "Elisabeth Rosenthal"
       }
      ]
     },
@@ -177,8 +177,8 @@
        "t": "The Economic Weapon"
       },
       {
-       "t": "Grand Pursuit",
-       "a": "Sylvia Nasar"
+       "t": "Money and Government",
+       "a": "Robert Skidelsky"
       }
      ]
     }
@@ -203,8 +203,8 @@
        "t": "The Echoing Universe"
       },
       {
-       "t": "The Disappearing Spoon",
-       "a": "Sam Kean"
+       "t": "A Short History of Nearly Everything",
+       "a": "Bill Bryson"
       }
      ]
     },
@@ -283,8 +283,8 @@
        "t": "The Prophet's Heir"
       },
       {
-       "t": "Muhammad and the Believers",
-       "a": "Fred M. Donner"
+       "t": "In the Shadow of the Sword",
+       "a": "Tom Holland"
       }
      ]
     },
@@ -323,8 +323,8 @@
        "t": "The Vikings"
       },
       {
-       "t": "The Comanche Empire",
-       "a": "Pekka Hämäläinen"
+       "t": "The Janissaries",
+       "a": "Godfrey Goodwin"
       }
      ]
     }
@@ -350,9 +350,8 @@
        "t": "The Peloponnesian War"
       },
       {
-       "t": "Oedipus Rex",
-       "a": "Sophocles",
-       "free": true
+       "t": "Athens and Sparta",
+       "a": "Adrian Goldsworthy"
       }
      ]
     },
@@ -369,8 +368,8 @@
        "t": "Stoicism"
       },
       {
-       "t": "Dying Every Day",
-       "a": "James Romm"
+       "t": "A Guide to the Good Life",
+       "a": "William B. Irvine"
       }
      ]
     },
@@ -389,8 +388,8 @@
        "t": "Two Treatises of Government"
       },
       {
-       "t": "On Crimes and Punishments",
-       "a": "Cesare Beccaria",
+       "t": "Rights of Man",
+       "a": "Thomas Paine",
        "free": true
       }
      ]
@@ -452,8 +451,8 @@
        "t": "The Laws of Thought"
       },
       {
-       "a": "Shane Parrish",
-       "t": "The Great Mental Models"
+       "t": "The Intelligence Trap",
+       "a": "David Robson"
       }
      ]
     }
@@ -478,8 +477,8 @@
        "t": "The Knot"
       },
       {
-       "t": "Simple Rules",
-       "a": "Donald Sull & Kathleen M. Eisenhardt"
+       "a": "Donald Sull & Kathleen M. Eisenhardt",
+       "t": "Simple Rules"
       }
      ]
     },
