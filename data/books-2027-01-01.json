@@ -933,5 +933,90 @@
     "apply": "Notice where a shared resource at work, such as a budget or a key expert, forces informal rules. Write the rules down so they're fair."
    }
   ]
+ },
+ {
+  "id": "njals-saga-2027010111",
+  "author": "Anonymous (tr. George Webbe Dasent)",
+  "cards": [
+   {
+    "apply": "When a dispute flares at work this week, name the process that should settle it before anyone argues the substance.",
+    "meaning": "Njal says this to Mord at the Thing (ch. 69). In a land with no king, police or army, the law courts were the only thing standing between a dispute and a blood feud. The whole saga tests whether law can hold men who prize honour above life.",
+    "text": "with law shall our land be built up and settled, and with lawlessness wasted and spoiled.",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick the one rulebook that governs your work (a lease, a covenant, a filing rule) and read it end to end this week.",
+    "meaning": "Njal is beardless, mocked for it, and rarely fights. His power is knowing the law better than anyone and seeing consequences early. Warriors twice his strength come to him for counsel, because a well-framed case beats a well-swung axe.",
+    "text": "The wisest man in Iceland never wins by the sword",
+    "type": "idea"
+   },
+   {
+    "apply": "If a colleague's team wrongs yours, agree a concrete fix with them directly rather than letting resentment escalate.",
+    "meaning": "Hallgerda and Bergthora have each other's servants killed, one after another. Each time, Gunnar and Njal meet and pay the agreed compensation without breaking their friendship. It shows how fixed prices for harm can stop a cycle before it owns you.",
+    "text": "A feud between wives tests a friendship between men",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you win a second round against the same counterparty, ask whether the relationship is worth more than the point.",
+    "meaning": "Njal's warning to Gunnar (ch. 55). Killing twice in one family turns a dispute into an unending feud, and Njal foresees that this is what will doom Gunnar. Later, in ch. 72, he says: \"Now hast thou slain twice in the same stock.\"",
+    "text": "never slay more than one man in the same stock",
+    "type": "quote"
+   },
+   {
+    "apply": "Notice one commitment you are keeping only from attachment, and write down what it is actually costing you.",
+    "meaning": "Outlawed for three years, Gunnar is riding to his ship when his horse throws him and he looks back at his home hillside (ch. 74). He turns back instead of going abroad, knowing his enemies may now kill him. It is the saga's most famous choice of love of home over survival.",
+    "text": "Fair is the Lithe; so fair that it has never seemed to me so fair;",
+    "type": "quote"
+   },
+   {
+    "apply": "Repair one small slight with someone you depend on this week, before you need them.",
+    "meaning": "Besieged, his bowstring cut, Gunnar asks his wife Hallgerda for two locks of her hair (ch. 76). She refuses, reminding him of a slap he once gave her. He does not plead; he fights on until he is killed. An old injury, never repaired, returns at the worst moment.",
+    "text": "\"Every one has something to boast of,\" says Gunnar, \"and I will ask thee no more for this.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "When you hear something damning about a colleague secondhand, check it with them directly before you act on it.",
+    "meaning": "Mord Valgardsson feeds Njal's sons lies about their foster-brother Hoskuld, whom Njal loves. They kill Hoskuld, an innocent and generous man, and the killing sets the saga's final disaster in motion. The saga shows rumour as a weapon as deadly as any axe.",
+    "text": "A whispering schemer can undo years of careful peace",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next tough negotiation, decide in advance what you will not say, however tempting a jab may be.",
+    "meaning": "At the Althing a huge compensation for Hoskuld is nearly agreed. Then Flosi and Skarphedinn trade insults over a silk garment laid on the money and a pair of breeches, and the settlement collapses (ch. 122). The burning follows from that moment of pride.",
+    "text": "One sneer at the settlement table cost everyone everything",
+    "type": "idea"
+   },
+   {
+    "apply": "When your team is split, agree on one shared rule everyone follows, even if nobody gets exactly their way.",
+    "meaning": "When Christians and pagans threaten to split the Althing in the year 1000, lawspeaker Thorgeir rules that all must take one law: Christianity, with some pagan customs allowed in private. The saga treats keeping a single law as more vital than who won the argument.",
+    "text": "Iceland chose one law over two faiths",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one line you will not cross at work, whatever it costs, so the choice is made before the pressure comes.",
+    "meaning": "Flosi and his men set Njal's house on fire and offer to let him leave (ch. 128). Njal refuses, choosing death with his family over life without honour. To the saga's audience this was dignity, not despair.",
+    "text": "\"I will not go out,\" said Njal, \"for I am an old man, and little fitted to avenge my sons, but I will not live in shame.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Tell one person who has stood by you this week, plainly, that you noticed and are grateful.",
+    "meaning": "Bergthora is also allowed to leave the burning house and will not. She and Njal lie down together under an ox-hide with their grandson Thord. Her loyalty, fierce throughout the saga, ends in a kept promise.",
+    "text": "\"I was given away to Njal young,\" said Bergthora, \"and I have promised him this, that we would both share the same fate.\"",
+    "type": "quote"
+   },
+   {
+    "apply": "Reach out to someone you fell out with professionally and propose a fresh start, with no score-settling.",
+    "meaning": "Kari, who escaped the fire, spends years hunting the burners. In the last chapter he is shipwrecked near Flosi's home; Flosi greets him with a kiss, and the two make peace (ch. 158). After all the killing, the saga ends not in victory but in reconciliation.",
+    "text": "Then they were atoned with a full atonement.",
+    "type": "quote"
+   }
+  ],
+  "color": "#3a2410",
+  "createdAt": 1798822521800,
+  "library": "history",
+  "order": 996,
+  "shelf": "warrior",
+  "source": "hourly",
+  "title": "Njal's Saga"
  }
 ]
