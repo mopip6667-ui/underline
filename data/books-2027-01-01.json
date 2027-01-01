@@ -1358,5 +1358,90 @@
     "apply": "Pair one risk-reduction step this week with one written plan for what you'll do if the risk happens anyway."
    }
   ]
+ },
+ {
+  "id": "novum-organum-2027010116",
+  "title": "Novum Organum",
+  "author": "Francis Bacon",
+  "color": "#123a4a",
+  "library": "science",
+  "shelf": "pioneers",
+  "cards": [
+   {
+    "type": "quote",
+    "text": "Man, as the minister and interpreter of nature, does and understands as much as his observations on the order of nature",
+    "meaning": "Bacon opens his 1620 manifesto by limiting what we can claim to know: only what we have actually observed. He wanted to replace inherited authority, chiefly Aristotle, with patient study of how things really behave.",
+    "apply": "Before your next forecast or pitch, list which claims rest on data you have seen and which rest on assumptions. Label them separately."
+   },
+   {
+    "type": "quote",
+    "text": "Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect",
+    "meaning": "This line is often cited as a root of the slogan 'knowledge is power'. For Bacon, understanding causes is practical: if you don't know why something happens, you can't make it happen again on purpose.",
+    "apply": "Pick one result your team got this quarter, good or bad, and write down its real cause. If you can't name it, you can't repeat it."
+   },
+   {
+    "type": "idea",
+    "text": "To command nature, you must first obey it",
+    "meaning": "Bacon says nature is only mastered by submitting to its rules. Wishful thinking and force fail; working with the grain of reality succeeds. The line returns at the end of Book I as 'nature is only to be commanded by obeying her.'",
+    "apply": "Identify one constraint you keep fighting at work, like a market cycle or a process limit, and redesign your plan around it instead."
+   },
+   {
+    "type": "idea",
+    "text": "Don't leap from a few facts to grand conclusions",
+    "meaning": "Bacon describes two ways to seek truth. The common one jumps from a handful of particulars straight to sweeping axioms. His way climbs slowly, step by step, to general laws, testing each rung on the way up.",
+    "apply": "When a single data point suggests a big trend, find two more independent data points before you present it as a conclusion."
+   },
+   {
+    "type": "quote",
+    "text": "Four species of idols beset the human mind",
+    "meaning": "Bacon's 'idols' are false images that distort thinking: of the Tribe, the Den, the Market and the Theatre. Centuries before behavioural psychology, he catalogued systematic errors of judgment and argued we must know them to reason well.",
+    "apply": "Keep a short list of your own recurring thinking errors. Review it before any decision with real money or reputation at stake."
+   },
+   {
+    "type": "quote",
+    "text": "the human mind resembles those uneven mirrors which impart their own properties to different objects",
+    "meaning": "Idols of the Tribe are errors shared by all humans: we see more order than exists, favour what we hope is true and trust our senses too far. The mind doesn't reflect the world cleanly; it bends it.",
+    "apply": "When a pattern in a chart looks obvious, ask a colleague to argue it's noise. See whether the pattern survives."
+   },
+   {
+    "type": "idea",
+    "text": "Everyone sees the world from their own private cave",
+    "meaning": "Idols of the Den are personal biases from temperament, education and habit. Bacon says each of us has a den that 'intercepts and corrupts the light of nature', so specialists tend to see everything through their own field.",
+    "apply": "On your next analysis, ask someone from a different function to review it. Note what they notice that you missed."
+   },
+   {
+    "type": "idea",
+    "text": "Loose words create false thinking",
+    "meaning": "Idols of the Market arise from how people talk to one another. Vague or misapplied words make us argue about names instead of things, and believe in categories that don't really exist. Bacon thought these were the most troublesome idols.",
+    "apply": "Define your team's fuzziest buzzword in one precise sentence. If nobody agrees on the definition, stop using it in decisions."
+   },
+   {
+    "type": "idea",
+    "text": "Inherited theories can be stage plays, not truth",
+    "meaning": "Idols of the Theatre come from philosophical systems and dogmas. Bacon compares received philosophies to plays: elegant invented worlds that feel convincing but were never tested against nature.",
+    "apply": "Name one framework your industry takes for granted. Look for one hard piece of evidence that would confirm or break it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Once we hold an opinion, we bend all evidence to fit",
+    "meaning": "Bacon describes confirmation bias: the mind 'forces everything else to add fresh support and confirmation', noticing agreeing cases and ignoring or explaining away contrary ones, even when the contrary ones are more numerous.",
+    "apply": "For a thesis you hold, write down the three strongest facts against it. Treat that list as seriously as your bull case."
+   },
+   {
+    "type": "idea",
+    "text": "Be the bee, not the ant or the spider",
+    "meaning": "Bacon says pure experimenters are like ants, piling up facts, and pure theorists like spiders, spinning webs from themselves. The bee is the model: it gathers material from the field and then transforms it by its own effort.",
+    "apply": "Pair your next data pull with a written interpretation. Don't send raw numbers without a view, or a view without numbers."
+   },
+   {
+    "type": "quote",
+    "text": "printing, gunpowder, and the compass ... have changed the appearance and state of the whole world",
+    "meaning": "Bacon points to three inventions unknown to the ancients as proof that discovery, not inherited learning, transforms life. He argued that systematic inquiry would produce many more such breakthroughs, which inspired the Royal Society.",
+    "apply": "Spend 30 minutes studying one technology that could reshape your sector within a decade. Note one way it could change your work."
+   }
+  ],
+  "order": 1001,
+  "source": "hourly",
+  "createdAt": 1798840492219
  }
 ]
