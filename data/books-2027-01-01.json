@@ -338,5 +338,90 @@
   "source": "hourly",
   "title": "The Cost Disease",
   "id": "the-cost-disease-2027010103"
+ },
+ {
+  "id": "the-hidden-brain-2027010104",
+  "author": "Shankar Vedantam",
+  "cards": [
+   {
+    "apply": "Before one decision this week, write down the gut call first, then the reasoning. Notice where the story was built after the fact.",
+    "meaning": "Vedantam uses 'the hidden brain' for the fast, automatic mental processes that shape choices before deliberate thought weighs in. They are efficient shortcuts, but they act without asking permission, so good intentions alone don't control behaviour.",
+    "text": "Most of your judgments happen below conscious awareness.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a hire or promotion, assume bias is present by default and ask what process would catch it.",
+    "meaning": "The book's point is that biased associations come from pattern-learning minds soaking up their surroundings. People who sincerely hold fair values can still act on skewed associations, which is why calling it villainy misses how it works.",
+    "text": "Unconscious bias is ordinary brain wiring, not a moral failing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look at who appears in your team's slides, examples and case studies. Adjust one deck so the default picture is broader.",
+    "meaning": "Vedantam describes research finding that very young children already show preferences tied to race and group. No one has to teach this deliberately; the mind absorbs which groups appear where and in what roles.",
+    "text": "Children pick up social associations remarkably early.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one Implicit Association Test online this week. Treat the result as data on your defaults, not a verdict on your character.",
+    "meaning": "Tools like the Implicit Association Test measure how quickly people pair concepts, revealing associations that self-reports miss. The gap matters because fast reactions, not stated values, often drive split-second behaviour.",
+    "text": "What we say we believe and how we react can diverge.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next fire drill or incident, be the one who acts first. On teams, assign a clear decision-maker before a crisis hits.",
+    "meaning": "Drawing on disaster research, Vedantam argues that panic is rarer than we think. People in danger often mill about, look to others for cues and delay leaving, so a passive group can keep everyone in harm's way.",
+    "text": "In a crisis, people follow the crowd rather than stampede.",
+    "type": "idea"
+   },
+   {
+    "apply": "When pitching a cause or a project, lead with one concrete customer or case, then show the scale.",
+    "meaning": "He draws on research showing compassion shrinks as the number of victims grows. A single identifiable person triggers empathy, while large statistics feel abstract, which helps explain apathy toward mass suffering.",
+    "text": "One face moves us; a million victims numbs us.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one recent performance rating or credit assignment. Ask whether the same work from a different person would get the same score.",
+    "meaning": "Vedantam tells of a scientist who transitioned and found colleagues judged his work differently afterward. The same person, same ability, received different credit, exposing how expectations colour evaluation.",
+    "text": "Treating someone as a different gender reveals hidden bias.",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next pitch or interview panel, score the substance in writing before discussing anyone's presence or polish.",
+    "meaning": "The book covers research suggesting that quick judgments of appearance, like who looks competent, influence votes and verdicts. Such impressions form in a fraction of a second and feel like reasoned conclusions.",
+    "text": "Snap impressions of faces sway serious decisions.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the three groups whose opinions shape your views most. Seek out one credible source from outside them this week.",
+    "meaning": "Vedantam stresses that belonging and group loyalty exert enormous unseen force. People rarely notice how much of their conviction comes from the company they keep rather than independent judgment.",
+    "text": "Groups can quietly pull ordinary people toward extremes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Add one structured step, like a fixed scorecard, to a recurring decision such as vendor selection or hiring.",
+    "meaning": "Because the hidden brain acts automatically, he argues that effort and willpower are weak fixes. Structures that limit its influence, such as clear criteria and checks, work better than resolving to be fair.",
+    "text": "Good intentions don't beat bias; good systems do.",
+    "type": "idea"
+   },
+   {
+    "apply": "Change one environment you control: reorder a meeting so junior voices speak first, or rotate who presents.",
+    "meaning": "Knowing about bias is a start, but the book suggests the real lever is changing environments and habits so better defaults form. Exposure to counter-examples can gradually reshape associations.",
+    "text": "Awareness helps most when it changes the setup.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you feel certain about a person this week, pause and ask what evidence you would need to change your mind.",
+    "meaning": "Vedantam's closing message is that everyone has a hidden brain, so the wise response is to doubt first impressions and build in safeguards, rather than assume you are the exception.",
+    "text": "Humility about your own mind is the practical takeaway.",
+    "type": "idea"
+   }
+  ],
+  "color": "#3a1430",
+  "createdAt": 1798797202883,
+  "library": "psych",
+  "order": 989,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "The Hidden Brain"
  }
 ]
