@@ -1103,5 +1103,90 @@
     "apply": "When you read a company's founder myth or an analyst's glowing thesis, seek one sceptical source before you believe it."
    }
   ]
+ },
+ {
+  "author": "The reforming caliph",
+  "cards": [
+   {
+    "apply": "Ask who shaped your judgement most early in your career. Spend an hour this week with someone whose standards you want to absorb.",
+    "meaning": "Umar was an Umayyad prince, related through his mother to the caliph Umar ibn al-Khattab. He studied with the scholars of Medina as a young man, and that schooling in law and piety would shape how he later ruled.",
+    "text": "A prince raised in privilege, shaped in Medina",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next big decision, name three people who would disagree with you and ask them first.",
+    "meaning": "Made governor of Medina under al-Walid I, Umar set up a council of local jurists and consulted them before acting. He also oversaw the rebuilding and enlargement of the Prophet's Mosque.",
+    "text": "As governor, he governed with a council",
+    "type": "idea"
+   },
+   {
+    "apply": "When you hand over a role, write the succession down early and choose for character, not seniority.",
+    "meaning": "Caliph Sulayman named Umar as his successor in a sealed testament, reportedly on the advice of the scholar Raja ibn Haywa. Umar, passed over by the usual family order, was reportedly reluctant to take the role.",
+    "text": "He became caliph by a sealed will, not ambition",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one privilege you quietly enjoy at work that you'd criticise in others. Give it up or make it fair.",
+    "meaning": "Umar returned lands and wealth that his own clan had taken, beginning with his family's estates. Reforming others while keeping your own perks would have cost him all credibility.",
+    "text": "He started reform at home, with his own family",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for a rule at work kept alive only because it earns money, though it breaks your stated principles. Raise it.",
+    "meaning": "Governors had kept charging the jizya on new non-Arab Muslims (mawali) to protect revenue. Umar ordered it stopped, reportedly saying Muhammad was sent to call people, not to collect taxes.",
+    "text": "Converts should not pay the non-Muslim tax",
+    "type": "idea"
+   },
+   {
+    "apply": "Check whether newer team members get the same credit and access as the old guard. Fix one gap this week.",
+    "meaning": "Much unrest under the Umayyads came from mawali being treated as second-class believers. Umar's push for equal status among Muslims tried to heal a grievance that later helped fuel the Abbasid revolution.",
+    "text": "Treat non-Arab Muslims as full equals",
+    "type": "idea"
+   },
+   {
+    "apply": "Drop one ritual of blame your team repeats about a past rival or failure. Replace it with a lesson learned.",
+    "meaning": "Umayyad preachers had for decades cursed Ali ibn Abi Talib in Friday sermons. Umar abolished the practice, a step toward reconciling the community rather than feeding old hatreds.",
+    "text": "He ended the cursing of Ali from the pulpits",
+    "type": "idea"
+   },
+   {
+    "apply": "Audit your projects for a 'siege' you keep funding out of pride. Decide this week whether to withdraw.",
+    "meaning": "Umar inherited the failing siege of Constantinople (717–718) and recalled the exhausted forces. He favoured consolidation and sound rule at home over costly new conquests.",
+    "text": "He pulled the army back from Constantinople",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one piece of know-how that lives only in someone's head on your team. Get it written down this week.",
+    "meaning": "Umar wrote to scholars, including Abu Bakr ibn Hazm in Medina, urging them to record hadith before the learned died out. It helped start the systematic collection of the traditions.",
+    "text": "He ordered the prophetic traditions written down",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate company and personal resources cleanly, even in small things. People notice the small things.",
+    "meaning": "Sources describe Umar cutting court luxury and living plainly, separating state property from his own. Later tradition adds stories, such as putting out a state lamp for private talk, that may be embellished.",
+    "text": "Austerity as a signal, not just a virtue",
+    "type": "idea"
+   },
+   {
+    "apply": "Reforms that depend on one leader die with them. Turn one of your best practices into a written team norm.",
+    "meaning": "Umar ruled only from 717 to 720 and died near Aleppo around age 38; some accounts claim his own clan poisoned him, which is unproven. Several of his reforms were reversed by his successors.",
+    "text": "A reign of barely two and a half years",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask what you'd want to be remembered for in your role. Pick one action this week that fits that answer.",
+    "meaning": "Many Sunni scholars honour Umar as a fifth rightly guided caliph after the first four. His name became shorthand for a ruler who put justice ahead of dynasty and revenue.",
+    "text": "Remembered as the 'fifth rightly guided caliph'",
+    "type": "idea"
+   }
+  ],
+  "color": "#1c2a4a",
+  "createdAt": 1798829599725,
+  "library": "history",
+  "order": 998,
+  "shelf": "islamic-empire",
+  "source": "hourly",
+  "title": "Umar ibn Abd al-Aziz",
+  "id": "umar-ibn-abd-al-aziz-2027010113"
  }
 ]
