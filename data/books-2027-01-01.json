@@ -1018,5 +1018,90 @@
   "shelf": "warrior",
   "source": "hourly",
   "title": "Njal's Saga"
+ },
+ {
+  "id": "the-trial-of-socrates-2027010112",
+  "title": "The Trial of Socrates",
+  "author": "I. F. Stone",
+  "color": "#3a1a24",
+  "library": "mind",
+  "shelf": "greeks",
+  "order": 997,
+  "source": "hourly",
+  "createdAt": 1798826013930,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A journalist retries history's most famous trial",
+    "meaning": "I. F. Stone, the veteran American journalist, learned ancient Greek late in life to investigate how Athens, the birthplace of free speech, could execute Socrates in 399 BC. He reads the case as a reporter would: motives, politics and what the sources leave out.",
+    "apply": "Pick one settled story in your field and reread the primary documents yourself this week. Note anything the usual summary skips."
+   },
+   {
+    "type": "idea",
+    "text": "The real charge was politics, not piety",
+    "meaning": "Socrates was formally accused of impiety and corrupting the young. Stone argues the deeper grievance was political: his circle had included Alcibiades and Critias, whose betrayals and oligarchic coups had brought Athens disaster and terror.",
+    "apply": "When a dispute's stated reason feels thin, list the history behind it. The real issue is often an older grievance no one names."
+   },
+   {
+    "type": "idea",
+    "text": "Socrates had contempt for rule by the many",
+    "meaning": "Stone shows Socrates, in Plato and Xenophon, repeatedly comparing the people to a herd that needs an expert shepherd. He mocked choosing officials by lot and doubted that ordinary citizens could govern themselves.",
+    "apply": "Notice where you dismiss a group's judgment as uninformed. Ask what they know firsthand that your expertise misses."
+   },
+   {
+    "type": "idea",
+    "text": "Two coups made Athens afraid",
+    "meaning": "In 411 and 404 BC oligarchs overthrew the democracy; the second regime, the Thirty, led by Socrates' former associate Critias, killed many citizens. By 399 the restored democracy saw Socrates' teaching as a seedbed for another takeover.",
+    "apply": "Before judging a harsh decision in a company's past, reconstruct what its leaders had just lived through. Fear shapes policy."
+   },
+   {
+    "type": "idea",
+    "text": "An amnesty forced an indirect charge",
+    "meaning": "After the Thirty fell, Athens declared an amnesty in 403 BC barring prosecutions for earlier political acts. Stone argues this is why the accusers framed their case as religion and corruption of youth rather than treason.",
+    "apply": "When rules block the honest argument, people disguise it. In negotiations, probe what the other side cannot say out loud."
+   },
+   {
+    "type": "idea",
+    "text": "The Thersites story reveals his politics",
+    "meaning": "Xenophon reports the accusation that Socrates liked quoting Homer's Odysseus, who beat the commoner Thersites for speaking up in the assembly. Stone treats this as a telling window into Socrates' view of ordinary citizens.",
+    "apply": "Pay attention to which stories a leader repeats. Favourite anecdotes often reveal their real values better than stated policy."
+   },
+   {
+    "type": "idea",
+    "text": "Three questions divided Socrates and Athens",
+    "meaning": "Stone frames the conflict around three disputes: what a political community is, what virtue is and whether it can be taught, and whether knowledge belongs to a few experts or to all citizens. Athens answered one way, Socrates another.",
+    "apply": "Map a recurring disagreement on your team into its underlying questions. You may find you disagree on premises, not conclusions."
+   },
+   {
+    "type": "idea",
+    "text": "He could have won by pleading free speech",
+    "meaning": "Stone's central claim: Socrates could likely have been acquitted by appealing to Athens's proud tradition of free speech, which the jurors cherished. He never did, Stone argues, because he did not believe in it as a principle.",
+    "apply": "Before a hard conversation, find the value your audience already holds that supports your case, and lead with it."
+   },
+   {
+    "type": "idea",
+    "text": "Socrates seemed to court the verdict",
+    "meaning": "In Plato's Apology, after conviction, Socrates proposes he be rewarded with free meals at public expense. Ancient sources say more jurors voted for death than for conviction, suggesting his defiance cost him votes.",
+    "apply": "Being right is not the same as persuading. Review one recent pitch and ask whether your tone lost support your facts had earned."
+   },
+   {
+    "type": "idea",
+    "text": "Old age and the wish to die well",
+    "meaning": "Stone weighs Xenophon's suggestion that Socrates, about seventy, preferred a dignified death to the decline of old age. He refused escape from prison, turning the trial into a lasting moral drama.",
+    "apply": "Decide in advance how you want to handle a career ending or exit. Choosing the terms yourself beats having them imposed."
+   },
+   {
+    "type": "idea",
+    "text": "Athens betrayed its own best principles",
+    "meaning": "Despite his critique of Socrates, Stone sides with free speech. Executing a man for his words was, in his view, a stain on Athens, which violated the very openness that made it great.",
+    "apply": "Defend the right of a colleague you disagree with to be heard in your next meeting. Open debate only works if it protects critics."
+   },
+   {
+    "type": "idea",
+    "text": "Read the martyr story with sceptical eyes",
+    "meaning": "Stone's method matters as much as his verdict: he challenges Plato's idealised portrait and weighs Xenophon and other sources. Historians dispute parts of his reading, but his questions sharpened the debate.",
+    "apply": "When you read a company's founder myth or an analyst's glowing thesis, seek one sceptical source before you believe it."
+   }
+  ]
  }
 ]
