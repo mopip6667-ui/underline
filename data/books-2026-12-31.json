@@ -1868,5 +1868,90 @@
     "apply": "Add one standing question to a weekly meeting: 'What did we do differently this week, and what margin did it use up?'"
    }
   ]
+ },
+ {
+  "id": "agricola-2026123122",
+  "title": "Agricola",
+  "author": "Tacitus",
+  "color": "#0f2d3a",
+  "library": "history",
+  "shelf": "rome",
+  "order": 983,
+  "source": "hourly",
+  "createdAt": 1798775749841,
+  "cards": [
+   {
+    "type": "quote",
+    "text": "We should have lost memory as well as voice, had it been as easy to forget as to keep silence.",
+    "meaning": "Tacitus opens with Domitian's fifteen years of terror, when books were burned and talk was watched. Writing his father-in-law's life is his way of taking memory back. (Church and Brodribb translation.)",
+    "apply": "Write down one decision your team made this quarter and why, before the reasons fade from memory."
+   },
+   {
+    "type": "idea",
+    "text": "Keep passion in proportion to your role",
+    "meaning": "As a young man in Massilia, Agricola fell hard for philosophy. Tacitus says his mother's good sense held him back from more than suited a Roman senator, and he kept the wisdom without the excess.",
+    "apply": "Pick one interest that pulls you off course and set it a fixed weekly slot instead of letting it sprawl."
+   },
+   {
+    "type": "idea",
+    "text": "Learn the trade under a demanding commander",
+    "meaning": "Agricola served his first tour in Britain under Suetonius Paulinus, around the time of Boudica's revolt. Tacitus says he used it to learn the province and the soldiers, not to chase pleasure or leave.",
+    "apply": "Ask the most exacting senior person you know if you can shadow one of their key meetings this week."
+   },
+   {
+    "type": "idea",
+    "text": "Give your boss the credit, and keep the results",
+    "meaning": "As a legion commander under Petillius Cerialis, Agricola put his successes down to his general's plans. Tacitus presents this modesty as what let his talent rise without envy.",
+    "apply": "In your next update, credit the person who set up your win by name, then state the result plainly."
+   },
+   {
+    "type": "quote",
+    "text": "He knew everything, but did not always act on his knowledge. Trifling errors he treated with leniency, serious offences with severity.",
+    "meaning": "As governor, Agricola began by reforming his own household and staff. He chose officials on merit and saved punishment for what mattered, which made the rules he kept firmly believable. (Church and Brodribb.)",
+    "apply": "Sort this week's team mistakes into trivial and serious. Let the first go and deal with one of the second properly."
+   },
+   {
+    "type": "idea",
+    "text": "Fix the abuses before you add new burdens",
+    "meaning": "Agricola eased the corn levy in Britain by ending the tricks officials used to profit from it, like making people buy back grain or haul it to far-off depots. Fairer rules made peace easier to keep.",
+    "apply": "Find one process where people pay a hidden cost, like a pointless approval step, and remove it."
+   },
+   {
+    "type": "quote",
+    "text": "All this in their ignorance they called civilisation, when it was but a part of their servitude.",
+    "meaning": "Agricola won over the Britons with temples, baths, Latin and the toga. Tacitus is sharply ironic: comforts can tie a people down more surely than soldiers can. (Church and Brodribb.)",
+    "apply": "Ask which perks in your job make it harder for you to leave or speak up, and whether you still choose them."
+   },
+   {
+    "type": "quote",
+    "text": "To ravage, to slaughter, to usurp under false titles, they call empire; and where they make a desert, they call it peace.",
+    "meaning": "Tacitus gives this to Calgacus, the Caledonian leader before the battle of Mons Graupius. The speech is Tacitus's own writing, not a record, and a Roman condemning Rome through an enemy's mouth. (Oxford translation.)",
+    "apply": "Check one claim your company makes about itself against what customers actually experience."
+   },
+   {
+    "type": "idea",
+    "text": "Victory at the edge of the known world",
+    "meaning": "Around AD 83 Agricola beat the Caledonians at Mons Graupius in northern Scotland. His fleet then sailed around the north coast, and Tacitus says this showed for certain that Britain is an island.",
+    "apply": "Finish one open project all the way and write up what it proved, so the result is on the record."
+   },
+   {
+    "type": "quote",
+    "text": "It is a principle of human nature to hate those whom we have injured",
+    "meaning": "Domitian greeted Agricola's victories with public joy and private alarm, then recalled him. Tacitus sees a ruler resenting the man he had wronged. Agricola survived by living quietly and modestly. (Oxford translation.)",
+    "apply": "If you've treated a colleague unfairly, notice any urge to think worse of them, and repair it instead."
+   },
+   {
+    "type": "idea",
+    "text": "Serve well under bad leaders, without needless martyrdom",
+    "meaning": "Tacitus argues that even under a bad emperor, a man can earn real greatness through duty, moderation and hard work. He contrasts this with those who won fame through showy deaths that helped no one.",
+    "apply": "When a leader frustrates you, pick one useful thing you can still deliver well this week and do it."
+   },
+   {
+    "type": "quote",
+    "text": "Whatever in Agricola was the object of our love, of our admiration, remains, and will remain in the minds of men",
+    "meaning": "The book ends as a eulogy. Agricola died in AD 93, and Tacitus says his character survives in memory and in writing longer than any statue. (Oxford translation.)",
+    "apply": "Write three sentences on what you'd want colleagues to say about your work, and check this week against them."
+   }
+  ]
  }
 ]
