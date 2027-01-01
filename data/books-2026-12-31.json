@@ -1783,5 +1783,90 @@
     "apply": "Pick one consumer company you follow as an analyst or investor and list which of these levers drives its sales."
    }
   ]
+ },
+ {
+  "id": "drift-into-failure-2026123121",
+  "title": "Drift into Failure",
+  "author": "Sidney Dekker",
+  "color": "#3a0e0e",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 982,
+  "source": "hourly",
+  "createdAt": 1798772009571,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Big failures rarely start with a broken part.",
+    "meaning": "Dekker argues that accidents in complex systems seldom come from one failed component or one bad actor. They grow out of many normal decisions that slowly eat away at safety margins, so hunting for the single broken piece misses how the system really failed.",
+    "apply": "Pick one recent incident at work and list three ordinary decisions that led up to it, not just the final error."
+   },
+   {
+    "type": "idea",
+    "text": "Drift happens in small, reasonable steps.",
+    "meaning": "Each departure from the original standard looks sensible at the time and is only a little different from the last one. Because every step is small, nobody notices the total distance travelled away from the safe design.",
+    "apply": "Compare one process you run today with how it was documented two years ago. Note every step that quietly changed."
+   },
+   {
+    "type": "idea",
+    "text": "Alaska 261: a maintenance interval stretched one approval at a time.",
+    "meaning": "Dekker studies the 2000 crash of Alaska Airlines Flight 261. Over years, lubrication and inspection intervals for the tail's jackscrew were extended, each change approved and justified, until a worn jackscrew failed in flight.",
+    "apply": "Find one control in your work (a review, a check, a covenant test) whose frequency has been relaxed. Ask who last tested whether that was safe."
+   },
+   {
+    "type": "idea",
+    "text": "Success is taken as proof that the shortcut is safe.",
+    "meaning": "When a trimmed margin produces no accident, the absence of failure is read as evidence it was fine. That success then justifies the next cut, so good outcomes quietly feed the drift toward disaster.",
+    "apply": "When a risky shortcut 'worked', write down whether you got it right or just got lucky before you repeat it."
+   },
+   {
+    "type": "idea",
+    "text": "People do what makes sense to them at the time.",
+    "meaning": "Dekker uses the idea of local rationality: decisions that look reckless in hindsight usually made sense given the goals, information and pressures people had then. To understand failure, reconstruct their view, not yours.",
+    "apply": "Before judging a colleague's bad call, ask them what they knew, what they were told to prioritise and what time pressure they faced."
+   },
+   {
+    "type": "idea",
+    "text": "Scarcity and competition push systems toward the edge.",
+    "meaning": "Organisations face constant pressure to be faster, cheaper and more efficient. Those pressures are legitimate, but they steadily trade away slack, and the trade is rarely made explicit or tracked.",
+    "apply": "In your next budget or deal discussion, name the buffer being cut and ask what would happen if it were needed."
+   },
+   {
+    "type": "idea",
+    "text": "Newtonian cause-and-effect thinking fails in complex systems.",
+    "meaning": "Dekker criticises the habit of treating accidents like machines: find the broken part, fix it, done. In complex systems, causes and effects are not proportional, and outcomes emerge from interactions rather than single components.",
+    "apply": "For one problem you're analysing, draw the relationships between parts instead of a single chain of cause and effect."
+   },
+   {
+    "type": "idea",
+    "text": "Complex systems have history: small things can grow huge.",
+    "meaning": "Complex systems are sensitive to their past and to small changes. A tiny, harmless-looking adjustment can combine with others and produce a large, surprising effect later, which is why drift is so hard to see from inside.",
+    "apply": "Keep a simple change log for a key model or process so that later you can trace how small tweaks added up."
+   },
+   {
+    "type": "idea",
+    "text": "Hindsight makes drift look obvious when it wasn't.",
+    "meaning": "After an accident the path to failure seems clear, so investigators ask why nobody saw it. Dekker warns that hindsight hides the uncertainty people faced and breeds easy blame instead of understanding.",
+    "apply": "In your next post-mortem, rule out phrases like 'should have known' and ask what signals were actually visible at the time."
+   },
+   {
+    "type": "idea",
+    "text": "Blaming individuals stops the learning.",
+    "meaning": "Punishing the person closest to the failure feels like accountability but leaves the pressures that produced the drift in place. Dekker argues real accountability means understanding and changing the system.",
+    "apply": "When something goes wrong on your team, ask 'what made this decision look right?' before asking 'who made it?'"
+   },
+   {
+    "type": "idea",
+    "text": "Fresh eyes and diverse views resist drift.",
+    "meaning": "Because insiders normalise small departures, Dekker values diversity of opinion: outsiders, newcomers and dissenters who can still see what has become invisible. Organisations that welcome those voices catch drift earlier.",
+    "apply": "Ask a new hire or someone from another team to review one of your routine processes and tell you what looks odd."
+   },
+   {
+    "type": "idea",
+    "text": "Watch the unremarkable decisions, not just the dramatic ones.",
+    "meaning": "Drift lives in everyday, boring choices that no one reviews. The way to resist it is to keep asking how normal work is changing and which safety margins are being traded for efficiency.",
+    "apply": "Add one standing question to a weekly meeting: 'What did we do differently this week, and what margin did it use up?'"
+   }
+  ]
  }
 ]
