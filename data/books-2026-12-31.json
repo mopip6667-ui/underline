@@ -1613,5 +1613,90 @@
     "apply": "When a crisis hits a market, ask who lost purchasing power and why, not just what supply fell."
    }
   ]
+ },
+ {
+  "id": "the-great-mental-models-2026123119",
+  "title": "The Great Mental Models",
+  "author": "Shane Parrish & Rhiannon Beaubien",
+  "color": "#3a1530",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 980,
+  "source": "hourly",
+  "createdAt": 1798764823302,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Collect a latticework of models from many fields",
+    "meaning": "A mental model is a simplified picture of how something works. Borrowing Charlie Munger's idea, Parrish argues that a few big models from many disciplines reduce blind spots, because one tool makes every problem look the same.",
+    "apply": "List the 3 frameworks you lean on most at work, then add one from a field outside yours to your next analysis."
+   },
+   {
+    "type": "quote",
+    "text": "A map is not the territory.",
+    "meaning": "The line is Alfred Korzybski's, the book's first model. Every map, model or financial statement leaves things out; that is what makes it useful, and also what makes it dangerous when reality changes and the map doesn't.",
+    "apply": "Before trusting a model or dashboard this week, write down two things it cannot see."
+   },
+   {
+    "type": "idea",
+    "text": "Know exactly where your circle of competence ends",
+    "meaning": "Inside your circle you know what you don't know and can decide fast. Outside it, you can't tell good information from bad. The size of the circle matters less than being honest about its edge.",
+    "apply": "Label each open decision 'inside' or 'outside' your circle; for every outside one, find someone who lives inside it."
+   },
+   {
+    "type": "idea",
+    "text": "Break problems down to first principles",
+    "meaning": "First-principles thinking strips a problem to the facts you're sure of, separating them from habits and assumptions. Rebuilding from those basics lets you find options that copying what others do never reveals.",
+    "apply": "Take one 'we've always done it this way' process and list which parts are true constraints and which are just assumptions."
+   },
+   {
+    "type": "idea",
+    "text": "Test ideas in your head before testing them in life",
+    "meaning": "Thought experiments, from Galileo to Einstein, let you explore what would happen without paying to find out. Carefully imagining the setup, the variables and the outcomes exposes flaws that plain intuition misses.",
+    "apply": "Before committing to a plan, write the 'what if' scenario where your key assumption is wrong and trace what happens."
+   },
+   {
+    "type": "idea",
+    "text": "Always ask: and then what?",
+    "meaning": "First-order thinking looks only at the immediate result. Second-order thinking follows consequences over time and across the system, where many 'obvious' solutions quietly backfire.",
+    "apply": "For your next proposal, add a line on the likely effects six months out and on the people it touches indirectly."
+   },
+   {
+    "type": "idea",
+    "text": "Think in probabilities, not certainties",
+    "meaning": "The world is uncertain, so Parrish urges estimating likelihoods and updating them as evidence arrives, the Bayesian habit. He also stresses fat tails and asymmetry: rare events and lopsided payoffs matter more than averages suggest.",
+    "apply": "On one forecast this week, write your confidence as a percentage and the evidence that would make you change it."
+   },
+   {
+    "type": "idea",
+    "text": "Invert: work backward from what would guarantee failure",
+    "meaning": "Munger often cites the mathematician Jacobi's 'invert, always invert'. Instead of asking how to succeed, ask what would make things fail, then avoid it. Removing stupidity is often easier than adding brilliance.",
+    "apply": "Write a quick pre-mortem for your main project: the five likeliest reasons it fails, and one guard against each."
+   },
+   {
+    "type": "idea",
+    "text": "Prefer the simplest explanation that fits the facts",
+    "meaning": "Occam's razor says that among competing explanations, the one needing fewest assumptions is more likely true. Simpler explanations are easier to test and harder to fool yourself with, though reality can still be complex.",
+    "apply": "When diagnosing a problem, rank explanations by how many assumptions each needs and check the simplest first."
+   },
+   {
+    "type": "idea",
+    "text": "Don't assume malice when carelessness explains it",
+    "meaning": "Hanlon's razor warns against reading bad intent into what is usually error, haste or ignorance. The name's origin is murky. Assuming malice wastes energy, damages relationships and blinds you to the real cause.",
+    "apply": "Next time a colleague's mistake annoys you, ask about their constraints before deciding what they meant."
+   },
+   {
+    "type": "idea",
+    "text": "Every model has limits, so use several together",
+    "meaning": "No model captures all of reality. Each one works in some situations and misleads in others, so the book advises checking problems against several models instead of forcing the world into your favourite.",
+    "apply": "Review one recent decision through two models from this book and note where they disagree."
+   },
+   {
+    "type": "idea",
+    "text": "Reflect on outcomes to keep your models honest",
+    "meaning": "Models only improve with feedback. Parrish encourages reviewing what happened against what you expected, so you learn from reality rather than from the story you tell yourself afterwards.",
+    "apply": "Start a simple decision journal: record expectations now, and set a date to compare them with results."
+   }
+  ]
  }
 ]
