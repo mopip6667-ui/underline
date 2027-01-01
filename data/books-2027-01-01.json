@@ -593,5 +593,90 @@
     "apply": "Review your recurring meetings and leave or shorten one that doesn't have a clear purpose or decision to make."
    }
   ]
+ },
+ {
+  "id": "boyd-2027010107",
+  "title": "Boyd: The Fighter Pilot Who Changed the Art of War",
+  "author": "Robert Coram",
+  "color": "#1f3a4a",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 992,
+  "source": "hourly",
+  "createdAt": 1798808034888,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Forty seconds from behind, or he paid you $40.",
+    "meaning": "As an instructor at the Fighter Weapons School at Nellis, Boyd had a standing bet: start on his tail, and he would reverse the position within 40 seconds. He rarely, if ever, lost. The legend mattered less than the reason: he had thought harder about air combat than anyone around him.",
+    "apply": "Pick one core skill in your job and write down the principles behind it, not just the steps. Teaching it forces you to understand it."
+   },
+   {
+    "type": "idea",
+    "text": "He turned dogfighting folklore into a written manual.",
+    "meaning": "Boyd's Aerial Attack Study codified fighter tactics as a set of moves and counter-moves at a time when the craft lived in pilots' heads and bar stories. It became a standard text for fighter tactics. Coram shows how turning tacit know-how into something explicit changed a whole field.",
+    "apply": "Document one process your team runs on tribal knowledge. A one-page playbook outlasts the person who carries it in their head."
+   },
+   {
+    "type": "idea",
+    "text": "Energy, not speed, decides who wins a fight.",
+    "meaning": "With mathematician Tom Christie, Boyd built energy-maneuverability theory: an aircraft's ability to gain or shed energy, measured as specific excess power, defines what it can do in combat. For the first time, fighters could be compared on paper, as numbers, before anyone flew them.",
+    "apply": "Find the one metric that actually drives outcomes in your sector, like free cash flow per share rather than revenue, and rank your coverage on it."
+   },
+   {
+    "type": "idea",
+    "text": "He borrowed the computer time he wasn't allowed to use.",
+    "meaning": "The E-M calculations needed huge amounts of computer time Boyd had no budget for, so he and Christie quietly ran them under other job codes at Eglin. An investigation into the 'stolen' time followed, and the theory's value largely carried the day. Coram presents it as Boyd's pattern: the work first, permission later.",
+    "apply": "Prototype the analysis before you ask for resources. A rough result in hand wins budget faster than a proposal does."
+   },
+   {
+    "type": "idea",
+    "text": "The data said America's fighters were worse than Soviet ones.",
+    "meaning": "Applying E-M theory to Soviet designs showed that U.S. jets were outclassed in much of the envelope that mattered. That uncomfortable finding fed into the design of the F-15. Boyd pushed to make it lighter and more agile instead of heavier and more complex.",
+    "apply": "Run your thesis against the strongest competitor, not the weakest. Benchmarking against the best shows where you really stand."
+   },
+   {
+    "type": "idea",
+    "text": "Lighter and cheaper beat heavier and gold-plated.",
+    "meaning": "Boyd and a small band of reformers, the 'Fighter Mafia,' including Pierre Sprey and Everest Riccioni, pushed for a lightweight fighter against the services' appetite for bigger, costlier planes. The effort helped lead to the F-16. Coram frames it as a fight against cost growth that adds weight without adding combat value.",
+    "apply": "Audit one product or model you own for features that add cost but not value. Cut one this week."
+   },
+   {
+    "type": "idea",
+    "text": "To be somebody, or to do something.",
+    "meaning": "Boyd told protégés they faced a fork: compromise to win promotions and recognition, or do what's right and pay for it in career terms. He chose 'to do' and retired a colonel. Coram treats this speech as the moral center of the book; the exact words vary by who recalls them.",
+    "apply": "Name one decision this month where the right call and the safe-for-your-career call differ. Decide which road you're on."
+   },
+   {
+    "type": "idea",
+    "text": "Observe, orient, decide, act, faster than the other side.",
+    "meaning": "Boyd's OODA loop says conflict is a contest of decision cycles. Whoever can observe, orient, decide and act faster and more accurately gets inside the opponent's loop, so the enemy is always reacting to a situation that has already changed.",
+    "apply": "Shorten one loop in your work: how fast market news reaches your model, or a client request reaches a reply. Speed compounds."
+   },
+   {
+    "type": "idea",
+    "text": "Orientation is the loop's most important step.",
+    "meaning": "For Boyd, 'orient' is where experience, culture, analysis and new information combine into a picture of reality. It shapes what you observe and how you decide. A fast loop with a wrong orientation only gets you to the wrong answer sooner.",
+    "apply": "Before your next big call, list the assumptions you're bringing to it. Ask a colleague which one they'd challenge."
+   },
+   {
+    "type": "idea",
+    "text": "To understand, break ideas apart and rebuild them.",
+    "meaning": "In his 1976 essay Destruction and Creation, Boyd argued that we form mental concepts, watch them drift from reality, then must shatter them and combine the pieces into new ones. He drew on Gödel, Heisenberg and the second law of thermodynamics to argue that any closed model eventually fails.",
+    "apply": "Take one view you hold strongly about a company or market and write the best case against it. Keep what survives."
+   },
+   {
+    "type": "idea",
+    "text": "Maneuver over attrition, in war and in business.",
+    "meaning": "Boyd's long briefing Patterns of Conflict, built from centuries of military history, argued for speed, surprise and disrupting the enemy's cohesion rather than grinding them down. It influenced the Marine Corps' shift to maneuver warfare and, Coram argues, thinking on the 1991 Gulf War.",
+    "apply": "When competing for a deal or client, look for the move a rival can't match quickly, rather than the same pitch done slightly better."
+   },
+   {
+    "type": "idea",
+    "text": "Genius, at a real personal cost.",
+    "meaning": "Coram doesn't hide the price: Boyd was abrasive, lived frugally, fought superiors constantly and put his family second to his work. He published little, and his ideas spread through briefings and loyal acolytes like Chuck Spinney. The book is a portrait of an outsider whose influence outran his rank.",
+    "apply": "Write down who carries your ideas forward. Invest an hour this week teaching one person what you know."
+   }
+  ]
  }
 ]
