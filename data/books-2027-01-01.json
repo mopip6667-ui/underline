@@ -83,5 +83,90 @@
     "apply": "This week, delay one gadget upgrade or pick a smaller option, and notice how little you miss."
    }
   ]
+ },
+ {
+  "id": "simple-rules-2027010101",
+  "author": "Donald Sull & Kathleen M. Eisenhardt",
+  "cards": [
+   {
+    "apply": "List the procedures your team follows for one recurring decision. Circle the two or three that actually drive the outcome and drop the rest for a month.",
+    "meaning": "Sull and Eisenhardt argue that when situations grow tangled, people pile on procedures and models. Instead, a handful of clear rules of thumb lets individuals and organisations act quickly and adapt, because the rules guide judgement rather than replace it.",
+    "text": "Complexity is best met with a few simple rules, not more.",
+    "type": "idea"
+   },
+   {
+    "apply": "Rewrite one vague team principle, like 'be customer focused', as a concrete rule someone could apply in a real meeting tomorrow.",
+    "meaning": "The authors set out what makes rules work: there are only a handful, they fit the specific people and situation using them, they apply to a well-defined activity, and they give clear guidance while leaving room for discretion.",
+    "text": "Good simple rules are few, tailored and concrete.",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask: what one decision, if made better, would most improve my results this quarter? Write rules only for that decision.",
+    "meaning": "Rules should not try to cover everything. The book says to first decide what will move the needle, then find the specific activity or decision that blocks progress, and write rules only for that point.",
+    "text": "Aim your rules at the bottleneck that matters most.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write three yes-or-no criteria for the deals, clients or projects you will even consider. Screen this week's inbox against them.",
+    "meaning": "Boundary rules help you pick among many options by saying which ones qualify. They turn a flood of choices into a short list, the way an investor might consider only firms that meet a few fixed criteria.",
+    "text": "Boundary rules define what's in and what's out.",
+    "type": "idea"
+   },
+   {
+    "apply": "Set one rule for ranking your task list, such as 'revenue-affecting work first', and apply it every morning this week.",
+    "meaning": "When you can't do everything, prioritising rules decide what comes first. They make trade-offs explicit in advance instead of leaving them to whoever argues loudest or whatever feels urgent.",
+    "text": "Prioritising rules rank options when resources run short.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next investment or project, write down the specific result that would make you stop, and put a review date on the calendar.",
+    "meaning": "Stopping rules guard against sunk costs and drift by deciding ahead of time when to exit a project, a position or a search. Fixing the trigger in advance removes the emotion from the moment.",
+    "text": "Stopping rules tell you when to quit or pull back.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write the three must-do steps for a task you often delegate, and hand them over with the next assignment instead of a long checklist.",
+    "meaning": "How-to rules set out the essentials of carrying out a task, without specifying every step. They capture the few practices that matter and leave the rest to the person doing the work.",
+    "text": "How-to rules cover the basics of getting something done.",
+    "type": "idea"
+   },
+   {
+    "apply": "Agree one hand-off rule with a colleague you depend on, such as when and how work passes between you, and test it this week.",
+    "meaning": "When several people or units must act together, coordination rules set how they interact. A few shared rules let groups move in step without constant meetings or top-down orders.",
+    "text": "Coordination rules keep people in sync without a central boss.",
+    "type": "idea"
+   },
+   {
+    "apply": "Pick one recurring task and fix its cadence, for example reviewing your portfolio or pipeline every Friday at 4 p.m.",
+    "meaning": "Timing rules govern when to act and how to pace work, such as deadlines, cycles and sequences. Matching the rhythm of your activity to the pace of your environment keeps you from moving too early or too late.",
+    "text": "Timing rules set the rhythm of action.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare your last complex forecast with a simple rule of thumb. Track both for a month and see which proves more accurate.",
+    "meaning": "The authors argue that in uncertain settings with limited information, simple rules often perform as well as or better than elaborate models, because complicated models can fit noise in past data and break on the future.",
+    "text": "Simple rules can beat complex models when data is thin.",
+    "type": "idea"
+   },
+   {
+    "apply": "Review your last five good decisions in one area and write down the rule each followed. Try the most common one deliberately.",
+    "meaning": "Rather than copying rules from others, the book urges people to draw them from their own experience, as patterns in what has worked. Rules are hypotheses to be tried, not commandments.",
+    "text": "Draw rules from your own experience, then test them.",
+    "type": "idea"
+   },
+   {
+    "apply": "Put a quarterly reminder to review your personal rules: keep, tweak or delete each one based on results.",
+    "meaning": "Simple rules are meant to evolve. The authors stress revisiting them as the environment shifts and as you learn, dropping those that no longer help and sharpening those that do.",
+    "text": "Keep revising your rules as conditions change.",
+    "type": "idea"
+   }
+  ],
+  "color": "#123a2e",
+  "createdAt": 1798786400050,
+  "library": "business",
+  "order": 986,
+  "shelf": "strategy",
+  "source": "hourly",
+  "title": "Simple Rules"
  }
 ]
