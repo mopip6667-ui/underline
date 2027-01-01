@@ -423,5 +423,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "The Hidden Brain"
+ },
+ {
+  "id": "competing-in-the-age-of-ai-2027010105",
+  "title": "Competing in the Age of AI",
+  "author": "Marco Iansiti and Karim R. Lakhani",
+  "color": "#0e2f4a",
+  "library": "finance",
+  "shelf": "tech",
+  "order": 990,
+  "source": "hourly",
+  "createdAt": 1798800790717,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "The AI factory is the new core of the firm",
+    "meaning": "Iansiti and Lakhani argue AI-first companies run on an 'AI factory': data pipelines, algorithms, an experimentation platform and shared software infrastructure. Decisions once made by people become automated, repeatable processes that improve with every use.",
+    "apply": "Pick one recurring decision your team makes by judgment. Write down what data would be needed to automate or score it."
+   },
+   {
+    "type": "idea",
+    "text": "Digital firms escape the old limits of scale, scope and learning",
+    "meaning": "Traditional operating models hit diminishing returns as they grow: more complexity, more managers, slower learning. When software and data sit in the critical path, serving the next customer costs little, so value can keep rising with scale.",
+    "apply": "When you model a company, ask whether its margins rise or fall as volume grows. Note which costs are digital and which still scale with headcount."
+   },
+   {
+    "type": "idea",
+    "text": "Ant Financial shows what a bank without bank limits looks like",
+    "meaning": "The book's lead case is Ant Financial, which serves hundreds of millions of customers through apps run largely by algorithms. Loans, risk checks and customer service happen with far fewer people per customer than at a traditional bank.",
+    "apply": "Compare revenue per employee for a digital lender and a legacy bank you follow. Ask what it implies for each one's cost structure."
+   },
+   {
+    "type": "idea",
+    "text": "When digital and traditional firms collide, the old model loses",
+    "meaning": "The authors call these meetings 'collisions': digital operating models enter industries like hotels, retail or banking and compete on a different cost and learning curve. Incumbents often lose, because they are fighting a different kind of company, not just a better product.",
+    "apply": "List the digital players now entering your industry. For each one, write the specific constraint of yours that they don't have."
+   },
+   {
+    "type": "idea",
+    "text": "Network and learning effects do the compounding",
+    "meaning": "More users make a network more valuable, and more data makes its algorithms better. Together these loops let AI-driven firms pull ahead quickly, which is why the book treats them as the main engines of value creation.",
+    "apply": "In your next company analysis, state whether there is a network effect, a learning effect, both, or neither, and give one piece of evidence."
+   },
+   {
+    "type": "idea",
+    "text": "Not all networks defend equally well",
+    "meaning": "A network's strength depends on its structure. Clustered networks, where users mostly need local connections, are easier to attack; multihoming and disintermediation let users and suppliers leak away; bridging to other networks can add strength.",
+    "apply": "Check whether customers of a platform you hold or cover multihome with rivals. High multihoming means a weaker moat than user counts suggest."
+   },
+   {
+    "type": "idea",
+    "text": "Creating value isn't the same as capturing it",
+    "meaning": "A firm can build a huge network and still struggle to profit if users can route around it or rivals copy it. The authors separate value creation from value capture and urge leaders to design for both.",
+    "apply": "For one product, write how it creates value and, separately, how it captures it. If the second line is vague, flag it."
+   },
+   {
+    "type": "idea",
+    "text": "Break the silos: one data platform across the company",
+    "meaning": "Traditional firms organise around product lines, each with its own data and systems. AI-first firms build a common data and software platform that every unit draws on, so an improvement in one place spreads everywhere.",
+    "apply": "Find one dataset your team keeps in a spreadsheet that another team also needs. Propose putting it in a shared, documented place."
+   },
+   {
+    "type": "idea",
+    "text": "Experiment constantly, at scale",
+    "meaning": "An experimentation platform lets a firm test changes on real users, measure the effect and roll out the winners quickly. Learning becomes a routine process rather than an occasional project.",
+    "apply": "Before your next change to a report, pitch or process, define what result would tell you it worked and check it afterwards."
+   },
+   {
+    "type": "idea",
+    "text": "Microsoft rebuilt its operating model, not just its products",
+    "meaning": "The book describes Microsoft's shift under Satya Nadella toward cloud services and a shared data and engineering foundation. The lesson is that established firms can transform, but it takes rebuilding how work is organised, not buying a few AI tools.",
+    "apply": "Judge a legacy company's 'AI strategy' by whether it changes its org chart and data systems, not by its press releases."
+   },
+   {
+    "type": "idea",
+    "text": "Scale without limits brings new responsibilities",
+    "meaning": "When algorithms serve millions, errors and bias spread just as fast. The authors discuss privacy, security, algorithmic bias and the concentration of power in hub firms as problems leaders and regulators must take seriously.",
+    "apply": "Add one line on data, bias or regulatory risk to your next investment memo on a data-heavy company."
+   },
+   {
+    "type": "idea",
+    "text": "Leaders must learn a new playbook",
+    "meaning": "The closing advice is that managers need to understand how data, networks and algorithms shape competition. Strategy now depends on seeing how digital operating models reshape industries, not just on product and positioning.",
+    "apply": "Spend an hour this week mapping how data flows through your company and where it drives decisions today."
+   }
+  ]
  }
 ]
