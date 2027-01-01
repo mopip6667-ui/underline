@@ -253,5 +253,90 @@
     "apply": "Identify one outdated practice in your field and ask what useful habit it left behind. Keep that habit deliberately."
    }
   ]
+ },
+ {
+  "author": "William J. Baumol",
+  "cards": [
+   {
+    "apply": "Pick one cost line in a portfolio company or budget that is mostly skilled labour and chart its growth against CPI over ten years.",
+    "meaning": "Baumol's core claim: healthcare, education and live performance run on human time that is hard to speed up. As wages rise across the economy, the cost of these services climbs faster than prices in general.",
+    "text": "Labour-heavy services get dearer because they resist productivity gains.",
+    "type": "idea"
+   },
+   {
+    "apply": "List the tasks in your own job that take as long as they did ten years ago. Those are where your costs will keep creeping up.",
+    "meaning": "The idea began with Baumol and William Bowen's 1960s study of the performing arts. A Beethoven quartet takes as many musicians and as long to play as it did in his day, while factory output per worker has multiplied.",
+    "text": "A string quartet still needs four players and the same minutes.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you model a services business, link wage growth to economy-wide wages, not to that firm's own productivity.",
+    "meaning": "Nurses, teachers and police must be paid enough not to leave for more productive industries. So their pay tracks the wider economy, and cost per patient or pupil rises even if nothing about the work changes.",
+    "text": "Wages rise everywhere, even where productivity stands still.",
+    "type": "idea"
+   },
+   {
+    "apply": "Sort the companies you follow into progressive and stagnant buckets, and check whether their margins behave as the split predicts.",
+    "meaning": "Baumol splits the economy in two. In progressive sectors like manufacturing and computing, technology cuts labour per unit. In stagnant ones, the human work is the product, so savings come slowly.",
+    "text": "Some sectors are 'progressive', others 'stagnant'.",
+    "type": "idea"
+   },
+   {
+    "apply": "Compare the real price change of one gadget and one service you bought in 2015 and today, and note the gap.",
+    "meaning": "The book's subtitle states the pattern. Electronics, appliances and many goods fall in real price year after year, while hospital stays, tuition and legal fees rise faster than inflation.",
+    "text": "That's why computers get cheaper and health care doesn't.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before calling a rising cost unaffordable, measure it as a share of rising income, not as a raw number.",
+    "meaning": "Because productivity keeps growing in the progressive sector, total output per person rises. Baumol argues society can afford costlier care and schooling and still have more of everything else.",
+    "text": "Rising service costs don't mean we're getting poorer.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time a cost cut is proposed for a labour-heavy service, ask whether the rise is waste or simply the cost disease.",
+    "meaning": "Baumol warns that leaders who read rising costs as pure waste may cut or ration vital services. He sees that reaction, not the costs themselves, as the serious threat to quality of life.",
+    "text": "The real danger is panic, not the price tags.",
+    "type": "idea"
+   },
+   {
+    "apply": "In any process you manage, find the step that automation hasn't touched; it will soon be most of your cost.",
+    "meaning": "Many activities combine a fast-improving part and a stubborn human part. As the fast part gets cheap, the stubborn part becomes most of the cost, so the whole activity starts to behave like a stagnant one.",
+    "text": "Mixed activities end up dominated by their slowest parts.",
+    "type": "idea"
+   },
+   {
+    "apply": "When a company's revenue mix moves toward services, value it with the slower productivity curve that services carry.",
+    "meaning": "As goods get cheaper, a growing share of national income goes to health, education and other services. Baumol treats this as a natural result of productivity, not a sign that the economy is failing.",
+    "text": "Shifting spending to services is a sign of growth.",
+    "type": "idea"
+   },
+   {
+    "apply": "Separate one-off savings from trend changes when you review any turnaround plan; only the second moves the long-run line.",
+    "meaning": "Baumol accepts that health systems can waste money through errors and poor management. Fixing that gives a one-time saving, but the underlying upward drift in costs remains.",
+    "text": "Waste is real, but cutting it won't cure the disease.",
+    "type": "idea"
+   },
+   {
+    "apply": "For one growth theme you like, write down a harm that the same cheapening technology could make easier.",
+    "meaning": "The book notes a darker side: productivity that makes goods cheap also lowers the cost of harmful things, from pollution to weapons. Growth brings new risks alongside new wealth.",
+    "text": "The same progress makes destruction cheaper too.",
+    "type": "idea"
+   },
+   {
+    "apply": "Update your household or team budget so health and education lines grow a few points above inflation each year.",
+    "meaning": "The practical lesson is to expect care, schooling and skilled help to take a larger slice of spending over time. Planning for that avoids nasty surprises for families, firms and governments.",
+    "text": "Plan budgets assuming services will keep outpacing inflation.",
+    "type": "idea"
+   }
+  ],
+  "color": "#2f3a10",
+  "createdAt": 1798793640311,
+  "library": "finance",
+  "order": 988,
+  "shelf": "healthcare",
+  "source": "hourly",
+  "title": "The Cost Disease",
+  "id": "the-cost-disease-2027010103"
  }
 ]
