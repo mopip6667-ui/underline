@@ -763,5 +763,90 @@
     "apply": "Keep a short daily log of your key decisions and why you made them. Reread it monthly to see how your judgement is holding up."
    }
   ]
+ },
+ {
+  "id": "the-economy-of-cities-2027010109",
+  "title": "The Economy of Cities",
+  "author": "Jane Jacobs",
+  "color": "#2a1238",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 994,
+  "source": "hourly",
+  "createdAt": 1798815263309,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Cities come first; the countryside develops from them.",
+    "meaning": "Jacobs flips the usual story that farming came first and cities later. She argues early trading settlements created agriculture, and that rural productivity still comes from city-made tools and methods. Archaeologists dispute her 'cities first' thesis, but it frames the book.",
+    "apply": "When you assess a region, ask which nearby city supplies its tools, credit and buyers. Rural land values usually ride on that link."
+   },
+   {
+    "type": "idea",
+    "text": "New work grows by adding to old work.",
+    "meaning": "Economies develop when someone takes an existing activity and adds a new kind of work to it. A dressmaker starts making brassieres; an abrasives firm moves into tape. Each addition widens the division of labour that later additions can build on.",
+    "apply": "List one skill your team already has and one adjacent product or service it could add. Pitch the smallest test of it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Development is messy, and the mess is the point.",
+    "meaning": "Trial and error, duplication and small failed ventures look wasteful. Jacobs argues they are how new work gets discovered. An economy tuned only for efficiency at what it already does loses the slack that invention needs.",
+    "apply": "Protect one small, 'inefficient' experiment in your budget instead of cutting it. Judge it by what it teaches, not its first-year return."
+   },
+   {
+    "type": "idea",
+    "text": "Manchester was efficient; Birmingham was adaptable.",
+    "meaning": "Nineteenth-century Manchester specialised in huge cotton mills and looked like the future. Birmingham's many small, varied workshops looked backward. Jacobs argues Birmingham kept generating new industries while Manchester stagnated once cotton peaked.",
+    "apply": "Check a market you invest in: how concentrated is employment in one sector? Weight diversified small-business bases higher for resilience."
+   },
+   {
+    "type": "idea",
+    "text": "Breakaways are how new firms are born.",
+    "meaning": "Many new enterprises start when employees leave an existing company to do a piece of its work on their own. Cities with lots of such breakaways keep multiplying firms and niches. Suppress them and the economy stops branching.",
+    "apply": "Map where the founders in your sector came from. Cities and companies that spawn many spinoffs are signals of future demand for space."
+   },
+   {
+    "type": "idea",
+    "text": "Cities grow explosively by replacing imports.",
+    "meaning": "Jacobs' central mechanism: a city starts making locally what it used to import. That frees its earnings to buy new, different imports, and adds whole layers of local work. Bursts of import replacement explain sudden city booms.",
+    "apply": "Look for a city now producing what it used to ship in, such as new local suppliers to a big employer. That is often early evidence of a real growth phase."
+   },
+   {
+    "type": "idea",
+    "text": "Exports earn the money; local work multiplies it.",
+    "meaning": "A city's exports pay for its imports, but most of its jobs serve the city itself. As export work grows, it pulls in suppliers and services that later become exports in their own right. Growth compounds through these feedback loops.",
+    "apply": "For a target market, split jobs into export base and local services. A growing, varied export base supports durable rent growth."
+   },
+   {
+    "type": "idea",
+    "text": "A stagnant city stops adding new work.",
+    "meaning": "Cities decline not because old industries die, which is normal, but because new work stops appearing to replace them. The warning sign is a city living off a few mature exports with little new experimentation underneath.",
+    "apply": "Flag any holding that depends on one mature industry's employer. Ask what will fill the space if that tenant shrinks."
+   },
+   {
+    "type": "idea",
+    "text": "Big capital prefers the old; new work needs small money.",
+    "meaning": "Large lenders favour established firms with track records, so capital flows to what already exists. New work needs many small, varied sources of finance willing to back unproven ideas. A city short of such capital starves its own development.",
+    "apply": "Meet one local lender, angel group or small-business fund in your market. Their pipeline is a leading indicator of new tenants."
+   },
+   {
+    "type": "idea",
+    "text": "Rural prosperity is imported from city innovation.",
+    "meaning": "Jacobs argues big gains in farming came from city-made work: machinery, fertiliser, refrigeration, transport. Rural areas without close city ties stay poor even with good land, because the new work is created elsewhere.",
+    "apply": "When valuing rural or exurban land, weigh distance to a dynamic city more than the land's own qualities."
+   },
+   {
+    "type": "idea",
+    "text": "Monopoly and rules can freeze development.",
+    "meaning": "Established interests often block new work that threatens them, through monopolies, guilds or regulation. Jacobs sees this as a main cause of stagnation: the economy keeps the old division of labour and loses the new.",
+    "apply": "Review one local zoning or licensing rule that blocks new uses of property. Note where loosening it would unlock value first."
+   },
+   {
+    "type": "idea",
+    "text": "Judge a city by what it is learning to make.",
+    "meaning": "The book's lesson is to watch the process, not the current snapshot. A city's size or wealth today matters less than whether it keeps generating new work, firms and exports. That process drives long-run demand for people and space.",
+    "apply": "Add one 'new work' metric, such as business formations or new patent filers, to your market-screening sheet."
+   }
+  ]
  }
 ]
