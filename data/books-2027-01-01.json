@@ -168,5 +168,90 @@
   "shelf": "strategy",
   "source": "hourly",
   "title": "Simple Rules"
+ },
+ {
+  "id": "jabir-ibn-hayyan-2027010102",
+  "title": "Jabir ibn Hayyan",
+  "author": "Life and work",
+  "color": "#1e1a3a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 987,
+  "source": "hourly",
+  "createdAt": 1798790019110,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "A single name became a whole library of alchemy",
+    "meaning": "Tradition places Jabir ibn Hayyan in 8th-century Kufa, and hundreds of Arabic treatises carry his name. Whoever wrote them, the Jabirian corpus became the foundation text of alchemy in the Islamic world and later in Europe.",
+    "apply": "Pick one foundational text in your field that everyone cites. Read the original section this week instead of the summary."
+   },
+   {
+    "type": "idea",
+    "text": "Much of 'Jabir' was probably written by later hands",
+    "meaning": "In the 1940s the scholar Paul Kraus argued that most of the corpus dates to the 9th and 10th centuries and came from a school, possibly tied to Ismaili circles. Whether a historical Jabir existed is still debated.",
+    "apply": "When a source is cited, check who actually produced it and when. Note one claim in your work that rests on an unverified attribution."
+   },
+   {
+    "type": "idea",
+    "text": "Metals are born from sulfur and mercury",
+    "meaning": "The corpus teaches that all metals form from two principles, sulfur and mercury, combined in different proportions and purities. Building on Aristotle, this theory shaped alchemy for roughly eight centuries.",
+    "apply": "Reduce a messy problem to its two or three underlying drivers. Write them down before you model the details."
+   },
+   {
+    "type": "idea",
+    "text": "Nature can be measured: the Science of the Balance",
+    "meaning": "Jabirian 'ilm al-mizan held that every substance has hot, cold, dry and moist natures in exact numerical ratios, even computed from the letters of its Arabic name. The method was speculative, but it bet that nature is quantifiable.",
+    "apply": "Take a judgement call you make often and try to put numbers on its inputs. Even rough weights expose hidden assumptions."
+   },
+   {
+    "type": "idea",
+    "text": "Change the balance and you change the substance",
+    "meaning": "If metals differ only in their balance of natures, then adjusting that balance should turn one into another. This was the logic behind transmutation: not magic, but a theory of composition pushed too far.",
+    "apply": "Ask what single ratio, if shifted, would change the outcome of a project or investment. Track that ratio weekly."
+   },
+   {
+    "type": "idea",
+    "text": "The elixir: one agent to perfect many things",
+    "meaning": "The texts search for al-iksir, a substance that could correct imbalances in metals and even bodies. The Arabic word passed into Latin and gave English 'elixir'.",
+    "apply": "Look for the one lever that improves several results at once, like a process fix or a key hire. Spend an hour scoping it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Sort substances by how they behave in fire",
+    "meaning": "The corpus groups minerals into 'spirits' that vaporise in fire, such as sulfur and mercury, metals that melt and can be hammered, and stony bodies that crumble. Classification by behaviour was a real step toward chemistry.",
+    "apply": "Group your clients, assets or tasks by how they behave under stress, not by label. See which group deserves more attention."
+   },
+   {
+    "type": "idea",
+    "text": "Do the work, not just the reading",
+    "meaning": "Jabirian writings stress hands-on practice over theory alone. A popular line urging 'practical work and experiments' is widely credited to Jabir, but its exact source is unclear, so treat the wording with caution.",
+    "apply": "Replace one report you would read with a small test you can run yourself: a pilot, a call, a prototype."
+   },
+   {
+    "type": "idea",
+    "text": "Lab methods outlived the theory behind them",
+    "meaning": "The texts describe operations like distillation, sublimation, crystallisation and calcination. The sulfur-mercury theory was abandoned, but these techniques and tools like the alembic stayed central to chemistry.",
+    "apply": "Separate the methods you use from the beliefs that justify them. Keep a method that works even if its story changes."
+   },
+   {
+    "type": "idea",
+    "text": "Plants and animals enter the alchemist's toolkit",
+    "meaning": "Unlike much Greek alchemy, the Jabirian corpus also worked with plant and animal materials in preparing elixirs. Widening the range of substances widened what could be tested.",
+    "apply": "Borrow one data source or tool from an adjacent field for your current analysis. Note whether it changes your view."
+   },
+   {
+    "type": "idea",
+    "text": "A Latin writer borrowed the famous name",
+    "meaning": "Around the late 13th century a Latin Summa perfectionis appeared under the name 'Geber'. Historians now credit it to a European, likely Paul of Taranto, and it became a standard chemistry text in Europe.",
+    "apply": "Check the credibility a big name lends to ideas you rely on. Judge one cited claim this week purely on its evidence."
+   },
+   {
+    "type": "idea",
+    "text": "Alchemy was the workshop where chemistry learned",
+    "meaning": "Even the words 'alchemy' and 'chemistry' trace back through Arabic al-kimiya. The Jabirian tradition passed on methods, vocabulary and a belief in systematic experiment that later chemists built on.",
+    "apply": "Identify one outdated practice in your field and ask what useful habit it left behind. Keep that habit deliberately."
+   }
+  ]
  }
 ]
