@@ -848,5 +848,90 @@
     "apply": "Add one 'new work' metric, such as business formations or new patent filers, to your market-screening sheet."
    }
   ]
+ },
+ {
+  "id": "other-minds-2027010110",
+  "title": "Other Minds",
+  "author": "Peter Godfrey-Smith",
+  "color": "#0f3a33",
+  "library": "science",
+  "shelf": "life",
+  "order": 995,
+  "source": "hourly",
+  "createdAt": 1798818838189,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Minds evolved twice, on separate branches of life.",
+    "meaning": "Our last common ancestor with the octopus lived roughly 600 million years ago and was probably a small, worm-like creature. So the octopus's intelligence was built independently of ours. Godfrey-Smith says meeting one is the closest we'll get to meeting an intelligent alien.",
+    "apply": "When a rival reaches the same result as you by a different route, study their path. Two independent solutions show what is essential and what is only habit."
+   },
+   {
+    "type": "idea",
+    "text": "Nervous systems began by coordinating action, not just sensing.",
+    "meaning": "Early animals needed their parts to move together, so nerves arose partly to shape and time action within one body. Sensing the world and acting on it evolved as a loop. The book follows this from the Ediacaran seafloor into the Cambrian explosion.",
+    "apply": "Map one process at work from signal to action. Find where information arrives but nobody is set up to act on it, and fix that handoff."
+   },
+   {
+    "type": "idea",
+    "text": "The Cambrian explosion made other animals worth watching.",
+    "meaning": "Once animals had eyes, claws and the ability to hunt, the behaviour of others became the main thing to track. Predators and prey drove each other toward better senses and quicker bodies. Minds grew in that arms race.",
+    "apply": "List the three competitors whose moves most affect your results. Set a short monthly check of what each has actually done."
+   },
+   {
+    "type": "idea",
+    "text": "Losing the shell bought freedom and demanded cleverness.",
+    "meaning": "Cephalopods descend from shelled molluscs. The octopus gave up its shell, becoming soft, flexible and able to squeeze almost anywhere, but also exposed. Much of its intelligence, the author suggests, pays for that vulnerable, open-ended body.",
+    "apply": "Name one safe but limiting 'shell' you rely on, such as a template or a single client. Try working without it on one small project."
+   },
+   {
+    "type": "idea",
+    "text": "Most of an octopus's neurons sit in its arms.",
+    "meaning": "An octopus has around 500 million neurons, and about two-thirds of them are in its arms rather than its central brain. Each arm can taste, touch and act semi-independently. The self is partly distributed, with the brain giving direction rather than controlling every move.",
+    "apply": "Delegate one decision fully to the person closest to the work. Set the goal and limits, then stop approving each step."
+   },
+   {
+    "type": "idea",
+    "text": "Octopuses notice individuals, including individual people.",
+    "meaning": "Researchers report octopuses that recognised particular keepers, squirting water at one person they disliked and not at others. Some learned to douse lab lights they found annoying. Such stories suggest they pay close attention to who is who.",
+    "apply": "Before your next meeting, note what each attendee specifically cares about. People, like octopuses, respond to being seen as individuals."
+   },
+   {
+    "type": "idea",
+    "text": "Cuttlefish flash colours they may not be able to see.",
+    "meaning": "Cuttlefish and octopuses change skin colour and pattern in fractions of a second, yet most cephalopods have only one type of photoreceptor and seem colour-blind. One idea the book explores is that light-sensitive proteins in the skin help. The puzzle is unsolved.",
+    "apply": "When you can't explain how something works, say so plainly. Label your open questions in a report rather than papering over them."
+   },
+   {
+    "type": "idea",
+    "text": "A skin display may be chatter, not always a message.",
+    "meaning": "Giant cuttlefish run constant waves of colour across their bodies, even when no one seems to be watching. Godfrey-Smith wonders whether some of it is like an unfiltered stream of internal states leaking out. Not every signal is meant as communication.",
+    "apply": "When reading a company's or a colleague's signals, ask whether each one is aimed at you. Filter out noise before reacting."
+   },
+   {
+    "type": "idea",
+    "text": "Animals must tell self-caused sensations from the world's.",
+    "meaning": "When you move your eyes, the scene doesn't seem to jump, because the brain predicts the effects of its own actions. This split between 'me' and 'not me' may be an early root of a sense of self, and it applies to octopuses too.",
+    "apply": "After a result comes in, ask how much came from your own actions versus the market. Separate the two before you claim credit or blame."
+   },
+   {
+    "type": "idea",
+    "text": "Experience likely comes in degrees, not all or nothing.",
+    "meaning": "The author treats subjective experience as something that probably arose gradually, with simpler forms long before language. He separates basic feeling from richer, integrated consciousness. This makes questions about animal pain and welfare harder to dismiss.",
+    "apply": "Replace one yes-or-no judgment you hold with a scale. Ask 'how much' instead of 'whether', and see if your decision changes."
+   },
+   {
+    "type": "idea",
+    "text": "Octopuses live fast and die young.",
+    "meaning": "Despite their brains, most octopuses live only about a year or two. The book uses the evolutionary theory of ageing from Medawar and Williams: natural selection weakens late in life, so genes with costs that show up only later are not weeded out.",
+    "apply": "Check one choice that pays off now but costs later, such as deferred maintenance or technical debt. Put a date on dealing with it."
+   },
+   {
+    "type": "idea",
+    "text": "'Octopolis' shows a loner species learning to share space.",
+    "meaning": "Near Jervis Bay, Australia, a site of gathered shells hosts many gloomy octopuses at once, though the species is usually solitary. They signal, evict and tolerate one another there. A rich resource can push even loners toward rough social rules.",
+    "apply": "Notice where a shared resource at work, such as a budget or a key expert, forces informal rules. Write the rules down so they're fair."
+   }
+  ]
  }
 ]
