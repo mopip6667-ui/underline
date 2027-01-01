@@ -1273,5 +1273,90 @@
   "shelf": "industrials",
   "source": "hourly",
   "title": "Gemba Kaizen"
+ },
+ {
+  "id": "firefight-2027010115",
+  "title": "Firefight",
+  "author": "Ben Bernanke, Timothy Geithner & Henry Paulson",
+  "color": "#4a0e24",
+  "library": "finance",
+  "shelf": "banking",
+  "order": 1000,
+  "source": "hourly",
+  "createdAt": 1798836809547,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Financial crises are runs driven by panic, not just losses.",
+    "meaning": "The authors argue 2008 was a classic bank run in modern form: short-term lenders to banks and shadow banks pulled funding all at once. Losses on subprime mortgages were smaller than the damage the panic caused.",
+    "apply": "List which of your funding sources or counterparties could vanish overnight, and what you'd do if two left at once."
+   },
+   {
+    "type": "idea",
+    "text": "Shadow banks did bank-like things without bank-like protections.",
+    "meaning": "Investment banks, money funds and repo-funded vehicles borrowed short and lent long like banks, but had no deposit insurance, little capital and no routine access to the Fed. That made them prone to runs.",
+    "apply": "When analysing a lender or REIT, check how much of its funding is overnight or short-term and who could pull it."
+   },
+   {
+    "type": "idea",
+    "text": "Leverage turned a housing downturn into a system-wide fire.",
+    "meaning": "Thin capital and heavy borrowing meant modest mortgage losses could wipe out firms. Because everyone held similar assets and lent to each other, one firm's trouble spread to the rest.",
+    "apply": "Stress-test one position or property at a 20% price drop and see what it does to your equity, not just your returns."
+   },
+   {
+    "type": "idea",
+    "text": "Bear Stearns was rescued because its failure risked a chain reaction.",
+    "meaning": "In March 2008 the Fed lent against Bear's assets so JPMorgan could buy it. The authors defend this as stopping a disorderly collapse, while admitting it fed expectations that others would be saved.",
+    "apply": "Think of one decision where helping now could create bad expectations later, and say out loud how you'll limit that."
+   },
+   {
+    "type": "idea",
+    "text": "Lehman failed partly because no one had tools to save it.",
+    "meaning": "Bernanke, Geithner and Paulson say they lacked authority to inject capital or guarantee Lehman's debts, and no buyer would take it on without support. They reject the idea that they simply chose to let it fail.",
+    "apply": "Before a crisis hits your team, confirm who has authority to act and what tools they actually have."
+   },
+   {
+    "type": "idea",
+    "text": "Once panic spreads, it hits the strong along with the weak.",
+    "meaning": "After Lehman, runs spread to AIG, money market funds and commercial paper. The Reserve Primary Fund broke the buck, and even sound firms struggled to borrow. Contagion ignores who deserves to fail.",
+    "apply": "Check whether any supposedly safe cash or short-term holdings you use could freeze in a panic, and know your backup."
+   },
+   {
+    "type": "idea",
+    "text": "To stop a run, use overwhelming force, not trickles.",
+    "meaning": "The authors' central lesson: half-measures feed fear because markets doubt they'll be enough. Broad guarantees, big lending programs and capital injections worked because they were large enough to be believed.",
+    "apply": "If you need to reassure a client or team, commit resources decisively in one clear move rather than in small doses."
+   },
+   {
+    "type": "idea",
+    "text": "TARP's first defeat in Congress showed how politics slows firefighting.",
+    "meaning": "The House voted down the rescue bill on September 29, 2008, and markets plunged before it passed days later. Rescues that look like bailouts for Wall Street are deeply unpopular even when they protect Main Street.",
+    "apply": "When pitching an unpopular but necessary decision, explain who it protects in plain terms before you explain the mechanics."
+   },
+   {
+    "type": "idea",
+    "text": "Putting capital into banks worked faster than buying bad assets.",
+    "meaning": "TARP was sold as a plan to buy toxic mortgage assets, but the team shifted to injecting capital directly into banks. That was quicker, easier to price and better at restoring confidence.",
+    "apply": "If your first plan stalls, ask what simpler move would fix the core problem faster, and be willing to switch."
+   },
+   {
+    "type": "idea",
+    "text": "The 2009 stress tests restored trust by revealing the truth.",
+    "meaning": "Regulators examined the biggest banks under a harsh scenario, published the results and required capital raises, with a government backstop. Credible disclosure replaced fear of hidden losses.",
+    "apply": "Share an honest downside case with investors or your boss before they imagine a worse one."
+   },
+   {
+    "type": "idea",
+    "text": "Emergency tools removed after 2008 may be needed next time.",
+    "meaning": "The authors warn that post-crisis laws curbed some powers they used, such as Fed lending to single firms and Treasury guarantees of money funds. Rules are stronger now, but firefighters have fewer hoses.",
+    "apply": "Review a contingency plan you rely on and check whether its key tools or permissions still actually exist."
+   },
+   {
+    "type": "idea",
+    "text": "Prevention is better, but you still need a fire department.",
+    "meaning": "Higher capital, liquidity rules and stress tests make crises less likely, yet the authors argue crises will recur. Good policy means both building fire codes and keeping firefighters ready.",
+    "apply": "Pair one risk-reduction step this week with one written plan for what you'll do if the risk happens anyway."
+   }
+  ]
  }
 ]
