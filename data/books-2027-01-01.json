@@ -1188,5 +1188,90 @@
   "source": "hourly",
   "title": "Umar ibn Abd al-Aziz",
   "id": "umar-ibn-abd-al-aziz-2027010113"
+ },
+ {
+  "id": "gemba-kaizen-2027010114",
+  "author": "Masaaki Imai",
+  "cards": [
+   {
+    "apply": "Pick one recurring task your team does and agree on a single small change to test this week.",
+    "meaning": "Imai defines kaizen as ongoing improvement involving managers and workers alike, built from many low-cost steps. He contrasts it with innovation, which comes in big, expensive leaps that decay unless they are maintained and improved.",
+    "text": "Kaizen means small, steady improvement by everyone, every day.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next decision on a process, spend 30 minutes where the work actually happens and watch.",
+    "meaning": "Gemba is Japanese for 'the actual place': the shop floor, the service counter, wherever the customer's product or service is created. Imai argues most problems are solved faster by going there than by reading reports in an office.",
+    "text": "Answers live at gemba, the place where value is made.",
+    "type": "idea"
+   },
+   {
+    "apply": "List your week's tasks as 'maintain' or 'improve'. If improvement is near zero, block an hour for it.",
+    "meaning": "Imai splits management's role into maintenance, keeping current standards through training and discipline, and improvement, raising those standards. Higher ranks should spend more time improving; neglecting either lets performance slide.",
+    "text": "Management has two jobs: maintain standards and improve them.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a company or a vendor, ask for its defect, cost and on-time figures side by side.",
+    "meaning": "Imai makes QCD the core measures of any operation. He argues quality comes first, because cutting cost by sacrificing quality or delivery only moves the problem to the customer and returns as rework.",
+    "text": "Quality, cost and delivery are the scorecard that matters.",
+    "type": "idea"
+   },
+   {
+    "apply": "Choose one shared folder, tracker or workspace and clean it up with your team so anyone can find things.",
+    "meaning": "Imai says most gains need no big budget. Keeping the workplace orderly, stripping out waste and writing down the best known way to do a job together form a cheap engine of improvement that anyone can start.",
+    "text": "Three habits drive gemba kaizen: housekeeping, muda removal, standards.",
+    "type": "idea"
+   },
+   {
+    "apply": "Map one workflow you own and circle every step where work waits, moves or gets redone.",
+    "meaning": "Following Taiichi Ohno's list of seven wastes, including overproduction, inventory, rework, motion, processing, waiting and transport, Imai urges managers to see waste before chasing new technology.",
+    "text": "Muda is any activity that adds cost but no value.",
+    "type": "idea"
+   },
+   {
+    "apply": "Apply 5S to your desktop and inbox: delete, file and label until anything you need takes seconds to find.",
+    "meaning": "Sort, straighten, scour, systematize and standardize: Imai presents 5S as the starting point of kaizen. Orderliness exposes abnormalities, builds discipline and makes the next improvements possible.",
+    "text": "5S turns a cluttered workplace into a visible, self-checking one.",
+    "type": "idea"
+   },
+   {
+    "apply": "Write a one-page checklist for a task you repeat monthly, such as a model update or a client report.",
+    "meaning": "A standard records the best current way to do a job, so results become repeatable and problems become visible as deviations. Imai pairs SDCA (standardize-do-check-act) with PDCA: stabilize first, then improve.",
+    "text": "Without a standard there can be no improvement.",
+    "type": "idea"
+   },
+   {
+    "apply": "Next time something breaks, look at the actual item or data before discussing it in a meeting.",
+    "meaning": "Imai's golden rules: go to gemba, check gembutsu (the faulty part, the actual object), take temporary countermeasures on the spot, find the root cause, then standardize so it cannot recur.",
+    "text": "When trouble hits, go to gemba and see the actual thing.",
+    "type": "idea"
+   },
+   {
+    "apply": "Take one recent mistake and write five successive 'why' answers; act on the last one, not the first.",
+    "meaning": "Imai endorses the 'five whys', asking why again and again until the real cause appears rather than the symptom. Fixing symptoms guarantees the same problem will return.",
+    "text": "Ask 'why' repeatedly until you reach the root cause.",
+    "type": "idea"
+   },
+   {
+    "apply": "Put your team's key metric where everyone sees it daily, with a clear line marking 'off track'.",
+    "meaning": "Visual management, such as boards, charts and signals on the floor, shows at a glance whether work is normal or abnormal. Imai argues hidden problems cannot be solved, and visibility invites fixes from people nearest the work.",
+    "text": "Make problems visible so everyone can act on them.",
+    "type": "idea"
+   },
+   {
+    "apply": "When analysing a manufacturer, compare inventory days and lead times with peers as a sign of operating discipline.",
+    "meaning": "Imai describes just-in-time, with production paced by takt time and pulled by actual demand, as the discipline that exposes inventory, delays and defects. It shrinks lead times and ties up far less cash.",
+    "text": "Just-in-time production makes waste impossible to hide.",
+    "type": "idea"
+   }
+  ],
+  "color": "#4a1f0e",
+  "createdAt": 1798833228071,
+  "library": "finance",
+  "order": 999,
+  "shelf": "industrials",
+  "source": "hourly",
+  "title": "Gemba Kaizen"
  }
 ]
