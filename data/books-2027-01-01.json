@@ -1528,5 +1528,90 @@
     "apply": "When a thesis breaks, check which parts still work. Salvage the durable pieces instead of writing off the whole."
    }
   ]
+ },
+ {
+  "id": "just-keep-buying-2027010118",
+  "title": "Just Keep Buying",
+  "author": "Nick Maggiulli",
+  "color": "#0e3a2a",
+  "library": "finance",
+  "shelf": "foundations",
+  "order": 1003,
+  "source": "hourly",
+  "createdAt": 1798847603992,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Save when you're poor, invest when you're rich.",
+    "meaning": "Maggiulli argues that early on, your savings rate matters far more than your returns, because a small portfolio can't move the needle. Once your assets are large, investment decisions dominate. Knowing which phase you're in tells you where to spend your effort.",
+    "apply": "Compare your expected yearly savings with your expected yearly investment return. Put your energy into whichever number is bigger."
+   },
+   {
+    "type": "idea",
+    "text": "Save what you can, not a rule-of-thumb percentage.",
+    "meaning": "Fixed advice like 'save 20%' ignores that income and costs vary wildly. He suggests saving what you can without misery, and stressing less about the exact figure, since stress over saving helps no one.",
+    "apply": "Look at last month's spending and set a savings amount you could keep up for a year without resenting it. Automate it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Grow your income; spending cuts have a floor.",
+    "meaning": "You can only cut spending so far, but earning power can keep rising through skills, promotions and side work. He sees raising income as the bigger long-run lever for building wealth.",
+    "apply": "List one skill or credential that would raise your pay in your field, such as modelling or a CFA level, and book time for it."
+   },
+   {
+    "type": "idea",
+    "text": "Use the 2x rule to spend without guilt.",
+    "meaning": "Whenever you want a splurge, invest the same amount in income-producing assets. The purchase then comes paired with extra wealth, which removes the guilt while still letting you enjoy the money.",
+    "apply": "Next time you make a discretionary purchase, move an equal amount into your brokerage account the same day."
+   },
+   {
+    "type": "idea",
+    "text": "Save at least half of every future raise.",
+    "meaning": "Lifestyle creep eats raises quietly. Committing to save part of each increase, he suggests around half, lets your living standard rise while your savings rate climbs too.",
+    "apply": "Decide now what share of your next raise or bonus goes straight to investments, and write it down."
+   },
+   {
+    "type": "idea",
+    "text": "Debt isn't always bad; it depends on the use.",
+    "meaning": "He treats debt as a tool. Borrowing to buy an appreciating asset or to invest in your earning power can make sense, while expensive consumer debt, like credit cards, is a drag to clear quickly.",
+    "apply": "Rank your debts by interest rate and pay extra on the highest-rate one first."
+   },
+   {
+    "type": "idea",
+    "text": "Buy a home when it fits your life, not by formula.",
+    "meaning": "Renting versus buying is less a maths verdict than a question of stability and timing. Owning suits people planning to stay put for years who can afford the costs, while renting keeps flexibility.",
+    "apply": "If you're weighing a purchase, model the full cost, including taxes, upkeep and transaction fees, against rent over your likely holding period."
+   },
+   {
+    "type": "idea",
+    "text": "Retire on freedom, not a magic number.",
+    "meaning": "He notes retirement is as much about having purpose as having money, and the 4% rule is a rough guide rather than a law. Many retirees struggle with lost identity, not lost income.",
+    "apply": "Write down what you'd do with a free weekday. If the answer is vague, that's a gap to work on alongside your savings."
+   },
+   {
+    "type": "idea",
+    "text": "Own income-producing assets, not just cash.",
+    "meaning": "Wealth grows from assets that produce income: stocks, bonds, property, farmland, businesses. Cash loses value to inflation over time, so it works as a buffer, not a long-term store of wealth.",
+    "apply": "Check what share of your net worth sits in cash. Keep an emergency fund, and put idle cash beyond it to work."
+   },
+   {
+    "type": "idea",
+    "text": "Individual stock picking usually loses to the index.",
+    "meaning": "Most stocks underperform the market over time, and most professionals trail their benchmarks. He argues broad index funds give most people a better chance than trying to pick the winners.",
+    "apply": "Compare your picks' returns over three years against a simple index fund, after fees. Let the result guide your next dollar."
+   },
+   {
+    "type": "quote",
+    "text": "Just keep buying.",
+    "meaning": "The title is the thesis: buying regularly, rather than waiting for a dip, usually wins. His data show that waiting for the bottom tends to lag steady buying, because markets mostly rise and the perfect dip rarely comes.",
+    "apply": "Set up an automatic monthly contribution to a diversified fund and stop checking for the 'right' moment."
+   },
+   {
+    "type": "idea",
+    "text": "Time is your most valuable asset.",
+    "meaning": "He closes by stressing that money can be earned back but time cannot. The aim of building wealth is to buy freedom and experiences while you can enjoy them, not to maximise a number.",
+    "apply": "Pick one thing you keep postponing until you're 'richer' and schedule a version of it this month."
+   }
+  ]
  }
 ]
