@@ -1443,5 +1443,90 @@
   "order": 1001,
   "source": "hourly",
   "createdAt": 1798840492219
+ },
+ {
+  "id": "rome-an-empires-story-2027010117",
+  "title": "Rome: An Empire's Story",
+  "author": "Greg Woolf",
+  "color": "#4a3a0e",
+  "library": "history",
+  "shelf": "rome",
+  "order": 1002,
+  "source": "hourly",
+  "createdAt": 1798844019194,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Ask why Rome lasted so long, not why it fell.",
+    "meaning": "Woolf treats Rome as one of history's most durable empires and asks what kept it going for centuries. Shifting the question from collapse to endurance reveals the habits, compromises and institutions that did the real work.",
+    "apply": "Pick a long-lived business you follow and list three reasons it has endured, not just the risks that could end it."
+   },
+   {
+    "type": "idea",
+    "text": "Geography and ecology set the limits of empire.",
+    "meaning": "The Mediterranean's patchwork of coasts, islands and farmland made connection by sea possible but control on land hard. Rome's reach was shaped by grain, rainfall, distance and disease as much as by generals.",
+    "apply": "When sizing a market, map the physical constraints first: logistics, climate, distance. They cap growth before competitors do."
+   },
+   {
+    "type": "idea",
+    "text": "The Republic grew because its elite competed through war.",
+    "meaning": "Roman aristocrats won office and prestige by leading successful campaigns. That rivalry made expansion almost self-propelling, year after year, long before anyone planned an empire.",
+    "apply": "Look at how your team's incentives reward people. Ask what behaviour they make almost automatic, wanted or not."
+   },
+   {
+    "type": "idea",
+    "text": "Early empire meant taking tribute, not governing people.",
+    "meaning": "For a long time Rome extracted wealth and soldiers from conquered peoples while leaving daily government to them. It was a system for collecting resources rather than running provinces in detail.",
+    "apply": "Separate what you truly need to control from what you only need to collect. Let partners run the rest."
+   },
+   {
+    "type": "idea",
+    "text": "A tiny centre ruled through local elites.",
+    "meaning": "Rome had remarkably few officials for its size. It relied on provincial aristocracies and self-governing cities, rewarding their loyalty with status, protection and a stake in the system.",
+    "apply": "Identify the local leaders your plan depends on and give them a real stake in its success this week."
+   },
+   {
+    "type": "idea",
+    "text": "Cities were the building blocks of Roman rule.",
+    "meaning": "Across the provinces, towns with councils, temples and public buildings handled taxes and order. Wealthy locals paid for amenities to win prestige, spreading a shared Roman way of life.",
+    "apply": "When expanding, build strong local hubs that can run themselves rather than routing every decision to headquarters."
+   },
+   {
+    "type": "idea",
+    "text": "Augustus turned civil war into a stable monarchy.",
+    "meaning": "After decades of strongmen fighting each other, Augustus kept republican forms while holding real power himself. Armies were moved to the frontiers, and the empire's political centre finally settled.",
+    "apply": "If a reorganisation is needed, keep familiar titles and rituals where you can. Continuity lowers resistance to real change."
+   },
+   {
+    "type": "idea",
+    "text": "Citizenship spread outward until nearly everyone had it.",
+    "meaning": "Rome gradually extended citizenship to allies, veterans and provincial elites. In 212 CE Caracalla granted it to almost all free inhabitants, blurring the line between conquerors and conquered.",
+    "apply": "Think about who is still an outsider in your organisation and what it would take to make them full members."
+   },
+   {
+    "type": "idea",
+    "text": "The army was the empire's biggest cost and its kingmaker.",
+    "meaning": "Paying soldiers consumed most state spending, and legions could make or unmake emperors. Keeping the army loyal and funded was the central problem of imperial politics.",
+    "apply": "Find the largest fixed cost in a company you cover and ask who it gives leverage to if cash gets tight."
+   },
+   {
+    "type": "idea",
+    "text": "Third-century crisis produced a bigger, harder state.",
+    "meaning": "Invasions, plague and rival emperors nearly broke the empire in the 200s. Reformers like Diocletian and Constantine responded with more officials, heavier taxes and a larger army.",
+    "apply": "After a crisis, watch whether fixes become permanent overhead. Review one emergency measure that should now be retired."
+   },
+   {
+    "type": "idea",
+    "text": "Christianity changed the empire, and the empire changed it.",
+    "meaning": "Once emperors backed the church, bishops gained wealth and authority while imperial habits shaped church organisation. Religion became part of how the state held together.",
+    "apply": "Notice how a new tool or idea your firm adopts is also being reshaped by existing habits. Decide which of those habits to keep."
+   },
+   {
+    "type": "idea",
+    "text": "The western empire fragmented while the east endured.",
+    "meaning": "In the West, power passed to successor kingdoms that kept many Roman ways, while the eastern empire ruled from Constantinople for centuries more. Empires end unevenly, not all at once.",
+    "apply": "When a thesis breaks, check which parts still work. Salvage the durable pieces instead of writing off the whole."
+   }
+  ]
  }
 ]
