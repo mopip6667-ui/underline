@@ -1953,5 +1953,90 @@
     "apply": "Write three sentences on what you'd want colleagues to say about your work, and check this week against them."
    }
   ]
+ },
+ {
+  "id": "on-crimes-and-punishments-2026123123",
+  "title": "On Crimes and Punishments",
+  "author": "Cesare Beccaria",
+  "color": "#1f2a44",
+  "library": "mind",
+  "shelf": "classics",
+  "order": 984,
+  "source": "hourly",
+  "createdAt": 1798779346942,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Laws are a bargain: liberty traded for security",
+    "meaning": "Beccaria opens from the social contract. People gave up a small slice of their freedom to live safely, and the state's right to punish rests only on that pooled sacrifice. Any punishment beyond what the bargain requires is, in his word, tyranny.",
+    "apply": "When you set a rule for your team this week, write one line on what it protects. If you can't name it, drop the rule."
+   },
+   {
+    "type": "quote",
+    "text": "\"Of this liberty they voluntarily sacrificed a part, in order to enjoy the remainder in security and quiet.\"",
+    "meaning": "From Chapter II in Farrer's 1880 translation. The line sets the limit on all state power: people surrendered only the least portion needed, so the law may take no more than that from anyone.",
+    "apply": "Audit one approval step you control. Ask if it takes more of people's freedom than the risk it guards against justifies."
+   },
+   {
+    "type": "idea",
+    "text": "The goal of law is the greatest happiness, widely shared",
+    "meaning": "In his introduction Beccaria judges laws by whether they spread the greatest happiness among the greatest number, a phrase later made famous by Jeremy Bentham. Farrer's wording is 'divided among the greatest number'. Law is a tool for human welfare, not vengeance.",
+    "apply": "Judge your next policy or process change by who it helps and how many. Favour the version that benefits the most people."
+   },
+   {
+    "type": "idea",
+    "text": "Judges should apply laws, not reinterpret them",
+    "meaning": "Beccaria distrusted judges consulting 'the spirit of the laws', because it lets each magistrate's mood and logic decide a citizen's fate. Only the legislator should make law; the judge should check whether the act fits the written rule.",
+    "apply": "If your contracts or policies leave key terms vague, tighten the wording now so outcomes don't depend on who reads them."
+   },
+   {
+    "type": "idea",
+    "text": "Clear, public laws make citizens feel secure",
+    "meaning": "Obscure laws written in a language the people can't read leave them dependent on a few interpreters. A fixed, printed, understandable code lets citizens know exactly what is forbidden and plan their lives around it.",
+    "apply": "Rewrite one internal rule or investment mandate in plain language a new hire could follow without asking anyone."
+   },
+   {
+    "type": "quote",
+    "text": "\"Torture is a certain method for the acquittal of robust villains and for the condemnation of innocent but feeble men.\"",
+    "meaning": "From Chapter XII. Beccaria shows torture tests endurance, not truth: the strong withstand pain and walk free, while the weak confess to anything. It was a key argument in Europe's move to abolish judicial torture.",
+    "apply": "When you pressure-test a thesis, check whether your method finds truth or just rewards whoever holds out longest."
+   },
+   {
+    "type": "idea",
+    "text": "The death penalty fails as a deterrent",
+    "meaning": "Beccaria argued the state has no right to take life and that executions are a brief spectacle. He found it absurd that laws which punish murder should themselves order a public murder, and held that a long, visible loss of liberty deters more.",
+    "apply": "Look at a penalty or incentive you use. Ask whether its effect lasts, or whether it is a one-off shock people soon forget."
+   },
+   {
+    "type": "idea",
+    "text": "Certainty of punishment beats severity",
+    "meaning": "In Chapter XX Beccaria says the great preventive of crime is not cruel punishment but its infallibility. A moderate penalty that surely follows impresses people more than a terrible one they hope to dodge. Modern deterrence research broadly agrees.",
+    "apply": "Enforce one small rule consistently this week, like deadlines or review steps, instead of threatening big consequences rarely."
+   },
+   {
+    "type": "idea",
+    "text": "Punishment should follow the crime quickly",
+    "meaning": "The sooner a penalty follows an act, the more firmly the mind links the two as cause and effect. Long delays also make the accused suffer uncertainty before guilt is proven, which Beccaria saw as a cruelty in itself.",
+    "apply": "Give feedback on a mistake within a day rather than saving it for the quarterly review, so the lesson attaches to the act."
+   },
+   {
+    "type": "quote",
+    "text": "\"We have seen that the true measure of crimes is the injury done to society.\"",
+    "meaning": "From Chapter XXIV. Beccaria rejects measuring crime by the offender's intent or by the sin against God. What counts is harm to others, which is why punishments must be proportioned to that harm.",
+    "apply": "Rank the issues on your desk by actual damage done, not by how annoying or offensive they feel, and tackle the worst first."
+   },
+   {
+    "type": "idea",
+    "text": "Punishments must be proportioned to the harm done",
+    "meaning": "If killing a pheasant and killing a person earn the same death sentence, people lose any sense of difference between them, and the law gives no reason to stop at the lesser crime. A graded scale of penalties steers people away from the worst acts.",
+    "apply": "Check your incentives: if a small slip and a major breach get the same reaction, make the response scale with the harm."
+   },
+   {
+    "type": "quote",
+    "text": "\"It is better to prevent crimes than to punish them.\"",
+    "meaning": "From Chapter XLI. Beccaria ends by urging clear and simple laws, education, honest magistrates and rewards for virtue. Prevention, not the gallows, is the real measure of a good legal system.",
+    "apply": "Pick one recurring error in your work and fix its cause with a checklist or control, instead of reacting each time it happens."
+   }
+  ]
  }
 ]
