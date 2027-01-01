@@ -508,5 +508,90 @@
     "apply": "Spend an hour this week mapping how data flows through your company and where it drives decisions today."
    }
   ]
+ },
+ {
+  "id": "great-at-work-2027010106",
+  "title": "Great at Work",
+  "author": "Morten T. Hansen",
+  "color": "#1a3a1f",
+  "library": "work",
+  "shelf": "habits",
+  "order": 991,
+  "source": "hourly",
+  "createdAt": 1798804731305,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Top performers work smarter, not longer.",
+    "meaning": "Hansen and his team studied about 5,000 managers and employees to find which work habits separate top performers. The answer was rarely talent or hours; it was a handful of learnable practices about how people chose and did their work.",
+    "apply": "List your five biggest commitments this week and mark which two would matter most if you could only do those."
+   },
+   {
+    "type": "idea",
+    "text": "Do less, then obsess.",
+    "meaning": "Top performers pick a small number of priorities and then pour intense, detailed effort into each one. Spreading yourself across many tasks dilutes quality; narrowing focus lets you go deep enough to do exceptional work.",
+    "apply": "Drop or delegate one project this week and put the freed hours into the single task your boss cares most about."
+   },
+   {
+    "type": "idea",
+    "text": "Saying no is a skill, not a failure.",
+    "meaning": "Cutting back means turning down requests, simplifying goals and resisting the pull of every good idea. Hansen argues you have to be ruthless about what you leave out so the few things you keep get your full attention.",
+    "apply": "Before accepting your next request, ask which current task it replaces. If none, push back or renegotiate the deadline."
+   },
+   {
+    "type": "idea",
+    "text": "Redesign your work around value, not tasks.",
+    "meaning": "Finishing your to-do list is not the same as creating value. Hansen defines value by the benefit your work brings to others, multiplied by how well and how efficiently you deliver it. Busy work can score near zero.",
+    "apply": "For one recurring task, ask who actually benefits from it. If nobody would miss it, stop doing it or cut it down."
+   },
+   {
+    "type": "idea",
+    "text": "Measure output by the benefit to others.",
+    "meaning": "Many people track inputs: hours worked, emails sent, meetings attended. Top performers ask whether their work improved something for a customer, a colleague or the business, and they redesign their role around that question.",
+    "apply": "Rewrite one of your goals this week from an activity (run a model) into an outcome (help the PM decide on the position)."
+   },
+   {
+    "type": "idea",
+    "text": "Don't just learn, loop.",
+    "meaning": "Skills grow through a learning loop: try a small behaviour, measure the result, get quick feedback and adjust. Repeating short cycles beats occasional big training sessions or simply putting in years of experience.",
+    "apply": "Pick one skill, like presenting, and spend 15 minutes a day practising one small piece of it, then ask for feedback."
+   },
+   {
+    "type": "idea",
+    "text": "Break a skill into micro-behaviours.",
+    "meaning": "Vague goals like be a better communicator don't improve. Breaking a skill into small, specific actions you can practise and observe, such as pausing before answering a question, makes progress visible and feedback useful.",
+    "apply": "Choose one meeting this week and practise a single micro-behaviour in it, such as summarising the decision before it ends."
+   },
+   {
+    "type": "idea",
+    "text": "Match passion with purpose.",
+    "meaning": "Hansen calls it P-squared: people perform best when they enjoy the work and believe it contributes something meaningful. Passion alone can be self-indulgent and purpose alone can burn you out; the combination drives effort.",
+    "apply": "Write down what part of your job you enjoy and what part feels meaningful. Look for one way to expand the overlap."
+   },
+   {
+    "type": "idea",
+    "text": "Purpose can be found in the job you have.",
+    "meaning": "You don't always need a new job to feel purpose. Hansen suggests reshaping your current role so it creates more value for others, which tends to make the same work feel more meaningful.",
+    "apply": "Talk to one person who uses your work and ask how it helps them. Use what you learn to adjust what you emphasise."
+   },
+   {
+    "type": "idea",
+    "text": "Win support like a forceful champion.",
+    "meaning": "Good ideas fail without backing. Top performers inspire others by appealing to emotion as well as logic, and they use smart grit, adapting their approach to overcome resistance instead of just pushing harder.",
+    "apply": "For a proposal you're making, prepare one story about its impact on a real person alongside the numbers."
+   },
+   {
+    "type": "idea",
+    "text": "Fight in the meeting, then unite behind the decision.",
+    "meaning": "The best team meetings have open, vigorous debate where people feel safe to disagree. Once a decision is made, everyone commits and backs it, even those who argued against it, so the team moves as one.",
+    "apply": "In your next meeting, invite the strongest objection before deciding. Then state the decision clearly and ask for commitment."
+   },
+   {
+    "type": "idea",
+    "text": "Collaborate with discipline, not by default.",
+    "meaning": "Too much collaboration wastes time in meetings and cross-team projects that add little. Hansen advises collaborating only when there's a clear reason, then committing fully to a shared goal with clear roles.",
+    "apply": "Review your recurring meetings and leave or shorten one that doesn't have a clear purpose or decision to make."
+   }
+  ]
  }
 ]
