@@ -848,5 +848,90 @@
    }
   ],
   "id": "aloft-2027010209"
+ },
+ {
+  "id": "happy-city-2027010210",
+  "title": "Happy City",
+  "author": "Charles Montgomery",
+  "color": "#4a3314",
+  "library": "finance",
+  "shelf": "realestate",
+  "order": 1019,
+  "source": "hourly",
+  "createdAt": 1798905285963,
+  "cards": [
+   {
+    "apply": "Pick one asset or neighbourhood you cover and list what it does for the daily life of the people who use it, not just its rent or yield.",
+    "meaning": "Montgomery opens with Enrique Peñalosa, the Bogotá mayor who argued that a city's design should serve its residents' wellbeing, not traffic flow. The book asks what that would mean for streets, housing and transport.",
+    "text": "A city should be judged by how happy it makes people.",
+    "type": "idea"
+   },
+   {
+    "apply": "When you assess a city market, look at where its transport budget is going; it tells you which areas will gain access and value.",
+    "meaning": "As mayor, Peñalosa put money into a bus rapid transit system, bike lanes, parks and sidewalks rather than road expansion. Montgomery uses Bogotá to show that city form is a political choice with real effects on how people live.",
+    "text": "Peñalosa rebuilt Bogotá around buses, bikes and public space.",
+    "type": "idea"
+   },
+   {
+    "apply": "Price in transport costs when comparing a cheap suburban home with a dearer central one; add the car and the hours.",
+    "meaning": "The post-war dispersed city sold private space and mobility. Montgomery argues it locked many households into long drives for every errand, using up the time and money it seemed to save.",
+    "text": "Sprawl promised freedom but delivered car dependence.",
+    "type": "idea"
+   },
+   {
+    "apply": "Before you accept a move or a new office, time the actual door-to-door commute at rush hour and weigh it as a real cost.",
+    "meaning": "Montgomery cites economists Bruno Frey and Alois Stutzer, who found that people with longer commutes report lower wellbeing, and that higher pay or bigger homes don't make up for it. We underrate the daily cost of the drive.",
+    "text": "Long commutes quietly drain life satisfaction.",
+    "type": "idea"
+   },
+   {
+    "apply": "On your next big purchase, write down what you'll use daily versus what impresses; give the daily things more weight.",
+    "meaning": "People reliably overpay for things others can see, like square footage, and underpay for things they can't, like shorter trips and nearby friends. Montgomery argues this bias shapes both homebuyers and whole cities.",
+    "text": "We chase visible status and undervalue time and connection.",
+    "type": "idea"
+   },
+   {
+    "apply": "Schedule one in-person coffee this week with a colleague you usually only message.",
+    "meaning": "Drawing on happiness research, including economist John Helliwell's work on trust, Montgomery argues that relationships matter more to wellbeing than income gains. Design that scatters people thins the casual contact those ties grow from.",
+    "text": "Social ties are the strongest ingredient of a happy life.",
+    "type": "idea"
+   },
+   {
+    "apply": "When touring a property, note where residents would naturally bump into each other. If nowhere, treat it as a weakness.",
+    "meaning": "Front porches, shared courtyards, corner shops and walkable streets create the small repeated meetings that turn strangers into neighbours. Montgomery shows how layouts that remove these moments leave people more isolated.",
+    "text": "Casual encounters build trust between neighbours.",
+    "type": "idea"
+   },
+   {
+    "apply": "In a development pitch, ask what the ground floor and shared spaces do for residents, not just how many units fit.",
+    "meaning": "Montgomery doesn't simply prefer high density. He points to isolation in tower living and argues that mid-rise buildings, shared spaces and ground floors people use do more for connection than height alone.",
+    "text": "Towers can be lonely too; density needs design.",
+    "type": "idea"
+   },
+   {
+    "apply": "Try walking or cycling part of one trip this week, and note how you feel on arrival.",
+    "meaning": "Montgomery reports that people who walk or bike to work tend to rate their commute more positively than drivers or transit riders. Active travel adds exercise, control and contact with the street.",
+    "text": "Walking and cycling make the happiest commutes.",
+    "type": "idea"
+   },
+   {
+    "apply": "Check how close green space is to the next property you underwrite; it often supports demand and rents.",
+    "meaning": "Parks, trees and even small patches of green are linked in research to lower stress and better mood. Montgomery argues access to nature should be spread across a city, not reserved for the wealthy edges.",
+    "text": "Nearby nature lifts mood more than we expect.",
+    "type": "idea"
+   },
+   {
+    "apply": "When reviewing a project, ask who can reach it without a car; that group is part of your real market.",
+    "meaning": "Montgomery, following Peñalosa, argues that a city which gives its best space to cars serves the people who own them. Public transit, sidewalks and parks are where equal access to the city is won or lost.",
+    "text": "A happy city must be a fair city.",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for one underused parking lot or strip mall in your area and think through what infill could work there.",
+    "meaning": "Montgomery ends on hope: dispersed places can be fixed with mixed uses, safer streets, infill and better transit. Small changes to zoning and street design add up over years.",
+    "text": "Sprawl can be retrofitted one street at a time.",
+    "type": "idea"
+   }
+  ]
  }
 ]
