@@ -338,5 +338,90 @@
     "apply": "For one investment or project this week, add a line on its long-run environmental and social cost alongside the returns."
    }
   ]
+ },
+ {
+  "id": "themistocles-2027010204",
+  "author": "Life and campaigns",
+  "cards": [
+   {
+    "apply": "When a bonus or surplus lands, set aside part of it for a capability you will need in three years before spending the rest.",
+    "meaning": "When a rich silver vein was struck at Laurion around 483 BC, many Athenians wanted to share out the proceeds. Themistocles persuaded them to build about 200 triremes instead, citing the war with Aegina, though Persia was the bigger threat.",
+    "text": "Spend the windfall on ships, not handouts",
+    "type": "idea"
+   },
+   {
+    "apply": "Name the one natural advantage your team or portfolio has, and write down how you will lean into it this quarter.",
+    "meaning": "Thucydides credits Themistocles with turning Athens into a naval power, starting with fortifying the three natural harbours of Piraeus. That bet, he says, laid the foundations of the later Athenian empire.",
+    "text": "For he first ventured to tell them to stick to the sea",
+    "type": "quote"
+   },
+   {
+    "apply": "When a signal is ambiguous, write down two readings and pick the one that leads to a decision you can act on.",
+    "meaning": "Delphi told Athens to trust its 'wooden wall'. Some thought it meant a palisade on the Acropolis. Themistocles argued it meant the fleet, and that the oracle's 'divine Salamis' pointed to a Greek victory there.",
+    "text": "Read the oracle the way your strategy needs",
+    "type": "idea"
+   },
+   {
+    "apply": "Decide which part of your business or portfolio must survive a bad year, and which parts you could give up to protect it.",
+    "meaning": "In 480 BC Athens was evacuated: families went to Troezen, Aegina and Salamis, and the men went to the ships. Xerxes burned the Acropolis, but the fleet, which was now the real Athens, survived intact.",
+    "text": "Abandon the city to save the state",
+    "type": "idea"
+   },
+   {
+    "apply": "Before a decisive push against a tough rival or problem, run one small, low-stakes test to learn how it behaves.",
+    "meaning": "While Leonidas held Thermopylae, the Greek fleet fought the Persian navy off Artemisium for three days. The result was indecisive, but the crews learned that the Persian ships could be met and beaten.",
+    "text": "Artemisium bought time and taught the crews",
+    "type": "idea"
+   },
+   {
+    "apply": "If you are outgunned, choose a niche narrow enough that a bigger competitor's scale becomes a handicap.",
+    "meaning": "The Peloponnesian allies wanted to fall back to the Isthmus of Corinth. Themistocles insisted on the narrow straits of Salamis, where the larger Persian fleet could not deploy or manoeuvre freely.",
+    "text": "Fight where the enemy's numbers stop mattering",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next tense meeting, let one sharp remark pass and steer the room back to the decision that matters.",
+    "meaning": "Plutarch tells how the Spartan commander Eurybiades raised his staff at Themistocles in council, and he replied 'strike, but hear me'. The story comes from Plutarch, centuries later, but it fits his habit of absorbing insult to win the argument.",
+    "text": "Let them be angry, as long as they listen",
+    "type": "idea"
+   },
+   {
+    "apply": "If a group keeps stalling, look for a real deadline or commitment that forces the decision, and put it on the table.",
+    "meaning": "Herodotus says Themistocles sent his servant Sicinnus to tell Xerxes the Greeks were about to flee. Xerxes blocked the exits overnight, which locked the quarrelling allies into fighting at Salamis, exactly where Themistocles wanted.",
+    "text": "A deliberate leak forced the battle",
+    "type": "idea"
+   },
+   {
+    "apply": "When a project will draw objections, finish the groundwork first and present it complete rather than as a proposal.",
+    "meaning": "After the war Sparta urged Athens not to rebuild its walls. Thucydides says Themistocles went to Sparta and played for time while every Athenian worked on the walls, then told Sparta it was done.",
+    "text": "Stall the envoys while everyone builds the wall",
+    "type": "idea"
+   },
+   {
+    "apply": "After your next fast call, write down what you expect to happen. Check it in a month to calibrate your instincts.",
+    "meaning": "Thucydides, sparing with praise, singles out Themistocles' intuition in emergencies and his foresight about the distant future, all with little formal study. Salamis was the proof.",
+    "text": "the best judge in those sudden crises which admit of little or of no deliberation",
+    "type": "quote"
+   },
+   {
+    "apply": "Pick one relationship where you have been right but abrasive, and make a small repair this week.",
+    "meaning": "Around 471 BC the Athenians ostracised him. He was later condemned for alleged collusion with Persia and fled. His arrogance and reputation for taking bribes gave his rivals the opening they needed.",
+    "text": "Brilliance without trust ends in exile",
+    "type": "idea"
+   },
+   {
+    "apply": "Keep building skills and contacts outside your current role, so your options survive if your position changes.",
+    "meaning": "He reached the court of Artaxerxes I, who gave him the revenues of Magnesia, Lampsacus and Myus. Thucydides says he died of disease there, though a story claimed poison; he noted a monument to him in Magnesia.",
+    "text": "The victor of Salamis died a Persian governor",
+    "type": "idea"
+   }
+  ],
+  "color": "#2a1a4a",
+  "createdAt": 1798883632728,
+  "library": "history",
+  "order": 1013,
+  "shelf": "commanders",
+  "source": "hourly",
+  "title": "Themistocles"
  }
 ]
