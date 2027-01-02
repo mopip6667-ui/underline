@@ -1783,5 +1783,90 @@
    }
   ],
   "id": "leading-2027010120"
+ },
+ {
+  "id": "the-economic-weapon-2027010121",
+  "author": "Nicholas Mulder",
+  "cards": [
+   {
+    "apply": "Pick one company you cover and list the chokepoints in its supply chain. Note which ones a government could cut off.",
+    "meaning": "Mulder traces today's sanctions to the Allied blockade of Germany and Austria-Hungary. Wartime ministries learned to map an enemy's imports, finance and shipping, and that machinery outlived the war.",
+    "text": "Modern sanctions were born in the blockade of World War I",
+    "type": "idea"
+   },
+   {
+    "apply": "Read the sanctions or export-control section of one 10-K you own. Ask how much revenue sits in a politically exposed market.",
+    "meaning": "Article 16 of the League Covenant let members cut off trade and finance with an aggressor. Liberal internationalists hoped the threat of isolation would make war unthinkable without armies ever moving.",
+    "text": "The League made economic pressure its main tool for peace",
+    "type": "idea"
+   },
+   {
+    "apply": "When a policy is pitched as costless, write down who actually bears its cost before you model the upside.",
+    "meaning": "Woodrow Wilson, defending the League in 1919; he added that then there would be no need for force. Mulder uses the line to show how the economic weapon was sold as humane, even while its designers knew it hit civilians through hunger and shortages.",
+    "text": "\"Apply this economic, peaceful, silent, deadly remedy...\"",
+    "type": "quote"
+   },
+   {
+    "apply": "In any sanctions-hit market you study, track consumer prices and shortages, not just official statements.",
+    "meaning": "The wartime blockade and its 1919 extension caused hunger and disease across Central Europe. Mulder stresses that the weapon worked by squeezing whole populations, which made it morally fraught from the start.",
+    "text": "Sanctions hurt civilians first, not the leaders they target",
+    "type": "idea"
+   },
+   {
+    "apply": "When sizing geopolitical risk, separate small-country cases from great-power ones. Don't extrapolate one to the other.",
+    "meaning": "In the 1920s, the threat of League action helped defuse disputes such as the 1925 Greek-Bulgarian border clash. Against large, determined powers, the same threats carried far less weight.",
+    "text": "Deterrence worked best against small states, not great powers",
+    "type": "idea"
+   },
+   {
+    "apply": "Look for companies benefiting from 'reshoring' or self-sufficiency pushes, and ask if the demand lasts without subsidies.",
+    "meaning": "Having watched the WWI blockade, revisionist powers sought self-sufficiency in food, oil and raw materials. Mulder argues this drive for territory and resources fed the expansionism sanctions were meant to stop.",
+    "text": "Fear of blockade pushed Germany, Italy and Japan toward autarky",
+    "type": "idea"
+   },
+   {
+    "apply": "When a sanctions package is announced, check what it exempts. The carve-outs often matter more than the headline.",
+    "meaning": "After Mussolini invaded Ethiopia, the League imposed its broadest sanctions yet. Oil was left off the list and enforcement was patchy, so Italy won the war and the League's credibility collapsed.",
+    "text": "Sanctions on Italy in 1935 were the League's failed test",
+    "type": "idea"
+   },
+   {
+    "apply": "Review one hedge or half-position you hold. Decide whether to commit fully or exit rather than staying in between.",
+    "meaning": "Italy's sanctions were strong enough to anger Mussolini and push him toward Hitler, but too weak to halt the invasion. Mulder shows how partial pressure can produce the worst of both outcomes.",
+    "text": "Half-measures can provoke an enemy without stopping it",
+    "type": "idea"
+   },
+   {
+    "apply": "For any energy importer you follow, estimate how many months of supply it holds if imports stop.",
+    "meaning": "In 1941 the US, Britain and the Netherlands froze Japanese assets and cut off oil. Facing a closing window, Japan's leaders chose war, a stark case of sanctions escalating conflict instead of preventing it.",
+    "text": "Economic pressure on Japan helped set the stage for Pearl Harbor",
+    "type": "idea"
+   },
+   {
+    "apply": "Map which firms gain from allied rearmament or aid programmes, and which contracts are already funded.",
+    "meaning": "Mulder highlights the idea of helping victims of aggression with money and materials, not only punishing aggressors. Lend-Lease in WWII was its great application and became central to the Allied war effort.",
+    "text": "There is also a positive economic weapon: supplying your friends",
+    "type": "idea"
+   },
+   {
+    "apply": "Add a 'sanctions and export controls' line to your risk checklist for every cross-border holding.",
+    "meaning": "The interwar era normalised using economic isolation outside formal war. Mulder argues that this left a lasting grey zone where states wage economic conflict without declaring it.",
+    "text": "Sanctions became a standing tool of peacetime, blurring war and peace",
+    "type": "idea"
+   },
+   {
+    "apply": "When a thesis depends on sanctions changing a country's behaviour, stretch your timeline and stress-test the downside.",
+    "meaning": "Mulder's closing lesson is that sanctions rarely force rapid policy change. They tend to work slowly, invite adaptation and workarounds, and can harden the target's resolve.",
+    "text": "The weapon's history warns against expecting quick surrender",
+    "type": "idea"
+   }
+  ],
+  "color": "#3f1a0e",
+  "createdAt": 1798858442782,
+  "library": "finance",
+  "order": 1006,
+  "shelf": "macro",
+  "source": "hourly",
+  "title": "The Economic Weapon"
  }
 ]
