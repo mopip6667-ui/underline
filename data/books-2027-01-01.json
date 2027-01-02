@@ -1698,5 +1698,90 @@
     "apply": "Review one recent near miss on your team. Ask what would have happened if luck had gone the other way."
    }
   ]
+ },
+ {
+  "title": "Leading",
+  "author": "Alex Ferguson with Michael Moritz",
+  "color": "#5a0f14",
+  "library": "business",
+  "shelf": "operators",
+  "order": 1005,
+  "source": "hourly",
+  "createdAt": 1798854822014,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Start with the basics you learned before success",
+    "meaning": "Ferguson traces his methods to his Govan shipyard upbringing, where hard work and punctuality were non-negotiable. He argues the habits that get you noticed early are the same ones that sustain a long career.",
+    "apply": "List the three work habits that first earned you trust. Check this week whether you still practise each one daily."
+   },
+   {
+    "type": "idea",
+    "text": "Watching beats doing once you lead",
+    "meaning": "Early at Manchester United he handed daily training to his assistants and observed from the side. He says stepping back let him see moods, energy and details he missed while running drills himself.",
+    "apply": "Delegate one task you normally run yourself and spend that hour observing the team instead. Note three things you'd never have seen."
+   },
+   {
+    "type": "idea",
+    "text": "Listen more than you speak",
+    "meaning": "Ferguson credits much of his judgment to listening: to staff, scouts and players, and to what people don't say. Good information, he argues, is the raw material of every decision a leader makes.",
+    "apply": "In your next three meetings, speak last. Write down one insight you gained only because you waited."
+   },
+   {
+    "type": "idea",
+    "text": "Control is the leader's first duty",
+    "meaning": "He insists the manager must never lose authority over the dressing room. Once a group senses nobody is really in charge, standards erode and the strongest personalities set the agenda.",
+    "apply": "Identify one standard your team has quietly let slip. Restate it clearly and follow through the first time it's missed."
+   },
+   {
+    "type": "idea",
+    "text": "No individual is bigger than the club",
+    "meaning": "Ferguson moved on famous players when he felt they put themselves above the team. He argues that tolerating one exception tells everyone else the rules are negotiable.",
+    "apply": "Ask whether you're excusing a star performer's behaviour you'd correct in anyone else. Address it privately this week."
+   },
+   {
+    "type": "idea",
+    "text": "Rebuild the team before it declines",
+    "meaning": "He aimed to refresh his squad every three or four years, selling some players while they were still valued. Waiting until decline is obvious, he argues, means you're already too late.",
+    "apply": "Map your team or portfolio by stage: rising, peaking, fading. Plan one move now for whatever is peaking."
+   },
+   {
+    "type": "idea",
+    "text": "Invest in youth and let it grow",
+    "meaning": "The academy graduates of the 1990s became the spine of his great sides. Ferguson saw young talent as a long-term asset that also carried the club's culture and loyalty forward.",
+    "apply": "Give a junior colleague a stretch assignment with real stakes this week, and commit to coaching them through it."
+   },
+   {
+    "type": "idea",
+    "text": "Anger works only if it's rare and brief",
+    "meaning": "Ferguson was famous for losing his temper, but he says outbursts were short and never carried over to the next day. Used constantly, criticism stops registering; used sparingly, it resets standards.",
+    "apply": "After your next tough conversation, close it with something forward-looking, and don't revisit it once it's settled."
+   },
+   {
+    "type": "idea",
+    "text": "Praise is the most powerful word",
+    "meaning": "He argues that 'well done' from a demanding leader carries enormous weight. Because he set high standards, recognition meant something, and he used it deliberately to build confidence.",
+    "apply": "Give one specific, sincere piece of praise today to someone who rarely hears it from you."
+   },
+   {
+    "type": "idea",
+    "text": "Preparation creates your luck late in the game",
+    "meaning": "His teams were known for scoring late goals, which he ties to fitness, self-belief and never accepting defeat. Persistence is trained in advance, not summoned in the moment.",
+    "apply": "Pick a deal or project that looks lost. Do one more round of work on it before you write it off."
+   },
+   {
+    "type": "idea",
+    "text": "Admit the mistakes you can learn from",
+    "meaning": "Ferguson is open about decisions he regretted, including selling Jaap Stam too early. He treats errors as data: owning them publicly also shows the team that judgment, not ego, drives choices.",
+    "apply": "Write a short note on one recent decision that went wrong and what you'd change. Share the lesson with your team."
+   },
+   {
+    "type": "idea",
+    "text": "Leadership is a relentless daily habit",
+    "meaning": "Across 26 years at United, Ferguson's edge was consistency: arriving early, knowing details and never coasting after a trophy. He argues success is renewed each season, never banked.",
+    "apply": "Set a fixed early start on two mornings this week and use them for the work you usually postpone."
+   }
+  ],
+  "id": "leading-2027010120"
  }
 ]
