@@ -1613,5 +1613,90 @@
     "apply": "Pick one thing you keep postponing until you're 'richer' and schedule a version of it this month."
    }
   ]
+ },
+ {
+  "id": "the-intelligence-trap-2027010119",
+  "title": "The Intelligence Trap",
+  "author": "David Robson",
+  "color": "#2e1a4a",
+  "library": "psych",
+  "shelf": "thinking",
+  "order": 1004,
+  "source": "hourly",
+  "createdAt": 1798851207631,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Intelligence doesn't protect you from foolishness; it can amplify it.",
+    "meaning": "Robson argues that high IQ and education measure raw brainpower, not good judgement. Smart people can make spectacular errors, and their skill at building arguments can make those errors harder to escape.",
+    "apply": "List one belief you hold strongly. Write the best case against it before your next decision that depends on it."
+   },
+   {
+    "type": "idea",
+    "text": "Dysrationalia: the gap between being smart and thinking well.",
+    "meaning": "Borrowing psychologist Keith Stanovich's term, Robson shows that rational thinking is a separate skill from intelligence. Tests of IQ barely predict how well people avoid common reasoning traps.",
+    "apply": "Before a big call this week, ask: am I reasoning here, or just rationalising a conclusion I already like?"
+   },
+   {
+    "type": "idea",
+    "text": "Arthur Conan Doyle, creator of Sherlock Holmes, believed in fairies.",
+    "meaning": "Doyle championed spiritualism and the faked Cottingley fairy photographs. Robson uses him to show how a brilliant mind can bend evidence to protect a cherished belief, and brush off friends like Houdini who warned him.",
+    "apply": "Pick a view you care about. Name one piece of evidence that would change your mind. If you can't, be wary."
+   },
+   {
+    "type": "idea",
+    "text": "Clever people argue their way into deeper error.",
+    "meaning": "Motivated reasoning gets stronger with skill. Research by Dan Kahan found that on charged issues like climate change, more scientifically literate people were often more polarised, not less, because they were better at defending their side.",
+    "apply": "When a data point pleases you, scrutinise it as hard as one that annoys you. Apply the same test to both."
+   },
+   {
+    "type": "idea",
+    "text": "The bias blind spot: seeing errors everywhere but in yourself.",
+    "meaning": "Studies by Richard West, Stanovich and colleagues found smarter people were no less prone to classic biases, and sometimes more blind to their own. Knowing about biases doesn't mean you escape them.",
+    "apply": "Ask a colleague to review your latest analysis specifically for bias you can't see. Thank them for what they find."
+   },
+   {
+    "type": "idea",
+    "text": "Earned dogmatism: experts can stop listening.",
+    "meaning": "Feeling like an expert makes people more closed-minded. Robson describes the FBI's 2004 misidentification of Brandon Mayfield's fingerprint after the Madrid bombings, where confident experts confirmed each other's mistake.",
+    "apply": "In your area of expertise, seek out one view from a newcomer or outsider this week and take it seriously."
+   },
+   {
+    "type": "idea",
+    "text": "Evidence-based wisdom: humility and perspective can be measured.",
+    "meaning": "Drawing on Igor Grossmann's research, Robson describes wise reasoning as intellectual humility, considering other viewpoints and seeing how situations might change. These traits predicted life outcomes better than IQ in some studies.",
+    "apply": "On a current problem, write down at least two ways things could unfold differently than you expect."
+   },
+   {
+    "type": "idea",
+    "text": "Solomon's paradox: we advise others better than ourselves.",
+    "meaning": "People reason more wisely about a friend's dilemma than their own. Self-distancing, such as imagining you're an outside observer or thinking about yourself in the third person, helps recover that clarity.",
+    "apply": "Facing a tough choice, ask: what would I tell a friend in exactly this position? Then follow that advice."
+   },
+   {
+    "type": "idea",
+    "text": "Listen to your body: good intuition reads emotions accurately.",
+    "meaning": "Robson cites research on traders and others showing that people who perceive and label their bodily signals well make better gut calls. Emotions aren't the enemy of reason; misreading them is.",
+    "apply": "When a deal or decision feels off, pause and name the feeling precisely before acting or overriding it."
+   },
+   {
+    "type": "idea",
+    "text": "Confusion and struggle make learning stick.",
+    "meaning": "Robson highlights desirable difficulties and curiosity: learning that feels harder, with effortful recall and wrestling with problems, lasts longer. A growth mindset and real curiosity keep even experts learning.",
+    "apply": "Instead of rereading notes, test yourself from memory on one topic you need to master this week."
+   },
+   {
+    "type": "idea",
+    "text": "Too many stars can make a team dumber.",
+    "meaning": "Teams don't simply add up their members' IQs. Robson covers research on collective intelligence and the 'too much talent' effect, where packing a team with stars hurts coordination unless egos and hierarchy are managed.",
+    "apply": "In your next meeting, make sure the quietest member speaks before the most senior person gives a view."
+   },
+   {
+    "type": "idea",
+    "text": "Near misses hide disasters waiting to happen.",
+    "meaning": "Organisations often treat close calls as proof of safety. Robson points to NASA's shuttle losses and Deepwater Horizon, where warning signs were normalised, and urges treating near misses as free lessons.",
+    "apply": "Review one recent near miss on your team. Ask what would have happened if luck had gone the other way."
+   }
+  ]
  }
 ]
