@@ -763,5 +763,90 @@
    }
   ],
   "id": "the-billion-dollar-molecule-2027010208"
+ },
+ {
+  "title": "Aloft",
+  "author": "William Langewiesche",
+  "color": "#1a2f4f",
+  "library": "finance",
+  "shelf": "aviation",
+  "order": 1018,
+  "source": "hourly",
+  "createdAt": 1798901642369,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Flight is a new way of seeing Earth, not just travel.",
+    "meaning": "Langewiesche, a working pilot and journalist, treats the airplane as a vantage point. From a small plane at low altitude, familiar landscapes reveal patterns that are invisible from the ground.",
+    "apply": "Pull up a satellite view of a market you cover this week and note one pattern of roads, density or land use you had missed."
+   },
+   {
+    "type": "idea",
+    "text": "Wings fly by angle of attack, not by raw speed.",
+    "meaning": "Echoing Stick and Rudder, the classic written by his father Wolfgang, he explains that lift depends on the angle between wing and oncoming air. Pilots who think only about speed misjudge stalls.",
+    "apply": "Identify the one underlying variable that really drives your key metric, rather than the obvious one everyone watches."
+   },
+   {
+    "type": "idea",
+    "text": "A stall is a mind trap: instinct pulls the wrong way.",
+    "meaning": "When a wing stalls, the natural urge to pull the nose up makes it worse; recovery means pushing forward. Good pilots train until the counter-intuitive response becomes automatic.",
+    "apply": "Write down your rule for cutting a losing position before the next drawdown, so instinct does not decide for you."
+   },
+   {
+    "type": "idea",
+    "text": "Flying in cloud means trusting instruments over your senses.",
+    "meaning": "Without a horizon, the inner ear invents turns and climbs that are not happening. Instrument flying is disciplined trust in gauges over a body that feels certain and is wrong.",
+    "apply": "Before acting on a strong gut call this week, check it against the one hard data series that could prove it wrong."
+   },
+   {
+    "type": "idea",
+    "text": "The sky runs on an invisible system of rules and people.",
+    "meaning": "Airspace, routes and air traffic control form a vast cooperative structure that most passengers never see. Safety comes from shared procedures more than individual brilliance.",
+    "apply": "Map the unwritten procedures your team relies on, and write down the one that would cause chaos if it failed."
+   },
+   {
+    "type": "idea",
+    "text": "Weather is the pilot's oldest enemy and best teacher.",
+    "meaning": "Storms, ice and wind shear punish pilots who push on out of pride or schedule pressure. Respect for weather is really respect for limits you cannot negotiate with.",
+    "apply": "Name the external condition you cannot control in your current deal, and set a clear point where you would walk away."
+   },
+   {
+    "type": "idea",
+    "text": "Some accidents are built into complex systems.",
+    "meaning": "Drawing on sociologist Charles Perrow's idea of normal accidents, he argues that in tightly coupled systems small failures can combine in ways no one foresaw. Blaming one person can hide the real cause.",
+    "apply": "When something goes wrong this week, ask which two or three small factors combined, not who is to blame."
+   },
+   {
+    "type": "idea",
+    "text": "ValuJet 592 shows paperwork can drift far from reality.",
+    "meaning": "In his account of the 1996 Everglades crash, oxygen generators were mislabelled and loaded as cargo amid layers of contractors and forms. Each step looked compliant while the whole was dangerous.",
+    "apply": "Pick one compliance checklist you sign off on and physically verify one item it claims instead of trusting the form."
+   },
+   {
+    "type": "idea",
+    "text": "Automation shifts the pilot's job from flying to watching.",
+    "meaning": "As cockpits automate, pilots fly less by hand and monitor more, which brings new risks of boredom and confusion when systems hand back control. Skills fade without practice.",
+    "apply": "Redo one task you usually automate, like a model build or screen, by hand to keep the underlying skill sharp."
+   },
+   {
+    "type": "idea",
+    "text": "From above, America's grid reveals history written on land.",
+    "meaning": "The square survey lines laid out under early US land ordinances still shape farms, roads and towns. Flight exposes how old policy decisions harden into physical form for centuries.",
+    "apply": "For a property or region you study, look up the original zoning or survey rule that still shapes its value today."
+   },
+   {
+    "type": "idea",
+    "text": "Cities seen from the air expose sprawl and its logic.",
+    "meaning": "Flying over fast-growing desert cities, he sees development patterns driven by cheap land, cars and water. The view strips away marketing and shows how growth actually happens.",
+    "apply": "Compare a developer's pitch with an aerial image of the site and list the gaps between story and reality."
+   },
+   {
+    "type": "idea",
+    "text": "Mastery in the air comes from humility and constant practice.",
+    "meaning": "Across the book, the best aviators are calm, curious and aware of their limits. Competence is not a trait you have but a discipline you keep earning each flight.",
+    "apply": "Block 30 minutes this week to practise a core skill you think you already know well, and note what slipped."
+   }
+  ],
+  "id": "aloft-2027010209"
  }
 ]
