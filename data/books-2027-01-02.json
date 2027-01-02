@@ -1,0 +1,87 @@
+[
+ {
+  "id": "made-to-stick-2027010200",
+  "author": "Chip Heath & Dan Heath",
+  "cards": [
+   {
+    "apply": "Take the one message you most need heard this week and score it against the six traits. Fix the weakest one before you send it.",
+    "meaning": "The Heaths argue ideas that last are Simple, Unexpected, Concrete, Credible, Emotional and told as Stories: SUCCESs. It's a checklist, not talent, so anyone can make a message stick by testing it against the six.",
+    "text": "Sticky ideas share six traits, not a gift for words",
+    "type": "idea"
+   },
+   {
+    "apply": "Before your next presentation, explain the point to a smart outsider in two minutes. Every question they ask marks a gap you had stopped seeing.",
+    "meaning": "Once you know something, it's hard to imagine not knowing it, so experts talk in abstractions that only they can decode. In a Stanford study, people tapping songs guessed listeners would name half; listeners got about 1 in 40.",
+    "text": "The Curse of Knowledge is the villain of clear communication",
+    "type": "idea"
+   },
+   {
+    "apply": "Write your project's one-sentence commander's intent: what must happen even if every step of the plan changes. Share it with the team.",
+    "meaning": "Simple isn't dumbing down; it's ruthless prioritising. The Army's Commander's Intent states the goal so people can act when the plan breaks, and Southwest's 'THE low-fare airline' settles countless decisions.",
+    "text": "Simple means finding the core, then cutting everything else",
+    "type": "idea"
+   },
+   {
+    "apply": "Open your next memo or pitch with the question your audience can't yet answer, and hold the answer until they want it.",
+    "meaning": "Surprise grabs attention; curiosity holds it. Drawing on George Loewenstein's gap theory, the authors say curiosity is the ache of a knowledge gap, so good messages first show people what they don't know.",
+    "text": "Break a pattern to win attention, then open a gap",
+    "type": "idea"
+   },
+   {
+    "apply": "Replace one abstract claim in your next report ('improve efficiency') with a specific scene, number or example a reader can picture.",
+    "meaning": "Abstract language slides off; sensory detail sticks. The Heaths' 'Velcro theory' says more hooks mean better recall, which is why a fable like the fox and the sour grapes outlasts any lecture on rationalisation.",
+    "text": "Concrete beats abstract because memory is made of hooks",
+    "type": "idea"
+   },
+   {
+    "apply": "For the key figure in your next analysis, add one comparison: per customer, per day, or against something familiar. Test which version colleagues remember.",
+    "meaning": "A consumer group made '37 grams of saturated fat' vivid by saying one movie popcorn had more fat than a day's worth of greasy meals laid out on a table. Numbers persuade once they're translated into something people can see.",
+    "text": "Make statistics human-scale so people can feel them",
+    "type": "idea"
+   },
+   {
+    "apply": "Turn one claim you need believed into a question your audience can check against their own experience, then ask it.",
+    "meaning": "Authority and detail help, but the strongest proof is 'see for yourself'. Reagan's 1980 question, 'Are you better off than you were four years ago?', handed voters the test instead of citing data at them.",
+    "text": "Let audiences test credibility for themselves",
+    "type": "idea"
+   },
+   {
+    "apply": "Find the hardest, most demanding client or case your work has succeeded with, and lead with it in your next pitch.",
+    "meaning": "If you can make it in New York, you can make it anywhere. One example that passes a hard test, like an Indian logistics firm trusted to deliver Harry Potter books on launch day, can prove more than a pile of weaker evidence.",
+    "text": "The Sinatra Test: one strong example can carry the case",
+    "type": "idea"
+   },
+   {
+    "apply": "When you need a decision, open with one real customer, tenant or employee affected, then bring in the aggregate data to support it.",
+    "meaning": "Research by Paul Slovic and others found donors gave more to help one named child than when her story came with statistics on millions in need. Thinking analytically dampened feeling, so the numbers reduced giving.",
+    "text": "People act for one person, not for statistics",
+    "type": "idea"
+   },
+   {
+    "apply": "Reframe a request to your team around who they are ('we're the group that ships clean work'), not just what's in it for them.",
+    "meaning": "Self-interest works, but so does identity. Texas's 'Don't Mess with Texas' anti-litter campaign worked by speaking to proud Texans' sense of who they are rather than lecturing about littering.",
+    "text": "Appeal to identity: what would someone like me do here?",
+    "type": "idea"
+   },
+   {
+    "apply": "Collect one short story from a colleague about a problem solved well, and use it as the example in your next training or update.",
+    "meaning": "Stories give inspiration and a rehearsal for action: hearing how a problem played out lets us simulate handling it. The Heaths cite Xerox repair technicians swapping war stories over lunch that taught fixes no manual covered.",
+    "text": "Stories work as mental flight simulators",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask three people this week for the best customer story they've seen. Keep the strongest in a file you can reuse.",
+    "meaning": "Good stories usually already exist inside an organisation; the skill is spotting and retelling them. The Heaths note one of Subway's most successful ad stories came from a local franchisee's tip, not an agency brainstorm.",
+    "text": "Spotting sticky ideas matters more than inventing them",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f2f5a",
+  "createdAt": 1798869250766,
+  "library": "psych",
+  "order": 1009,
+  "shelf": "behavioral",
+  "source": "hourly",
+  "title": "Made to Stick"
+ }
+]
