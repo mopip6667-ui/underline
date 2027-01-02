@@ -253,5 +253,90 @@
    }
   ],
   "id": "the-alchemy-of-us-2027010202"
+ },
+ {
+  "id": "islamic-science-2027010203",
+  "title": "Islamic Science: An Illustrated Study",
+  "author": "Seyyed Hossein Nasr",
+  "color": "#1a2e5a",
+  "library": "science",
+  "shelf": "islamic-science",
+  "order": 1012,
+  "source": "hourly",
+  "createdAt": 1798880032848,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Islamic science grew from one idea: the unity of all things.",
+    "meaning": "Nasr argues that tawhid, the oneness of God, shaped how Muslim scholars saw nature: every part connected to every other and to one source. Studying the world was a way of seeing that order, not a project separate from faith.",
+    "apply": "Before diving into a detailed model this week, write one sentence on the single idea that ties all its parts together."
+   },
+   {
+    "type": "idea",
+    "text": "Nature is a book of signs, written to be read.",
+    "meaning": "The Quran calls natural phenomena ayat, signs, the same word used for its own verses. Nasr sees this as a core motive for science in Islam: reading the cosmos was treated as a parallel to reading scripture.",
+    "apply": "Treat one routine data set at work as a text: read it slowly, note three patterns, and ask what each one is telling you."
+   },
+   {
+    "type": "idea",
+    "text": "Knowledge comes in ranks, with first principles at the top.",
+    "meaning": "Scholars like al-Farabi and Ibn Sina classified the sciences in an ordered hierarchy, from practical crafts up to metaphysics. Nasr argues this kept each specialism tied to a larger picture instead of drifting on its own.",
+    "apply": "Sort what you are learning this month into three tiers: principles, methods, facts. Spend more time on the top tier."
+   },
+   {
+    "type": "idea",
+    "text": "The heirs of Greece, Persia and India built something new.",
+    "meaning": "In the translation movement centred on Abbasid Baghdad, works from Greek, Persian, Syriac and Sanskrit were rendered into Arabic. Nasr stresses that Muslims did not merely preserve them; they absorbed, criticised and recast them in their own worldview.",
+    "apply": "Take one idea borrowed from another field or firm and write down how you would adapt it, not just copy it, for your team."
+   },
+   {
+    "type": "idea",
+    "text": "The pictures carry the argument as much as the text.",
+    "meaning": "Nasr's book is richly illustrated with instruments, manuscripts, buildings and landscapes. The images make his case that Islamic science was part of a whole civilisation's art and daily life, not an abstract body of theory.",
+    "apply": "In your next memo or deck, replace one paragraph with a single clear image or chart that makes the point by itself."
+   },
+   {
+    "type": "idea",
+    "text": "Numbers and geometry were paths to contemplating order.",
+    "meaning": "Islamic civilisation spread Indian numerals, developed algebra through al-Khwarizmi, and filled its architecture with geometric patterns. Nasr reads this mathematics as practical and also contemplative: a way to glimpse the harmony behind things.",
+    "apply": "Pick one recurring calculation you do by hand and build a clean, reusable template for it this week."
+   },
+   {
+    "type": "idea",
+    "text": "Astronomy served both the prayer mat and the observatory.",
+    "meaning": "Finding the direction of Mecca, fixing prayer times and keeping a lunar calendar gave astronomy daily religious uses. It also grew into major observatories such as Maragha in the 13th century and Ulugh Beg's at Samarkand in the 15th.",
+    "apply": "Identify one everyday task your work depends on and ask whether a better tool or measurement would make it more precise."
+   },
+   {
+    "type": "idea",
+    "text": "Medicine treated body, soul and surroundings as one system.",
+    "meaning": "Physicians such as al-Razi and Ibn Sina built on Greek humoral medicine, and hospitals (bimaristans) spread across Islamic cities. Nasr emphasises that this medicine looked at diet, climate and temperament, not just the diseased part.",
+    "apply": "When diagnosing a problem at work, list the surrounding conditions too, such as incentives, workload and timing, not just the failing step."
+   },
+   {
+    "type": "idea",
+    "text": "Alchemy was about transforming the soul as well as metal.",
+    "meaning": "Nasr treats alchemy, linked to the Jabirian writings, as a symbolic science of inner change, not just failed chemistry. He also notes it produced real laboratory methods, such as refined techniques of distillation.",
+    "apply": "Choose one habit you want to change and, like an alchemist, set a small daily 'experiment' you can observe for a week."
+   },
+   {
+    "type": "idea",
+    "text": "Careful observation lived inside a sacred view of the world.",
+    "meaning": "Ibn al-Haytham tested theories of light with experiments, and al-Biruni measured the Earth and studied other cultures closely. Nasr argues such rigour did not require cutting nature off from meaning, as modern science later did.",
+    "apply": "Test one assumption in your current project with a small, real check before you build more on top of it."
+   },
+   {
+    "type": "idea",
+    "text": "Technology was fitted to the land, not forced upon it.",
+    "meaning": "Nasr highlights irrigation, water-raising wheels, underground channels (qanats) and gardens spread and refined across the Islamic world. He presents these as tools that worked with the climate and limited resources of the region.",
+    "apply": "In your next analysis of a company or property, ask how well its operations fit local constraints like water, energy or labour."
+   },
+   {
+    "type": "idea",
+    "text": "Science cut off from meaning can turn nature into raw material.",
+    "meaning": "Nasr, a long-time critic of secular modern science, argues that a purely quantitative view helped drive environmental damage. Critics reply that he downplays how much Islamic science was ordinary rational inquiry; both views are worth weighing.",
+    "apply": "For one investment or project this week, add a line on its long-run environmental and social cost alongside the returns."
+   }
+  ]
  }
 ]
