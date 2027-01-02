@@ -423,5 +423,90 @@
   "shelf": "commanders",
   "source": "hourly",
   "title": "Themistocles"
+ },
+ {
+  "title": "Co-opetition",
+  "author": "Adam M. Brandenburger & Barry J. Nalebuff",
+  "color": "#2b3a1a",
+  "library": "business",
+  "shelf": "strategy",
+  "order": 1014,
+  "source": "hourly",
+  "createdAt": 1798887225888,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Business is cooperation and competition at the same time.",
+    "meaning": "Brandenburger and Nalebuff argue that firms cooperate to make the pie bigger and compete to divide it. Treating business as pure war or pure partnership misses half of every game you are in.",
+    "apply": "For one key relationship this week, write down where you create value together and where you fight over it. Handle the two parts separately."
+   },
+   {
+    "type": "idea",
+    "text": "Map your game with the Value Net.",
+    "meaning": "The Value Net puts your company at the centre with four kinds of players around it: customers, suppliers, competitors and complementors. Seeing all four at once shows relationships a supply-chain view hides.",
+    "apply": "Draw the Value Net for your business or a company you cover. Name at least two players in each of the four positions."
+   },
+   {
+    "type": "idea",
+    "text": "Complementors are the overlooked half of strategy.",
+    "meaning": "A complementor is any player whose product makes customers value yours more, like hardware and software. The authors say managers obsess over competitors and ignore complementors, who are often the quickest way to grow demand.",
+    "apply": "List three complementors for your product. Pick one and sketch a joint offer or introduction that would lift demand for both."
+   },
+   {
+    "type": "idea",
+    "text": "The same player can be friend and foe at once.",
+    "meaning": "A company can be a competitor in one role and a complementor in another. Airlines fight for passengers yet together make aircraft orders big enough to lower costs. Labels like 'rival' hide that double role.",
+    "apply": "Pick your biggest rival and find one area where their success actually helps you. Decide whether to stop fighting them there."
+   },
+   {
+    "type": "idea",
+    "text": "You can't take more than your added value.",
+    "meaning": "Added value is how much the pie shrinks if you leave the game. In a free negotiation no one captures more than that. Raising your own added value, or lowering others', is the heart of bargaining power.",
+    "apply": "Before your next negotiation, estimate what the deal loses if you walk away. If the answer is little, fix that before you talk price."
+   },
+   {
+    "type": "idea",
+    "text": "Change the game instead of just playing it better.",
+    "meaning": "Most strategy advice assumes the game is fixed. The book's core message is that the biggest gains come from reshaping the game itself: who plays, what each brings, the rules, perceptions and boundaries.",
+    "apply": "Identify one assumption your industry treats as fixed. Write down how the game would change if you altered it."
+   },
+   {
+    "type": "idea",
+    "text": "PARTS: players, added values, rules, tactics, scope.",
+    "meaning": "The authors give five levers for changing a game. Add or remove players, change added values, rewrite rules, shape perceptions through tactics, and widen or narrow the game's scope. Every move fits one lever.",
+    "apply": "Use PARTS as a checklist on a current problem. Write one possible move under each of the five headings."
+   },
+   {
+    "type": "idea",
+    "text": "Get paid to play before you enter a game.",
+    "meaning": "When Holland Sweetener entered the aspartame market, Coke and Pepsi mainly used it to win better terms from NutraSweet. The lesson: your entry has value to others, so get compensated for it up front.",
+    "apply": "If you are bidding against an incumbent, ask what your presence is worth to the buyer. Seek a fee, guarantee or contract before spending heavily."
+   },
+   {
+    "type": "idea",
+    "text": "Rules in contracts quietly reshape the whole game.",
+    "meaning": "Clauses such as most-favoured-customer or meet-the-competition terms change everyone's incentives. They can calm price wars or lock in buyers. Whoever writes the rules often shapes the outcome.",
+    "apply": "Reread one standard contract you use. Spot a clause that, if added or removed, would shift bargaining power in your favour."
+   },
+   {
+    "type": "idea",
+    "text": "Perceptions are part of the game too.",
+    "meaning": "Tactics are moves that shape what other players believe, by clarifying the facts or leaving useful uncertainty. Since players act on beliefs, changing perceptions can change behaviour without changing reality.",
+    "apply": "Before a key meeting, decide what the other side needs to believe for a good outcome. Plan what to share to make that belief accurate."
+   },
+   {
+    "type": "idea",
+    "text": "Games are linked across time and markets.",
+    "meaning": "Scope reminds you that no game stands alone. A move in one market affects others, and today's deal shapes tomorrow's. Linking or separating games can create leverage that isn't visible in one deal.",
+    "apply": "Look at a decision you are treating as a one-off. Note which future deals or other markets it will affect before you commit."
+   },
+   {
+    "type": "idea",
+    "text": "Winning doesn't require others to lose.",
+    "meaning": "The authors reject the idea that your success needs someone else's failure. Win-win moves are often less resisted and easier to copy safely, since rivals have less reason to retaliate.",
+    "apply": "Find one move this week that improves your position and also helps a customer or partner. Lead with it."
+   }
+  ],
+  "id": "co-opetition-2027010205"
  }
 ]
