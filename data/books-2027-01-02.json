@@ -83,5 +83,90 @@
   "shelf": "behavioral",
   "source": "hourly",
   "title": "Made to Stick"
+ },
+ {
+  "author": "Sarah Wynn-Williams",
+  "cards": [
+   {
+    "apply": "List the one platform or supplier your business can't operate without. Write down who there makes decisions that could hurt you.",
+    "meaning": "Sarah Wynn-Williams, a former New Zealand diplomat, lobbied her way into Facebook around 2011 because she believed it would become a political force. She was right, and the book asks what happens when that power lands with people who never wanted the responsibility.",
+    "text": "A diplomat bets that one website will reshape world politics",
+    "type": "idea"
+   },
+   {
+    "apply": "When you review a company, ask who absorbs the damage when its product goes wrong. If the answer is 'not the company', price that risk.",
+    "meaning": "The title comes from The Great Gatsby, not from Wynn-Williams. Fitzgerald's rich couple break things and let others clean up; she argues Facebook's leaders behaved the same way with societies.",
+    "text": "They were careless people, Tom and Daisy—they smashed up things and creatures",
+    "type": "quote"
+   },
+   {
+    "apply": "Check one holding's filings for regulatory risk language. Compare how much space it gets to how much revenue depends on it.",
+    "meaning": "She describes early executives who saw policy work as an obstacle to growth. Meetings with heads of state were photo opportunities until regulators started to bite.",
+    "text": "Leaders first treated government as a nuisance, not a job",
+    "type": "idea"
+   },
+   {
+    "apply": "Identify the single metric your team is judged on. Write one thing it could push you to do that you'd regret.",
+    "meaning": "Across India, China and elsewhere, the book shows user growth overriding other concerns. When a metric is the whole strategy, everything else becomes negotiable.",
+    "text": "Growth at any cost becomes the only real value",
+    "type": "idea"
+   },
+   {
+    "apply": "Before launching something 'for' a market, ask three people in it what the offer looks like from their side.",
+    "meaning": "Facebook's plan to offer free, limited internet in India was rejected by the regulator in 2016 over net-neutrality concerns. The author shows how the company failed to see why a gift it controlled could feel like a land grab.",
+    "text": "Free Basics showed that 'connecting the world' can look like control",
+    "type": "idea"
+   },
+   {
+    "apply": "For any company chasing a big new market, write down what it might have to give up to get in. Treat that as a cost.",
+    "meaning": "Wynn-Williams says Zuckerberg pursued entry into China for years, including discussing tools that would let the state control content. Meta disputes her account; the episode shows how far access to a huge market can bend principles.",
+    "text": "Courting China meant weighing censorship against access",
+    "type": "idea"
+   },
+   {
+    "apply": "Ask where your product is used in ways you don't monitor. Assign someone to look at that corner this month.",
+    "meaning": "The platform became most people's main source of news while the company had very few Burmese-speaking reviewers. UN investigators later said Facebook played a role in spreading hate against the Rohingya.",
+    "text": "In Myanmar, Facebook was the internet and moderation barely existed",
+    "type": "idea"
+   },
+   {
+    "apply": "If your business sells targeting or data, write a one-paragraph answer to 'what's the worst use of this?'",
+    "meaning": "Facebook staff worked with campaigns to target ads, and Trump's team used the tools heavily. Leaders who had dismissed the platform's influence suddenly had to face how much it could move voters.",
+    "text": "The 2016 election revealed the ad machine's political power",
+    "type": "idea"
+   },
+   {
+    "apply": "In your next team meeting, ask directly for the strongest objection to a current plan, and thank whoever gives it.",
+    "meaning": "She describes punishing hours, expectations to work through personal crises, and a small circle whose moods set the agenda. In that setting, raising problems can feel like disloyalty.",
+    "text": "A culture of total devotion leaves little room for dissent",
+    "type": "idea"
+   },
+   {
+    "apply": "Look up the voting structure of one company you own. Note whether outside shareholders could ever overrule management.",
+    "meaning": "Because Zuckerberg controls most voting power, the book argues no board or shareholder could force a change of course. Governance structure decided how the company answered every crisis she describes.",
+    "text": "Concentrated control means one person's priorities become policy",
+    "type": "idea"
+   },
+   {
+    "apply": "Write down one thing at work you've stopped questioning. Decide this week whether to raise it or accept it knowingly.",
+    "meaning": "Wynn-Williams admits she rationalised decisions she disliked for years before she was fired in 2017. The book is partly a reckoning with her own complicity.",
+    "text": "Insiders who see the damage often stay quiet too long",
+    "type": "idea"
+   },
+   {
+    "apply": "When handling criticism of your firm, plan the response assuming it becomes public. Pick the one you could defend openly.",
+    "meaning": "After its 2025 release, Meta won an arbitration order barring her from promoting it. The publicity pushed sales up sharply, a classic backfire for an attempt at suppression.",
+    "text": "Trying to silence the book made it a bestseller",
+    "type": "idea"
+   }
+  ],
+  "color": "#0f3d3d",
+  "createdAt": 1798872808820,
+  "library": "finance",
+  "order": 1010,
+  "shelf": "tech",
+  "source": "hourly",
+  "title": "Careless People",
+  "id": "careless-people-2027010201"
  }
 ]
