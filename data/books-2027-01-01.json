@@ -1868,5 +1868,90 @@
   "shelf": "macro",
   "source": "hourly",
   "title": "The Economic Weapon"
+ },
+ {
+  "id": "the-happiness-advantage-2027010122",
+  "title": "The Happiness Advantage",
+  "author": "Shawn Achor",
+  "color": "#4a1f33",
+  "library": "work",
+  "shelf": "habits",
+  "order": 1007,
+  "source": "hourly",
+  "createdAt": 1798862387806,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Happiness fuels success, not the reverse",
+    "meaning": "Achor argues we have the formula backwards: we think we'll be happy once we succeed, but the goalposts keep moving. Drawing on positive psychology research, he says a positive brain tends to be more creative, resilient and productive.",
+    "apply": "Before starting your hardest task tomorrow, spend two minutes on something that lifts your mood, then note whether the work goes better."
+   },
+   {
+    "type": "idea",
+    "text": "A positive brain sees more options",
+    "meaning": "Achor draws on Barbara Fredrickson's broaden-and-build research: positive emotions widen the range of thoughts and actions we consider, while stress and fear narrow them to fight or flight. Broader thinking helps problem solving.",
+    "apply": "When stuck on a model or deal, step away for a short, pleasant break and then list three new angles you had not considered."
+   },
+   {
+    "type": "idea",
+    "text": "Small daily boosts add up",
+    "meaning": "Achor suggests simple practices to raise baseline positivity: meditating, finding something to look forward to, doing conscious acts of kindness, exercising, and spending money on experiences rather than things.",
+    "apply": "Put one thing you look forward to on your calendar this week, like a lunch with a friend, and keep it."
+   },
+   {
+    "type": "idea",
+    "text": "Your mindset is the lever",
+    "meaning": "In his principle 'the fulcrum and the lever,' Achor says how we perceive our circumstances changes how well we perform in them. Treating work as a calling rather than a chore, and believing in our ability to improve, moves the fulcrum.",
+    "apply": "Reframe one tedious task as building a skill you need, and write down what that skill is."
+   },
+   {
+    "type": "idea",
+    "text": "Train your brain to scan for good",
+    "meaning": "The 'Tetris Effect' is Achor's name for how the brain gets stuck in patterns it rehearses. People trained to hunt for errors, like auditors or lawyers, can start seeing only negatives everywhere. You can retrain the pattern.",
+    "apply": "Each evening this week, write down three good things that happened at work and why they happened."
+   },
+   {
+    "type": "idea",
+    "text": "Failure can be a path up",
+    "meaning": "In 'Falling Up,' Achor says adversity offers three paths: stay where you are, fall further, or grow from it. He draws on research into post-traumatic growth and urges looking for the path that leads forward after a setback.",
+    "apply": "For your last setback, write one thing it taught you and one concrete step it now makes possible."
+   },
+   {
+    "type": "idea",
+    "text": "Shrink the circle to regain control",
+    "meaning": "The 'Zorro Circle' means focusing on small, manageable goals when you feel overwhelmed. Like Zorro learning to fight inside a small circle first, you build a sense of control and then widen the circle.",
+    "apply": "When a project feels out of hand, pick the one piece you fully control and finish it today."
+   },
+   {
+    "type": "idea",
+    "text": "Cut the friction on good habits",
+    "meaning": "Achor's '20-Second Rule' says willpower is limited, so lower the activation energy of habits you want by about 20 seconds and raise it for habits you don't. He slept in his gym clothes and moved his guitar into sight.",
+    "apply": "Make one good habit easier by 20 seconds tonight, like opening tomorrow's priority file, and make one distraction harder."
+   },
+   {
+    "type": "idea",
+    "text": "Invest in your relationships",
+    "meaning": "Achor calls social support one of the strongest predictors of happiness and resilience. In stressful times many people withdraw from others, which he says is the opposite of what helps. Connection is a resource, not a luxury.",
+    "apply": "Message one colleague this week to thank them for something specific, or invite them for a coffee."
+   },
+   {
+    "type": "idea",
+    "text": "Positivity spreads through teams",
+    "meaning": "Achor's final point is that moods and habits are contagious. One person's change in mindset can ripple out to coworkers, so leaders shape a team's emotional climate as much as its tasks.",
+    "apply": "Open your next team meeting with a quick recent win before diving into problems."
+   },
+   {
+    "type": "idea",
+    "text": "Treat the famous positivity ratio with care",
+    "meaning": "Achor cites a claim that teams thrive when positive interactions outnumber negative ones by about three to one. The mathematical model behind that ratio was later debunked, and its original paper was partly withdrawn, so use it as a loose idea, not a law.",
+    "apply": "Notice the balance of praise and criticism you give this week, without fixating on an exact number."
+   },
+   {
+    "type": "idea",
+    "text": "Happiness is work, not a mood",
+    "meaning": "Achor's broader message is that positivity is not blind optimism or ignoring problems. It is a set of habits you practise deliberately, which change how you see challenges and how well you meet them.",
+    "apply": "Pick one practice from this book and do it every workday for the next two weeks."
+   }
+  ]
  }
 ]
