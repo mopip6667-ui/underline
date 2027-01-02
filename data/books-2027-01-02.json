@@ -168,5 +168,90 @@
   "source": "hourly",
   "title": "Careless People",
   "id": "careless-people-2027010201"
+ },
+ {
+  "title": "The Alchemy of Us",
+  "author": "Ainissa Ramirez",
+  "color": "#5a2e0e",
+  "library": "finance",
+  "shelf": "materials",
+  "order": 1011,
+  "source": "hourly",
+  "createdAt": 1798876400678,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Ordinary materials quietly rewired how humans live and think",
+    "meaning": "Ramirez, a materials scientist, argues that inventions built from humble stuff like steel, copper, glass and silicon did more than solve problems. They changed our habits, our sense of time and even how we see each other.",
+    "apply": "Pick one everyday tool your team relies on and ask what behaviour it has trained into you without anyone choosing it."
+   },
+   {
+    "type": "idea",
+    "text": "Precise clocks turned time into something we obey",
+    "meaning": "Better timekeeping let factories, railways and offices run on shared schedules. The benefit was coordination; the cost was that people began living by the clock instead of by daylight and their own bodies.",
+    "apply": "Block one meeting-free morning this week and notice how your work changes when the calendar stops setting the pace."
+   },
+   {
+    "type": "idea",
+    "text": "Time used to be sold door to door",
+    "meaning": "Ramirez tells of the Belville family in London, who set a chronometer to Greenwich time and visited clients so they could check their clocks. Accurate time was once a scarce service people paid for.",
+    "apply": "List one piece of information your business sells that may soon become free, and plan what you'd charge for instead."
+   },
+   {
+    "type": "idea",
+    "text": "Cheap steel rails shrank the map and synced the world",
+    "meaning": "Mass-produced steel made long, durable railways possible. Fast trains across big distances forced towns to give up local sun time and adopt standard time zones, a social change driven by a material.",
+    "apply": "When you model an infrastructure company, note which second-order changes its product forces on customers. Those create lock-in."
+   },
+   {
+    "type": "idea",
+    "text": "Copper wires made distance feel like nothing",
+    "meaning": "The telegraph and its copper cables let messages cross oceans in minutes instead of weeks. News, prices and orders sped up, and the expectation of instant communication was born.",
+    "apply": "Check which decisions you rush only because messages arrive instantly. Batch replies to non-urgent ones twice a day."
+   },
+   {
+    "type": "idea",
+    "text": "Film was calibrated for some faces, not all",
+    "meaning": "For decades photographic film and its reference cards were tuned to lighter skin, so darker faces came out poorly. Ramirez notes change came partly when furniture and chocolate makers complained their brown products looked bad.",
+    "apply": "Audit one dataset or default setting you use for whose case it was tuned to. Test it on a group it may have left out."
+   },
+   {
+    "type": "idea",
+    "text": "Photographs changed how we remember",
+    "meaning": "Cheap cameras and film let ordinary families record their lives. Memory began to lean on pictures, shaping which moments people think of as worth keeping.",
+    "apply": "Before your next review, write down what you remember of the quarter first, then check the records. Compare the two."
+   },
+   {
+    "type": "idea",
+    "text": "Electric light gave us more hours and less sleep",
+    "meaning": "Carbon-filament bulbs pushed work and leisure deep into the night. Ramirez links artificial light to disrupted body clocks, a cost people rarely weighed against the gift of brighter evenings.",
+    "apply": "Set a screen-off time one hour before bed for five nights and track whether your focus next morning improves."
+   },
+   {
+    "type": "idea",
+    "text": "Invention is a team effort history often edits out",
+    "meaning": "Ramirez highlights people left out of the usual story, such as Lewis Latimer, who improved the making of carbon filaments for early light bulbs. Credit tends to flow to one famous name.",
+    "apply": "In your next project wrap-up, name each person whose work made the result possible, not just the lead."
+   },
+   {
+    "type": "idea",
+    "text": "Storing memories outside our heads changes what we keep inside",
+    "meaning": "Magnetic recording and hard disks let us save sound, data and images cheaply. Ramirez asks what happens to human memory when machines remember for us.",
+    "apply": "Pick one key fact about your main holding or client that you always look up. Learn it cold this week."
+   },
+   {
+    "type": "idea",
+    "text": "Lab glass quietly made modern science possible",
+    "meaning": "Heat-resistant glassware let chemists and biologists run experiments reliably. Without durable, clear containers many discoveries in medicine and chemistry would have been far harder.",
+    "apply": "Identify the unglamorous tool your process depends on. Make sure it has a backup and an owner."
+   },
+   {
+    "type": "idea",
+    "text": "Silicon chips put a thinking machine in every pocket",
+    "meaning": "The transistor, developed at Bell Labs in 1947, and the silicon chips that followed shrank computers until they fit in our hands. Ramirez's point is that we shape materials, and then materials shape us.",
+    "apply": "When you assess a materials supplier, ask which habits its customers' products create. Demand built on habits lasts longer."
+   }
+  ],
+  "id": "the-alchemy-of-us-2027010202"
  }
 ]
