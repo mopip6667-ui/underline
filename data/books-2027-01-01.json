@@ -1953,5 +1953,90 @@
     "apply": "Pick one practice from this book and do it every workday for the next two weeks."
    }
   ]
+ },
+ {
+  "id": "stoicism-and-emotion-2027010123",
+  "title": "Stoicism and Emotion",
+  "author": "Margaret Graver",
+  "color": "#23364d",
+  "library": "mind",
+  "shelf": "stoicism",
+  "order": 1008,
+  "source": "hourly",
+  "createdAt": 1798865611748,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Stoics treated emotions as judgments, not blind forces",
+    "meaning": "Graver reconstructs the early Stoic view that an emotion is a belief we have assented to: that something good or bad is at hand and a reaction is fitting. That makes feelings something reason can examine, not weather that simply happens to us.",
+    "apply": "Next time you feel a spike of anger or dread, write the belief underneath it as one sentence. Then ask whether it is actually true."
+   },
+   {
+    "type": "idea",
+    "text": "Every passion starts with an impression and a yes",
+    "meaning": "An impression arrives (\"he insulted me\"), and the mind either assents or withholds. For the Stoics the emotion proper only exists once we say yes, so the moment between impression and assent is where our freedom lives.",
+    "apply": "Before replying to a provoking email this week, wait ten minutes and name the impression you're being asked to accept."
+   },
+   {
+    "type": "idea",
+    "text": "Four families of passion: distress, pleasure, fear, appetite",
+    "meaning": "The Stoics sorted every passion into four kinds by whether the good or bad is present or expected: distress and pleasure about the present, fear and appetite about the future. Specific emotions like envy or panic fall under one of these.",
+    "apply": "When a mood hits, tag it with one of the four and 'now' or 'coming'. Labelling it that precisely often takes the edge off."
+   },
+   {
+    "type": "idea",
+    "text": "A passion is a runner who can't stop",
+    "meaning": "Chrysippus compared passion to running downhill: once launched, your legs carry you past where you meant to stop. A walker can halt at will. Passion is impulse that has overshot reason's measure and no longer obeys it.",
+    "apply": "Notice one situation where you tend to 'run past' your intent, like a meeting that gets heated, and set a stopping cue in advance."
+   },
+   {
+    "type": "idea",
+    "text": "First movements are not emotions",
+    "meaning": "Drawing on Seneca and others, Graver explains 'first movements': the involuntary jolt, blush or shiver before any judgment. Even the wise feel them. They become a passion only if we assent and build on them.",
+    "apply": "Don't judge yourself for a flash of nerves before a pitch. Treat it as a body reflex and decide deliberately what to believe next."
+   },
+   {
+    "type": "idea",
+    "text": "The sage isn't cold: there are good feelings",
+    "meaning": "Stoic apatheia means freedom from passions, not from feeling. The wise have 'good feelings' (eupatheiai): joy, caution and wishing, the rational counterparts of pleasure, fear and appetite. Graver stresses that Stoic ideals allow for warmth.",
+    "apply": "Pick a project win this week and let yourself feel real, well-founded satisfaction in it instead of brushing it aside."
+   },
+   {
+    "type": "idea",
+    "text": "Distress has no good counterpart",
+    "meaning": "Of the four passions, only distress has no rational version, since for the Stoics the only true evil is vice, and the wise person has none present in themselves. It is a striking and contested claim, and Graver examines why they held it.",
+    "apply": "When you're stewing over a setback, ask whether your own character was actually harmed. If not, shift the energy to the next step."
+   },
+   {
+    "type": "idea",
+    "text": "Emotional habits become sicknesses of the soul",
+    "meaning": "Repeated assent hardens into dispositions: a proneness to anger, or 'infirmities' such as an obsessive love of fame or money. The Stoics used medical language because, like illnesses, these conditions are built over time and need slow treatment.",
+    "apply": "Identify one recurring reaction, such as irritation at interruptions, and track each instance for a week to see the pattern."
+   },
+   {
+    "type": "idea",
+    "text": "Why does grief fade if the belief stays?",
+    "meaning": "Posidonius, as reported by Galen, objected that grief fades with time even when we still think the loss is bad. Graver shows how the Stoics answered: a passion requires the belief to be 'fresh', and that vividness of judgment decays.",
+    "apply": "If a loss still stings, revisit it deliberately in a calm setting. Reframing a fresh judgment is easier than waiting for time alone."
+   },
+   {
+    "type": "idea",
+    "text": "Stoic love is a reach for friendship",
+    "meaning": "Graver takes seriously the Stoic claim that the wise person will love: erotic love defined as an effort to form a friendship prompted by the appearance of beauty. Love, rightly held, aims at character rather than possession.",
+    "apply": "Think of a key relationship at work or home and do one thing this week that invests in the person's character, not just your comfort."
+   },
+   {
+    "type": "idea",
+    "text": "Change the belief, and the feeling follows",
+    "meaning": "Because emotions rest on judgments, the Stoic therapy is cognitive: correct false beliefs about what is good and bad. That is one reason modern cognitive therapies often cite Stoic sources.",
+    "apply": "Keep a short evening log: one feeling, the belief behind it, and a more accurate belief. Do it for five days."
+   },
+   {
+    "type": "idea",
+    "text": "Reason and feeling are one psyche, not rivals",
+    "meaning": "Unlike Plato's divided soul, the early Stoics held the mind is a single rational faculty; passions are that faculty going wrong. Graver argues this makes emotional life fully our responsibility, and fully open to training.",
+    "apply": "Stop saying 'I just got emotional'. This week, when you react, say 'I judged that...' and finish the sentence honestly."
+   }
+  ]
  }
 ]
