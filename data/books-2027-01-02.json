@@ -593,5 +593,90 @@
     "apply": "When you hear a rival described only as the villain, look for one thing they do better than you and learn from it."
    }
   ]
+ },
+ {
+  "title": "Beat the Dealer",
+  "author": "Edward O. Thorp",
+  "color": "#3d0f4a",
+  "library": "psych",
+  "shelf": "risk",
+  "order": 1016,
+  "source": "hourly",
+  "createdAt": 1798894410195,
+  "cards": [
+   {
+    "type": "idea",
+    "text": "Blackjack is not a game of independent trials",
+    "meaning": "Unlike roulette, each blackjack hand is dealt from a deck changed by the cards already played. Thorp's insight was that this memory makes the odds shift constantly, sometimes in the player's favour.",
+    "apply": "Find one process in your work where past outcomes change future odds, like a depleting pipeline, and track that state explicitly."
+   },
+   {
+    "type": "idea",
+    "text": "Start from a mathematically correct basic strategy",
+    "meaning": "Thorp built on a 1956 paper by four army engineers who worked out the best play for every hand. Basic strategy alone cuts the house edge to roughly break-even before any counting.",
+    "apply": "Before hunting for an edge in an investment process, write down the disciplined baseline and make sure you follow it every time."
+   },
+   {
+    "type": "idea",
+    "text": "He used a computer to map every deck composition",
+    "meaning": "At MIT, Thorp programmed an IBM 704 to calculate how removing specific cards changed the player's expectation. The machine did years of hand calculation and turned a hunch into hard numbers.",
+    "apply": "Pick a judgement call you make repeatedly and run a simple spreadsheet or backtest to see how often your rule actually wins."
+   },
+   {
+    "type": "idea",
+    "text": "Fives and tens decide who holds the edge",
+    "meaning": "Removing small cards, especially fives, helps the player; a deck rich in tens and aces favours the player too. Thorp's ten-count system tracked the ratio of non-tens to tens.",
+    "apply": "Identify the one or two variables that move your outcomes most and build a quick way to monitor them daily."
+   },
+   {
+    "type": "idea",
+    "text": "Bet small when the odds are bad, big when they're good",
+    "meaning": "Counting only pays if you vary your stake with the edge. Thorp kept minimum bets in unfavourable decks and raised them sharply when the count turned positive.",
+    "apply": "Review your portfolio or project bets: are your biggest positions where your evidence of an edge is strongest?"
+   },
+   {
+    "type": "idea",
+    "text": "Size bets as a fraction of capital, not a fixed amount",
+    "meaning": "Thorp applied the Kelly criterion, betting a proportion of bankroll matched to the edge. This grows capital fastest over time while making ruin very unlikely.",
+    "apply": "Set a written rule capping any single position at a percentage of capital tied to your conviction, and check current holdings against it."
+   },
+   {
+    "type": "idea",
+    "text": "Protect the bankroll so you survive the swings",
+    "meaning": "Even a real edge produces long losing streaks. A player who bets too much relative to capital can be wiped out before the math has time to work.",
+    "apply": "Stress-test your plan: what losing streak could you survive, and does your current leverage or runway allow it?"
+   },
+   {
+    "type": "idea",
+    "text": "He tested the theory with real money in Nevada",
+    "meaning": "Backed by two wealthy gamblers, Thorp took a stake to Reno and Lake Tahoe casinos. Over a weekend the system turned their money into a substantial profit, proving it off paper.",
+    "apply": "Take one idea from your analysis and test it in a small, real, low-cost way before committing fully."
+   },
+   {
+    "type": "idea",
+    "text": "A real edge attracts countermeasures",
+    "meaning": "Casinos responded by shuffling early, barring counters, using multiple decks and even cheating dealers. Some briefly changed the rules after the book appeared, then relented when business fell.",
+    "apply": "When a strategy works, list how competitors or counterparties might react and plan your response in advance."
+   },
+   {
+    "type": "idea",
+    "text": "Camouflage matters as much as calculation",
+    "meaning": "Thorp describes disguising his play, varying bet patterns and limiting time at one table to avoid being spotted. Skill is worthless if you're removed from the game.",
+    "apply": "Think about how your edge could be competed away by broadcasting it, and decide what to keep internal this quarter."
+   },
+   {
+    "type": "idea",
+    "text": "Publishing the method changed the whole industry",
+    "meaning": "Beat the Dealer became a bestseller and made card counting widely known. It showed that a supposedly unbeatable game could be analysed and beaten with probability.",
+    "apply": "Challenge one 'that's just how it works' assumption in your field by asking what the numbers would actually show."
+   },
+   {
+    "type": "idea",
+    "text": "The same logic later built a fortune in markets",
+    "meaning": "Thorp went on to apply probability and hedging to warrants and convertibles, founding one of the early quant hedge funds. Blackjack was the training ground for thinking in expected value.",
+    "apply": "Translate one decision this week into expected value: probability of each outcome times its payoff, minus costs."
+   }
+  ],
+  "id": "beat-the-dealer-2027010207"
  }
 ]
